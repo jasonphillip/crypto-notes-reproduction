@@ -1,0 +1,34 @@
+# lean exit status 0
+# theorems asked: 7
+'TwoRelators.embedding_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoRelators.EmbeddingTheorem : Prop :=
+∀ (G : Type) [inst : Group G] [Group.IsFinitelyPresented G], ∃ r s, TwoRelators.Embeds G (TwoRelators.Presented [r, s])
+'TwoRelators.unsolvable_word_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoRelators.UnsolvableWordProblem : Prop :=
+∃ r s, ¬ComputablePred fun x => x ∈ Complexity.wordProblem [r, s]
+'TwoRelators.minimum_is_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoRelators.MinimumIsTwo : Prop :=
+IsLeast {m | ∃ k R, R.length = m ∧ ¬ComputablePred fun x => x ∈ Complexity.wordProblem R} 2
+'TwoRelators.universal_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoRelators.UniversalGroup : Prop :=
+∃ r s, ∀ (G : Type) [inst : Group G] [Group.IsFinitelyPresented G], TwoRelators.Embeds G (TwoRelators.Presented [r, s])
+'TwoRelators.balanced_presentations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoRelators.BalancedPresentations : Prop :=
+∃ algorithm,
+  Computable algorithm ∧
+    ∀ (k : ℕ) (R : List (TwoRelators.Word k)) (w : TwoRelators.Word k) (n : ℕ) (W : TwoRelators.Word 2),
+      algorithm (k, List.map TwoRelators.Word.numbered R, w.numbered) = (n, W) →
+        0 < n ∧
+          (w ∈ Complexity.wordProblem R → Subsingleton (TwoRelators.BalancedGroup n W)) ∧
+            (w ∉ Complexity.wordProblem R →
+              Infinite (TwoRelators.BalancedGroup n W) ∧ Group.IsPerfect (TwoRelators.BalancedGroup n W))
+'TwoRelators.triviality_is_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoRelators.TrivialityIsUndecidable : Prop :=
+∀ k ≥ 2, ¬ComputablePred fun R => Subsingleton (TwoRelators.Presented (List.ofFn R))
+'TwoRelators.contractibility_is_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoRelators.ContractibilityIsUndecidable : Prop :=
+¬∃ algorithm,
+    Partrec algorithm ∧
+      ∀ (K : TwoRelators.FiniteComplex),
+        K.HasDimension 2 →
+          K.IsAcyclic → ∃ answer ∈ algorithm ⋯.toFinset, answer = true ↔ ContractibleSpace ↑K.realization

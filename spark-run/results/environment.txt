@@ -9,3 +9,4 @@ mathlib commit: d13f23b723b8a846827a245b89c10fc7d3f11612
 python: Python 3.12.3
 container os: Ubuntu 24.04.5 LTS
 runner: 3 to 5 papers at a time, JOBS=4 each, no network, repo mounted read-only
+machines B and C: two more NVIDIA DGX Sparks of the same model, same container image (id 20fd7f9f1cdd), repo copied from machine A at the same commit; started 2026-12-23 01:46 and 01:47 UTC; runner: 7 papers at a time, JOBS=4 each, no network, repo mounted read-only

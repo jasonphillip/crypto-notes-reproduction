@@ -1,0 +1,78 @@
+# lean exit status 0
+# theorems asked: 8
+'OneQuantumParty.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.MainTheorem : Prop :=
+∀ (X Y M K : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype M] [inst_6 : Fintype K] (P : OneQuantumParty.Protocol X Y M K) (n : ℕ)
+  (δ : ℝ),
+  2 ≤ Fintype.card Y →
+    1 ≤ n →
+      P.steps.AtMost n →
+        0 < δ → δ ≤ 1 → OneQuantumParty.Broken P.prob (10 ^ 13 * OneQuantumParty.queryBound n (Fintype.card Y) δ) δ
+'OneQuantumParty.any_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.AnyRange : Prop :=
+∀ (X Y M K : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype M] [inst_6 : Fintype K] (P : OneQuantumParty.Protocol X Y M K) (n : ℕ)
+  (δ : ℝ),
+  1 ≤ n →
+    P.steps.AtMost n → 0 < δ → δ ≤ 1 → OneQuantumParty.Broken P.prob (2 * 10 ^ 13 * OneQuantumParty.anyRangeBound n δ) δ
+'OneQuantumParty.has_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.HasNormalForm : Prop :=
+∀ (X Y M K : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype M] [inst_6 : Fintype K] (P : OneQuantumParty.QuantumProtocol X Y M K),
+  P.bob.queriesClassically = true → ∃ P', P'.steps.AtMost P.queries ∧ P'.prob = P.prob
+'OneQuantumParty.classical_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.ClassicalQueries : Prop :=
+∀ (X Y M K : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype M] [inst_6 : Fintype K] (P : OneQuantumParty.QuantumProtocol X Y M K)
+  (n : ℕ) (δ : ℝ),
+  2 ≤ Fintype.card Y →
+    1 ≤ n →
+      P.queries ≤ n →
+        P.HasClassicalParty →
+          0 < δ → δ ≤ 1 → OneQuantumParty.Broken P.prob (10 ^ 13 * OneQuantumParty.queryBound n (Fintype.card Y) δ) δ
+'OneQuantumParty.classical_queries_any_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.ClassicalQueriesAnyRange : Prop :=
+∀ (X Y M K : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype M] [inst_6 : Fintype K] (P : OneQuantumParty.QuantumProtocol X Y M K)
+  (n : ℕ) (δ : ℝ),
+  1 ≤ n →
+    P.queries ≤ n →
+      P.HasClassicalParty →
+        0 < δ → δ ≤ 1 → OneQuantumParty.Broken P.prob (2 * 10 ^ 13 * OneQuantumParty.anyRangeBound n δ) δ
+'OneQuantumParty.any_timing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.AnyTiming : Prop :=
+∀ (X Y M K : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype M] [inst_6 : Fintype K] (P : OneQuantumParty.QuantumProtocol X Y M K)
+  (n : ℕ) (δ : ℝ),
+  2 ≤ Fintype.card Y →
+    1 ≤ n →
+      P.AtMost n →
+        P.HasClassicalParty →
+          0 < δ →
+            δ ≤ 1 →
+              OneQuantumParty.Broken P.prob
+                (10 ^ 13 * OneQuantumParty.queryBound ((P.messages + 2) * n) (Fintype.card Y) δ) δ
+'OneQuantumParty.black_box_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.BlackBoxSeparation : Prop :=
+∀ (c c' : ℕ → ℝ),
+  (∃ d, ∀ᶠ (κ : ℕ) in Filter.atTop, 1 / ↑κ ^ d ≤ c κ - c' κ) →
+    ∀ (P : OneQuantumParty.ProtocolFamily) (R : P.Reduction),
+      (∀ (κ : ℕ), (P.protocol κ).HasClassicalParty) → ¬OneQuantumParty.IsBlackBox c c' P R
+'OneQuantumParty.cubic_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneQuantumParty.CubicLowerBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ C,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∃ points bits P,
+          2 ^ bits ≤ n ^ C ∧
+            P.steps.AtMost (C * n) ∧
+              1 - ε ≤ OneQuantumParty.agreement P.prob ∧
+                ∀
+                  (eve :
+                    List (Cryptography.Str bits) →
+                      Cryptography.QueryAlg (Fin points) (Cryptography.Str bits) (Fin points))
+                  (party : OneQuantumParty.Party),
+                  (∀ (t : List (Cryptography.Str bits)), (eve t).AtMost (n ^ 3)) →
+                    OneQuantumParty.success P.prob eve party ≤ ε

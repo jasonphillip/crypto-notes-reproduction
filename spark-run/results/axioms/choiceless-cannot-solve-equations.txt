@@ -1,0 +1,112 @@
+# lean exit status 0
+# theorems asked: 17
+'Choiceless.not_definable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.NotDefinable : Prop :=
+∀ (p : ℕ) [Fact (1 < p)], ¬Choiceless.Definable (Choiceless.solvableSystems p)
+'Choiceless.not_definable_by_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.NotDefinableByCutoff : Prop :=
+∀ (p : ℕ) [Fact (1 < p)] (P : Choiceless.Program (Choiceless.linear p)) (steps objects : ℕ → ℕ),
+  (∃ q, ∀ (n : ℕ), objects n ≤ Polynomial.eval n q) → Choiceless.solvableSystems p ≠ P.acceptedWithin steps objects
+'Choiceless.solvability_in_polyTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.SolvabilityInPolyTime : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)], Choiceless.PolyTimeProperty (Choiceless.solvableSystems p)
+'Choiceless.does_not_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.DoesNotCapture : Prop :=
+¬∀ (τ : Choiceless.Vocabulary) [inst : FirstOrder.Language.IsRelational τ]
+    [inst_1 : Finite (FirstOrder.Language.Symbols τ)], Choiceless.CapturesOn Set.univ
+'Choiceless.exponential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.ExponentialBound : Prop :=
+∀ (p : ℕ) [inst : Fact (1 < p)],
+  (∃ C,
+      ∀ m ≥ 1,
+        (Choiceless.untwisted p m).Solvable ∧
+          ¬(Choiceless.twisted p m).Solvable ∧
+            (Choiceless.untwisted p m).coeff = (Choiceless.twisted p m).coeff ∧
+              ∀ L ∈ [Choiceless.untwisted p m, Choiceless.twisted p m],
+                m ^ 3 ≤ L.toStructure.size ∧
+                  L.toStructure.size ≤ C * m ^ 3 ∧ ∀ (q : L.Equation), {u | L.coeff q u ≠ 0}.ncard ≤ 6) ∧
+    ∀ (P : Choiceless.Program (Choiceless.linear p)),
+      ∃ ε > 0,
+        ∀ (m : ℕ),
+          1 ≤ m →
+            ¬(P.Accepts (Choiceless.untwisted p m).toStructure ↔ P.Accepts (Choiceless.twisted p m).toStructure) →
+              ∀ L ∈ [Choiceless.untwisted p m, Choiceless.twisted p m], P.NeedsMoreThan L.toStructure (2 ^ (ε * ↑m))
+'Choiceless.exponential_bound_with_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.ExponentialBoundWithOrder : Prop :=
+∀ (p : ℕ) [inst : Fact (1 < p)] (P : Choiceless.Program (Choiceless.linearWithOrder p)),
+  ∃ ε > 0,
+    ∀ (m : ℕ),
+      1 ≤ m →
+        ∀ (number : Choiceless.Edge m ⊕ Choiceless.Vertex m → ℕ),
+          ¬(P.Accepts (Choiceless.located number 0) ↔ P.Accepts (Choiceless.located number (Choiceless.point p 0))) →
+            ∀ c ∈ [0, Choiceless.point p 0], P.NeedsMoreThan (Choiceless.located number c) (2 ^ (ε * ↑m))
+'Choiceless.cube_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.CubeRootBound : Prop :=
+∀ (p : ℕ) [Fact (1 < p)] (P : Choiceless.Program (Choiceless.linear p)),
+  P.TestsSolvability →
+    ∃ ε > 0,
+      ∀ᶠ (N : ℕ) in Filter.atTop, ∃ L, L.toStructure.size ≤ N ∧ P.NeedsMoreThan L.toStructure (2 ^ (ε * ↑N ^ (1 / 3)))
+'Choiceless.colored_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.ColoredGraphs : Prop :=
+¬Choiceless.CapturesOn {𝔄 | 𝔄.IsGraph ∧ 𝔄.IsColored (2 ^ 17)}
+'Choiceless.class_two_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.ClassTwoColors : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∃ τ,
+      ∃ (x : FirstOrder.Language.IsRelational τ) (x_1 : Finite (FirstOrder.Language.Symbols τ)),
+        ∃ x_2,
+          ¬Choiceless.CapturesOn
+              {𝔄 |
+                𝔄.IsColored (p ^ 5) ∧
+                  ∀ (x_3 : 𝔄.Elem),
+                    IsPGroup p (𝔄.induce (𝔄.colorClass x_3)).Aut ∧
+                      Group.nilpotencyClass (𝔄.induce (𝔄.colorClass x_3)).Aut = 2}
+'Choiceless.colors_by_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.ColorsByCutoff : Prop :=
+Choiceless.MissedByCutoffOn {𝔄 | 𝔄.IsGraph ∧ 𝔄.IsColored (2 ^ 17)} ∧
+  ∀ (p : ℕ),
+    Nat.Prime p →
+      ∃ τ,
+        ∃ (x : FirstOrder.Language.IsRelational τ) (x_1 : Finite (FirstOrder.Language.Symbols τ)),
+          ∃ x_2,
+            Choiceless.MissedByCutoffOn
+              {𝔄 |
+                𝔄.IsColored (p ^ 5) ∧
+                  ∀ (x_3 : 𝔄.Elem),
+                    IsPGroup p (𝔄.induce (𝔄.colorClass x_3)).Aut ∧
+                      Group.nilpotencyClass (𝔄.induce (𝔄.colorClass x_3)).Aut = 2}
+'Choiceless.objects_are_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.ObjectsAreSets : Prop :=
+∀ (A : Type),
+  Function.Bijective (Sum.elim Choiceless.HF.atom Choiceless.HF.set) ∧
+    (∀ (a : A), (Choiceless.HF.atom a).elems = ∅) ∧
+      (∀ (s : Finset (Choiceless.HF A)), (Choiceless.HF.set s).elems = s) ∧ WellFounded fun x y => x ∈ y.elems
+'Choiceless.active_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.ActiveFinite : Prop :=
+∀ (τ : Choiceless.Vocabulary) (P : Choiceless.Program τ) (𝔄 : Choiceless.FinStructure τ) (i : ℕ),
+  (Choiceless.active (P.state 𝔄 i)).Finite
+'Choiceless.cannot_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.CannotChoose : Prop :=
+∀ (τ : Choiceless.Vocabulary) (P : Choiceless.Program τ), Choiceless.ClosedUnderIso {𝔄 | P.Accepts 𝔄}
+'Choiceless.can_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.CanCount : Prop :=
+Choiceless.Definable {𝔄 | ∀ (x : 𝔄.Elem), Even {y | 𝔄.rel FirstOrder.Language.adj ![x, y]}.ncard}
+'Choiceless.captures_on_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.CapturesOnOrdered : Prop :=
+∀ (τ : Choiceless.Vocabulary) [inst : FirstOrder.Language.IsRelational τ]
+  [inst_1 : Finite (FirstOrder.Language.Symbols τ)] [inst_2 : FirstOrder.Language.IsOrdered τ],
+  Choiceless.CapturesOn {𝔄 | 𝔄.IsColored 1}
+'Choiceless.finds_the_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.FindsTheTwist : Prop :=
+∃ P q,
+  ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (ends : E → Finset V),
+    (∀ (e : E), (ends e).card = 2) →
+      ∀ (number : E ⊕ V → ℕ),
+        Function.Injective number →
+          ∀ (c : V → ZMod 2),
+            have 𝔄 := (Choiceless.unlabeled ends c).ordered fun x => number (Sum.map Prod.fst Sigma.fst x);
+            P.HaltsWithin 𝔄 (Polynomial.eval 𝔄.size q) ∧ (P.Accepts 𝔄 ↔ ∑ v, c v = 0)
+'Choiceless.solvable_without_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Choiceless.SolvableWithoutBound : Prop :=
+∀ (p : ℕ) [Fact (1 < p)], ∃ P, P.TestsSolvability

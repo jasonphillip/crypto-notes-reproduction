@@ -1,0 +1,65 @@
+# lean exit status 0
+# theorems asked: 8
+'SizeDepth.size_to_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.SizeToDepth : Prop :=
+∃ C,
+  ∀ (n t : ℕ) (f : (Fin n → Bool) → Bool),
+    2 ≤ t →
+      Complexity.InSize Complexity.GateSet.binary f t →
+        ∃ F, F.eval = f ∧ ↑F.depth ≤ C * ↑t ^ (3 / 4) * Real.logb 2 ↑t ^ 2
+'SizeDepth.alternating_speedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.AlternatingSpeedup : Prop :=
+∀ (t : ℕ → ℕ),
+  (∀ (n : ℕ), 2 ≤ t n) →
+    have T := fun n => n + ⌈↑(t n) ^ (3 / 4) * Real.logb 2 ↑(t n) ^ 4⌉₊;
+    SizeDepth.ConstructibleIn t T → Complexity.DTIME t ⊆ SizeDepth.ATIME T
+'SizeDepth.alternating_linear_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.AlternatingLinearTime : Prop :=
+∀ (ε : ℝ), 0 < ε → ε < 1 / 3 → Complexity.DTIME (SizeDepth.power (4 / 3 - ε)) ⊂ SizeDepth.ATIME fun n => n
+'SizeDepth.qbf_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.QBFLowerBound : Prop :=
+∀ (ε : ℝ), 0 < ε → ε < 1 / 3 → SizeDepth.QBF ∉ Complexity.DTIME (SizeDepth.power (4 / 3 - ε))
+'SizeDepth.ram_speedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.RAMSpeedup : Prop :=
+∀ (R : SizeDepth.RAM),
+  R.IsUniform →
+    ∃ a,
+      ∀ (w k t : ℕ → ℕ) (L : Complexity.Lang),
+        SizeDepth.RAM.InputFits w k →
+          (∀ (n : ℕ), 2 ≤ t n) →
+            (∀ g ∈ [w, k, t], SizeDepth.ConstructibleIn g fun n => n + ⌈↑(t n) ^ (3 / 4)⌉₊) →
+              R.Decides w k L t →
+                L ∈ SizeDepth.ATIME fun n => n + ⌈↑(t n) ^ (3 / 4) * (↑(w n) + Real.logb 2 ↑(t n)) ^ a⌉₊
+'SizeDepth.ram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.RAMLowerBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 / 3 →
+      ∀ (R : SizeDepth.RAM),
+        R.IsUniform →
+          ∀ (w k : ℕ → ℕ),
+            SizeDepth.RAM.InputFits w k →
+              Shared.ExponentAtMost w 0 →
+                (∀ g ∈ [w, k], SizeDepth.ConstructibleIn g fun n => n) →
+                  ¬R.Decides w k SizeDepth.QBF (SizeDepth.power (4 / 3 - ε))
+'SizeDepth.word_ram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.WordRAMLowerBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 / 3 →
+      ∀ (w : ℕ → ℕ),
+        Shared.ExponentAtMost w 0 →
+          (SizeDepth.ConstructibleIn w fun n => n) →
+            ¬∃ p c,
+                ∀ (x : List Bool),
+                  p.Outputs (w x.length) (List.map Bool.toNat x) [] [if x ∈ SizeDepth.QBF then 1 else 0]
+                    (c * SizeDepth.power (4 / 3 - ε) x.length + c)
+'SizeDepth.ordinary_word_ram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SizeDepth.OrdinaryWordRAMLowerBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 / 3 →
+      ¬∃ p b c,
+          ∀ (x : List Bool),
+            p.Outputs (b * x.length.log2 + b) (List.map Bool.toNat x) [] [if x ∈ SizeDepth.QBF then 1 else 0]
+              (c * SizeDepth.power (4 / 3 - ε) x.length + c)

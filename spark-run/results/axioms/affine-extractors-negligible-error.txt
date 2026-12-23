@@ -1,0 +1,135 @@
+# lean exit status 0
+# theorems asked: 16
+'AffineExtractors.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.MainTheorem : Prop :=
+∃ m AExt,
+  AffineExtractors.Explicit AExt ∧
+    ∀ (n k : ℕ),
+      2 ^ 1000 ≤ n →
+        Real.logb 2 ↑n ^ 100 ≤ ↑k →
+          k ≤ n → ↑k ^ (1 / 40) / 2 ≤ ↑(m n k) ∧ AffineExtractors.IsAffineExtractor k (2 ^ (-↑k ^ (1 / 60))) (AExt n k)
+'AffineExtractors.polylogarithmic_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.PolylogarithmicDimension : Prop :=
+∃ AExt,
+  AffineExtractors.Explicit AExt ∧
+    ∀ (n L : ℕ),
+      2 ^ 1000 ≤ n →
+        (∃ l, L = 2 ^ l) →
+          8 * AffineExtractors.chi n ≤ L →
+            (8 * L * AffineExtractors.chi n) ^ 28 ≤ n →
+              AffineExtractors.IsAffineExtractor ((8 * L * AffineExtractors.chi n) ^ 28) (2 ^ (-(↑L / 2))) (AExt n L)
+'AffineExtractors.directional_extractor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.DirectionalExtractor : Prop :=
+∃ c AExt,
+  0 < c ∧
+    AffineExtractors.Explicit AExt ∧
+      ∀ (n k m : ℕ),
+        0 < m →
+          k ≤ n → ↑m ≤ c * ↑n * (↑k / ↑n) ^ 9.65 → AffineExtractors.IsDirectionalExtractor k (2 ^ (-↑m)) (AExt n (k, m))
+'AffineExtractors.recursive_extractor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.RecursiveExtractor : Prop :=
+∃ AExt,
+  AffineExtractors.Explicit AExt ∧
+    ∀ (n m : ℕ),
+      AffineExtractors.chi n ∣ m →
+        2 ^ (2 * √(Real.logb 2 ↑n * Real.logb 2 (Real.logb 2 ↑n))) ≤ ↑m →
+          m ^ 40 ≤ n → AffineExtractors.IsAffineExtractor (m ^ 39) (2 ^ (-(↑m / 3))) (AExt n m)
+'AffineExtractors.rank_bounds_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.RankBoundsBias : Prop :=
+∀ (𝕃 : Type) [inst : Field 𝕃] [inst_1 : Algebra (ZMod 2) 𝕃] (N D : ℕ) (g : AffineExtractors.BitString N → ZMod 2)
+  (Q : MvPolynomial (Fin N) 𝕃),
+  0 < D →
+    Q.totalDegree ≤ D →
+      (∀ (x : AffineExtractors.BitString N),
+          (algebraMap (ZMod 2) 𝕃) (g x) = (MvPolynomial.eval fun i => (algebraMap (ZMod 2) 𝕃) (x i)) Q) →
+        AffineExtractors.bias (unif (AffineExtractors.BitString N)) g ≤
+          1 - 2 * AffineExtractors.ρ ((MvPolynomial.homogeneousComponent D) Q)
+'AffineExtractors.slicing_lowers_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.SlicingLowersRank : Prop :=
+∀ (𝕃 σ τ : Type) [inst : Field 𝕃] [CharP 𝕃 2] [inst_2 : Fintype σ] [inst_3 : Fintype τ] (Q : MvPolynomial σ 𝕃)
+  (slice : σ → MvPolynomial τ 𝕃),
+  (∀ (i : σ), (slice i).IsHomogeneous 1) → AffineExtractors.ρ ((MvPolynomial.bind₁ slice) Q) ≤ AffineExtractors.ρ Q
+'AffineExtractors.rank_of_disjoint_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.RankOfDisjointForms : Prop :=
+∀ (𝕃 σ : Type) [inst : Field 𝕃] [CharP 𝕃 2] [inst_2 : Fintype σ] (Q Q' : MvPolynomial σ 𝕃) (D D' : ℕ),
+  0 < D →
+    0 < D' →
+      Q.IsHomogeneous D →
+        Q'.IsHomogeneous D' →
+          Disjoint Q.vars Q'.vars →
+            AffineExtractors.ρ (Q * Q') = AffineExtractors.ρ Q * AffineExtractors.ρ Q' ∧
+              1 - 2 * AffineExtractors.ρ (Q + Q') = (1 - 2 * AffineExtractors.ρ Q) * (1 - 2 * AffineExtractors.ρ Q')
+'AffineExtractors.rank_of_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.RankOfVariable : Prop :=
+∀ (𝕃 σ : Type) [inst : Field 𝕃] [CharP 𝕃 2] [inst_2 : Fintype σ] (i : σ), AffineExtractors.ρ (MvPolynomial.X i) = 1 / 2
+'AffineExtractors.correlation_of_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.CorrelationOfCopies : Prop :=
+∀ (n R s : ℕ),
+  0 < R →
+    AffineExtractors.leaves R * s ≤ n →
+      AffineExtractors.Uncorrelated (unif (AffineExtractors.BitString n)) (R - 1) ((1 / 5) ^ s) fun x =>
+        ∑ j ∈ Finset.range s,
+          AffineExtractors.Ψ R fun e =>
+            if h : AffineExtractors.leaves R * j + e < n then x ⟨AffineExtractors.leaves R * j + e, h⟩ else 0
+'AffineExtractors.degree_of_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.DegreeOfPolynomial : Prop :=
+∀ (n T R : ℕ) (𝕃 : AffineExtractors.BinaryField n) (i : Fin n),
+  0 < R → HasDegreeLE (fun x => 𝕃.bitsP T R x i) (2 * R + 3)
+'AffineExtractors.balanced_on_subspaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.BalancedOnSubspaces : Prop :=
+∀ (n T R : ℕ) (𝕃 : AffineExtractors.BinaryField n) (α : 𝕃.carrier) (x₀ : AffineExtractors.BitString n)
+  (U : Submodule (ZMod 2) (AffineExtractors.BitString n)),
+  AffineExtractors.Admissible n T R →
+    α ≠ 0 →
+      3 * n ≤ T * Module.finrank (ZMod 2) ↥U →
+        have f := 𝕃.traceP T R α;
+        AffineExtractors.Uncorrelated (AffineExtractors.affineSource x₀ U) (2 * R + 2)
+            (0.9 ^ AffineExtractors.copies n T R) f ∧
+          ∀ (d : AffineExtractors.BitString n),
+            d ≠ 0 →
+              AffineExtractors.Uncorrelated (AffineExtractors.affineSource x₀ U) (2 * R + 1)
+                (0.8 ^ AffineExtractors.copies n T R) fun x => f x + f (x + d)
+'AffineExtractors.many_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.ManyCopies : Prop :=
+∀ (n T : ℕ), 3 ≤ T → ↑n / (2 ^ 21 * ↑T ^ 9.65) - 1 < ↑(AffineExtractors.copies n T (7 * T * (T + 1)))
+'AffineExtractors.many_output_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.ManyOutputBits : Prop :=
+∀ (n T R m : ℕ) (𝕃 : AffineExtractors.BinaryField n) (position : Fin m ↪ Fin n) (x₀ d : AffineExtractors.BitString n)
+  (U : Submodule (ZMod 2) (AffineExtractors.BitString n)),
+  AffineExtractors.Admissible n T R →
+    3 * n ≤ T * Module.finrank (ZMod 2) ↥U →
+      d ≠ 0 →
+        have AExt := fun x i => 𝕃.bitsP T R x (position i);
+        have X := AffineExtractors.affineSource x₀ U;
+        have s := AffineExtractors.copies n T R;
+        (8 * m ≤ s →
+            Close (2 ^ (-(↑s / 12))) (X.map AExt) (unif (AffineExtractors.BitString m)) ∧
+              Close (2 ^ (-(↑s / 12))) (X.map fun x => AExt x + AExt (x + d)) (unif (AffineExtractors.BitString m))) ∧
+          (16 * m ≤ s →
+            Close (2 ^ (-(↑m + 1))) (X.map fun x => (AExt x, AExt (x + d)))
+              (unif (AffineExtractors.BitString m × AffineExtractors.BitString m)))
+'AffineExtractors.polynomial_alone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.PolynomialAlone : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (n k m : ℕ) (𝕃 : AffineExtractors.BinaryField n) (position : Fin m ↪ Fin n),
+      Nat.Prime n →
+        ↑n ^ 0.9 ≤ ↑k →
+          k ≤ n →
+            ↑m ≤ c * ↑n ^ 35e-3 →
+              have T := 6 * n / k + 1;
+              AffineExtractors.IsAffineExtractor k (2 ^ (-↑m)) fun x i => 𝕃.bitsP T (7 * T * (T + 1)) x (position i)
+'AffineExtractors.long_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.LongOutput : Prop :=
+∃ AExt,
+  AffineExtractors.Explicit AExt ∧
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (k : ℕ),
+        Real.logb 2 ↑n ^ 100 ≤ ↑k → k ≤ n → AffineExtractors.IsAffineExtractor k (2 ^ (-↑k ^ (1 / 90))) (AExt n k)
+'AffineExtractors.negligible_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AffineExtractors.NegligibleError : Prop :=
+∃ AExt,
+  AffineExtractors.Explicit AExt ∧
+    ∀ (c : ℕ),
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (k : ℕ), Real.logb 2 ↑n ^ 100 ≤ ↑k → k ≤ n → AffineExtractors.IsAffineExtractor k (1 / ↑n ^ c) (AExt n k)

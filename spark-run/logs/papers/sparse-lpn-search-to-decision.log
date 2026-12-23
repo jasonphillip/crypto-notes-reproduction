@@ -1,0 +1,105 @@
+# 2026-12-23T01:48:30Z  check.py sparse-lpn-search-to-decision  JOBS=4
+OK SparseSearchToDecision.Sanity 7s
+built 213 of 213 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Probability.Fourier.Definitions 4s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Cryptography.Definitions.LocalFunctions 2s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK SparseSearchToDecision.Definitions 4s
+OK SparseSearchToDecision.Statements 3s
+OK SparseSearchToDecision.QuantitativeDefinitions 4s
+OK SparseSearchToDecision.QuantitativeStatements 3s
+built 16 of 16 modules
+TRUSTED 4 files, 566 lines
+LIBRARY 12 files, 1039 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS SparseSearchToDecision.three_bit_example : SparseSearchToDecision.ThreeBitExample (2332 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_theorem : SparseSearchToDecision.SparseLpnTheorem (0 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_uniform : SparseSearchToDecision.SparseLpnUniform (32 declarations replayed)
+PASS SparseSearchToDecision.local_functions_theorem : SparseSearchToDecision.LocalFunctionsTheorem (681 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_subexponential : SparseSearchToDecision.SparseLpnSubexponential (51 declarations replayed)
+PASS SparseSearchToDecision.local_functions_subexponential : SparseSearchToDecision.LocalFunctionsSubexponential (2 declarations replayed)
+PASS SparseSearchToDecision.girth_is_large : SparseSearchToDecision.GirthIsLarge (4 declarations replayed)
+PASS SparseSearchToDecision.chance_of_repeat : SparseSearchToDecision.ChanceOfRepeat (35 declarations replayed)
+PASS SparseSearchToDecision.chance_of_overlap : SparseSearchToDecision.ChanceOfOverlap (4 declarations replayed)
+PASS SparseSearchToDecision.compare_twins_is_efficient : SparseSearchToDecision.CompareTwinsIsEfficient (56 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_tight : SparseSearchToDecision.SparseLpnTight (14 declarations replayed)
+PASS SparseSearchToDecision.local_functions_tight : SparseSearchToDecision.LocalFunctionsTight (8 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_same_threshold : SparseSearchToDecision.SparseLpnSameThreshold (84 declarations replayed)
+PASS SparseSearchToDecision.local_functions_same_threshold : SparseSearchToDecision.LocalFunctionsSameThreshold (39 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_easy_beyond : SparseSearchToDecision.SparseLpnEasyBeyond (0 declarations replayed)
+PASS SparseSearchToDecision.local_functions_easy_beyond : SparseSearchToDecision.LocalFunctionsEasyBeyond (0 declarations replayed)
+PASS SparseSearchToDecision.only_repeats_help : SparseSearchToDecision.OnlyRepeatsHelp (12 declarations replayed)
+PASS SparseSearchToDecision.only_overlaps_help : SparseSearchToDecision.OnlyOverlapsHelp (4 declarations replayed)
+PASS SparseSearchToDecision.solver_from_distinguisher : SparseSearchToDecision.SolverFromDistinguisher (8 declarations replayed)
+PASS SparseSearchToDecision.inverter_from_distinguisher : SparseSearchToDecision.InverterFromDistinguisher (5 declarations replayed)
+PASS SparseSearchToDecision.lpn_reduction : SparseSearchToDecision.LpnReduction (0 declarations replayed)
+PASS SparseSearchToDecision.predicate_reduction : SparseSearchToDecision.PredicateReduction (0 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_constant_girth : SparseSearchToDecision.SparseLpnConstantGirth (3 declarations replayed)
+PASS SparseSearchToDecision.local_functions_constant_girth : SparseSearchToDecision.LocalFunctionsConstantGirth (2 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_quasi_polynomial : SparseSearchToDecision.SparseLpnQuasiPolynomial (15 declarations replayed)
+PASS SparseSearchToDecision.local_functions_quasi_polynomial : SparseSearchToDecision.LocalFunctionsQuasiPolynomial (5 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_with_repetitions : SparseSearchToDecision.SparseLpnWithRepetitions (13 declarations replayed)
+PASS SparseSearchToDecision.sparse_lpn_uniform_with_repetitions : SparseSearchToDecision.SparseLpnUniformWithRepetitions (2 declarations replayed)
+PASS SparseSearchToDecision.local_functions_with_repetitions : SparseSearchToDecision.LocalFunctionsWithRepetitions (2 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.pr_closedOver_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.pr_hasCover_le [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.vote_follows_sign [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Hybrid.exists_edge [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.exists_predictor [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.meanSign_estimate [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.sum_variance_plugIn [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.covers_are_light [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.IsPredictor.components_measurable [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Lpn.exists_sensitive_test [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Lpn.pr_score_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.exists_solver_circuit (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.exists_solver_ppt (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.exists_statistic [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.CorrelationImmune.ex_prod_eq_zero [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.CorrelationImmune.ex_mul_prod_eq_zero [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Statistic.exists_clean [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Statistic.sq_cross_term_le [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Statistic.IsClean.sum_blindPart_sq_le [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Recovery.hasSensitiveTest_of_statistic [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Recovery.le_pr_selection_good [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Recovery.HasSensitiveTest.listsOutside [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.listsKey_of_statistic [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.advantage_le_of_weak [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.advantage_given_girth_le_of_weak [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.subexponential_advantage_le_of_weak [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.not_weak_of_advantage [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.SmallExponent.affordable_power [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.isCover_iff_sum_eq_zero (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Tightness.isCover_pair (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.resilient_iff (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.pseudorandomGiven_planted_iff (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.triSumAnd_resilient [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.triSumAnd_not_resilient [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.outputs_independent (26 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.Balanced.exists_resilience (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.girth_above_constant (1 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.girthBound_power (2 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.girthBound_subexponential (1 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.noiseRate_const (0 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.recoveryProb_blind_le (1 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.searchHard_of_pure_noise (2 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.uniformlySearchHard_of_pure_noise (1 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.inversion_blind_le (2 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.parity_not_oneWay [1 declarations outside the trusted modules] (58 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.not_looksRandom_without_noise (3 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.not_searchHard_without_noise (1 declarations replayed)
+PROOF-ONLY SparseSearchToDecision.not_negligible_without_girth (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main b645c51cba6e72b4 passed

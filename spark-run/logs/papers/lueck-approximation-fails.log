@@ -1,0 +1,116 @@
+# 2026-12-23T01:42:20Z  check.py lueck-approximation-fails  JOBS=4
+OK Lueck.Definitions.Covers 3s
+OK Lueck.Topology.Complexes 3s
+OK Lueck.Definitions.Approximation 4s
+OK Shared.Algebra.Codes.Bivariate 5s
+OK Lueck.Nullity.Basic 3s
+OK Lueck.Topology.Chains 6s
+OK Lueck.Definitions.Construction 5s
+OK Shared.Algebra.Groups.FreeProduct 6s
+OK Lueck.ManySolutions.TwoVariables 5s
+OK Lueck.Topology.AcyclicCarriers 6s
+OK Lueck.Background.PolynomialFunctions 5s
+OK Lueck.Betti.Counting 8s
+OK Lueck.Topology.Singular 10s
+OK Lueck.ManySolutions.Series 9s
+OK Lueck.Betti.Pants 19s
+OK Lueck.Betti.Systems 11s
+OK Lueck.Definitions.Graphs 6s
+OK Lueck.Topology.CoveringSpace 9s
+OK Lueck.Groups.Walks 11s
+OK Lueck.Nullity.Chains 6s
+OK Lueck.Topology.Subdivision 13s
+OK Lueck.ManySolutions.Root 7s
+OK Lueck.Betti.Complex 8s
+OK Lueck.Graphs.Balls 5s
+OK Lueck.Groups.Congruence 8s
+OK Lueck.Topology.FundamentalGroup 6s
+OK Lueck.ManySolutions.Extension 6s
+OK Lueck.Matrix 7s
+OK Lueck.Graphs.Periodic 5s
+OK Lueck.Background.PGroups 7s
+OK Lueck.Topology.SmallChains 8s
+OK Lueck.FewSolutions 6s
+OK Lueck.ManySolutions 7s
+OK Lueck.Background.Lang 9s
+OK Lueck.Nullity.Scalars 8s
+OK Lueck.Topology.Polyhedron 5s
+OK Lueck.Nullity.Monotone 9s
+OK Lueck.Betti.Homology 10s
+OK Lueck.Graphs 7s
+OK Lueck.Statements 10s
+OK Lueck.Theorem 7s
+OK Lueck.Sanity.Covers 5s
+OK Lueck.Topology.Comparison 10s
+OK Lueck.Example.Surface 6s
+OK Lueck.Graphs.Weighted 4s
+OK Lueck.Nullity.Cofinal 3s
+OK Lueck.Example.LangCover 6s
+OK Lueck.Betti 3s
+OK Lueck.Example.Ring 4s
+OK Lueck.Example.Etale 4s
+OK Lueck.Example.Tower 3s
+OK Lueck.Example.Grid 4s
+OK Lueck.Sanity 6s
+OK Lueck.Main 5s
+OK Lueck.Example 5s
+built 82 of 82 modules
+OK Lueck.Definitions.Approximation 4s
+OK Lueck.Definitions.Graphs 5s
+OK Lueck.Definitions.Covers 7s
+OK Lueck.Definitions.Construction 5s
+OK Lueck.Statements 5s
+built 5 of 5 modules
+TRUSTED 5 files, 545 lines
+LIBRARY 0 files, 0 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS Lueck.main_theorem : Lueck.MainTheorem (461 declarations replayed)
+PASS Lueck.conjecture_fails : Lueck.ConjectureFails (5 declarations replayed)
+PASS Lueck.betti_growth_depends_on_chain : Lueck.BettiGrowthDependsOnChain (621 declarations replayed)
+PASS Lueck.rank_is_not_local : Lueck.RankIsNotLocal (75 declarations replayed)
+PASS Lueck.rank_need_not_converge : Lueck.RankNeedNotConverge (33 declarations replayed)
+PASS Lueck.sofic_limit_need_not_exist : Lueck.SoficLimitNeedNotExist (3 declarations replayed)
+PASS Lueck.monotonicity : Lueck.Monotonicity (2 declarations replayed)
+PASS Lueck.limits_along_pChains : Lueck.LimitsAlongPChains (5 declarations replayed)
+PASS Lueck.settings_exist : Lueck.SettingsExist (2 declarations replayed)
+PASS Lueck.group_structure : Lueck.GroupStructure (2 declarations replayed)
+PASS Lueck.solutions_are_kernel : Lueck.SolutionsAreKernel (3 declarations replayed)
+PASS Lueck.few_solutions : Lueck.FewSolutions (2 declarations replayed)
+PASS Lueck.many_solutions : Lueck.ManySolutions (3 declarations replayed)
+PASS Lueck.explicit_chains : Lueck.ExplicitChains (2 declarations replayed)
+PASS Lueck.cofinal_chains : Lueck.CofinalChains (4 declarations replayed)
+PASS Lueck.grid_example : Lueck.GridExample (6 declarations replayed)
+PASS Lueck.ring_example : Lueck.RingExample (9 declarations replayed)
+PASS Lueck.surface_covers_plane : Lueck.SurfaceCoversPlane (16 declarations replayed)
+PASS Lueck.surface_splits : Lueck.SurfaceSplits (12 declarations replayed)
+PASS Lueck.surface_example : Lueck.SurfaceExample (31 declarations replayed)
+PASS Lueck.lang_surfaces_cover_plane : Lueck.LangSurfacesCoverPlane (22 declarations replayed)
+PASS Lueck.lang_surfaces_split : Lueck.LangSurfacesSplit (19 declarations replayed)
+PASS Lueck.tower_lies_on_surfaces : Lueck.TowerLiesOnSurfaces (6 declarations replayed)
+PROOF-ONLY Lueck.Setting.ν_antitone (1 declarations replayed)
+PROOF-ONLY Lueck.Step.follows_rows [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Lueck.Step.follows_columns [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Lueck.Step.exists_extension [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Lueck.nullity_eq_mulVec (2 declarations replayed)
+PROOF-ONLY Lueck.rank_vecMul_add_nullity (6 declarations replayed)
+PROOF-ONLY Lueck.normalizedNullity_zero (1 declarations replayed)
+PROOF-ONLY Lueck.nullity_generators (4 declarations replayed)
+PROOF-ONLY Lueck.hasLimit_of_finite (2 declarations replayed)
+PROOF-ONLY Lueck.hasLimit_generators (1 declarations replayed)
+PROOF-ONLY Lueck.betti_point (1 declarations replayed)
+PROOF-ONLY Lueck.not_sameBall_bot (2 declarations replayed)
+PROOF-ONLY Lueck.not_sameLocalLimit [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Lueck.sameWeightedBall_edge [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Lueck.normalizedRank_edge [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Lueck.exists_complex (0 declarations replayed)
+PROOF-ONLY Lueck.exists_polyhedron [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Lueck.Model.betti_eq [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Lueck.Model.exists_covers [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Lueck.Cover.sheets_eq_index (6 declarations replayed)
+PROOF-ONLY Lueck.Cover.nonempty_homeomorph (3 declarations replayed)
+PROOF-ONLY Lueck.Cover.normalizedBetti_eq (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main d8ab6ece7674a0c7 passed

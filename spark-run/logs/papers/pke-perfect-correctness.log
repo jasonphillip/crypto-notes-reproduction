@@ -1,0 +1,179 @@
+# 2026-12-23T01:45:55Z  check.py pke-perfect-correctness  JOBS=4
+OK PerfectCorrectness.Relativized 3s
+OK PerfectCorrectness.Background.Growth 4s
+OK Shared.Cryptography.Ideal.Presampling 4s
+OK PerfectCorrectness.Definitions 6s
+OK PerfectCorrectness.Oracle.ShortLists 5s
+OK PerfectCorrectness.Hardness.SizeBounds 4s
+OK PerfectCorrectness.Oracle.Hints 7s
+OK PerfectCorrectness.Oracle.Exchange 7s
+OK PerfectCorrectness.Oracle.Avoidance 5s
+OK PerfectCorrectness.Oracle.Gaps 6s
+OK PerfectCorrectness.Oracle.Programs 6s
+OK PerfectCorrectness.Generator.HardCore 5s
+OK PerfectCorrectness.Generator.Design 4s
+OK PerfectCorrectness.Background.Strings 5s
+OK PerfectCorrectness.Oracle.Layout 5s
+OK Shared.Algebra.Primes.Factorization 5s
+OK PerfectCorrectness.Oracle.Certificates 4s
+OK PerfectCorrectness.Generator.Hybrid 5s
+OK PerfectCorrectness.Oracle.Base 5s
+OK Shared.Algebra.Primes.Bertrand 6s
+OK PerfectCorrectness.Generator.Background 4s
+OK PerfectCorrectness.Generator.Extension 6s
+OK PerfectCorrectness.Oracle.Stages 7s
+OK PerfectCorrectness.Generator.Xor 5s
+OK PerfectCorrectness.Oracle.Time 5s
+OK PerfectCorrectness.Parameters 3s
+OK Shared.Cryptography.PublicKey.ProtocolOperations 4s
+OK PerfectCorrectness.Generator.MildHardness 8s
+OK PerfectCorrectness.MaskedTable 3s
+OK PerfectCorrectness.Oracle.Candidates 5s
+OK PerfectCorrectness.KeyAgreement.Runs 6s
+OK PerfectCorrectness.SafeCoins 3s
+OK PerfectCorrectness.Generator 6s
+OK PerfectCorrectness.Oracle.Attacks 4s
+OK PerfectCorrectness.KeyAgreement.Faulty 4s
+OK PerfectCorrectness.Encryption.LongPlaintexts 4s
+OK PerfectCorrectness.OneKey 4s
+OK PerfectCorrectness.Oracle.Scheme 5s
+OK PerfectCorrectness.KeyAgreement.LastMessage 4s
+OK PerfectCorrectness.Encryption.OneBit 4s
+OK PerfectCorrectness.Copies 3s
+OK PerfectCorrectness.Hardness.LowerBound 4s
+OK PerfectCorrectness.Obfuscation.ManyOutputs 4s
+OK PerfectCorrectness.KeyAgreement.LongKeys 5s
+OK PerfectCorrectness.Sanity.OracleCircuits 6s
+OK PerfectCorrectness.Statements 4s
+OK PerfectCorrectness.Encryption 4s
+OK PerfectCorrectness.Hardness.Miniature 3s
+OK PerfectCorrectness.Hardness.Exponential 6s
+OK PerfectCorrectness.KeyAgreement.ExtraTurn 5s
+OK PerfectCorrectness.Oracle.Encryption 5s
+OK PerfectCorrectness.KeyAgreement 4s
+OK PerfectCorrectness.Oracle.KeyAgreement 4s
+OK PerfectCorrectness.Obfuscation 5s
+OK PerfectCorrectness.Commitment 5s
+OK PerfectCorrectness.OneMoreMessage 6s
+OK PerfectCorrectness.Encapsulation 3s
+OK PerfectCorrectness.Hardness.Subexponential 4s
+OK PerfectCorrectness.Sanity.NoOracle 4s
+OK Shared.Cryptography.PublicKey.SahaiWaters 5s
+OK PerfectCorrectness.Sanity.SizeBounds 5s
+OK PerfectCorrectness.Sanity.Unspoiled 6s
+OK PerfectCorrectness.Oracle 2s
+OK PerfectCorrectness.Sanity.KeyAgreement 3s
+OK PerfectCorrectness.Main 3s
+OK PerfectCorrectness.Sanity.Encryption 4s
+OK PerfectCorrectness.Threshold 4s
+OK PerfectCorrectness.Sanity.AffineExample 5s
+OK PerfectCorrectness.Equivalence 5s
+OK PerfectCorrectness.Sanity.Commitments 4s
+OK PerfectCorrectness 3s
+built 287 of 287 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Netlist 5s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.ExtraGates.Definitions 4s
+OK Shared.Cryptography.Definitions.Protocols 4s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK Shared.Cryptography.Definitions.KEM 3s
+OK Shared.Complexity.Definitions.Classes 5s
+OK Shared.Complexity.Definitions.CircuitClasses 2s
+OK Shared.Cryptography.Definitions.Obfuscation 3s
+OK Shared.Cryptography.Definitions.KeyAgreement 4s
+OK PerfectCorrectness.Relativized 3s
+OK PerfectCorrectness.Definitions 3s
+OK PerfectCorrectness.Statements 3s
+built 24 of 24 modules
+TRUSTED 3 files, 249 lines
+LIBRARY 21 files, 1638 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS PerfectCorrectness.subexponential_security_suffices : PerfectCorrectness.SubexponentialSecuritySuffices (3070 declarations replayed)
+PASS PerfectCorrectness.super_half_exponential_security_suffices : PerfectCorrectness.SuperHalfExponentialSecuritySuffices (0 declarations replayed)
+PASS PerfectCorrectness.circuit_lower_bound_suffices : PerfectCorrectness.CircuitLowerBoundSuffices (330 declarations replayed)
+PASS PerfectCorrectness.exponential_one_way_function_suffices : PerfectCorrectness.ExponentialOneWayFunctionSuffices (97 declarations replayed)
+PASS PerfectCorrectness.less_security_fails_relative_to_an_oracle : PerfectCorrectness.LessSecurityFailsRelativeToAnOracle (704 declarations replayed)
+PASS PerfectCorrectness.polynomial_security_fails_relative_to_an_oracle : PerfectCorrectness.PolynomialSecurityFailsRelativeToAnOracle (8 declarations replayed)
+PASS PerfectCorrectness.one_more_message_suffices : PerfectCorrectness.OneMoreMessageSuffices (28 declarations replayed)
+PROOF-ONLY PerfectCorrectness.hasCirc_of_two_openings [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.pseudorandom_maskedTable [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.SuperHalfExponential.isStandard [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.SuperHalfExponential.pow_le_afterLoss (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.SuperHalfExponential.two_pow_le_twice (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.bruteForce_hard [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.seedExtending_generator [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.seedLength_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.ptime_generator [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.SeedExtending.few_bad [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.exists_safeCoins [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.BitScheme.byMajority_efficient [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.BitScheme.byMajority_correct [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.BitScheme.byMajority_hides [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.KeyAgreement.isEfficient_tied [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.KeyAgreement.error_vote_tied [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.KeyAgreement.keyHidden_tied [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.BitObfuscator.byMajority_efficient [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.BitObfuscator.byMajority_correct [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.BitObfuscator.byMajority_hides [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.perfectKeyAgreement_iff (11 declarations replayed)
+PROOF-ONLY PerfectCorrectness.Separation.exists_base [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.Separation.exists_frequently_small (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.Separation.Gaps.exists_spoiling_oracle [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.SuperHalfExponential.parameters [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.ERequiresExponentialCircuits.parameters [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.eRequiresExponentialCircuits_of_oneWay (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.above_the_threshold [1 declarations outside the trusted modules] (27 declarations replayed)
+PROOF-ONLY PerfectCorrectness.FaultyKeyAgreementIn.commitmentExists (1 declarations replayed)
+PROOF-ONLY PerfectCorrectness.FaultyEncryptionExists.commitmentExists (1 declarations replayed)
+PROOF-ONLY PerfectCorrectness.afterLoss_eq_floor (2 declarations replayed)
+PROOF-ONLY PerfectCorrectness.superHalfExponential_subexponential [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.sizeBound_subexponential [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.superHalfExponential_example (3 declarations replayed)
+PROOF-ONLY PerfectCorrectness.sizeBound_example (1 declarations replayed)
+PROOF-ONLY PerfectCorrectness.not_superHalfExponential_of_halfExponential (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.sizeBound_quasiPolynomial [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.not_superHalfExponential_quasiPolynomial [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.faultyEncryptionExists_iff [4 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY PerfectCorrectness.faultyKEMExists_iff [4 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY PerfectCorrectness.faultyKeyAgreementIn_of_keyAgreementIn [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.FaultyObfuscationExists.of_obfuscationExists (3 declarations replayed)
+PROOF-ONLY PerfectCorrectness.FaultyEncryptionExists.oneWayFunctionExists [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.FaultyKEMExists.oneWayFunctionExists [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.FaultyKeyAgreementIn.oneWayFunctionExists [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.PerfectEncryptionExists.encryptionExists (2 declarations replayed)
+PROOF-ONLY PerfectCorrectness.PerfectKEMExists.encryptionExists (1 declarations replayed)
+PROOF-ONLY PerfectCorrectness.PerfectKeyAgreementIn.keyAgreementExists (0 declarations replayed)
+PROOF-ONLY Cryptography.PerfectObfuscationExists.obfuscationExists [4 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Cryptography.ObfuscationExists.encryptionExists [4 declarations outside the trusted modules] (85 declarations replayed)
+PROOF-ONLY PerfectCorrectness.CommitmentExists.oneWayFunctionExists (1 declarations replayed)
+PROOF-ONLY PerfectCorrectness.hasCircWith_noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.indistWith_noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.polyTimeWith_noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.efficient_noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.samplable_noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.ppt_noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.CommitmentExists.noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.PerfectEncryptionExists.noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.PerfectKeyAgreementIn.noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.noOracle_hasInjectiveOneWayFunction [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PerfectCorrectness.faultyEncryptionExists_of_noOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PerfectCorrectness.Oracle.Efficient.hasCircWith (10 declarations replayed)
+PROOF-ONLY PerfectCorrectness.Separation.exists_oracle_with_perfect_primitives (51 declarations replayed)
+PROOF-ONLY PerfectCorrectness.AffineExample.all_can_fail [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY PerfectCorrectness.AffineExample.at_most_seven_fail [2 declarations outside the trusted modules] (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all 8dadc0200b59601a passed

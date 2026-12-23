@@ -1,0 +1,139 @@
+# 2026-12-23T01:45:25Z  check.py affine-extractors-negligible-error  JOBS=4
+OK AffineExtractors.Rank.SquareZero 3s
+OK AffineExtractors.Fields.Descent 3s
+OK AffineExtractors.Pattern.Rado 5s
+OK AffineExtractors.Definitions 6s
+OK AffineExtractors.Recursion.Tree 4s
+OK AffineExtractors.Statements 3s
+OK AffineExtractors.Formula 5s
+OK AffineExtractors.Sources 4s
+OK AffineExtractors.Rank.Exterior 7s
+OK AffineExtractors.Fields.Arithmetic 4s
+OK AffineExtractors.Correlation 4s
+OK AffineExtractors.Pattern.Shape 6s
+OK AffineExtractors.Rank.Zeros 5s
+OK AffineExtractors.Rank.SideBySide 7s
+OK AffineExtractors.Fields.Basic 4s
+OK AffineExtractors.Pattern.Layout 5s
+OK AffineExtractors.Fields.LinearEquations 7s
+OK AffineExtractors.Pattern.Conjugates 6s
+OK AffineExtractors.Rank.Slicing 7s
+OK AffineExtractors.Fields.Berlekamp 5s
+OK AffineExtractors.OwnSeed 7s
+OK AffineExtractors.Pattern.Cover 5s
+OK AffineExtractors.Rank.Coins 5s
+OK AffineExtractors.Fields.Shoup 7s
+OK AffineExtractors.Time 4s
+OK AffineExtractors.Rank 4s
+OK AffineExtractors.Folded.Wronskian 6s
+OK AffineExtractors.Folded.Field 3s
+OK AffineExtractors.Fields 5s
+OK AffineExtractors.Election.LightestBin 8s
+OK AffineExtractors.Folded 5s
+OK AffineExtractors.Pattern.Slices 9s
+OK AffineExtractors.Pattern.Degree 3s
+OK AffineExtractors.Pattern.Copies 6s
+OK AffineExtractors.Election.Slots 6s
+OK AffineExtractors.Pattern.Rotations 6s
+OK AffineExtractors.Ladder.Rung 3s
+OK AffineExtractors.Election.AlmostIndependent 5s
+OK AffineExtractors.Election.Construction 5s
+OK AffineExtractors.Parameters 6s
+OK AffineExtractors.Pattern.GoodSlice 6s
+OK AffineExtractors.Recursion.Construction 4s
+OK AffineExtractors.Ladder.FormulaTime 4s
+OK AffineExtractors.Election.Sizes 5s
+OK AffineExtractors.Pattern.Survivors 5s
+OK AffineExtractors.Pattern.Vanishing 4s
+OK AffineExtractors.Ladder.Time 4s
+OK AffineExtractors.Recursion.Sizes 5s
+OK AffineExtractors.Lengthening 5s
+OK AffineExtractors.Pattern 5s
+OK AffineExtractors.Election.Time 3s
+OK AffineExtractors.Recursion.Time 4s
+OK AffineExtractors.Ladder 4s
+OK AffineExtractors.Rank.Examples 4s
+OK AffineExtractors.Directional 4s
+OK AffineExtractors.Election.GoodSeeds 4s
+OK AffineExtractors.Sanity 7s
+OK AffineExtractors.Recursion.Analysis 5s
+OK AffineExtractors.Election.Jumps 4s
+OK AffineExtractors.Recursion 4s
+OK AffineExtractors.Election.Winner 5s
+OK AffineExtractors.Election 4s
+OK AffineExtractors.LongOutput 3s
+OK AffineExtractors.Main 3s
+built 166 of 166 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Fourier.Definitions 3s
+OK Shared.Probability.Entropy.Definitions 4s
+OK Shared.Probability.Extractors.Definitions 3s
+OK AffineExtractors.Definitions 5s
+OK AffineExtractors.Statements 4s
+built 10 of 10 modules
+TRUSTED 2 files, 282 lines
+LIBRARY 8 files, 728 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS AffineExtractors.long_output : AffineExtractors.LongOutput (2607 declarations replayed)
+PASS AffineExtractors.negligible_error : AffineExtractors.NegligibleError (24 declarations replayed)
+PROOF-ONLY AffineExtractors.IsAffineExtractor.lengthen (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP long-output cd40f79bcabd24bf passed
+PASS AffineExtractors.main_theorem : AffineExtractors.MainTheorem (2273 declarations replayed)
+PASS AffineExtractors.polylogarithmic_dimension : AffineExtractors.PolylogarithmicDimension (2 declarations replayed)
+PASS AffineExtractors.directional_extractor : AffineExtractors.DirectionalExtractor (111 declarations replayed)
+PASS AffineExtractors.recursive_extractor : AffineExtractors.RecursiveExtractor (213 declarations replayed)
+PASS AffineExtractors.rank_bounds_bias : AffineExtractors.RankBoundsBias (0 declarations replayed)
+PASS AffineExtractors.slicing_lowers_rank : AffineExtractors.SlicingLowersRank (0 declarations replayed)
+PASS AffineExtractors.rank_of_disjoint_forms : AffineExtractors.RankOfDisjointForms (2 declarations replayed)
+PASS AffineExtractors.rank_of_variable : AffineExtractors.RankOfVariable (2 declarations replayed)
+PASS AffineExtractors.correlation_of_copies : AffineExtractors.CorrelationOfCopies (14 declarations replayed)
+PASS AffineExtractors.degree_of_polynomial : AffineExtractors.DegreeOfPolynomial (2 declarations replayed)
+PASS AffineExtractors.balanced_on_subspaces : AffineExtractors.BalancedOnSubspaces (0 declarations replayed)
+PASS AffineExtractors.many_copies : AffineExtractors.ManyCopies (0 declarations replayed)
+PASS AffineExtractors.many_output_bits : AffineExtractors.ManyOutputBits (0 declarations replayed)
+PASS AffineExtractors.polynomial_alone : AffineExtractors.PolynomialAlone (6 declarations replayed)
+PROOF-ONLY AffineExtractors.mass_affineSource (6 declarations replayed)
+PROOF-ONLY AffineExtractors.range_nonempty (1 declarations replayed)
+PROOF-ONLY AffineExtractors.polylog_range_nonempty (1 declarations replayed)
+PROOF-ONLY AffineExtractors.directional_range_nonempty (1 declarations replayed)
+PROOF-ONLY AffineExtractors.recursive_range_nonempty (8 declarations replayed)
+PROOF-ONLY AffineExtractors.Recursion.large_of_range (0 declarations replayed)
+PROOF-ONLY AffineExtractors.admissible_nonempty (4 declarations replayed)
+PROOF-ONLY AffineExtractors.exists_subspace (1 declarations replayed)
+PROOF-ONLY AffineExtractors.binaryField_nonempty (1 declarations replayed)
+PROOF-ONLY AffineExtractors.isAffineExtractor_iff_card (5 declarations replayed)
+PROOF-ONLY AffineExtractors.parity_is_no_extractor (5 declarations replayed)
+PROOF-ONLY AffineExtractors.output_le_dimension (2 declarations replayed)
+PROOF-ONLY AffineExtractors.IsDirectionalExtractor.isAffineExtractor (2 declarations replayed)
+PROOF-ONLY AffineExtractors.affine_derivative_is_not_directional (3 declarations replayed)
+PROOF-ONLY AffineExtractors.Uncorrelated.one_le (1 declarations replayed)
+PROOF-ONLY AffineExtractors.degree_cannot_be_raised (1 declarations replayed)
+PROOF-ONLY AffineExtractors.Explicit.time_le (2 declarations replayed)
+PROOF-ONLY AffineExtractors.exists_not_explicit (12 declarations replayed)
+PROOF-ONLY AffineExtractors.rank_example (1 declarations replayed)
+PROOF-ONLY AffineExtractors.circle_example (26 declarations replayed)
+PROOF-ONLY AffineExtractors.le_leaves (0 declarations replayed)
+PROOF-ONLY AffineExtractors.leaves_le_ten_pow (0 declarations replayed)
+PROOF-ONLY AffineExtractors.leaves_cube_le (0 declarations replayed)
+PROOF-ONLY AffineExtractors.Fields.shoup [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.Slice.Leads.uncorrelated [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.LowDegreeChoice.close_unif [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.explicit_rung [42 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AffineExtractors.rung_directional [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.explicit_mainExtractor [79 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.mainExtractor_extracts [79 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.explicit_electionExtractor [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.electionExtractor_extracts [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.explicit_recursiveExtractor [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AffineExtractors.recursiveExtractor_extracts [64 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 37ff9f85669b459b passed

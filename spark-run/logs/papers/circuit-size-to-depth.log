@@ -1,0 +1,139 @@
+# 2026-12-23T01:45:00Z  check.py circuit-size-to-depth  JOBS=4
+OK Shared.Complexity.Timed.BigO 4s
+OK SizeDepth.Formula.Expr 4s
+OK Shared.Complexity.Timed.Flowchart 4s
+OK SizeDepth.Identity.Degree 5s
+OK Shared.Complexity.Timed.Defs 3s
+OK SizeDepth.Identity.Packing 4s
+OK Shared.Complexity.Timed.Subroutine 5s
+OK SizeDepth.Formula.Rules 6s
+OK SizeDepth.Uniform.Descriptor 3s
+OK Shared.Complexity.Timed.Program 3s
+OK SizeDepth.Formula.Block 4s
+OK SizeDepth.Identity.Step 6s
+OK SizeDepth.Identity.Field 7s
+OK SizeDepth.Formula.Shape 4s
+OK SizeDepth.Identity.TensorPower 5s
+OK Shared.Complexity.Timed.Machine 4s
+OK SizeDepth.Formula.Constants 3s
+OK Shared.Complexity.Timed.Linear 3s
+OK SizeDepth.Uniform.Compose 6s
+OK SizeDepth.Identity 6s
+OK SizeDepth.Formula.Procedure 6s
+OK Shared.Complexity.Timed.Counting 4s
+OK SizeDepth.Uniform.Rules 6s
+OK SizeDepth.Definitions 5s
+OK SizeDepth.Formula.Coordinates 6s
+OK Shared.Complexity.Timed.Rules 6s
+OK SizeDepth.Uniform.Logic 6s
+OK SizeDepth.RAM.Savitch 5s
+OK SizeDepth.Basic 4s
+OK SizeDepth.Uniform.Numbers 5s
+OK SizeDepth.LowerBound.Quantifiers 4s
+OK SizeDepth.Formula.Value 9s
+OK SizeDepth.Alternating.Stacks 3s
+OK SizeDepth.Formula 5s
+OK SizeDepth.RAM.PolySpace 6s
+OK SizeDepth.LowerBound.PlainMachine 6s
+OK SizeDepth.Alternating.Play 7s
+OK SizeDepth.LowerBound.LocalRules 5s
+OK SizeDepth.LowerBound.OneCell 5s
+OK SizeDepth.Uniform.Formula 8s
+OK SizeDepth.RAM.Instructions 4s
+OK SizeDepth.Alternating.Walk 7s
+OK Shared.Complexity.Timed.Powers 4s
+OK SizeDepth.Uniform.Recursion 4s
+OK SizeDepth.LowerBound.Instance 4s
+OK SizeDepth.Alternating.Game 5s
+OK SizeDepth.LowerBound.History 6s
+OK SizeDepth.Statements 4s
+OK SizeDepth.Speedup.Time 5s
+OK SizeDepth.Speedup.Words 9s
+OK SizeDepth.RAM.Textbook.Processor 5s
+OK SizeDepth.LowerBound.Referee 5s
+OK SizeDepth.Exponents 4s
+OK Shared.Complexity.Timed.Diagonal 4s
+OK SizeDepth.Speedup.Memory 5s
+OK SizeDepth.RAM.Textbook.Packing 6s
+OK SizeDepth.LowerBound.Reduction 5s
+OK SizeDepth.Speedup.Tapes 5s
+OK Shared.Complexity.WordRAM.Simulation 6s
+OK SizeDepth.RAM.Formula 6s
+OK Shared.Complexity.Timed.Hierarchy 5s
+OK SizeDepth.RAM.Textbook.Uniform 5s
+OK SizeDepth.Speedup.Turing 6s
+OK Shared.Complexity.WordRAM.Fast.Turing 4s
+OK SizeDepth.Formula.WriteOut 5s
+OK SizeDepth.RAM.Speedup 4s
+OK SizeDepth.RAM.Composition 4s
+OK SizeDepth.Speedup 5s
+OK SizeDepth.Depth 5s
+OK Shared.Complexity.WordRAM.PolyTime 3s
+OK SizeDepth.RAM.LowerBound 4s
+OK SizeDepth.Completeness 5s
+OK SizeDepth.LowerBound 4s
+OK SizeDepth.RAM.Textbook 4s
+OK SizeDepth.Sanity 6s
+OK SizeDepth 3s
+built 220 of 220 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Formula 0s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK SizeDepth.Definitions 3s
+OK SizeDepth.Statements 3s
+built 12 of 12 modules
+TRUSTED 2 files, 232 lines
+LIBRARY 10 files, 826 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS SizeDepth.size_to_depth : SizeDepth.SizeToDepth (685 declarations replayed)
+PASS SizeDepth.alternating_speedup : SizeDepth.AlternatingSpeedup (1969 declarations replayed)
+PASS SizeDepth.alternating_linear_time : SizeDepth.AlternatingLinearTime (238 declarations replayed)
+PASS SizeDepth.qbf_lower_bound : SizeDepth.QBFLowerBound (363 declarations replayed)
+PASS SizeDepth.ram_speedup : SizeDepth.RAMSpeedup (166 declarations replayed)
+PASS SizeDepth.ram_lower_bound : SizeDepth.RAMLowerBound (51 declarations replayed)
+PASS SizeDepth.word_ram_lower_bound : SizeDepth.WordRAMLowerBound (201 declarations replayed)
+PASS SizeDepth.ordinary_word_ram_lower_bound : SizeDepth.OrdinaryWordRAMLowerBound (5 declarations replayed)
+PROOF-ONLY SizeDepth.IsPolynomial.sum_units [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.DegreeLE.apply_aeval_project [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.recycle_guess [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SizeDepth.Blocks.sum_eliminate [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.Blocks.degree_eliminate [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.Blocks.value_eq_sum [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.Packing.exists_explicit [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.recycled_decides [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.cost_recycled_le [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.uniform_recycled [115 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.Definable.recursion [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.Uniform.game [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.Computation.IsShallow.speedup [93 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.reduces_to_qbf [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.AgreesWithQBF.not_mem_DTIME [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.AgreesWithQBF.not_decides [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SizeDepth.exists_ram_simulating (0 declarations replayed)
+PROOF-ONLY SizeDepth.constructible_polynomial (1 declarations replayed)
+PROOF-ONLY SizeDepth.ordinary_words (4 declarations replayed)
+PROOF-ONLY SizeDepth.inSize_and (66 declarations replayed)
+PROOF-ONLY SizeDepth.exists_deep_function (38 declarations replayed)
+PROOF-ONLY SizeDepth.circuit_depth [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SizeDepth.AlternatingMachine.haltsWithin_iff (1 declarations replayed)
+PROOF-ONLY SizeDepth.long_words [2 declarations outside the trusted modules] (116 declarations replayed)
+PROOF-ONLY SizeDepth.alternating_polynomial_time (401 declarations replayed)
+PROOF-ONLY SizeDepth.ordinary_word_ram_decides (1010 declarations replayed)
+PROOF-ONLY SizeDepth.short_words (3 declarations replayed)
+PROOF-ONLY SizeDepth.initialMemory_example [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SizeDepth.qbf_example (3 declarations replayed)
+PROOF-ONLY SizeDepth.repeated_quantifiers (1 declarations replayed)
+PROOF-ONLY SizeDepth.qbf_pspace_complete (0 declarations replayed)
+PROOF-ONLY SizeDepth.codeLength_formula [1 declarations outside the trusted modules] (7 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 8040c450b2a424ff passed

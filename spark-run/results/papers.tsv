@@ -5,6 +5,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 21	shannonkem-from-random-codes	ShannonKEM: key encapsulation from decoding a random code	pass	41	44	596	2153	29.9	93.2	2026-12-23T01:00:29Z	A
 22	io-from-lpn	Obfuscation from LPN alone	pass	6	35	1205	240	4.2	8.5	2026-12-23T01:39:45Z	A
 30	fhe-from-sparse-lpn	Leveled fully homomorphic encryption from sparse LPN	pass	6	36	190	169	2.2	5.1	2026-12-23T01:30:44Z	A
+35	sparse-lpn-search-to-decision	One-way means pseudorandom for sparse LPN and Goldreich's function	pass	29	48	213	566	1.0	1.7	2026-12-23T01:48:30Z	A
 36	goldreich-from-sparse-lpn	Goldreich's generator from sparse LPN	pass	18	31	300	296	4.1	11.7	2026-12-23T01:32:14Z	A
 43	pke-from-variable-density-lpn	Variable-density LPN implies public-key encryption	pass	13	36	217	275	1.8	5.1	2026-12-23T01:38:00Z	A
 60	quantum-decoding-search-to-decision	A quantum search-to-decision reduction for decoding without the quadratic loss	pass	5	26	131	308	2.1	4.6	2026-12-23T01:31:09Z	A
@@ -12,6 +13,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 69	lpn-from-worst-case-decoding	LPN from decoding a worst-case code	pass	12	35	296	223	3.4	9.8	2026-12-23T01:36:20Z	A
 83	merkle-optimal-ideal-cipher	Merkle's puzzles are optimal for ideal ciphers too	pass	18	31	67	251	2.4	4.5	2026-12-23T01:33:35Z	A
 84	merkle-public-key-near-optimal	Merkle's public key is nearly as short as possible	pass	14	32	66	243	2.1	3.5	2026-12-23T01:20:34Z	A
+86	impagliazzo-rudich-one-quantum-party	Impagliazzo–Rudich holds with one quantum party	pass	8	18	148	381	3.3	6.2	2026-12-23T01:41:40Z	A
 90	broken-pke-designs	Which public-key designs get broken	pass	34	8	13	1185	1.4	2.1	2026-12-23T00:57:44Z	A
 94	sponge-quantum-indifferentiable	The sponge is a random oracle up to the quantum collision attack	pass	20	60	212	652	3.8	13.3	2026-12-23T00:52:14Z	A
 95	quantum-collisions-need-memory	Fast quantum collision finding needs memory	pass	32	15	215	456	3.9	13.4	2026-12-23T00:52:34Z	A
@@ -26,8 +28,10 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 119	low-degree-dealers-exponential-shares	Low-degree dealers need exponential shares	pass	19	19	79	335	2.5	4.3	2026-12-23T01:15:04Z	A
 120	long-secrets-cheap-sharing	Almost every access structure is cheap for long secrets	pass	19	37	59	285	4.8	8.3	2026-12-23T01:07:04Z	A
 122	private-computation-lower-bounds	A cheap private protocol would compress its function	pass	25	27	70	481	2.2	4.4	2026-12-23T01:33:15Z	A
+127	permutable-prp-from-owf	A block cipher whose key can hide any swap	pass	9	44	279	342	2.4	7.5	2026-12-23T01:44:40Z	A
 129	deniable-encryption-from-io	To lie, add one: fully deniable encryption with a short proof	pass	2	38	173	157	6.8	12.0	2026-12-23T01:04:09Z	A
 131	black-box-hypothesis-false	The black-box hypothesis is false under standard assumptions	pass	12	33	278	221	4.6	9.8	2026-12-23T01:15:59Z	A
+132	pke-perfect-correctness	Perfect correctness from subexponential security	pass	7	66	287	249	2.6	7.7	2026-12-23T01:45:55Z	A
 135	ggm-depth-necessary	The depth of GGM is necessary for black-box pseudorandom functions	pass	26	25	151	517	1.9	4.6	2026-12-23T01:31:39Z	A
 136	nike-party-separation	No black-box way to add a party to non-interactive key exchange	pass	12	34	190	419	2.8	5.4	2026-12-23T01:38:55Z	A
 137	collisions-unlikely-np-hard	Finding hash collisions is not NP-hard unless the polynomial hierarchy collapses	pass	11	56	142	213	2.7	3.9	2026-12-23T01:22:19Z	A
@@ -39,8 +43,10 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 148	forrelation-not-in-ac0p	Forrelation is not in AC⁰[p]	pass	15	43	232	199	3.5	7.8	2026-12-23T01:40:05Z	A
 149	inner-product-not-in-ac0-parity	Inner product is not in AC⁰ of parities	pass	29	26	109	312	2.3	4.0	2026-12-23T01:22:59Z	A
 150	depth-three-lower-bound	Depth-three circuits beyond 2^√n	pass	6	34	114	146	1.7	3.0	2026-12-23T01:00:49Z	A
+160	circuit-size-to-depth	Circuits of size *t* have depth about *t*<sup>3/4</sup>	pass	8	32	220	232	2.6	7.4	2026-12-23T01:45:00Z	A
 164	branching-program-time-space	A time-space lower bound of n log(n/S) for Boolean branching programs	pass	11	24	108	191	2.9	4.1	2026-12-23T01:16:59Z	A
 166	sakoda-sipser-one-way-liveness	A short proof of the Sakoda–Sipser conjecture	pass	15	31	28	246	1.0	1.8	2026-12-23T00:59:29Z	A
+167	choiceless-cannot-solve-equations	Choiceless polynomial time cannot solve linear equations	pass	17	25	103	581	2.0	5.7	2026-12-23T01:43:55Z	A
 168	unique-sink-query-lower-bound	Finding the sink of a cube takes superpolynomially many queries	pass	8	43	66	254	1.4	2.4	2026-12-23T00:58:04Z	A
 171	random-cnf-bounded-depth-frege	Random CNFs of logarithmic width are hard for bounded-depth Frege	pass	5	45	93	84	1.8	4.5	2026-12-23T01:30:24Z	A
 175	res-parity-interpolation	Resolution over parities has quasipolynomial interpolation	pass	6	36	146	179	1.7	3.3	2026-12-23T01:02:29Z	A
@@ -48,10 +54,13 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 183	clique-counting-beats-matrix-product	Counting cliques faster than one matrix product, if ω > 2	pass	11	29	84	167	3.0	5.7	2026-12-23T01:25:19Z	A
 185	minimum-bisection-no-ptas	Minimum Bisection has no approximation scheme unless P = NP	pass	6	38	204	143	3.1	8.5	2026-12-23T01:19:54Z	A
 186	decoding-np-hard	Decoding within half the minimum distance is NP-hard	pass	10	30	188	222	1.5	3.7	2026-12-23T00:59:49Z	A
+189	two-relators-undecidable	Two relators are enough for undecidability	pass	7	47	134	119	1.8	5.5	2026-12-23T01:43:35Z	A
 190	one-relator-membership-undecidable	Subgroup membership is undecidable in a one-relator group and in braids on four strands	pass	16	36	109	196	1.8	4.5	2026-12-23T01:37:30Z	A
 191	matrix-mortality-undecidable	Mortality of 2×2 integer matrices is undecidable	pass	7	44	101	99	1.8	3.7	2026-12-23T01:22:39Z	A
 192	word-equations-length-undecidable	Word equations with length constraints are undecidable	pass	7	42	98	180	4.1	7.8	2026-12-23T01:07:24Z	A
+195	lueck-approximation-fails	Lück approximation fails in positive characteristic	pass	23	22	82	545	2.3	6.6	2026-12-23T01:42:20Z	A
 196	symmetric-group-diameter	The symmetric group has diameter exp(O(log³ n / log log n))	pass	17	35	99	223	5.5	8.8	2026-12-23T01:11:29Z	A
+198	affine-extractors-negligible-error	Affine extractors with negligible error	pass	16	35	166	282	2.5	6.7	2026-12-23T01:45:25Z	A
 200	adaptive-coin-flipping-bound	Against adaptive corruptions, no coin flip beats majority by much	pass	15	11	58	241	1.6	3.0	2026-12-23T01:01:19Z	A
 202	random-codes-optimal-list-decoding	Random linear codes have optimal list size and alphabet size at once	pass	17	27	80	178	4.2	6.3	2026-12-23T01:10:54Z	A
 206	real-ldc-superpolynomial-length	Linear locally decodable codes over the reals have superpolynomial length	pass	13	25	73	197	4.2	5.6	2026-12-23T01:11:49Z	A

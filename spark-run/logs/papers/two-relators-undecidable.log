@@ -1,0 +1,124 @@
+# 2026-12-23T01:43:35Z  check.py two-relators-undecidable  JOBS=4
+OK TwoRelators.Definitions.Presentations 6s
+OK TwoRelators.Definitions.Complexes 6s
+OK TwoRelators.Groups.Conjugation 7s
+OK TwoRelators.Encoding.TwoCycles 9s
+OK TwoRelators.Magnus.Support 3s
+OK TwoRelators.Topology.Faces 4s
+OK TwoRelators.Groups.FinitelyPresented 4s
+OK TwoRelators.Groups.InfiniteOrder 3s
+OK TwoRelators.LongWord 4s
+OK TwoRelators.Groups.HNN 4s
+OK TwoRelators.Encoding.Product 4s
+OK TwoRelators.Magnus.Levels 6s
+OK TwoRelators.Groups.WreathProducts 4s
+OK TwoRelators.Groups.Amalgams 3s
+OK TwoRelators.Encoding.Relations 4s
+OK TwoRelators.Topology.Cocycles 4s
+OK TwoRelators.Higman.Rules 5s
+OK TwoRelators.Groups.Computing 5s
+OK TwoRelators.Encoding.Words 5s
+OK TwoRelators.Topology.Chains 5s
+OK TwoRelators.Topology.PresentationComplex.Paths 5s
+OK TwoRelators.Topology.Contractible.Simplices 6s
+OK TwoRelators.Encoding.Solution 7s
+OK TwoRelators.Higman.Tests 7s
+OK TwoRelators.Magnus.ComputingWords 6s
+OK TwoRelators.Topology.Contractible.Homology 5s
+OK TwoRelators.Topology.PresentationComplex.Discs 9s
+OK TwoRelators.Encoding.TwoLetters 7s
+OK TwoRelators.Topology.PresentationComplex.Acyclic 9s
+OK TwoRelators.Topology.Contractible.Homotopy 4s
+OK TwoRelators.Magnus.BrittonReduction 4s
+OK TwoRelators.Balanced 5s
+OK TwoRelators.TwoRelatorGroup 4s
+OK TwoRelators.Magnus.Rewriting 4s
+OK TwoRelators.Higman.Machines 4s
+OK TwoRelators.Topology.Contractible.Triangles 6s
+OK TwoRelators.Topology.PresentationComplex.Rose 9s
+OK TwoRelators.Topology.Contractible.Edges 7s
+OK TwoRelators.Algorithms 4s
+OK TwoRelators.Higman.Relators 4s
+OK TwoRelators.Groups.Enumerable 3s
+OK TwoRelators.Magnus.ZeroExponent 5s
+OK TwoRelators.Topology.Contractible.Lifting 4s
+OK TwoRelators.Magnus.Roots 3s
+OK TwoRelators.Topology.PresentationComplex 4s
+OK TwoRelators.Triviality 3s
+OK TwoRelators.Embedding 5s
+OK TwoRelators.Topology.Contractible 4s
+OK TwoRelators.Magnus 5s
+OK TwoRelators.Statements 4s
+OK TwoRelators.Higman 7s
+OK TwoRelators.Main 3s
+OK TwoRelators.Topology.Examples 4s
+OK TwoRelators.Moves 6s
+OK TwoRelators.Sanity 5s
+built 134 of 134 modules
+OK TwoRelators.Definitions.Presentations 2s
+OK Shared.Complexity.Definitions.WordProblem 4s
+OK TwoRelators.Definitions.Complexes 4s
+OK TwoRelators.Statements 3s
+built 4 of 4 modules
+TRUSTED 3 files, 119 lines
+LIBRARY 1 files, 12 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS TwoRelators.embedding_theorem : TwoRelators.EmbeddingTheorem (374 declarations replayed)
+PASS TwoRelators.unsolvable_word_problem : TwoRelators.UnsolvableWordProblem (1179 declarations replayed)
+PASS TwoRelators.minimum_is_two : TwoRelators.MinimumIsTwo (174 declarations replayed)
+PASS TwoRelators.universal_group : TwoRelators.UniversalGroup (132 declarations replayed)
+PASS TwoRelators.balanced_presentations : TwoRelators.BalancedPresentations (43 declarations replayed)
+PASS TwoRelators.triviality_is_undecidable : TwoRelators.TrivialityIsUndecidable (34 declarations replayed)
+PASS TwoRelators.contractibility_is_undecidable : TwoRelators.ContractibilityIsUndecidable (445 declarations replayed)
+PROOF-ONLY TwoRelators.BaumslagSolitar.layers_vanish [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.longWord_eq_middle [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.Letters.Satisfy.relator_central [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.Letters.Satisfy.testWord_eq_one [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.exists_solution_wreath [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.exists_solution [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.satisfy_iff_layers [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.exists_model [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.length_conjugators [16 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TwoRelators.exists_model_baumslagSolitar [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.TwoRelatorGroup.testWord_eq_one_iff [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.TwoRelatorGroup.central_extension [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.contractibility_undecidable_of_triangles (0 declarations replayed)
+PROOF-ONLY TwoRelators.contractibility_undecidable_of_dimension_two (2 declarations replayed)
+PROOF-ONLY TwoRelators.exists_trivializedIn_iff [9 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY TwoRelators.no_computable_bound_on_moves [4 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY TwoRelators.no_computable_bound_of_conjecture [10 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY TwoRelators.trivializability_undecidable_of_positive [28 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TwoRelators.AndrewsCurtisConjecture.positive [34 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TwoRelators.magnus (0 declarations replayed)
+PROOF-ONLY TwoRelators.higman_embedding_of_rePred (3 declarations replayed)
+PROOF-ONLY TwoRelators.higman_universal (0 declarations replayed)
+PROOF-ONLY TwoRelators.FiniteComplex.contractible_iff [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.FiniteComplex.contractible_iff_simplyConnected (1 declarations replayed)
+PROOF-ONLY TwoRelators.Realization.mem_realization [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.boundary_boundary (0 declarations replayed)
+PROOF-ONLY TwoRelators.FiniteComplex.solid_hasDimension [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY TwoRelators.FiniteComplex.solid_contractible [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY TwoRelators.FiniteComplex.solid_isAcyclic [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TwoRelators.FiniteComplex.hollow_not_isAcyclic [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY TwoRelators.FiniteComplex.hollow_triangle_not_contractible [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY TwoRelators.presented_generators (1 declarations replayed)
+PROOF-ONLY TwoRelators.infinite_of_few_relators (2 declarations replayed)
+PROOF-ONLY TwoRelators.not_embeds_one_relator (1 declarations replayed)
+PROOF-ONLY TwoRelators.triviality_decidable_one (13 declarations replayed)
+PROOF-ONLY TwoRelators.universal_group_of_universe (1 declarations replayed)
+PROOF-ONLY TwoRelators.balancedRelators_spelled (1 declarations replayed)
+PROOF-ONLY TwoRelators.balancedGroup_empty (1 declarations replayed)
+PROOF-ONLY TwoRelators.balancedGroup_not_perfect (1 declarations replayed)
+PROOF-ONLY TwoRelators.computable_relators (2 declarations replayed)
+PROOF-ONLY TwoRelators.computable_faces (1 declarations replayed)
+PROOF-ONLY TwoRelators.contractibility_undecidable_of_lists (3 declarations replayed)
+PROOF-ONLY TwoRelators.exists_acyclic_not_contractible (1 declarations replayed)
+PROOF-ONLY TwoRelators.presentationComplex_isAcyclic_iff [12 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TwoRelators.isAcyclic_power_iff [12 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TwoRelators.TrivializedIn.trivial [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoRelators.not_trivializedIn [4 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main c9b535c89eff63bc passed

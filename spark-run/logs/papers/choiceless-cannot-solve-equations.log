@@ -1,0 +1,119 @@
+# 2026-12-23T01:43:55Z  check.py choiceless-cannot-solve-equations  JOBS=4
+OK Choiceless.SmallOrbits.CheckPositions 4s
+OK Choiceless.Definitions 4s
+OK Choiceless.LowerBound.Growth 4s
+OK Choiceless.Tests.Ordered.Configurations 5s
+OK Choiceless.Model.Structures 3s
+OK Choiceless.Construction 4s
+OK Choiceless.Model.Objects 6s
+OK Choiceless.Tests.Reducts 5s
+OK Choiceless.Gauss.Tables 5s
+OK Choiceless.Game 5s
+OK Choiceless.Grid.Cells 8s
+OK Choiceless.Tests.Programming.Sets 7s
+OK Choiceless.Runs.Used 4s
+OK Choiceless.Grid.Chains 5s
+OK Choiceless.Runs.Matching 5s
+OK Choiceless.Tests.Programming.Numbers 5s
+OK Choiceless.Model.Renaming 5s
+OK Choiceless.Grid.Planes 3s
+OK Choiceless.Tests.Programming.Loops 4s
+OK Choiceless.GridFamilies 5s
+OK Choiceless.Grid.Segments 5s
+OK Choiceless.Runs.Expressions 9s
+OK Choiceless.Systems.Action 5s
+OK Choiceless.Tests.Ordered.Simulation 10s
+OK Choiceless.Grid.Routes 5s
+OK Choiceless.Runs.States 4s
+OK Choiceless.Runs.Counting 6s
+OK Choiceless.Grid 3s
+OK Choiceless.Tests.Programming.Links 5s
+OK Choiceless.Runs.Invariance 5s
+OK Choiceless.Systems.Equations 3s
+OK Choiceless.SmallOrbits 3s
+OK Choiceless.Tests.Twist.Program 3s
+OK Choiceless.Runs 5s
+OK Choiceless.Systems.Size 6s
+OK Choiceless.Transfer.Admissible 5s
+OK Choiceless.Tests.Twist.Sums 7s
+OK Choiceless.Statements 5s
+OK Choiceless.Colors.Properties 5s
+OK Choiceless.Transfer.Image 5s
+OK Choiceless.Systems 3s
+OK Choiceless.Tests.Ordered.Encoding 5s
+OK Choiceless.LowerBound.SameRun 3s
+OK Choiceless.Tests.Twist.Run 7s
+OK Choiceless.Transfer 7s
+OK Choiceless.Tests.BruteForce 4s
+OK Choiceless.Colors.Forms 4s
+OK Choiceless.Colors.Graphs 4s
+OK Choiceless.Tests.Arrays 4s
+OK Choiceless.LowerBound 3s
+OK Choiceless.Tests.Degrees 3s
+OK Choiceless.Colors.ClassTwo 3s
+OK Choiceless.Gauss 5s
+OK Choiceless.Colors 3s
+OK Choiceless.Tests 4s
+OK Choiceless.Theorems 5s
+OK Choiceless 3s
+built 103 of 103 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Choiceless.Definitions 4s
+OK Choiceless.Construction 4s
+OK Choiceless.Statements 4s
+built 6 of 6 modules
+TRUSTED 3 files, 581 lines
+LIBRARY 3 files, 329 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS Choiceless.objects_are_sets : Choiceless.ObjectsAreSets (35 declarations replayed)
+PASS Choiceless.active_finite : Choiceless.ActiveFinite (167 declarations replayed)
+PASS Choiceless.cannot_choose : Choiceless.CannotChoose (49 declarations replayed)
+PASS Choiceless.can_count : Choiceless.CanCount (113 declarations replayed)
+PASS Choiceless.captures_on_ordered : Choiceless.CapturesOnOrdered (1042 declarations replayed)
+PASS Choiceless.finds_the_twist : Choiceless.FindsTheTwist (271 declarations replayed)
+PASS Choiceless.solvable_without_bound : Choiceless.SolvableWithoutBound (27 declarations replayed)
+PROOF-ONLY Choiceless.Tests.array_is_filled [4 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY Choiceless.Tests.picking_fails [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Choiceless.not_missed_on_ordered (5 declarations replayed)
+PROOF-ONLY Choiceless.solvable_with_order (82 declarations replayed)
+PROOF-ONLY Choiceless.unlabeled_grid (50 declarations replayed)
+PROOF-ONLY Choiceless.labels_are_needed (17 declarations replayed)
+PROOF-ONLY Choiceless.cells_of_small_grids (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP tests af44caa8cc446046 passed
+PASS Choiceless.not_definable : Choiceless.NotDefinable (932 declarations replayed)
+PASS Choiceless.not_definable_by_cutoff : Choiceless.NotDefinableByCutoff (4 declarations replayed)
+PASS Choiceless.solvability_in_polyTime : Choiceless.SolvabilityInPolyTime (846 declarations replayed)
+PASS Choiceless.does_not_capture : Choiceless.DoesNotCapture (4 declarations replayed)
+PASS Choiceless.exponential_bound : Choiceless.ExponentialBound (12 declarations replayed)
+PASS Choiceless.exponential_bound_with_order : Choiceless.ExponentialBoundWithOrder (15 declarations replayed)
+PASS Choiceless.cube_root_bound : Choiceless.CubeRootBound (6 declarations replayed)
+PASS Choiceless.colored_graphs : Choiceless.ColoredGraphs (59 declarations replayed)
+PASS Choiceless.class_two_colors : Choiceless.ClassTwoColors (89 declarations replayed)
+PASS Choiceless.colors_by_cutoff : Choiceless.ColorsByCutoff (4 declarations replayed)
+PROOF-ONLY Choiceless.commutator_U_V [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.solvable_iff (0 declarations replayed)
+PROOF-ONLY Choiceless.exists_boundary_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.exists_path [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.cycle_is_boundary [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.few_faces_move [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.large_orbit [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.cycle_fixes [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.route_does_not_matter [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.mem_iff_imageOf_mem [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.SameImage.eq [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.imageOf_bijOn [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.isDomain_images [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.Program.few_used [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.Program.used_invariant [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.Program.runs_agree [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.lower_bound [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Choiceless.accepts_all [25 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP theorems 0be18add78dbcc7e passed

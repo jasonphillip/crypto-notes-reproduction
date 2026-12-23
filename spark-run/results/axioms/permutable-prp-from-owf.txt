@@ -1,0 +1,112 @@
+# lean exit status 0
+# theorems asked: 9
+'PermutablePRP.permutable_from_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.PermutableFromOneWay : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+  PermutablePRP.PermutablePRPExists Cryptography.Polynomially
+'PermutablePRP.trapdoor_from_obfuscation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.TrapdoorFromObfuscation : Prop :=
+Cryptography.PerfectObfuscationExists Cryptography.Polynomially →
+  Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+    PermutablePRP.TrapdoorPermutationExists Cryptography.Polynomially
+'PermutablePRP.swaps_from_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.SwapsFromOneWay : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+  ∃ P,
+    PermutablePRP.Cipher.IsEfficient P ∧
+      (∀ (lam N : ℕ), (P lam N).Correct) ∧
+        Cryptography.Polynomially fun n S ε =>
+          Cryptography.StrongPRP (P n (2 ^ n)).perm S ε ∧ (P n (2 ^ n)).HidesSwaps S ε
+'PermutablePRP.trapdoor_from_swaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.TrapdoorFromSwaps : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+  ∀ (P : (lam N : ℕ) → PermutablePRP.Cipher lam N),
+    PermutablePRP.Cipher.IsEfficient P →
+      (∀ (lam N : ℕ), (P lam N).Correct) →
+        (Cryptography.Polynomially fun n => (P n (2 ^ n)).HidesSwaps) →
+          (∃ circuit, PermutablePRP.WritesCipher P circuit) ∧
+            ∀
+              (circuit :
+                (n : ℕ) →
+                  Cryptography.Str n →
+                    Complexity.Netlist (Complexity.Idx (Cryptography.Str n)) (Complexity.Idx (Cryptography.Str n))),
+              PermutablePRP.WritesCipher P circuit →
+                ∃ e,
+                  ∀ (p : ℕ → ℕ)
+                    (O :
+                      (n : ℕ) →
+                        Cryptography.ProgramObfuscator (Cryptography.Str n) (Cryptography.Str n)
+                          (Cryptography.Str (p n))),
+                    Cryptography.ProgramObfuscator.IsEfficient O →
+                      (∀ (n : ℕ), (O n).Correct ((n + 2) ^ e) 0) →
+                        (Cryptography.Polynomially fun n => (O n).Hides ((n + 2) ^ e)) →
+                          have T := fun n => PermutablePRP.obfuscatedCipher (O n) (P n (2 ^ n)).onStrings (circuit n);
+                          PermutablePRP.TrapdoorPermutation.IsEfficient T ∧
+                            (∀ (n : ℕ), (T n).Correct) ∧ Cryptography.Polynomially fun n => (T n).AdaptivelyOneWay
+'PermutablePRP.postQuantum_permutable_from_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.PostQuantumPermutableFromOneWay : Prop :=
+∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  PermutablePRP.Universal gates →
+    PermutablePRP.PostQuantumOneWayFunctionExists gates advice Cryptography.Polynomially →
+      PermutablePRP.PostQuantumPermutablePRPExists gates advice Cryptography.Polynomially
+'PermutablePRP.postQuantum_trapdoor_from_obfuscation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.PostQuantumTrapdoorFromObfuscation : Prop :=
+∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  PermutablePRP.Universal gates →
+    PermutablePRP.PostQuantumPerfectObfuscationExists gates advice Cryptography.Polynomially →
+      PermutablePRP.PostQuantumOneWayFunctionExists gates advice Cryptography.Polynomially →
+        PermutablePRP.PostQuantumTrapdoorPermutationExists gates advice Cryptography.Polynomially
+'PermutablePRP.postQuantum_swaps_from_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.PostQuantumSwapsFromOneWay : Prop :=
+∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  PermutablePRP.Universal gates →
+    PermutablePRP.PostQuantumOneWayFunctionExists gates advice Cryptography.Polynomially →
+      ∃ P,
+        PermutablePRP.Cipher.IsEfficient P ∧
+          (∀ (lam N : ℕ), (P lam N).Correct) ∧
+            Cryptography.Polynomially fun n S ε =>
+              PermutablePRP.PostQuantumStrongPRP gates advice (P n (2 ^ n)).perm S ε ∧
+                PermutablePRP.PostQuantumHidesSwaps gates advice (P n (2 ^ n)) S ε
+'PermutablePRP.postQuantum_trapdoor_from_swaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.PostQuantumTrapdoorFromSwaps : Prop :=
+∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  PermutablePRP.Universal gates →
+    PermutablePRP.PostQuantumOneWayFunctionExists gates advice Cryptography.Polynomially →
+      ∀ (P : (lam N : ℕ) → PermutablePRP.Cipher lam N),
+        PermutablePRP.Cipher.IsEfficient P →
+          (∀ (lam N : ℕ), (P lam N).Correct) →
+            (Cryptography.Polynomially fun n => PermutablePRP.PostQuantumHidesSwaps gates advice (P n (2 ^ n))) →
+              (∃ circuit, PermutablePRP.WritesCipher P circuit) ∧
+                ∀
+                  (circuit :
+                    (n : ℕ) →
+                      Cryptography.Str n →
+                        Complexity.Netlist (Complexity.Idx (Cryptography.Str n)) (Complexity.Idx (Cryptography.Str n))),
+                  PermutablePRP.WritesCipher P circuit →
+                    ∃ e,
+                      ∀ (p : ℕ → ℕ)
+                        (O :
+                          (n : ℕ) →
+                            Cryptography.ProgramObfuscator (Cryptography.Str n) (Cryptography.Str n)
+                              (Cryptography.Str (p n))),
+                        Cryptography.ProgramObfuscator.IsEfficient O →
+                          (∀ (n : ℕ), (O n).Correct ((n + 2) ^ e) 0) →
+                            (Cryptography.Polynomially fun n =>
+                                PermutablePRP.PostQuantumHidesCircuit gates advice (O n) ((n + 2) ^ e)) →
+                              have T := fun n =>
+                                PermutablePRP.obfuscatedCipher (O n) (P n (2 ^ n)).onStrings (circuit n);
+                              PermutablePRP.TrapdoorPermutation.IsEfficient T ∧
+                                (∀ (n : ℕ), (T n).Correct) ∧
+                                  Cryptography.Polynomially fun n =>
+                                    PermutablePRP.PostQuantumAdaptivelyOneWay gates advice (T n)
+'PermutablePRP.permutable_from_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutablePRP.PermutableFromGenerator : Prop :=
+∀ (G : (lam : ℕ) → Cryptography.Str lam → Cryptography.Str lam × Cryptography.Str lam),
+  Cryptography.Efficient G →
+    ∃ P e,
+      PermutablePRP.Cipher.IsEfficient P ∧
+        (∀ (lam N : ℕ), (P lam N).Correct) ∧
+          ∀ (lam n N : ℕ) (side : PermutablePRP.Side) (Γ : Equiv.Perm (Fin N)) (S : ℕ) (ε : ℝ),
+            N ≤ 2 ^ n →
+              have s := (lam + n + Γ.support.card + 2) ^ e;
+              Cryptography.Pseudorandom (law (G lam)) (S + s) ε → (P lam N).Hides side Γ S (↑s * ε + 2 / 2 ^ lam)

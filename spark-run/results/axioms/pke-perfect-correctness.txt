@@ -1,0 +1,51 @@
+# lean exit status 0
+# theorems asked: 7
+'PerfectCorrectness.subexponential_security_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PerfectCorrectness.SubexponentialSecuritySuffices : Prop :=
+(Cryptography.OneWayFunctionExists Cryptography.Subexponentially → PerfectCorrectness.CommitmentExists) ∧
+  PerfectCorrectness.ErrorsCanBeRemoved Cryptography.Subexponentially
+'PerfectCorrectness.super_half_exponential_security_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PerfectCorrectness.SuperHalfExponentialSecuritySuffices : Prop :=
+∀ (s : ℕ → ℕ),
+  PerfectCorrectness.SizeBound s →
+    PerfectCorrectness.SuperHalfExponential s →
+      (Cryptography.OneWayFunctionExists (Cryptography.AtSize s) → PerfectCorrectness.CommitmentExists) ∧
+        PerfectCorrectness.ErrorsCanBeRemoved (Cryptography.AtSize s)
+'PerfectCorrectness.circuit_lower_bound_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PerfectCorrectness.CircuitLowerBoundSuffices : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+  PerfectCorrectness.ERequiresExponentialCircuits →
+    PerfectCorrectness.CommitmentExists ∧
+      PerfectCorrectness.ErrorsCanBeRemoved Cryptography.Polynomially ∧
+        (PerfectCorrectness.FaultyObfuscationExists → Cryptography.PerfectObfuscationExists Cryptography.Polynomially)
+'PerfectCorrectness.exponential_one_way_function_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PerfectCorrectness.ExponentialOneWayFunctionSuffices : Prop :=
+Cryptography.OneWayFunctionExists PerfectCorrectness.Exponentially →
+  PerfectCorrectness.CommitmentExists ∧
+    PerfectCorrectness.ErrorsCanBeRemoved Cryptography.Polynomially ∧
+      (PerfectCorrectness.FaultyObfuscationExists → Cryptography.PerfectObfuscationExists Cryptography.Polynomially)
+'PerfectCorrectness.less_security_fails_relative_to_an_oracle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def PerfectCorrectness.LessSecurityFailsRelativeToAnOracle : Prop :=
+∀ (s : ℕ → ℕ),
+  PerfectCorrectness.SizeBound s →
+    ¬PerfectCorrectness.SuperHalfExponential s →
+      ∃ O,
+        O.HasEncryption (fun n => 1 / 2 ^ n) (Cryptography.AtSize s) ∧
+          ¬O.HasCommitment ∧
+            ¬O.HasEncryption (fun x => 0) Cryptography.Polynomially ∧
+              ¬O.HasPerfectKeyAgreement ∧ ¬O.HasInjectiveOneWayFunction
+'PerfectCorrectness.polynomial_security_fails_relative_to_an_oracle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def PerfectCorrectness.PolynomialSecurityFailsRelativeToAnOracle : Prop :=
+∃ O,
+  O.HasEncryption (fun n => 1 / 2 ^ n) Cryptography.Polynomially ∧
+    ¬O.HasCommitment ∧ ¬O.HasEncryption (fun x => 0) Cryptography.Polynomially ∧ ¬O.HasPerfectKeyAgreement
+'PerfectCorrectness.one_more_message_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PerfectCorrectness.OneMoreMessageSuffices : Prop :=
+∀ (μ : ℕ → ℕ),
+  PerfectCorrectness.CommitmentExists →
+    PerfectCorrectness.FaultyKeyAgreementIn μ Cryptography.Polynomially →
+      PerfectCorrectness.PerfectKeyAgreementIn fun n => μ n + 1

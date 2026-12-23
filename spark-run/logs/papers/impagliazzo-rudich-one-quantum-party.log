@@ -1,0 +1,105 @@
+# 2026-12-23T01:41:40Z  check.py impagliazzo-rudich-one-quantum-party  JOBS=4
+OK Shared.Quantum.Entropy.Pinsker 4s
+OK OneQuantumParty.Picture.Tests 5s
+OK OneQuantumParty.Definitions.Protocols 7s
+OK OneQuantumParty.Picture.Tables 7s
+OK OneQuantumParty.NormalForm.Measurements 7s
+OK OneQuantumParty.Definitions.QuantumProtocols 6s
+OK OneQuantumParty.Picture.Influence 6s
+OK OneQuantumParty.Decoys.Entropy 13s
+OK OneQuantumParty.Attack.Purification 7s
+OK OneQuantumParty.Picture.Basic 5s
+OK OneQuantumParty.Definitions.BlackBox 7s
+OK OneQuantumParty.Surprises.Redrawing 6s
+OK OneQuantumParty.Attack.Hybrid 6s
+OK OneQuantumParty.Decoys.AliceSide 9s
+OK OneQuantumParty.Decoys.Rank 9s
+OK OneQuantumParty.Statements 3s
+OK OneQuantumParty.Decoys.Experiment 5s
+OK OneQuantumParty.Attack.Access 5s
+OK OneQuantumParty.Surprises.Reader 8s
+OK OneQuantumParty.Attack.Strategies 5s
+OK OneQuantumParty.Decoys.Learner 4s
+OK OneQuantumParty.Attack.Queries 4s
+OK OneQuantumParty.NormalForm.Queries 5s
+OK OneQuantumParty.Surprises.Reading 6s
+OK Shared.Quantum.Queries.Search 4s
+OK OneQuantumParty.Decoys.Covered 8s
+OK OneQuantumParty.NormalForm.Parking 5s
+OK OneQuantumParty.NormalForm.Runs 5s
+OK OneQuantumParty.NormalForm.Simulation 4s
+OK Shared.Quantum.Queries.Inversion 4s
+OK OneQuantumParty.Separation.Splicing 6s
+OK OneQuantumParty.Decoys.Lemma 7s
+OK OneQuantumParty.NormalForm.Padding 7s
+OK OneQuantumParty.Separation.OneWay 4s
+OK OneQuantumParty.Decoys.NewPicture 5s
+OK OneQuantumParty.NormalForm.Construction 5s
+OK OneQuantumParty.Examples.Puzzles.Steps 10s
+OK OneQuantumParty.Examples.Puzzles.Search 8s
+OK OneQuantumParty.Decoys.HeavyPoints 8s
+OK OneQuantumParty.Separation.Sequences 6s
+OK OneQuantumParty.Examples.BlackBox 9s
+OK OneQuantumParty.Decoys.Reading 9s
+OK OneQuantumParty.Examples.CubicLowerBound 11s
+OK OneQuantumParty.Examples.Probabilities 9s
+OK OneQuantumParty.Examples.Machines 10s
+OK OneQuantumParty.Attack.Parameters 9s
+OK OneQuantumParty.Attack.Phase 9s
+OK OneQuantumParty.Attack.Induction 7s
+OK OneQuantumParty.Attack.Theorem 5s
+OK OneQuantumParty.NormalForm.Theorem 6s
+OK OneQuantumParty.Separation.Adversary 8s
+OK OneQuantumParty.Separation.Stage 5s
+OK OneQuantumParty.Separation.Theorem 3s
+OK OneQuantumParty.Main 4s
+built 148 of 148 modules
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 6s
+OK Shared.LinearAlgebra.Definitions.Spectral 7s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Quantum.Definitions.Mixed 4s
+OK Shared.Quantum.Definitions.Queries 3s
+OK OneQuantumParty.Definitions.Protocols 3s
+OK OneQuantumParty.Definitions.QuantumProtocols 5s
+OK OneQuantumParty.Definitions.BlackBox 4s
+OK OneQuantumParty.Statements 3s
+built 14 of 14 modules
+TRUSTED 4 files, 381 lines
+LIBRARY 10 files, 910 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS OneQuantumParty.main_theorem : OneQuantumParty.MainTheorem (1441 declarations replayed)
+PASS OneQuantumParty.any_range : OneQuantumParty.AnyRange (8 declarations replayed)
+PASS OneQuantumParty.has_normal_form : OneQuantumParty.HasNormalForm (185 declarations replayed)
+PASS OneQuantumParty.classical_queries : OneQuantumParty.ClassicalQueries (14 declarations replayed)
+PASS OneQuantumParty.classical_queries_any_range : OneQuantumParty.ClassicalQueriesAnyRange (2 declarations replayed)
+PASS OneQuantumParty.any_timing : OneQuantumParty.AnyTiming (8 declarations replayed)
+PASS OneQuantumParty.black_box_separation : OneQuantumParty.BlackBoxSeparation (396 declarations replayed)
+PASS OneQuantumParty.cubic_lower_bound : OneQuantumParty.CubicLowerBound (193 declarations replayed)
+PROOF-ONLY OneQuantumParty.Decoys.decoy_lemma [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Decoys.ex_entropy_le_of_rank [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Decoys.decoy_lemma_any_range [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.read_surprises [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.read_with_decoys [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Picture.alice_query [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Picture.bob_query [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Steps.won [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Steps.real_le_hybrid [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.QuantumProtocol.queries_le (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Protocol.exists_law (8 declarations replayed)
+PROOF-ONLY OneQuantumParty.QuantumProtocol.exists_law (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.exists_isBlackBox (33 declarations replayed)
+PROOF-ONLY OneQuantumParty.exists_correct (10 declarations replayed)
+PROOF-ONLY OneQuantumParty.Machine.exists_of_queryAlgorithm (2 declarations replayed)
+PROOF-ONLY OneQuantumParty.exists_broken_iff_query (8 declarations replayed)
+PROOF-ONLY OneQuantumParty.Puzzles.exists_puzzles [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneQuantumParty.Puzzles.pr_finds_le [1 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main bb14158cb22a24c6 passed

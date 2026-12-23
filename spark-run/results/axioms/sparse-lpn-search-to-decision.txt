@@ -1,0 +1,419 @@
+# lean exit status 0
+# theorems asked: 29
+'SparseSearchToDecision.three_bit_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.ThreeBitExample : Prop :=
+∃ C,
+  ∀ (η : ℝ),
+    0 ≤ η →
+      η < 1 / 2 →
+        (SparseSearchToDecision.SearchHard (SparseSearchToDecision.hypergraphs 3 1.41) fun x => η) →
+          SparseSearchToDecision.LooksRandom (SparseSearchToDecision.hypergraphs 3 1.4)
+            (fun x => Cryptography.noisyXor η) (Cryptography.WithAdvantage fun n => C * ↑n ^ (-0.2))
+'SparseSearchToDecision.sparse_lpn_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnTheorem : Prop :=
+∀ (k : ℕ) (σ γ : ℝ),
+  1 ≤ σ →
+    σ < ↑k / 2 →
+      0 < γ →
+        ∃ C,
+          ∀ (η : ℕ → ℝ),
+            SparseSearchToDecision.NoiseRate γ η →
+              SparseSearchToDecision.SearchHard (SparseSearchToDecision.hypergraphs k (σ + γ)) η →
+                SparseSearchToDecision.LooksRandom (SparseSearchToDecision.hypergraphs k σ) (Cryptography.noisyXor ∘ η)
+                    (Cryptography.WithAdvantage fun n => C * ↑n ^ (2 * σ - ↑k)) ∧
+                  ∀ (w : ℕ → ℕ),
+                    SparseSearchToDecision.GirthBound k σ w →
+                      SparseSearchToDecision.LooksRandom ((SparseSearchToDecision.hypergraphs k σ).givenGirth k w)
+                        (Cryptography.noisyXor ∘ η) Cryptography.Polynomially
+'SparseSearchToDecision.sparse_lpn_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnUniform : Prop :=
+∀ (k : ℕ) (σ : ℚ) (γ : ℝ),
+  1 ≤ ↑σ →
+    ↑σ < ↑k / 2 →
+      0 < γ →
+        ∃ C,
+          ∀ (η : ℕ → ℝ),
+            SparseSearchToDecision.NoiseRate γ η →
+              SparseSearchToDecision.UniformlySearchHard (SparseSearchToDecision.hypergraphs k (↑σ + γ)) η →
+                (SparseSearchToDecision.UniformlyLooksRandom (SparseSearchToDecision.hypergraphs k ↑σ)
+                    (Cryptography.noisyXor ∘ η) fun n => C * ↑n ^ (2 * ↑σ - ↑k)) ∧
+                  ∀ (w : ℕ → ℕ),
+                    SparseSearchToDecision.GirthBound k (↑σ) w →
+                      ∀ (c : ℕ),
+                        SparseSearchToDecision.UniformlyLooksRandom
+                          ((SparseSearchToDecision.hypergraphs k ↑σ).givenGirth k w) (Cryptography.noisyXor ∘ η)
+                          fun n => 1 / ↑n ^ c
+'SparseSearchToDecision.local_functions_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsTheorem : Prop :=
+∀ (k t : ℕ) (σ γ : ℝ),
+  1 ≤ σ →
+    σ < ↑t / 2 →
+      0 < γ →
+        ∃ C,
+          ∀ (P : Cryptography.Str k → Complexity.F2),
+            SparseSearchToDecision.Resilient (t - 1) P →
+              SparseSearchToDecision.IsOneWay (SparseSearchToDecision.hypergraphs k (σ + γ)) P →
+                SparseSearchToDecision.LooksRandom (SparseSearchToDecision.hypergraphs k σ)
+                    (fun x => SparseSearchToDecision.deterministic P)
+                    (Cryptography.WithAdvantage fun n => C * ↑n ^ (2 * σ - ↑t)) ∧
+                  ∀ (w : ℕ → ℕ),
+                    SparseSearchToDecision.GirthBound t σ w →
+                      SparseSearchToDecision.LooksRandom ((SparseSearchToDecision.hypergraphs k σ).givenGirth t w)
+                        (fun x => SparseSearchToDecision.deterministic P) Cryptography.Polynomially
+'SparseSearchToDecision.sparse_lpn_subexponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnSubexponential : Prop :=
+∀ (model : SparseSearchToDecision.Positions) (k : ℕ) (σ γ α : ℝ),
+  1 ≤ σ →
+    σ < ↑k / 2 →
+      0 < γ →
+        0 < α →
+          ∃ δ₀ > 0,
+            ∀ (η : ℕ → ℝ),
+              SparseSearchToDecision.NoiseRate γ η →
+                SparseSearchToDecision.SearchHardFor (SparseSearchToDecision.hypergraphs k (σ + γ) model) η
+                    (SparseSearchToDecision.subexponential α) →
+                  ∀ (δ : ℝ),
+                    0 < δ →
+                      δ < δ₀ →
+                        SparseSearchToDecision.LooksRandomSubexponentially
+                          (SparseSearchToDecision.hypergraphs k σ model) (Cryptography.noisyXor ∘ η) k δ
+'SparseSearchToDecision.local_functions_subexponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsSubexponential : Prop :=
+∀ (model : SparseSearchToDecision.Positions) (k t : ℕ) (σ γ α : ℝ),
+  1 ≤ σ →
+    σ < ↑t / 2 →
+      0 < γ →
+        0 < α →
+          ∃ δ₀ > 0,
+            ∀ (P : Cryptography.Str k → Complexity.F2),
+              SparseSearchToDecision.Resilient (t - 1) P →
+                SparseSearchToDecision.OneWayFor (SparseSearchToDecision.hypergraphs k (σ + γ) model) P
+                    (SparseSearchToDecision.subexponential α) →
+                  ∀ (δ : ℝ),
+                    0 < δ →
+                      δ < δ₀ →
+                        SparseSearchToDecision.LooksRandomSubexponentially
+                          (SparseSearchToDecision.hypergraphs k σ model)
+                          (fun x => SparseSearchToDecision.deterministic P) t δ
+'SparseSearchToDecision.girth_is_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.GirthIsLarge : Prop :=
+∀ (model : SparseSearchToDecision.Positions) (k t : ℕ) (σ : ℝ) (w : ℕ → ℕ),
+  1 ≤ σ →
+    σ < ↑t / 2 →
+      SparseSearchToDecision.GirthBound t σ w →
+        ∀ ε > 0,
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∀ [inst : NeZero n],
+              1 - ε ≤ (SparseSearchToDecision.hypergraphs k σ model n).pr (SparseSearchToDecision.GirthAbove t (w n))
+'SparseSearchToDecision.chance_of_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.ChanceOfRepeat : Prop :=
+∀ (k : ℕ) (σ : ℝ),
+  1 ≤ σ → σ < ↑k / 2 → SparseSearchToDecision.repeatProb k σ =Θ[Filter.atTop] fun n => ↑↑n ^ (2 * σ - ↑k)
+'SparseSearchToDecision.chance_of_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.ChanceOfOverlap : Prop :=
+∀ (k t : ℕ) (σ : ℝ),
+  t ≤ k → 1 ≤ σ → σ < ↑t / 2 → SparseSearchToDecision.overlapProb k t σ =Θ[Filter.atTop] fun n => ↑↑n ^ (2 * σ - ↑t)
+'SparseSearchToDecision.compare_twins_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.CompareTwinsIsEfficient : Prop :=
+∀ (k : ℕ) (I : Finset (Fin k)) (σ : ℝ),
+  1 ≤ σ →
+    have D := fun n => SparseSearchToDecision.compareTwins I;
+    Cryptography.Efficient D ∧ ∃ c, ∀ᶠ (n : ℕ) in Filter.atTop, Complexity.HasCirc (D n) (n ^ c)
+'SparseSearchToDecision.sparse_lpn_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnTight : Prop :=
+∀ (k : ℕ) (σ : ℝ),
+  1 ≤ σ →
+    σ < ↑k / 2 →
+      ∃ c > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ [inst : NeZero n] (η : ℝ),
+            0 ≤ η →
+              η ≤ 1 / 2 →
+                c * (1 - 2 * η) ^ 2 * ↑n ^ (2 * σ - ↑k) ≤
+                  SparseSearchToDecision.labelAdvantage
+                    (Cryptography.distinctTuples n (SparseSearchToDecision.power n σ) k) (Cryptography.noisyXor η)
+                    (SparseSearchToDecision.deterministic (SparseSearchToDecision.compareTwins Finset.univ))
+'SparseSearchToDecision.local_functions_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsTight : Prop :=
+∀ (k t : ℕ) (P : Cryptography.Str k → Complexity.F2) (σ : ℝ),
+  SparseSearchToDecision.Resilient (t - 1) P →
+    ¬SparseSearchToDecision.Resilient t P →
+      1 ≤ σ →
+        σ < ↑t / 2 →
+          ∃ I,
+            ∃ c > 0,
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ [inst : NeZero n],
+                  c * ↑n ^ (2 * σ - ↑t) ≤
+                    SparseSearchToDecision.labelAdvantage
+                      (Cryptography.distinctTuples n (SparseSearchToDecision.power n σ) k)
+                      (SparseSearchToDecision.deterministic P)
+                      (SparseSearchToDecision.deterministic (SparseSearchToDecision.compareTwins I))
+'SparseSearchToDecision.sparse_lpn_same_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnSameThreshold : Prop :=
+∀ (k : ℕ) (η : ℕ → ℝ),
+  3 ≤ k →
+    SparseSearchToDecision.BoundedNoise η →
+      SparseSearchToDecision.SameThreshold
+        (fun σ => SparseSearchToDecision.SearchHard (SparseSearchToDecision.hypergraphs k σ) η)
+        (SparseSearchToDecision.PseudorandomAt (Cryptography.noisyXor ∘ η))
+'SparseSearchToDecision.local_functions_same_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsSameThreshold : Prop :=
+∀ (k : ℕ) (P : Cryptography.Str k → Complexity.F2),
+  3 ≤ k →
+    SparseSearchToDecision.Balanced P →
+      SparseSearchToDecision.SameThreshold (SparseSearchToDecision.OneWayAt P)
+        (SparseSearchToDecision.PseudorandomAt fun x => SparseSearchToDecision.deterministic P)
+'SparseSearchToDecision.sparse_lpn_easy_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnEasyBeyond : Prop :=
+∀ (k : ℕ) (η : ℕ → ℝ) (σ : ℝ),
+  3 ≤ k →
+    SparseSearchToDecision.BoundedNoise η →
+      ↑k / 2 < σ → ¬SparseSearchToDecision.SearchHard (SparseSearchToDecision.hypergraphs k σ) η
+'SparseSearchToDecision.local_functions_easy_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsEasyBeyond : Prop :=
+∀ (k t : ℕ) (P : Cryptography.Str k → Complexity.F2) (σ : ℝ),
+  3 ≤ k →
+    SparseSearchToDecision.Balanced P →
+      ¬SparseSearchToDecision.Resilient t P → 1 < σ → ↑t / 2 < σ → ¬SparseSearchToDecision.OneWayAt P σ
+'SparseSearchToDecision.only_repeats_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.OnlyRepeatsHelp : Prop :=
+∀ (k : ℕ) (σ γ : ℝ) (η : ℕ → ℝ),
+  3 ≤ k →
+    1 ≤ σ →
+      0 < γ →
+        SparseSearchToDecision.NoiseRate γ η →
+          SparseSearchToDecision.SearchHard (SparseSearchToDecision.hypergraphs k (σ + γ)) η →
+            SparseSearchToDecision.AdvantageOfOrder (Cryptography.noisyXor ∘ η) σ
+              (SparseSearchToDecision.repeatProb k σ)
+'SparseSearchToDecision.only_overlaps_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.OnlyOverlapsHelp : Prop :=
+∀ (k t : ℕ) (P : Cryptography.Str k → Complexity.F2) (σ γ : ℝ),
+  SparseSearchToDecision.Resilient (t - 1) P →
+    ¬SparseSearchToDecision.Resilient t P →
+      1 ≤ σ →
+        0 < γ →
+          SparseSearchToDecision.IsOneWay (SparseSearchToDecision.hypergraphs k (σ + γ)) P →
+            SparseSearchToDecision.AdvantageOfOrder (fun x => SparseSearchToDecision.deterministic P) σ
+              (SparseSearchToDecision.overlapProb k t σ)
+'SparseSearchToDecision.solver_from_distinguisher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SolverFromDistinguisher : Prop :=
+∀ k ≥ 3,
+  ∃ R,
+    SparseSearchToDecision.RunsIn (fun p => p.n ^ p.L) R ∧
+      ∀ (γ : ℝ),
+        0 < γ →
+          γ ≤ 1 →
+            ∃ C,
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ [inst : NeZero n] (m : ℕ) (η : ℝ) (D : SparseSearchToDecision.Samples n m k → Law Complexity.F2)
+                  (x : Cryptography.Str n),
+                  n ≤ m →
+                    0 ≤ η →
+                      ↑n ^ (-γ / 3) ≤ 1 - 2 * η →
+                        C * ↑m ^ 2 / ↑n ^ k ≤
+                            SparseSearchToDecision.labelAdvantage (Cryptography.distinctTuples n m k)
+                              (Cryptography.noisyXor η) D →
+                          have solver :=
+                            (R
+                                  { n := n, m := m, b := SparseSearchToDecision.power n (γ / 2) + 1, L := ⌈4 * ↑k / γ⌉₊,
+                                    m' := m * SparseSearchToDecision.power n γ }).run
+                              D;
+                          1 - 2 / ↑n ≤
+                            ((SparseSearchToDecision.withKey
+                                      (Cryptography.distinctTuples n (m * SparseSearchToDecision.power n γ) k)
+                                      (Cryptography.noisyXor η) x).bind
+                                  solver).pr
+                              (SparseSearchToDecision.IsKey k x)
+'SparseSearchToDecision.inverter_from_distinguisher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.InverterFromDistinguisher : Prop :=
+∀ (k t : ℕ) (P : Cryptography.Str k → Complexity.F2),
+  3 ≤ t →
+    SparseSearchToDecision.Resilient (t - 1) P →
+      ∃ c,
+        ∀ (γ : ℝ),
+          0 < γ →
+            γ ≤ 1 →
+              ∃ C,
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  ∀ [inst : NeZero n] (m s : ℕ) (D : SparseSearchToDecision.Samples n m k → Complexity.F2),
+                    n ≤ m →
+                      Complexity.HasCirc D s →
+                        C * ↑m ^ 2 / ↑n ^ t ≤
+                            SparseSearchToDecision.labelAdvantage (Cryptography.distinctTuples n m k)
+                              (SparseSearchToDecision.deterministic P) (SparseSearchToDecision.deterministic D) →
+                          ∃ inverter,
+                            Complexity.HasCirc inverter ((s + 1) * SparseSearchToDecision.power n (c / γ)) ∧
+                              1 - 1 / ↑n ≤
+                                SparseSearchToDecision.inversionProb
+                                  (Cryptography.distinctTuples (6 * n) (m * SparseSearchToDecision.power n γ) k) P
+                                  inverter
+'SparseSearchToDecision.lpn_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LpnReduction : Prop :=
+∀ k ≥ 3,
+  ∃ C R,
+    SparseSearchToDecision.RunsIn (fun p => p.n ^ p.L) R ∧
+      ∀ (model : SparseSearchToDecision.Positions) (n m b L m' : ℕ) [inst : NeZero n] (η : ℝ)
+        (D : SparseSearchToDecision.Samples n m k → Law Complexity.F2) (x : Cryptography.Str n),
+        SparseSearchToDecision.InRange C k n m b L →
+          0 ≤ η →
+            η < 1 / 2 →
+              ↑m * ↑b ^ (-↑L / 2) ≤
+                  SparseSearchToDecision.labelAdvantage (model.hypergraph n m k) (Cryptography.noisyXor η)
+                    (SparseSearchToDecision.rejectCovers k L D) →
+                ↑C * (↑b * ↑L ^ 3 * ↑m + ↑L * ↑n / (1 - 2 * η) ^ 2) * ↑(Nat.log 2 n) ≤ ↑m' →
+                  1 - 2 / ↑n ≤
+                    ((SparseSearchToDecision.withKey (model.hypergraph n m' k) (Cryptography.noisyXor η) x).bind
+                          ((R { n := n, m := m, b := b, L := L, m' := m' }).run D)).pr
+                      (SparseSearchToDecision.IsKey k x)
+'SparseSearchToDecision.predicate_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.PredicateReduction : Prop :=
+∀ (k t : ℕ) (P : SparseSearchToDecision.Predicate k),
+  3 ≤ t →
+    t ≤ k →
+      (∃ z z', P z ≠ P z') →
+        SparseSearchToDecision.CorrelationImmune (t - 1) P →
+          ∃ C,
+            ∀ (model : SparseSearchToDecision.Positions) (n m b L s N m' : ℕ) [inst : NeZero n] [inst_1 : NeZero N]
+              (D : SparseSearchToDecision.Samples n m k → Complexity.F2),
+              SparseSearchToDecision.InRange C t n m b L →
+                n ≤ m →
+                  Complexity.HasCirc D s →
+                    ↑m * ↑b ^ (-↑L / 2) ≤
+                        SparseSearchToDecision.nullAdvantage (model.hypergraph n m k) P
+                          (SparseSearchToDecision.rejectCovers t L (SparseSearchToDecision.deterministic D)) →
+                      SparseSearchToDecision.LongerKey model n N →
+                        C * (b * L ^ 3 * m) * Nat.log 2 n ≤ m' →
+                          ∃ list,
+                            Complexity.HasCirc list ((s + 1) * n ^ (C * L)) ∧
+                              1 - 1 / ↑n ≤
+                                (Cryptography.plantedLocal (model.hypergraph N m' k) P).pr fun x =>
+                                  match x with
+                                  | (seen, x) => ∃ j, list seen j = x
+'SparseSearchToDecision.sparse_lpn_constant_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnConstantGirth : Prop :=
+∀ (model : SparseSearchToDecision.Positions) (k c : ℕ) (σ γ : ℝ),
+  1 ≤ σ →
+    σ < ↑k / 2 →
+      0 < γ →
+        ∃ w,
+          ∀ (η : ℕ → ℝ),
+            SparseSearchToDecision.NoiseRate γ η →
+              SparseSearchToDecision.SearchHard (SparseSearchToDecision.hypergraphs k (σ + γ) model) η →
+                SparseSearchToDecision.LooksRandom
+                  ((SparseSearchToDecision.hypergraphs k σ model).givenGirth k fun x => w) (Cryptography.noisyXor ∘ η)
+                  (Cryptography.WithAdvantage fun n => 1 / ↑n ^ c)
+'SparseSearchToDecision.local_functions_constant_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsConstantGirth : Prop :=
+∀ (model : SparseSearchToDecision.Positions) (k t c : ℕ) (σ γ : ℝ),
+  1 ≤ σ →
+    σ < ↑t / 2 →
+      0 < γ →
+        ∃ w,
+          ∀ (P : Cryptography.Str k → Complexity.F2),
+            SparseSearchToDecision.Resilient (t - 1) P →
+              SparseSearchToDecision.IsOneWay (SparseSearchToDecision.hypergraphs k (σ + γ) model) P →
+                SparseSearchToDecision.LooksRandom
+                  ((SparseSearchToDecision.hypergraphs k σ model).givenGirth t fun x => w)
+                  (fun x => SparseSearchToDecision.deterministic P) (Cryptography.WithAdvantage fun n => 1 / ↑n ^ c)
+'SparseSearchToDecision.sparse_lpn_quasi_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnQuasiPolynomial : Prop :=
+∀ (k : ℕ) (σ η₀ : ℝ),
+  1 ≤ σ →
+    σ < ↑k / 2 →
+      η₀ < 1 / 2 →
+        ∃ C,
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∀ [inst : NeZero n] (s : ℕ) (η : ℝ),
+              0 ≤ η →
+                η ≤ η₀ →
+                  SparseSearchToDecision.KeyHidden
+                      (Cryptography.distinctTuples n (C * SparseSearchToDecision.power n σ * Nat.log 2 n ^ 4) k) η
+                      ((s + 1) * n ^ (C * Nat.log 2 n)) (1 / 2) →
+                    Cryptography.PseudorandomGiven
+                      (SparseSearchToDecision.planted
+                        (Cryptography.distinctTuples n (SparseSearchToDecision.power n σ) k) (Cryptography.noisyXor η))
+                      s (↑C * ↑n ^ (2 * σ - ↑k))
+'SparseSearchToDecision.local_functions_quasi_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsQuasiPolynomial : Prop :=
+∀ (k t : ℕ) (P : Cryptography.Str k → Complexity.F2) (σ : ℝ),
+  SparseSearchToDecision.Resilient (t - 1) P →
+    1 ≤ σ →
+      σ < ↑t / 2 →
+        ∃ C,
+          0 < C ∧
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ [inst : NeZero n] (s : ℕ),
+                Cryptography.OneWayFamily
+                    (Cryptography.distinctTuples (6 * n) (C * SparseSearchToDecision.power n σ * Nat.log 2 n ^ 4) k)
+                    (Cryptography.localFunction P) ((s + 1) * n ^ (C * Nat.log 2 n)) (1 / 2) →
+                  Cryptography.PseudorandomGiven
+                    (SparseSearchToDecision.planted (Cryptography.distinctTuples n (SparseSearchToDecision.power n σ) k)
+                      (SparseSearchToDecision.deterministic P))
+                    s (↑C * ↑n ^ (2 * σ - ↑t))
+'SparseSearchToDecision.sparse_lpn_with_repetitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnWithRepetitions : Prop :=
+∀ (k : ℕ) (σ γ : ℝ),
+  1 ≤ σ →
+    σ < ↑k / 2 →
+      0 < γ →
+        ∃ C,
+          ∀ (η : ℕ → ℝ),
+            SparseSearchToDecision.NoiseRate γ η →
+              SparseSearchToDecision.SearchHard
+                  (SparseSearchToDecision.hypergraphs k (σ + γ) SparseSearchToDecision.Positions.repetitions) η →
+                SparseSearchToDecision.LooksRandom
+                    (SparseSearchToDecision.hypergraphs k σ SparseSearchToDecision.Positions.repetitions)
+                    (Cryptography.noisyXor ∘ η)
+                    (Cryptography.WithAdvantage (SparseSearchToDecision.lpnBoundWithRepetitions k σ C)) ∧
+                  ∀ (w : ℕ → ℕ),
+                    SparseSearchToDecision.GirthBound k σ w →
+                      SparseSearchToDecision.LooksRandom
+                        ((SparseSearchToDecision.hypergraphs k σ
+                              SparseSearchToDecision.Positions.repetitions).givenGirth
+                          k w)
+                        (Cryptography.noisyXor ∘ η) Cryptography.Polynomially
+'SparseSearchToDecision.sparse_lpn_uniform_with_repetitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.SparseLpnUniformWithRepetitions : Prop :=
+∀ (k : ℕ) (σ : ℚ) (γ : ℝ),
+  1 ≤ ↑σ →
+    ↑σ < ↑k / 2 →
+      0 < γ →
+        ∃ C,
+          ∀ (η : ℕ → ℝ),
+            SparseSearchToDecision.NoiseRate γ η →
+              SparseSearchToDecision.UniformlySearchHard
+                  (SparseSearchToDecision.hypergraphs k (↑σ + γ) SparseSearchToDecision.Positions.repetitions) η →
+                SparseSearchToDecision.UniformlyLooksRandom
+                    (SparseSearchToDecision.hypergraphs k (↑σ) SparseSearchToDecision.Positions.repetitions)
+                    (Cryptography.noisyXor ∘ η) (SparseSearchToDecision.lpnBoundWithRepetitions k (↑σ) C) ∧
+                  ∀ (w : ℕ → ℕ),
+                    SparseSearchToDecision.GirthBound k (↑σ) w →
+                      ∀ (c : ℕ),
+                        SparseSearchToDecision.UniformlyLooksRandom
+                          ((SparseSearchToDecision.hypergraphs k (↑σ)
+                                SparseSearchToDecision.Positions.repetitions).givenGirth
+                            k w)
+                          (Cryptography.noisyXor ∘ η) fun n => 1 / ↑n ^ c
+'SparseSearchToDecision.local_functions_with_repetitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SparseSearchToDecision.LocalFunctionsWithRepetitions : Prop :=
+∀ (k t : ℕ) (σ γ : ℝ),
+  1 ≤ σ →
+    σ < ↑t / 2 →
+      0 < γ →
+        ∃ C,
+          ∀ (P : Cryptography.Str k → Complexity.F2),
+            SparseSearchToDecision.Resilient (t - 1) P →
+              SparseSearchToDecision.IsOneWay
+                  (SparseSearchToDecision.hypergraphs k (σ + γ) SparseSearchToDecision.Positions.repetitions) P →
+                SparseSearchToDecision.LooksRandom
+                    (SparseSearchToDecision.hypergraphs k σ SparseSearchToDecision.Positions.repetitions)
+                    (fun x => SparseSearchToDecision.deterministic P)
+                    (Cryptography.WithAdvantage fun n => C * (↑n ^ (2 * σ - ↑t) + ↑n ^ (σ - ↑⌈↑t / 2⌉₊))) ∧
+                  ∀ (w : ℕ → ℕ),
+                    SparseSearchToDecision.GirthBound t σ w →
+                      SparseSearchToDecision.LooksRandom
+                        ((SparseSearchToDecision.hypergraphs k σ
+                              SparseSearchToDecision.Positions.repetitions).givenGirth
+                          t w)
+                        (fun x => SparseSearchToDecision.deterministic P) Cryptography.Polynomially

@@ -1,0 +1,203 @@
+# lean exit status 0
+# theorems asked: 23
+'Lueck.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.MainTheorem.{u} : Prop :=
+∀ (k : Type u) [inst : Field k] (p : ℕ) [CharP k p],
+  0 < p →
+    ∃ r a b M,
+      (∃ c L,
+          Lueck.HasLimit M c L ∧
+            Lueck.ResidualChain.IsPChain p c ∧ 1 ≤ L ∧ ∀ (n : ℕ), 1 ≤ Lueck.normalizedNullity M (c.term n)) ∧
+        (∃ c, Lueck.HasLimit M c 0 ∧ Lueck.ResidualChain.IsPChain p c) ∧
+          ∀ ε > 0, ∃ c L, Lueck.HasLimit M c L ∧ Lueck.ResidualChain.IsPChain p c ∧ 0 < L ∧ L < ε
+'Lueck.conjecture_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.ConjectureFails.{u} : Prop :=
+∀ (k : Type u) [inst : Field k] (p : ℕ) [CharP k p], 0 < p → ¬Lueck.LimitIndependentOfChain k ∧ ¬Lueck.LimitIsInteger k
+'Lueck.betti_growth_depends_on_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.BettiGrowthDependsOnChain : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+  ∃ m X x,
+    X.faces.Finite ∧
+      PathConnectedSpace ↑X.space ∧
+        IsGreatest (Finset.card '' X.faces) 4 ∧
+          (∃ r, Nonempty (FundamentalGroup (↑X.space) x ≃* FreeGroup (Fin r))) ∧
+            ∃ c c' E E',
+              ∀ i ∈ [2, 3],
+                ∃ L L',
+                  L ≠ L' ∧
+                    Filter.Tendsto (fun n => Lueck.Cover.normalizedBetti (ZMod p) i (E n)) Filter.atTop (nhds L) ∧
+                      Filter.Tendsto (fun n => Lueck.Cover.normalizedBetti (ZMod p) i (E' n)) Filter.atTop (nhds L')
+'Lueck.rank_is_not_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.RankIsNotLocal : Prop :=
+∃ G G',
+  Lueck.BoundedDegree G ∧
+    Lueck.BoundedDegree G' ∧
+      Lueck.SameLocalLimit G G' ∧
+        ∃ L L',
+          L ≠ L' ∧
+            Filter.Tendsto (fun n => (G n).normalizedRank) Filter.atTop (nhds L) ∧
+              Filter.Tendsto (fun n => (G' n).normalizedRank) Filter.atTop (nhds L')
+'Lueck.rank_need_not_converge' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.RankNeedNotConverge : Prop :=
+∀ (p : ℕ) [Fact (Nat.Prime p)],
+  ∃ G,
+    (Lueck.BoundedDegree fun n => (G n).toFiniteGraph) ∧
+      Lueck.BoundedWeight G ∧
+        Lueck.ConvergesLocally G ∧ ¬∃ L, Filter.Tendsto (fun n => (G n).normalizedRank p) Filter.atTop (nhds L)
+'Lueck.sofic_limit_need_not_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.SoficLimitNeedNotExist.{u} : Prop :=
+∀ (k : Type u) [inst : Field k] (p : ℕ) [CharP k p],
+  0 < p →
+    ∃ r a b M N,
+      ∃ (x : ∀ (n : ℕ), (N n).Normal),
+        (∀ (n : ℕ), (N n).FiniteIndex) ∧
+          (∀ (g : FreeGroup (Fin r)), g ≠ 1 → ∀ᶠ (n : ℕ) in Filter.atTop, g ∉ N n) ∧
+            ¬∃ L, Filter.Tendsto (fun n => Lueck.normalizedNullity M (N n)) Filter.atTop (nhds L)
+'Lueck.monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.Monotonicity.{u, v} : Prop :=
+∀ (k : Type u) [inst : Field k] (p : ℕ) [Fact (Nat.Prime p)] [CharP k p] (Γ : Type v) [inst_3 : Group Γ] (I J : Type)
+  [inst_4 : Fintype J] (M : Matrix I J (MonoidAlgebra k Γ)) (N N' : Subgroup Γ) [inst_5 : N.Normal] [inst_6 : N'.Normal]
+  [N'.FiniteIndex], N' ≤ N → (∃ e, N'.relIndex N = p ^ e) → Lueck.normalizedNullity M N' ≤ Lueck.normalizedNullity M N
+'Lueck.limits_along_pChains' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.LimitsAlongPChains.{u, v} : Prop :=
+∀ (k : Type u) [inst : Field k] (p : ℕ) [Fact (Nat.Prime p)] [CharP k p] (Γ : Type v) [inst_3 : Group Γ] (I J : Type)
+  [inst_4 : Fintype J] (M : Matrix I J (MonoidAlgebra k Γ)) (c : Lueck.ResidualChain Γ),
+  Lueck.ResidualChain.IsPChain p c →
+    ∃ L,
+      Lueck.HasLimit M c L ∧
+        ∀ (c' : Lueck.ResidualChain Γ),
+          Lueck.ResidualChain.IsCofinal p c' → ∃ L', Lueck.HasLimit M c' L' ∧ 0 ≤ L' ∧ L' ≤ L
+'Lueck.settings_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.SettingsExist : Prop :=
+(∀ (p : ℕ), Nat.Prime p → ∃ S, S.p = p) ∧ ∃ S, S.h = 8
+'Lueck.group_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.GroupStructure : Prop :=
+∀ (S : Lueck.Setting),
+  Function.Injective ⇑S.toMatrix ∧ Function.Bijective ⇑(FreeGroup.lift fun x => S.γ ↑x.1 ↑x.2) ∧ S.N 2 = S.H
+'Lueck.solutions_are_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.SolutionsAreKernel : Prop :=
+∀ (S : Lueck.Setting) (N : Subgroup S.G) [inst : N.Normal] [N.FiniteIndex],
+  N ≤ S.H → S.ν N = Lueck.normalizedNullity S.M (N.subgroupOf S.H)
+'Lueck.few_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.FewSolutions : Prop :=
+∀ (S : Lueck.Setting) (N : Subgroup S.G) [inst : N.Normal] [N.FiniteIndex] (j : ℕ),
+  N ≤ S.H → N ≤ S.K j → S.ν N ≤ ↑S.q ^ 2 / ↑(S.K j).index
+'Lueck.many_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.ManySolutions : Prop :=
+∀ (S : Lueck.Setting) (m : ℕ),
+  2 ≤ m →
+    (∀ (φ : ↥S.H ⧸ (S.N m).subgroupOf S.H → S.F), ∃ f ∈ S.solutions (S.N m), ∀ (g : ↥S.H), f ↑↑g = φ ↑g) ∧
+      1 ≤ S.ν (S.N m)
+'Lueck.explicit_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.ExplicitChains : Prop :=
+∀ (S : Lueck.Setting),
+  (∃ c L,
+      Lueck.HasLimit S.M c L ∧
+        Lueck.ResidualChain.IsPChain S.p c ∧ (∀ (n : ℕ), c.term n = (S.N (n + 2)).subgroupOf S.H) ∧ 1 ≤ L) ∧
+    (∃ c,
+        Lueck.HasLimit S.M c 0 ∧
+          Lueck.ResidualChain.IsPChain S.p c ∧ ∀ (n : ℕ), c.term n = (S.N (n + 2) ⊓ S.K (n + 2)).subgroupOf S.H) ∧
+      (∀ (j : ℕ),
+          ∃ c L,
+            Lueck.HasLimit S.M c L ∧
+              Lueck.ResidualChain.IsPChain S.p c ∧
+                (∀ (n : ℕ), c.term n = (S.N (n + 2) ⊓ S.K j).subgroupOf S.H) ∧
+                  1 / ↑(S.K j).index ≤ L ∧ L ≤ ↑S.q ^ 2 / ↑(S.K j).index) ∧
+        Filter.Tendsto (fun j => (S.K j).index) Filter.atTop Filter.atTop
+'Lueck.cofinal_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.CofinalChains : Prop :=
+∀ (S : Lueck.Setting),
+  (∃ c, Lueck.ResidualChain.IsCofinal S.p c) ∧
+    ∀ (c : Lueck.ResidualChain ↥S.H), Lueck.ResidualChain.IsCofinal S.p c → Lueck.HasLimit S.M c 0
+'Lueck.grid_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.GridExample : Prop :=
+∀ (S : Lueck.Setting),
+  S.h = 8 →
+    Nat.card S.Equation = 4096 ∧
+      Nat.card S.Unknown = 2176 ∧ Nonempty (↥S.H ≃* FreeGroup (Fin 3969)) ∧ Lueck.nullity S.M ⊤ = 17 ^ 2
+'Lueck.ring_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.RingExample : Prop :=
+∀ (S : Lueck.Setting),
+  S.h = 8 →
+    ∀ (A : Finset S.F),
+      A.card = 32 →
+        0 ∉ A →
+          ∀ n > 0,
+            ∃ turns,
+              (∀ (a b : S.F), Multiplicative.toAdd (turns (S.γ a b)) = if a ∈ A ∧ b ∈ A then 1 else 0) ∧
+                turns.ker.index = n ∧
+                  Lueck.nullity S.M turns.ker ≤ 1024 ∧
+                    ∀ (N : Subgroup ↥S.H) [inst : N.Normal] [N.FiniteIndex],
+                      N ≤ turns.ker → Lueck.normalizedNullity S.M N ≤ 1024 / ↑n
+'Lueck.surface_covers_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.SurfaceCoversPlane : Prop :=
+∀ (S : Lueck.Setting) (K : Type) [inst : Field K] [IsAlgClosed K] [CharP K S.p],
+  let Plane := MvPolynomial (Fin 2) K;
+  let x := MvPolynomial.X 0;
+  let y := MvPolynomial.X 1;
+  let Surface := AdjoinRoot (Polynomial.X ^ S.q - Polynomial.X - Polynomial.C (x ^ S.h * (y ^ S.q - y)));
+  IsDomain Surface ∧ Module.Finite Plane Surface ∧ Algebra.Etale Plane Surface ∧ Module.finrank Plane Surface = S.q
+'Lueck.surface_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.SurfaceSplits : Prop :=
+∀ (S : Lueck.Setting),
+  S.h = 8 →
+    ∀ (K : Type) [inst : Field K] [IsAlgClosed K] (ι : S.F →+* K),
+      have above := fun x y => {w | w ^ 64 - w = x ^ 8 * (y ^ 64 - y)};
+      (∀ (x y : K), Nat.card ↑(above x y) = 64) ∧
+        (∀ (x : K) (b : S.F), above x (ι b) = Set.range ⇑ι) ∧
+          ∀ (a : S.F) (y : K), above (ι a) y = Set.range fun c => ι c + ι a ^ 8 * y
+'Lueck.surface_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.SurfaceExample : Prop :=
+∀ (S : Lueck.Setting),
+  S.h = 8 →
+    (∃ point,
+        ∀ (x y w t : S.F),
+          point (x, y, w) * ↑(S.u₁ t) = point (x + t, y, w) ∧
+            point (x, y, w) * ↑(S.u₂ t) = point (x, y + t, w + x ^ 8 * t)) ∧
+      (S.N 3).relIndex S.H = 64 ∧ 6400 ≤ Module.finrank S.F ↥(S.solutions (S.N 3))
+'Lueck.lang_surfaces_cover_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.LangSurfacesCoverPlane : Prop :=
+∀ (S : Lueck.Setting) (n : ℕ) (E₁ E₂ : Matrix (Fin n) (Fin n) S.F),
+  E₁ * E₁ = 0 →
+    E₂ * E₂ = 0 →
+      ∀ (K : Type) [inst : Field K] [inst_1 : Algebra S.F K],
+        let Plane := MvPolynomial (Fin 2) K;
+        let u₁ := fun x => 1 + x ^ S.h • E₁.map ⇑(algebraMap S.F Plane);
+        let u₂ := fun y => 1 + y • E₂.map ⇑(algebraMap S.F Plane);
+        let B := u₁ (MvPolynomial.X 0 - MvPolynomial.X 0 ^ S.q) * u₂ (MvPolynomial.X 1 - MvPolynomial.X 1 ^ S.q);
+        let w := Matrix.mvPolynomialX (Fin n) (Fin n) Plane;
+        let difference := w - (w.map fun x => x ^ S.q) * B.map ⇑MvPolynomial.C;
+        let equations :=
+          Ideal.span
+            (Set.range fun x =>
+              match x with
+              | (i, j) => difference i j);
+        let Surface := Localization.Away ((Ideal.Quotient.mk equations) w.det);
+        Nontrivial Surface ∧ Module.Finite Plane Surface ∧ Algebra.Etale Plane Surface
+'Lueck.lang_surfaces_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.LangSurfacesSplit : Prop :=
+∀ (S : Lueck.Setting) (n : ℕ) (E₁ E₂ : Matrix (Fin n) (Fin n) S.F),
+  E₁ * E₁ = 0 →
+    E₂ * E₂ = 0 →
+      ∀ (K : Type) [inst : Field K] [IsAlgClosed K] (ι : S.F →+* K),
+        have u₁ := fun x => 1 + x ^ S.h • E₁.map ⇑ι;
+        have u₂ := fun y => 1 + y • E₂.map ⇑ι;
+        have above := fun x y => {w | IsUnit w ∧ w = (w.map fun x => x ^ S.q) * (u₁ (x - x ^ S.q) * u₂ (y - y ^ S.q))};
+        (∀ (x y : K), Nat.card ↑(above x y) = Nat.card (GL (Fin n) S.F)) ∧
+          (∀ (x : K) (b : S.F), above x (ι b) = Set.range fun g => (↑g).map ⇑ι * u₁ x) ∧
+            ∀ (a : S.F) (y : K), above (ι a) y = Set.range fun g => (↑g).map ⇑ι * u₂ y
+'Lueck.tower_lies_on_surfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Lueck.TowerLiesOnSurfaces : Prop :=
+∀ (S : Lueck.Setting) (m : ℕ),
+  2 ≤ m →
+    ∃ ρ E₁ E₂,
+      ρ.ker = S.N m ∧
+        E₁ * E₁ = 0 ∧
+          E₂ * E₂ = 0 ∧
+            (∀ (t : S.F), ↑(ρ (S.u₁ t)) = 1 + t ^ S.h • E₁ ∧ ↑(ρ (S.u₂ t)) = 1 + t • E₂) ∧
+              ∃ Copy point,
+                ∀ (c : Copy) (z : S.G ⧸ S.N m),
+                  ∃ a b g g',
+                    ∀ (t : S.F),
+                      point (c, z * ↑(S.u₁ t)) = (a + t, b, g * ρ (S.u₁ (a + t))) ∧
+                        point (c, z * ↑(S.u₂ t)) = (a, b + t, g' * ρ (S.u₂ (b + t)))

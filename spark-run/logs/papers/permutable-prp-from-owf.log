@@ -1,0 +1,155 @@
+# 2026-12-23T01:44:40Z  check.py permutable-prp-from-owf  JOBS=4
+OK PermutablePRP.Tests 3s
+OK PermutablePRP.Tables.Table 5s
+OK PermutablePRP.Puncturing.Tree 5s
+OK PermutablePRP.Tables.Words 5s
+OK PermutablePRP.Definitions 5s
+OK PermutablePRP.Tables.Counts 4s
+OK PermutablePRP.Tables.Hypergeometric 4s
+OK PermutablePRP.Trapdoor.Attackers 4s
+OK PermutablePRP.Trapdoor.Obfuscator 3s
+OK PermutablePRP.Tables.Bijection 4s
+OK PermutablePRP.Puncturing.Hybrids 4s
+OK Shared.LinearAlgebra.Taylor 5s
+OK PermutablePRP.Trapdoor.Games 4s
+OK PermutablePRP.Tables.Search 4s
+OK PermutablePRP.Tables.Locality 5s
+OK PermutablePRP.Background.Hybrid 4s
+OK PermutablePRP.Sampler.Reals 4s
+OK PermutablePRP.Quantum.Generator.Fooling 4s
+OK PermutablePRP.Cipher.Construction 5s
+OK PermutablePRP.Tables.SearchTime 6s
+OK PermutablePRP.Trapdoor.Hybrids 6s
+OK PermutablePRP.Cipher.Correctness 4s
+OK PermutablePRP.Puncturing.Circuits 5s
+OK PermutablePRP.Quantum.Generator.GoldreichLevin 5s
+OK PermutablePRP.Tables.Uniform 5s
+OK PermutablePRP.Sampler.Coins 4s
+OK PermutablePRP.Cipher.Efficiency 5s
+OK PermutablePRP.Background.Digits 4s
+OK PermutablePRP.Puncturing.LazySampling 4s
+OK PermutablePRP.QuantumDefinitions 3s
+OK PermutablePRP.Trapdoor.Strings 4s
+OK PermutablePRP.Puncturing 3s
+OK PermutablePRP.Sampler.Rejection 5s
+OK Shared.Cryptography.Pseudorandom.Permutations 4s
+OK PermutablePRP.Cipher.Algorithms 5s
+OK Shared.Algebra.Polynomial.Differences 3s
+OK PermutablePRP.Cipher.Attackers 4s
+OK PermutablePRP.Cipher.Close 4s
+OK PermutablePRP.Quantum.LazySampling.Rules 5s
+OK PermutablePRP.Quantum.Generator.Extraction 5s
+OK PermutablePRP.Quantum.Generator.FreshBits 5s
+OK PermutablePRP.Quantum.Tests 3s
+OK PermutablePRP.Trapdoor 5s
+OK PermutablePRP.Sampler.Factorials 5s
+OK PermutablePRP.Cipher.Hiding 5s
+OK PermutablePRP.Quantum.Generator.Doubling 4s
+OK PermutablePRP.Cipher.Pseudorandom 4s
+OK PermutablePRP.Sampler.Mode 6s
+OK PermutablePRP.Sanity.Classical 5s
+OK PermutablePRP.Quantum.Generator.Reduction 6s
+OK PermutablePRP.Quantum.LazySampling 5s
+OK PermutablePRP.Quantum.Attackers 6s
+OK PermutablePRP.Statements 4s
+OK PermutablePRP.Sampler 6s
+OK PermutablePRP.Quantum.Trapdoor 3s
+OK PermutablePRP.Quantum.Generator 4s
+OK Shared.Quantum.Interactive.Eavesdropper 11s
+OK PermutablePRP.Cipher 3s
+OK PermutablePRP.Tables 3s
+OK PermutablePRP.Quantum.Pseudorandom 3s
+OK PermutablePRP.Sanity.OracleCircuits 6s
+OK PermutablePRP 4s
+OK PermutablePRP.Sanity.Quantum 9s
+built 279 of 279 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Quantum.Definitions.Adversaries 5s
+OK Shared.Complexity.Math.F2 5s
+OK Shared.Cryptography.Definitions.Obfuscation 4s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK Shared.Complexity.Definitions.Promise 5s
+OK Shared.Complexity.Bits.Binary 5s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK Shared.Cryptography.Definitions.ProgramObfuscation 4s
+OK Shared.Quantum.Definitions.PublicKey 3s
+OK PermutablePRP.Definitions 4s
+OK PermutablePRP.QuantumDefinitions 3s
+OK PermutablePRP.Statements 3s
+built 28 of 28 modules
+TRUSTED 3 files, 342 lines
+LIBRARY 25 files, 2161 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS PermutablePRP.permutable_from_one_way : PermutablePRP.PermutableFromOneWay (3163 declarations replayed)
+PASS PermutablePRP.trapdoor_from_obfuscation : PermutablePRP.TrapdoorFromObfuscation (274 declarations replayed)
+PASS PermutablePRP.swaps_from_one_way : PermutablePRP.SwapsFromOneWay (8 declarations replayed)
+PASS PermutablePRP.trapdoor_from_swaps : PermutablePRP.TrapdoorFromSwaps (12 declarations replayed)
+PASS PermutablePRP.postQuantum_permutable_from_one_way : PermutablePRP.PostQuantumPermutableFromOneWay (580 declarations replayed)
+PASS PermutablePRP.postQuantum_trapdoor_from_obfuscation : PermutablePRP.PostQuantumTrapdoorFromObfuscation (22 declarations replayed)
+PASS PermutablePRP.postQuantum_swaps_from_one_way : PermutablePRP.PostQuantumSwapsFromOneWay (4 declarations replayed)
+PASS PermutablePRP.postQuantum_trapdoor_from_swaps : PermutablePRP.PostQuantumTrapdoorFromSwaps (3 declarations replayed)
+PASS PermutablePRP.permutable_from_generator : PermutablePRP.PermutableFromGenerator (7 declarations replayed)
+PROOF-ONLY PermutablePRP.exists_sampler [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.mass_hypergeometric [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Rule.perm_eq_iff [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.randomPerm_eq_unif [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Rule.search_eq [35 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY PermutablePRP.Rule.length_search [29 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PermutablePRP.Rule.perm_transpose [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.count_update [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.table_unchanged [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.card_touched_le [7 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PermutablePRP.swap_changes_few [15 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY PermutablePRP.puncturing [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Experiment.advantage_le [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Sampler.close_perm [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Sampler.eval_permute [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Sampler.hides [79 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Sampler.strongPRP [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Sampler.postQuantumStrongPRP [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Trapdoor.true_preimage_hidden [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Trapdoor.obfuscatedCipher_secure [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Trapdoor.runs_quantum [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.Trapdoor.ObfuscationAgainst.programs [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.PostQuantumOneWayFunctionExists.exists_generator [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.permutablePRPExists [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutablePRP.subexponential (1 declarations replayed)
+PROOF-ONLY PermutablePRP.twoPoints_hides [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY PermutablePRP.Cipher.Hides.one_le (3 declarations replayed)
+PROOF-ONLY PermutablePRP.PermutablePRPExists.oneWayFunctionExists (105 declarations replayed)
+PROOF-ONLY PermutablePRP.TrapdoorPermutation.AdaptivelyOneWay.oneWayFamily (2 declarations replayed)
+PROOF-ONLY PermutablePRP.TrapdoorPermutation.AdaptivelyOneWay.one_le (2 declarations replayed)
+PROOF-ONLY PermutablePRP.TrapdoorPermutationExists.oneWayFunctionExists (24 declarations replayed)
+PROOF-ONLY PermutablePRP.universal_standardGates (24 declarations replayed)
+PROOF-ONLY PermutablePRP.universal_gatesOn_three (4 declarations replayed)
+PROOF-ONLY PermutablePRP.QuantumAttacker.sum_prob (0 declarations replayed)
+PROOF-ONLY PermutablePRP.QuantumAttacker.exists_of_circuit (7 declarations replayed)
+PROOF-ONLY PermutablePRP.QuantumAttacker.exists_tossing (42 declarations replayed)
+PROOF-ONLY PermutablePRP.QuantumAttacker.exists_of_oracleCircuit [1 declarations outside the trusted modules] (37 declarations replayed)
+PROOF-ONLY PermutablePRP.spells_cipherOracle [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PermutablePRP.PostQuantumStrongPRP.strongPRP (2 declarations replayed)
+PROOF-ONLY PermutablePRP.PostQuantumAdaptivelyOneWay.adaptivelyOneWay (1 declarations replayed)
+PROOF-ONLY PermutablePRP.PostQuantumPermutablePRPExists.classical (7 declarations replayed)
+PROOF-ONLY PermutablePRP.PostQuantumTrapdoorPermutationExists.classical (1 declarations replayed)
+PROOF-ONLY PermutablePRP.not_postQuantumAdaptivelyOneWay_identity (5 declarations replayed)
+PROOF-ONLY PermutablePRP.not_postQuantumStrongPRP_identity (7 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 18277c6323c4c122 passed
