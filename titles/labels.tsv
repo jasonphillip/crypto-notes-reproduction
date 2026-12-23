@@ -1,0 +1,205 @@
+note	kind	says	line	title	quote
+000018	SCHEME	CANNOT_RUN	13	Public-key encryption from three XORs and an AND gate	These are not schemes that anyone will run.
+000019	SCHEME	CANNOT_RUN	7	Walking Out of Minicrypt	The protocol is polynomial-time but nowhere near a usable size.
+000020	SCHEME	CANNOT_RUN	61	Unconditional fine-grained public-key encryption	This method is a very long way from a useful scheme, which would take something like 2<sup>43</sup> gates to use and 2<sup>128</sup> to break.
+000021	SCHEME	CAN_RUN	9	ShannonKEM: key encapsulation from decoding a random code	An exchange finishes in about half a second with AVX-512.
+000022	SCHEME	CANNOT_RUN	11	Obfuscation from LPN alone	The running time is so large a polynomial that nothing could possibly be run, and the theorem only establishes that the obfuscator exists.
+000023	SCHEME	CANNOT_RUN	11	Public-key encryption from shallow block ciphers	We claim existence only, since the scheme is far larger than anything a computer could run.
+000024	SCHEME	CAN_RUN	38	EitherKEM: key encapsulation from decoding or LWE	Encapsulation at the first level takes 57 ms with AVX-512, nearly 20 of them in the LWE component.
+000025	SCHEME	CAN_RUN	7	Key encapsulation from constant-noise LPN and syndrome decoding	an exchange takes under a minute: with AVX-512, about 11 seconds to encapsulate and 30 to decapsulate.
+000026	SCHEME	CAN_RUN	9	eKEX: key exchange from plain code equivalence	On the positive side, the protocol has concrete parameters and a proof from the search problem alone, and we have run a session in about an hour of processor time for each party.
+000027	SCHEME	CAN_RUN	7	eKEX against attackers with memory	The variant, eKEX-402, sends 402 GB, and we have run a session in about two hours, between two processes on one machine.
+000028	SCHEME	CAN_RUN	31	eKEM: key encapsulation from code equivalence with fixed coordinates	Each operation takes 15 to 20 seconds on one core of a 2.8 GHz Xeon.
+000029	SCHEME	SILENT	0	Public-key encryption from noisy 3-XOR at constant noise	
+000030	SCHEME	CANNOT_RUN	5	Leveled fully homomorphic encryption from sparse LPN	We intend this as a feasibility result, since the scheme is much too large to run.
+000031	SCHEME	CANNOT_RUN	11	Public-key encryption from Goldreich's function without polynomial stretch	As in Three XORs, the theorem is that a polynomial-time scheme exists, though it is not a scheme anyone will run.
+000032	SCHEME	CANNOT_RUN	13	Encryption from linearly many noisy three-term equations	This assumption is new, and the sheer size of the scheme rules out running it: at noise rate 1/2, a field element would be about $2^{357}$ bits long.
+000033	SCHEME	SILENT	0	Public-key encryption from an obfuscator smaller than the truth table	
+000034	SCHEME	CANNOT_RUN	41	Three XORs without advice	The schemes are still nowhere near small enough to run.
+000035	LIMIT	SILENT	0	One-way means pseudorandom for sparse LPN and Goldreich's function	
+000036	SCHEME	SILENT	0	Goldreich's generator from sparse LPN	
+000037	ATTACK	CANNOT_RUN	46	Neither dual distance nor expansion makes noisy 3-XOR hard	Our systems are weak by design and much too big to run.
+000038	SCHEME	CANNOT_RUN	11	Public-key encryption from key recovery for an ordinary cipher	We reuse the [Three XORs](../000018-pke-from-three-xors/README.md) scheme, which takes polynomial time but is much too big to run, and its inner workings won't come up.
+000039	SCHEME	CANNOT_RUN	66	A shallow cipher that can encrypt its own key gives public-key encryption	The public-key scheme is much larger than anything that could be run
+000040	SCHEME	CANNOT_RUN	42	Public-key encryption from CBC-MAC with a secret S-box	These results address the question of what public keys require, and the schemes will never be run.
+000041	SCHEME	CANNOT_RUN	39	Public-key encryption from any number of rounds of secret S-boxes	These constructions are never going to be run.
+000042	SCHEME	CANNOT_RUN	45	Public-key encryption from the mod-2/mod-3 function	The scheme is there to prove existence and will never be run.
+000043	SCHEME	CANNOT_RUN	9	Variable-density LPN implies public-key encryption	The proof applies only at sizes vastly beyond anything practical, so its value is in clarifying what kind of assumption this is.
+000044	LIMIT	CANNOT_RUN	7	A block cipher whose security makes random codes hard to decode	This is an asymptotic result, with a proof that does not begin to work until the block length is vastly beyond anything practical, well past 2<sup>143</sup> bits.
+000045	SCHEME	CANNOT_RUN	29	White-box key hiding under leakage implies public-key encryption	All this repetition uses more programs than the key has bits, which is far too many to be practical.
+000046	LIMIT	CANNOT_RUN	45	Recognizing equivalent codes is as hard as finding the equivalence	At practical sizes, no conclusion can be drawn from either reduction.
+000047	SCHEME	CANNOT_RUN	9	Key agreement from any one hard code	The protocol takes time polynomial in *p*, but its size rules out any practical use: our bound on the number of codes sent for one key bit is about (*np*)<sup>41</sup>.
+000048	SCHEME	CANNOT_RUN	7	Key agreement from tensor isomorphism	Although the protocol runs in polynomial time, its size makes it completely impractical.
+000049	SCHEME	CANNOT_RUN	41	Public-key encryption from code equivalence over large fields	The sheer size of the scheme makes it unusable anyway.
+000050	SCHEME	CANNOT_RUN	29	Key agreement from a cipher whose keys compose like permutations	Neither protocol is practical, and the analysis of the general protocol holds only when the keys permute about 2<sup>116</sup> letters or more.
+000051	SCHEME	CANNOT_RUN	7	Key agreement from any exponentially quantum-hard action of the symmetric group	The protocol is far too large ever to run, so the interest of the result lies in showing what key agreement can be based on.
+000052	LIMIT	SILENT	0	A one-way group action is not enough for key agreement	
+000053	SCHEME	CANNOT_RUN	7	Public-key encryption from LPN beyond Alekhnovich's barrier	The theorem should be read as a fact about what LPN implies. The keys that its proof needs are polynomial in size but unimaginably large.
+000054	LIMIT	SILENT	0	Finding a Nash equilibrium is hard if LPN is	
+000055	LIMIT	CANNOT_RUN	15	LPN implies LWE with a small modulus	In addition, the results hold only asymptotically, with extremely large exponents. They show how two assumptions are related but have no implications for the parameters used in practice.
+000056	LIMIT	CANNOT_RUN	37	Hard decoding implies high-noise LWE	A further limitation is that the proof applies only to astronomically large values of n, with log n above 2<sup>10<sup>12</sup></sup>. The connection that the lines make between the two assumptions is thus theoretical and does not affect deployed schemes of either kind.
+000057	LIMIT	CANNOT_RUN	43	One very hard code makes random codes hard	The proof applies only if the *logarithm* of the length exceeds 2<sup>10<sup>12</sup></sup>. So the theorem shows which asymptotic conjectures can hold together but has no implications for the parameters of HQC or any other scheme.
+000058	LIMIT	CANNOT_RUN	7	MinRank implies LPN	The theorem describes how the assumptions relate, and the sizes have to be enormous before it applies.
+000059	SCHEME	CAN_RUN	41	Making one LWE instance look like many	A key and a ciphertext total 160 kB, compared with 19 kB for FrodoKEM.
+000060	LIMIT	SILENT	0	A quantum search-to-decision reduction for decoding without the quadratic loss	
+000061	LIMIT	CANNOT_RUN	37	Search to decision for low-noise ring-LPN	The reduction is extremely slow: even with many samples, our bound is about n<sup>14</sup>(ℓ/ε)<sup>8</sup> calls to a distinguisher with advantage ε on ℓ samples. At HQC's real sizes, so few errors remain after dividing by log n that the secret is easy to find anyway.
+000062	LIMIT	SILENT	0	Rounding costs one unknown	
+000063	LIMIT	SILENT	0	A toolkit of reductions from LPN and LWE	
+000064	SCHEME	CANNOT_RUN	35	Key agreement from planted clique	There is no hope of running the protocol: even for the smallest pattern, the size of the matrices is a number with over ten billion digits.
+000065	SCHEME	CANNOT_RUN	7	Public-key encryption from planted XOR	Our theorem should be read as a statement about what the problem implies: the scheme is simple, but its proof applies only to keys that are far too large to write down.
+000066	SCHEME	CANNOT_RUN	9	Public-key encryption from number partitioning	By then its running time is a polynomial of degree 68,000 or more, which rules out any practical use.
+000067	SCHEME	CANNOT_RUN	11	Oil and vinegar implies public-key encryption	The encryption scheme has a simple description, though it is so large that there is no chance of running it.
+000068	SCHEME	SILENT	0	Encryption from plain MinRank, at any rank	
+000069	LIMIT	CANNOT_RUN	49	LPN from decoding a worst-case code	The result is also purely asymptotic: the proof takes hold only at lengths so huge that it is no guide to key sizes.
+000070	SCHEME	CANNOT_RUN	11	Public-key encryption from sparse LPN with a worst-case matrix	We claim only existence, and the scheme is unimaginably large: its running time is a polynomial whose degree is a tower of exponentials.
+000071	SCHEME	SILENT	0	Public-key encryption from worst-case lattice decoding with a sublinear gap	
+000072	SCHEME	CANNOT_RUN	53	Public-key encryption from worst-case code equivalence	The scheme is not a hedge against a break of lattices, and one would not use it in practice, given its public key of about *n*⁹ entries.
+000073	SCHEME	CANNOT_RUN	59	Public-key encryption if DNF is hard to learn	These theorems only establish existence. The schemes run in polynomial time, but their keys are far too long ever to be written down.
+000074	SCHEME	SILENT	0	Public-key encryption if random 3-SAT is hard to refute	
+000075	SCHEME	CANNOT_RUN	13	Public keys from worst-case circuit minimization	The scheme is not going to be run in practice.
+000076	SCHEME	CANNOT_RUN	52	Merkle's puzzles from worst-case 3SUM and shortest paths	The proof is also asymptotic, and guarantees nothing at any size that a computer could run.
+000077	SCHEME	CANNOT_RUN	11	Key agreement from finding a triangle	Our gap is much smaller, below *M*<sup>1.19</sup>, and appears only at sizes vastly beyond anything practical.
+000078	SCHEME	CANNOT_RUN	47	Key agreement against logarithmic depth, from NC ≠ NC¹	The proof needs such extreme sizes that even log n = 2<sup>1000</sup> is too small.
+000079	SCHEME	CANNOT_RUN	37	A one-way function from worst-case Max-Cut	The tables also take the function far past any usable size.
+000080	LIMIT	CANNOT_RUN	15	Shorten any balanced code and it becomes random	This theorem needs no hardness assumption, yet the sizes involved are immense.
+000081	SCHEME	CANNOT_RUN	51	Merkle's quadratic gap survives quantum computers	Parties whose time is about *n* reach the largest possible exponent, but the key exchange is not practical.
+000082	SCHEME	SILENT	0	Key agreement from a hash, if the eavesdropper has no room to sort	
+000083	LIMIT	SILENT	0	Merkle's puzzles are optimal for ideal ciphers too	
+000084	LIMIT	SILENT	0	Merkle's public key is nearly as short as possible	
+000085	LIMIT	SILENT	0	No black-box key agreement from garbled circuits	
+000086	LIMIT	SILENT	0	Impagliazzo–Rudich holds with one quantum party	
+000087	LIMIT	SILENT	0	Public-key encryption from a random oracle needs a quantum public key	
+000088	SCHEME	CAN_RUN	7	Unconditional key agreement at a concrete size	In this protocol, Alice and Bob together use 2<sup>43</sup> gates and random bits to agree on a 128-bit key.
+000089	SCHEME	CANNOT_RUN	43	Unconditional public-key encryption in constant depth	This depth eventually rises above every constant, but only for astronomically large keys.
+000090	OTHER	SILENT	0	Which public-key designs get broken	
+000091	SCHEME	CAN_RUN	30	Would we see a break coming? Errors in the role of rounds	That puts communication at about 2 MB for 128 bits of security.
+000092	LIMIT	SILENT	0	Why encryption from random codes is so large	
+000093	LIMIT	SILENT	0	No early degree falls in heavily overdetermined random systems over F₂	
+000094	LIMIT	SILENT	0	The sponge is a random oracle up to the quantum collision attack	
+000095	LIMIT	SILENT	0	Fast quantum collision finding needs memory	
+000096	LIMIT	CANNOT_RUN	9	Over a prime field, Shamir's scheme survives a leak from every share	Be warned that our proof needs a number of parties doubly exponential in *n*/*t*, and even 2<sup>2<sup>450</sup></sup> parties are not enough, so it gives no bound for a real system.
+000097	SCHEME	SILENT	0	Shallow pseudorandom functions from LPN, by a weighted vote	
+000098	LIMIT	SILENT	0	The sum of two public permutations is a random function, to almost 2<sup>n</sup> queries	
+000099	LIMIT	SILENT	0	The XOR of two backdoored random oracles is a secure hash function	
+000100	LIMIT	SILENT	0	Precomputation and short hash collisions: much of the STB conjecture	
+000101	LIMIT	CANNOT_RUN	46	Quantum and precomputation speed-ups for hash collisions do not multiply	The theorem identifies the right exponent, but the factor *N*<sup>*o*(1)</sup> is so large that we improve on the old bound only for hash values thousands of bits long. At 256 bits we learn nothing new.
+000102	LIMIT	CANNOT_RUN	39	With advice, random functions are harder to invert than permutations	The separation holds asymptotically: given our constants, the bound passes the cost of storing both ends of every arc only when the inputs of *f* are nearly a trillion bits long, even for *T* = √*N* and an inverter that always succeeds. A real hash function therefore gets no extra security from it.
+000103	SCHEME	SILENT	0	One-way to hiding with constant loss	
+000104	LIMIT	SILENT	0	Six Feistel rounds make an ideal cipher	
+000105	LIMIT	SILENT	0	A sharper bound for six Luby–Rackoff rounds, without mirror theory	
+000106	LIMIT	SILENT	0	One key suffices for key-alternating ciphers	
+000107	LIMIT	SILENT	0	Tweakable ciphers in half the rounds	
+000108	LIMIT	SILENT	0	A short proof of Patarin's mirror theorem	
+000109	LIMIT	SILENT	0	Random oracles and ideal ciphers are equivalent against quantum attackers	
+000110	LIMIT	SILENT	0	One more round makes Luby–Rackoff and Even–Mansour quantum-secure	
+000111	LIMIT	SILENT	0	Grover's search is almost optimal against iterated Even–Mansour	
+000112	LIMIT	SILENT	0	Feistel networks resist quantum queries far beyond the birthday bound	
+000113	LIMIT	SILENT	0	AES with independent round keys is almost *t*-wise independent	
+000114	LIMIT	SILENT	0	*t*-wise independence in *O*(*t*) rounds	
+000115	LIMIT	SILENT	0	Random reversible circuits have spectral gap Θ(1/*n*)	
+000116	SCHEME	CANNOT_RUN	17	A substitution-permutation network with a security proof from LPN	As for this one, it could never be run. Its size is polynomial, but the constants are so large that a block would not fit in the observable universe.
+000117	SCHEME	SILENT	0	Two weak make one strong, against quantum queries	
+000118	LIMIT	CANNOT_RUN	40	Secret sharing needs superlinear shares	Our result is also purely asymptotic: our constants are such that it does not overtake the linear bound until *n* has millions of digits.
+000119	LIMIT	SILENT	0	Low-degree dealers need exponential shares	
+000120	SCHEME	CANNOT_RUN	11	Almost every access structure is cheap for long secrets	Our scheme needs secrets far too long to be practical, but much shorter than theirs, and it answers the question too; we found it independently.
+000121	SCHEME	CANNOT_RUN	48	Perfect randomized encodings beyond logarithmic depth	The theorem establishes what can be done in principle; the construction is not intended to be run.
+000122	LIMIT	SILENT	0	A cheap private protocol would compress its function	
+000123	LIMIT	SILENT	0	Two oblivious transfers cannot be combined as black boxes	
+000124	SCHEME	CANNOT_RUN	43	Without oblivious transfer, Bob knows what Alice has learned	The cost of the OT, while polynomial, is enormous: the method is good for showing that OT is present but impractical for getting it.
+000125	LIMIT	SILENT	0	Nontrivial secure function evaluation need not imply oblivious transfer, relative to an oracle	
+000126	LIMIT	SILENT	0	When does a random oracle help two-party computation?	
+000127	SCHEME	CANNOT_RUN	51	A block cipher whose key can hide any swap	The advance is theoretical: obfuscation is nowhere near practical, and the known ways to build it from well-studied problems themselves make subexponential assumptions.
+000128	SCHEME	CANNOT_RUN	47	Lossy trapdoor functions from obfuscation and worst-case hardness	These results are also not practical.
+000129	SCHEME	CANNOT_RUN	54	To lie, add one: fully deniable encryption with a short proof	Our protocol is a feasibility result and nowhere near practical.
+000130	LIMIT	SILENT	0	One-way functions rule out approximate obfuscation	
+000131	LIMIT	SILENT	0	The black-box hypothesis is false under standard assumptions	
+000132	SCHEME	SILENT	0	Perfect correctness from subexponential security	
+000133	LIMIT	SILENT	0	Statistical Difference is in SZK for all constant thresholds	
+000134	LIMIT	SILENT	0	One-way functions can help key agreement	
+000135	LIMIT	SILENT	0	The depth of GGM is necessary for black-box pseudorandom functions	
+000136	LIMIT	SILENT	0	No black-box way to add a party to non-interactive key exchange	
+000137	LIMIT	SILENT	0	Finding hash collisions is not NP-hard unless the polynomial hierarchy collapses	
+000138	ATTACK	CANNOT_RUN	9	The general permuted codes conjecture is false	The test is much too slow to run and does not extend to the codes used in their watermark.
+000139	LIMIT	CANNOT_RUN	49	P does not have circuits of linear size	The inputs also have to be extraordinarily long before the proof applies.
+000140	LIMIT	SILENT	0	A proof of the Aaronson–Ambainis conjecture	
+000141	SCHEME	CANNOT_RUN	9	A simple algorithm for all tractable finite-domain constraint satisfaction problems	As a solver, our algorithm is not practical.
+000142	LIMIT	SILENT	0	No algorithm recognizes the 4-sphere	
+000143	LIMIT	CANNOT_RUN	47	Sumset extractors need 5.23n gates	Our rules examine enormous neighborhoods, and the circuit must be larger still for the proof to show that the luck evens out. The proof of 5.23*n* starts at *n* = 2<sup>524900</sup>.
+000144	LIMIT	SILENT	0	An explicit function that needs nearly 3n/2 AND gates	
+000145	LIMIT	CANNOT_RUN	49	A superlinear lower bound for circuits with arbitrary gates	Neither ε nor the extra power of log *n* is explicit in the proof, which can only give tiny values, for extraordinarily long inputs.
+000146	LIMIT	CANNOT_RUN	51	Inner product is hard for depth-two threshold circuits	The proof of the circuit bound yields no information when *n* is below 2<sup>2000</sup>.
+000147	LIMIT	SILENT	0	How many threshold gates parity needs	
+000148	LIMIT	SILENT	0	Forrelation is not in AC⁰[p]	
+000149	LIMIT	CANNOT_RUN	52	Inner product is not in AC⁰ of parities	These are asymptotic bounds, and our constants make them uninformative at practical sizes.
+000150	LIMIT	CANNOT_RUN	43	Depth-three circuits beyond 2^√n	Our bound is stronger than the classical ones only in an asymptotic sense. We did not optimize the constants, and with ours *n* has to pass 2<sup>400,000</sup> before the bound overtakes the best classical one.
+000151	LIMIT	SILENT	0	Majority needs superquadratic formulas	
+000152	LIMIT	SILENT	0	Tight forms of the KRW conjecture are false	
+000153	LIMIT	CANNOT_RUN	51	Monotone circuits for perfect matching need size 2<sup>Ω(n)</sup>	The constant in our exponent is extremely small. In order to make the leak small enough, the proof expands each pigeon into more than 2<sup>2<sup>2<sup>62</sup></sup></sup> vertices, too many to allow a conclusion about graphs of any realistic size.
+000154	LIMIT	CANNOT_RUN	7	Perfect matching has no small semidefinite program	The bounds are tight up to the constant in the exponent, but our constant is so small that they matter only asymptotically.
+000155	LIMIT	SILENT	0	Beyond Nechiporuk's bound for acyclic nondeterministic branching programs	
+000156	LIMIT	SILENT	0	MA has no circuits of fixed polynomial size	
+000157	SCHEME	CANNOT_RUN	47	Rigid matrices with an NP oracle	Moreover, we prove rank ε*n* for a value of ε below 2<sup>−10²³</sup>, so the result is meaningful only asymptotically.
+000158	SCHEME	SILENT	0	Range avoidance with a Merlin–Arthur oracle	
+000159	LIMIT	SILENT	0	A barrier for rank methods against arithmetic circuits	
+000160	SCHEME	CANNOT_RUN	11	Circuits of size *t* have depth about *t*<sup>3/4</sup>	The formula we build is exponentially large and will neither speed up a real computation nor open a time-lock puzzle early.
+000161	LIMIT	CANNOT_RUN	49	Every shallow function is a short sum of products	The constants are absurd to begin with: in our proof, both 1/ε and the exponent of log *n* exceed a tower of twos of height 40. The theorem tells you nothing about AES, or about any other function of practical size.
+000162	SCHEME	CANNOT_RUN	13	Random-access time *t* fits in space about *t*<sup>2/3</sup>	The simulation runs in exponential time, which keeps it from shrinking a real program or helping to attack a memory-hard function.
+000163	LIMIT	SILENT	0	SAT needs time n^1.9 in small space	
+000164	LIMIT	CANNOT_RUN	11	A time-space lower bound of n log(n/S) for Boolean branching programs	The constants make it clear that this is a result about growth rates, not about inputs of practical size.
+000165	LIMIT	SILENT	0	Nondeterministic linear time beats deterministic linear time on word RAMs	
+000166	LIMIT	SILENT	0	A short proof of the Sakoda–Sipser conjecture	
+000167	LIMIT	SILENT	0	Choiceless polynomial time cannot solve linear equations	
+000168	LIMIT	CANNOT_RUN	39	Finding the sink of a cube takes superpolynomially many queries	Note also that the bound matters only asymptotically.
+000169	LIMIT	CANNOT_RUN	37	A superquadratic lower bound for Frege proofs	Our grid has over 10<sup>90000</sup> cells, so the bound is only asymptotic.
+000170	LIMIT	SILENT	0	Counting modulo a prime gives no short proof of the pigeonhole principle	
+000171	LIMIT	SILENT	0	Random CNFs of logarithmic width are hard for bounded-depth Frege	
+000172	LIMIT	SILENT	0	Circuit lower bounds are hard to prove in bounded-depth Frege	
+000173	LIMIT	SILENT	0	One more level of depth can shorten a proof exponentially	
+000174	LIMIT	CANNOT_RUN	39	Random 3-CNFs are hard for resolution over parities, up to nearly *n*² clauses	The bound is also just an asymptotic statement, without consequences at practical sizes.
+000175	SCHEME	SILENT	0	Resolution over parities has quasipolynomial interpolation	
+000176	LIMIT	CANNOT_RUN	49	Lovász–Schrijver proofs need exponential length	Each bit is hidden among a constant number of decoys, but because that constant exceeds 2<sup>10<sup>15</sup></sup>, the bound has no bearing on any instance a solver will encounter.
+000177	LIMIT	CANNOT_RUN	51	Cutting planes need large coefficients	Our lower bound is an asymptotic result and does not exceed the number of starting inequalities until there are about 2<sup>130</sup> of them.
+000178	SCHEME	CANNOT_RUN	43	Graph isomorphism in time *n*<sup>O(log *n*)</sup>	The algorithm has constants much too large for practical use.
+000179	SCHEME	CANNOT_RUN	7	Braid conjugacy in polynomial time	Its polynomial has large degree, much too large for practical use, and we do not compute the exponent.
+000180	LIMIT	SILENT	0	Conjugacy of mapping classes is equivalent to graph isomorphism	
+000181	SCHEME	SILENT	0	Conjugacy of shifts of finite type is decidable	
+000182	SCHEME	CANNOT_RUN	47	Factoring polynomials over finite fields deterministically in time *n*<sup>O(log log *n*)</sup>, under GRH	The speedup is only asymptotic. Our exponent has such a large constant that, for any polynomial we could write down, Evdokimov's bound is the better one.
+000183	SCHEME	CANNOT_RUN	13	Counting cliques faster than one matrix product, if ω > 2	Because the ε we obtain is below 10<sup>−29</sup>, this is not an algorithm to run.
+000184	SCHEME	CANNOT_RUN	47	The PCP theorem by determinants	Even so, nobody will run the verifier, because the length is a polynomial of enormous degree.
+000185	LIMIT	SILENT	0	Minimum Bisection has no approximation scheme unless P = NP	
+000186	LIMIT	SILENT	0	Decoding within half the minimum distance is NP-hard	
+000187	LIMIT	SILENT	0	A worst-case to average-case reduction for 3SUM	
+000188	LIMIT	CANNOT_RUN	37	From planted clique to tensor PCA and hypergraphs	Instances have to be immense before the proof takes effect: for tensors of order three, the reduction has an exponent of at least several hundred, and n must have more than a billion bits.
+000189	LIMIT	SILENT	0	Two relators are enough for undecidability	
+000190	LIMIT	SILENT	0	Subgroup membership is undecidable in a one-relator group and in braids on four strands	
+000191	LIMIT	SILENT	0	Mortality of 2×2 integer matrices is undecidable	
+000192	LIMIT	SILENT	0	Word equations with length constraints are undecidable	
+000193	LIMIT	SILENT	0	A hyperbolic group that is neither residually finite nor sofic	
+000194	LIMIT	SILENT	0	A counterexample to Wall's D(2) problem	
+000195	LIMIT	SILENT	0	Lück approximation fails in positive characteristic	
+000196	LIMIT	CANNOT_RUN	37	The symmetric group has diameter exp(O(log³ n / log log n))	The constants are so large that the result should be read as strictly asymptotic.
+000197	SCHEME	CANNOT_RUN	11	Two-source extractors with negligible error	The construction is purely theoretical, since its running time exceeds *n*<sup>1000</sup> and *n* has to be astronomically large.
+000198	SCHEME	CANNOT_RUN	9	Affine extractors with negligible error	These results are of theoretical interest only, since *n* must be about 2<sup>1000</sup> before the theorem guarantees anything, and far larger for the longer output.
+000199	LIMIT	CANNOT_RUN	9	The Ajtai–Linial coin flip is optimal	Also, the result is meaningful only asymptotically, because with our constant the bound does not fall below *n* until log *n* passes ten million.
+000200	LIMIT	SILENT	0	Against adaptive corruptions, no coin flip beats majority by much	
+000201	LIMIT	SILENT	0	The limit of Delsarte's linear program, and why binary codes fall short of it	
+000202	LIMIT	SILENT	0	Random linear codes have optimal list size and alphabet size at once	
+000203	SCHEME	SILENT	0	Tanner codes of constant rate from local codes of low rate	
+000204	SCHEME	CANNOT_RUN	19	Locally testable codes with logarithmic redundancy	Nobody could use a code with a constant of that size, and the theorem should be read as a statement about how the redundancy grows with $N$.
+000205	LIMIT	SILENT	0	Reed–Muller codes are optimal for three-query local correction	
+000206	LIMIT	CANNOT_RUN	11	Linear locally decodable codes over the reals have superpolynomial length	We improve on it only asymptotically, since our constants delay any gain until log *k* exceeds 2<sup>48</sup>.
+000207	LIMIT	SILENT	0	How well can a polynomial modulo 2 count modulo 3?	
+000208	LIMIT	SILENT	0	Fourier growth of polynomials, from stability conditions	
+000209	LIMIT	CANNOT_RUN	46	The probabilistic degree of OR over the reals is logarithmic	This settles the rate of growth, but the constant is poor: at error 1/3 the bound exceeds 1 only when *n* is larger than 2<sup>2081</sup>.
+000210	LIMIT	SILENT	0	A polynomial inverse theorem for the Gowers U⁴ norm	
+000211	LIMIT	SILENT	0	Partition rank is linear in analytic rank	
+000212	LIMIT	SILENT	0	Fröberg's series is a lower bound in every degree	
+000213	LIMIT	SILENT	0	A proof of the additive basis conjecture	
+000214	LIMIT	SILENT	0	Nonzero permanents and the List 1-2-3 Conjecture	
+000215	LIMIT	SILENT	0	Flows and orientations from electrical networks	
+000216	LIMIT	CANNOT_RUN	55	The tree is the worst case: bisecting cubic graphs	These bounds are for astronomically large graphs.
+000217	LIMIT	SILENT	0	Slicing every edge of the hypercube takes nearly n hyperplanes	
+000218	LIMIT	SILENT	0	The smallest essential cover of the cube	
+000219	LIMIT	CANNOT_RUN	7	Polyhedra have diameter *n*<sup>O(√log *d*)</sup>	With the constants we have, log *d* must be in the thousands for this asymptotic gain to show.
+000220	LIMIT	SILENT	0	An inequality for quantum entropy beyond strong subadditivity	
+000221	LIMIT	CANNOT_RUN	13	Quantum queries to a random oracle give an eavesdropper only a polynomial speedup	As a basis for choosing key sizes, the sixth power is much too large.
