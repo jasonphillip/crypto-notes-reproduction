@@ -1,0 +1,133 @@
+# lean exit status 0
+# theorems asked: 17
+'EitherKEM.attack_solves_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.AttackSolvesBoth : Prop :=
+∀ (X : EitherKEM.level1.Implementation) (E : EitherKEM.level1.ClassicalAttacker 1),
+  ↑(EitherKEM.level1.T' (ShannonKEM.KEM.ClassicalProgram.cost E) 1) / 2 ^ 143 <
+      X.advantage ∅ (ShannonKEM.KEM.ClassicalProgram.accepts E) →
+    ¬EitherKEM.level1.decoding.IsHard (2 ^ 168) ∧ ¬EitherKEM.level1.LWEIsHard (2 ^ 188)
+'EitherKEM.classical_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.ClassicalSecurity : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ W ∈ L.assumed,
+    ∀ (exposed : Set EitherKEM.Part),
+      L.EitherIsHard W exposed →
+        ∀ (X : L.Implementation),
+          ∀ J ≤ W.ciphertexts,
+            ∀ (E : L.ClassicalAttacker J),
+              X.advantage exposed (ShannonKEM.KEM.ClassicalProgram.accepts E) ≤
+                ↑(L.T' (ShannonKEM.KEM.ClassicalProgram.cost E) J) / 2 ^ L.shannon.lam
+'EitherKEM.quantum_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.QuantumSecurity : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ W ∈ L.assumed,
+    ∀ (exposed : Set EitherKEM.Part),
+      ∀ D ≥ 2 ^ 40,
+        L.EitherIsQuantumHard W exposed D →
+          ∀ (X : L.Implementation),
+            ∀ J ≤ W.ciphertexts,
+              ∀ (E : L.QuantumAttacker J),
+                ShannonKEM.KEM.QuantumProgram.depth E ≤ D →
+                  X.advantage exposed (ShannonKEM.KEM.QuantumProgram.accepts E) ≤
+                    2.1 *
+                      √(L.shannon.keySearch (L.T' (ShannonKEM.KEM.QuantumProgram.classicalCost E) J)
+                          (ShannonKEM.KEM.QuantumProgram.gates E) D)
+'EitherKEM.one_level_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.OneLevelLower : Prop :=
+∀ (L lower : EitherKEM.Level),
+  (L, lower) ∈ [(EitherKEM.level3, EitherKEM.level1), (EitherKEM.level5, EitherKEM.level3)] →
+    ∀ W ∈ L.assumed,
+      ∀ (exposed : Set EitherKEM.Part),
+        ∀ D ≥ 2 ^ 40,
+          L.EitherIsQuantumHard W exposed D →
+            ∀ (X : L.Implementation),
+              ∀ J ≤ W.ciphertexts,
+                ∀ (E : L.QuantumAttacker J),
+                  ShannonKEM.KEM.QuantumProgram.depth E ≤ D →
+                    X.advantage exposed (ShannonKEM.KEM.QuantumProgram.accepts E) ≤
+                      lower.shannon.keySearch (L.T' (ShannonKEM.KEM.QuantumProgram.classicalCost E) J)
+                          (ShannonKEM.KEM.QuantumProgram.gates E) D +
+                        1 / 2 ^ 63
+'EitherKEM.rarely_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.RarelyFails : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ (X : L.Implementation) (σ : ShannonKEM.KEM.MasterSeed × ShannonKEM.KEM.MasterSeed) (x : L.code.Point × L.Point),
+    ((unif L.Hash).pr fun x_1 => ¬X.eitherKEM.Agrees x_1 σ x) ≤ L.δ₁ + L.δ₂
+'EitherKEM.reduces_to_shannonKEM' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.ReducesToShannonKEM : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ (X : L.Implementation) (exposed : Set EitherKEM.Part),
+    EitherKEM.Part.shannon ∉ exposed →
+      ∀ J ≤ 2 ^ 20,
+        ∀ (E : L.QuantumAttacker J),
+          ∀ h ≤ ShannonKEM.KEM.hashGates,
+            ∀ (c : ℕ),
+              ∃ B,
+                (EitherKEM.usage B).Stages (EitherKEM.usage E) J (9 * L.d / 16) (2 ^ 19) ∧
+                  X.advantage exposed (ShannonKEM.KEM.QuantumProgram.accepts E) ≤
+                    2 * X.shannon.advantage B.accepts + (EitherKEM.usage E).combinerError L.κ J L.δ₁
+'EitherKEM.Sanity.game_can_be_won' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.GameCanBeWon : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ (X : L.Implementation),
+    ∃ E,
+      ShannonKEM.KEM.ClassicalProgram.cost E ≤ 2 ^ 60 ∧
+        99 / 100 ≤ X.advantage Set.univ (ShannonKEM.KEM.ClassicalProgram.accepts E)
+'EitherKEM.Sanity.ignored_bit_is_fatal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.IgnoredBitIsFatal : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ (X : L.Implementation),
+    let CT := (L.code.CiphertextPosition ⊕ Unit) ⊕ L.CiphertextPosition₂;
+    ∃ E, E.cost ≤ L.d + 2 ∧ 49 / 100 ≤ X.faulty.advantage (fun x x_1 x_2 => 0) E.accepts
+'EitherKEM.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.Sizes : Prop :=
+EitherKEM.level1.HasSizes 749264 703147 12 ∧
+  EitherKEM.level3.HasSizes 1649232 1489652 8 ∧ EitherKEM.level5.HasSizes 3078864 2870276 6
+'EitherKEM.no_key_is_unlucky' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.NoKeyIsUnlucky : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ (A : L.SquareMatrix) (e : Fin L.ℓA → L.SecretVector),
+    (∀ (i : Fin L.ℓA), e i ∈ L.lwe.Ω) →
+      ∀ (μ : L.Message),
+        ((unif (Fin OneInstance.ℓB → L.SampleCoins)).pr fun r =>
+            L.decode e (L.body A (L.syndromes A e) (L.sample ∘ r) μ) ≠ μ) ≤
+          L.δ₂
+'EitherKEM.reduces_to_lwe_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.ReducesToLWEComponent : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ (X : L.Implementation) (exposed : Set EitherKEM.Part),
+    EitherKEM.Part.lwe ∉ exposed →
+      ∀ J ≤ 2 ^ 20,
+        ∀ (E : L.QuantumAttacker J),
+          ∃ B,
+            (EitherKEM.usage B).Stages (EitherKEM.usage E) J (514 * L.d) (L.d / 2 ^ 17) ∧
+              X.advantage exposed (ShannonKEM.KEM.QuantumProgram.accepts E) ≤
+                2 * X.lweAdvantage B + (EitherKEM.usage E).combinerError L.κ J L.δ₂
+'EitherKEM.lwe_component_is_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.LWEComponentIsSecure : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ (X : L.Implementation),
+    ∀ J ≤ 2 ^ 20,
+      ∀ (B : L.LWEAttacker J) (W : ℕ),
+        0 < W →
+          W ≤ L.lwe.Wmax →
+            L.LWEIsQuantumHard W ∨ ShannonKEM.KEM.QuantumProgram.gates B = 0 ∧ L.LWEIsHard W →
+              X.lweAdvantage B ≤ L.lweBound (EitherKEM.usage B) J W
+'EitherKEM.specified_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.SpecifiedScheme : Prop :=
+(∃ X, X.IsSpecified 183 193) ∧ (∃ X, X.IsSpecified 180 195) ∧ ∃ X, X.IsSpecified 182 197
+'EitherKEM.Sanity.hardness_depends_on_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.HardnessDependsOnCost : Prop :=
+∀ L ∈ EitherKEM.levels, L.LWEIsQuantumHard 1000 ∧ L.LWEIsHard 1000 ∧ ∃ W, ¬L.LWEIsHard W
+'EitherKEM.Sanity.decoding_depends_on_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.DecodingDependsOnCost : Prop :=
+∀ L ∈ EitherKEM.levels,
+  ∀ W ∈ L.assumed,
+    (∀ (D : ℕ), W.codes.Assumption 500 D) ∧
+      ∀ p ∈ [L.decoding, W.codes.keyProblem, W.codes.slotProblem], p.IsHard 0 ∧ ∃ cost, ¬p.IsHard cost
+'EitherKEM.Sanity.quantum_hardness_implies_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.QuantumHardnessImpliesClassical : Prop :=
+∀ (L : EitherKEM.Level) (W : ℕ), L.LWEIsQuantumHard W → L.LWEIsHard W
+'EitherKEM.Sanity.companion_assumption_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EitherKEM.CompanionAssumptionSuffices : Prop :=
+∀ (L : EitherKEM.Level) (W : ℕ), L.lwe.Hard OneInstance.programs (W + 256 * L.lwe.n₀) → L.LWEIsHard W

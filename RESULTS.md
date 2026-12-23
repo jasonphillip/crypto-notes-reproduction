@@ -1,6 +1,6 @@
 # Results for each note
 
-Checked 202 of 204 notes as of 23 December 2026 02:28 UTC. 202 pass.
+Checked 203 of 204 notes as of 23 December 2026 02:33 UTC. 203 pass.
 
 | Note | Result | Theorems | Minutes | Title |
 |---:|:---|---:|---:|:---|
@@ -10,6 +10,7 @@ Checked 202 of 204 notes as of 23 December 2026 02:28 UTC. 202 pass.
 | [21](https://github.com/anthropics/crypto-notes/tree/main/notes/000021-shannonkem-from-random-codes) | pass | 41 | 29.9 | ShannonKEM: key encapsulation from decoding a random code |
 | [22](https://github.com/anthropics/crypto-notes/tree/main/notes/000022-io-from-lpn) | pass | 6 | 4.2 | Obfuscation from LPN alone |
 | [23](https://github.com/anthropics/crypto-notes/tree/main/notes/000023-pke-from-shallow-ciphers) | pass | 37 | 8.3 | Public-key encryption from shallow block ciphers |
+| [24](https://github.com/anthropics/crypto-notes/tree/main/notes/000024-eitherkem-decoding-or-lwe) | pass | 17 | 17.6 | EitherKEM: key encapsulation from decoding or LWE |
 | [25](https://github.com/anthropics/crypto-notes/tree/main/notes/000025-kem-from-constant-noise-lpn) | pass | 10 | 6.5 | Key encapsulation from constant-noise LPN and syndrome decoding |
 | [26](https://github.com/anthropics/crypto-notes/tree/main/notes/000026-ekex-from-code-equivalence) | pass | 14 | 11.6 | eKEX: key exchange from plain code equivalence |
 | [27](https://github.com/anthropics/crypto-notes/tree/main/notes/000027-ekex-against-memory-attackers) | pass | 21 | 12.7 | eKEX against attackers with memory |
