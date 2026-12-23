@@ -1,0 +1,79 @@
+# lean exit status 0
+# theorems asked: 11
+'BranchingTimeSpace.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.MainTheorem : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (β : BranchingTimeSpace.FieldBasis N) (S : ℝ)
+  (R : BranchingTimeSpace.Randomized (BranchingTimeSpace.Position N)),
+  have n := 5 * ↑N;
+  1 ≤ S →
+    2 ^ 1000 ≤ n / S →
+      R.RunsIn (n * Real.logb 2 (n / S) / 1000) S →
+        R.success (BranchingTimeSpace.prodBit β) ≤ 1 / 2 + Real.exp (-(n / S) ^ (1 / 3))
+'BranchingTimeSpace.tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.Tradeoff : Prop :=
+∀ ε > 0,
+  ∃ c > 0,
+    ∀ (N : ℕ) [inst : NeZero N] (β : BranchingTimeSpace.FieldBasis N) (T S : ℝ)
+      (R : BranchingTimeSpace.Randomized (BranchingTimeSpace.Position N)),
+      have n := 5 * ↑N;
+      1 ≤ S →
+        S ≤ c * n →
+          R.RunsIn T S → 1 / 2 + ε ≤ R.success (BranchingTimeSpace.prodBit β) → n * Real.logb 2 (n / S) / 1000 ≤ T
+'BranchingTimeSpace.nLogN' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.NLogN : Prop :=
+∃ c > 0,
+  ∃ N₀,
+    ∀ (N : ℕ) [inst : NeZero N] (β : BranchingTimeSpace.FieldBasis N) (T : ℝ)
+      (R : BranchingTimeSpace.Randomized (BranchingTimeSpace.Position N)),
+      have n := 5 * ↑N;
+      N₀ ≤ N → R.RunsIn T (n ^ (99 / 100)) → R.Computes (BranchingTimeSpace.prodBit β) → c * (n * Real.logb 2 n) ≤ T
+'BranchingTimeSpace.findIrreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.FindIrreducible : Prop :=
+∃ c, Complexity.PolyTime c ∧ ∀ N ≥ 1, Irreducible (Polynomial.X ^ N + ∑ i, Polynomial.C (c N i) * Polynomial.X ^ ↑i)
+'BranchingTimeSpace.prodInP' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.ProdInP : Prop :=
+∃ β,
+  (∀ (N : ℕ), BranchingTimeSpace.IsPolynomialBasis (β N)) ∧
+    Complexity.PolyTime fun x => BranchingTimeSpace.prodBit (β x.fst) x.snd
+'BranchingTimeSpace.hardLanguage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.HardLanguage : Prop :=
+∃ L ∈ Complexity.P,
+  ∃ c > 0,
+    ∀ (n T : ℕ) (S : ℝ) (R : Law (Complexity.BranchingProgram (Fin n) Bool)),
+      1 ≤ S →
+        S ≤ c * ↑n →
+          (∀ B ∈ R.support, ↑B.size ≤ 2 ^ S) →
+            (∀ (x : Fin n → Bool), 2 / 3 ≤ R.pr fun B => B.Outputs x (Complexity.atLength L n x) T) →
+              c * (↑n * Real.logb 2 (↑n / S)) ≤ ↑T
+'BranchingTimeSpace.productBias' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.ProductBias : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (β : BranchingTimeSpace.FieldBasis N) (m : ℕ),
+  BranchingTimeSpace.Δ m (BranchingTimeSpace.prodBit β) ≤ 4 * (↑m / ↑N) ^ m
+'BranchingTimeSpace.boxInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.BoxInequality : Prop :=
+∀ (Ω : Type) (μ : Fin 4 → Law Ω) (F : (Fin 4 → Ω) → ℝ) (φ : Fin 4 → (Fin 4 → Ω) → ℝ),
+  (∀ (j : Fin 4) (u : Fin 4 → Ω), |φ j u| ≤ 1) →
+    (∀ (j : Fin 4), DependsOn (φ j) {j}ᶜ) →
+      |(Law.pi μ).ex fun u => F u * ∏ j, φ j u| ^ 16 ≤
+        (Law.pi fun j => (μ j).iid BranchingTimeSpace.Bit).ex fun u => ∏ ω, F fun j => u j (ω j)
+'BranchingTimeSpace.correlationBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.CorrelationBound : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (P : BranchingTimeSpace.Program (BranchingTimeSpace.Position N)) (T S k : ℝ) (r m : ℕ)
+  (f : BranchingTimeSpace.Input N → BranchingTimeSpace.Bit),
+  have p := 2 ^ (-(5 * k) - 1);
+  P.RunsIn T S →
+    1 ≤ r →
+      1 ≤ m →
+        (T + ↑r) / (5 * ↑N) ≤ k →
+          |(unif (BranchingTimeSpace.Input N)).ex fun x => bitSign (f x + P.eval x)| ≤
+            4 * Real.exp (-(2 * ↑r * p ^ 2 / (5 * k) ^ 2)) +
+              2 ^ (↑r * S) / p ^ (4 * m) * BranchingTimeSpace.Δ m f ^ (1 / 16)
+'BranchingTimeSpace.argumentEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.ArgumentEnds : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (S k : ℝ) (r m : ℕ) (f : BranchingTimeSpace.Input N → BranchingTimeSpace.Bit),
+  have p := 2 ^ (-(5 * k) - 1);
+  0 ≤ S → Real.logb 2 ↑N / 320 ≤ k → 1 ≤ 2 ^ (↑r * S) / p ^ (4 * m) * BranchingTimeSpace.Δ m f ^ (1 / 16)
+'BranchingTimeSpace.constantSpaceProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BranchingTimeSpace.ConstantSpaceProgram : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (β : BranchingTimeSpace.FieldBasis N),
+  ∃ P, P.RunsIn (5 * ↑N ^ 5) 2 ∧ P.eval = BranchingTimeSpace.prodBit β

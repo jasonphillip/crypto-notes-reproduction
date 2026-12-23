@@ -1,0 +1,13 @@
+# lean exit status 0
+# theorems asked: 2
+'Deniable.fully_deniable_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Deniable.FullyDeniableEncryption : Prop :=
+Cryptography.PerfectObfuscationExists Cryptography.Polynomially →
+  Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+    ∀ (ℓ : ℕ → ℕ), Complexity.PolyTime ℓ → ∃ P, Deniable.IsEfficient P ∧ Deniable.FullyDeniable P
+'Deniable.view_from_claims' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Deniable.ViewFromClaims : Prop :=
+Cryptography.PerfectObfuscationExists Cryptography.Polynomially →
+  Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+    ∀ (ℓ : ℕ → ℕ),
+      Complexity.PolyTime ℓ → ∃ P, Deniable.IsEfficient P ∧ Deniable.FullyDeniable P ∧ Deniable.RevealsOnlyClaims P

@@ -1,7 +1,7 @@
 crypto-notes commit: a9d52cd52f439085d5bcb306a8c318cd258878e9
 crypto-notes commit date: 2026-12-22T18:49:43+00:00
 tracked files changed in our copy: 0
-machine: NVIDIA DGX Spark, 20 Arm cores (Cortex-X925 and Cortex-A725), 121 GB memory
+machine: NVIDIA DGX Spark, 20 Arm cores (Cortex-X925 and Cortex-A725), 128 GB unified memory (Linux reports 121 GB)
 host kernel: 7.0.0-1027 (aarch64)
 container image: ubuntu:24.04 base, id 20fd7f9f1cdd
 lean: Lean (version 4.34.1, aarch64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)

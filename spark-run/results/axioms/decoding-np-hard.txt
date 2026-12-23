@@ -1,0 +1,63 @@
+# lean exit status 0
+# theorems asked: 10
+'DecodingHard.bounded_distance_decoding_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.BoundedDistanceDecodingIsHard : Prop :=
+∀ (α : ℝ),
+  0 < α →
+    DecodingHard.NPHardUnderRandomizedReductions (DecodingHard.BDD α) ∧
+      ((DecodingHard.BDD α).InBPP → Complexity.NP = Complexity.RP) ∧
+        (DecodingHard.HasSmallCircuits (DecodingHard.BDD α) → Complexity.NP ⊆ Complexity.PPoly)
+'DecodingHard.barg_vardy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.BargVardy : Prop :=
+DecodingHard.NPHardUnderRandomizedReductions (DecodingHard.DecodingWithDistance fun w => 2 * ↑w + 1) ∧
+  DecodingHard.NPHardUnderRandomizedReductions DecodingHard.SyndromeDecoding
+'DecodingHard.correcting_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.CorrectingIsHard : Prop :=
+∀ (α : ℝ), 0 < α → α < 1 / 2 → DecodingHard.Correctable (DecodingHard.WithinFraction α) → Complexity.NP = Complexity.RP
+'DecodingHard.finding_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.FindingIsHard : Prop :=
+∀ (α : ℝ), 0 < α → DecodingHard.Findable α → Complexity.NP = Complexity.RP
+'DecodingHard.complete_for_promise_UP' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.CompleteForPromiseUP : Prop :=
+∀ (α : ℝ),
+  0 < α →
+    α < 1 / 2 →
+      DecodingHard.InUP (DecodingHard.BDD α) ∧
+        ∀ (X : Type) [inst : Complexity.Coded X] (A : Complexity.PromiseProblem X),
+          DecodingHard.InUP A → A.ReducesTo (DecodingHard.BDD α)
+'DecodingHard.deterministic_hardness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.DeterministicHardnessIff : Prop :=
+∀ (α : ℝ), 0 < α → α < 1 / 2 → ((DecodingHard.BDD α).NPHard ↔ Complexity.NP = DecodingHard.UP)
+'DecodingHard.good_codes_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.GoodCodesAreHard : Prop :=
+∀ (R : ℚ) (δ η : ℝ),
+  0 < δ →
+    δ < 1 / 2 →
+      0 < R →
+        ↑R < 1 - binaryEntropy δ →
+          0 < η → η < δ / 2 → DecodingHard.Correctable (DecodingHard.InGoodCode R δ η) → Complexity.NP = Complexity.RP
+'DecodingHard.one_light_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.OneLightWord : Prop :=
+∀ (r : ℕ),
+  2 ≤ r →
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ f c,
+          Complexity.PolyTime f ∧
+            ∀ (Q : DecodingHard.QuadraticSystem),
+              0 < (f Q).N ∧
+                (f Q).N ≤ c * (Q.n + 1) ^ r ∧
+                  DecodingHard.Reflects Q (f Q).code (f Q).y (1 / 2 ^ r + ε)
+                    (Set.Icc (DecodingHard.γ r - ε) (1 / 2 + ε))
+'DecodingHard.heavy_words_stay_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.HeavyWordsStayHeavy : Prop :=
+∀ (r : ℕ), 0.2887 < DecodingHard.γ r
+'DecodingHard.converses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingHard.Converses : Prop :=
+(∀ (α : ℝ), Complexity.NP = Complexity.RP → (DecodingHard.BDD α).InBPP) ∧
+  (∀ (α : ℝ), Complexity.NP ⊆ Complexity.PPoly → DecodingHard.HasSmallCircuits (DecodingHard.BDD α)) ∧
+    (∀ (α : ℝ),
+        0 < α → α < 1 / 2 → Complexity.NP = Complexity.RP → DecodingHard.Correctable (DecodingHard.WithinFraction α)) ∧
+      (∀ (α : ℝ), Complexity.NP = Complexity.RP → DecodingHard.Findable α) ∧
+        ∀ (R : ℚ) (δ η : ℝ),
+          η < δ / 2 → Complexity.NP = Complexity.RP → DecodingHard.Correctable (DecodingHard.InGoodCode R δ η)

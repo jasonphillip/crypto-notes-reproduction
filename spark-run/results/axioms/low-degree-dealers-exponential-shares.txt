@@ -1,0 +1,143 @@
+# lean exit status 0
+# theorems asked: 19
+'LowDegreeSharing.exponential_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.ExponentialShares : Prop :=
+∀ (d : ℕ) (δ ε : ℝ),
+  1 ≤ d →
+    LowDegreeSharing.SmallErrors δ ε →
+      LowDegreeSharing.AlmostAll fun n Γ =>
+        ∀ (F : Type) [inst : Field F] [Finite F] (P : LowDegreeSharing.Scheme n),
+          P.IsPolynomial F d → P.Realizes Γ δ ε → 2 ^ (↑n / (↑d + 1) - Real.logb 2 ↑n) ≤ P.size
+'LowDegreeSharing.exponent_is_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.ExponentIsTight : Prop :=
+∀ (d : ℕ),
+  d = 1 ∨ d = 2 →
+    ∀ (η : ℝ),
+      0 < η →
+        LowDegreeSharing.AlmostAll fun n Γ =>
+          ∃ P, P.IsJointlyPolynomial (ZMod 2) d ∧ P.Realizes Γ 0 0 ∧ P.size ≤ 2 ^ (↑n / (↑d + 1) + η * ↑n)
+'LowDegreeSharing.explicit_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.ExplicitLowerBound : Prop :=
+∀ (n : ℕ) (δ ε : ℝ),
+  13 ≤ n →
+    LowDegreeSharing.SmallErrors δ ε →
+      1 - ↑n * 2 ^ (-↑(n.choose (n / 2)) / 2) ≤
+        LowDegreeSharing.fraction n fun Γ =>
+          ∀ (d : ℕ),
+            1 ≤ d →
+              ↑d ≤ ↑n - 2 * Real.logb 2 ↑n - 4 →
+                ∀ (P : LowDegreeSharing.Scheme n),
+                  P.HasDegree d →
+                    P.Realizes Γ δ ε →
+                      ↑d / 4 * (2 ^ n / (12 * √↑n)) ^ (1 / (↑d + 1)) - 2 * Real.logb 2 (1 / LowDegreeSharing.gap δ ε) -
+                          8 ≤
+                        P.size
+'LowDegreeSharing.hundred_parties' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.HundredParties : Prop :=
+1 - 2 ^ (-10 ^ 28) ≤
+  LowDegreeSharing.fraction 100 fun Γ =>
+    ∀ (δ ε : ℝ),
+      δ ≤ 1 / 4 → ε ≤ 1 / 4 → ∀ (P : LowDegreeSharing.Scheme 100), P.HasDegree 2 → P.Realizes Γ δ ε → 10 ^ 9 < P.size
+'LowDegreeSharing.few_short_schemes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.FewShortSchemes : Prop :=
+∀ (n d B : ℕ) (δ ε : ℝ),
+  1 ≤ d →
+    LowDegreeSharing.SmallErrors δ ε →
+      Nat.card { Γ // ∃ P, P.HasDegree d ∧ P.Realizes Γ δ ε ∧ P.size ≤ ↑B } ≤
+        2 ^ (3 * B * ∑ j ∈ Finset.range (d + 1), (B + LowDegreeSharing.extraBits δ ε).choose j + 2 * n + 2)
+'LowDegreeSharing.superpolynomial_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.SuperpolynomialShares : Prop :=
+∀ (d : ℕ → ℕ) (c : ℕ) (δ ε : ℝ),
+  ((fun n => ↑(d n)) =o[Filter.atTop] fun n => ↑n / Real.logb 2 ↑n) →
+    LowDegreeSharing.SmallErrors δ ε →
+      LowDegreeSharing.AlmostAll fun n Γ =>
+        ∀ (P : LowDegreeSharing.Scheme n), P.HasDegree (d n) → P.Realizes Γ δ ε → ↑n ^ c ≤ P.size
+'LowDegreeSharing.short_shares_need_high_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.ShortSharesNeedHighDegree : Prop :=
+∀ (C δ ε : ℝ),
+  LowDegreeSharing.SmallErrors δ ε →
+    ∃ c > 0,
+      LowDegreeSharing.AlmostAll fun n Γ =>
+        ∀ (d : ℕ) (P : LowDegreeSharing.Scheme n),
+          P.HasDegree d → P.Realizes Γ δ ε → P.size ≤ 2 ^ (C * √↑n * Real.logb 2 ↑n) → c * √↑n / Real.logb 2 ↑n ≤ ↑d
+'LowDegreeSharing.quasipolynomial_shares_need_high_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.QuasipolynomialSharesNeedHighDegree : Prop :=
+∀ (C δ ε : ℝ),
+  LowDegreeSharing.SmallErrors δ ε →
+    ∃ c > 0,
+      LowDegreeSharing.AlmostAll fun n Γ =>
+        ∀ (d : ℕ) (P : LowDegreeSharing.Scheme n),
+          P.HasDegree d → P.Realizes Γ δ ε → P.size ≤ 2 ^ (C * Real.logb 2 ↑n ^ 2) → c * ↑n / Real.logb 2 ↑n ^ 2 ≤ ↑d
+'LowDegreeSharing.cheap_sharing_needs_long_secrets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.CheapSharingNeedsLongSecrets : Prop :=
+∀ (d c : ℕ) (δ ε : ℝ),
+  1 ≤ d →
+    LowDegreeSharing.SmallErrors δ ε →
+      LowDegreeSharing.AlmostAll fun n Γ =>
+        ∀ (P : LowDegreeSharing.Scheme n),
+          P.HasDegree d →
+            P.Realizes Γ δ ε →
+              P.size ≤ ↑n ^ c * Real.logb 2 ↑(Nat.card P.Secret) →
+                2 ^ (↑n / (↑d + 1) - (↑c + 1) * Real.logb 2 ↑n) ≤ Real.logb 2 ↑(Nat.card P.Secret)
+'LowDegreeSharing.disclosure_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.DisclosureLowerBound : Prop :=
+∀ (k N d M : ℕ) (δ ε : ℝ) (X : Fin (k + 1) → Type) (f : ((i : Fin (k + 1)) → X i) → Bool)
+  (P : LowDegreeSharing.Disclosure X),
+  1 ≤ d →
+    LowDegreeSharing.SmallErrors δ ε →
+      LowDegreeSharing.IsIndexFunction f N →
+        P.Realizes f δ ε →
+          P.ServersHaveDegree {0} d → P.size ≤ ↑M → (↑N / 8) ^ (1 / (↑d + 1)) ≤ ↑M + ↑(LowDegreeSharing.extraBits δ ε)
+'LowDegreeSharing.disclosure_is_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.DisclosureIsTight : Prop :=
+∀ (N d : ℕ) (X : Fin 2 → Type) (f : ((i : Fin 2) → X i) → Bool),
+  1 ≤ N →
+    d = 1 ∨ d = 2 →
+      LowDegreeSharing.IsIndexFunction f N →
+        ∃ P, P.Realizes f 0 0 ∧ P.ServersHaveDegree Set.univ d ∧ P.size ≤ 14 * ↑N ^ (1 / (↑d + 1))
+'LowDegreeSharing.coins_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.CoinsLowerBound : Prop :=
+∀ (d : ℕ) (δ ε : ℝ),
+  1 ≤ d →
+    LowDegreeSharing.SmallErrors δ ε →
+      ∃ c > 0,
+        LowDegreeSharing.AlmostAll fun n Γ =>
+          ∀ (P : LowDegreeSharing.Scheme n),
+            P.HasDegreeWithCoins d → P.Realizes Γ δ ε → c * (2 ^ n / √↑n) ^ (1 / (2 * ↑d + 1)) ≤ P.size
+'LowDegreeSharing.polynomials_have_low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.PolynomialsHaveLowDegree : Prop :=
+∀ (ι : Type) (R : ι → Type) [inst : (i : ι) → CommRing (R i)] (m ℓ : ι → ℕ) (d : ℕ)
+  (g : (i : ι) → (Fin (m i) → R i) → Fin (ℓ i) → R i),
+  (∀ (i : ι) (j : Fin (ℓ i)), HasDegreeLE (fun r => g i r j) d) →
+    (∀ (i : ι), LowDegreeSharing.DegreeLE (g i) d) ∧ LowDegreeSharing.DegreeLE (Pi.map g) d
+'LowDegreeSharing.kinds_of_dealers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.KindsOfDealers : Prop :=
+∀ (n d : ℕ) (P : LowDegreeSharing.Scheme n) (F : Type) [inst : CommRing F],
+  (P.IsJointlyPolynomial F d → P.IsPolynomial F d) ∧
+    (P.IsPolynomial F d → P.HasDegree d) ∧ (P.HasDegree d → P.HasDegreeWithCoins d)
+'LowDegreeSharing.polynomials_in_coins' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.PolynomialsInCoins : Prop :=
+∀ (n d m ℓ : ℕ) (length : Fin n → ℕ) (P : LowDegreeSharing.Scheme n) (F : Type) [inst : CommRing F]
+  (randomness : (Fin m → F) × (Fin ℓ → Bool) ≃ P.Randomness) (share : (i : Fin n) → P.Share i ≃ (Fin (length i) → F)),
+  (∀ (s : P.Secret) (i : Fin n) (j : Fin (length i)),
+      ∃ p,
+        p.totalDegree ≤ d ∧
+          ∀ (r : Fin m → F) (z : Fin ℓ → Bool),
+            (share i) (P.deal s (randomness (r, z)) i) j =
+              (MvPolynomial.eval (Sum.elim r fun k => if z k = true then 1 else 0)) p) →
+    P.HasDegreeWithCoins d
+'LowDegreeSharing.linear_schemes_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.LinearSchemesExist : Prop :=
+∀ (n : ℕ) (Γ : LowDegreeSharing.AccessStructure n), ∃ P, P.IsJointlyPolynomial (ZMod 2) 1 ∧ P.Realizes Γ 0 0
+'LowDegreeSharing.index_functions_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.IndexFunctionsExist : Prop :=
+∀ (k t : ℕ), ∃ X f, LowDegreeSharing.IsIndexFunction f (t ^ k)
+'LowDegreeSharing.no_exact_short_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.NoExactShortSeed : Prop :=
+∀ (k : ℕ),
+  1 ≤ k →
+    have bit := fun r => ∑ i, (r i).1 * (r i).2;
+    (law bit).mass 1 = 1 / 2 - 1 / 2 ^ (k + 1) ∧ ∀ (copy : (Fin k → Bool) → ZMod 2), law copy ≠ law bit
+'LowDegreeSharing.sign_has_no_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LowDegreeSharing.SignHasNoDegree : Prop :=
+∀ (d : ℕ), ¬LowDegreeSharing.DegreeLE (fun z => (-1) ^ z.val) d

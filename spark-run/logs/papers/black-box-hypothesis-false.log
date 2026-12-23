@@ -1,0 +1,158 @@
+# 2026-12-23T01:15:59Z  check.py black-box-hypothesis-false  JOBS=4
+OK Shared.Probability.Extractors.Definitions 5s
+OK Shared.Cryptography.Definitions.Feistel 5s
+OK Shared.Cryptography.Approximate.Loops 10s
+OK ApproximateObfuscation.Definitions 11s
+OK Shared.Cryptography.Ideal.Feistel 6s
+OK Shared.Complexity.Bits.Linear 8s
+OK ApproximateObfuscation.Background.Queries 5s
+OK ApproximateObfuscation.Background.Attackers 7s
+OK Shared.Probability.Extractors.UniformGiven 9s
+OK Shared.Algebra.Fields.Subfields 14s
+OK ApproximateObfuscation.Pseudorandom.Generator.Selection 6s
+OK ApproximateObfuscation.Construction 8s
+OK ApproximateObfuscation.Background.Inverters 7s
+OK ApproximateObfuscation.Pseudorandom.Generator.Search 9s
+OK Shared.Probability.Extractors.WeakDesign 11s
+OK Shared.Algebra.Fields.Cyclotomic 13s
+OK ApproximateObfuscation.Pseudorandom.Generator.FreshBits 13s
+OK Shared.Probability.Extractors.Basic 11s
+OK ApproximateObfuscation.Pseudorandom.Generator.Replacement 8s
+OK BlackBoxHypothesis.Definitions 6s
+OK ApproximateObfuscation.Hiding.Tables 12s
+OK Shared.Cryptography.Ideal.Games 7s
+OK Shared.Cryptography.OneWay.XorLemma 9s
+OK Shared.Probability.Extractors.NisanWigderson 8s
+OK Shared.Probability.Extractors.PolynomialHash 9s
+OK ApproximateObfuscation.Background.Oracles 9s
+OK BlackBoxHypothesis.Circuits 6s
+OK Shared.Cryptography.EfficientIndependence 12s
+OK ApproximateObfuscation.Pseudorandom.Generator.Column 13s
+OK BlackBoxHypothesis.ImpagliazzoWigderson.MildHardness 10s
+OK Shared.Cryptography.OneWay.HardCore 11s
+OK Shared.Probability.Extractors.Trevisan 15s
+OK BlackBoxHypothesis.Sizes 9s
+OK ApproximateObfuscation.Pseudorandom.Tables 12s
+OK ApproximateObfuscation.Hiding.Symbolic 17s
+OK ApproximateObfuscation.Pseudorandom.Stretch 7s
+OK ApproximateObfuscation.Extraction.Calls 7s
+OK ApproximateObfuscation.Pseudorandom.Generator.Staircase 11s
+OK BlackBoxHypothesis.ImpagliazzoWigderson.HardCore 9s
+OK ApproximateObfuscation.Background.Machines 14s
+OK ApproximateObfuscation.Pseudorandom.Tree 10s
+OK Shared.Probability.Extractors.Time 12s
+OK BlackBoxHypothesis.Family 11s
+OK ApproximateObfuscation.Pseudorandom.Generator 6s
+OK ApproximateObfuscation.Extraction.Nonces 8s
+OK ApproximateObfuscation.Hiding.Hit 18s
+OK ApproximateObfuscation.Background.Runs 5s
+OK BlackBoxHypothesis.Tests 9s
+OK BlackBoxHypothesis.ImpagliazzoWigderson.Designs 10s
+OK BlackBoxHypothesis.ImpagliazzoWigderson.Shifts 8s
+OK ApproximateObfuscation.Construction.Efficiency 7s
+OK Shared.Complexity.Classes.OracleClasses 7s
+OK ApproximateObfuscation.Pseudorandom 8s
+OK ApproximateObfuscation.Extraction.Voting 9s
+OK BlackBoxHypothesis.Answers 4s
+OK BlackBoxHypothesis.ImpagliazzoWigderson.Generator 10s
+OK BlackBoxHypothesis.Property 14s
+OK ApproximateObfuscation.Extraction.Network 10s
+OK ApproximateObfuscation.Hiding.Keys 16s
+OK BlackBoxHypothesis.ImpagliazzoWigderson.Enumeration 7s
+OK ApproximateObfuscation.Extraction.Lists 8s
+OK BlackBoxHypothesis.Hard 12s
+OK BlackBoxHypothesis.QueryAlgorithms 13s
+OK BlackBoxHypothesis.RunningTests 8s
+OK BlackBoxHypothesis.Satisfiability 5s
+OK BlackBoxHypothesis.ImpagliazzoWigderson 13s
+OK Shared.Cryptography.Sanity 6s
+OK ApproximateObfuscation.Hiding.Games 9s
+OK ApproximateObfuscation.Extraction.Extractor 9s
+OK BlackBoxHypothesis.Easy 8s
+OK BlackBoxHypothesis.ExponentialHardness 11s
+OK ApproximateObfuscation.Statements 4s
+OK ApproximateObfuscation.Extraction 11s
+OK BlackBoxHypothesis.Examples 14s
+OK ApproximateObfuscation.Construction.Errors 6s
+OK BlackBoxHypothesis.Statements 6s
+OK BlackBoxHypothesis.Discrepancy 5s
+OK ApproximateObfuscation.Hiding 7s
+OK BlackBoxHypothesis.FewQueries 6s
+OK ApproximateObfuscation.SingleQuery 7s
+OK BlackBoxHypothesis.Companion 4s
+OK BlackBoxHypothesis.Main 4s
+built 278 of 278 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.Probability.Definitions 7s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Complexity.Definitions.Netlist 7s
+OK Shared.Cryptography.Definitions.Attackers 7s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Complexity.Definitions.Satisfiability 5s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Complexity.Definitions.CircuitClasses 2s
+OK Shared.Complexity.Definitions.Promise 4s
+OK BlackBoxHypothesis.Definitions 3s
+OK BlackBoxHypothesis.Statements 2s
+built 20 of 20 modules
+TRUSTED 2 files, 221 lines
+LIBRARY 18 files, 1463 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS BlackBoxHypothesis.main_theorem : BlackBoxHypothesis.Statements.MainTheorem (3834 declarations replayed)
+PASS BlackBoxHypothesis.hypothesis_is_false : BlackBoxHypothesis.Statements.HypothesisIsFalse (30 declarations replayed)
+PASS BlackBoxHypothesis.nonuniform_theorem : BlackBoxHypothesis.Statements.NonuniformTheorem (67 declarations replayed)
+PASS BlackBoxHypothesis.np_is_then_hard : BlackBoxHypothesis.Statements.NPIsThenHard (28 declarations replayed)
+PASS BlackBoxHypothesis.false_if_exponentially_hard : BlackBoxHypothesis.Statements.FalseIfExponentiallyHard (39 declarations replayed)
+PASS BlackBoxHypothesis.satisfiability_is_then_hard : BlackBoxHypothesis.Statements.SatisfiabilityIsThenHard (11 declarations replayed)
+PASS BlackBoxHypothesis.false_if_satisfiability_is_easy : BlackBoxHypothesis.Statements.FalseIfSatisfiabilityIsEasy (44 declarations replayed)
+PASS BlackBoxHypothesis.only_time_is_saved : BlackBoxHypothesis.Statements.OnlyTimeIsSaved (183 declarations replayed)
+PASS BlackBoxHypothesis.discrepancy_sets_exist : BlackBoxHypothesis.Statements.DiscrepancySetsExist (2 declarations replayed)
+PASS BlackBoxHypothesis.explicit_discrepancy_sets : BlackBoxHypothesis.Statements.ExplicitDiscrepancySets (2 declarations replayed)
+PASS BlackBoxHypothesis.rising_thresholds : BlackBoxHypothesis.Statements.RisingThresholds (2 declarations replayed)
+PASS BlackBoxHypothesis.tests_can_be_run : BlackBoxHypothesis.Statements.TestsCanBeRun (4 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.singleQueryFamily [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.exists_family [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExtractableFamily.Matches.extracted [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExtractableFamily.Matches.unique [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExtractableFamily.mem_P [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExtractableFamily.mem_PPoly [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExtractableFamily.not_hasBlackBoxAlgorithm [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExtractableFamily.not_hasBlackBoxAlgorithmWithAdvice [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExtractableFamily.decidableInFewQueries [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.DecidableInFewQueries.sensitivity_le (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExponentiallyHardOneWayFunctionExists.oneWayFunctionExists (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ExponentiallyHardOneWayFunctionExists.eRequiresExponentialCircuits (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.oneWayFunctionsExist_of_circuits (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.isSemantic_acceptsZero [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.acceptsZero_mem_P [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.hasBlackBoxAlgorithm_acceptsZero [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.HasBlackBoxAlgorithm.mem_BPP (24 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.HasBlackBoxAlgorithm.withAdvice (1 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.hasBlackBoxAlgorithm_iff (1 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.hasBlackBoxAlgorithm_iff_codeLength (19 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.hasBlackBoxAlgorithmWithAdvice_of_codeLength (2 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.exists_codeLength_le (0 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.hasBlackBoxAlgorithm_chainIn [3 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.hasBlackBoxAlgorithmWithAdvice_of_oracleCircuits (37 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.decidableInFewQueries_acceptsZero (1 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.sensitivity_zeroFunction [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.not_decidableInFewQueries_satisfiable (1 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.exists_language_requiring_exponential_circuits (10 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ERequiresExponentialCircuits.not_E_subset_PPoly (1 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.DiscrepancySets.IsExplicit.BPP_subset_P (1 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.ERequiresExponentialCircuits.P_eq_BPP (2 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.not_hides_constantFamily [38 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY BlackBoxHypothesis.exists_circuit_for_circuitSAT (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 0fd1837a4797496e passed

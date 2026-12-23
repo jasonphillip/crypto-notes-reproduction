@@ -1,0 +1,104 @@
+# lean exit status 0
+# theorems asked: 14
+'ReversibleCircuits.allToAll_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.AllToAllGap : Prop :=
+∀ (n t : ℕ),
+  ReversibleCircuits.InRange n t →
+    ReversibleCircuits.spectralGap (ReversibleCircuits.allToAll n) t ∈ Set.Icc (1 / (4 * ↑n + 128)) (3 / ↑n)
+'ReversibleCircuits.allToAll_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.AllToAllCount : Prop :=
+ReversibleCircuits.HasTightGateCount ReversibleCircuits.allToAll
+'ReversibleCircuits.explicit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.ExplicitCount : Prop :=
+∀ (n t : ℕ),
+  ReversibleCircuits.InRange n t →
+    ∀ (s : ℝ),
+      0 < s →
+        ∀ (r : ℕ),
+          have close :=
+            ReversibleCircuits.PointwiseClose (ReversibleCircuits.circuit (ReversibleCircuits.allToAll n) r) t
+              (2 ^ (-s));
+          have j := min t (2 ^ n / 2) / 2;
+          (Real.log 2 * (4 * ↑n + 128) * (↑n * ↑t + s) ≤ ↑r → close) ∧
+            (close → (↑n - 3) / 3 * Real.log 2 * max s ((↑n - 1) * ↑j - 1) ≤ ↑r)
+'ReversibleCircuits.widthTwo_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.WidthTwoGap : Prop :=
+∀ (n t : ℕ),
+  ReversibleCircuits.InRange n t →
+    ReversibleCircuits.spectralGap (ReversibleCircuits.widthTwo n) t ∈ Set.Icc (1 / (4 * ↑n + 128)) (1 / ↑n)
+'ReversibleCircuits.nearestNeighbour_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.NearestNeighbourGap : Prop :=
+∀ (n t : ℕ),
+  ReversibleCircuits.InRange n t →
+    ReversibleCircuits.spectralGap (ReversibleCircuits.nearestNeighbour n) t ∈
+      Set.Icc (1 / 10 ^ 4 / (↑n - 2)) (1 / (↑n - 2))
+'ReversibleCircuits.brickwork_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.BrickworkGap : Prop :=
+∀ (n t : ℕ),
+  ReversibleCircuits.InRange n t →
+    ReversibleCircuits.biasNorm (ReversibleCircuits.brickwork n) t ^ 2 ≤ 1 / (1 + 1 / 10 ^ 4 / 16)
+'ReversibleCircuits.widthTwo_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.WidthTwoCount : Prop :=
+ReversibleCircuits.HasTightGateCount ReversibleCircuits.widthTwo
+'ReversibleCircuits.nearestNeighbour_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.NearestNeighbourCount : Prop :=
+ReversibleCircuits.HasTightGateCount ReversibleCircuits.nearestNeighbour
+'ReversibleCircuits.brickwork_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.BrickworkDepth : Prop :=
+∃ c C,
+  0 < c ∧
+    ∀ (n t : ℕ),
+      ReversibleCircuits.InRange n t →
+        2 ≤ t →
+          ∀ (s : ℝ),
+            0 < s →
+              ∀ (r : ℕ),
+                (C * (↑n * ↑t + s) ≤ ↑r →
+                    ReversibleCircuits.PointwiseClose (ReversibleCircuits.circuit (ReversibleCircuits.brickwork n) r) t
+                      (2 ^ (-s))) ∧
+                  (ReversibleCircuits.PointwiseClose (ReversibleCircuits.circuit (ReversibleCircuits.brickwork n) r) t
+                      (2 ^ (-s)) →
+                    c * (↑n * ↑t) ≤ ↑r)
+'ReversibleCircuits.fools_attackers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.FoolsAttackers : Prop :=
+∀ (n t : ℕ) (μ : ReversibleCircuits.RandomPerm n) (ε : ℝ),
+  t ≤ 2 ^ n →
+    0 ≤ ε →
+      ReversibleCircuits.PointwiseClose μ t ε →
+        Cryptography.QueryIndist t ε (Law.map μ Cryptography.bothWays)
+          (Cryptography.idealPermutation (ReversibleCircuits.Str n))
+'ReversibleCircuits.no_gap_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.NoGapBeyond : Prop :=
+∀ (n t : ℕ), 4 ≤ n → t = 2 ^ n - 1 ∨ t = 2 ^ n → ReversibleCircuits.spectralGap (ReversibleCircuits.allToAll n) t = 0
+'ReversibleCircuits.moment_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.MomentGap : Prop :=
+∀ (n t : ℕ),
+  14 ≤ n →
+    have even := law fun π => ↑π;
+    ‖Matrix.toEuclideanCLM
+          (ReversibleCircuits.transition (ReversibleCircuits.allToAll n) t - ReversibleCircuits.transition even t)‖ ≤
+      1 - 1 / (4 * ↑n + 128)
+'ReversibleCircuits.mostlyAffine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.MostlyAffineGap : Prop :=
+∀ (n t : ℕ),
+  ReversibleCircuits.InRange n t →
+    1 / (4 * ↑n + 128) ≤ ReversibleCircuits.spectralGap (ReversibleCircuits.mostlyAffine n (60 / (2 * ↑n + 64))) t
+'ReversibleCircuits.neighbourFlip_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ReversibleCircuits.NeighbourFlipGap : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (n t : ℕ),
+      ReversibleCircuits.InRange (n + 3) t →
+        have T := ReversibleCircuits.transition (ReversibleCircuits.neighbourFlip n) t;
+        (∀ (f : ReversibleCircuits.Tuple (n + 3) t → ℝ),
+            ReversibleCircuits.IsBias f → f ⬝ᵥ T.mulVec f ≤ (1 - c / (↑n + 3)) * f ⬝ᵥ f) ∧
+          (∃ f, ReversibleCircuits.IsBias f ∧ f ≠ 0 ∧ T.mulVec f = (1 - 1 / (2 * (↑n + 3))) • f) ∧
+            have sets := Finset.powersetCard t Finset.univ;
+            have step := fun F S =>
+              (ReversibleCircuits.neighbourFlip n).ex fun π => F (Finset.map (Equiv.toEmbedding π) S);
+            (∀ (F : Finset (ReversibleCircuits.Str (n + 3)) → ℝ),
+                ∑ S ∈ sets, F S = 0 → ∑ S ∈ sets, F S * step F S ≤ (1 - c / (↑n + 3)) * ∑ S ∈ sets, F S * F S) ∧
+              ∃ F,
+                ∑ S ∈ sets, F S = 0 ∧
+                  (∃ S ∈ sets, F S ≠ 0) ∧
+                    ∀ (S : Finset (ReversibleCircuits.Str (n + 3))), step F S = (1 - 1 / (2 * (↑n + 3))) * F S

@@ -1,0 +1,60 @@
+# lean exit status 0
+# theorems asked: 6
+'DepthThree.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthThree.MainTheorem : Prop :=
+∃ f,
+  DepthThree.IsExplicitCubic f ∧
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          2 ^ ((1 - ε) * √(↑n * Real.logb 2 ↑n) / 500) ≤ ↑(DepthThree.size 3 (f n)) ∧
+            ↑(DepthThree.size 3 (f n)) ≤ 2 ^ ((1 + ε) * √(↑n * Real.logb 2 ↑n))
+'DepthThree.every_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthThree.EveryDepth : Prop :=
+∀ (D : ℕ),
+  3 ≤ D →
+    ∃ f,
+      DepthThree.IsExplicitCubic f ∧
+        ∃ c C,
+          0 < c ∧
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              2 ^ (c * (↑n * Real.logb 2 ↑n) ^ (1 / (↑D - 1))) ≤ ↑(DepthThree.size D (f n)) ∧
+                ↑(DepthThree.size D (f n)) ≤ 2 ^ (C * (↑n * Real.logb 2 ↑n) ^ (1 / (↑D - 1)))
+'DepthThree.product_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthThree.ProductOfThree : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ᶠ (b : ℕ) in Filter.atTop,
+      have n := 4 * ↑b - 1;
+      2 ^ (c * √(n * Real.logb 2 n)) ≤ ↑(DepthThree.size 3 (DepthThree.tripleProduct b))
+'DepthThree.width_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthThree.WidthReduction : Prop :=
+∀ (m k j : ℕ) (p : ℝ) (g : (Fin m → Bool) → ℝ),
+  0 < p →
+    p < 1 →
+      2 ≤ j →
+        2 * Real.exp 1 * ↑k * (p / (1 - p)) ≤ ↑j →
+          DepthThree.cnfCorrelation k g ≤
+            2 *
+              (Complexity.randomRestriction (Fin m) p).ex fun ρ =>
+                DepthThree.cnfCorrelation (j - 1) fun x => g (ρ.fill x)
+'DepthThree.correlation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthThree.CorrelationBound : Prop :=
+∀ᶠ (r : ℕ) in Filter.atTop,
+  ∀ (m : ℕ),
+    ↑r ≤ ↑m ^ 0.52 →
+      1 - 2 ^ (-↑r ^ 1.9 / 20000) ≤
+        (unif (DepthThree.Pair r → DepthThree.𝔽₂)).pr fun a =>
+          ∀ (k : ℕ) (F : ProofSystems.CNF (Fin m)),
+            F.WidthAtMost k →
+              ↑k * ↑r ≤ ↑m * Real.logb 2 ↑r / 50 →
+                DepthThree.correlation (DepthThree.sign fun x => DepthThree.formOfParities m r (Sum.elim a x)) F.Holds ≤
+                  2 ^ (-↑r / 500)
+'DepthThree.size_of_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthThree.SizeOfForm : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∀ᶠ (m : ℕ) in Filter.atTop,
+      have s := ⌈√(↑m * Real.logb 2 ↑m) / 500⌉₊;
+      have f := DepthThree.formOfParities m (500 * (s + 4));
+      2 ^ s < DepthThree.size 3 f ∧ ↑(DepthThree.size 3 f) ≤ 2 ^ ((1 + ε) * √(↑m * Real.logb 2 ↑m))

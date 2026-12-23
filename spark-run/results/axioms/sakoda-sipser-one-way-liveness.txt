@@ -1,0 +1,77 @@
+# lean exit status 0
+# theorems asked: 15
+'TwoWayAutomata.liveness_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.LivenessLowerBound : Prop :=
+∀ (h : ℕ) [inst : NeZero h],
+  2 ≤ h →
+    ∀ Γ ⊇ TwoWayAutomata.fourLetters h,
+      ∀ (s : ℕ) (M : TwoWayAutomata.TwoDFA (↑Γ) (Fin s)), M.accepts = TwoWayAutomata.Live Γ → 2 ^ ((h - 2) / 7) ≤ 2 * s
+'TwoWayAutomata.better_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.BetterExponent : Prop :=
+∀ (h : ℕ) [inst : NeZero h],
+  2 ≤ h →
+    ∀ Γ ⊇ TwoWayAutomata.fourLetters h,
+      ∀ (s : ℕ) (M : TwoWayAutomata.TwoDFA (↑Γ) (Fin s)),
+        M.accepts = TwoWayAutomata.Live Γ → 2 ^ (2 * (↑h - 10) / 7 - 1) ≤ ↑s
+'TwoWayAutomata.liveness_by_guessing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.LivenessByGuessing : Prop :=
+∀ (h : ℕ) (Γ : Set (TwoWayAutomata.BoolMatrix (Fin h))),
+  (TwoWayAutomata.guessPath Subtype.val).accepts = TwoWayAutomata.Live Γ
+'TwoWayAutomata.exponential_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.ExponentialGap : Prop :=
+∃ c > 0,
+  ∀ (h : ℕ), ∃ N, ∀ (s : ℕ) (M : TwoWayAutomata.TwoDFA (Fin 4) (Fin s)), M.accepts = N.accepts → c * 2 ^ (↑h / 7) ≤ ↑s
+'TwoWayAutomata.exponential_gap_two_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.ExponentialGapTwoWay : Prop :=
+∃ c > 0,
+  ∀ (h : ℕ),
+    1 ≤ h → ∃ N, ∀ (s : ℕ) (M : TwoWayAutomata.TwoDFA (Fin 4) (Fin s)), M.accepts = N.accepts → c * 2 ^ (↑h / 7) ≤ ↑s
+'TwoWayAutomata.exponential_gap_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.ExponentialGapBinary : Prop :=
+∃ c > 0,
+  ∀ (n : ℕ), ∃ N, ∀ (s : ℕ) (M : TwoWayAutomata.TwoDFA (Fin 2) (Fin s)), M.accepts = N.accepts → c * 2 ^ (↑n / 21) ≤ ↑s
+'TwoWayAutomata.exponential_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.ExponentialSuffices : Prop :=
+∀ (α : Type) (h : ℕ) (N : NFA α (Fin h)), ∃ M, M.accepts = N.accepts
+'TwoWayAutomata.sakoda_sipser' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.SakodaSipser : Prop :=
+¬∃ p, ∀ (h : ℕ) (N : NFA (Fin 4) (Fin h)), ∃ s ≤ Polynomial.eval h p, ∃ M, M.accepts = N.accepts
+'TwoWayAutomata.sakoda_sipser_two_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.SakodaSipserTwoWay : Prop :=
+¬∃ p, ∀ (h : ℕ) (N : TwoWayAutomata.TwoNFA (Fin 4) (Fin h)), ∃ s ≤ Polynomial.eval h p, ∃ M, M.accepts = N.accepts
+'TwoWayAutomata.determinism_gives_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.DeterminismGivesEquations : Prop :=
+∀ (α : Type) (s : ℕ) (M : TwoWayAutomata.TwoDFA α (Fin s)), ∃ S, ∀ (w : List α), S.Solvable w ↔ w ∉ M.accepts
+'TwoWayAutomata.equations_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.EquationsLowerBound : Prop :=
+∀ (h : ℕ) [inst : NeZero h],
+  2 ≤ h →
+    ∀ Γ ⊇ TwoWayAutomata.fourLetters h,
+      ∀ (d : ℕ) (S : TwoWayAutomata.LinearSystem TwoWayAutomata.𝔽₂ (↑Γ) (Fin d → TwoWayAutomata.𝔽₂)),
+        (∀ (w : List ↑Γ), S.Solvable w ↔ w ∉ TwoWayAutomata.Live Γ) → 2 ^ ((h - 2) / 7) ≤ d
+'TwoWayAutomata.short_words_automaton' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.ShortWordsAutomaton : Prop :=
+∃ C,
+  ∀ h ≥ 2,
+    ∀ n ≥ 2,
+      ∀ (Γ : Set (TwoWayAutomata.BoolMatrix (Fin h))),
+        ∃ s ≤ h ^ (C * Nat.log 2 n), ∃ M, ∀ (w : List ↑Γ), w.length ≤ n → (w ∈ M.accepts ↔ w ∈ TwoWayAutomata.Live Γ)
+'TwoWayAutomata.rational_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.RationalEquations : Prop :=
+∀ (h : ℕ) (Γ : Set (TwoWayAutomata.BoolMatrix (Fin h))), ∃ S, ∀ (w : List ↑Γ), S.Solvable w ↔ w ∉ TwoWayAutomata.Live Γ
+'TwoWayAutomata.short_words_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.ShortWordsMatrices : Prop :=
+∀ (h : ℕ) [inst : NeZero h],
+  ∀ n ≥ 1,
+    have d := h * n * (3 * n + 2);
+    ∃ ξ T,
+      ∀ (w : List ↑(TwoWayAutomata.fourLetters h)),
+        w.length ≤ n →
+          (w ∈ TwoWayAutomata.Live (TwoWayAutomata.fourLetters h) ↔ Matrix.vecMul ξ (List.map T w).prod ≠ 0)
+'TwoWayAutomata.short_words_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWayAutomata.ShortWordsEquations : Prop :=
+∃ C,
+  ∀ h ≥ 1,
+    ∀ n ≥ 1,
+      ∀ (Γ : Set (TwoWayAutomata.BoolMatrix (Fin h))),
+        ∃ d ≤ C * h ^ 3 * n ^ 2, ∃ S, ∀ (w : List ↑Γ), w.length ≤ n → (S.Solvable w ↔ w ∉ TwoWayAutomata.Live Γ)

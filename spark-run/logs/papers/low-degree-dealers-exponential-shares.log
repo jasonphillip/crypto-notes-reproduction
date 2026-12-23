@@ -1,0 +1,86 @@
+# 2026-12-23T01:15:04Z  check.py low-degree-dealers-exponential-shares  JOBS=4
+OK LowDegreeSharing.Tightness.Encodings 6s
+OK Shared.Probability.Entropy.Families 8s
+OK LowDegreeSharing.Background.CubePolynomials 9s
+OK LowDegreeSharing.Definitions 10s
+OK Shared.Probability.Coupling 7s
+OK LowDegreeSharing.LowerBound.Groups 7s
+OK LowDegreeSharing.Statements 7s
+OK Shared.Probability.Entropy.Shearer 10s
+OK LowDegreeSharing.LowerBound.RoughCopy 10s
+OK LowDegreeSharing.AlmostAll 8s
+OK LowDegreeSharing.Degree 8s
+OK LowDegreeSharing.Background.Shearer 13s
+OK LowDegreeSharing.Tightness.IndexPolynomials 8s
+OK LowDegreeSharing.LowerBound.Sampling 11s
+OK Shared.Probability.Fourier.TwoPoint 11s
+OK Shared.Probability.Fourier.Tensorization 7s
+OK LowDegreeSharing.LowerBound.Expansion 5s
+OK Shared.Probability.Fourier.Hypercontractivity 6s
+OK LowDegreeSharing.Tightness.MiddleLayers 11s
+OK LowDegreeSharing.LowerBound.Count 4s
+OK LowDegreeSharing.Tightness.Slices 10s
+OK LowDegreeSharing.Tightness.Perfect 4s
+OK LowDegreeSharing.Coins.Literals 11s
+OK Shared.Probability.Entropy.Fano 9s
+OK LowDegreeSharing.Tightness 10s
+OK LowDegreeSharing.LowerBound 15s
+OK LowDegreeSharing.Background.OneWayIndex 7s
+OK LowDegreeSharing.Coins 13s
+OK LowDegreeSharing.Tightness.TwoServers 14s
+OK LowDegreeSharing.Disclosure 9s
+OK LowDegreeSharing.Sanity 16s
+OK LowDegreeSharing.Examples 9s
+OK LowDegreeSharing 5s
+built 79 of 79 modules
+OK Shared.Algebra.MvPolynomial.Defs 9s
+OK Shared.Probability.Definitions 11s
+OK LowDegreeSharing.Definitions 6s
+OK LowDegreeSharing.Statements 6s
+built 4 of 4 modules
+TRUSTED 2 files, 335 lines
+LIBRARY 2 files, 241 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS LowDegreeSharing.exponential_shares : LowDegreeSharing.ExponentialShares (509 declarations replayed)
+PASS LowDegreeSharing.exponent_is_tight : LowDegreeSharing.ExponentIsTight (303 declarations replayed)
+PASS LowDegreeSharing.explicit_lower_bound : LowDegreeSharing.ExplicitLowerBound (0 declarations replayed)
+PASS LowDegreeSharing.hundred_parties : LowDegreeSharing.HundredParties (49 declarations replayed)
+PASS LowDegreeSharing.few_short_schemes : LowDegreeSharing.FewShortSchemes (0 declarations replayed)
+PASS LowDegreeSharing.superpolynomial_shares : LowDegreeSharing.SuperpolynomialShares (9 declarations replayed)
+PASS LowDegreeSharing.short_shares_need_high_degree : LowDegreeSharing.ShortSharesNeedHighDegree (5 declarations replayed)
+PASS LowDegreeSharing.quasipolynomial_shares_need_high_degree : LowDegreeSharing.QuasipolynomialSharesNeedHighDegree (4 declarations replayed)
+PASS LowDegreeSharing.cheap_sharing_needs_long_secrets : LowDegreeSharing.CheapSharingNeedsLongSecrets (3 declarations replayed)
+PASS LowDegreeSharing.disclosure_lower_bound : LowDegreeSharing.DisclosureLowerBound (79 declarations replayed)
+PASS LowDegreeSharing.disclosure_is_tight : LowDegreeSharing.DisclosureIsTight (11 declarations replayed)
+PASS LowDegreeSharing.coins_lower_bound : LowDegreeSharing.CoinsLowerBound (194 declarations replayed)
+PASS LowDegreeSharing.polynomials_have_low_degree : LowDegreeSharing.PolynomialsHaveLowDegree (2 declarations replayed)
+PASS LowDegreeSharing.kinds_of_dealers : LowDegreeSharing.KindsOfDealers (12 declarations replayed)
+PASS LowDegreeSharing.polynomials_in_coins : LowDegreeSharing.PolynomialsInCoins (15 declarations replayed)
+PASS LowDegreeSharing.linear_schemes_exist : LowDegreeSharing.LinearSchemesExist (2 declarations replayed)
+PASS LowDegreeSharing.index_functions_exist : LowDegreeSharing.IndexFunctionsExist (2 declarations replayed)
+PASS LowDegreeSharing.no_exact_short_seed : LowDegreeSharing.NoExactShortSeed (21 declarations replayed)
+PASS LowDegreeSharing.sign_has_no_degree : LowDegreeSharing.SignHasNoDegree (2 declarations replayed)
+PROOF-ONLY LowDegreeSharing.pr_not_roughCopy [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LowDegreeSharing.DegreeLE.comp_affine [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LowDegreeSharing.exists_cyclicProduct [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LowDegreeSharing.card_groupTuples_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LowDegreeSharing.ex_copyError_coins [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LowDegreeSharing.almostAll_close_sizes (0 declarations replayed)
+PROOF-ONLY LowDegreeSharing.extraBits_perfect (1 declarations replayed)
+PROOF-ONLY LowDegreeSharing.AlmostAll.not_compl (1 declarations replayed)
+PROOF-ONLY LowDegreeSharing.Scheme.Realizes.unique (2 declarations replayed)
+PROOF-ONLY LowDegreeSharing.Disclosure.Realizes.unique (1 declarations replayed)
+PROOF-ONLY LowDegreeSharing.additive_realizes_both [3 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY LowDegreeSharing.shamir_realizes [2 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY LowDegreeSharing.Disclosure.exists_linear (1 declarations replayed)
+PROOF-ONLY LowDegreeSharing.Reveals.of_randomized (2 declarations replayed)
+PROOF-ONLY LowDegreeSharing.product_has_degree_two (1 declarations replayed)
+PROOF-ONLY LowDegreeSharing.quadratic_beats_linear (2 declarations replayed)
+PROOF-ONLY LowDegreeSharing.Disclosure.serversHaveDegree_of_polynomial (1 declarations replayed)
+PROOF-ONLY LowDegreeSharing.Scheme.hasDegree_of_parts (1 declarations replayed)
+PROOF-ONLY LowDegreeSharing.signs_need_coins [2 declarations outside the trusted modules] (10 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main ba202bc44017c220 passed

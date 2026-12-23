@@ -1,0 +1,127 @@
+# lean exit status 0
+# theorems asked: 17
+'GroupDiameter.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.DiameterBound : Prop :=
+∃ C,
+  ∀ n ≥ 3,
+    ∀ (G : Subgroup (Equiv.Perm (Fin n))),
+      G = ⊤ ∨ G = alternatingGroup (Fin n) →
+        ∀ (S : Set (Equiv.Perm (Fin n))),
+          Subgroup.closure S = G →
+            ∀ g ∈ G, GroupDiameter.IsProductOfAtMost (Real.exp (C * Real.log ↑n ^ 3 / Real.log (Real.log ↑n))) S g
+'GroupDiameter.cayley_diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.CayleyDiameterBound : Prop :=
+∃ C,
+  ∀ n ≥ 3,
+    (∀ (S : Set (Equiv.Perm (Fin n))),
+        Subgroup.closure S = ⊤ →
+          (SimpleGraph.mulCayley S).ediam ≤ ↑⌊Real.exp (C * Real.log ↑n ^ 3 / Real.log (Real.log ↑n))⌋₊) ∧
+      ∀ (S : Set ↥(alternatingGroup (Fin n))),
+        Subgroup.closure S = ⊤ →
+          (SimpleGraph.mulCayley S).ediam ≤ ↑⌊Real.exp (C * Real.log ↑n ^ 3 / Real.log (Real.log ↑n))⌋₊
+'GroupDiameter.collisions_measure_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.CollisionsMeasureUniformity : Prop :=
+∀ (n t : ℕ) [inst : Nonempty (GroupDiameter.Tuple n t)] (μ : Law (Equiv.Perm (Fin n))),
+  1 ≤ GroupDiameter.collisions t μ ∧
+    (GroupDiameter.collisions t μ = 1 ↔
+        ∀ (x : GroupDiameter.Tuple n t), (μ.map fun x_1 => x_1 • x) = unif (GroupDiameter.Tuple n t)) ∧
+      GroupDiameter.collisions t μ - 1 =
+        (unif (GroupDiameter.Tuple n t)).ex fun x => chiSq (μ.map fun x_1 => x_1 • x) (unif (GroupDiameter.Tuple n t))
+'GroupDiameter.collisions_count_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.CollisionsCountOrbits : Prop :=
+∀ (n t : ℕ) (G : Subgroup (Equiv.Perm (Fin n))),
+  GroupDiameter.collisions t (GroupDiameter.unifSubgroup G) =
+    ↑(Nat.card (MulAction.orbitRel.Quotient (↥G) (GroupDiameter.Tuple n t)))
+'GroupDiameter.few_points_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.FewPointsMix : Prop :=
+∀ (n t : ℕ) (S : Finset (Equiv.Perm (Fin n))) (one_mem : 1 ∈ S),
+  t ≤ n →
+    MulAction.IsMultiplyPretransitive (↥(Subgroup.closure ↑S)) (Fin n) t →
+      GroupDiameter.Mixes (unifOn S ⋯ ^ (S.card ^ 2 * n ^ (4 * t))) t
+'GroupDiameter.some_walk_mixes_few_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.SomeWalkMixesFewPoints : Prop :=
+∀ (n t : ℕ) (S : Set (Equiv.Perm (Fin n))),
+  1 ≤ t →
+    t ≤ n →
+      MulAction.IsMultiplyPretransitive (↥(Subgroup.closure S)) (Fin n) t →
+        ∃ μ, ↑μ.support ⊆ insert 1 S ∧ GroupDiameter.Mixes (μ ^ n ^ (4 * t + 4)) t
+'GroupDiameter.threshold_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.ThresholdOrder : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ∀ t ≤ n,
+    (GroupDiameter.PastThreshold n t → Real.log ↑n ^ 2 / Real.log (Real.log ↑n) ≤ ↑t) ∧
+      (10 ^ 6 * (Real.log ↑n ^ 2 / Real.log (Real.log ↑n)) ≤ ↑t → GroupDiameter.PastThreshold n t)
+'GroupDiameter.doubling_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.DoublingTheorem : Prop :=
+∀ (n t : ℕ) (μ₁ μ₂ : Law (Equiv.Perm (Fin n))),
+  GroupDiameter.PastThreshold n t →
+    3 * t ≤ n →
+      GroupDiameter.Mixes μ₁ t →
+        GroupDiameter.Mixes μ₂ t → GroupDiameter.collisions (GroupDiameter.afterDoubling n t) (μ₁ * μ₂) ≤ 1 + 3 / ↑t
+'GroupDiameter.doubling_mixes_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.DoublingMixesMore : Prop :=
+∀ (n t : ℕ) (μ₁ μ₂ : Law (Equiv.Perm (Fin n))),
+  GroupDiameter.PastThreshold n t →
+    3 * t ≤ n →
+      GroupDiameter.Mixes μ₁ t →
+        GroupDiameter.Mixes μ₂ t →
+          GroupDiameter.Mixes (μ₁ * μ₂) (GroupDiameter.afterDoubling n t) ∧
+            ↑t + ↑t * Real.log ↑t / (41 * Real.log ↑n) ≤ ↑(GroupDiameter.afterDoubling n t)
+'GroupDiameter.third_of_the_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.ThirdOfThePoints : Prop :=
+∀ (n t : ℕ) (μs : List (Law (Equiv.Perm (Fin n)))),
+  GroupDiameter.PastThreshold n t →
+    (∀ μ ∈ μs, GroupDiameter.Mixes μ t) →
+      (Real.log ↑n / Real.log ↑t) ^ (30 * Real.log ↑n) ≤ ↑μs.length → GroupDiameter.Mixes μs.prod (n / 3)
+'GroupDiameter.third_to_whole_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.ThirdToWholeGroup : Prop :=
+∃ r ≥ 1,
+  ∃ C,
+    ∀ n ≥ 1,
+      ∀ (μs : List (Law (Equiv.Perm (Fin n)))),
+        (∀ μ ∈ μs, GroupDiameter.Mixes μ (n / 3)) → r ≤ μs.length → GroupDiameter.UniformUpToSign (C / ↑n) μs.prod
+'GroupDiameter.whole_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.WholeGroup : Prop :=
+∃ C,
+  ∀ (n t : ℕ) (μs : List (Law (Equiv.Perm (Fin n)))),
+    GroupDiameter.PastThreshold n t →
+      (∀ μ ∈ μs, GroupDiameter.Mixes μ t) →
+        C * (Real.log ↑n / Real.log ↑t) ^ (30 * Real.log ↑n) ≤ ↑μs.length →
+          GroupDiameter.UniformUpToSign (C / ↑n) μs.prod
+'GroupDiameter.diameter_from_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.DiameterFromMixing : Prop :=
+∃ C,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (S : Set (Equiv.Perm (Fin n))) (μ : Law (Equiv.Perm (Fin n))) (t m : ℕ),
+      ↑μ.support ⊆ insert 1 S →
+        GroupDiameter.PastThreshold n t →
+          1 ≤ m →
+            GroupDiameter.Mixes (μ ^ m) t →
+              ∀ g ∈ Subgroup.closure S, GroupDiameter.IsProductOfAtMost (↑n ^ (C * Real.log (Real.log ↑n)) * ↑m) S g
+'GroupDiameter.jordan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.JordanBound : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ∀ (t : ℕ) (G : Subgroup (Equiv.Perm (Fin n))),
+    GroupDiameter.PastThreshold n t → MulAction.IsMultiplyPretransitive (↥G) (Fin n) t → alternatingGroup (Fin n) ≤ G
+'GroupDiameter.affine_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.AffineExample : Prop :=
+∀ d ≥ 4,
+  ∀ (e : Fin (2 ^ d) ≃ (Fin d → ZMod 2)),
+    have μ := GroupDiameter.unifSubgroup (GroupDiameter.affineGroup e);
+    GroupDiameter.collisions 3 μ = 1 ∧
+      GroupDiameter.collisions 4 μ = 2 ∧ ∀ r ≥ 1, GroupDiameter.collisions 5 (μ ^ r) = 6
+'GroupDiameter.threshold_is_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.ThresholdIsNeeded : Prop :=
+∀ d ≥ 4,
+  ∀ (e : Fin (2 ^ d) ≃ (Fin d → ZMod 2)),
+    have μ := GroupDiameter.unifSubgroup (GroupDiameter.affineGroup e);
+    (∀ t ≤ 4, GroupDiameter.Mixes μ t) ∧ ∀ (r : ℕ), ∀ ε < 1, ¬GroupDiameter.UniformUpToSign ε (μ ^ r)
+'GroupDiameter.diameter_if_logarithmic_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GroupDiameter.DiameterIfLogarithmicThreshold : Prop :=
+GroupDiameter.LogarithmicThreshold →
+  ∃ C,
+    ∀ n ≥ 3,
+      ∀ (G : Subgroup (Equiv.Perm (Fin n))),
+        G = ⊤ ∨ G = alternatingGroup (Fin n) →
+          ∀ (S : Set (Equiv.Perm (Fin n))),
+            Subgroup.closure S = G → ∀ g ∈ G, GroupDiameter.IsProductOfAtMost (Real.exp (C * Real.log ↑n ^ 2)) S g

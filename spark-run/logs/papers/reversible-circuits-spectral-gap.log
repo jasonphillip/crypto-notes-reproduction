@@ -1,0 +1,113 @@
+# 2026-12-23T01:03:34Z  check.py reversible-circuits-spectral-gap  JOBS=4
+OK Shared.Algebra.Groups.Actions 3s
+OK Shared.Algebra.Groups.Permutations 3s
+OK ReversibleCircuits.Definitions 4s
+OK ReversibleCircuits.Background.Projections 5s
+OK Shared.Algebra.Groups.Sign 2s
+OK ReversibleCircuits.Adding 3s
+OK Shared.Algebra.Groups.PermCounting 4s
+OK Shared.Cryptography.Ideal.Adaptive 4s
+OK Shared.Algebra.Groups.Primitive 3s
+OK ReversibleCircuits.Statements 4s
+OK ReversibleCircuits.Averaging 6s
+OK Shared.Cryptography.Ideal.RandomOracle 5s
+OK Shared.Algebra.Groups.Alternating 4s
+OK Shared.Probability.MarkovChain 4s
+OK ReversibleCircuits.Gap 6s
+OK Shared.Cryptography.Ideal.Permutations 8s
+OK ReversibleCircuits.Gates 12s
+OK ReversibleCircuits.Ring.Moves 9s
+OK ReversibleCircuits.FirstBit 13s
+OK ReversibleCircuits.Ring.Generation 11s
+OK ReversibleCircuits.Counts.Closeness 10s
+OK ReversibleCircuits.Ring.Neighbours 14s
+OK ReversibleCircuits.FoldedRing 19s
+OK ReversibleCircuits.Ring 12s
+OK ReversibleCircuits.Moments 18s
+OK ReversibleCircuits.Counts.Enough 13s
+OK ReversibleCircuits.Counts.Necessary 19s
+OK ReversibleCircuits.BackToGates 17s
+OK ReversibleCircuits.Line 16s
+OK ReversibleCircuits.Comparison 12s
+OK ReversibleCircuits.Flips 18s
+OK ReversibleCircuits.Main 11s
+OK ReversibleCircuits.Sanity 15s
+built 89 of 89 modules
+OK Shared.Probability.Definitions 8s
+OK ReversibleCircuits.Definitions 9s
+OK Shared.Cryptography.Definitions.Queries 9s
+OK ReversibleCircuits.Statements 9s
+built 4 of 4 modules
+TRUSTED 2 files, 262 lines
+LIBRARY 2 files, 287 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS ReversibleCircuits.allToAll_gap : ReversibleCircuits.AllToAllGap (826 declarations replayed)
+PASS ReversibleCircuits.allToAll_count : ReversibleCircuits.AllToAllCount (81 declarations replayed)
+PASS ReversibleCircuits.explicit_count : ReversibleCircuits.ExplicitCount (2 declarations replayed)
+PASS ReversibleCircuits.widthTwo_gap : ReversibleCircuits.WidthTwoGap (7 declarations replayed)
+PASS ReversibleCircuits.nearestNeighbour_gap : ReversibleCircuits.NearestNeighbourGap (83 declarations replayed)
+PASS ReversibleCircuits.brickwork_gap : ReversibleCircuits.BrickworkGap (24 declarations replayed)
+PASS ReversibleCircuits.widthTwo_count : ReversibleCircuits.WidthTwoCount (3 declarations replayed)
+PASS ReversibleCircuits.nearestNeighbour_count : ReversibleCircuits.NearestNeighbourCount (4 declarations replayed)
+PASS ReversibleCircuits.brickwork_depth : ReversibleCircuits.BrickworkDepth (9 declarations replayed)
+PASS ReversibleCircuits.fools_attackers : ReversibleCircuits.FoolsAttackers (79 declarations replayed)
+PASS ReversibleCircuits.no_gap_beyond : ReversibleCircuits.NoGapBeyond (24 declarations replayed)
+PASS ReversibleCircuits.moment_gap : ReversibleCircuits.MomentGap (36 declarations replayed)
+PASS ReversibleCircuits.mostlyAffine_gap : ReversibleCircuits.MostlyAffineGap (35 declarations replayed)
+PASS ReversibleCircuits.neighbourFlip_gap : ReversibleCircuits.NeighbourFlipGap (51 declarations replayed)
+PROOF-ONLY ReversibleCircuits.WireRing.half_le_sum_loss [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.gap_of_neighbours [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.WireRing.gap_of_pair [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.WireRing.generated_eq [22 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ReversibleCircuits.exists_foldedRing [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.gate_eq_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.randomGateAt_eq [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.transition_mulVec_mass (3 declarations replayed)
+PROOF-ONLY ReversibleCircuits.transition_circuit (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.transition_unif_apply (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.isAffine_iff (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.biasNorm_le_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.posSemidef_groupWalk [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.le_spectralGap_iff [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ReversibleCircuits.spectralGap_nonneg (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.spectralGap_unif (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.spectralGap_pure (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.spectralGap_succ_le (5 declarations replayed)
+PROOF-ONLY ReversibleCircuits.closure_gates (5 declarations replayed)
+PROOF-ONLY ReversibleCircuits.hasSpectralGap [2 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY ReversibleCircuits.le_spectralGap [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.WireRing.alternatingGroup_le [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.CanAdd.commutator [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.WireRing.half_le_sum_loss_gates [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.half_le_meanLoss [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.le_sum_loss_brick [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.detectability [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.transition_brickwork [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.hasSlowBias_of_touches [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.pointwiseClose_of_gap (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.MissesAWire.le_steps [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.missesAWire_widthTwo [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.missesAWire_nearestNeighbour [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.closure_isLocal [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.allToAll_eq [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.widthTwo_eq [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.nearestNeighbour_eq [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.gate_controlledFlip (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.pointwiseClose_unif (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.not_pointwiseClose_pure (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.spectralGap_affine (5 declarations replayed)
+PROOF-ONLY ReversibleCircuits.isSymm_neighbourFlip (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.flipAt_apply (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.le_spectralGap_allToAll_of_hasDepth [4 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY ReversibleCircuits.le_spectralGap_nearestNeighbour_of_hasDepth [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ReversibleCircuits.mem_brickOrder [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.nodup_brickOrder [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.mostlyAffine_eq [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ReversibleCircuits.hasDepth_brickwork [5 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY ReversibleCircuits.norm_sub_unif (1 declarations replayed)
+PROOF-ONLY ReversibleCircuits.norm_sub_alternating_le [2 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 54b63a65480522cb passed

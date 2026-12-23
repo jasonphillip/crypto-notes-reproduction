@@ -1,0 +1,121 @@
+# 2026-12-23T01:11:29Z  check.py symmetric-group-diameter  JOBS=4
+OK Shared.Algebra.Representations.Young.Defs 22s
+OK Shared.Algebra.Representations.Defs 30s
+OK Shared.LinearAlgebra.TraceNorm 43s
+OK Shared.Algebra.Representations.Young.Diagrams 20s
+OK Shared.Algebra.Representations.Basic 18s
+OK Shared.LinearAlgebra.MinMax 51s
+OK Shared.Algebra.Representations.Young.Tableaux 14s
+OK Shared.Algebra.Representations.Young.Coxeter 16s
+OK Shared.LinearAlgebra.VonNeumann 24s
+OK Shared.Algebra.Representations.ToRepresentation 27s
+OK Shared.Algebra.Representations.Young.SumOfSquares 21s
+OK Shared.Algebra.Representations.Young.OrthogonalForm 26s
+OK Shared.Algebra.Representations.Young.FirstRow 11s
+OK Shared.Algebra.Representations.Young.JucysMurphy 6s
+OK Shared.LinearAlgebra.Schatten 21s
+OK GroupDiameter.Definitions 6s
+OK Shared.Algebra.Groups.Cycles 7s
+OK Shared.Algebra.Representations.Schur 22s
+OK GroupDiameter.Statements 8s
+OK GroupDiameter.Background.Permutations 8s
+OK GroupDiameter.Background.Matrices 12s
+OK Shared.Algebra.Representations.Orthogonality 11s
+OK Shared.Algebra.Representations.Young.Dimensions 6s
+OK GroupDiameter.Threshold 8s
+OK GroupDiameter.Fourier 8s
+OK Shared.Algebra.Representations.Decomposition 8s
+OK GroupDiameter.Background.Binomials 7s
+OK GroupDiameter.Sign 7s
+OK Shared.Algebra.Groups.WordLength 7s
+OK Shared.Algebra.Groups.Index 6s
+OK Shared.Algebra.Representations.Plancherel 11s
+OK Shared.Probability.Divergence.ChangeOfMeasure 8s
+OK GroupDiameter.Background.Words 6s
+OK Shared.Algebra.Representations.Young.Specht 6s
+OK Shared.Probability.Divergence.KullbackLeibler 8s
+OK GroupDiameter.Halves 7s
+OK Shared.Algebra.Representations.Young.Tuples 8s
+OK Shared.Algebra.Representations.Young.LeastDimension 4s
+OK GroupDiameter.Tuples 6s
+OK Shared.Probability.Divergence.ChiSquared 14s
+OK GroupDiameter.Collisions 7s
+OK GroupDiameter.Levels 12s
+OK GroupDiameter.FewPoints 13s
+OK GroupDiameter.TwistedTraces 16s
+OK GroupDiameter.AddingEntries 8s
+OK GroupDiameter.Doubling 11s
+OK GroupDiameter.Regular 13s
+OK GroupDiameter.Third 10s
+OK GroupDiameter.WholeGroup 8s
+OK GroupDiameter.Diameter 11s
+OK GroupDiameter.Subgroups 11s
+OK GroupDiameter.AffineGroup 15s
+OK GroupDiameter.Sanity 10s
+OK GroupDiameter.Main 5s
+built 99 of 99 modules
+OK Shared.Probability.Definitions 7s
+OK GroupDiameter.Definitions 9s
+OK Shared.Probability.Entropy.Definitions 10s
+OK GroupDiameter.Statements 6s
+built 4 of 4 modules
+TRUSTED 2 files, 223 lines
+LIBRARY 2 files, 277 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS GroupDiameter.diameter_bound : GroupDiameter.DiameterBound (1453 declarations replayed)
+PASS GroupDiameter.cayley_diameter_bound : GroupDiameter.CayleyDiameterBound (5 declarations replayed)
+PASS GroupDiameter.collisions_measure_uniformity : GroupDiameter.CollisionsMeasureUniformity (23 declarations replayed)
+PASS GroupDiameter.collisions_count_orbits : GroupDiameter.CollisionsCountOrbits (18 declarations replayed)
+PASS GroupDiameter.few_points_mix : GroupDiameter.FewPointsMix (3 declarations replayed)
+PASS GroupDiameter.some_walk_mixes_few_points : GroupDiameter.SomeWalkMixesFewPoints (0 declarations replayed)
+PASS GroupDiameter.threshold_order : GroupDiameter.ThresholdOrder (0 declarations replayed)
+PASS GroupDiameter.doubling_theorem : GroupDiameter.DoublingTheorem (0 declarations replayed)
+PASS GroupDiameter.doubling_mixes_more : GroupDiameter.DoublingMixesMore (3 declarations replayed)
+PASS GroupDiameter.third_of_the_points : GroupDiameter.ThirdOfThePoints (0 declarations replayed)
+PASS GroupDiameter.third_to_whole_group : GroupDiameter.ThirdToWholeGroup (0 declarations replayed)
+PASS GroupDiameter.whole_group : GroupDiameter.WholeGroup (0 declarations replayed)
+PASS GroupDiameter.diameter_from_mixing : GroupDiameter.DiameterFromMixing (2 declarations replayed)
+PASS GroupDiameter.jordan_bound : GroupDiameter.JordanBound (11 declarations replayed)
+PASS GroupDiameter.affine_example : GroupDiameter.AffineExample (43 declarations replayed)
+PASS GroupDiameter.threshold_is_needed : GroupDiameter.ThresholdIsNeeded (4 declarations replayed)
+PASS GroupDiameter.diameter_if_logarithmic_threshold : GroupDiameter.DiameterIfLogarithmicThreshold (4 declarations replayed)
+PROOF-ONLY GroupDiameter.dim_le_ex_character_sq [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.trace_sq_le_ex_twisted_sq [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.collisions_eq_fixedTuples [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.fixedTuples_eq_tr [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.positiveDefinite_symmetrize [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.PositiveDefinite.fixedTuples_mono [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.collisions_mono (0 declarations replayed)
+PROOF-ONLY GroupDiameter.collisions_mul_le_min (0 declarations replayed)
+PROOF-ONLY GroupDiameter.collisions_mul_le_fixedTuples_sq [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.adding_entries [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.twistedTrace_eq_trace [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.fixedTuples_sq_le_ex_twistedTrace_sq [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.twistedTrace_le_numCycles [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnitaryRep.multiplicity_specht_tuples_of_le [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.fixedTuples_eq_sum_levels [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.giving_entries_back [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.exists_doublings (0 declarations replayed)
+PROOF-ONLY GroupDiameter.weak_bound [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY YoungDiagram.numTableaux_le_choose_mul [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY YoungDiagram.two_pow_le_numTableaux [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.strong_bound [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GroupDiameter.isProductOfAtMost_iff_exists_list (0 declarations replayed)
+PROOF-ONLY GroupDiameter.exists_not_isProductOfAtMost (3 declarations replayed)
+PROOF-ONLY GroupDiameter.mass_mul (2 declarations replayed)
+PROOF-ONLY GroupDiameter.pastThreshold_example (114 declarations replayed)
+PROOF-ONLY GroupDiameter.exists_pastThreshold (3 declarations replayed)
+PROOF-ONLY GroupDiameter.mixes_alternatingGroup (2 declarations replayed)
+PROOF-ONLY GroupDiameter.not_mixes_pure (3 declarations replayed)
+PROOF-ONLY GroupDiameter.exists_mixes_not_mixes_succ (15 declarations replayed)
+PROOF-ONLY GroupDiameter.nonempty_numbering (1 declarations replayed)
+PROOF-ONLY GroupDiameter.uniformUpToSign_unif (3 declarations replayed)
+PROOF-ONLY GroupDiameter.uniformUpToSign_alternatingGroup (1 declarations replayed)
+PROOF-ONLY GroupDiameter.not_whole_group_without_threshold [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY GroupDiameter.unifSubgroup_mul_self (0 declarations replayed)
+PROOF-ONLY GroupDiameter.whole_group_from_log_sq [1 declarations outside the trusted modules] (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 61b6d5cd1dcc0565 passed

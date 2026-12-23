@@ -1,0 +1,141 @@
+# lean exit status 0
+# theorems asked: 21
+'AdditiveBases.additive_basis_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.AdditiveBasisConjecture : Prop :=
+∀ (p : ℕ), Nat.Prime p → ∃ c, ∀ (n : ℕ), AdditiveBases.BasesSuffice (ZMod p) n c
+'AdditiveBases.union_of_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.UnionOfBases : Prop :=
+∀ (q n : ℕ), IsPrimePow q → AdditiveBases.BasesSuffice (ZMod q) n (2 * (q - 1))
+'AdditiveBases.equal_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.EqualBases : Prop :=
+∀ (q n k : ℕ),
+  2 ≤ q →
+    1 ≤ n →
+      ∀ (b : Module.Basis (Fin n) (ZMod q) (Fin n → ZMod q)),
+        AdditiveBases.IsAdditiveBasis (AdditiveBases.pool fun x => b) ↔ q - 1 ≤ k
+'AdditiveBases.fails_over_other_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.FailsOverOtherFields : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F],
+  ¬Nat.Prime (Fintype.card F) → ∀ (n k : ℕ), 1 ≤ n → ¬AdditiveBases.BasesSuffice F n k
+'AdditiveBases.bases_over_finite_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.BasesOverFiniteFields : Prop :=
+∀ (p α n : ℕ) (F : Type) [inst : Field F] [inst_1 : Algebra (ZMod p) F],
+  Nat.Prime p →
+    ∀ (r : Module.Basis (Fin α) (ZMod p) F) (b : Fin (2 * (p - 1) * α) → Module.Basis (Fin n) F (Fin n → F))
+      (w : Fin n → F),
+      ∃ c, (∀ (i : Fin (2 * (p - 1) * α)) (j : Fin n), c i j = 0 ∨ c i j ∈ Set.range ⇑r) ∧ ∑ i, ∑ j, c i j • (b i) j = w
+'AdditiveBases.orientations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.Orientations : Prop :=
+∀ (p : ℕ) (V E : Type) [inst : Fintype V] [Finite E] (ends : E → Sym2 V),
+  Nat.Prime p →
+    ∀ (T : Fin (2 * (p - 1)) → Finset E),
+      Pairwise (Function.onFun Disjoint T) →
+        (∀ (i : Fin (2 * (p - 1))), (SimpleGraph.fromEdgeSet (ends '' ↑(T i))).Connected) →
+          ∀ (d : V → ZMod p),
+            ∑ x, d x = ↑(Nat.card E) →
+              ∃ tail, (∀ (e : E), tail e ∈ ends e) ∧ ∀ (x : V), d x = ↑(Nat.card { e // tail e = x })
+'AdditiveBases.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.LowerBound : Prop :=
+∀ (q n : ℕ), Odd q → 3 ≤ q → 2 ≤ n → ¬AdditiveBases.BasesSuffice (ZMod q) n (q - 1)
+'AdditiveBases.least_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.LeastConstant : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    Odd p → ∃ c, IsLeast {k | ∀ (n : ℕ), AdditiveBases.BasesSuffice (ZMod p) n k} c ∧ p ≤ c ∧ c ≤ 2 * (p - 1)
+'AdditiveBases.olson_fails_modulo_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.OlsonFailsModuloSix : Prop :=
+∀ (p k : ℕ), Nat.Prime p → (AddMonoidAlgebra.single 1 1 - 1) ^ k ≠ 0
+'AdditiveBases.union_of_generating_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.UnionOfGeneratingSets : Prop :=
+∀ (q : ℕ) (Γ : Type) [inst : AddCommGroup Γ] [Finite Γ] [inst_2 : DecidableEq Γ],
+  IsPrimePow q →
+    AddMonoid.exponent Γ ∣ q →
+      ∀ (A : Fin (2 * (q - 1)) → Multiset Γ),
+        (∀ (i : Fin (2 * (q - 1))), AddSubgroup.closure {g | g ∈ A i} = ⊤) →
+          AdditiveBases.IsAdditiveBasis (∑ i, A i) ∧ ∀ (g : Γ), AdditiveBases.IsAdditiveBasis ((∑ i, A i).erase g)
+'AdditiveBases.davenport_well_defined' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.DavenportWellDefined : Prop :=
+∀ (p : ℕ) (K : Type) [inst : AddCommGroup K] [Finite K],
+  Nat.Prime p →
+    IsPGroup p (Multiplicative K) →
+      (∃ s q, Nonempty (K ≃+ ((i : Fin s) → ZMod (q i)))) ∧
+        ∀ (s : ℕ) (q : Fin s → ℕ) (a : K ≃+ ((i : Fin s) → ZMod (q i))), AdditiveBases.davenport K = ∑ i, (q i - 1)
+'AdditiveBases.criterion_by_subgroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.CriterionBySubgroups : Prop :=
+∀ (p : ℕ) (Γ : Type) [inst : AddCommGroup Γ] [Finite Γ],
+  Nat.Prime p →
+    IsPGroup p (Multiplicative Γ) →
+      ∀ (B : Multiset Γ),
+        (∀ (H : AddSubgroup Γ), H ≠ ⊤ → 2 * AdditiveBases.davenport (Γ ⧸ H) - 1 ≤ AdditiveBases.outside (↑H) B) →
+          AdditiveBases.IsAdditiveBasis B
+'AdditiveBases.products_of_linear_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.ProductsOfLinearForms : Prop :=
+∀ (F : Type) [inst : Field F] (p k q n : ℕ) [CharP F p],
+  Nat.Prime p →
+    q = p ^ k →
+      ∀ (B : Multiset (Fin n → F)),
+        (∀ (W : Submodule F (Fin n → F)),
+            W ≠ ⊤ → 2 * (q - 1) * AdditiveBases.codim W - 1 ≤ AdditiveBases.outside (↑W) B) →
+          ∃ U ≤ B,
+            U.card = (q - 1) * n ∧
+              (Multiset.map (⇑AdditiveBases.linearForm) U).prod.coeff (AdditiveBases.allExponents n (q - 1)) ≠ 0
+'AdditiveBases.bases_contain_full_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.BasesContainFullProduct : Prop :=
+∀ (F : Type) [inst : Field F] (p k q n : ℕ) [CharP F p],
+  Nat.Prime p →
+    q = p ^ k →
+      ∀ (b : Fin (2 * (q - 1)) → Module.Basis (Fin n) F (Fin n → F)),
+        ∃ U ≤ AdditiveBases.pool b,
+          U.card = (q - 1) * n ∧
+            (Multiset.map (⇑AdditiveBases.linearForm) U).prod.coeff (AdditiveBases.allExponents n (q - 1)) ≠ 0
+'AdditiveBases.small_additive_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.SmallAdditiveBases : Prop :=
+∀ (q n : ℕ),
+  IsPrimePow q →
+    ∀ (b : Fin (2 * (q - 1)) → Module.Basis (Fin n) (ZMod q) (Fin n → ZMod q)),
+      ∃ B ≤ AdditiveBases.pool b, AdditiveBases.IsAdditiveBasis B ∧ B.card ≤ (q - 1) * n
+'AdditiveBases.small_additive_bases_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.SmallAdditiveBasesSharp : Prop :=
+∀ (q n k : ℕ),
+  2 ≤ q →
+    ∀ (b : Module.Basis (Fin n) (ZMod q) (Fin n → ZMod q)),
+      ∀ B ≤ AdditiveBases.pool fun x => b, AdditiveBases.IsAdditiveBasis B → (q - 1) * n ≤ B.card
+'AdditiveBases.nonzero_permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.NonzeroPermanent : Prop :=
+∀ (F : Type) [inst : Field F] (p n : ℕ) [CharP F p],
+  Nat.Prime p →
+    ∀ (M : Fin (2 * (p - 1)) → Matrix (Fin n) (Fin n) F),
+      (∀ (k : Fin (2 * (p - 1))), IsUnit (M k)) →
+        have wide :=
+          Matrix.of fun x x_1 =>
+            match x with
+            | (i, snd) =>
+              match x_1 with
+              | (k, j) => M k i j;
+        ∃ columns, Function.Injective columns ∧ (wide.submatrix id columns).permanent ≠ 0
+'AdditiveBases.coefficient_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.CoefficientSets : Prop :=
+∀ (p n k : ℕ) [inst : Fact (Nat.Prime p)] (v : Fin k → Fin n → ZMod p) (L : Fin k → Finset (ZMod p)),
+  (∀ (i : Fin k), (L i).Nonempty) →
+    (∀ (W : Submodule (ZMod p) (Fin n → ZMod p)),
+        W ≠ ⊤ → 2 * (p - 1) * AdditiveBases.codim W - 1 ≤ ∑ i with v i ∉ W, ((L i).card - 1)) →
+      ∀ (w : Fin n → ZMod p), ∃ c, (∀ (i : Fin k), c i ∈ L i) ∧ ∑ i, c i • v i = w
+'AdditiveBases.bases_with_coefficient_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.BasesWithCoefficientSets : Prop :=
+∀ (p n k s : ℕ),
+  Nat.Prime p →
+    2 * (p - 1) ≤ k * (s - 1) →
+      ∀ (b : Fin k → Module.Basis (Fin n) (ZMod p) (Fin n → ZMod p)) (L : Fin k → Fin n → Finset (ZMod p)),
+        (∀ (i : Fin k) (j : Fin n), s ≤ (L i j).card) →
+          ∀ (w : Fin n → ZMod p), ∃ c, (∀ (i : Fin k) (j : Fin n), c i j ∈ L i j) ∧ ∑ i, ∑ j, c i j • (b i) j = w
+'AdditiveBases.three_bases_nowhere_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.ThreeBasesNowhereZero : Prop :=
+∀ (p n : ℕ),
+  Nat.Prime p →
+    5 ≤ p →
+      ∀ (b : Fin 3 → Module.Basis (Fin n) (ZMod p) (Fin n → ZMod p)) (w : Fin n → ZMod p),
+        ∃ c, (∀ (i : Fin 3) (j : Fin n), c i j ≠ 0) ∧ ∑ i, ∑ j, c i j • (b i) j = w
+'AdditiveBases.zero_sum_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdditiveBases.ZeroSumCycles : Prop :=
+∀ (p n N : ℕ),
+  Nat.Prime p → 1 ≤ n → 10 * p * n ≤ N → ∀ (w : Fin N → Fin N → Fin n → ZMod p), AdditiveBases.HasZeroSumCycle w

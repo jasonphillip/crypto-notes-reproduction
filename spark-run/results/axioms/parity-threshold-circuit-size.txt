@@ -1,0 +1,85 @@
+# lean exit status 0
+# theorems asked: 9
+'ParityThreshold.counting_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.CountingCircuit : Prop :=
+∀ (n d q : ℕ),
+  2 ≤ d →
+    Even q →
+      n < q ^ (d - 1) →
+        Complexity.InSizeDepth (ParityThreshold.smallWeights (n + q ^ (d - 1))) (ParityThreshold.parity n)
+          ((d - 1) * (q - 1) + 1) d
+'ParityThreshold.parity_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.ParityLowerBound : Prop :=
+∀ (n d : ℕ),
+  3 ≤ n →
+    2 ≤ d →
+      ∀ (C : Complexity.Circuit (Fin n) Unit),
+        C.Over Complexity.GateSet.threshold →
+          ParityThreshold.HasDepth C d →
+            (∀ (x : Fin n → Bool), C.eval x () = ParityThreshold.parity n x) →
+              (↑d - 1) / 10 ^ 5 * (↑n / ↑⌈Real.logb 2 ↑n⌉₊ ^ 2) ^ (1 / (↑d - 1)) < ↑C.size
+'ParityThreshold.counting_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.CountingIsOptimal : Prop :=
+∀ (d : ℕ),
+  2 ≤ d →
+    ∃ c C,
+      0 < c ∧
+        ∀ (n : ℕ),
+          3 ≤ n →
+            (∃ s W,
+                Complexity.InSizeDepth (ParityThreshold.smallWeights W) (ParityThreshold.parity n) s d ∧
+                  ↑s ≤ C * ↑n ^ (1 / (↑d - 1)) ∧ ↑W ≤ C * ↑n) ∧
+              ∀ (s : ℕ),
+                Complexity.InSizeDepth Complexity.GateSet.threshold (ParityThreshold.parity n) s d →
+                  c * ↑n ^ (1 / (↑d - 1)) / Real.logb 2 ↑n ^ (2 / (↑d - 1)) ≤ ↑s
+'ParityThreshold.most_inputs_need_fewer_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.MostInputsNeedFewerGates : Prop :=
+∀ (d : ℕ),
+  2 ≤ d →
+    ∃ C,
+      ∀ (n : ℕ),
+        1 ≤ n →
+          ∃ f s,
+            Complexity.InSizeDepth Complexity.GateSet.threshold f s d ∧
+              ↑s ≤ C * ↑n ^ (1 / (2 * (↑d - 1))) ∧
+                99 / 100 ≤ (unif (Fin n → Bool)).pr fun x => f x = ParityThreshold.parity n x
+'ParityThreshold.common_subcube' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.CommonSubcube : Prop :=
+∀ (n m k : ℕ),
+  0 < m →
+    Real.logb 2 (32 * ↑m) ^ 2 ≤ ↑k →
+      10 ^ 5 * m * k ≤ n →
+        ∀ (f : Fin m → (Fin n → Bool) → Bool),
+          (∀ (g : Fin m), ParityThreshold.IsThreshold (f g)) →
+            ∃ a S, S.card = k ∧ ∀ (g : Fin m), ∀ x ∈ ParityThreshold.subcube a S, f g x = f g a
+'ParityThreshold.large_common_subcube' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.LargeCommonSubcube : Prop :=
+∃ c C,
+  0 < c ∧
+    ∀ (n m : ℕ),
+      0 < m →
+        C * Real.logb 2 (2 * ↑m) ^ 2 ≤ ↑n / ↑m →
+          ∀ (f : Fin m → (Fin n → Bool) → Bool),
+            (∀ (g : Fin m), ParityThreshold.IsThreshold (f g)) →
+              ∃ a S, c * (↑n / ↑m) ≤ ↑S.card ∧ ∀ (g : Fin m), ∀ x ∈ ParityThreshold.subcube a S, f g x = f g a
+'ParityThreshold.every_exponent_above_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.EveryExponentAboveOne : Prop :=
+∀ (r : ℝ),
+  1 < r →
+    ∃ C,
+      ∀ (n m k : ℕ),
+        0 < m →
+          C * ↑m ^ r * ↑k ≤ ↑n →
+            ∀ (f : Fin m → (Fin n → Bool) → Bool),
+              (∀ (g : Fin m), ParityThreshold.IsThreshold (f g)) →
+                ∃ a S, S.card = k ∧ ∀ (g : Fin m), ∀ x ∈ ParityThreshold.subcube a S, f g x = f g a
+'ParityThreshold.subcube_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.SubcubeIsOptimal : Prop :=
+∀ (n m : ℕ),
+  ∃ f,
+    (∀ (g : Fin m), ParityThreshold.IsThreshold (f g)) ∧
+      ∀ (a : Fin n → Bool) (S : Finset (Fin n)),
+        (∀ (g : Fin m), ∀ x ∈ ParityThreshold.subcube a S, f g x = f g a) → ↑S.card ≤ ↑n / (↑m + 1)
+'ParityThreshold.weights_are_arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityThreshold.WeightsAreArbitrary : Prop :=
+∀ (g : Complexity.Gate), Complexity.GateSet.threshold g ↔ ParityThreshold.IsThreshold g.fn

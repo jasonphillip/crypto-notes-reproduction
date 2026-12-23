@@ -1,0 +1,103 @@
+# lean exit status 0
+# theorems asked: 13
+'RealLDC.length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.LengthBound : Prop :=
+∀ (q : ℕ),
+  2 ≤ q →
+    ∃ c > 0,
+      ∀ (𝔽 : Type) [inst : RCLike 𝔽] (k n : ℕ) (ρ : ℝ) (C : (Fin k → 𝔽) →ₗ[𝔽] Fin n → 𝔽),
+        RealLDC.IsLocallyDecodable q ρ C →
+          4 * ↑q ≤ ρ * ↑k →
+            c * Real.logb 2 (ρ * ↑k / ↑q) ^ (↑q / (↑q - 1)) / Real.logb 2 (Real.logb 2 (ρ * ↑k / ↑q)) ≤ Real.logb 2 ↑n
+'RealLDC.exponent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.ExponentBound : Prop :=
+∀ (q : ℕ) (ρ : ℝ),
+  2 ≤ q →
+    0 < ρ →
+      ∃ c > 0,
+        ∀ᶠ (k : ℕ) in Filter.atTop,
+          ∀ (𝔽 : Type) [inst : RCLike 𝔽] (n : ℕ) (C : (Fin k → 𝔽) →ₗ[𝔽] Fin n → 𝔽),
+            RealLDC.IsLocallyDecodable q ρ C →
+              ↑k ^ (c * Real.logb 2 ↑k ^ (1 / (↑q - 1)) / Real.logb 2 (Real.logb 2 ↑k)) ≤ ↑n
+'RealLDC.superpolynomial_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.SuperpolynomialLength : Prop :=
+∀ (q t : ℕ) (ρ : ℝ),
+  0 < ρ →
+    ∀ᶠ (k : ℕ) in Filter.atTop,
+      ∀ (𝔽 : Type) [inst : RCLike 𝔽] (n : ℕ) (C : (Fin k → 𝔽) →ₗ[𝔽] Fin n → 𝔽),
+        RealLDC.IsLocallyDecodable q ρ C → k ^ t < n
+'RealLDC.matching_vector_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.MatchingVectorBound : Prop :=
+∀ (m : ℕ),
+  2 ≤ m →
+    ∃ c,
+      ∀ (d k : ℕ) (u u' : Fin k → Fin d → ZMod m),
+        2 ≤ d → RealLDC.IsMatchingVectorFamily u u' → ↑k ≤ Real.exp (c * (↑d * Real.logb 2 ↑d) ^ (1 - 1 / ↑m))
+'RealLDC.correctable_dimension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.CorrectableDimensionBound : Prop :=
+∀ (q : ℕ) (ρ δ : ℝ),
+  0 < ρ →
+    0 < δ →
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (𝔽 : Type) [inst : RCLike 𝔽] (C : Submodule 𝔽 (Fin n → 𝔽)),
+          RealLDC.IsLocallyCorrectable q ρ C → ↑(Module.finrank 𝔽 ↥C) ≤ ↑n ^ δ
+'RealLDC.no_nearly_exponential_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.NoNearlyExponentialFamilies : Prop :=
+∀ (m : ℕ) (c : ℝ),
+  2 ≤ m →
+    0 < c →
+      ∀ᶠ (s : ℕ) in Filter.atTop,
+        ∀ (d : ℕ) (u u' : Fin (2 ^ s) → Fin d → ZMod m),
+          ↑d ≤ c * ↑s * Real.logb 2 ↑s → ¬RealLDC.IsMatchingVectorFamily u u'
+'RealLDC.hypergraph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.HypergraphBound : Prop :=
+∀ (𝔽 : Type) [inst : RCLike 𝔽] (V E : Type) [inst_1 : Fintype V] [inst_2 : Fintype E] (k q D : ℕ) (μ Δ : ℝ)
+  (a : RealLDC.TargetHypergraph 𝔽 V E k q D μ),
+  have N := ↑(Fintype.card E);
+  have κ := 1 / (40 * ↑q * 2 ^ q) * (Real.logb 2 Δ / Real.logb 2 N);
+  have ℓ := ⌈10 / κ * Real.logb 2 (Real.logb 2 N / κ)⌉₊;
+  have b := 64 * ↑q * 4 ^ q * ↑D;
+  2 ≤ q → 1 ≤ D → 0 ≤ μ → 4 ≤ N → 1 < Δ → Δ ≤ N / ↑(Fintype.card V) → 1 / b ^ (2 * ℓ + 1) ^ (q - 1) ≤ μ + 1 / √Δ
+'RealLDC.decoder_gives_matchings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.DecoderGivesMatchings : Prop :=
+∀ (𝔽 : Type) [inst : RCLike 𝔽] (k n q : ℕ) (ρ : ℝ) (C : (Fin k → 𝔽) →ₗ[𝔽] Fin n → 𝔽),
+  RealLDC.IsLocallyDecodable q ρ C → RealLDC.HasMatchings q (ρ / ↑q) (LinearMap.toMatrix' C).row
+'RealLDC.matchings_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.MatchingsBound : Prop :=
+∀ (q : ℕ),
+  2 ≤ q →
+    ∃ c > 0,
+      ∀ (𝔽 : Type) [inst : RCLike 𝔽] (V : Type) [inst_1 : Fintype V] [Nonempty V] (k : ℕ) (γ : ℝ) (a : V → Fin k → 𝔽),
+        RealLDC.HasMatchings q γ a →
+          4 ≤ γ * ↑k →
+            Real.logb 2 (γ * ↑k) ^ (↑q / (↑q - 1)) ≤
+              c * (Real.logb 2 ↑(Fintype.card V) * Real.logb 2 (Real.logb 2 ↑(Fintype.card V)))
+'RealLDC.few_values_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.FewValuesBound : Prop :=
+∀ (m r : ℕ),
+  2 ≤ m →
+    2 ≤ r →
+      ∃ c,
+        ∀ (d k : ℕ) (u u' : Fin k → Fin d → ZMod m) (Y : Finset (ZMod m)),
+          2 ≤ d →
+            RealLDC.IsMatchingVectorFamily u u' →
+              Y.card ≤ r → (∀ (i j : Fin k), u i ⬝ᵥ u' j ∈ Y) → ↑k ≤ Real.exp (c * (↑d * Real.logb 2 ↑d) ^ (1 - 1 / ↑r))
+'RealLDC.matchings_give_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.MatchingsGiveDecoder : Prop :=
+∀ (𝔽 : Type) [inst : RCLike 𝔽] (k n q : ℕ) (ρ γ : ℝ) (C : (Fin k → 𝔽) →ₗ[𝔽] Fin n → 𝔽),
+  0 < n → 0 ≤ ρ → ρ < γ → RealLDC.HasMatchings q γ (LinearMap.toMatrix' C).row → RealLDC.IsLocallyDecodable q ρ C
+'RealLDC.hadamard_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.HadamardCode : Prop :=
+∀ (𝔽 : Type) [inst : RCLike 𝔽] (k : ℕ),
+  ∃ e C,
+    (∀ (x : Fin k → 𝔽) (v : Fin k → ZMod 2), C x (e v) = ∑ j, if v j = 0 then x j else -x j) ∧
+      ∀ (ρ : ℝ), 0 ≤ ρ → ρ < 1 / 2 → RealLDC.IsLocallyDecodable 2 ρ C
+'RealLDC.matching_vector_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RealLDC.MatchingVectorCode : Prop :=
+∀ (m d k : ℕ) (u u' : Fin k → Fin d → ZMod m),
+  2 ≤ m →
+    RealLDC.IsMatchingVectorFamily u u' →
+      ∃ e C,
+        (∀ (x : Fin k → ℂ) (v : Fin d → ZMod m),
+            C x (e v) = ∑ j, Complex.exp (2 * ↑Real.pi * Complex.I * ↑(v ⬝ᵥ u' j).val / ↑m) * x j) ∧
+          ∀ (ρ : ℝ), 0 ≤ ρ → ρ < 1 / ↑m → RealLDC.IsLocallyDecodable m ρ C

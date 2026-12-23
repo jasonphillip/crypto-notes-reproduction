@@ -1,0 +1,80 @@
+# 2026-12-23T01:11:49Z  check.py real-ldc-superpolynomial-length  JOBS=4
+OK RealLDC.Definitions 22s
+OK RealLDC.Shrinking.Flow 22s
+OK RealLDC.Background.Blocks 27s
+OK RealLDC.Statements 6s
+OK Shared.LinearAlgebra.PositiveMatrices 35s
+OK Shared.Probability.Measure.Distance 22s
+OK RealLDC.Partitions.Entropy 23s
+OK RealLDC.Background.Matrices 30s
+OK RealLDC.Codes.Decoders 24s
+OK RealLDC.Partitions 23s
+OK RealLDC.Shrinking.Forms 9s
+OK RealLDC.Hypergraph.Targets 8s
+OK RealLDC.Walk.Step 6s
+OK RealLDC.Remarks 12s
+OK RealLDC.Background.LogDet 25s
+OK RealLDC.Walk.Kernel 12s
+OK RealLDC.Components 20s
+OK RealLDC.Shrinking.Minimum 11s
+OK RealLDC.Walk 8s
+OK RealLDC.Shrinking 10s
+OK RealLDC.Hypergraph.Orthogonal 9s
+OK RealLDC.Hypergraph 6s
+OK RealLDC.Codes.Length 14s
+OK RealLDC.Codes.Correctable 10s
+OK RealLDC.Codes.MatchingVectors 13s
+OK RealLDC.Sanity 17s
+OK RealLDC.Main 5s
+built 73 of 73 modules
+OK Shared.Probability.Definitions 7s
+OK Shared.Cryptography.Definitions.Queries 6s
+OK RealLDC.Definitions 6s
+OK RealLDC.Statements 8s
+built 4 of 4 modules
+TRUSTED 2 files, 197 lines
+LIBRARY 2 files, 287 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS RealLDC.length_bound : RealLDC.LengthBound (801 declarations replayed)
+PASS RealLDC.exponent_bound : RealLDC.ExponentBound (45 declarations replayed)
+PASS RealLDC.superpolynomial_length : RealLDC.SuperpolynomialLength (16 declarations replayed)
+PASS RealLDC.matching_vector_bound : RealLDC.MatchingVectorBound (23 declarations replayed)
+PASS RealLDC.correctable_dimension_bound : RealLDC.CorrectableDimensionBound (5 declarations replayed)
+PASS RealLDC.no_nearly_exponential_families : RealLDC.NoNearlyExponentialFamilies (3 declarations replayed)
+PASS RealLDC.hypergraph_bound : RealLDC.HypergraphBound (0 declarations replayed)
+PASS RealLDC.decoder_gives_matchings : RealLDC.DecoderGivesMatchings (0 declarations replayed)
+PASS RealLDC.matchings_bound : RealLDC.MatchingsBound (0 declarations replayed)
+PASS RealLDC.few_values_bound : RealLDC.FewValuesBound (0 declarations replayed)
+PASS RealLDC.matchings_give_decoder : RealLDC.MatchingsGiveDecoder (36 declarations replayed)
+PASS RealLDC.hadamard_code : RealLDC.HadamardCode (4 declarations replayed)
+PASS RealLDC.matching_vector_code : RealLDC.MatchingVectorCode (2 declarations replayed)
+PROOF-ONLY RealLDC.exists_partitions [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RealLDC.Expands.corr_sq_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RealLDC.Expands.logb_concentration_avg_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RealLDC.Expands.iterate_avg_le [8 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RealLDC.exists_shrinking [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RealLDC.one_sub_inv_le_sum_Y [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RealLDC.Decoder.outputs_iff (0 declarations replayed)
+PROOF-ONLY RealLDC.isLocallyDecodable_iff (1 declarations replayed)
+PROOF-ONLY RealLDC.IsLocallyDecodable.mono (0 declarations replayed)
+PROOF-ONLY RealLDC.IsLocallyCorrectable.exists_decodable (0 declarations replayed)
+PROOF-ONLY RealLDC.isLocallyCorrectable_repetition (7 declarations replayed)
+PROOF-ONLY RealLDC.isMatchingVectorFamily_basis (1 declarations replayed)
+PROOF-ONLY RealLDC.bits_decodable (1 declarations replayed)
+PROOF-ONLY RealLDC.no_gain (2 declarations replayed)
+PROOF-ONLY RealLDC.exists_isLocallyDecodable (1 declarations replayed)
+PROOF-ONLY RealLDC.superpolynomial_rows (1 declarations replayed)
+PROOF-ONLY RealLDC.exists_isLocallyCorrectable (11 declarations replayed)
+PROOF-ONLY RealLDC.not_isLocallyDecodable_zero (1 declarations replayed)
+PROOF-ONLY RealLDC.not_isLocallyDecodable_id (1 declarations replayed)
+PROOF-ONLY RealLDC.not_isLocallyCorrectable_top (2 declarations replayed)
+PROOF-ONLY RealLDC.not_isLocallyDecodable_one (1 declarations replayed)
+PROOF-ONLY RealLDC.isLocallyDecodable_of_reads (13 declarations replayed)
+PROOF-ONLY RealLDC.basis_values (1 declarations replayed)
+PROOF-ONLY RealLDC.exists_targetHypergraph (1 declarations replayed)
+PROOF-ONLY RealLDC.gain (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 1c885e101125ac85 passed

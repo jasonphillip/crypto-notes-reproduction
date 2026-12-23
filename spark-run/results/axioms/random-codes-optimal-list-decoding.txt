@@ -1,0 +1,169 @@
+# lean exit status 0
+# theorems asked: 17
+'RandomLinearCodes.average_radius_is_stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.AverageRadiusIsStronger : Prop :=
+∀ (A : Type) [inst : DecidableEq A] (n L : ℕ) (C : Set (Fin n → A)) (δ : ℝ),
+  0 < n → RandomLinearCodes.AvgRadiusDecodable C δ L → Code.ListDecodable C δ L
+'RandomLinearCodes.one_alphabet_for_all_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.OneAlphabetForAllLists : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n k : ℕ) (R ε : ℝ),
+  0 < k →
+    ↑k = R * ↑n →
+      0 < ε →
+        ε < 1 - R →
+          10 ^ (1 / ε) ≤ ↑(Fintype.card F) →
+            1 - 2 ^ (-↑n / 15) ≤
+              (RandomLinearCodes.randomLinearCode F n k).pr fun C =>
+                ∀ (L : ℕ),
+                  1 ≤ L →
+                    ↑L ≤ ε * ↑n / 60 ∨ (120 / ε) ^ 2 ≤ ↑n →
+                      RandomLinearCodes.AvgRadiusDecodable (↑C) (↑L / (↑L + 1) * (1 - R - ε)) L
+'RandomLinearCodes.near_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.NearCapacity : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n k L : ℕ) (R ε η : ℝ),
+  0 < k →
+    ↑k = R * ↑n →
+      0 < ε →
+        ε < 1 - R →
+          0 < η →
+            η < 1 →
+              L = ⌈(1 - R - ε) / ((1 - η) * ε)⌉₊ →
+                10 ^ (1 / (η * ε)) ≤ ↑(Fintype.card F) →
+                  60 * ↑L / (η * ε) ≤ ↑n →
+                    1 - 2 ^ (-↑n / 15) ≤
+                      (RandomLinearCodes.randomLinearCode F n k).pr fun C =>
+                        RandomLinearCodes.AvgRadiusDecodable (↑C) (1 - R - ε) L
+'RandomLinearCodes.both_at_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.BothAtOnce : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n k : ℕ) (R ε : ℝ),
+  0 < k →
+    ↑k = R * ↑n →
+      0 < ε →
+        ε < 1 - R →
+          100 ^ (1 / ε) ≤ ↑(Fintype.card F) →
+            240 / ε ^ 2 ≤ ↑n →
+              1 - 2 ^ (-↑n / 15) ≤
+                (RandomLinearCodes.randomLinearCode F n k).pr fun C => Code.ListDecodable (↑C) (1 - R - ε) ⌈2 / ε⌉₊
+'RandomLinearCodes.high_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.HighNoise : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n k : ℕ) (R γ : ℝ),
+  0 < k →
+    ↑k = R * ↑n →
+      0 < γ →
+        γ < 1 →
+          R ≤ γ / 3 →
+            (5 / γ) ^ 9 ≤ ↑(Fintype.card F) →
+              81 / γ ^ 2 ≤ ↑n →
+                1 - 2 ^ (-(3 * γ * ↑n / 4)) ≤
+                  (RandomLinearCodes.randomLinearCode F n k).pr fun C =>
+                    RandomLinearCodes.AvgRadiusDecodable (↑C) (1 - γ) ⌊3 / γ⌋₊
+'RandomLinearCodes.general_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.GeneralBound : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n k L : ℕ) (R ε : ℝ),
+  0 < k →
+    ↑k = R * ↑n →
+      0 < ε →
+        ε < 1 - R →
+          1 ≤ L →
+            1 - min 9.16 (16 ^ binaryEntropy (R + ε)) ^ n * ↑(Fintype.card F) ^ (↑L - ε * ↑n) ≤
+              (RandomLinearCodes.randomLinearCode F n k).pr fun C =>
+                ∀ (ℓ : ℕ), 1 ≤ ℓ → ℓ ≤ L → RandomLinearCodes.AvgRadiusDecodable (↑C) (↑ℓ / (↑ℓ + 1) * (1 - R - ε)) ℓ
+'RandomLinearCodes.completely_random_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.CompletelyRandomCodes : Prop :=
+∀ (A : Type) [inst : Fintype A] [inst_1 : Nonempty A] [inst_2 : DecidableEq A] (n k : ℕ) (R ε : ℝ),
+  0 < k →
+    ↑k = R * ↑n →
+      0 < ε →
+        4 ^ (1 / ε) ≤ ↑(Fintype.card A) →
+          1 - ↑(Fintype.card A) ^ (-↑n) ≤
+            (unif ((Fin k → A) → Fin n → A)).pr fun encode =>
+              ∀ (y : Fin n → A), {x | RandomLinearCodes.relDist (encode x) y ≤ 1 - R - ε}.ncard ≤ ⌊4 / ε⌋₊
+'RandomLinearCodes.generalized_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.GeneralizedSingleton : Prop :=
+∀ (n q L : ℕ) (R δ : ℝ),
+  0 < R → ↑L ≤ R * ↑n → RandomLinearCodes.CodeExists n q R δ L → δ < ↑L / (↑L + 1) * (1 - R) + (↑L + 1) / ↑n
+'RandomLinearCodes.alphabet_must_be_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.AlphabetMustBeExponential : Prop :=
+∀ (L : ℕ) (R : ℝ),
+  2 ≤ L →
+    0 < R →
+      R < 1 →
+        ∃ β > 0,
+          ∀ ε > 0,
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ (q : ℕ), RandomLinearCodes.CodeExists n q R (↑L / (↑L + 1) * (1 - R - ε)) L → β / ε ≤ Real.logb 2 ↑q
+'RandomLinearCodes.lists_must_be_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.ListsMustBeLong : Prop :=
+∀ (R ε : ℝ),
+  0 < R →
+    0 < ε →
+      ε < 1 - R →
+        ∀ᶠ (n : ℕ) in Filter.atTop, ∀ (q L : ℕ), RandomLinearCodes.CodeExists n q R (1 - R - ε) L → (1 - R - ε) / ε ≤ ↑L
+'RandomLinearCodes.symbols_must_be_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.SymbolsMustBeLong : Prop :=
+∀ (R ε : ℝ),
+  0 < R →
+    0 < ε →
+      ε < 1 - R →
+        ∃ c > 0,
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∀ (q L : ℕ),
+              RandomLinearCodes.CodeExists n q R (1 - R - ε) L →
+                ↑L ≤ 2 ^ (c * ↑n) → R * (1 - R - ε) / ε ≤ Real.logb 2 ↑q
+'RandomLinearCodes.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.VolumeBound : Prop :=
+∀ (q : ℕ) (R ε ρ : ℝ) (L : ℕ → ℕ),
+  0 < R →
+    0 < ε →
+      ρ = R + ε →
+        ρ < 1 →
+          ((fun n => Real.logb 2 ↑(L n)) =o[Filter.atTop] fun n => ↑n) →
+            (∃ᶠ (n : ℕ) in Filter.atTop, RandomLinearCodes.CodeExists n q R (1 - ρ) (L n)) →
+              1 / ρ < ↑q ∧ max (ρ * Real.logb 2 (1 / ρ)) (binaryEntropy ρ - 2 / ↑q) ≤ ε * Real.logb 2 ↑q
+'RandomLinearCodes.high_noise_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.HighNoiseLimits : Prop :=
+∀ (L : ℕ) (R γ : ℝ),
+  0 < R →
+    0 < γ →
+      γ < 1 →
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (q : ℕ), RandomLinearCodes.CodeExists n q R (1 - γ) L → R < γ ∧ 1 / γ - 1 ≤ ↑L ∧ 1 / γ < ↑q
+'RandomLinearCodes.bits_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.BitsNeeded : Prop :=
+∀ (R β : ℝ),
+  0 < R →
+    R < 1 →
+      β < binaryEntropy R →
+        ∀ᶠ (ε : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+          ∃ c > 0,
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ (q L : ℕ), RandomLinearCodes.CodeExists n q R (1 - R - ε) L → ↑L ≤ 2 ^ (c * ↑n) → β / ε ≤ Real.logb 2 ↑q
+'RandomLinearCodes.bits_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.BitsSufficient : Prop :=
+∀ (R η β : ℝ),
+  0 < R →
+    R < 1 →
+      0 < η →
+        η < 1 →
+          4 / η * binaryEntropy R < β →
+            ∀ᶠ (ε : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+              ∀ p < 1,
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F],
+                    β / ε ≤ Real.logb 2 ↑(Fintype.card F) →
+                      p ≤
+                        (RandomLinearCodes.randomLinearCode F n ⌈R * ↑n⌉₊).pr fun C =>
+                          RandomLinearCodes.AvgRadiusDecodable (↑C) (1 - R - ε) ⌈(1 - R - ε) / ((1 - η) * ε)⌉₊
+'RandomLinearCodes.example_achieved' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.ExampleAchieved : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n k : ℕ),
+  n = 2 * k →
+    Fintype.card F = 2 ^ 133 →
+      43200 ≤ n →
+        1 - 2 ^ (-↑n / 15) ≤
+          (RandomLinearCodes.randomLinearCode F n k).pr fun C => RandomLinearCodes.AvgRadiusDecodable (↑C) 0.45 18
+'RandomLinearCodes.example_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomLinearCodes.ExampleLimits : Prop :=
+∃ c > 0,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (q L : ℕ), RandomLinearCodes.CodeExists n q (1 / 2) 0.45 L → 9 ≤ L ∧ (↑L ≤ 2 ^ (c * ↑n) → 19.85 ≤ Real.logb 2 ↑q)

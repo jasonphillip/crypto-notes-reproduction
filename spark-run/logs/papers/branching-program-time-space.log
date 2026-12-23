@@ -1,0 +1,87 @@
+# 2026-12-23T01:16:59Z  check.py branching-program-time-space  JOBS=4
+OK Shared.Complexity.Definitions.BranchingProgram 0s
+OK BranchingTimeSpace.Definitions 7s
+OK Shared.Probability.Concentration.McDiarmid 8s
+OK BranchingTimeSpace.Parameters 13s
+OK BranchingTimeSpace.Statements 8s
+OK Shared.Complexity.PolyTime.Search.Field 17s
+OK BranchingTimeSpace.Shoup.Arithmetic 10s
+OK BranchingTimeSpace.Box 6s
+OK BranchingTimeSpace.Segments 11s
+OK BranchingTimeSpace.Product 9s
+OK BranchingTimeSpace.Shoup.Loops 8s
+OK BranchingTimeSpace.Shoup.Roots 9s
+OK BranchingTimeSpace.Flips 8s
+OK BranchingTimeSpace.Programs 11s
+OK BranchingTimeSpace.Shoup.Relations 9s
+OK BranchingTimeSpace.Limits 7s
+OK BranchingTimeSpace.Shoup.Subfield 9s
+OK BranchingTimeSpace.Coloring 12s
+OK BranchingTimeSpace.Shoup.Factoring 10s
+OK BranchingTimeSpace.Shoup.Compositum 12s
+OK BranchingTimeSpace.Correlation 10s
+OK BranchingTimeSpace.Shoup.Tower 10s
+OK BranchingTimeSpace.Shoup 8s
+OK BranchingTimeSpace.LowerBound 14s
+OK BranchingTimeSpace.InP 10s
+OK BranchingTimeSpace.Language 10s
+OK BranchingTimeSpace.Examples 12s
+OK BranchingTimeSpace.Machines 34s
+OK BranchingTimeSpace.Main 7s
+built 108 of 108 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.BranchingProgram 0s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.Probability.Fourier.Definitions 3s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK BranchingTimeSpace.Definitions 5s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 5s
+OK Shared.Complexity.Definitions.CircuitClasses 4s
+OK BranchingTimeSpace.Statements 5s
+built 12 of 12 modules
+TRUSTED 2 files, 191 lines
+LIBRARY 10 files, 979 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS BranchingTimeSpace.mainTheorem : BranchingTimeSpace.MainTheorem (397 declarations replayed)
+PASS BranchingTimeSpace.tradeoff : BranchingTimeSpace.Tradeoff (2 declarations replayed)
+PASS BranchingTimeSpace.nLogN : BranchingTimeSpace.NLogN (8 declarations replayed)
+PASS BranchingTimeSpace.findIrreducible : BranchingTimeSpace.FindIrreducible (1117 declarations replayed)
+PASS BranchingTimeSpace.prodInP : BranchingTimeSpace.ProdInP (26 declarations replayed)
+PASS BranchingTimeSpace.hardLanguage : BranchingTimeSpace.HardLanguage (178 declarations replayed)
+PASS BranchingTimeSpace.productBias : BranchingTimeSpace.ProductBias (0 declarations replayed)
+PASS BranchingTimeSpace.boxInequality : BranchingTimeSpace.BoxInequality (4 declarations replayed)
+PASS BranchingTimeSpace.correlationBound : BranchingTimeSpace.CorrelationBound (0 declarations replayed)
+PASS BranchingTimeSpace.argumentEnds : BranchingTimeSpace.ArgumentEnds (8 declarations replayed)
+PASS BranchingTimeSpace.constantSpaceProgram : BranchingTimeSpace.ConstantSpaceProgram (7 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.deterministic_bound (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.Δ_nonneg (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.inv_pow_le_Δ (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.pow_ex_le_boxMean [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.runsIn_pure (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.success_pure (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.exists_program (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.eval_layered [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.adaptive_program (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.parity_within_bounds (5 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.table_program (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.product_within_space (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.Δ_parity (2 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.nonempty_fieldBasis (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.exists_fieldBasis (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.exists_unlayered (7 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.prodLanguage_mem_P [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.prodLanguage_hard [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.prodLanguage_program [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.exists_program_of_machine (2 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.ram_program [40 declarations outside the trusted modules] (114 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.ram_time [40 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.tree_program (1 declarations replayed)
+PROOF-ONLY BranchingTimeSpace.tree_depth (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 11bb01f8d5298f26 passed

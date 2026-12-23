@@ -1,0 +1,93 @@
+# 2026-12-23T01:07:24Z  check.py word-equations-length-undecidable  JOBS=4
+OK WordEquations.Background.Words 21s
+OK Shared.Algebra.Primes.Lucas 21s
+OK Shared.Complexity.Definitions.Diophantine 39s
+OK WordEquations.Definitions 42s
+OK WordEquations.Background.Tables 27s
+OK WordEquations.ThreeBorders.Half 31s
+OK Shared.Complexity.Computability.Diophantine.Formulas 18s
+OK WordEquations.Statements 20s
+OK WordEquations.Background.AffineForms 30s
+OK Shared.Complexity.Computability.Diophantine.Masks 20s
+OK WordEquations.ThreeBorders 27s
+OK WordEquations.Background.IntegerProgramming 17s
+OK WordEquations.Background.Substitution 23s
+OK Shared.Complexity.Computability.Diophantine.Runs 29s
+OK WordEquations.Descent 27s
+OK WordEquations.Gadgets 14s
+OK WordEquations.Squares.Tribonacci 26s
+OK WordEquations.Background.Computability 18s
+OK WordEquations.Reduction 17s
+OK Shared.Complexity.Computability.Diophantine 24s
+OK WordEquations.Squares 16s
+OK WordEquations.EqualLengths 11s
+OK WordEquations.Reduction.Computable 12s
+OK WordEquations.OneLetter 11s
+OK WordEquations.Arithmetic 14s
+OK WordEquations.Examples 16s
+OK WordEquations.Enumerable 12s
+OK WordEquations.Translation 14s
+OK WordEquations.Main 10s
+OK WordEquations.Sanity 13s
+built 98 of 98 modules
+OK Shared.Complexity.Definitions.Partrec 9s
+OK WordEquations.Definitions 10s
+OK WordEquations.Statements 7s
+built 3 of 3 modules
+TRUSTED 2 files, 180 lines
+LIBRARY 1 files, 45 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS WordEquations.regular_equations_are_undecidable : WordEquations.RegularEquationsAreUndecidable (1661 declarations replayed)
+PASS WordEquations.strictly_regular_equations_are_undecidable : WordEquations.StrictlyRegularEquationsAreUndecidable (0 declarations replayed)
+PASS WordEquations.lengths_can_be_the_zeros_of_any_polynomial : WordEquations.LengthsCanBeTheZerosOfAnyPolynomial (50 declarations replayed)
+PASS WordEquations.lengths_can_be_any_enumerable_set : WordEquations.LengthsCanBeAnyEnumerableSet (2 declarations replayed)
+PASS WordEquations.one_fixed_equation_is_undecidable : WordEquations.OneFixedEquationIsUndecidable (2 declarations replayed)
+PASS WordEquations.equal_length_systems_are_undecidable : WordEquations.EqualLengthSystemsAreUndecidable (33 declarations replayed)
+PASS WordEquations.one_letter_is_decidable : WordEquations.OneLetterIsDecidable (41 declarations replayed)
+PROOF-ONLY WordEquations.Admissible.rotate [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.Admissible.reflect [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY WordEquations.Admissible.largest [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.Admissible.subtract [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.ordered_of_nested_iterate [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY WordEquations.realized_of_nested_iterate [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.admissible_of_nested_iterate [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.descent [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.horn [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.Bound.le_cube [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.bound_of_le_sq [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.eq_sq_iff [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.Arithmetic.product [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.Arithmetic.zeros [12 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY WordEquations.divides_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.admissible_iff [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.definable_product [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.reduction_correct [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.computable_reduction [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Complexity.IsEnumerable.isDiophantine [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.exists_polynomial_of_rePred (0 declarations replayed)
+PROOF-ONLY WordEquations.solvable_iff_integerProgram [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WordEquations.rePred_solvable (28 declarations replayed)
+PROOF-ONLY WordEquations.rePred_firstLengths (1 declarations replayed)
+PROOF-ONLY WordEquations.rePred_solvable_equalLengths (4 declarations replayed)
+PROOF-ONLY WordEquations.regular_examples [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY WordEquations.opening_solutions [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY WordEquations.opening_with_constraint [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY WordEquations.exists_padded (6 declarations replayed)
+PROOF-ONLY WordEquations.candidates_for_ten (7 declarations replayed)
+PROOF-ONLY WordEquations.figure_one [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY WordEquations.Realizes.subtract [3 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY WordEquations.forbidden_example [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY WordEquations.tribonacci_triples [7 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY WordEquations.undecidable_over_two_letters (3 declarations replayed)
+PROOF-ONLY WordEquations.decidable_over_one_letter (1 declarations replayed)
+PROOF-ONLY WordEquations.termsOf_injective (1 declarations replayed)
+PROOF-ONLY WordEquations.computable_terms (1 declarations replayed)
+PROOF-ONLY WordEquations.Arithmetic.rePred [12 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY WordEquations.strictly_regular_examples [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY WordEquations.firstLengths_opening [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY WordEquations.equal_length_examples (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 61ab45a589f7e7d1 passed
+CONTROL the wrong proof was rejected

@@ -1,0 +1,109 @@
+# 2026-12-23T01:04:09Z  check.py deniable-encryption-from-io  JOBS=4
+OK Shared.Complexity.Circuit.Universal 8s
+OK Shared.Cryptography.PublicKey.Padding 9s
+OK Shared.Cryptography.OneWay.ManyBits 9s
+OK Shared.Cryptography.Pseudorandom.Tree 10s
+OK Shared.Cryptography.Definitions.ProgramObfuscation 8s
+OK Shared.Cryptography.Pseudorandom.Stream 9s
+OK Shared.Cryptography.OneWay.Column 11s
+OK Shared.Cryptography.OneWay.NextBits 14s
+OK Shared.Cryptography.Definitions.Puncturing 10s
+OK Deniable.Hybrids.Algorithms 14s
+OK Shared.Cryptography.OneWay.Staircase 14s
+OK Shared.Cryptography.PublicKey.Hardwiring 12s
+OK Shared.Cryptography.OneWay.Losses 11s
+OK Shared.Cryptography.Pseudorandom.Generators 15s
+OK Shared.Cryptography.Pseudorandom.Puncturing 11s
+OK Deniable.Hybrids.Reorder 9s
+OK Shared.Cryptography.PublicKey.Programs 11s
+OK Shared.Cryptography.OneWay.Flatten 9s
+OK Shared.Cryptography.OneWay.Construction 13s
+OK Deniable.Hybrids.Alike 13s
+OK Shared.Cryptography.PublicKey.Obfuscation 10s
+OK Shared.Cryptography.Pseudorandom.Functions 13s
+OK Shared.Cryptography.OneWay.Stretch 10s
+OK Deniable.Counter 9s
+OK Deniable.Copath 9s
+OK Deniable.Definitions 9s
+OK Shared.Cryptography.OneWay.Generator 9s
+OK Deniable.Padding 16s
+OK Deniable.Statements 8s
+OK Deniable.Primitives 12s
+OK Deniable.Sanity 16s
+OK Deniable.Dealer.Programs 15s
+OK Deniable.Agreement 11s
+OK Deniable.Pads 21s
+OK Deniable.Keys 22s
+OK Deniable.TwoMessages 11s
+OK Deniable.Dealer.Hybrids 17s
+OK Deniable.Chain 14s
+OK Deniable.Dealer 10s
+OK Deniable.FakeStates 10s
+OK Deniable.RealStates 12s
+OK Deniable.States 21s
+OK Deniable.Protocol 34s
+OK Deniable.Main 38s
+built 173 of 173 modules
+OK Shared.Complexity.Definitions.TuringMachine 1s
+OK Shared.Complexity.Definitions.Bits 15s
+OK Shared.Cryptography.Definitions.Levels 15s
+OK Shared.Complexity.Definitions.Encoding 17s
+OK Shared.Complexity.Definitions.PolyTime 11s
+OK Shared.Probability.Definitions 31s
+OK Shared.Complexity.Definitions.Netlist 16s
+OK Shared.Cryptography.Definitions.Queries 13s
+OK Shared.Cryptography.Definitions.Attackers 27s
+OK Shared.Cryptography.Definitions.Algorithms 22s
+OK Deniable.Definitions 12s
+OK Shared.Cryptography.Definitions.Pseudorandomness 21s
+OK Shared.Cryptography.Definitions.Obfuscation 23s
+OK Deniable.Statements 10s
+built 14 of 14 modules
+TRUSTED 2 files, 157 lines
+LIBRARY 12 files, 1034 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS Deniable.fully_deniable_encryption : Deniable.FullyDeniableEncryption (3091 declarations replayed)
+PASS Deniable.view_from_claims : Deniable.ViewFromClaims (0 declarations replayed)
+PROOF-ONLY Deniable.Alike.indistinguishable [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Alike.of_indistinguishable [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Assumptions.dealer [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.PadTree.program_alike_forged [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.derive_eq [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Generators.extend_node [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Generators.nextBlock_eq [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Assumptions.programmable_keys [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Chain.honest_alike_simulate [86 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.States.honest_alike [124 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Chain.lie_adds_one [89 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Chain.update_adds_one [86 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Deniable.Scheme.dealt_alike_simulated [160 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Deniable.Scheme.correct [176 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Scheme.view_alike_ideal [184 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Assumptions.scheme [132 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Scheme.efficient [176 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Scheme.fullyDeniable [176 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Scheme.revealsOnlyClaims [176 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.RevealsOnlyClaims.bideniable (0 declarations replayed)
+PROOF-ONLY Deniable.RevealsOnlyClaims.offTheRecord (0 declarations replayed)
+PROOF-ONLY Deniable.value_addOne [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Deniable.polyTime_polynomial (1 declarations replayed)
+PROOF-ONLY Deniable.Bideniable.secret [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY Deniable.view_of_claims (2 declarations replayed)
+PROOF-ONLY Deniable.Bideniable.replays [1 declarations outside the trusted modules] (19 declarations replayed)
+PROOF-ONLY Deniable.OffTheRecord.replays [2 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY Deniable.not_deniable_of_real_randomness (2 declarations replayed)
+PROOF-ONLY Deniable.inTheClear_not_deniable [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Deniable.unsharedPad_not_correct [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY Deniable.IsEfficient.lengths [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Deniable.Bideniable.keyAgreement [19 declarations outside the trusted modules] (95 declarations replayed)
+PROOF-ONLY Deniable.not_bideniable_of_two_messages (21 declarations replayed)
+PROOF-ONLY Deniable.CircuitObfuscator.perfectObfuscationExists [2 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY Deniable.CircuitObfuscator.of_perfectObfuscationExists [2 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY Deniable.CircuitObfuscator.not_identity [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Deniable.OneWayFunction.oneWayFunctionExists [2 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY Deniable.OneWayFunction.of_oneWayFunctionExists [2 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 585d78361356e7e0 passed

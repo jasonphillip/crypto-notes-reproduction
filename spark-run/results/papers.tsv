@@ -6,16 +6,28 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 95	quantum-collisions-need-memory	Fast quantum collision finding needs memory	pass	32	15	215	456	3.9	13.4	2026-12-23T00:52:34Z
 96	shamir-prime-field-leakage-resilient	Over a prime field, Shamir's scheme survives a leak from every share	pass	24	27	138	395	2.6	8.5	2026-12-23T00:55:09Z
 97	shallow-prf-from-lpn	Shallow pseudorandom functions from LPN, by a weighted vote	pass	14	21	244	307	2.9	9.4	2026-12-23T00:55:29Z
+115	reversible-circuits-spectral-gap	Random reversible circuits have spectral gap Θ(1/*n*)	pass	14	51	89	262	3.8	6.4	2026-12-23T01:03:34Z
+119	low-degree-dealers-exponential-shares	Low-degree dealers need exponential shares	pass	19	19	79	335	2.5	4.3	2026-12-23T01:15:04Z
+120	long-secrets-cheap-sharing	Almost every access structure is cheap for long secrets	pass	19	37	59	285	4.8	8.3	2026-12-23T01:07:04Z
+129	deniable-encryption-from-io	To lie, add one: fully deniable encryption with a short proof	pass	2	38	173	157	6.8	12.0	2026-12-23T01:04:09Z
+131	black-box-hypothesis-false	The black-box hypothesis is false under standard assumptions	pass	12	33	278	221	4.6	9.8	2026-12-23T01:15:59Z
 139	p-needs-superlinear-circuits	P does not have circuits of linear size	pass	11	43	368	353	6.5	22.9	2026-12-23T00:48:59Z
 140	aaronson-ambainis-proof	A proof of the Aaronson–Ambainis conjecture	pass	29	48	121	741	2.9	9.9	2026-12-23T00:49:19Z
 141	simple-tractable-csp-algorithm	A simple algorithm for all tractable finite-domain constraint satisfaction problems	pass	13	63	147	344	2.6	8.8	2026-12-23T00:49:39Z
 142	four-sphere-recognition-undecidable	No algorithm recognizes the 4-sphere	pass	13	47	200	337	4.2	14.8	2026-12-23T00:50:59Z
 147	parity-threshold-circuit-size	How many threshold gates parity needs	pass	9	22	55	122	1.3	1.9	2026-12-23T00:59:09Z
 150	depth-three-lower-bound	Depth-three circuits beyond 2^√n	pass	6	34	114	146	1.7	3.0	2026-12-23T01:00:49Z
+164	branching-program-time-space	A time-space lower bound of n log(n/S) for Boolean branching programs	pass	11	24	108	191	2.9	4.1	2026-12-23T01:16:59Z
 166	sakoda-sipser-one-way-liveness	A short proof of the Sakoda–Sipser conjecture	pass	15	31	28	246	1.0	1.8	2026-12-23T00:59:29Z
 168	unique-sink-query-lower-bound	Finding the sink of a cube takes superpolynomially many queries	pass	8	43	66	254	1.4	2.4	2026-12-23T00:58:04Z
 175	res-parity-interpolation	Resolution over parities has quasipolynomial interpolation	pass	6	36	146	179	1.7	3.3	2026-12-23T01:02:29Z
 186	decoding-np-hard	Decoding within half the minimum distance is NP-hard	pass	10	30	188	222	1.5	3.7	2026-12-23T00:59:49Z
+192	word-equations-length-undecidable	Word equations with length constraints are undecidable	pass	7	42	98	180	4.1	7.8	2026-12-23T01:07:24Z
+196	symmetric-group-diameter	The symmetric group has diameter exp(O(log³ n / log log n))	pass	17	35	99	223	5.5	8.8	2026-12-23T01:11:29Z
 200	adaptive-coin-flipping-bound	Against adaptive corruptions, no coin flip beats majority by much	pass	15	11	58	241	1.6	3.0	2026-12-23T01:01:19Z
+202	random-codes-optimal-list-decoding	Random linear codes have optimal list size and alphabet size at once	pass	17	27	80	178	4.2	6.3	2026-12-23T01:10:54Z
+206	real-ldc-superpolynomial-length	Linear locally decodable codes over the reals have superpolynomial length	pass	13	25	73	197	4.2	5.6	2026-12-23T01:11:49Z
+213	additive-basis-conjecture-proof	A proof of the additive basis conjecture	pass	21	24	26	210	2.6	5.1	2026-12-23T01:04:29Z
 217	hypercube-slicing-lower-bound	Slicing every edge of the hypercube takes nearly n hyperplanes	pass	13	36	49	168	1.6	2.4	2026-12-23T01:02:54Z
 218	cube-essential-cover-size	The smallest essential cover of the cube	pass	15	16	55	205	1.8	3.6	2026-12-23T00:58:24Z
+219	polyhedron-diameter-bound	Polyhedra have diameter *n*<sup>O(√log *d*)</sup>	pass	14	48	36	226	2.3	3.1	2026-12-23T01:17:34Z

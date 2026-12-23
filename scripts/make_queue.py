@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes queue.txt: the notes that the index features first, then the rest from the smallest Lean project to the largest.
 
-The four notes whose replay needs the most memory by the repo's own README (21, 24, 25, 88) go last.
+Three notes whose replay needs the most memory by the repo's own README (24, 25, 88) go last.
 """
 from __future__ import annotations
 
@@ -12,8 +12,8 @@ from pathlib import Path
 repo = Path(sys.argv[1])
 lean = repo / 'notes' / '000017-index-of-encryption-and-complexity-notes' / 'lean'
 projects: dict[str, str] = json.loads((lean / 'projects.json').read_text())
-featured = [139, 140, 141, 142, 94, 95, 96, 97, 20, 19]
-heavy = [18, 21, 24, 25, 88]
+featured = [139, 140, 141, 142, 94, 95, 96, 97, 20, 19, 18, 21]
+heavy = [24, 25, 88]
 
 rows: list[tuple[int, int, str]] = []
 for name, rel in projects.items():

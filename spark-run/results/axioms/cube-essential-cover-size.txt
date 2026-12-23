@@ -1,0 +1,72 @@
+# lean exit status 0
+# theorems asked: 15
+'EssentialCovers.smallest_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.SmallestCover : Prop :=
+∀ n ≥ 1, IsLeast {m | ∃ C, EssentialCovers.IsEssentialCover C ∧ C.card = m} (⌈↑n / 2⌉₊ + 1)
+'EssentialCovers.smallest_arrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.SmallestArrangement : Prop :=
+∀ n ≥ 1, IsLeast {m | ∃ 𝓗, EssentialCovers.IsEssentialArrangement 𝓗 ∧ 𝓗.card = m} (⌈↑n / 2⌉₊ + 1)
+'EssentialCovers.smallest_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.SmallestSystem : Prop :=
+∀ n ≥ 1,
+  IsLeast
+    {m |
+      ∃ a b,
+        (∀ y ∈ EssentialCovers.cube ℝ n, ∃ j, a j ⬝ᵥ y = b j) ∧
+          (∀ (j : Fin m), ∃ y ∈ EssentialCovers.cube ℝ n, ∀ (l : Fin m), a l ⬝ᵥ y = b l ↔ l = j) ∧
+            ∀ (i : Fin n), ∃ j, a j i ≠ 0}
+    (⌈↑n / 2⌉₊ + 1)
+'EssentialCovers.pairing_is_essential' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.PairingIsEssential : Prop :=
+∀ (K : Type) [inst : Field K],
+  ∀ n ≥ 1,
+    EssentialCovers.IsEssentialCover (EssentialCovers.pairing K n) ∧ (EssentialCovers.pairing K n).card = ⌈↑n / 2⌉₊ + 1
+'EssentialCovers.cover_has_crowded_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.CoverHasCrowdedSet : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  EssentialCovers.IsCover C → ∃ J ⊆ C, J.Nonempty ∧ EssentialCovers.Crowded J
+'EssentialCovers.irredundant_cover_is_crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.IrredundantCoverIsCrowded : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  EssentialCovers.IsCover C → (∀ D ⊂ C, ¬EssentialCovers.IsCover D) → EssentialCovers.Crowded C
+'EssentialCovers.nondegenerate_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.NondegenerateCover : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K],
+  ∀ n ≥ 1,
+    ∀ (C : Finset (EssentialCovers.Equation K n)),
+      (∀ y ∈ EssentialCovers.cube K n, ∀ (i : Fin n), ∃ e ∈ C, e.Holds y ∧ e.coeff i ≠ 0) → ⌈↑n / 2⌉₊ + 1 ≤ C.card
+'EssentialCovers.tarsi' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.Tarsi : Prop :=
+∀ (V : Type) [inst : DecidableEq V] (Φ : ProofSystems.CNF V),
+  ¬Φ.Satisfiable → (∀ (Ψ : ProofSystems.CNF V), List.Sublist Ψ Φ → Ψ ≠ Φ → Ψ.Satisfiable) → Φ.vars.card < List.length Φ
+'EssentialCovers.cover_iff_product_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.CoverIffProductVanishes : Prop :=
+∀ (K : Type) [inst : Field K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  EssentialCovers.IsCover C ↔ ∀ y ∈ EssentialCovers.cube K n, (MvPolynomial.eval y) (EssentialCovers.product C) = 0
+'EssentialCovers.surviving_term_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.SurvivingTermSuffices : Prop :=
+∀ (K : Type) [inst : Field K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)) (v : ↥C ↪ Fin n),
+  EssentialCovers.Survives C v → ∃ y ∈ EssentialCovers.cube K n, ∀ e ∈ C, ¬e.Holds y
+'EssentialCovers.no_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.NoCancellation : Prop :=
+∀ (n : ℕ) (C : Finset (EssentialCovers.Equation ℝ n)),
+  (∀ e ∈ C, ∀ (i : Fin n), 0 ≤ e.coeff i) →
+    ∀ (v : ↥C ↪ Fin n), EssentialCovers.IsMatching C v → EssentialCovers.Survives C v
+'EssentialCovers.saxton' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.Saxton : Prop :=
+∀ n ≥ 1,
+  IsLeast {m | ∃ C, EssentialCovers.IsEssentialCover C ∧ (∀ e ∈ C, ∀ (i : Fin n), 0 ≤ e.coeff i) ∧ C.card = m} (n + 1)
+'EssentialCovers.term_survives_unless_crowded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.TermSurvivesUnlessCrowded : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (C : Finset (EssentialCovers.Equation K n)),
+  (∀ J ⊆ C, ¬EssentialCovers.Crowded J) → ∃ v, EssentialCovers.IsMatching C v ∧ EssentialCovers.Survives C v
+'EssentialCovers.characteristic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.CharacteristicZero : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K],
+  ∀ n ≥ 1, IsLeast {m | ∃ C, EssentialCovers.IsEssentialCover C ∧ C.card = m} (⌈↑n / 2⌉₊ + 1)
+'EssentialCovers.modulo_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EssentialCovers.ModuloPrimes : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+  ∀ n ≥ p - 1,
+    have C := Finset.image EssentialCovers.sumEquation Finset.univ;
+    EssentialCovers.IsEssentialCover C ∧ C.card = p

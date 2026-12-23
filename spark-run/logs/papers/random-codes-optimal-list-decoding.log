@@ -1,0 +1,87 @@
+# 2026-12-23T01:10:54Z  check.py random-codes-optimal-list-decoding  JOBS=4
+OK RandomLinearCodes.Definitions 12s
+OK RandomLinearCodes.Potential.AffineIndependence 13s
+OK Shared.Probability.Entropy.Binary 15s
+OK RandomLinearCodes.LowerBounds.Codes 16s
+OK Shared.Probability.Entropy.BinaryCalculus 14s
+OK RandomLinearCodes.Statements 25s
+OK RandomLinearCodes.Potential.FlagPartition 33s
+OK RandomLinearCodes.GeneralBound.RandomMatrix 22s
+OK RandomLinearCodes.LowerBounds.Center 28s
+OK RandomLinearCodes.LowerBounds.Volume 30s
+OK RandomLinearCodes.Potential.Tree 26s
+OK RandomLinearCodes.Decodability 23s
+OK RandomLinearCodes.LowerBounds.Singleton 24s
+OK RandomLinearCodes.Potential.Guessing 12s
+OK RandomLinearCodes.LowerBounds.Isolation 19s
+OK RandomLinearCodes.CompletelyRandom 23s
+OK RandomLinearCodes.Potential 15s
+OK RandomLinearCodes.LowerBounds 24s
+OK RandomLinearCodes.LowerBounds.ExponentialAlphabet 37s
+OK RandomLinearCodes.GeneralBound.Counting 25s
+OK RandomLinearCodes.GeneralBound.UnionBound 13s
+OK RandomLinearCodes.GeneralBound.BadLists 13s
+OK RandomLinearCodes.GeneralBound 7s
+OK RandomLinearCodes.UpperBounds 9s
+OK RandomLinearCodes.BitsPerSymbol 6s
+OK RandomLinearCodes.Sanity 7s
+built 80 of 80 modules
+OK Shared.Algebra.Hamming 4s
+OK Shared.Probability.Definitions 6s
+OK Shared.Probability.Entropy.Definitions 6s
+OK Shared.Algebra.Codes.Defs 11s
+OK RandomLinearCodes.Definitions 5s
+OK RandomLinearCodes.Statements 6s
+built 6 of 6 modules
+TRUSTED 2 files, 178 lines
+LIBRARY 4 files, 459 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS RandomLinearCodes.average_radius_is_stronger : RandomLinearCodes.AverageRadiusIsStronger (6 declarations replayed)
+PASS RandomLinearCodes.one_alphabet_for_all_lists : RandomLinearCodes.OneAlphabetForAllLists (490 declarations replayed)
+PASS RandomLinearCodes.near_capacity : RandomLinearCodes.NearCapacity (3 declarations replayed)
+PASS RandomLinearCodes.both_at_once : RandomLinearCodes.BothAtOnce (4 declarations replayed)
+PASS RandomLinearCodes.high_noise : RandomLinearCodes.HighNoise (10 declarations replayed)
+PASS RandomLinearCodes.general_bound : RandomLinearCodes.GeneralBound (0 declarations replayed)
+PASS RandomLinearCodes.completely_random_codes : RandomLinearCodes.CompletelyRandomCodes (9 declarations replayed)
+PASS RandomLinearCodes.generalized_singleton : RandomLinearCodes.GeneralizedSingleton (25 declarations replayed)
+PASS RandomLinearCodes.alphabet_must_be_exponential : RandomLinearCodes.AlphabetMustBeExponential (39 declarations replayed)
+PASS RandomLinearCodes.lists_must_be_long : RandomLinearCodes.ListsMustBeLong (4 declarations replayed)
+PASS RandomLinearCodes.symbols_must_be_long : RandomLinearCodes.SymbolsMustBeLong (96 declarations replayed)
+PASS RandomLinearCodes.volume_bound : RandomLinearCodes.VolumeBound (4 declarations replayed)
+PASS RandomLinearCodes.high_noise_limits : RandomLinearCodes.HighNoiseLimits (4 declarations replayed)
+PASS RandomLinearCodes.bits_needed : RandomLinearCodes.BitsNeeded (5 declarations replayed)
+PASS RandomLinearCodes.bits_sufficient : RandomLinearCodes.BitsSufficient (5 declarations replayed)
+PASS RandomLinearCodes.example_achieved : RandomLinearCodes.ExampleAchieved (4 declarations replayed)
+PASS RandomLinearCodes.example_limits : RandomLinearCodes.ExampleLimits (5 declarations replayed)
+PROOF-ONLY RandomLinearCodes.exists_flagPartition [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.FlagPartition.affineIndependent [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.Splitting.nonempty [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.sum_coincidencesBetween [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.sum_dim [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.guessing_is_cheap [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.two_bits_per_message [17 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RandomLinearCodes.FlagPartition.ex_potential_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.FlagPartition.ex_potential_le_binomial [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.le_prod_potential [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.union_bound [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.pr_hasBadList_le [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.decodable_of_not_hasBadList [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.eventually_decodable (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.randomLinearCode_eq_rowSpace (0 declarations replayed)
+PROOF-ONLY RandomLinearCodes.mass_randomLinearCode [1 declarations outside the trusted modules] (29 declarations replayed)
+PROOF-ONLY RandomLinearCodes.rate_eq_dim_div (2 declarations replayed)
+PROOF-ONLY RandomLinearCodes.codeExists_of_pr_pos (1 declarations replayed)
+PROOF-ONLY RandomLinearCodes.example_exists (8 declarations replayed)
+PROOF-ONLY RandomLinearCodes.avgRadiusDecodable_one_iff (2 declarations replayed)
+PROOF-ONLY RandomLinearCodes.example_fails (1 declarations replayed)
+PROOF-ONLY RandomLinearCodes.example_pr_eq_zero (5 declarations replayed)
+PROOF-ONLY RandomLinearCodes.example_pr_eq_zero_of_small_field (3 declarations replayed)
+PROOF-ONLY RandomLinearCodes.eventually_codeExists (17 declarations replayed)
+PROOF-ONLY RandomLinearCodes.eventually_codeExists_near_capacity (1 declarations replayed)
+PROOF-ONLY RandomLinearCodes.eventually_codeExists_high_noise (1 declarations replayed)
+PROOF-ONLY RandomLinearCodes.codeExists_of_encode (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main c46bcb9d3f4f7e4b passed

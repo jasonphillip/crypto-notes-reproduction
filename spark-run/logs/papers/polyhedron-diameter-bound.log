@@ -1,0 +1,103 @@
+# 2026-12-23T01:17:34Z  check.py polyhedron-diameter-bound  JOBS=4
+OK PolyhedronDiameter.Definitions.LayerSystems 7s
+OK PolyhedronDiameter.Definitions.Polyhedra 9s
+OK PolyhedronDiameter.Definitions.Abstractions 7s
+OK PolyhedronDiameter.Minors 12s
+OK PolyhedronDiameter.Polyhedra.Inequalities 11s
+OK PolyhedronDiameter.Statements 6s
+OK PolyhedronDiameter.PartitionFunction 8s
+OK PolyhedronDiameter.Examples.Abstractions 10s
+OK PolyhedronDiameter.LargestLength 10s
+OK PolyhedronDiameter.Polyhedra.Simplex 11s
+OK PolyhedronDiameter.PartitionFunction.MeanSize 10s
+OK PolyhedronDiameter.PartitionFunction.Correlation 8s
+OK PolyhedronDiameter.DistanceLayers 8s
+OK PolyhedronDiameter.Polyhedra.Facets 9s
+OK PolyhedronDiameter.Containers 7s
+OK PolyhedronDiameter.Examples.Halving 8s
+OK PolyhedronDiameter.Abstractions 9s
+OK PolyhedronDiameter.Polyhedra 11s
+OK PolyhedronDiameter.Dichotomy 10s
+OK PolyhedronDiameter.Rounds.Levels 11s
+OK PolyhedronDiameter.Rounds.Steps 9s
+OK PolyhedronDiameter.Rounds 12s
+OK PolyhedronDiameter.LongMinor 7s
+OK PolyhedronDiameter.Recursion 7s
+OK PolyhedronDiameter.Main 7s
+OK PolyhedronDiameter.Examples.Geometry 8s
+built 36 of 36 modules
+OK PolyhedronDiameter.Definitions.LayerSystems 4s
+OK PolyhedronDiameter.Definitions.Polyhedra 4s
+OK PolyhedronDiameter.Definitions.Abstractions 3s
+OK PolyhedronDiameter.Statements 3s
+built 4 of 4 modules
+TRUSTED 4 files, 226 lines
+LIBRARY 0 files, 0 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS PolyhedronDiameter.short_paths : PolyhedronDiameter.ShortPaths (380 declarations replayed)
+PASS PolyhedronDiameter.diameter_bound : PolyhedronDiameter.DiameterBound (9 declarations replayed)
+PASS PolyhedronDiameter.asymptotic_diameter_bound : PolyhedronDiameter.AsymptoticDiameterBound (62 declarations replayed)
+PASS PolyhedronDiameter.largest_length : PolyhedronDiameter.LargestLength (0 declarations replayed)
+PASS PolyhedronDiameter.long_minor : PolyhedronDiameter.LongMinor (0 declarations replayed)
+PASS PolyhedronDiameter.recursion : PolyhedronDiameter.Recursion (0 declarations replayed)
+PASS PolyhedronDiameter.iterated_bound : PolyhedronDiameter.IteratedBound (0 declarations replayed)
+PASS PolyhedronDiameter.logarithmic_bound : PolyhedronDiameter.LogarithmicBound (0 declarations replayed)
+PASS PolyhedronDiameter.length_bound : PolyhedronDiameter.LengthBound (0 declarations replayed)
+PASS PolyhedronDiameter.asymptotic_length_bound : PolyhedronDiameter.AsymptoticLengthBound (0 declarations replayed)
+PASS PolyhedronDiameter.polyhedron_bound : PolyhedronDiameter.PolyhedronBound (0 declarations replayed)
+PASS PolyhedronDiameter.connected_layer_family_bound : PolyhedronDiameter.ConnectedLayerFamilyBound (9 declarations replayed)
+PASS PolyhedronDiameter.set_graph_bound : PolyhedronDiameter.SetGraphBound (3 declarations replayed)
+PASS PolyhedronDiameter.normal_complex_bound : PolyhedronDiameter.NormalComplexBound (5 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsMinor.isConvex (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsMinor.unionOf_subset (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsMinor.trans (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsMinor.isLayerSystem (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsConvex.between_windows (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.Φ_nonneg [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.Φ_le_sum [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.Φ_mono [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.Φ_mono_weight [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.Φ_add_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.exists_small_link [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.le_Φ_inter [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.mean_size_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Z_le_of_rank [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.container_full [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.exists_fingerprint [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.exists_dense [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsComplex.exists_colors [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.share_or_split [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.AfterSteps.step [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.exists_splitting_windows [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.one_round [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.many_rounds [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Parameters.admissible [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Admissible.mono [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Parameters.cost_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsLabeling.ediam_lt [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Inequalities.exists_walk [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.IsPolyhedron.exists_inequalities [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.F_le_rpow (0 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.vertices_eq_extremePoints (4 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.facets_le (4 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.linear_program_diameter (1 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.linear_program_paths (1 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.le_Δ (11 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.facets_cube [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.Δ_eq_zero (2 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.below_halving (3 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.le_of_halving_recursion (16 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.halving (10 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.blocks_convex [2 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.blocks_rank [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.blocks_support [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.sliding_interval (6 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.not_connected_layer_family (1 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.boundary_normal [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.isNormal_of_links (3 declarations replayed)
+PROOF-ONLY PolyhedronDiameter.Examples.pinched_not_normal [1 declarations outside the trusted modules] (8 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all cdf482e7d3741cf5 passed

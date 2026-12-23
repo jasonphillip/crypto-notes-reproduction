@@ -1,0 +1,86 @@
+# lean exit status 0
+# theorems asked: 15
+'AdaptiveCoinFlipping.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.MainTheorem : Prop :=
+∀ (n : ℕ) (M : Type) [Nonempty M] (P : AdaptiveCoinFlipping.Protocol n M) (ε : ℝ),
+  0 < ε → ε < 1 / 2 → ∃ b, P.CanForce (5 * √(↑n * Real.log (1 / ε))) b (1 - 2 * ε)
+'AdaptiveCoinFlipping.twelve_root_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.TwelveRootN : Prop :=
+∀ (n : ℕ) (M : Type) [Nonempty M] (P : AdaptiveCoinFlipping.Protocol n M), ∃ b, P.CanForce (12 * √↑n) b 0.99
+'AdaptiveCoinFlipping.benOr_linial_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.BenOrLinialConjecture : Prop :=
+∀ (M : ℕ → Type) [∀ (n : ℕ), Nonempty (M n)] (P : (n : ℕ) → AdaptiveCoinFlipping.Protocol n (M n)) (k : ℕ → ℝ),
+  AdaptiveCoinFlipping.Withstands P k → ∃ C, ∀ᶠ (n : ℕ) in Filter.atTop, k n ≤ C * √↑n
+'AdaptiveCoinFlipping.majority_best_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.MajorityBestAttack : Prop :=
+∀ (n k : ℕ) (b : Bool) (p : ℝ),
+  k ≤ n →
+    ((AdaptiveCoinFlipping.majority n).CanForce (↑k) b p ↔
+      p ≤ (binomial (n - k) (1 / 2)).pr fun heads => if b = true then n < 2 * (heads + k) else 2 * heads ≤ n)
+'AdaptiveCoinFlipping.majority_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.MajorityLimit : Prop :=
+∀ (c p : ℝ) (b : Bool),
+  0 ≤ c →
+    (p < AdaptiveCoinFlipping.Φ c →
+        ∀ᶠ (n : ℕ) in Filter.atTop, (AdaptiveCoinFlipping.majority n).CanForce (c * √↑n) b p) ∧
+      (AdaptiveCoinFlipping.Φ c < p →
+        ∀ᶠ (n : ℕ) in Filter.atTop, ¬(AdaptiveCoinFlipping.majority n).CanForce (c * √↑n) b p)
+'AdaptiveCoinFlipping.majority_withstands' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.MajorityWithstands : Prop :=
+∀ (C : ℝ), 0 ≤ C → AdaptiveCoinFlipping.Withstands AdaptiveCoinFlipping.majority fun n => C * √↑n
+'AdaptiveCoinFlipping.majority_ninety_nine_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.MajorityNinetyNinePercent : Prop :=
+∀ (b : Bool),
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ¬(AdaptiveCoinFlipping.majority n).CanForce (2.3 * √↑n) b 0.99 ∧
+      (AdaptiveCoinFlipping.majority n).CanForce (2.4 * √↑n) b 0.99
+'AdaptiveCoinFlipping.dependence_on_epsilon' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.DependenceOnEpsilon : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε ≤ 1 / 1000 →
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ¬∃ b, (AdaptiveCoinFlipping.majority n).CanForce (√(↑n * Real.log (1 / ε))) b (1 - 2 * ε)
+'AdaptiveCoinFlipping.veto_is_one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.VetoIsOneSided : Prop :=
+Filter.Tendsto (fun n => ((AdaptiveCoinFlipping.veto n).outcome AdaptiveCoinFlipping.Adversary.idle).mass true)
+    Filter.atTop (nhds (1 / 2)) ∧
+  (∀ n ≥ 1, (AdaptiveCoinFlipping.veto n).CanForce 1 false 1) ∧
+    ∀ (n : ℕ) (k ε : ℝ), (AdaptiveCoinFlipping.veto n).CanForce k true (1 - ε) → (1 - 2 * ε) * ↑n ≤ k
+'AdaptiveCoinFlipping.no_corruptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.NoCorruptions : Prop :=
+∀ (n : ℕ) (M : Type) [inst : Nonempty M] (P : AdaptiveCoinFlipping.Protocol n M) (b : Bool) (p : ℝ),
+  P.CanForce 0 b p ↔ p ≤ (P.outcome AdaptiveCoinFlipping.Adversary.idle).mass b
+'AdaptiveCoinFlipping.elections_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.ElectionsFail : Prop :=
+∀ (n : ℕ) (M : Type) (toss : Law M) (side : M → Bool) (election : AdaptiveCoinFlipping.Protocol n M)
+  (leader : List M → Fin n),
+  ∀ a ∈ toss.support, (AdaptiveCoinFlipping.leaderTosses toss side election leader).CanForce 1 (side a) 1
+'AdaptiveCoinFlipping.main_theorem_private_coins' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.MainTheoremPrivateCoins : Prop :=
+∀ (n : ℕ) (M R : Type) [inst : Nonempty M] (P : AdaptiveCoinFlipping.PrivateCoinProtocol n M R) (coins : Fin n → Law R)
+  (ε : ℝ),
+  0 < ε →
+    ε < 1 / 2 →
+      ∃ b A,
+        (∀ r ∈ (Law.pi coins).support,
+            ∃ r' ∈ (Law.pi coins).support, P.run A r = P.run AdaptiveCoinFlipping.Adversary.idle r') ∧
+          A.CorruptsAtMost (5 * √(↑n * Real.log (1 / ε))) ∧ 1 - 2 * ε ≤ (Law.pi coins).pr fun r => (P.run A r).2 = b
+'AdaptiveCoinFlipping.honest_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.HonestRound : Prop :=
+∀ (n : ℕ) (M : Type) [inst : Nonempty M] (μ : Fin n → Law M) (next : List M → AdaptiveCoinFlipping.Protocol n M),
+  (AdaptiveCoinFlipping.Protocol.round μ next).outcome AdaptiveCoinFlipping.Adversary.idle =
+    (Law.pi μ).bind fun a => (next (List.ofFn a)).outcome AdaptiveCoinFlipping.Adversary.idle
+'AdaptiveCoinFlipping.coins_do_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.CoinsDoNotHelp : Prop :=
+∀ (n : ℕ) (M : Type) (P : AdaptiveCoinFlipping.Protocol n M) (𝒜 : Law (AdaptiveCoinFlipping.Adversary n M)) (k : ℝ)
+  (b : Bool), (∀ A ∈ 𝒜.support, P.Allows A ∧ A.CorruptsAtMost k) → P.CanForce k b ((𝒜.bind fun A => P.outcome A).mass b)
+'AdaptiveCoinFlipping.order_does_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdaptiveCoinFlipping.OrderDoesNotHelp : Prop :=
+∀ (n : ℕ) (M : Type) (μ : Law M) (f : List M → Bool) (P : AdaptiveCoinFlipping.Protocol n M),
+  P.InSomeOrder μ f →
+    ∀ (k : ℝ) (b : Bool) (p : ℝ),
+      P.CanForce k b p ↔
+        (AdaptiveCoinFlipping.Protocol.round (fun x => μ) fun messages =>
+              AdaptiveCoinFlipping.Protocol.output (f messages)).CanForce
+          k b p

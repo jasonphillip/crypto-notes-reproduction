@@ -1,0 +1,35 @@
+# lean exit status 0
+# theorems asked: 7
+'WordEquations.regular_equations_are_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WordEquations.RegularEquationsAreUndecidable : Prop :=
+∀ (α : Type) [Nontrivial α] [inst : Primcodable α],
+  ¬Complexity.ComputablePredOn {I | I.equation.IsRegular} fun I => ∃ σ, I.IsSolution σ
+'WordEquations.strictly_regular_equations_are_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WordEquations.StrictlyRegularEquationsAreUndecidable : Prop :=
+∀ (α : Type) [Nontrivial α] [inst : Primcodable α],
+  ¬Complexity.ComputablePredOn {I | I.IsStrictlyRegular} fun I => ∃ σ, I.IsSolution σ
+'WordEquations.lengths_can_be_the_zeros_of_any_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WordEquations.LengthsCanBeTheZerosOfAnyPolynomial : Prop :=
+∀ (α : Type) [Nontrivial α] [inst : Primcodable α],
+  ∃ reduce,
+    Computable₂ reduce ∧
+      ∀ (d : ℕ) (f : MvPolynomial (Fin d) ℤ),
+        have I := reduce d (WordEquations.termsOf f);
+        I.equation.IsRegular ∧
+          (∀ i < d, i ∈ I.equation.variables) ∧
+            ∀ (x : Fin d → ℕ),
+              (∃ σ, I.IsSolution σ ∧ ∀ (i : Fin d), (σ ↑i).length = x i) ↔ (MvPolynomial.eval fun i => ↑(x i)) f = 0
+'WordEquations.lengths_can_be_any_enumerable_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WordEquations.LengthsCanBeAnyEnumerableSet : Prop :=
+∀ (α : Type) [Nontrivial α] (A : Set ℕ),
+  (REPred fun x => x ∈ A) → ∃ I, I.equation.IsRegular ∧ 0 ∈ I.equation.variables ∧ I.firstLengths = A
+'WordEquations.one_fixed_equation_is_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WordEquations.OneFixedEquationIsUndecidable : Prop :=
+∀ (α : Type) [Nontrivial α],
+  ∃ I, I.equation.IsRegular ∧ 0 ∈ I.equation.variables ∧ ¬ComputablePred fun x => x ∈ I.firstLengths
+'WordEquations.equal_length_systems_are_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WordEquations.EqualLengthSystemsAreUndecidable : Prop :=
+∀ (α : Type) [Nontrivial α] [inst : Primcodable α], ¬ComputablePred fun I => ∃ σ, I.IsSolution σ
+'WordEquations.one_letter_is_decidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WordEquations.OneLetterIsDecidable : Prop :=
+ComputablePred fun I => ∃ σ, I.IsSolution σ

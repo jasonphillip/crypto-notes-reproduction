@@ -1,0 +1,74 @@
+# lean exit status 0
+# theorems asked: 14
+'PolyhedronDiameter.short_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.ShortPaths : Prop :=
+∃ C,
+  ∀ (m d n : ℕ) (Q : Set (Fin m → ℝ)),
+    PolyhedronDiameter.IsPolyhedron Q →
+      PolyhedronDiameter.dim Q = d →
+        2 ≤ d →
+          (PolyhedronDiameter.facets Q).encard = ↑n →
+            ∀ (u v : ↑(PolyhedronDiameter.vertices Q)), ∃ p, p.IsPath ∧ ↑p.length ≤ ↑n ^ (C * √(Real.logb 2 ↑d))
+'PolyhedronDiameter.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.DiameterBound : Prop :=
+∃ C, ∀ (d n : ℕ), 1 ≤ d → d ≤ n → PolyhedronDiameter.Δ d n ≤ ↑⌊(2 * ↑n) ^ (C * √(Real.logb 2 (2 * ↑d)))⌋₊
+'PolyhedronDiameter.asymptotic_diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.AsymptoticDiameterBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε → ∃ d₀, ∀ (d n : ℕ), d₀ ≤ d → d ≤ n → PolyhedronDiameter.Δ d n ≤ ↑⌊↑n ^ ((10 * √6 + ε) * √(Real.logb 2 ↑d))⌋₊
+'PolyhedronDiameter.largest_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.LargestLength : Prop :=
+∀ (d n : ℕ), IsGreatest (PolyhedronDiameter.lengths d n) (PolyhedronDiameter.F d n)
+'PolyhedronDiameter.long_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.LongMinor : Prop :=
+∀ (r d n : ℕ),
+  1 ≤ r →
+    1 ≤ d →
+      1 ≤ n →
+        ∀ (𝒦 : List (PolyhedronDiameter.Family (Fin n))),
+          PolyhedronDiameter.IsConvex 𝒦 →
+            PolyhedronDiameter.RankAtMost (PolyhedronDiameter.unionOf 𝒦) d →
+              PolyhedronDiameter.M r d ≤ 𝒦.length →
+                ∃ ℳ,
+                  PolyhedronDiameter.IsMinor ℳ 𝒦 ∧
+                    ↑𝒦.length / ↑(PolyhedronDiameter.M r d) ≤ ↑ℳ.length ∧
+                      ↑(PolyhedronDiameter.support (PolyhedronDiameter.unionOf ℳ)).card ≤ ↑n / 2 ^ r
+'PolyhedronDiameter.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.Recursion : Prop :=
+∀ (r d n : ℕ),
+  1 ≤ r → 1 ≤ d → 1 ≤ n → PolyhedronDiameter.F d n ≤ PolyhedronDiameter.M r d * PolyhedronDiameter.F d (n / 2 ^ r)
+'PolyhedronDiameter.iterated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.IteratedBound : Prop :=
+∀ (r d n : ℕ),
+  1 ≤ r → 1 ≤ d → d ≤ n → PolyhedronDiameter.F d n ≤ PolyhedronDiameter.M r d ^ (⌊Real.logb 2 ↑n / ↑r⌋₊ + 1)
+'PolyhedronDiameter.logarithmic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.LogarithmicBound : Prop :=
+∀ (r d n : ℕ),
+  1 ≤ d →
+    d ≤ n →
+      r = ⌈√(Real.logb 2 (2 * ↑d) / 6)⌉₊ →
+        Real.logb 2 ↑(PolyhedronDiameter.F d n) ≤ (Real.logb 2 ↑n + ↑r) * (60 * ↑r + 245 + 30 * Real.logb 2 ↑r)
+'PolyhedronDiameter.length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.LengthBound : Prop :=
+∃ C, ∀ (d n : ℕ), 1 ≤ d → d ≤ n → ↑(PolyhedronDiameter.F d n) ≤ (2 * ↑n) ^ (C * √(Real.logb 2 (2 * ↑d)))
+'PolyhedronDiameter.asymptotic_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.AsymptoticLengthBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε → ∃ d₀, ∀ (d n : ℕ), d₀ ≤ d → d ≤ n → ↑(PolyhedronDiameter.F d n) ≤ ↑n ^ ((10 * √6 + ε) * √(Real.logb 2 ↑d))
+'PolyhedronDiameter.polyhedron_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.PolyhedronBound : Prop :=
+∀ (d n : ℕ), PolyhedronDiameter.Δ d n < ↑(PolyhedronDiameter.F d n)
+'PolyhedronDiameter.connected_layer_family_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.ConnectedLayerFamilyBound : Prop :=
+∀ (d n : ℕ) (ℒ : List (PolyhedronDiameter.Family (Fin n))),
+  PolyhedronDiameter.IsConnectedLayerFamily d ℒ → ℒ.length ≤ PolyhedronDiameter.F d n
+'PolyhedronDiameter.set_graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.SetGraphBound : Prop :=
+∀ (d n : ℕ) (X : Set (Finset (Fin n))) (G : SimpleGraph ↑X),
+  (∀ A ∈ X, A.card ≤ d) → PolyhedronDiameter.LocallyConnected G → G.ediam < ↑(PolyhedronDiameter.F d n)
+'PolyhedronDiameter.normal_complex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolyhedronDiameter.NormalComplexBound : Prop :=
+∀ (d n : ℕ) (K : PolyhedronDiameter.Family (Fin n)),
+  PolyhedronDiameter.IsComplex K →
+    PolyhedronDiameter.IsPure K d →
+      PolyhedronDiameter.IsNormal K → (PolyhedronDiameter.dualGraph K).ediam < ↑(PolyhedronDiameter.F d n)

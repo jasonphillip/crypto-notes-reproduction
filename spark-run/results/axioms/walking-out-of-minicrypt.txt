@@ -1,0 +1,242 @@
+# lean exit status 0
+# theorems asked: 21
+'WalkingOut.key_agreement_from_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.KeyAgreementFromCodeEquivalence : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    SearchToDecision.SearchIsHard F (1 / 2) (99 / 100) →
+      ∃ b a m P,
+        Cryptography.Protocol.IsEfficient P ∧
+          (∀ (n : ℕ), (P n).messages ≤ n + 3) ∧
+            (∀ᶠ (n : ℕ) in Filter.atTop, (P n).error ≤ 2 / 2 ^ n) ∧
+              Cryptography.Polynomially fun n S ε => (P n).Secure S ε
+'WalkingOut.out_of_minicrypt' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.OutOfMinicrypt : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    SearchToDecision.SearchIsHard F (1 / 2) (99 / 100) →
+      Cryptography.KeyAgreementIn (fun n => n + 3) Cryptography.Polynomially
+'WalkingOut.key_agreement_by_the_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.KeyAgreementByTheWalk : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    SearchToDecision.SearchIsHard F (1 / 2) (99 / 100) →
+      ∃ b a m P,
+        (∀ (n : ℕ), WalkingOut.Implements (WalkingOut.execution (P n)) (WalkingOut.walk F n (n / 2) n) (1 / 2 ^ n)) ∧
+          Cryptography.Protocol.IsEfficient P ∧
+            (∀ (n : ℕ), (P n).messages ≤ n + 3) ∧
+              (∀ᶠ (n : ℕ) in Filter.atTop, (P n).error ≤ 2 / 2 ^ n) ∧
+                Cryptography.Polynomially fun n S ε => (P n).Secure S ε
+'WalkingOut.security_under_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.SecurityUnderSearch : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    SearchToDecision.SearchIsHard F (1 / 2) (99 / 100) →
+      (∀ᶠ (n : ℕ) in Filter.atTop, WalkingOut.error (WalkingOut.walk F n (n / 2) n) ≤ 1 / 2 ^ n) ∧
+        Cryptography.Polynomially fun n S ε => WalkingOut.Secure (WalkingOut.walk F n (n / 2) n) S ε
+'WalkingOut.walk_runs_in_polynomial_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.WalkRunsInPolynomialTime : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  ∃ b a m P,
+    Cryptography.Protocol.IsEfficient P ∧
+      ∀ (n : ℕ),
+        (P n).messages = 2 * (n / 2) + 3 ∧
+          WalkingOut.Implements (WalkingOut.execution (P n)) (WalkingOut.walk F n (n / 2) n) (1 / 2 ^ n)
+'WalkingOut.walk_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.WalkIsEfficient : Prop :=
+∃ c,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (n k lam : ℕ)
+    [inst_4 : Fact (k < n)],
+    1 ≤ k →
+      (WalkingOut.onCodes F n k).RunsAsProtocol (WalkingOut.numRuns k lam) (2 * k + 3)
+        ((n + Fintype.card F + Complexity.len F + lam) ^ c)
+'WalkingOut.security_under_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.SecurityUnderDecision : Prop :=
+∃ c,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (n k lam : ℕ)
+    [inst_4 : Fact (k < n)],
+    5 ≤ Fintype.card F →
+      1 ≤ k →
+        WalkingOut.zeroColumnChance F n k ≤ (↑n - ↑k) / ↑(Fintype.card F) ^ k ∧
+          (WalkingOut.zeroColumnChance F n k ≤ 1 / (16 * (↑k + 1)) →
+              WalkingOut.error (WalkingOut.walk F n k lam) ≤ Real.exp (-↑lam)) ∧
+            ∀ (S : ℕ) (ε : ℝ),
+              WalkingOut.DCE F n k (S + (n + Fintype.card F + Complexity.len F) ^ c) ε →
+                WalkingOut.Secure (WalkingOut.walk F n k lam) S (WalkingOut.Statements.advantageBound F n k lam ε)
+'WalkingOut.search_to_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.DecisionFromSearch : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    ∃ c y,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (S : ℕ) (ε : ℝ),
+          0 < ε →
+            ¬WalkingOut.DCE F n (n / 2) S ε →
+              SearchToDecision.Solvable F (n + 2 * y) ((n + 2 * y) / 2) ((↑S + ↑n) * (↑n / ε) ^ c) (99 / 100)
+'WalkingOut.revealing_the_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.RevealingTheMasks : Prop :=
+∃ c,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (n k lam : ℕ)
+    [inst_4 : Fact (k < n)],
+    5 ≤ Fintype.card F →
+      1 ≤ k →
+        ∀ (S : ℕ) (ε : ℝ),
+          WalkingOut.DCE F n k (S + (n + Fintype.card F + Complexity.len F) ^ c) ε →
+            WalkingOut.Secure (WalkingOut.majorityVote (WalkingOut.revealingRun F n k) (WalkingOut.numRuns k lam)) S
+              (WalkingOut.Statements.advantageBound F n k lam ε)
+'WalkingOut.small_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.SmallMemory : Prop :=
+∃ c,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (n k lam : ℕ)
+    [inst_4 : Fact (k < n)],
+    1 ≤ k →
+      1 ≤ lam →
+        ∃ m w P,
+          m ≤ c * Nat.log 2 (Fintype.card F * n * lam) ∧
+            P.messages ≤ c * lam * n ^ 3 ∧
+              P.Sized ((n + Fintype.card F + Complexity.len F + lam) ^ c) ∧
+                WalkingOut.Implements P.run (WalkingOut.walk F n k lam) 0 ∧
+                  WalkingOut.error P.run = WalkingOut.error (WalkingOut.walk F n k lam) ∧
+                    ∀ (S : ℕ) (ε : ℝ), WalkingOut.Secure (WalkingOut.walk F n k lam) S ε → WalkingOut.Secure P.run S ε
+'WalkingOut.no_stronger_than_one_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.NoStrongerThanOneMask : Prop :=
+∃ c,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] (n k lam T : ℕ)
+    [inst_3 : Fact (k < n)] (test : WalkingOut.Code F n k × WalkingOut.Code F n k → Bool),
+    Complexity.HasCirc test T →
+      (∀ (x y : WalkingOut.Code F n k), test (x, y) = true ↔ ∃ g, MulOpposite.op g • x = y) →
+        have N := WalkingOut.numRuns k lam;
+        ∃ E,
+          Complexity.HasCirc E (N * WalkingOut.numMoves F n * T + (N + WalkingOut.numMoves F n + 2) ^ c) ∧
+            1 - WalkingOut.error (WalkingOut.walk F n k lam) - ↑N * WalkingOut.zeroColumnChance F n k ≤
+              (WalkingOut.walk F n k lam).pr fun o => E o.view = o.bob
+'WalkingOut.walks_are_protocols' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.WalksAreProtocols : Prop :=
+∃ c,
+  ∀ (r N T : ℕ) (A B I Q R : Type) [inst : Finite A] [inst_1 : Nonempty A] [inst_2 : Finite B] [inst_3 : Nonempty B]
+    [inst_4 : Complexity.Bits A] [inst_5 : Complexity.Bits B] [inst_6 : Complexity.Bits I] [inst_7 : Complexity.Bits Q]
+    [inst_8 : Complexity.Bits R] (C : WalkingOut.Conversation r A B I Q R),
+    1 ≤ r → C.Sized T → C.RunsAsProtocol N (2 * r + 1) ((r + N + T + 1) ^ c)
+'WalkingOut.signed_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.SignedCancellation : Prop :=
+∀ (V : Type) [inst : Complexity.Bits V] (B : WalkingOut.Behavior V) (L lam S : ℕ) (δ ε₀ ε₁ : ℝ),
+  1 ≤ L →
+    (∀ (a : Bool), (B.read a).map Prod.fst = B.stop (L - 1) a) →
+      ((B.read true).pr fun x => x.2 = false) = 0 →
+        ((B.read false).pr fun x => x.2 = true) ≤ δ →
+          δ ≤ 1 / 2 →
+            (∀ (j : ℕ), 1 ≤ j → j < L → B.relay j true = B.stop j true) →
+              (∀ (j : ℕ), 1 ≤ j → j < L → Cryptography.Indist S ε₁ (B.relay j false) (B.stop (j - 1) false)) →
+                Cryptography.Indist S ε₀ (B.stop 0 true) (B.stop 0 false) →
+                  have P := WalkingOut.majorityVote (B.run L) (WalkingOut.stairRuns L lam);
+                  WalkingOut.error P ≤ Real.exp (-↑lam) ∧
+                    WalkingOut.Secure P S (4 * ↑lam * ↑(WalkingOut.totalWeight L) * (ε₀ + 2 * (↑L - 1) * ε₁ + δ))
+'WalkingOut.staircase_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.StaircaseTheorem : Prop :=
+∀ (G X : Type) [inst : Group G] [inst_1 : Finite G] [inst_2 : MulAction Gᵐᵒᵖ X] [inst_3 : Complexity.Bits X]
+  (D L lam : ℕ) (W : WalkingOut.Staircase G X D L),
+  1 ≤ L →
+    W.Valid →
+      WalkingOut.bitsSent (W.walk lam) = WalkingOut.stairRuns L lam * (L * (D + 1) * Complexity.len X + 1) ∧
+        WalkingOut.error (W.walk lam) ≤ Real.exp (-↑lam) ∧
+          ∀ (S action test : ℕ) (ε : ℝ),
+            (∀ (g : G), Complexity.HasCirc (fun y => MulOpposite.op g • y) action) →
+              Complexity.HasCirc W.Z test →
+                W.Hiding (S + ((D + 1) * action + 2 * test + 1)) ε →
+                  WalkingOut.Secure (W.walk lam) S
+                      (4 * ↑lam * ↑(WalkingOut.totalWeight L) * ((↑L * ↑D + 2 * ↑L - 2) * ε + W.δ)) ∧
+                    ((∀ (g h : G), h ∈ W.H → W.Z (MulOpposite.op (g * h) • W.x) = W.Z (MulOpposite.op g • W.x)) →
+                      WalkingOut.Secure (W.walk lam) S (16 * ↑lam * ↑L ^ 2 * (↑D + 2) * ε))
+'WalkingOut.codes_form_a_staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.CodesFormAStaircase : Prop :=
+∃ c,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (n k : ℕ),
+    1 ≤ k →
+      k < n →
+        2 * n ≤ Fintype.card F ^ k →
+          have T := (n + Fintype.card F + Complexity.len F) ^ c;
+          ∃ W,
+            (↑W.H = Set.range WalkingOut.Mask.toGL ∧
+                (∃ e, W.move = WalkingOut.move ∘ ⇑e) ∧
+                  W.Z = WalkingOut.hasZeroColumn ∧
+                    ∀ (g : GL (Fin n) F) (masks : List (GL (Fin n) F)), W.correction g masks = 1) ∧
+              (W.Valid ∧
+                  (∀ (x : WalkingOut.Code F n k), ∀ h ∈ W.H, W.Z (MulOpposite.op h • x) = W.Z x) ∧
+                    ∀ (S : ℕ) (ε : ℝ), W.Hiding S ε ↔ WalkingOut.DCE F n k S ε) ∧
+                (∀ (g : GL (Fin n) F), Complexity.HasCirc (fun x => MulOpposite.op g • x) T) ∧
+                  Complexity.HasCirc W.Z T ∧ W.conversation.Sized T
+'WalkingOut.non_commutative_diffie_hellman' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.NonCommutativeDiffieHellman : Prop :=
+∃ c,
+  (∀ (G : Type) [inst : CommGroup G] [inst_1 : Finite G] [inst_2 : Complexity.Bits G],
+      WalkingOut.Statements.WalksOnPairs c G 1 1) ∧
+    (∀ (G : Type) [inst : Group G] [Group.IsNilpotent G] [inst_2 : Finite G] [inst_3 : Complexity.Bits G],
+        ∀ L ≥ 1, Group.nilpotencyClass G ≤ L → WalkingOut.Statements.WalksOnPairs c G 1 L) ∧
+      (∀ n ≥ 2, WalkingOut.Statements.WalksOnPairs c (Equiv.Perm (Fin n)) (1 + n.choose 2) (n - 1)) ∧
+        ∀ n ≥ 3, WalkingOut.Statements.WalksOnPairs c (↥(alternatingGroup (Fin n))) (1 + 2 * n.choose 3) (n - 2)
+'WalkingOut.one_step_is_el_gamal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.OneStepIsElGamal : Prop :=
+∀ (G X : Type) [inst : Group G] [inst_1 : Finite G] [inst_2 : DecidableEq X] [inst_3 : MulAction Gᵐᵒᵖ X]
+  [inst_4 : Complexity.Bits X] (x : X),
+  have R := { move := fun x => 1, index := fun x => 0, correction := id };
+  have orbit := ↑(Nat.card ↑(MulAction.orbit Gᵐᵒᵖ x));
+  ((R.onPairs 1 x).conversation.run.map fun o =>
+        match o.view.2 0 with
+        | (request, answers) => { view := (request, answers 0), alice := o.alice, bob := o.bob }) =
+      WalkingOut.elGamal G x ∧
+    (IsMulCommutative G →
+      WalkingOut.error (WalkingOut.elGamal G x) ≤ 1 / orbit ∧
+        ∀ (S action : ℕ) (ε : ℝ),
+          (∀ (g : G), Complexity.HasCirc (fun y => MulOpposite.op g • y) action) →
+            WalkingOut.DDH G x (S + action) ε → WalkingOut.Secure (WalkingOut.elGamal G x) S (ε + 1 / orbit))
+'WalkingOut.computational_walks_give_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.ComputationalWalksGiveAgreement : Prop :=
+∀ (O : Cryptography.GateSet) (R P a s c : ℕ → ℕ) (W : (ℓ : ℕ) → WalkingOut.WalkMaps (a ℓ) (s ℓ) (c ℓ)),
+  WalkingOut.IsComputationalWalk O R P W → WalkingOut.AgreementIn O fun ℓ => 2 * R ℓ + 1
+'WalkingOut.no_constant_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.NoConstantNumber : Prop :=
+∀ (R α κ : ℕ → ℕ),
+  (∀ (ℓ : ℕ), 0 < R ℓ ∧ 0 < α ℓ ∧ 0 < κ ℓ) →
+    Shared.PolyBounded R →
+      Shared.PolyBounded κ →
+        (Shared.PolyBounded fun ℓ => 2 ^ α ℓ) →
+          WalkingOut.SuperLog κ →
+            (WalkingOut.SuperLog fun ℓ => α ℓ * (R ℓ - 1)) →
+              ∃ O c,
+                (∃ a s r W,
+                    WalkingOut.IsComputationalWalk O.gates R (fun ℓ => 2 ^ α ℓ) W ∧
+                      ∀ᶠ (ℓ : ℕ) in Filter.atTop,
+                        ∀ (S : ℕ),
+                          1 ≤ S →
+                            S ^ 8 ≤ min (2 ^ κ ℓ) (2 ^ (α ℓ * (R ℓ - 1))) →
+                              ∃ ε < 1 / ↑S, (W ℓ).Hides O.gates (R ℓ) (R ℓ * ℓ) S ε) ∧
+                  ∀ᶠ (n : ℕ) in Filter.atTop,
+                    ∀ (P : WalkingOut.BitProtocol n),
+                      WalkingOut.HasSize O.gates P n →
+                        ∀ key ∈ [WalkingOut.Outcome.alice, WalkingOut.Outcome.bob],
+                          ∃ E,
+                            Cryptography.HasCircWith O.gates E (n ^ (c * P.messages ^ 2)) ∧
+                              1 - Cryptography.Protocol.error P - 1 / ↑n ≤
+                                (WalkingOut.execution P).pr fun o => E o.view = key o
+'WalkingOut.oracle_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WalkingOut.Statements.OracleSeparation : Prop :=
+∀ (R : ℕ → ℕ),
+  (∀ (ℓ : ℕ), 0 < R ℓ) →
+    Shared.PolyBounded R →
+      Filter.Tendsto R Filter.atTop Filter.atTop →
+        ∃ O,
+          (∃ P a s c W, WalkingOut.IsComputationalWalk O.gates R P W) ∧
+            (WalkingOut.AgreementIn O.gates fun ℓ => 2 * R ℓ + 1) ∧
+              ∀ (k : ℕ), ¬WalkingOut.AgreementIn O.gates fun x => k
+'Walking.random_oracle_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Walking.Statements.RandomOracleUpperBound : Prop :=
+∀ (Q A M K RA RB : Type) [inst : QueryModel.Enum Q] [inst_1 : QueryModel.Enum A] [inst_2 : QueryModel.Enum RA]
+  [inst_3 : QueryModel.Enum RB] [inst_4 : QueryModel.Enum (Q → A)] (D : QueryModel.Randomness Q A RA RB)
+  (P : QueryModel.Protocol Q A M K RA RB) (QA QB : ℕ) (γ : ℚ),
+  0 < QA →
+    0 < QB →
+      0 < γ →
+        γ ≤ 1 →
+          (∀ (a : RA) (b : RB) (H : Q → A), P.costA a b H ≤ QA) →
+            (∀ (a : RA) (b : RB) (H : Q → A), P.costB a b H ≤ QB) →
+              ∃ N, ↑N * γ ≤ 42 * ↑QA * ↑QB ∧ ↑N * (γ * γ) ≤ 17 * ↑QA * ↑QB ∧ QueryModel.Broken D P N γ

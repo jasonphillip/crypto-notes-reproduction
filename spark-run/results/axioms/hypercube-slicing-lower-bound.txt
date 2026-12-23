@@ -1,0 +1,67 @@
+# lean exit status 0
+# theorems asked: 13
+'HypercubeSlicing.vertex_on_few_sliced_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.VertexOnFewSlicedEdges : Prop :=
+∀ (n m : ℕ) (ℓ : Fin m → HypercubeSlicing.Hyperplane (Fin n)),
+  ∃ x, HypercubeSlicing.slicedEdgesAt ℓ x ≤ 49 * m * ⌈Real.logb 2 (64 * ↑m)⌉₊
+'HypercubeSlicing.many_hyperplanes_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.ManyHyperplanesNeeded : Prop :=
+∀ (n m : ℕ) (ℓ : Fin m → HypercubeSlicing.Hyperplane (Fin n)),
+  3 ≤ n → HypercubeSlicing.SlicesEveryEdge ℓ → ↑n / (49 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑m
+'HypercubeSlicing.vertex_on_few_affinely_sliced_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.VertexOnFewAffinelySlicedEdges : Prop :=
+∀ (n m : ℕ) (H : Fin m → AffineSubspace ℝ (Fin n → ℝ)),
+  (∀ (g : Fin m), Module.finrank ℝ ↥(H g).direction + 1 = n) →
+    ∃ u,
+      Set.range u ⊆ {0, 1} ∧
+        {v | Set.range v ⊆ {0, 1} ∧ hammingDist u v = 1 ∧ ∃ g, (H g).SOppSide u v}.encard ≤
+          49 * ↑m * ↑⌈Real.logb 2 (64 * ↑m)⌉₊
+'HypercubeSlicing.many_affine_hyperplanes_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.ManyAffineHyperplanesNeeded : Prop :=
+∀ (n m : ℕ) (H : Fin m → AffineSubspace ℝ (Fin n → ℝ)),
+  3 ≤ n →
+    (∀ (g : Fin m), Module.finrank ℝ ↥(H g).direction = n - 1) →
+      (∀ (u v : Fin n → ℝ),
+          Set.range u ⊆ {0, 1} → Set.range v ⊆ {0, 1} → hammingDist u v = 1 → ∃ g, (H g).SOppSide u v) →
+        ↑n / (49 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑m
+'HypercubeSlicing.every_vertex_on_many_sliced_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.EveryVertexOnManySlicedEdges : Prop :=
+∀ (n m : ℕ), m ≤ n → ∃ ℓ, ∀ (x : HypercubeSlicing.Vertex (Fin n)), HypercubeSlicing.slicedEdgesAt ℓ x = m
+'HypercubeSlicing.slicing_number_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.SlicingNumberBounds : Prop :=
+∀ (n : ℕ),
+  3 ≤ n →
+    ↑n / (49 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑(HypercubeSlicing.slicingNumber n) ∧
+      HypercubeSlicing.slicingNumber n ≤ ⌈5 * ↑n / 6⌉₊
+'HypercubeSlicing.exponent_is_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.ExponentIsOne : Prop :=
+Filter.Tendsto (fun n => Real.logb ↑n ↑(HypercubeSlicing.slicingNumber n)) Filter.atTop (nhds 1)
+'HypercubeSlicing.every_bit_feeds_many_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.EveryBitFeedsManyGates : Prop :=
+∀ (n m : ℕ) (f : Fin m → HypercubeSlicing.Vertex (Fin n) → Bool) (top : HypercubeSlicing.Vertex (Fin n ⊕ Fin m) → Bool)
+  (negated : Bool),
+  4 ≤ n →
+    (∀ (g : Fin m), HypercubeSlicing.IsThreshold (f g)) →
+      HypercubeSlicing.IsThreshold top →
+        (∀ (x : Fin n → Bool), top (Sum.elim x fun g => f g x) = (negated ^^ Complexity.parityOf x)) →
+          ∀ (i : Fin n), (↑n - 1) / (98 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑{g | HypercubeSlicing.DependsOnBit (f g) i}.card
+'HypercubeSlicing.parity_needs_many_gates_and_wires' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.ParityNeedsManyGatesAndWires : Prop :=
+∀ (n : ℕ) (C : Complexity.Circuit (Fin n) Unit),
+  4 ≤ n →
+    HypercubeSlicing.IsDepthTwoParityCircuit C →
+      (↑n - 1) / (98 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑C.size ∧ ↑n * (↑n - 1) / (98 * ↑⌈Real.logb 2 ↑n⌉₊) ≤ ↑C.wires
+'HypercubeSlicing.usual_parity_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.UsualParityCircuit : Prop :=
+∀ (n : ℕ), ∃ C, HypercubeSlicing.IsDepthTwoParityCircuit C ∧ C.size = n + 1 ∧ C.wires = n ^ 2 + n
+'HypercubeSlicing.admissible_exponents_find_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.AdmissibleExponentsFindVertex : Prop :=
+∀ (n m : ℕ) (ℓ : Fin m → HypercubeSlicing.Hyperplane (Fin n)) (ν : Law (Fin m → ℕ)),
+  HypercubeSlicing.Admissible ν → ∃ x, ↑(HypercubeSlicing.slicedEdgesAt ℓ x) ≤ 49 * HypercubeSlicing.expectedDegree ν
+'HypercubeSlicing.admissible_exponents_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.AdmissibleExponentsExist : Prop :=
+∀ (m : ℕ), ∃ ν, HypercubeSlicing.Admissible ν ∧ HypercubeSlicing.expectedDegree ν ≤ ↑m * ↑⌈Real.logb 2 (64 * ↑m)⌉₊
+'HypercubeSlicing.admissible_exponents_are_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HypercubeSlicing.AdmissibleExponentsAreLarge : Prop :=
+∀ (m : ℕ) (ν : Law (Fin m → ℕ)),
+  HypercubeSlicing.Admissible ν → 61 / 64 * ↑m * Real.logb 2 ↑m ≤ HypercubeSlicing.expectedDegree ν

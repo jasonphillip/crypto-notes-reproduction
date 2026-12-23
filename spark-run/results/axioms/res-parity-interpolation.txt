@@ -1,0 +1,69 @@
+# lean exit status 0
+# theorems asked: 6
+'ParityInterpolation.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityInterpolation.Interpolation : Prop :=
+∃ M c,
+  ∀ (n : ℕ) (A B : ProofSystems.CNF ℕ) (lines : List (ProofSystems.LinearClause ℕ)),
+    ParityInterpolation.Refutes n A B lines →
+      ∀ (x : Fin n → Bool),
+        ∃ side,
+          have input := Complexity.encode (A, B, lines, List.ofFn x);
+          M.Outputs input (Complexity.encode side) (ParityInterpolation.quasipoly c lines.length input.length) ∧
+            ¬ParityInterpolation.SatisfiableAt (if side = true then A else B) x
+'ParityInterpolation.small_strategies' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityInterpolation.SmallStrategies : Prop :=
+∀ (V : Type) [inst : Complexity.Coded V],
+  ∃ M c,
+    ∀ (s ℓ : ℕ) (G : ParityInterpolation.Game V),
+      (∀ p ∈ G.positions, Complexity.codeLength p ≤ ℓ) →
+        ∃ player,
+          ParityInterpolation.OutputsWith M G.oracle ({ val := s }, G.root) player []
+              (ParityInterpolation.quasipoly c s ℓ) ∧
+            ¬∃ S, G.WinningStrategy player S ∧ S.card ≤ s
+'ParityInterpolation.interpolants' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityInterpolation.Interpolants : Prop :=
+∃ c,
+  ∀ (n : ℕ) (A B : ProofSystems.CNF ℕ) (lines : List (ProofSystems.LinearClause ℕ)),
+    ParityInterpolation.Refutes n A B lines →
+      ∃ f,
+        Complexity.InSize Complexity.GateSet.binary f
+            (ParityInterpolation.quasipoly c lines.length (A.vars ∪ B.vars).card) ∧
+          ∀ (x : Fin n → Bool),
+            (ParityInterpolation.SatisfiableAt A x → f x = true) ∧ (ParityInterpolation.SatisfiableAt B x → f x = false)
+'ParityInterpolation.eavesdropper' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityInterpolation.Eavesdropper : Prop :=
+∃ Eve c,
+  ∀ (CoinsA CoinsB Message : Type) (P : Cryptography.Protocol CoinsA CoinsB Message Bool) (n : ℕ)
+    (x : List Message → Fin n → Bool) (A B : ProofSystems.CNF ℕ) (lines : List (ProofSystems.LinearClause ℕ)),
+    ParityInterpolation.NeverErrs P →
+      ParityInterpolation.ProvesAgreement P x A B lines →
+        ∀ (a : CoinsA) (b : CoinsB),
+          have input := Complexity.encode (A, B, lines, List.ofFn (x (P.transcript a b)));
+          Eve.Outputs input (Complexity.encode (P.keyA a (P.transcript a b)))
+            (ParityInterpolation.quasipoly c lines.length input.length)
+'ParityInterpolation.eavesdropper_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityInterpolation.EavesdropperCircuit : Prop :=
+∃ c,
+  ∀ (CoinsA CoinsB Message : Type) (P : Cryptography.Protocol CoinsA CoinsB Message Bool) (n : ℕ)
+    (x : List Message → Fin n → Bool) (A B : ProofSystems.CNF ℕ) (lines : List (ProofSystems.LinearClause ℕ)),
+    ParityInterpolation.NeverErrs P →
+      ParityInterpolation.ProvesAgreement P x A B lines →
+        ∃ f,
+          Complexity.InSize Complexity.GateSet.binary f
+              (ParityInterpolation.quasipoly c lines.length (A.vars ∪ B.vars).card) ∧
+            ∀ (a : CoinsA) (b : CoinsB), f (x (P.transcript a b)) = P.keyA a (P.transcript a b)
+'ParityInterpolation.long_proofs_of_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ParityInterpolation.LongProofsOfAgreement : Prop :=
+∃ δ,
+  0 < δ ∧
+    ∀ (k : ℕ),
+      ∀ᶠ (κ : ℕ) in Filter.atTop,
+        ∀ (CoinsA CoinsB Message : Type) (P : Cryptography.Protocol CoinsA CoinsB Message Bool) (n : ℕ)
+          (x : List Message → Fin n → Bool) (A B : ProofSystems.CNF ℕ) (lines : List (ProofSystems.LinearClause ℕ)),
+          ParityInterpolation.NeverErrs P →
+            ParityInterpolation.ProvesAgreement P x A B lines →
+              (A.vars ∪ B.vars).card ≤ κ ^ k →
+                (¬∃ f,
+                      Complexity.InSize Complexity.GateSet.binary f (2 ^ κ) ∧
+                        ∀ (a : CoinsA) (b : CoinsB), f (x (P.transcript a b)) = P.keyA a (P.transcript a b)) →
+                  2 ^ (δ * ↑κ ^ (1 / 8)) ≤ ↑lines.length

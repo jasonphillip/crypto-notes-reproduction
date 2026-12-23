@@ -1,0 +1,78 @@
+# lean exit status 0
+# theorems asked: 12
+'BlackBoxHypothesis.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.MainTheorem : Prop :=
+BlackBoxHypothesis.OneWayFunctionsExist →
+  BlackBoxHypothesis.ERequiresExponentialCircuits →
+    ∃ L,
+      BlackBoxHypothesis.IsSemantic L ∧
+        Complexity.language L ∈ Complexity.P ∧ ¬BlackBoxHypothesis.HasBlackBoxAlgorithm L
+'BlackBoxHypothesis.hypothesis_is_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.HypothesisIsFalse : Prop :=
+BlackBoxHypothesis.OneWayFunctionsExist →
+  BlackBoxHypothesis.ERequiresExponentialCircuits → ¬BlackBoxHypothesis.Hypothesis
+'BlackBoxHypothesis.nonuniform_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.NonuniformTheorem : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+  ∃ L,
+    BlackBoxHypothesis.IsSemantic L ∧
+      Complexity.language L ∈ Complexity.PPoly ∧ ¬BlackBoxHypothesis.HasBlackBoxAlgorithmWithAdvice L
+'BlackBoxHypothesis.np_is_then_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.NPIsThenHard : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially → ¬Complexity.NP ⊆ Complexity.PPoly
+'BlackBoxHypothesis.false_if_exponentially_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.FalseIfExponentiallyHard : Prop :=
+BlackBoxHypothesis.ExponentiallyHardOneWayFunctionExists → ¬BlackBoxHypothesis.Hypothesis
+'BlackBoxHypothesis.satisfiability_is_then_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.SatisfiabilityIsThenHard : Prop :=
+BlackBoxHypothesis.ExponentiallyHardOneWayFunctionExists →
+  ∃ a c,
+    0 < c ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (m s : ℕ) (D : (Fin m → Bool) → Bool),
+          Complexity.InSize Complexity.GateSet.binary D s →
+            (∀ (C : BlackBoxHypothesis.BoolCircuit),
+                C.fn.inputs = n →
+                  C.size ≤ n ^ a →
+                    ((D fun i => (Complexity.encode C).getD (↑i) false) = true ↔ C ∈ Complexity.CircuitSAT)) →
+              2 ^ (c * ↑n) ≤ ↑s
+'BlackBoxHypothesis.false_if_satisfiability_is_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.FalseIfSatisfiabilityIsEasy : Prop :=
+BlackBoxHypothesis.IsSemantic Complexity.CircuitSAT ∧
+  ¬BlackBoxHypothesis.HasBlackBoxAlgorithm Complexity.CircuitSAT ∧
+    (BlackBoxHypothesis.Hypothesis → ¬Complexity.NP ⊆ Complexity.BPP ∧ Complexity.P ≠ Complexity.NP)
+'BlackBoxHypothesis.only_time_is_saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.OnlyTimeIsSaved : Prop :=
+BlackBoxHypothesis.OneWayFunctionsExist →
+  BlackBoxHypothesis.ERequiresExponentialCircuits →
+    ∃ property,
+      Complexity.language (BlackBoxHypothesis.circuitsWith property) ∈ Complexity.P ∧
+        ¬BlackBoxHypothesis.HasBlackBoxAlgorithm (BlackBoxHypothesis.circuitsWith property) ∧
+          BlackBoxHypothesis.DecidableInFewQueries property ∧
+            ∃ c,
+              ∀ (h : BlackBoxHypothesis.BoolFun) (s : ℕ),
+                h.HasSize s → BlackBoxHypothesis.sensitivity property h ≤ Complexity.poly c s
+'BlackBoxHypothesis.discrepancy_sets_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.DiscrepancySetsExist : Prop :=
+Nonempty BlackBoxHypothesis.DiscrepancySets
+'BlackBoxHypothesis.explicit_discrepancy_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.ExplicitDiscrepancySets : Prop :=
+BlackBoxHypothesis.ERequiresExponentialCircuits → ∃ A, A.IsExplicit
+'BlackBoxHypothesis.rising_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.RisingThresholds : Prop :=
+∀ (A : BlackBoxHypothesis.DiscrepancySets) (θ : ℝ) (g : BlackBoxHypothesis.BoolFun),
+  0 < θ →
+    ((∀ (x : Cryptography.Str g.inputs), g.eval x = 0) → g ∈ A.nearlyZero θ) ∧
+      (g ∈ A.nearlyZero θ → g.acceptance ≤ θ) ∧
+        ∀ (i : ℕ),
+          BlackBoxHypothesis.DiscrepancySets.Applies θ g i →
+            g.HasSize (2 ^ i) →
+              (g ∈ A.nearlyZero θ ↔ ∀ j ≤ i, BlackBoxHypothesis.DiscrepancySets.Applies θ g j → A.Passes θ g j)
+'BlackBoxHypothesis.tests_can_be_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BlackBoxHypothesis.Statements.TestsCanBeRun : Prop :=
+∀ (A : BlackBoxHypothesis.DiscrepancySets),
+  A.IsExplicit →
+    ∃ S,
+      S.IsPolyTime ∧
+        ∀ (g : BlackBoxHypothesis.BoolFun) (s q : ℕ),
+          g.HasSize s → 0 < q → (S.run g.onString (g.inputs, s, q) = true ↔ g ∈ A.nearlyZero (1 / ↑q))

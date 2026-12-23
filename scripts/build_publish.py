@@ -129,7 +129,16 @@ def main() -> None:
         sys.exit('self-test: %d refused, finished=%s' % (refused, 'exit=' in selftest))
 
     walls = sorted(r[3]['wall_s'] for r in rows)
-    typical = 'The median note took %s minutes and the longest took %s.' % (minutes(walls[len(walls) // 2]), minutes(walls[-1]))
+    typical = 'The median note took %s minutes.' % minutes(walls[len(walls) // 2])
+    if minutes(walls[-1]) != '6.5':   # 6.5 is the circuit note's time, which the page already gives
+        typical = 'The median note took %s minutes and the longest took %s.' % (minutes(walls[len(walls) // 2]), minutes(walls[-1]))
+    if done == total:
+        ran = ('So I ran its own checker from source, using Claude Code, on my own DGX Spark. The checks ran in a container with no '
+               'network and a read-only copy of the repository at commit `a9d52cd`.')
+    else:
+        ran = ("So I'm running its own checker from source, using Claude Code, on my own DGX Spark. The checks run in a container "
+               'with no network and a read-only copy of the repository at commit `a9d52cd`.')
+    failrow = '| Notes that pass | %d |\n' % len(passed) if failed else ''
     own_lines = sum(lean_lines(next((repo / 'notes').glob('%06d-*' % number)) / 'lean') for number, _, _, _ in passed)
     trusted_lines = sum(x['trusted_lines'] for x in seen.values())
     trusted = ('Across the %d notes that pass%s, the notes\' own trusted files come to %s lines out of %s lines of Lean.' % (
@@ -137,7 +146,7 @@ def main() -> None:
     lean139 = format(lean_lines(next((repo / 'notes').glob('000139-*')) / 'lean'), ',')
     featured = '\n'.join(row(*r) for r in rows if r[0] in FEATURED)
 
-    fill = {'HEADLINE': headline, 'DONE': str(done), 'PASSED': str(len(passed)),
+    fill = {'HEADLINE': headline, 'DONE': str(done), 'RAN': ran, 'FAILROW': failrow,
             'STAMP': last.strftime('%-d %B %Y %H:%M UTC'), 'THEOREMS': format(sum(r[3]['pass_lines'] for r in passed), ','),
             'CONTROLS': format(sum(x['controls'] for x in seen.values()), ','), 'WALL': span((last - first).total_seconds()),
             'CPUH': '%.1f' % (sum(r[3]['cpu_s'] or 0 for r in rows) / 3600), 'AXIOMS': axiom_line, 'SELFTEST': selftest_line,
