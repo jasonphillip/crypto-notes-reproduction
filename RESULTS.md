@@ -1,6 +1,6 @@
 # Results for each note
 
-Checked 199 of 204 notes as of 23 December 2026 02:27 UTC. 199 pass.
+Checked 202 of 204 notes as of 23 December 2026 02:28 UTC. 202 pass.
 
 | Note | Result | Theorems | Minutes | Title |
 |---:|:---|---:|---:|:---|
@@ -41,6 +41,7 @@ Checked 199 of 204 notes as of 23 December 2026 02:27 UTC. 199 pass.
 | [53](https://github.com/anthropics/crypto-notes/tree/main/notes/000053-pke-from-lpn-beyond-alekhnovich) | pass | 11 | 5.2 | Public-key encryption from LPN beyond Alekhnovich's barrier |
 | [54](https://github.com/anthropics/crypto-notes/tree/main/notes/000054-nash-hardness-from-lpn) | pass | 13 | 20.1 | Finding a Nash equilibrium is hard if LPN is |
 | [55](https://github.com/anthropics/crypto-notes/tree/main/notes/000055-lpn-to-lwe) | pass | 8 | 7.3 | LPN implies LWE with a small modulus |
+| [56](https://github.com/anthropics/crypto-notes/tree/main/notes/000056-decoding-to-lwe) | pass | 8 | 5.1 | Hard decoding implies high-noise LWE |
 | [57](https://github.com/anthropics/crypto-notes/tree/main/notes/000057-one-hard-code-suffices) | pass | 6 | 8.7 | One very hard code makes random codes hard |
 | [58](https://github.com/anthropics/crypto-notes/tree/main/notes/000058-minrank-to-lpn) | pass | 8 | 7.3 | MinRank implies LPN |
 | [59](https://github.com/anthropics/crypto-notes/tree/main/notes/000059-lwe-kem-from-one-instance) | pass | 14 | 3.4 | Making one LWE instance look like many |
@@ -140,6 +141,7 @@ Checked 199 of 204 notes as of 23 December 2026 02:27 UTC. 199 pass.
 | [154](https://github.com/anthropics/crypto-notes/tree/main/notes/000154-matching-no-small-sdp) | pass | 16 | 3.2 | Perfect matching has no small semidefinite program |
 | [155](https://github.com/anthropics/crypto-notes/tree/main/notes/000155-nondeterministic-bp-beyond-nechiporuk) | pass | 27 | 2.2 | Beyond Nechiporuk's bound for acyclic nondeterministic branching programs |
 | [156](https://github.com/anthropics/crypto-notes/tree/main/notes/000156-ma-not-fixed-polynomial-size) | pass | 8 | 3.2 | MA has no circuits of fixed polynomial size |
+| [157](https://github.com/anthropics/crypto-notes/tree/main/notes/000157-rigid-matrices-np-oracle) | pass | 4 | 5.7 | Rigid matrices with an NP oracle |
 | [158](https://github.com/anthropics/crypto-notes/tree/main/notes/000158-range-avoidance-ma-oracle) | pass | 16 | 3.1 | Range avoidance with a Merlin-Arthur oracle |
 | [159](https://github.com/anthropics/crypto-notes/tree/main/notes/000159-rank-method-barrier) | pass | 31 | 2.7 | A barrier for rank methods against arithmetic circuits |
 | [160](https://github.com/anthropics/crypto-notes/tree/main/notes/000160-circuit-size-to-depth) | pass | 8 | 2.6 | Circuits of size *t* have depth about *t*<sup>3/4</sup> |
@@ -164,6 +166,7 @@ Checked 199 of 204 notes as of 23 December 2026 02:27 UTC. 199 pass.
 | [179](https://github.com/anthropics/crypto-notes/tree/main/notes/000179-braid-conjugacy-polynomial-time) | pass | 8 | 4.3 | Braid conjugacy in polynomial time |
 | [180](https://github.com/anthropics/crypto-notes/tree/main/notes/000180-mapping-class-conjugacy-gi-equivalent) | pass | 9 | 16.1 | Conjugacy of mapping classes is equivalent to graph isomorphism |
 | [181](https://github.com/anthropics/crypto-notes/tree/main/notes/000181-shift-conjugacy-decidable) | pass | 18 | 4.7 | Conjugacy of shifts of finite type is decidable |
+| [182](https://github.com/anthropics/crypto-notes/tree/main/notes/000182-polynomial-factoring-under-grh) | pass | 5 | 4.1 | Factoring polynomials over finite fields deterministically in time *n*<sup>O(log log *n*)</sup>, under GRH |
 | [183](https://github.com/anthropics/crypto-notes/tree/main/notes/000183-clique-counting-beats-matrix-product) | pass | 11 | 3.0 | Counting cliques faster than one matrix product, if ω > 2 |
 | [184](https://github.com/anthropics/crypto-notes/tree/main/notes/000184-pcp-by-determinants) | pass | 13 | 2.8 | The PCP theorem by determinants |
 | [185](https://github.com/anthropics/crypto-notes/tree/main/notes/000185-minimum-bisection-no-ptas) | pass | 6 | 3.1 | Minimum Bisection has no approximation scheme unless P = NP |

@@ -36,6 +36,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 53	pke-from-lpn-beyond-alekhnovich	Public-key encryption from LPN beyond Alekhnovich's barrier	pass	11	51	367	166	5.2	16.7	2026-12-23T02:07:49Z	C
 54	nash-hardness-from-lpn	Finding a Nash equilibrium is hard if LPN is	pass	13	50	1300	401	20.1	54.3	2026-12-23T01:48:04Z	C
 55	lpn-to-lwe	LPN implies LWE with a small modulus	pass	8	45	474	190	7.3	23.2	2026-12-23T02:13:59Z	C
+56	decoding-to-lwe	Hard decoding implies high-noise LWE	pass	8	69	622	406	5.1	16.6	2026-12-23T02:22:55Z	A
 57	one-hard-code-suffices	One very hard code makes random codes hard	pass	6	43	446	118	8.7	26.1	2026-12-23T01:59:20Z	A
 58	minrank-to-lpn	MinRank implies LPN	pass	8	39	455	517	7.3	25.6	2026-12-23T02:00:02Z	B
 59	lwe-kem-from-one-instance	Making one LWE instance look like many	pass	14	22	153	511	3.4	10.7	2026-12-23T01:46:22Z	B
@@ -135,6 +136,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 154	matching-no-small-sdp	Perfect matching has no small semidefinite program	pass	16	37	136	306	3.2	10.1	2026-12-23T01:47:04Z	C
 155	nondeterministic-bp-beyond-nechiporuk	Beyond Nechiporuk's bound for acyclic nondeterministic branching programs	pass	27	26	147	571	2.2	6.5	2026-12-23T01:50:54Z	C
 156	ma-not-fixed-polynomial-size	MA has no circuits of fixed polynomial size	pass	8	44	240	231	3.2	9.4	2026-12-23T01:47:42Z	B
+157	rigid-matrices-np-oracle	Rigid matrices with an NP oracle	pass	4	43	316	116	5.7	18.7	2026-12-23T02:22:25Z	A
 158	range-avoidance-ma-oracle	Range avoidance with a Merlin–Arthur oracle	pass	16	46	217	281	3.1	8.7	2026-12-23T02:00:22Z	B
 159	rank-method-barrier	A barrier for rank methods against arithmetic circuits	pass	31	40	93	474	2.7	7.6	2026-12-23T01:51:12Z	B
 160	circuit-size-to-depth	Circuits of size *t* have depth about *t*<sup>3/4</sup>	pass	8	32	220	232	2.6	7.4	2026-12-23T01:45:00Z	A
@@ -159,6 +161,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 179	braid-conjugacy-polynomial-time	Braid conjugacy in polynomial time	pass	8	25	188	174	4.3	13.0	2026-12-23T02:17:04Z	C
 180	mapping-class-conjugacy-gi-equivalent	Conjugacy of mapping classes is equivalent to graph isomorphism	pass	9	69	668	513	16.1	49.7	2026-12-23T02:11:00Z	A
 181	shift-conjugacy-decidable	Conjugacy of shifts of finite type is decidable	pass	18	59	242	393	4.7	15.3	2026-12-23T02:18:03Z	B
+182	polynomial-factoring-under-grh	Factoring polynomials over finite fields deterministically in time *n*<sup>O(log log *n*)</sup>, under GRH	pass	5	68	218	211	4.1	12.6	2026-12-23T02:23:35Z	A
 183	clique-counting-beats-matrix-product	Counting cliques faster than one matrix product, if ω > 2	pass	11	29	84	167	3.0	5.7	2026-12-23T01:25:19Z	A
 184	pcp-by-determinants	The PCP theorem by determinants	pass	13	50	181	250	2.8	7.8	2026-12-23T01:47:22Z	B
 185	minimum-bisection-no-ptas	Minimum Bisection has no approximation scheme unless P = NP	pass	6	38	204	143	3.1	8.5	2026-12-23T01:19:54Z	A

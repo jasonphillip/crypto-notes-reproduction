@@ -1,0 +1,20 @@
+# lean exit status 0
+# theorems asked: 5
+'PolynomialFactoring.factoring' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolynomialFactoring.Factoring : Prop :=
+PolynomialFactoring.GRH → PolynomialFactoring.FactorsInTime fun n => ↑n ^ PolynomialFactoring.loglog n
+'PolynomialFactoring.factoring_from_half_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolynomialFactoring.FactoringFromHalfPlane : Prop :=
+PolynomialFactoring.ZeroFreeHalfPlane → PolynomialFactoring.FactorsInTime fun n => ↑n ^ PolynomialFactoring.loglog n
+'PolynomialFactoring.never_stuck' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolynomialFactoring.NeverStuck : Prop :=
+∃ η > 0, ∃ C, ∀ (n w : ℕ), 3 ≤ n → C * PolynomialFactoring.loglog n ≤ ↑w → PolynomialFactoring.WidthSuffices η w n
+'PolynomialFactoring.polynomial_time_at_constant_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PolynomialFactoring.PolynomialTimeAtConstantWidth : Prop :=
+PolynomialFactoring.GRH →
+  (∃ η > 0, ∃ w, ∀ (n : ℕ), PolynomialFactoring.WidthSuffices η w n) → PolynomialFactoring.FactorsInTime fun n => ↑n
+'PolynomialFactoring.polynomial_time_under_schemes_conjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def PolynomialFactoring.PolynomialTimeUnderSchemesConjecture : Prop :=
+PolynomialFactoring.GRH → PolynomialFactoring.SchemesConjecture → PolynomialFactoring.FactorsInTime fun n => ↑n

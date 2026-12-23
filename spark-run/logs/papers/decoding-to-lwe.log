@@ -1,0 +1,270 @@
+# 2026-12-23T02:22:55Z  check.py decoding-to-lwe  JOBS=4
+OK DecodingToLWE.Definitions.QuantumAttackers 3s
+OK DecodingToLWE.Preliminaries.Probability.Experiments 4s
+OK DecodingToLWE.SmallErrors.Lines 4s
+OK DecodingToLWE.Preliminaries.PolynomialBounds 5s
+OK DecodingToLWE.Attackers.QuantumCircuits 4s
+OK DecodingToLWE.Preliminaries.Probability.Independence 3s
+OK DecodingToLWE.Preliminaries.Probability.Conditioning 3s
+OK DecodingToLWE.Preliminaries.Advantage 4s
+OK DecodingToLWE.Preliminaries.LargeNumbers 3s
+OK DecodingToLWE.Preliminaries.Programs.Model 3s
+OK DecodingToLWE.Preliminaries.Probability.Weights 4s
+OK DecodingToLWE.SmallErrors.Sizes 4s
+OK DecodingToLWE.ShortLists.Spheres 3s
+OK DecodingToLWE.Preliminaries.Problems 3s
+OK DecodingToLWE.Definitions.Attackers 3s
+OK DecodingToLWE.Preliminaries.Programs.Rules 5s
+OK DecodingToLWE.Attackers.UnarySize 3s
+OK DecodingToLWE.ShortLists.Packing 4s
+OK DecodingToLWE.Attackers.Model 3s
+OK DecodingToLWE.LongLists.Formulas 4s
+OK DecodingToLWE.Preliminaries.Programs.Arithmetic 6s
+OK DecodingToLWE.Attackers.Mixtures 4s
+OK DecodingToLWE.Attackers.Cells 5s
+OK DecodingToLWE.LongLists.BranchingPrograms 4s
+OK DecodingToLWE.Attackers.Calls 3s
+OK DecodingToLWE.Preliminaries.Programs.Wire 4s
+OK DecodingToLWE.Definitions.Problems 5s
+OK DecodingToLWE.Attackers.Steps 3s
+OK DecodingToLWE.LongLists.GarbledProgram.Tree 4s
+OK DecodingToLWE.Preliminaries.Reductions.OneProblem 4s
+OK DecodingToLWE.Preliminaries.Programs.Gates 5s
+OK DecodingToLWE.Preliminaries.Programs.Elimination 4s
+OK DecodingToLWE.LongLists.GarbledProgram.Construction 4s
+OK DecodingToLWE.Preliminaries.Reductions.SeveralProblems 4s
+OK DecodingToLWE.Preliminaries.Probability.InvertibleMatrices 5s
+OK DecodingToLWE.Samples.Bounds 5s
+OK DecodingToLWE.LongLists.GarbledProgram.Loop 6s
+OK DecodingToLWE.Tools.MakeRegular 6s
+OK DecodingToLWE.Preliminaries.Reductions.Hardness 5s
+OK DecodingToLWE.Tools.Carries 6s
+OK DecodingToLWE.Tools.UniformMatrix.Hybrids 5s
+OK DecodingToLWE.Attackers.Basic 5s
+OK DecodingToLWE.Tools.Enlarging 6s
+OK DecodingToLWE.Translation.Stages 5s
+OK DecodingToLWE.Preliminaries.Reductions.Indistinguishable 7s
+OK DecodingToLWE.SmallErrors.Hardness 5s
+OK DecodingToLWE.Tools.SparseNoise 7s
+OK DecodingToLWE.Tools.GoldreichLevin 9s
+OK DecodingToLWE.Tools.UniformMatrix.Reduction 7s
+OK DecodingToLWE.LongLists.Pseudodensity 5s
+OK DecodingToLWE.SmallErrors.LargeErrors 4s
+OK DecodingToLWE.Tools.FixedWeight 7s
+OK DecodingToLWE.Tools.UniformMatrix.LinearEquations 7s
+OK DecodingToLWE.Tools.SearchToDecision 6s
+OK DecodingToLWE.SmallErrors.DrawingTheLines 6s
+OK DecodingToLWE.LongLists.Hybrids 7s
+OK DecodingToLWE.SmallErrors.HidingTheLines 4s
+OK DecodingToLWE.Tools.RandomSums 7s
+OK DecodingToLWE.Tools.Conditioning 5s
+OK DecodingToLWE.ShortLists.LowRankNoise 11s
+OK DecodingToLWE.SmallErrors.Collisions 7s
+OK DecodingToLWE.BinaryProblems.Decision 7s
+OK DecodingToLWE.LongLists.GarbledProgram.PlantedSolution 6s
+OK DecodingToLWE.ShortLists.Disguises 7s
+OK DecodingToLWE.SmallErrors.BinaryErrors 6s
+OK DecodingToLWE.Translation.RegularVectors 4s
+OK DecodingToLWE.BinaryProblems.SystematicForm 6s
+OK DecodingToLWE.ShortLists.Selectors 7s
+OK DecodingToLWE.LongLists.Pads.Definition 5s
+OK DecodingToLWE.Attackers.Compile 5s
+OK DecodingToLWE.Samples.Laws 5s
+OK DecodingToLWE.Gaussians.Theta 5s
+OK DecodingToLWE.BinaryProblems.NoiseRate 6s
+OK DecodingToLWE.ShortVectors.Counting 7s
+OK DecodingToLWE.LongLists.GarbledProgram.TwoCases 6s
+OK DecodingToLWE.LongLists.BatchEncryption.RelatedSecrets 6s
+OK DecodingToLWE.Samples.Reductions 5s
+OK DecodingToLWE.GaussianErrors.Compensation 5s
+OK DecodingToLWE.SmallErrors.ErrorTail 6s
+OK DecodingToLWE.Gaussians.RandomizedRounding 5s
+OK DecodingToLWE.Translation.LongerBlocks 5s
+OK DecodingToLWE.Gaussians.IndependentSums 5s
+OK DecodingToLWE.BinaryProblems.LPN 6s
+OK DecodingToLWE.LongLists.BatchEncryption.Votes 6s
+OK DecodingToLWE.LongLists.FromExpDecoding.LinearSystems 6s
+OK DecodingToLWE.Attackers 4s
+OK DecodingToLWE.Attackers.QuantumChosenPlaintexts 5s
+OK DecodingToLWE.LongLists.BatchEncryption.TwoLayers 5s
+OK DecodingToLWE.Statements 5s
+OK DecodingToLWE.ShortLists.PadsAsErrors 6s
+OK DecodingToLWE.BinaryProblems.Lists 5s
+OK DecodingToLWE.Gaussians.Convolution 5s
+OK DecodingToLWE.SmallErrors.ManySamples 5s
+OK DecodingToLWE.LongLists.FromExpDecoding.Lengths 4s
+OK DecodingToLWE.ShortVectors.Basis 4s
+OK DecodingToLWE.LongLists.BatchEncryption.Definition 5s
+OK DecodingToLWE.Attackers.Hybrids 6s
+OK DecodingToLWE.Rounding.Intervals 7s
+OK DecodingToLWE.LongLists.Pads 7s
+OK DecodingToLWE.Translation.RegularSecrets 5s
+OK DecodingToLWE.ShortLists.OneRound 7s
+OK DecodingToLWE.Translation.Assumptions 4s
+OK DecodingToLWE.ShortVectors.Inverse 6s
+OK DecodingToLWE.SmallErrors.Statement 3s
+OK DecodingToLWE.LongLists.GarbledProgram 6s
+OK DecodingToLWE.LongLists.BatchEncryption 7s
+OK DecodingToLWE.Attackers.ChosenPlaintexts 6s
+OK DecodingToLWE.LongLists.FromPolylogDecoding.ErrorPositions 6s
+OK DecodingToLWE.LongLists.FromPolylogDecoding.Segments 4s
+OK DecodingToLWE.BinaryProblems.FewErrors 4s
+OK DecodingToLWE.LongLists.FromExpDecoding.TinyProblems 6s
+OK DecodingToLWE.LongLists.FromExpDecoding.MarkedParts 7s
+OK DecodingToLWE.Encryption.Parameters 4s
+OK DecodingToLWE.SmallErrors.MoreLists 4s
+OK DecodingToLWE.Encryption.Pseudorandom 5s
+OK DecodingToLWE.Gaussians.Tails 7s
+OK DecodingToLWE.OtherModuli.Switching 5s
+OK DecodingToLWE.ShortVectors.WorstCase 5s
+OK DecodingToLWE.GaussianErrors.Deconvolution 7s
+OK DecodingToLWE.Translation.Decoding 6s
+OK DecodingToLWE.Translation.SubsetSum 6s
+OK DecodingToLWE.Rounding.UniformSecret 5s
+OK DecodingToLWE.Samples.SmallErrors 3s
+OK DecodingToLWE.GaussianErrors.AddingNoise 3s
+OK DecodingToLWE.Translation.LPN 4s
+OK DecodingToLWE.Rounding.Lifting 4s
+OK DecodingToLWE.Sanity 14s
+OK DecodingToLWE.ShortVectors.Parameters 6s
+OK DecodingToLWE.ShortLists.Iteration 6s
+OK DecodingToLWE.LongLists.FromPolylogDecoding 6s
+OK DecodingToLWE.Encryption.SmallDimension 4s
+OK DecodingToLWE.ShortVectors.Finding 5s
+OK DecodingToLWE.LongLists.Parameters 5s
+OK DecodingToLWE.Encryption.Correctness 4s
+OK DecodingToLWE.SmallErrors.ChoosingSizes 4s
+OK DecodingToLWE.Encryption.Messages 4s
+OK DecodingToLWE.LongLists.FromExpDecoding 6s
+OK DecodingToLWE.GaussianErrors 4s
+OK DecodingToLWE.OtherModuli.Reduction 4s
+OK DecodingToLWE.Translation.ExpDecoding 5s
+OK DecodingToLWE.BinaryProblems 3s
+OK DecodingToLWE.ShortVectors 4s
+OK DecodingToLWE.Rounding 4s
+OK DecodingToLWE.ShortLists 3s
+OK DecodingToLWE.OtherModuli 5s
+OK DecodingToLWE.Encryption 5s
+OK DecodingToLWE.LongLists 4s
+OK DecodingToLWE.SmallErrors 3s
+OK DecodingToLWE.Tools 4s
+OK DecodingToLWE.Translation 4s
+OK DecodingToLWE.Preliminaries 3s
+OK DecodingToLWE.FewerErrors 3s
+OK DecodingToLWE.Main 4s
+OK DecodingToLWE.Companion 4s
+built 622 of 622 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 7s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Probability.Measure.Definitions 4s
+OK Shared.Quantum.Definitions.Circuits 7s
+OK Shared.Cryptography.Definitions.Algorithms 7s
+OK Shared.Complexity.Definitions.Classes 7s
+OK Shared.Probability.Gaussian.Definitions 8s
+OK Shared.Quantum.Definitions.Adversaries 7s
+OK Shared.Cryptography.Definitions.Encryption 7s
+OK Shared.Complexity.Definitions.Promise 7s
+OK Shared.Cryptography.Definitions.NoisyEquations 8s
+OK Shared.Quantum.Definitions.Efficient 7s
+OK DecodingToLWE.Definitions.Problems 6s
+OK DecodingToLWE.Definitions.QuantumAttackers 6s
+OK DecodingToLWE.Definitions.Attackers 2s
+OK DecodingToLWE.Statements 3s
+built 25 of 25 modules
+TRUSTED 4 files, 406 lines
+LIBRARY 21 files, 1789 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS DecodingToLWE.main_theorem : DecodingToLWE.MainTheorem (5590 declarations replayed)
+PASS DecodingToLWE.four_implications : DecodingToLWE.FourImplications (2 declarations replayed)
+PASS DecodingToLWE.few_errors_imply_lwe : DecodingToLWE.FewErrorsImplyLWE (8 declarations replayed)
+PASS DecodingToLWE.lattice_gap : DecodingToLWE.LatticeGap (14 declarations replayed)
+PASS DecodingToLWE.scheme_is_correct : DecodingToLWE.SchemeIsCorrect (33 declarations replayed)
+PASS DecodingToLWE.encryption_from_lwe : DecodingToLWE.EncryptionFromLWE (44 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.lines_pencil [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.smallErrors_le_one [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.two_explanations [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.ProgramHard.subsetSum_mono [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.ProgramHard.more_summands [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.make_regular_noisy [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.ProgramHard.pseudorandom [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.ProgramHard.of_dense_of_check [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.carries [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.sparseNoise_hard [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.uniform_columns [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.ProgramHard.uniform_matrix [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Decoding.many_samples [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.lpn_of_decoding [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.lists_of_decoding [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.binary_problems (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.long_lists (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.HasShortKey.batchEncryption [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.pad_hard [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Garbling.sum_advance [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Garbling.loop_closes [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Garbling.empty_case [100 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Garbling.real_case [114 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.short_lists (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.MoreRows.low_rank_noise [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.MoreRows.Selector.sum_selected [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.MoreRows.Selector.pseudorandom [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.MoreRows.more_rows [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.small_errors [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.draw_lines [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.hide_lines [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.fix_weight [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.more_samples [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Lines.any_dimension [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.SubGaussian.tail [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.close_round_round [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.close_switch_reverse [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.exists_noise [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.lwe_modulo_powers_of_two [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.lwe_with_any_modulus [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.exists_offset [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.rounding_is_hard [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.short_vectors (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.shortest_vector (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.SchemeParameters.correct (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.SchemeParameters.secure_of_powersOfTwo (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.SchemeParameters.secure_of_small_dimension (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Attackers.Runs.mixture [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Prog.mixture [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.guessing_fails (4 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.large_attackers_decode (8 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.prange_decodes (32 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.exponent_is_bounded (10 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.exists_schemeParameters (2 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.attackers_can_distinguish (2 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.large_attackers_distinguish [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.lwe_far_from_uniform (5 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.large_attackers_solve_lwe (1 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.elimination_solves_narrow_lwe (6 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.width_is_needed (4 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.regularSum_far_from_uniform (3 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.lwr_far_from_uniform (6 declarations replayed)
+PROOF-ONLY DecodingToLWE.Sanity.plaintext_is_broken (4 declarations replayed)
+PROOF-ONLY DecodingToLWE.regular_isRegular [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Attackers.Indist.classical (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Attackers.Unpredictable.classical (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.Quantum.IsUniversalGateSet.smallest (2 declarations replayed)
+PROOF-ONLY DecodingToLWE.ShortVectors.large_attackers_succeed (3 declarations replayed)
+PROOF-ONLY DecodingToLWE.ShortVectors.firstMinimum_le_iff (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 05b3a03d1cf6a33e passed
+PASS DecodingToLWE.hard_decoding_implies_lwe : DecodingToLWE.HardDecodingImpliesLWE (11593 declarations replayed)
+PASS DecodingToLWE.exp_decoding_suffices : DecodingToLWE.ExpDecodingSuffices (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP companion 65a9848c083aa89d passed

@@ -1,0 +1,71 @@
+# lean exit status 0
+# theorems asked: 8
+'DecodingToLWE.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.MainTheorem : Prop :=
+∀ (𝒜 : DecodingToLWE.Attackers), DecodingToLWE.DecodingAssumption 𝒜 → DecodingToLWE.Conclusions 𝒜
+'DecodingToLWE.four_implications' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.FourImplications : Prop :=
+∀ (𝒜 : DecodingToLWE.Attackers),
+  (DecodingToLWE.AllWeights 𝒜 ∨ DecodingToLWE.PolylogDecoding 𝒜 →
+      DecodingToLWE.AllRatesLPN 𝒜 ∧ DecodingToLWE.BinaryLists 𝒜) ∧
+    (DecodingToLWE.DecodingAssumption 𝒜 → DecodingToLWE.LongLists 𝒜 11) ∧
+      (∀ (C : ℕ),
+          DecodingToLWE.AllRatesLPN 𝒜 →
+            DecodingToLWE.BinaryLists 𝒜 → DecodingToLWE.LongLists 𝒜 C → DecodingToLWE.ShortLists 𝒜) ∧
+        (DecodingToLWE.AllRatesLPN 𝒜 → DecodingToLWE.ShortLists 𝒜 → DecodingToLWE.Conclusions 𝒜)
+'DecodingToLWE.few_errors_imply_lwe' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.FewErrorsImplyLWE : Prop :=
+have t := fun N => ⌈Real.logb 2 ↑N ^ 3⌉₊;
+∀ (𝒜 : DecodingToLWE.Attackers),
+  (Cryptography.AtSize (fun N => ⌊2 ^ ↑(t N) ^ (7 / 10)⌋₊) fun N =>
+      𝒜.Unpredictable (DecodingToLWE.halfRateDecoding N (t N))) →
+    DecodingToLWE.HighNoiseLWE 𝒜
+'DecodingToLWE.lattice_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.LatticeGap : Prop :=
+∀ ε ∈ Set.Ioo 0 (1 / 2),
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ (J : ℕ),
+      N ≤ 2 ^ J →
+        let u := DecodingToLWE.latticeRows ε N;
+        have w := DecodingToLWE.latticeWeight ε N;
+        have r := ↑N ^ (1 / 2 - ε) * √(↑w + 1);
+        have matrix := unif (Matrix (Fin u) (Fin (N - 1)) (ZMod (2 ^ J)));
+        (1 - ↑2 ^ (-↑u / 2) ≤
+            (matrix.prod (unif (Fin u → ZMod (2 ^ J)))).pr fun x =>
+              match x with
+              | (H, y) =>
+                DecodingToLWE.shortVectors (DecodingToLWE.withColumn H y) r = {0} ∧
+                  DecodingToLWE.shortVectors H r = {0}) ∧
+          1 - ↑2 ^ (-↑u / 2) ≤
+            (matrix.prod (DecodingToLWE.regular ℤ (N - 1) w)).pr fun x =>
+              match x with
+              | (H, x) =>
+                have v := Sum.elim x (-1);
+                have short := DecodingToLWE.shortVectors (DecodingToLWE.withColumn H (H.mulVec fun j => ↑(x j))) r;
+                v ∈ short ∧ DecodingToLWE.length v = √(↑w + 1) ∧ ∀ z ∈ short, ∃ k, z = k • v
+'DecodingToLWE.scheme_is_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.SchemeIsCorrect : Prop :=
+∀ (p : DecodingToLWE.SchemeParameters),
+  Cryptography.Polynomially fun n x δ =>
+    ∀
+      (μ :
+        (Matrix (Fin n) (Fin n) (ZMod (2 ^ p.J n)) × (Fin (p.l n) → Fin n → ZMod (2 ^ p.J n))) ×
+            (Fin (p.l n) → Fin n → ZMod (2 ^ p.J n)) →
+          Cryptography.Str (p.l n)),
+      ((p.scheme n).gen.ex fun keys => (p.scheme n).error keys (μ keys)) ≤ δ
+'DecodingToLWE.encryption_from_lwe' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.EncryptionFromLWE : Prop :=
+∀ (𝒜 : DecodingToLWE.Attackers) (p : DecodingToLWE.SchemeParameters),
+  (Cryptography.Polynomially fun n => 𝒜.DecisionHard (DecodingToLWE.gaussianLWE (2 ^ p.J n) (p.w n / 2) n (p.s n))) →
+    DecodingToLWE.SchemeIsSecure 𝒜 p
+'DecodingToLWE.hard_decoding_implies_lwe' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.HardDecodingImpliesLWE : Prop :=
+∀ γ > 0,
+  (Cryptography.AtSize (fun N => ⌊2 ^ (γ * √↑N)⌋₊) fun N =>
+      Cryptography.Unpredictable (DecodingToLWE.halfRateDecoding N ⌈√↑N⌉₊)) →
+    DecodingToLWE.HighNoiseLWE DecodingToLWE.Attackers.classical
+'DecodingToLWE.exp_decoding_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DecodingToLWE.ExpDecodingSuffices : Prop :=
+DecodingToLWE.ExpDecoding DecodingToLWE.Attackers.classical →
+  DecodingToLWE.DecodingAssumption DecodingToLWE.Attackers.classical ∧
+    DecodingToLWE.Conclusions DecodingToLWE.Attackers.classical

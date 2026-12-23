@@ -1,0 +1,264 @@
+# 2026-12-23T02:22:25Z  check.py rigid-matrices-np-oracle  JOBS=4
+OK RigidMatrices.Checking.Tactic.Attribute 3s
+OK RigidMatrices.Definitions 4s
+OK RigidMatrices.SparseProgram.Computes 5s
+OK RigidMatrices.Checking.Data 6s
+OK RigidMatrices.SparseProgram.UnionBound 4s
+OK RigidMatrices.Decomposition.Sparse 3s
+OK RigidMatrices.Checking.Basic 3s
+OK RigidMatrices.SparseProgram.Circuits 4s
+OK RigidMatrices.Checking.SparseMatrix 3s
+OK RigidMatrices.BitVec 4s
+OK RigidMatrices.Checking.Tactic.Terms 3s
+OK RigidMatrices.Checking.Expressions 4s
+OK RigidMatrices.Checking.Tactic.State 4s
+OK RigidMatrices.SparseProgram.Amplifier 6s
+OK RigidMatrices.Checking.Closure 4s
+OK RigidMatrices.SparseProgram.Expander 7s
+OK RigidMatrices.Checking.Tactic.SideConditions 3s
+OK RigidMatrices.Checking.Substitution 4s
+OK RigidMatrices.Checking.Tactic.Apply 6s
+OK RigidMatrices.SparseProgram.Iteration 3s
+OK RigidMatrices.Checking.Tactic.Fallback 3s
+OK RigidMatrices.SparseProgram.Agreement 8s
+OK RigidMatrices.SparseProgram.ErasureCode 6s
+OK RigidMatrices.Checking.Tactic.Search 3s
+OK RigidMatrices.Claims.Program 3s
+OK RigidMatrices.System.Language 4s
+OK RigidMatrices.Checking.Rules.Tuples 3s
+OK RigidMatrices.Halving.KnownMatrix 3s
+OK RigidMatrices.System.Numbering 3s
+OK RigidMatrices.Round.Blocks 6s
+OK RigidMatrices.Checking.Rules.Sizes 4s
+OK RigidMatrices.Checking.Rules.Logic 4s
+OK RigidMatrices.Halving.System 5s
+OK RigidMatrices.SparseProgram.Overlay 6s
+OK RigidMatrices.SparseProgram.SetSystem 3s
+OK RigidMatrices.Checking.Rules.Quantifiers 3s
+OK RigidMatrices.Round.RankReset 3s
+OK RigidMatrices.Universal.Connector 4s
+OK RigidMatrices.SparseProgram 5s
+OK RigidMatrices.Checking.Rules.Guessable 4s
+OK RigidMatrices.Round.Registers 4s
+OK RigidMatrices.SparseProgram.Listing 3s
+OK RigidMatrices.Universal.Positions 3s
+OK RigidMatrices.Checking.Rules.Ranges 4s
+OK RigidMatrices.Curve.Laws 3s
+OK RigidMatrices.Universal.Arithmetic 5s
+OK RigidMatrices.Round.Plan 5s
+OK RigidMatrices.RankCode.Words 4s
+OK RigidMatrices.Checking.Rules.Loops 5s
+OK RigidMatrices.Universal.BitSystem 5s
+OK RigidMatrices.RankCode.Weights 3s
+OK RigidMatrices.Checking.Rules.Matrices 3s
+OK RigidMatrices.Claims.Series 5s
+OK RigidMatrices.AlmostLinear.Residues 3s
+OK RigidMatrices.Decomposition.Counting 3s
+OK RigidMatrices.Checking.Rules.Numbers 5s
+OK RigidMatrices.Checking.Rules.Listed 7s
+OK RigidMatrices.Claims.Jets 3s
+OK RigidMatrices.Prover.OrAborts 4s
+OK RigidMatrices.Round.SparsityReset 5s
+OK RigidMatrices.Checking.Rules.SparseChecks 4s
+OK RigidMatrices.RankCode.Condense 7s
+OK RigidMatrices.AlmostLinear.Descriptions 6s
+OK RigidMatrices.RankCode.Membership 6s
+OK RigidMatrices.Checking 5s
+OK RigidMatrices.Halving.Reduction 5s
+OK RigidMatrices.RankCode.Blocks 5s
+OK RigidMatrices.RankCode.NormForm 7s
+OK RigidMatrices.System.Gadgets 6s
+OK RigidMatrices.Prover.Rules 5s
+OK RigidMatrices.Claims.Matrices 7s
+OK RigidMatrices.AlmostLinear.Tally 6s
+OK RigidMatrices.System 6s
+OK RigidMatrices.RankCode.Code 4s
+OK RigidMatrices.Decomposition.Rigidity 7s
+OK RigidMatrices.AlmostLinear.SparseProducts 8s
+OK RigidMatrices.Halving.Equations 7s
+OK RigidMatrices.Universal.Size 7s
+OK RigidMatrices.Claims.Terms 6s
+OK RigidMatrices.Round.Sizes 6s
+OK RigidMatrices.Claims.Setting 6s
+OK RigidMatrices.AlmostLinear.Verifiable 5s
+OK RigidMatrices.AlmostLinear.Blocks 7s
+OK RigidMatrices.AlmostLinear.Lifting 6s
+OK RigidMatrices.Round.Terms 8s
+OK RigidMatrices.Round.InNP 9s
+OK RigidMatrices.AlmostLinear.Dictionary 8s
+OK RigidMatrices.Round.Cost 7s
+OK RigidMatrices.AlmostLinear.Products 10s
+OK RigidMatrices.Round.Attains 6s
+OK RigidMatrices.Claims.Runs 6s
+OK RigidMatrices.Round.Enforceable 6s
+OK RigidMatrices.AlmostLinear.Applicable 10s
+OK RigidMatrices.Round.ResetCost 10s
+OK RigidMatrices.AlmostLinear.Small 5s
+OK RigidMatrices.Round.ResetProver 7s
+OK RigidMatrices.Claims.Reduces 6s
+OK RigidMatrices.AlmostLinear.Carries 4s
+OK RigidMatrices.Claims.Precision 6s
+OK RigidMatrices.Curve.Laurent 4s
+OK RigidMatrices.AlmostLinear.Combinations 5s
+OK RigidMatrices.Round.Sums 10s
+OK RigidMatrices.AlmostLinear.Traces 6s
+OK RigidMatrices.Universal.Bitwise 5s
+OK RigidMatrices.Round.Implementable 4s
+OK RigidMatrices.Claims.Membership 4s
+OK RigidMatrices.Curve.Degree 6s
+OK RigidMatrices.Round.Lifting 4s
+OK RigidMatrices.Universal.Tables 5s
+OK RigidMatrices.Curve.Tower.Equation 4s
+OK RigidMatrices.Round.Operations 6s
+OK RigidMatrices.AlmostLinear.Norms 5s
+OK RigidMatrices.Checking.Constraints 5s
+OK RigidMatrices.RankCode.Encoding 4s
+OK RigidMatrices.Universal.Network 5s
+OK RigidMatrices.Claims.Values 6s
+OK RigidMatrices.RankCode.Layout 4s
+OK RigidMatrices.Universal.Simulation 5s
+OK RigidMatrices.Curve.Sections 9s
+OK RigidMatrices.Checking.NormalForm 4s
+OK RigidMatrices.Curve.Tower.Split 5s
+OK RigidMatrices.Round.Tests 4s
+OK RigidMatrices.Prover.BinarySearch 6s
+OK RigidMatrices.AlmostLinear.Steps 5s
+OK RigidMatrices.Claims.Statement 4s
+OK RigidMatrices.RankCode 5s
+OK RigidMatrices.Hadamard.Coloring 4s
+OK RigidMatrices.Universal.Words 11s
+OK RigidMatrices.AlmostLinear.Links 8s
+OK RigidMatrices.Universal.Margin 5s
+OK RigidMatrices.Curve.Tower.Tame 7s
+OK RigidMatrices.Round.Batches 7s
+OK RigidMatrices.Prover.Stored 7s
+OK RigidMatrices.Claims.Blocks 7s
+OK RigidMatrices.Hadamard 5s
+OK RigidMatrices.Universal.Description 5s
+OK RigidMatrices.Round.Wiring 6s
+OK RigidMatrices.Curve.Tower.Discrete 9s
+OK RigidMatrices.AlmostLinear.Runs 6s
+OK RigidMatrices.System.Recursion 5s
+OK RigidMatrices.Curve.Lattice 6s
+OK RigidMatrices.AlmostLinear.Stack 5s
+OK RigidMatrices.Halving.Embedding 4s
+OK RigidMatrices.Universal.Transcript 6s
+OK RigidMatrices.AlmostLinear.Moderate 3s
+OK RigidMatrices.Prover.Certificates 5s
+OK RigidMatrices.Curve.Uniformizer 5s
+OK RigidMatrices.Curve.Normalization 5s
+OK RigidMatrices.Halving.Entrywise 6s
+OK RigidMatrices.Round.Roles 4s
+OK RigidMatrices.Chain.Counter 4s
+OK RigidMatrices.Universal 3s
+OK RigidMatrices.Claims.Products 5s
+OK RigidMatrices.AlmostLinear.Programs 5s
+OK RigidMatrices.Halving.Sizes 4s
+OK RigidMatrices.RankCode.Factorization 6s
+OK RigidMatrices.AlmostLinear.Errors 5s
+OK RigidMatrices.Claims.Compile 5s
+OK RigidMatrices.Claims.Fewer 6s
+OK RigidMatrices.Claims.NumberedField 5s
+OK RigidMatrices.Halving.Initial 5s
+OK RigidMatrices.Chain.Induction 4s
+OK RigidMatrices.Curve.Tower.Kummer 5s
+OK RigidMatrices.Prover.Obtains 5s
+OK RigidMatrices.Round.Simulation 7s
+OK RigidMatrices.Curve.Merge 8s
+OK RigidMatrices.Claims.FieldArithmetic 4s
+OK RigidMatrices.Round.Constants 6s
+OK RigidMatrices.Chain 6s
+OK RigidMatrices.Claims.Batching 5s
+OK RigidMatrices.Claims.Existence 6s
+OK RigidMatrices.Halving.Stages 4s
+OK RigidMatrices.Curve.Tower.Inert 4s
+OK RigidMatrices.AlmostLinear.Entrywise 4s
+OK RigidMatrices.Halving.Last 6s
+OK RigidMatrices.Curve.Jets 6s
+OK RigidMatrices.Round.Replacement 7s
+OK RigidMatrices.Claims.CheckLaws 7s
+OK RigidMatrices.Halving.Proofs 5s
+OK RigidMatrices.Valiant.DepthReduction 4s
+OK RigidMatrices.Halving.Advice 4s
+OK RigidMatrices.Statements 3s
+OK RigidMatrices.Prover.Witnessing 5s
+OK RigidMatrices.Chain.Compressible 4s
+OK RigidMatrices.Curve.Place 6s
+OK RigidMatrices.AlmostLinear.Constraints 8s
+OK RigidMatrices.Sanity 11s
+OK RigidMatrices.Claims.Choice 8s
+OK RigidMatrices.Claims.Search 10s
+OK RigidMatrices.AlmostLinear.Output 9s
+OK RigidMatrices.Prover 8s
+OK RigidMatrices.Valiant 12s
+OK RigidMatrices.Curve 9s
+OK RigidMatrices.Halving 11s
+OK RigidMatrices.Output 8s
+OK RigidMatrices.Round 7s
+OK RigidMatrices.Claims 7s
+OK RigidMatrices.AlmostLinear 7s
+OK RigidMatrices.Main 3s
+built 316 of 316 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Complexity.Definitions.Oracle 2s
+OK Shared.Complexity.Definitions.Classes 2s
+OK RigidMatrices.Definitions 4s
+OK RigidMatrices.Statements 3s
+built 7 of 7 modules
+TRUSTED 2 files, 116 lines
+LIBRARY 5 files, 480 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS RigidMatrices.rigid_at_linear_rank : RigidMatrices.RigidAtLinearRank (5982 declarations replayed)
+PASS RigidMatrices.valiants_argument : RigidMatrices.ValiantsArgument (32 declarations replayed)
+PASS RigidMatrices.circuit_lower_bound : RigidMatrices.CircuitLowerBound (2 declarations replayed)
+PASS RigidMatrices.rigid_at_almost_linear_rank : RigidMatrices.RigidAtAlmostLinearRank (816 declarations replayed)
+PROOF-ONLY RigidMatrices.rigid_iff_lt_rigidity (1 declarations replayed)
+PROOF-ONLY RigidMatrices.not_rigid_iff (7 declarations replayed)
+PROOF-ONLY RigidMatrices.identity_not_rigid (2 declarations replayed)
+PROOF-ONLY RigidMatrices.identity_rigid (3 declarations replayed)
+PROOF-ONLY RigidMatrices.PolyTimeWithNP.with_sat [7 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY RigidMatrices.identity_constructible (2 declarations replayed)
+PROOF-ONLY RigidMatrices.exists_not_constructible (179 declarations replayed)
+PROOF-ONLY RigidMatrices.LinearCircuit.existsUnique_computes (10 declarations replayed)
+PROOF-ONLY RigidMatrices.LinearCircuit.depthAtMost_iff [3 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY RigidMatrices.exists_circuit_prod (4 declarations replayed)
+PROOF-ONLY RigidMatrices.identity_needs_no_gates (1 declarations replayed)
+PROOF-ONLY RigidMatrices.exists_circuit (17 declarations replayed)
+PROOF-ONLY RigidMatrices.OrAborts.algorithm [80 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.rigid_of_not_decomposable [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Decomposable.of_coordinates [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.universal_system [120 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.hadamardByColors_eq [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.counting_argument [138 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.AlmostLinear.finds_dictionary [103 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.AlmostLinear.trace_queries [135 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.AlmostLinear.verifiable_of_program [154 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.AlmostLinear.exists_verifier [149 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.HalvingReduction.Start.exists_verifier [235 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.HalvingReduction.aborts [143 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.RankCode.Word.rank_distance [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.RankCode.Code.product_test [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.RankCode.Code.Passes.codeword [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.RankCode.Code.norm_test [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.SparseProgram.exists_erasure_code [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.SparseProgram.exists_program [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.hasCurves [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Curve.IsTame.change_of_multiplicity [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Claims.reduces_product [140 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Claims.costs_batch [126 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Claims.costs_step [128 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.few_claims [134 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Round.Combines.sound [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Round.Combines.complete [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Round.Resets.sound [74 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Round.Resets.complete [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Round.expressible_combines [181 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.Round.cheap_resets [209 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RigidMatrices.FewClaims.halvingReduction [182 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all d462316775b46a12 passed

@@ -1,0 +1,223 @@
+# 2026-12-23T02:23:35Z  check.py polynomial-factoring-under-grh  JOBS=4
+OK PolynomialFactoring.Arithmetic.Attribute 4s
+OK PolynomialFactoring.Mixing.Sums 4s
+OK PolynomialFactoring.Definitions 5s
+OK PolynomialFactoring.Tactic.Attribute 5s
+OK PolynomialFactoring.Algorithm.Recursion 4s
+OK PolynomialFactoring.Arithmetic.Effective 5s
+OK PolynomialFactoring.Rank.Coloring 5s
+OK PolynomialFactoring.Mixing.MatrixRank 4s
+OK PolynomialFactoring.Zeta.Poisson 9s
+OK PolynomialFactoring.Rank.Sorts 5s
+OK PolynomialFactoring.Arithmetic.Polynomials 7s
+OK PolynomialFactoring.Algorithm.Family 8s
+OK PolynomialFactoring.Fourier.Gowers 6s
+OK PolynomialFactoring.Rank.Counting 5s
+OK PolynomialFactoring.Arithmetic.Division 6s
+OK PolynomialFactoring.Rank.Invariant 5s
+OK PolynomialFactoring.Algorithm.Coherent 6s
+OK PolynomialFactoring.Zeta.Lattices 7s
+OK PolynomialFactoring.Arithmetic.Quotient 6s
+OK PolynomialFactoring.Zeta.Size 4s
+OK PolynomialFactoring.Background.Index 5s
+OK PolynomialFactoring.Tactic.Determined 6s
+OK PolynomialFactoring.Arithmetic.Splitting 4s
+OK PolynomialFactoring.Arithmetic.Coordinates 6s
+OK PolynomialFactoring.Tactic.Invariant 5s
+OK PolynomialFactoring.Fourier.Phases 10s
+OK PolynomialFactoring.Arithmetic.Search 5s
+OK PolynomialFactoring.Rank.Types 6s
+OK PolynomialFactoring.Zeta.Theta 13s
+OK PolynomialFactoring.Arithmetic.Zeros 4s
+OK PolynomialFactoring.Algorithm.Stuck 5s
+OK PolynomialFactoring.Rank.Sizes 7s
+OK PolynomialFactoring.Algorithm.Moments 5s
+OK PolynomialFactoring.Arithmetic.Radicals 7s
+OK PolynomialFactoring.Fourier.Derivatives 8s
+OK PolynomialFactoring.Rank.Rank 7s
+OK PolynomialFactoring.Arithmetic.Permutation 7s
+OK PolynomialFactoring.Algorithm.Implicit 8s
+OK PolynomialFactoring.Rank.FewMeansOne 4s
+OK PolynomialFactoring.Zeta.GammaFactor 9s
+OK PolynomialFactoring.Zeta.Cone 7s
+OK PolynomialFactoring.Tactic.Ranks 5s
+OK PolynomialFactoring.Algorithm.Counting 8s
+OK PolynomialFactoring.Zeta.Series 4s
+OK PolynomialFactoring.Rank.Blocks 5s
+OK PolynomialFactoring.Zeta.Mellin 6s
+OK PolynomialFactoring.Rank.Fix 3s
+OK PolynomialFactoring.Algorithm.Keys 9s
+OK PolynomialFactoring.Linear.Hidden 3s
+OK PolynomialFactoring.Zeta.Unfolding 11s
+OK PolynomialFactoring.Zeta.Mangoldt 7s
+OK PolynomialFactoring.Mixing.Grain 5s
+OK PolynomialFactoring.Linear.Core 5s
+OK PolynomialFactoring.Algorithm.Parts 5s
+OK PolynomialFactoring.Zeta.Continuation 5s
+OK PolynomialFactoring.Mixing.Quasirandom 6s
+OK PolynomialFactoring.Mixing.Flat 6s
+OK PolynomialFactoring.Mixing.Cancellation 4s
+OK PolynomialFactoring.Linear.Forms 6s
+OK PolynomialFactoring.Algorithm.Rules 7s
+OK PolynomialFactoring.Berlekamp.Factors 5s
+OK PolynomialFactoring.Mixing.Counts 5s
+OK PolynomialFactoring.Algorithm.Blocks 5s
+OK PolynomialFactoring.Linear.Quadric 6s
+OK PolynomialFactoring.Rank.Points 5s
+OK PolynomialFactoring.Mixing.Squaring 5s
+OK PolynomialFactoring.Linear.Twists 6s
+OK PolynomialFactoring.Algorithm.Subproblem 6s
+OK PolynomialFactoring.Zeta.PrimeIdeals 8s
+OK PolynomialFactoring.Mixing.Projection 8s
+OK PolynomialFactoring.Berlekamp.Traces 5s
+OK PolynomialFactoring.Nonresidues.Cyclotomic 6s
+OK PolynomialFactoring.Berlekamp.Annihilator 6s
+OK PolynomialFactoring.Berlekamp.Roots 6s
+OK PolynomialFactoring.Mixing.Multiplicity 7s
+OK PolynomialFactoring.Algorithm.State 6s
+OK PolynomialFactoring.Nonresidues.Finds 5s
+OK PolynomialFactoring.Mixing.Rigidity 4s
+OK PolynomialFactoring.Zeta.Comparison 7s
+OK PolynomialFactoring.Group.Lines 4s
+OK PolynomialFactoring.Rank.OneClass 7s
+OK PolynomialFactoring.Mixing.Spectrum 5s
+OK PolynomialFactoring.Berlekamp.Reduction 5s
+OK PolynomialFactoring.Nonresidues.Names 6s
+OK PolynomialFactoring.Zeta.Roots 5s
+OK PolynomialFactoring.Mixing.Mixing 7s
+OK PolynomialFactoring.Mixing.Eigenvectors 4s
+OK PolynomialFactoring.Mixing.Signs 4s
+OK PolynomialFactoring.Nonresidues.Transitive 5s
+OK PolynomialFactoring.Schemes.Definitions 3s
+OK PolynomialFactoring.Group.Tools 5s
+OK PolynomialFactoring.Linear.Stabilizer 5s
+OK PolynomialFactoring.Nonresidues.GaussSum 6s
+OK PolynomialFactoring.Group.HiddenGroup 4s
+OK PolynomialFactoring.Mixing.Quadruple 5s
+OK PolynomialFactoring.Linear.Linearity 4s
+OK PolynomialFactoring.Group.GenericProduct 3s
+OK PolynomialFactoring.Group.CanonicalBase 4s
+OK PolynomialFactoring.Group.Curves 5s
+OK PolynomialFactoring.Nonresidues.RootsOfUnity 5s
+OK PolynomialFactoring.Linear.Inverse 6s
+OK PolynomialFactoring.Algorithm.Close 4s
+OK PolynomialFactoring.Group.Translations 4s
+OK PolynomialFactoring.Group.Conjugates 4s
+OK PolynomialFactoring.Background.LogLog 3s
+OK PolynomialFactoring.Zeta.SmallPrime 5s
+OK PolynomialFactoring.Linear.Squaring 7s
+OK PolynomialFactoring.Group.Triples 4s
+OK PolynomialFactoring.Statements 3s
+OK PolynomialFactoring.Arithmetic.PrimeFields 4s
+OK PolynomialFactoring.Examples.Configurations 6s
+OK PolynomialFactoring.Linear.Start 6s
+OK PolynomialFactoring.Algorithm.Width 5s
+OK PolynomialFactoring.Schemes.Interdefinable 6s
+OK PolynomialFactoring.Nonresidues.Table 3s
+OK PolynomialFactoring.Group.Completion 5s
+OK PolynomialFactoring.Group.Triangles 6s
+OK PolynomialFactoring.Group.SingleValued 4s
+OK PolynomialFactoring.Group.Separation 4s
+OK PolynomialFactoring.Group.Abelian 5s
+OK PolynomialFactoring.Group.Quadrangle 8s
+OK PolynomialFactoring.Algorithm.Split 4s
+OK PolynomialFactoring.Berlekamp.Input 4s
+OK PolynomialFactoring.Linear.Contradiction 4s
+OK PolynomialFactoring.Rank.Standing 4s
+OK PolynomialFactoring.RunningTime 4s
+OK PolynomialFactoring.Schemes.ConstantWidth 4s
+OK PolynomialFactoring.Group.VectorSpace 3s
+OK PolynomialFactoring.Examples.Riemann 5s
+OK PolynomialFactoring.Group.LeastSubgroup 3s
+OK PolynomialFactoring.Examples.Schemes 4s
+OK PolynomialFactoring.NeverStuck 5s
+OK PolynomialFactoring.Examples.Fields 6s
+OK PolynomialFactoring.Main 7s
+built 218 of 218 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK PolynomialFactoring.Schemes.Definitions 8s
+OK Shared.Complexity.Definitions.Encoding 9s
+OK PolynomialFactoring.Definitions 7s
+OK PolynomialFactoring.Statements 5s
+built 5 of 5 modules
+TRUSTED 3 files, 211 lines
+LIBRARY 2 files, 266 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS PolynomialFactoring.factoring : PolynomialFactoring.Factoring (3688 declarations replayed)
+PASS PolynomialFactoring.factoring_from_half_plane : PolynomialFactoring.FactoringFromHalfPlane (0 declarations replayed)
+PASS PolynomialFactoring.never_stuck : PolynomialFactoring.NeverStuck (0 declarations replayed)
+PASS PolynomialFactoring.polynomial_time_at_constant_width : PolynomialFactoring.PolynomialTimeAtConstantWidth (3 declarations replayed)
+PASS PolynomialFactoring.polynomial_time_under_schemes_conjecture : PolynomialFactoring.PolynomialTimeUnderSchemesConjecture (78 declarations replayed)
+PROOF-ONLY PolynomialFactoring.exists_continuation [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.GRH.zeroFreeHalfPlane (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ZeroFreeHalfPlane.prime_ideal_theorem [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ZeroFreeHalfPlane.exists_small_prime (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.finds_factorization_cyclotomic [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.finds_nonresidue [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ZeroFreeHalfPlane.hasNonresidues [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ZeroFreeHalfPlane.exists_machine_for_nonresidues [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PolynomialFactoring.exists_split_of_permutation [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ImplicitColoring.counting_rule [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ImplicitColoring.permutation_rule [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ImplicitColoring.recursion_rule [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.exists_split [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.factorsInTime_of_width [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.widthSuffices_of_lt (8 declarations replayed)
+PROOF-ONLY PolynomialFactoring.neverStuck_of_depth_lt [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Likeness.IsClosed.large [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Likeness.IsCoherent.few_named [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Configuration.IsUnsplit.staysRegular [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.few_types [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_nat_near_dim [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.Invariant.pow_rk_le [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.card_le_of_rk_le [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.determines_of_rk_eq_zero [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.eq_of_few_blocks [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.Same.rk_eq_one [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.Quasirandom.exists_correlated [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.rigid [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.mixing [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_canonicalBase [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.meet_of_third_line [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_group [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_least_subgroup [34 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_commGroup [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_vectorSpace [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.Stabilizes.sub [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_form_of_quadruple [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.IsForm.vanishes_of_finer [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.IsNewForm.card_forms_sq_le [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.invariant_of_correlation [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.inverse_theorem [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.HasSparseSet.finer [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.HasSparseSet.square [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.exists_start [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.depth_le_of_hides [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Coloring.depth_lt [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.SchemesConjecture.constant_width (0 declarations replayed)
+PROOF-ONLY PolynomialFactoring.WidthSuffices.anti (1 declarations replayed)
+PROOF-ONLY PolynomialFactoring.exists_presentation (1 declarations replayed)
+PROOF-ONLY PolynomialFactoring.writePolynomial_faithful (1 declarations replayed)
+PROOF-ONLY PolynomialFactoring.writeModP_example (2 declarations replayed)
+PROOF-ONLY PolynomialFactoring.FactorsInTime.degree_le (4 declarations replayed)
+PROOF-ONLY PolynomialFactoring.not_factorsInTime_const (2 declarations replayed)
+PROOF-ONLY PolynomialFactoring.isClosed_discrete [2 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Configuration.isClosed_blind [3 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Configuration.blind_alike [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Configuration.IsClosed.color_ne_transpose (6 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Configuration.not_isClosed_symmetric [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY PolynomialFactoring.not_widthSuffices_five (3 declarations replayed)
+PROOF-ONLY PolynomialFactoring.not_widthSuffices_one (6 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Configuration.translations_largeIndex [3 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY PolynomialFactoring.Configuration.translations_alike [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PolynomialFactoring.exists_scheme_with_matching (13 declarations replayed)
+PROOF-ONLY PolynomialFactoring.exists_scheme_without_matching (3 declarations replayed)
+PROOF-ONLY PolynomialFactoring.continuation_exists (1 declarations replayed)
+PROOF-ONLY PolynomialFactoring.continuation_unique (6 declarations replayed)
+PROOF-ONLY PolynomialFactoring.riemannHypothesisFor_rat (3 declarations replayed)
+PROOF-ONLY PolynomialFactoring.ZeroFreeHalfPlane.riemannZeta_ne_zero (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 0030215ffe75b383 passed
