@@ -63,6 +63,8 @@ A pass means that Lean's kernel accepted a proof of the statement as the note wr
 
 The part a person has to read is small next to the proofs. Each note names the few files that hold its definitions and the statements of its theorems. Everything else is proof, and the kernel checks that. For the circuit note above that comes to 5 files and 353 lines, with 1,375 more lines in the shared library, while the note's own Lean files run to 23,571 lines. Across all the notes, the files to read come to 85,876 lines out of 2,058,827 lines of Lean.
 
+A pass also says nothing about whether a result can be used. [What each note says about itself](WHAT-THE-NOTES-SAY.md) puts the title of each note beside the sentence on its own front page about that.
+
 ## How to run it
 
 You need Docker and about 25 GB of disk. The image holds Lean 4.34.1 and Mathlib at the commit the notes pin (`d13f23b`), with Mathlib's compiled modules.
