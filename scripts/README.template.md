@@ -40,7 +40,7 @@ Before it reports a result, the checker plants a wrong proof, a theorem restated
 
 @@FEATURED@@
 
-Every checked note has a row in [RESULTS.md](RESULTS.md), and its complete checker output is in [`spark-run/logs/papers/`](spark-run/logs/papers). @@TYPICAL@@
+Every checked note has a row in [RESULTS.md](RESULTS.md), and its complete checker output is in [`spark-run/logs/papers/`](spark-run/logs/papers). @@TYPICAL@@@@LIBS@@
 
 The other 18 notes are the index and the applied work, such as the ML-KEM and ML-DSA code and the reviews of Bitcoin and Zcash designs. Each of those has its own `check.sh` and toolchain, and this run covers the theory notes.
 

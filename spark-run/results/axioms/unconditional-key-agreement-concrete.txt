@@ -1,0 +1,25 @@
+# lean exit status 0
+# theorems asked: 4
+'ConcreteGap.largeCircuitsLearnTheKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConcreteGap.LargeCircuitsLearnTheKey : Prop :=
+∀ (k : ℕ) (P : ConcreteGap.Protocol k),
+  P.KeysAgree →
+    ∃ eve S,
+      Complexity.HasCirc eve S ∧ ∀ (r : Fin P.coins → Complexity.F2), eve (P.transcript r) = P.key ConcreteGap.alice r
+'ConcreteGap.keyAgreementWithGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConcreteGap.KeyAgreementWithGap : Prop :=
+∃ P,
+  Complexity.PolyTime P ∧
+    ConcreteGap.HasGap P 1.07 (2 ^ 43) ∧ ConcreteGap.HasGap P 1.156 (2 ^ 50) ∧ ConcreteGap.HasGap P 1.25 (2 ^ 87)
+'ConcreteGap.circuitLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConcreteGap.CircuitLowerBound : Prop :=
+Complexity.PolyTime ConcreteGap.hardFunction ∧
+  ConcreteGap.HardOnAverage ConcreteGap.hardFunction 5 (2 ^ 65) ∧
+    ConcreteGap.HardOnAverage ConcreteGap.hardFunction 4.7 (2 ^ 44)
+'ConcreteGap.explicitBisections' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConcreteGap.ExplicitBisections : Prop :=
+∀ (N M : ℕ) (G : Multigraph (Fin N) (Fin M)),
+  G.IsRegularOfDegree 3 →
+    ∃ W,
+      2 * W.card = N ∧
+        ↑(G.cut W).card ≤ min (0.13 * ↑N + 2500 * √↑N) (min (0.1242 * ↑N + 38e5 * √↑N) (0.123 * ↑N + 51e7 * √↑N))

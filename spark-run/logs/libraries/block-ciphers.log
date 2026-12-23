@@ -1,0 +1,74 @@
+# 2026-12-23T02:03:05Z  check.py block-ciphers  JOBS=4
+OK BlockCiphers.Definitions.SecretSBoxes 1s
+OK BlockCiphers.LargeSBoxes.Equations.CircuitSizes 4s
+OK BlockCiphers.SecretSBoxes.Notions 4s
+OK BlockCiphers.LargeSBoxes.Equations.RunBackwards 5s
+OK BlockCiphers.SecretSBoxes.Constructions.FeistelRound 5s
+OK BlockCiphers.LargeSBoxes.Unpredictability.OneLength 6s
+OK BlockCiphers.SecretSBoxes.Constructions.FourBranch.SumsOfLookups 7s
+OK BlockCiphers.LargeSBoxes.Encryption.OneLength 14s
+OK BlockCiphers.SecretSBoxes.KeyFromCodebook.Notions 5s
+OK BlockCiphers.SecretSBoxes.Constructions.Feistel 7s
+OK BlockCiphers.LargeSBoxes.Encryption.AllLengths 5s
+OK BlockCiphers.SecretSBoxes.Constructions.FourBranch.Rounds 7s
+OK BlockCiphers.SecretSBoxes.Constructions.FourBranch.Types 6s
+OK BlockCiphers.LargeSBoxes.CircularSecurity.HintInstance 7s
+OK BlockCiphers.SecretSBoxes.SampleSystems.AllLengths 6s
+OK BlockCiphers.SecretSBoxes.SampleSystems.Sorting 9s
+OK BlockCiphers.SecretSBoxes.TwoSums.ClassNames 6s
+OK BlockCiphers.LargeSBoxes.PseudorandomTable.Construction 5s
+OK BlockCiphers.SecretSBoxes.KeyFromCodebook.AesLike 8s
+OK BlockCiphers.SecretSBoxes.SampleSystems.Minimax 7s
+OK BlockCiphers.LargeSBoxes.Unpredictability.SomeBit 6s
+OK BlockCiphers.LargeSBoxes.SumOfProducts.CutChain 5s
+OK BlockCiphers.SecretSBoxes.SampleSystems.HintInstance 8s
+OK BlockCiphers.LargeSBoxes.Unpredictability.HardKeys 6s
+OK BlockCiphers.LargeSBoxes.Unpredictability.Sorting 7s
+OK BlockCiphers.LargeSBoxes.Encryption.Parameters 5s
+OK BlockCiphers.LargeSBoxes.CircularSecurity.OneLength 7s
+OK BlockCiphers.LargeSBoxes.PseudorandomTable.ForTheScheme 6s
+OK BlockCiphers.LargeSBoxes.CircularSecurity.Generator 7s
+OK BlockCiphers.LargeSBoxes.Unpredictability.AllLengths 6s
+OK BlockCiphers.LargeSBoxes.Equations.AllLengths 7s
+OK BlockCiphers.Statements.LargeSBoxes 0s
+OK BlockCiphers.LargeSBoxes.CircularSecurity.AllLengths 5s
+OK BlockCiphers.LargeSBoxes.Equations.Assumption 4s
+OK BlockCiphers.LargeSBoxes.Encryption.Machines 5s
+OK BlockCiphers.SecretSBoxes.Tools.HittingAndSolving 5s
+OK BlockCiphers.SecretSBoxes.KeyFromCodebook.Feistel 6s
+OK BlockCiphers.SecretSBoxes.Constructions.AesLike 9s
+OK BlockCiphers.SecretSBoxes.KeyFromCodebook.OneLayer 6s
+OK BlockCiphers.LargeSBoxes 4s
+OK BlockCiphers.SecretSBoxes.Constructions.AllLengths 7s
+OK BlockCiphers.SecretSBoxes.Constructions.Assumptions 6s
+OK BlockCiphers.SecretSBoxes.Constructions.Pmac 9s
+OK BlockCiphers.SecretSBoxes.Constructions.FourBranch.Reconstruction 5s
+OK BlockCiphers.SecretSBoxes.TwoSums.Periods 6s
+OK BlockCiphers.SecretSBoxes.Constructions.FourBranch.SampleSystem 8s
+OK BlockCiphers.SecretSBoxes.SampleSystems.UnpredictableBit 5s
+OK BlockCiphers.SecretSBoxes.SampleSystems.HardKeys 6s
+OK BlockCiphers.SecretSBoxes.SampleSystems.OneLength 8s
+OK BlockCiphers.SecretSBoxes.TwoSums.Reconstruction 7s
+OK BlockCiphers.SecretSBoxes.KeyFromCodebook.LowDegree 6s
+OK BlockCiphers.SecretSBoxes.Constructions.Relations 6s
+OK BlockCiphers.SecretSBoxes.TwoSums.SampleSystem 6s
+OK BlockCiphers.SecretSBoxes.Tools.LinearLayers 5s
+OK BlockCiphers.SecretSBoxes.KeyFromCodebook.KernelVector 6s
+OK BlockCiphers.Statements.SecretSBoxes 1s
+OK BlockCiphers.SecretSBoxes.SampleSystems.Generator 7s
+OK BlockCiphers.SecretSBoxes.SampleSystems.SumOfProducts 5s
+OK BlockCiphers.SecretSBoxes.KeyFromCodebook.AllLengths 4s
+OK BlockCiphers.SecretSBoxes 5s
+built 1266 of 1266 modules
+built 0 of 0 modules
+TRUSTED 0 files, 0 lines
+LIBRARY 0 files, 0 lines
+REST 40 modules from BlockCiphers.LargeSBoxes.Unpredictability.OneLength, 801 theorems, passed
+REST 40 modules from BlockCiphers.SecretSBoxes.Constructions.FourBranch.Types, 1060 theorems, passed
+REST 40 modules from BlockCiphers.AnyShallowCipher, 725 theorems, passed
+REST 40 modules from BlockCiphers.SchemeSecurity.HintProblem.UniversalFormula, 806 theorems, passed
+REST 40 modules from BlockCiphers.SumsOfProducts.NormalForm.AdditiveBits, 683 theorems, passed
+REST 40 modules from BlockCiphers.ShortWitnesses.KeysWithoutSampler.PadsWithHeaders, 1191 theorems, passed
+REST 6 modules from BlockCiphers.SumsOfProducts.Pads.PadsFromSplitting, 104 theorems, passed
+REST 40 modules from BlockCiphers.SumsOfProducts.NormalForm.RowLemmaCircuits, 729 theorems, passed
+REST 40 modules from BlockCiphers.ShortWitnesses.Summation.PartialSumsOfPolynomials, 529 theorems, passed

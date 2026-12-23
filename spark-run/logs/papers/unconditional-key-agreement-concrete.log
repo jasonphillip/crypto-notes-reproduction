@@ -1,0 +1,266 @@
+# 2026-12-23T02:18:23Z  check.py unconditional-key-agreement-concrete  JOBS=4
+OK ConcreteGap.Extraction.Defs 4s
+OK ConcreteGap.Circuit.Program 6s
+OK ConcreteGap.Definitions 6s
+OK ConcreteGap.Extraction.Tail.Charlier 9s
+OK ConcreteGap.Extraction.Field 6s
+OK ConcreteGap.Protocol.Conversation 5s
+OK ConcreteGap.Circuit.Makes 7s
+OK ConcreteGap.Extraction.Excess 5s
+OK ConcreteGap.Protocol.Order 5s
+OK ConcreteGap.Protocol.UniformBits 6s
+OK ConcreteGap.Circuit.Notation 6s
+OK ConcreteGap.Protocol.Defs 5s
+OK ConcreteGap.Extraction.Hash.Expander 8s
+OK ConcreteGap.Protocol.UniformOrder 7s
+OK Shared.Probability.Concentration.Adaptive 4s
+OK ConcreteGap.Protocol.Hull 5s
+OK ConcreteGap.Circuit.Strings 8s
+OK ConcreteGap.Protocol.SpareCoins 4s
+OK ConcreteGap.Extraction.Hash.DualUniversal 7s
+OK ConcreteGap.Protocol.Correctness 6s
+OK ConcreteGap.Circuit.Routing 7s
+OK ConcreteGap.Circuit.Session 5s
+OK ConcreteGap.Protocol.Excluded 4s
+OK ConcreteGap.Extraction.Tail.Poisson 11s
+OK ConcreteGap.Extraction.Hash.Condenser 10s
+OK ConcreteGap.Circuit.Karatsuba 11s
+OK ConcreteGap.Extraction.Hash.Fold 5s
+OK ConcreteGap.Cut.Rule.Defs 4s
+OK ConcreteGap.Protocol.Uniform 6s
+OK ConcreteGap.Extraction.RowByRow 5s
+OK ConcreteGap.Chain.Defs 5s
+OK ConcreteGap.Protocol.FewExcluded 7s
+OK ConcreteGap.Cut.Defs 4s
+OK ConcreteGap.Extraction.Information 8s
+OK ConcreteGap.Cut.Rule.Messages 6s
+OK ConcreteGap.Circuit.Field 9s
+OK ConcreteGap.Circuit.Finish 7s
+OK ConcreteGap.Cut.Rule.Weighting 5s
+OK ConcreteGap.Extraction.Hash 6s
+OK ConcreteGap.Circuit.Labels 6s
+OK ConcreteGap.Cut.Rule.Bell 6s
+OK ConcreteGap.Extraction.Tail 4s
+OK ConcreteGap.Protocol.Replay 5s
+OK ConcreteGap.Extraction.Masks 5s
+OK ConcreteGap.Halves.Votes 7s
+OK ConcreteGap.Halves.BoxGraph 4s
+OK ConcreteGap.Circuit.Bookkeeping 3s
+OK ConcreteGap.Cut.Rule.Mixtures 6s
+OK ConcreteGap.Extraction.Stage 4s
+OK ConcreteGap.Circuit.Coins 8s
+OK ConcreteGap.Cut.Certificate.Loops 0s
+OK ConcreteGap.Circuit.Switches 4s
+OK ConcreteGap.Protocol.Compaction 5s
+OK ConcreteGap.Circuit.Masks 5s
+OK ConcreteGap.Halves.Subfunctions.Weights 9s
+OK ConcreteGap.Circuit.Order 9s
+OK ConcreteGap.Halves.Revealed 8s
+OK ConcreteGap.Circuit.Hash 7s
+OK ConcreteGap.Halves.Criterion 4s
+OK ConcreteGap.Circuit.Run 3s
+OK ConcreteGap.Circuit.Compaction 9s
+OK ConcreteGap.Circuit.Visit 7s
+OK ConcreteGap.Cut.Rule.Lattice 6s
+OK ConcreteGap.Cut.Gaussian.Heat 6s
+OK ConcreteGap.Halves.BoxShapes 14s
+OK ConcreteGap.Halves.Subfunctions.Potential 6s
+OK ConcreteGap.Cut.Certificate.Packed 0s
+OK ConcreteGap.Halves.RandomColoring 4s
+OK ConcreteGap.Circuit.Code 5s
+OK ConcreteGap.Halves.Deviations 3s
+OK ConcreteGap.Circuit.Cost 2s
+OK ConcreteGap.Protocol.Sampling 8s
+OK ConcreteGap.Chain.Cells 5s
+OK ConcreteGap.Halves.Variances 11s
+OK ConcreteGap.Halves.Subfunctions.Gates 7s
+OK ConcreteGap.Cut.Certificate.Slots 8s
+OK ConcreteGap.Cut.Gaussian.Drift 5s
+OK ConcreteGap.Cut.Rule.Comparison 6s
+OK ConcreteGap.Circuit.Family 3s
+OK ConcreteGap.Halves.Defs 3s
+OK ConcreteGap.Halves.Network 3s
+OK ConcreteGap.Halves.Fluctuations 8s
+OK ConcreteGap.Extraction.Code.Degree 5s
+OK ConcreteGap.Chain.View 5s
+OK ConcreteGap.Cut.Certificate.Digits 4s
+OK ConcreteGap.Circuit.Preparation 8s
+OK ConcreteGap.Halves.Coloring 6s
+OK ConcreteGap.Cut.Certificate.Grid 0s
+OK ConcreteGap.Extraction.Code.Wires 6s
+OK ConcreteGap.Cut.Gaussian.Holder 4s
+OK ConcreteGap.Halves.Subfunctions 4s
+OK ConcreteGap.Halves.Gift 4s
+OK ConcreteGap.Halves.Boxes 7s
+OK ConcreteGap.Halves.Times 4s
+OK ConcreteGap.Chain.Induction 4s
+OK ConcreteGap.Cut.Rule.Coarse 6s
+OK ConcreteGap.Cut.Certificate.Blocks 4s
+OK ConcreteGap.Cut.Certificate.Bounds 7s
+OK ConcreteGap.Cut.Gaussian.Slope 6s
+OK ConcreteGap.Halves.WireList 5s
+OK ConcreteGap.Halves.Plan 7s
+OK ConcreteGap.Circuit.Opening 6s
+OK ConcreteGap.Halves.Turns 3s
+OK ConcreteGap.Halves.Strategies 3s
+OK ConcreteGap.Extraction.Code.Collisions 5s
+OK ConcreteGap.Cut.Certificate.Program 0s
+OK ConcreteGap.Extraction.Code.Erasures 4s
+OK ConcreteGap.Chain.Security 5s
+OK ConcreteGap.Halves.FromCircuit 3s
+OK ConcreteGap.Cut.Gaussian.ShortStep 5s
+OK ConcreteGap.Cut.Gaussian.Translation 4s
+OK ConcreteGap.Cut.Certificate.Routes 5s
+OK ConcreteGap.Cut.Transfer.Covers 3s
+OK ConcreteGap.Cut.Certificate.Weights 5s
+OK ConcreteGap.Halves.Forgetful 4s
+OK ConcreteGap.Halves.Schedule 3s
+OK ConcreteGap.Protocol.Transcript 3s
+OK ConcreteGap.Circuit.Stage 5s
+OK ConcreteGap.Cut.Gaussian.Isoperimetry 4s
+OK ConcreteGap.Extraction.Code.RowLoss 5s
+OK ConcreteGap.Halves 4s
+OK ConcreteGap.Protocol.Security 5s
+OK ConcreteGap.Cut.Field.Distance 5s
+OK ConcreteGap.Cut.Certificate.Pairs 6s
+OK ConcreteGap.Extraction.Irreducible 5s
+OK ConcreteGap.Extraction.Code.Elimination 4s
+OK ConcreteGap.Parameters.Scaling 4s
+OK ConcreteGap.Parameters.Gap 3s
+OK ConcreteGap.Cut.Certificate.Weaving 3s
+OK ConcreteGap.Cut.Transfer.Symmetrization 4s
+OK ConcreteGap.Cut.Transfer.Averages 4s
+OK ConcreteGap.Extraction.Code.Sliced 4s
+OK ConcreteGap.Cut.Certificate.Rounds 4s
+OK ConcreteGap.Cut.Certificate.Tools 1s
+OK ConcreteGap.Cut.Field.Markov 7s
+OK ConcreteGap.Parameters.Range 5s
+OK ConcreteGap.Cut.Transfer.Raising 3s
+OK ConcreteGap.Cut.Transfer.Spectrum 3s
+OK ConcreteGap.Cut.Transfer.Invariance 3s
+OK ConcreteGap.Parameters.Overhead 5s
+OK ConcreteGap.HardFunction.Chain 6s
+OK ConcreteGap.Cut.Field.Profile 3s
+OK ConcreteGap.Extraction.Code.Monomials 4s
+OK ConcreteGap.Extraction.Code.Exposure 4s
+OK ConcreteGap.Cut.Field.MovingAverage 3s
+OK ConcreteGap.Cut.Field.IntegerPolynomials 5s
+OK ConcreteGap.HardFunction.InFields 3s
+OK ConcreteGap.Parameters.Shapes 2s
+OK ConcreteGap.Cut.Transfer.Votes 4s
+OK ConcreteGap.Cut.Certificate.Last 7s
+OK ConcreteGap.Cut.Gaussian.Monotone 2s
+OK ConcreteGap.Parameters.Large 9s
+OK ConcreteGap.HardFunction.Hardness 4s
+OK ConcreteGap.Extraction.Code.Check 3s
+OK ConcreteGap.Cut.Field.Check 5s
+OK ConcreteGap.Cut.Transfer.Concentration 3s
+OK ConcreteGap.Cut.Rule.Pinned 3s
+OK ConcreteGap.Extraction.Codes.TwentySix 14s
+OK ConcreteGap.Cut.Runs.Depth16.Rule 43s
+OK ConcreteGap.Cut.Runs.Depth14.Rule 31s
+OK ConcreteGap.Cut.Runs.Depth9.Rule 19s
+OK ConcreteGap.Cut.Runs.Depth8.Rule 17s
+OK ConcreteGap.Parameters.Ranges.Fields 2s
+OK ConcreteGap.Cut.Transfer.Symmetry 2s
+OK ConcreteGap.HardFunction.Criterion 3s
+OK ConcreteGap.Cut.Transfer.Majority 3s
+OK ConcreteGap.Extraction.Codes.Ten 13s
+OK ConcreteGap.Cut.Runs.Depth9.Rounds0To9 194s
+OK ConcreteGap.Parameters.Table 2s
+OK ConcreteGap.Cut.Certificate.Result 3s
+OK ConcreteGap.Parameters.LargeFamily 3s
+OK ConcreteGap.Cut.Bisection 4s
+OK ConcreteGap.Statements 2s
+OK ConcreteGap.Cut.Runs.Depth14.Rounds0To8 235s
+OK ConcreteGap.Extraction.Codes.Eight 8s
+OK ConcreteGap.Cut.Field.Coefficients.Depth16 17s
+OK ConcreteGap.Cut.Runs.Depth8.Rounds0To8 234s
+OK ConcreteGap.Cut.Runs.Depth16.Rounds0To6 265s
+OK ConcreteGap.Cut.Field.Coefficients.Depth14 14s
+OK ConcreteGap.HardFunction.Time 3s
+OK ConcreteGap.Cut.Field.Coefficients.Depth9 7s
+OK ConcreteGap.HardFunction.Numbers 6s
+OK ConcreteGap.Cut.Field.Coefficients.Depth8 6s
+OK ConcreteGap.Parameters.Ranges.From50 38s
+OK ConcreteGap.Cut.Transfer 3s
+OK ConcreteGap.Sanity 3s
+OK ConcreteGap.Parameters.Ranges.From87 30s
+OK ConcreteGap.Cut.Runs.Depth9.Last 61s
+OK ConcreteGap.Parameters.Ranges.From43 25s
+OK ConcreteGap.Cut.Runs.Depth9 2s
+OK ConcreteGap.Cut.Field.Coefficients 2s
+OK ConcreteGap.Cut.Runs.Depth8.Last 88s
+OK ConcreteGap.Cut.Runs.Depth8 2s
+OK ConcreteGap.HardFunction 2s
+OK ConcreteGap.Bisections 2s
+OK ConcreteGap.Parameters.Ranges.From140 54s
+OK ConcreteGap.Cut.Runs.Depth14.Rounds9To14 229s
+OK ConcreteGap.Cut.Runs.Depth16.Rounds7To10 251s
+OK ConcreteGap.Cut.Runs.Depth14.Last 109s
+OK ConcreteGap.Cut.Runs.Depth14 2s
+OK ConcreteGap.Cut.Runs.Depth16.Rounds11To14 267s
+OK ConcreteGap.Cut.Runs.Depth16.Rounds15To16 144s
+OK ConcreteGap.Cut.Runs.Depth16.Last 196s
+OK ConcreteGap.Cut.Runs.Depth16 2s
+OK ConcreteGap.Cut 2s
+OK ConcreteGap.Main 2s
+built 361 of 361 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Graphs.Defs 2s
+OK Shared.Complexity.Definitions.Bits 2s
+OK Shared.Probability.Definitions 2s
+OK Shared.Complexity.Definitions.Encoding 2s
+OK Shared.Algebra.Graphs.MultigraphDefs 2s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Complexity.Definitions.Netlist 2s
+OK ConcreteGap.Definitions 2s
+OK ConcreteGap.Statements 2s
+built 10 of 10 modules
+TRUSTED 2 files, 162 lines
+LIBRARY 8 files, 757 lines
+CONTROL the wrong proof was rejected
+PASS ConcreteGap.largeCircuitsLearnTheKey : ConcreteGap.LargeCircuitsLearnTheKey (132 declarations replayed)
+PROOF-ONLY Complexity.hasCirc_iff_gates [1 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY ConcreteGap.Protocol.sent_fails [1 declarations outside the trusted modules] (118 declarations replayed)
+PROOF-ONLY ConcreteGap.Protocol.silent_fails [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY ConcreteGap.not_hasGap_of_public (3 declarations replayed)
+PROOF-ONLY ConcreteGap.HardOnAverage.not_hasCirc (2 declarations replayed)
+PROOF-ONLY ConcreteGap.not_hardOnAverage_parity (1 declarations replayed)
+PROOF-ONLY ConcreteGap.lookUp_example (3 declarations replayed)
+PROOF-ONLY ConcreteGap.theta_cubic (10 declarations replayed)
+PROOF-ONLY ConcreteGap.ExplicitBisections.below_sixth (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP definitions 5fff73996e04c668 passed
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS ConcreteGap.keyAgreementWithGap : ConcreteGap.KeyAgreementWithGap (9498 declarations replayed)
+PROOF-ONLY ConcreteGap.exists_implementation [219 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.IsImplementation.hasGaps [219 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.at_first_size [113 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ConcreteGap.more_lower_bounds (101 declarations replayed)
+PROOF-ONLY ConcreteGap.Parameters.close_transcript [145 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.Family.implemented [220 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.stage_extracts [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.SeedChain.secure_of_turns [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.Criterion.smallCircuitsTakeTurns [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.Range.Passes.gapOn [329 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.Large.gapOn [241 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.ncard_subfunctions_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.randomCuts_of_rule [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.randomCuts_depth8 [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.randomCuts_depth9 [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.randomCuts_depth16 [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.Gaussian.isoperimetry [4 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP key-agreement 6f9902a9b1ff1b8a passed
+PASS ConcreteGap.circuitLowerBound : ConcreteGap.CircuitLowerBound (5239 declarations replayed)
+PASS ConcreteGap.explicitBisections : ConcreteGap.ExplicitBisections (1434 declarations replayed)
+PROOF-ONLY ConcreteGap.HardFunction.LinearChain.pr_guess_le [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.Criterion.Covers.hardOnAverage [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConcreteGap.randomCuts_depth14 [7 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP lower-bound-and-bisections 01eeaa8f4ceda64e passed

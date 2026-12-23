@@ -1,6 +1,6 @@
 # Results for each note
 
-Checked 203 of 204 notes as of 23 December 2026 02:33 UTC. 203 pass.
+Checked 204 of 204 notes as of 23 December 2026 02:51 UTC. 204 pass.
 
 | Note | Result | Theorems | Minutes | Title |
 |---:|:---|---:|---:|:---|
@@ -74,6 +74,7 @@ Checked 203 of 204 notes as of 23 December 2026 02:33 UTC. 203 pass.
 | [85](https://github.com/anthropics/crypto-notes/tree/main/notes/000085-no-key-agreement-from-garbling) | pass | 10 | 4.3 | No black-box key agreement from garbled circuits |
 | [86](https://github.com/anthropics/crypto-notes/tree/main/notes/000086-impagliazzo-rudich-one-quantum-party) | pass | 8 | 3.3 | Impagliazzo-Rudich holds with one quantum party |
 | [87](https://github.com/anthropics/crypto-notes/tree/main/notes/000087-pke-from-ro-needs-quantum-key) | pass | 11 | 3.5 | Public-key encryption from a random oracle needs a quantum public key |
+| [88](https://github.com/anthropics/crypto-notes/tree/main/notes/000088-unconditional-key-agreement-concrete) | pass | 4 | 33.1 | Unconditional key agreement at a concrete size |
 | [89](https://github.com/anthropics/crypto-notes/tree/main/notes/000089-unconditional-pke-constant-depth) | pass | 14 | 3.3 | Unconditional public-key encryption in constant depth |
 | [90](https://github.com/anthropics/crypto-notes/tree/main/notes/000090-broken-pke-designs) | pass | 34 | 1.4 | Which public-key designs get broken |
 | [91](https://github.com/anthropics/crypto-notes/tree/main/notes/000091-monotone-attacks-early-warning) | pass | 38 | 3.0 | Would we see a break coming? Errors in the role of rounds |

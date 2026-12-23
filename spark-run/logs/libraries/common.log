@@ -1,0 +1,11 @@
+# 2026-12-23T02:02:40Z  check.py common  JOBS=4
+built 234 of 234 modules
+built 0 of 0 modules
+TRUSTED 0 files, 0 lines
+LIBRARY 0 files, 0 lines
+REST 40 modules from Foundations.Bits.Affine, 639 theorems, passed
+REST 40 modules from Foundations.Math.Roots, 643 theorems, passed
+REST 40 modules from Foundations.PolyTime.Calculus.Loop, 808 theorems, passed
+REST 40 modules from Foundations.Extra.AnyInstance, 575 theorems, passed
+REST 40 modules from Foundations.PolyTime.Program.SumCases, 487 theorems, passed
+REST 33 modules from Foundations.Prob.Majority, 425 theorems, passed

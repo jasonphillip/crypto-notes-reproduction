@@ -140,7 +140,7 @@ def main() -> None:
         sys.exit('axioms: Lean named %s' % sorted(used - STANDARD))
     if covered != len(passed):
         sys.exit('axioms: %d of the %d notes that pass have an answer; run scripts/run_axioms.sh first' % (covered, len(passed)))
-    scope = 'all %d notes' % total if complete and not failed else 'the %d notes that pass%s' % (len(passed), '' if complete else ' so far')
+    scope = 'every note' if complete and not failed else 'the %d notes that pass%s' % (len(passed), '' if complete else ' so far')
     axiom_line = 'Across %s, the %s main theorems use no axiom beyond those three.' % (scope, format(answered, ','))
 
     selftest_log = base / 'logs' / 'selftest-papers.log'
@@ -151,6 +151,11 @@ def main() -> None:
     selftest_line = ("Anthropic's checker also comes with a self-test that plants 61 more faults in a small paper, one at a time. "
                      'On this machine it refused all 61, and [the log](spark-run/logs/selftest-papers.log) names each one.')
 
+    libraries = [recs.get(n) for n in ('shared', 'common', 'block-ciphers', 'bridges')]
+    libs = ''
+    if all(r is not None and r['exit'] == 0 for r in libraries):
+        libs = (' The four libraries that the notes share also pass when the checker runs on each of them whole, and their output is in '
+                '[`spark-run/logs/libraries/`](spark-run/logs/libraries).')
     walls = sorted(r[3]['wall_s'] for r in rows)
     typical = 'The median check took %s minutes across all of them.' % minutes(walls[len(walls) // 2])
     own_lines = sum(lean_lines(next((repo / 'notes').glob('%06d-*' % number)) / 'lean') for number, _, _, _ in passed)
@@ -164,7 +169,7 @@ def main() -> None:
             'THEOREMS': format(sum(r[3]['pass_lines'] for r in passed), ','),
             'CONTROLS': format(sum(x['controls'] for x in seen.values()), ','), 'WALL': span((last - first).total_seconds()),
             'CPUH': '%.1f' % (sum(r[3]['cpu_s'] or 0 for r in rows) / 3600), 'AXIOMS': axiom_line, 'SELFTEST': selftest_line,
-            'FEATURED': featured, 'TYPICAL': typical, 'LEAN139': lean139, 'TRUSTED': trusted, 'MACHINES': machines}
+            'FEATURED': featured, 'TYPICAL': typical, 'LEAN139': lean139, 'TRUSTED': trusted, 'MACHINES': machines, 'LIBS': libs}
     text = (base / 'scripts' / 'README.template.md').read_text()
     for key, value in fill.items():
         text = text.replace('@@%s@@' % key, value)
@@ -203,6 +208,10 @@ def main() -> None:
     shutil.copy2(base / 'results' / 'papers.jsonl', mine / 'results' / 'papers.jsonl')
     shutil.copy2(base / 'results' / 'environment.txt', mine / 'results' / 'environment.txt')
     shutil.copy2(selftest_log, mine / 'logs' / 'selftest-papers.log')
+    if libs:
+        (mine / 'logs' / 'libraries').mkdir(parents=True, exist_ok=True)
+        for name in ('shared', 'common', 'block-ciphers', 'bridges'):
+            shutil.copy2(logs / (name + '.log'), mine / 'logs' / 'libraries' / (name + '.log'))
     shutil.copy2(base / 'docker' / 'Dockerfile', pub / 'docker' / 'Dockerfile')
     for script in ('run_papers.py', 'make_queue.py', 'collate.py', 'axioms.py', 'build_publish.py', 'start_runner.sh', 'run_axioms.sh',
                    'README.template.md'):

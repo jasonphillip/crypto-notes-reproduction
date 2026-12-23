@@ -1,0 +1,234 @@
+# 2026-12-23T02:02:10Z  check.py shared  JOBS=4
+OK Shared.Quantum.Programs.Phase 5s
+OK Shared.Quantum.Programs.Dilation 5s
+OK Shared.Quantum.Programs.Assertion 6s
+OK Shared.Complexity.Machines.Composition 7s
+OK Shared.Quantum.Programs.Extraction 4s
+OK Shared.Complexity.Bits.Coeff 5s
+OK Shared.Quantum.Programs.Rotation 7s
+OK Shared.Sanity.ClassesTime 7s
+OK Shared.Sanity.AttackerLevels 7s
+OK Shared.Quantum.Programs.Rules 5s
+OK Shared.Sanity.CircuitEncodings 8s
+OK Shared.ProofSystems.Algebraic 5s
+OK Shared.Cryptography.Exponential 3s
+OK Shared.Cryptography.Definitions.StatisticalDifference 3s
+OK Shared.Quantum.Programs.Program 5s
+OK Shared.ProofSystems.LovaszSchrijver 3s
+OK Shared.Sanity.EncryptionChosenPlaintext 7s
+OK Shared.ProofSystems.Algebraic.SimulatesResolution 5s
+OK Shared.ProofSystems.LovaszSchrijver.Basic 5s
+OK Shared.ProofSystems.Algebraic.Soundness 7s
+OK Shared.Quantum.Programs.Steps 4s
+OK Shared.Cryptography.ZeroKnowledge.Circuits 6s
+OK Shared.Cryptography.Definitions.ZeroKnowledge 5s
+OK Shared.Complexity.Boolean.Khrapchenko 5s
+OK Shared.Cryptography.ZeroKnowledge.Hashing 8s
+OK Shared.Sanity.PrimitiveFunctions 9s
+OK Shared.Cryptography.ZeroKnowledge.Score 6s
+OK Shared.Quantum.Programs.Classical 5s
+OK Shared.Cryptography.ZeroKnowledge.EntropySums 5s
+OK Shared.Sanity.CircuitSize 7s
+OK Shared.ProofSystems.Algebraic.Multilinear 4s
+OK Shared.Sanity.ProofSystemsPolynomials 16s
+OK Shared.ProofSystems.Bazzi.Encoding 4s
+OK Shared.Sanity.ClassesLanguages 4s
+OK Shared.Sanity.AttackerCircuits 8s
+OK Shared.Sanity.IdealQueries 6s
+OK Shared.Sanity.IdealOracles 7s
+OK Shared.Cryptography.ZeroKnowledge.Guessing 5s
+OK Shared.ProofSystems.Algebraic.Monomials 6s
+OK Shared.ComplexAnalysis.Definitions 5s
+OK Shared.ProofSystems.Algebraic.Closure 5s
+OK Shared.ComplexAnalysis.Derivative 5s
+OK Shared.Quantum.Programs.Measuring 6s
+OK Shared.ProofSystems.Communication 0s
+OK Shared.Complexity.Machines.ObliviousWindows 7s
+OK Shared.Sanity.QuantumCircuits 6s
+OK Shared.Algebra.Codes.Equivalence 5s
+OK Shared.Cryptography.ZeroKnowledge.Polarization 6s
+OK Shared.Algebra.QuadraticSpaces.Basic 10s
+OK Shared.Sanity.WordRAMWords 6s
+OK Shared.Sanity.MachineModel 5s
+OK Shared.Cryptography.ZeroKnowledge.Protocol 7s
+OK Shared.ComplexAnalysis.Integral 6s
+OK Shared.ProofSystems.Bazzi.Concentration 7s
+OK Shared.Sanity.QuantumSecurityGames 8s
+OK Shared.Cryptography.ZeroKnowledge.Hardness 5s
+OK Shared.Probability.Measure.Comparison 5s
+OK Shared.ProofSystems.Communication.Rectangles 1s
+OK Shared.Algebra.Representations.Young.HookLength 5s
+OK Shared.Sanity.ProofSystemsFrege 13s
+OK Shared.Quantum.Programs.Reuse 6s
+OK Shared.Quantum.Mixed.Fidelity 6s
+OK Shared.Probability.Divergence.Binary 8s
+OK Shared.ProofSystems.Tseitin 4s
+OK Shared.Quantum.Programs.Experiment 8s
+OK Shared.ProofSystems.Algebraic.NormalForms 7s
+OK Shared.Sanity.IdealIndifferentiability 7s
+OK Shared.ProofSystems.Algebraic.DerivedRules 4s
+OK Shared.Probability.Matrix.GoldenThompson 11s
+OK Shared.Probability.Measure.PMF 5s
+OK Shared.Sanity.AlgebraCodes 12s
+OK Shared.Quantum.Algorithms.QueryChannels 7s
+OK Shared.Sanity.EncryptionChosenCiphertext 9s
+OK Shared.Quantum.Programs.Iteration 5s
+OK Shared.Quantum.Programs.Each 5s
+OK Shared.Sanity.ClassesOracles 7s
+OK Shared.Complexity.Machines.ObliviousCircuits 5s
+OK Shared.Probability.Computing.Digits 5s
+OK Shared.Sanity.PrimitiveObfuscation 10s
+OK Shared.Cryptography.ExtraGates.XorLemma 11s
+OK Shared.Algebra.QuadraticSpaces.Isometries 6s
+OK Shared.Complexity.WordRAM.Fast.Subroutine 6s
+OK Shared.ComplexAnalysis.Goursat 6s
+OK Shared.ProofSystems.Tseitin.Basic 7s
+OK Shared.Sanity.ProofSystemsResolution 7s
+OK Shared.Sanity.ProbabilityLaws 8s
+OK Shared.Quantum.Queries.Puncturing 4s
+OK Shared.Cryptography.OneWay.Fields 7s
+OK Shared.Cryptography.ZeroKnowledge.Completeness 5s
+OK Shared.Sanity.CircuitModels 7s
+OK Shared.Sanity.AlgebraGraphs 9s
+OK Shared.Complexity.Boolean.Barrington 6s
+OK Shared.Algebra.Codes.PolishchukSpielman 6s
+OK Shared.ProofSystems.Bazzi.Sandwich 5s
+OK Shared.Complexity.Computability.Examples 5s
+OK Shared.Sanity.AttackerMachines 4s
+OK Shared.ProofSystems.Resolution.WidthFromExpansion 4s
+OK Shared.Sanity.WordRAMCosts 5s
+OK Shared.Quantum.Circuits.Universal 4s
+OK Shared.Sanity.PrimitiveNoisyEquations 8s
+OK Shared.Sanity.QuantumCircuitSize 6s
+OK Shared.Probability.Fourier.Comparison 5s
+OK Shared.LinearAlgebra.Forms 10s
+OK Shared.Algebra.MvPolynomial.Leading 10s
+OK Shared.ComplexAnalysis.Maximum 7s
+OK Shared.Sanity.ProbabilityEntropy 10s
+OK Shared.Sanity.MachineTime 10s
+OK Shared.ProofSystems.Algebraic.AlekhnovichRazborov 8s
+OK Shared.Probability.Computing.Sums 8s
+OK Shared.Sanity.KeyAgreementWithOracle 11s
+OK Shared.Probability.Concentration.Rare 9s
+OK Shared.Sanity.ClassesRandomized 6s
+OK Shared.ProofSystems.RandomCNF.Expansion 17s
+OK Shared.Sanity.ProbabilityGaussians 11s
+OK Shared.Probability.Matrix.Azuma 6s
+OK Shared.Quantum.Programs.Gentle 12s
+OK Shared.Sanity.QuantumAmplitudes 9s
+OK Shared.LinearAlgebra.CharPoly 8s
+OK Shared.Sanity.ProofSystemsFormulas 11s
+OK Shared.Sanity.KeyAgreement 9s
+OK Shared.Sanity.QuantumQueryOracles 10s
+OK Shared.Algebra.QuadraticSpaces.Witt 19s
+OK Shared.Sanity.PrimitiveZeroKnowledge 10s
+OK Shared.Quantum.Programs.Rewrites 7s
+OK Shared.Probability.Concentration.Adaptive 8s
+OK Shared.Complexity.Machines.Oblivious 14s
+OK Shared.Sanity.AlgebraGroups 11s
+OK Shared.Complexity.Computability 5s
+OK Shared.Algebra.Graphs.Matchings 14s
+OK Shared.Probability.Gaussian.Poisson 5s
+OK Shared.Algebra.Codes.Johnson 9s
+OK Shared.Sanity.QuantumQueryMemory 11s
+OK Shared.Sanity.QuantumMixedStates 8s
+OK Shared.Complexity.WordRAM.Fast.Circuit 6s
+OK Shared.Sanity.ProbabilityFourier 11s
+OK Shared.Sanity.AlgebraMatrices 17s
+OK Shared.ProofSystems.Communication.KarchmerWigderson 2s
+OK Shared.Cryptography.Ideal.Transitivity 6s
+OK Shared.Cryptography.ExtraGates.NextBit 6s
+OK Shared.Probability.Gaussian.Distance 4s
+OK Shared.Quantum.Programs.Amplify 8s
+OK Shared.Sanity.QuantumQueryDegrees 6s
+OK Shared.Sanity.WordRAMRandomness 8s
+OK Shared.Complexity.PolyTime.Examples 12s
+OK Shared.ProofSystems.Communication.Discrepancy 8s
+OK Shared.Probability.Fourier.Levels 7s
+OK Shared.Complexity.Machines.OnePass 7s
+OK Shared.Sanity.CircuitClasses 7s
+OK Shared.Algebra.Graphs.Moore 6s
+OK Shared.LinearAlgebra.SchurForm 6s
+OK Shared.Cryptography.PublicKey.MostKeys 9s
+OK Shared.Complexity.Boolean.Spira 4s
+OK Shared.Sanity.MachineComputability 4s
+OK Shared.Algebra.Groups.SimpleProducts 4s
+OK Shared.ProofSystems.Communication.Index 6s
+OK Shared.ProofSystems.Bazzi.Theorem 4s
+OK Shared.Cryptography.OneWay.HardBits 3s
+OK Shared.Cryptography.Noise.LWE 5s
+OK Shared.Algebra.Codes.SmallBias 6s
+OK Shared.Probability.Fourier.LowDegree 3s
+OK Shared.Cryptography.Pseudorandom.AnyTests 6s
+OK Shared.Algebra.MathlibNotions 6s
+OK Shared.ComplexAnalysis.Estimates 6s
+OK Shared.Probability.Computing.Binomial 5s
+OK Shared.Algebra.Polynomial.Factorization 4s
+OK Shared.Quantum.Permutation.Commute 5s
+OK Shared.Algebra.Groups.Sylow 5s
+OK Shared.Probability.Concentration.AsMeasures 4s
+OK Shared.Probability.Duality.Caratheodory 4s
+OK Shared.Quantum.Queries.Extractor 3s
+OK Shared.Algebra.Codes.Sudan 6s
+OK Shared.ProofSystems.Tseitin.Width 4s
+OK Shared.Complexity.Boolean.BarringtonGroups 3s
+OK Shared.Algebra.Graphs.ConnectedSets 3s
+OK Shared.Sanity.StackMachineCommands 3s
+OK Shared.ProofSystems.Communication.Newman 3s
+OK Shared.Quantum.Algorithms.Collision 3s
+OK Shared.Cryptography.ExtraGates.Rejection 3s
+OK Shared.Algebra.Fields.Linearized 3s
+OK Shared.Probability.Entropy.FlatSources 3s
+OK Shared.Algebra.Codes.GoodCodes 3s
+OK Shared.Probability.MarkovKernel 3s
+OK Shared.Cryptography.Noise.OneWay 3s
+OK Shared.Complexity.PolyTime.Bits.Compare 3s
+OK Shared.Probability.Divergence.Measures 3s
+OK Shared.LinearAlgebra.Growth.Examples 8s
+OK Shared.Complexity.Machines.SlowGrowth 3s
+OK Shared.Cryptography.Ideal.Puzzle 3s
+OK Shared.ProofSystems.Algebraic.Formal 4s
+OK Shared.Algebra.SubmoduleProduct 4s
+OK Shared.LinearAlgebra.MathlibNotions 5s
+OK Shared.Quantum.Mixed.CompletelyPositive 4s
+OK Shared.Algebra.Representations.Young.Semistandard 4s
+OK Shared.Quantum.Algorithms.Majority 4s
+OK Shared.Algebra.Fields.Squares 5s
+OK Shared.Complexity.WordRAM.Fast.Examples 3s
+OK Shared.Complexity.Classes.MathlibNotions 3s
+OK Shared.ProofSystems.CNF.Standard 3s
+OK Shared.Quantum.Definitions 2s
+OK Shared.Quantum.MathlibNotions 4s
+OK Shared.Complexity.Circuit.MajoritySize 3s
+OK Shared.Complexity.Bits.Blocks 3s
+OK Shared.Complexity.WordRAM.Fast 2s
+OK Shared.Probability.Gaussian 3s
+built 992 of 992 modules
+built 0 of 0 modules
+TRUSTED 0 files, 0 lines
+LIBRARY 0 files, 0 lines
+REST 40 modules from Shared.Algebra.Graphs.Families, 792 theorems, passed
+REST 40 modules from Shared.Algebra.Representations.Young.JucysMurphy, 990 theorems, passed
+REST 40 modules from Shared.Algebra.MvPolynomial.Defs, 1053 theorems, passed
+REST 40 modules from Shared.Algebra.Additive.BalogSzemerediGowers, 638 theorems, passed
+REST 40 modules from Shared.Complexity.Boolean.Simulations, 804 theorems, passed
+REST 40 modules from Shared.Complexity.Computability.ColouredLines, 889 theorems, passed
+REST 40 modules from Shared.Complexity.Machines.Space, 935 theorems, passed
+REST 40 modules from Shared.Complexity.Definitions.CircuitClasses, 711 theorems, passed
+REST 40 modules from Shared.Complexity.PolyTime.Binary.ZMod, 1091 theorems, passed
+REST 40 modules from Shared.Cryptography.Definitions.Protocols, 831 theorems, passed
+REST 40 modules from Shared.Complexity.WordRAM.Fast.Loops, 1229 theorems, passed
+REST 40 modules from Shared.Complexity.PolyTime.Machine.Gates, 1210 theorems, passed
+REST 40 modules from Shared.Cryptography.Noise.Elimination, 482 theorems, passed
+REST 40 modules from Shared.Cryptography.OneWay.XorLemma, 610 theorems, passed
+REST 40 modules from Shared.Cryptography.ZeroKnowledge.Protocol, 1202 theorems, passed
+REST 40 modules from Shared.LinearAlgebra.OperatorNorm, 1121 theorems, passed
+REST 40 modules from Shared.Probability.Concentration.Jensen, 969 theorems, passed
+REST 40 modules from Shared.Probability.Expectation, 942 theorems, passed
+REST 40 modules from Shared.ProofSystems.CNF, 994 theorems, passed
+REST 40 modules from Shared.Probability.Independence, 677 theorems, passed
+REST 40 modules from Shared.ProofSystems.Tseitin, 808 theorems, passed
+REST 40 modules from Shared.Quantum.Compressed.Stateful, 711 theorems, passed
+REST 40 modules from Shared.Quantum.Mixed.PartialTrace, 1079 theorems, passed
+REST 32 modules from Shared.Sanity.IdealIndifferentiability, 1058 theorems, passed
+REST 40 modules from Shared.Quantum.Programs.Register, 1223 theorems, passed

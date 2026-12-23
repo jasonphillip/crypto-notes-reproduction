@@ -69,6 +69,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 85	no-key-agreement-from-garbling	No black-box key agreement from garbled circuits	pass	10	39	177	582	4.3	11.4	2026-12-23T02:15:13Z	B
 86	impagliazzo-rudich-one-quantum-party	Impagliazzo–Rudich holds with one quantum party	pass	8	18	148	381	3.3	6.2	2026-12-23T01:41:40Z	A
 87	pke-from-ro-needs-quantum-key	Public-key encryption from a random oracle needs a quantum public key	pass	11	58	312	528	3.5	10.2	2026-12-23T01:56:52Z	B
+88	unconditional-key-agreement-concrete	Unconditional key agreement at a concrete size	pass	4	29	361	162	33.1	134.3	2026-12-23T02:18:23Z	B
 89	unconditional-pke-constant-depth	Unconditional public-key encryption in constant depth	pass	14	54	261	279	3.3	10.6	2026-12-23T01:56:14Z	C
 90	broken-pke-designs	Which public-key designs get broken	pass	34	8	13	1185	1.4	2.1	2026-12-23T00:57:44Z	A
 91	monotone-attacks-early-warning	Would we see a break coming? Errors in the role of rounds	pass	38	7	155	1094	3.0	9.1	2026-12-23T02:06:42Z	B
