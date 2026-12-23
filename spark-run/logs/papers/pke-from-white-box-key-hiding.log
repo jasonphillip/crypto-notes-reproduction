@@ -1,0 +1,250 @@
+# 2026-12-23T02:03:47Z  check.py pke-from-white-box-key-hiding  JOBS=4
+OK Shared.Complexity.Computability.Attr 0s
+OK WhiteBox.Definitions.Settings 3s
+OK Shared.Complexity.Definitions.Partrec 4s
+OK WhiteBox.Definitions.Cipher 5s
+OK Shared.Complexity.Computability.Terms 5s
+OK WhiteBox.Background.Power 4s
+OK WhiteBox.Definitions.Obfuscation 4s
+OK Shared.Complexity.Computability.Tactic 4s
+OK WhiteBox.Separation.Queries 3s
+OK WhiteBox.Background.Tactic 4s
+OK Shared.Cryptography.OneWay.XorLemma 8s
+OK Shared.Complexity.Computability.Loops 4s
+OK WhiteBox.Separation.Insensitive 5s
+OK WhiteBox.Definitions.Generators 4s
+OK Shared.Complexity.Computability.Algebra 4s
+OK WhiteBox.Background.Advice 6s
+OK WhiteBox.Separation.Evaluation 3s
+OK Shared.Cryptography.PublicKey.Transcripts 3s
+OK Shared.Complexity.Computability.Rules 5s
+OK WhiteBox.Background.Settings 5s
+OK WhiteBox.Cipher.Basic 4s
+OK Shared.Cryptography.PublicKey.Guessing 4s
+OK Shared.Complexity.Computability.PartrecTrees 4s
+OK WhiteBox.Background.Limit 4s
+OK WhiteBox.Lattice.Words 4s
+OK WhiteBox.Background.Indistinguishable 6s
+OK Shared.Cryptography.PublicKey.ProtocolOperations 5s
+OK WhiteBox.Definitions.Lattice 4s
+OK WhiteBox.Background.Product 6s
+OK WhiteBox.Separation.Strings 5s
+OK Shared.Complexity.Computability.Partrec 3s
+OK Shared.Cryptography.PublicKey.Voting 3s
+OK WhiteBox.Cipher.Time 4s
+OK Shared.Cryptography.PublicKey.Conversions 6s
+OK WhiteBox.Background.Selection 4s
+OK WhiteBox.Background.Machines 4s
+OK WhiteBox.Lattice.Operations 5s
+OK WhiteBox.Separation.Oracle 3s
+OK Shared.Cryptography.PublicKey.Repetition 5s
+OK WhiteBox.Lattice.Moduli 6s
+OK WhiteBox.Protocols.Basic 5s
+OK Shared.Cryptography.PublicKey.ProtocolRepetition 5s
+OK WhiteBox.Separation.Machines 4s
+OK Shared.Cryptography.Ideal.Transcripts 3s
+OK WhiteBox.Background.XorLemma 7s
+OK WhiteBox.Separation.Worlds 5s
+OK Shared.Cryptography.PublicKey.WeakSchemes 6s
+OK WhiteBox.Lattice.Cipher 4s
+OK WhiteBox.Protocols.Execution 5s
+OK WhiteBox.Protocols.Recovery 4s
+OK WhiteBox.Separation.Break.Tests 4s
+OK Shared.Cryptography.Ideal.Permutations 4s
+OK WhiteBox.Separation.Stable 3s
+OK WhiteBox.Definitions.PublicKey 3s
+OK WhiteBox.Background.Pairs 3s
+OK Shared.Probability.Duality.Weights 4s
+OK WhiteBox.Protocols.Batch 8s
+OK WhiteBox.Lattice.Compiler 6s
+OK WhiteBox.Background.LightQueries 4s
+OK WhiteBox.Protocols.Messages 4s
+OK WhiteBox.Separation.Break.Predictors 5s
+OK WhiteBox.Definitions.IdealModel 4s
+OK WhiteBox.Background.Spelling 5s
+OK WhiteBox.Separation.OneWay 5s
+OK WhiteBox.Definitions.Universal 3s
+OK Shared.Probability.Measure.PoissonSummation 5s
+OK WhiteBox.Background.FreshAnswers 5s
+OK WhiteBox.Background.ExponentialMechanism 4s
+OK WhiteBox.Statements 4s
+OK WhiteBox.Lattice.Access 6s
+OK WhiteBox.Ideal.Ring 7s
+OK WhiteBox.Separation.Break.Candidates 5s
+OK WhiteBox.Protocols.Transfer 10s
+OK WhiteBox.Separation.Hybrid 6s
+OK Shared.Probability.Gaussian.Discrete 7s
+OK WhiteBox.Universal.Collisions 5s
+OK WhiteBox.Universal.Layers 5s
+OK WhiteBox.Ideal.Chains 5s
+OK WhiteBox.Lattice.Reduction 5s
+OK WhiteBox.Lattice.Binary 3s
+OK Shared.Probability.Gaussian.Modular 4s
+OK WhiteBox.Leakage.Impostor 5s
+OK WhiteBox.Statements.Leakage 3s
+OK WhiteBox.Universal 8s
+OK WhiteBox.Separation.Break.Designs 6s
+OK WhiteBox.Protocols.TwoMessages 6s
+OK WhiteBox.Separation.Advantage 4s
+OK WhiteBox.Separation.PublicKeys.Lockbox 11s
+OK WhiteBox.Separation.PublicKeys.Circuit 4s
+OK WhiteBox.Ideal.Good 8s
+OK WhiteBox.Leakage.EquivalentKeys 5s
+OK WhiteBox.Lattice.RunningTime 17s
+OK WhiteBox.Ideal.Compiler 7s
+OK WhiteBox.Leakage.Samplers 9s
+OK WhiteBox.Leakage.Unbounded 6s
+OK WhiteBox.Protocols.ErrorFree 34s
+OK WhiteBox.Statements.Sanity 4s
+OK WhiteBox.Background.FixedOracle 4s
+OK WhiteBox.Protocols.Encryption 6s
+OK WhiteBox.Sanity.StrongOracles 4s
+OK WhiteBox.Ideal.Bad 5s
+OK WhiteBox.Protocols.KeyAgreement 6s
+OK WhiteBox.Lattice.Correctness 5s
+OK Shared.Cryptography.OneWay.Transcripts 4s
+OK WhiteBox.Lattice.Gaussian 8s
+OK WhiteBox.Separation.Break 7s
+OK WhiteBox.Separation.Survive 5s
+OK WhiteBox.Ideal.Bound 7s
+OK WhiteBox.Separation.PublicKeys 5s
+OK WhiteBox.Lattice.Assumption 5s
+OK WhiteBox.Leakage 8s
+OK WhiteBox.Protocols 5s
+OK WhiteBox.Sanity.Hardness 5s
+OK WhiteBox.Ideal 5s
+OK WhiteBox.Lattice 4s
+OK WhiteBox.Sanity.Breakable 3s
+OK WhiteBox.Sanity.Circuits 3s
+OK WhiteBox.Separation 3s
+OK WhiteBox.Sanity.Machines 4s
+OK WhiteBox.Sanity.Obfuscation 3s
+OK WhiteBox.Sanity.Lattice 3s
+OK WhiteBox.Sanity.Secure 3s
+OK WhiteBox.Sanity.Cipher 3s
+OK WhiteBox.Main 2s
+built 310 of 310 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Math.F2 4s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Probability.Measure.Definitions 4s
+OK WhiteBox.Definitions.Cipher 3s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Probability.Gaussian.Definitions 5s
+OK WhiteBox.Definitions.Settings 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 6s
+OK Shared.Complexity.Bits.Binary 6s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK WhiteBox.Definitions.Generators 4s
+OK Shared.Cryptography.Definitions.KeyAgreement 5s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK WhiteBox.Definitions.Lattice 4s
+OK WhiteBox.Definitions.PublicKey 3s
+OK WhiteBox.Definitions.Obfuscation 5s
+OK WhiteBox.Definitions.IdealModel 5s
+OK WhiteBox.Definitions.Universal 2s
+OK WhiteBox.Statements.Leakage 3s
+OK WhiteBox.Statements 3s
+OK WhiteBox.Statements.Sanity 3s
+built 30 of 30 modules
+TRUSTED 11 files, 964 lines
+LIBRARY 19 files, 1483 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS WhiteBox.key_hiding_gives_public_keys : WhiteBox.KeyHidingGivesPublicKeys (2462 declarations replayed)
+PASS WhiteBox.key_agreement_from_generator : WhiteBox.KeyAgreementFromGenerator (35 declarations replayed)
+PASS WhiteBox.transfer_from_generator : WhiteBox.TransferFromGenerator (0 declarations replayed)
+PASS WhiteBox.encryption_from_compiler : WhiteBox.EncryptionFromCompiler (0 declarations replayed)
+PASS WhiteBox.universal_rounds_spread_addresses : WhiteBox.UniversalRoundsSpreadAddresses (64 declarations replayed)
+PASS WhiteBox.universal_rounds_give_uniform_access : WhiteBox.UniversalRoundsGiveUniformAccess (19 declarations replayed)
+PASS WhiteBox.examples_of_universal_rounds : WhiteBox.ExamplesOfUniversalRounds (51 declarations replayed)
+PASS WhiteBox.ideal_programs_hide_the_key : WhiteBox.IdealProgramsHideTheKey (401 declarations replayed)
+PASS WhiteBox.ideal_programs_are_secure : WhiteBox.IdealProgramsAreSecure (14 declarations replayed)
+PASS WhiteBox.ideal_compilers_exist : WhiteBox.IdealCompilersExist (127 declarations replayed)
+PASS WhiteBox.compiler_from_lwe : WhiteBox.CompilerFromLWE (803 declarations replayed)
+PASS WhiteBox.compiler_from_lwe_with_any_noise : WhiteBox.CompilerFromLWEWithAnyNoise (0 declarations replayed)
+PASS WhiteBox.obfuscation_without_key_hiding : WhiteBox.ObfuscationWithoutKeyHiding (798 declarations replayed)
+PASS WhiteBox.no_black_box_construction : WhiteBox.NoBlackBoxConstruction (2 declarations replayed)
+PASS WhiteBox.public_keys_without_key_hiding : WhiteBox.PublicKeysWithoutKeyHiding (283 declarations replayed)
+PASS WhiteBox.no_relativizing_construction : WhiteBox.NoRelativizingConstruction (132 declarations replayed)
+PASS WhiteBox.few_tables_are_insecure : WhiteBox.FewTablesAreInsecure (26 declarations replayed)
+PASS WhiteBox.affine_rounds_are_insecure : WhiteBox.AffineRoundsAreInsecure (68 declarations replayed)
+PASS WhiteBox.leakage_determines_the_key : WhiteBox.LeakageDeterminesTheKey (18 declarations replayed)
+PASS WhiteBox.leakage_can_be_guessed : WhiteBox.LeakageCanBeGuessed (14 declarations replayed)
+PASS WhiteBox.hiding_among_equivalent_keys : WhiteBox.HidingAmongEquivalentKeys (34 declarations replayed)
+PASS WhiteBox.precomputation_finds_the_key : WhiteBox.PrecomputationFindsTheKey (5 declarations replayed)
+PASS WhiteBox.pseudorandom_whitening_suffices : WhiteBox.PseudorandomWhiteningSuffices (10 declarations replayed)
+PASS WhiteBox.lookups_add_the_entry : WhiteBox.LookupsAddTheEntry (2 declarations replayed)
+PASS WhiteBox.table_ciphers_are_permutations : WhiteBox.TableCiphersArePermutations (2 declarations replayed)
+PASS WhiteBox.main_theorem_for_circuits : WhiteBox.MainTheoremForCircuits (62 declarations replayed)
+PASS WhiteBox.usual_lwe_suffices : WhiteBox.UsualLWESuffices (18 declarations replayed)
+PASS WhiteBox.oracle_machines_extend_machines : WhiteBox.OracleMachinesExtendMachines (3 declarations replayed)
+PASS WhiteBox.reductions_can_run_adversaries : WhiteBox.ReductionsCanRunAdversaries (5 declarations replayed)
+PASS WhiteBox.unlimited_time_is_an_oracle : WhiteBox.UnlimitedTimeIsAnOracle (10 declarations replayed)
+PASS WhiteBox.machines_can_use_the_oracle : WhiteBox.MachinesCanUseTheOracle (9 declarations replayed)
+PASS WhiteBox.machines_are_query_adversaries : WhiteBox.MachinesAreQueryAdversaries (3 declarations replayed)
+PASS WhiteBox.obfuscation_gives_public_keys : WhiteBox.ObfuscationGivesPublicKeys (4 declarations replayed)
+PASS WhiteBox.the_hypothesis_can_be_met : WhiteBox.TheHypothesisCanBeMet (12 declarations replayed)
+PASS WhiteBox.unbreakability_is_not_automatic : WhiteBox.UnbreakabilityIsNotAutomatic (8 declarations replayed)
+PROOF-ONLY WhiteBox.aliceBit_eq_bobBit [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Generator.IsSecure.real_looks_simulated [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Generator.close_execute [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.recover_fails [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Hard.xor [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Generator.IsSecure.exists_secureBatch [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.keyAgreement_isKeyAgreement [84 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Transfer.isTransfer [88 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Generator.IsCompiler.law_fold [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.exists_errorFree_transfer (0 declarations replayed)
+PROOF-ONLY WhiteBox.IsUniversal.isUniversalHash (0 declarations replayed)
+PROOF-ONLY WhiteBox.accessBias_sq_le [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Generator.impostor_errs [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Generator.not_isSecure_of_sampler [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Ideal.idealSuccess_le_of_ring [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Ideal.good_transcripts_are_likely [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Ideal.bad_transcripts_are_rare [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Ideal.ring_hides_tables [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Separation.answersOf_eq [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Break.Instance.inputs_are_spread [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Separation.Insensitive.ex_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Break.choice_is_insensitive [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Separation.Helper.exists_stable [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Separation.Helper.mean_inversion_le [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Separation.Helper.mean_abs_payoff_le [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Separation.Helper.payoff_with_memory_negligible [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Separation.Helper.exists_oracles [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Break.Instance.mean_score_nonpos [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Break.some_candidate_is_good [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Break.helper_rarely_fails [132 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Break.exists_design [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Break.no_generator_is_secure [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.ObfuscationOracle.Withstands.perfectly_correct_encryption (0 declarations replayed)
+PROOF-ONLY WhiteBox.ObfuscationOracle.Withstands.perfectly_correct_transfer (0 declarations replayed)
+PROOF-ONLY WhiteBox.Lattice.sum_masks [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Lattice.errors_cancel [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Lattice.compiler_is_correct [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Lattice.compiler_has_uniform_access [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Lattice.compiler_hides_the_key [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WhiteBox.Lattice.isSmallNoise_gaussian (0 declarations replayed)
+PROOF-ONLY WhiteBox.public_keys_need_hardness (55 declarations replayed)
+PROOF-ONLY WhiteBox.search_lwe_needs_hardness (1 declarations replayed)
+PROOF-ONLY WhiteBox.one_way_function_can_be_broken (2 declarations replayed)
+PROOF-ONLY WhiteBox.obfuscation_can_be_broken (2 declarations replayed)
+PROOF-ONLY WhiteBox.obfuscations_are_distinct [34 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY WhiteBox.Break.nonempty_design [17 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Complexity.polyTime_iff_tm2 (50 declarations replayed)
+PROOF-ONLY Law.toPMF_injective [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Law.exists_toPMF_eq [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Law.ofReal_ex [1 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 397a35199ceda2bd passed

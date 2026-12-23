@@ -1,0 +1,362 @@
+# 2026-12-23T02:00:55Z  check.py key-agreement-from-any-code  JOBS=4
+OK AnyHardCode.Basic.Draw 5s
+OK Shared.Algebra.Groups.Pointwise 6s
+OK AnyHardCode.Tactic.Families 6s
+OK AnyHardCode.Basic.Groups 6s
+OK AnyHardCode.Basic.Masking 5s
+OK AnyHardCode.Tactic.ByParts 5s
+OK AnyHardCode.Basic.Subspaces.Definitions 7s
+OK Shared.Complexity.PermGroups.Defs 6s
+OK Shared.Complexity.PermGroups.Orbits 5s
+OK AnyHardCode.Tactic.Efficient 6s
+OK AnyHardCode.Advice.Groups.Basic 6s
+OK AnyHardCode.Basic.Subspaces 7s
+OK AnyHardCode.Basic.Tuple 5s
+OK AnyHardCode.Calculus.Sharings 4s
+OK AnyHardCode.Calculus.Counting.Moments 5s
+OK Shared.Complexity.PermGroups.Cosets 6s
+OK AnyHardCode.Calculus.Lines 4s
+OK AnyHardCode.Advice.Scale 3s
+OK Shared.Complexity.PermGroups.Canonical 3s
+OK AnyHardCode.Advice.Groups.Alternating 5s
+OK Shared.Complexity.PermGroups.Transversals 4s
+OK Shared.Complexity.PermGroups.Coding 4s
+OK AnyHardCode.Calculus.Time 5s
+OK Shared.Complexity.PermGroups.Components 6s
+OK Shared.Complexity.PermGroups.Restriction 5s
+OK Shared.Complexity.PermGroups.Action 6s
+OK AnyHardCode.Calculus.Derivations 6s
+OK Shared.Complexity.PermGroups.Young 4s
+OK AnyHardCode.Advice.Algorithms.SmallGroups 5s
+OK AnyHardCode.Definitions 4s
+OK Shared.Complexity.PermGroups.SimsFilter 6s
+OK AnyHardCode.Calculus.Gates 6s
+OK Shared.Algebra.Groups.AlternatingSimple 6s
+OK AnyHardCode.Definitions.Advice 4s
+OK Shared.Complexity.PermGroups.SchreierSims 4s
+OK AnyHardCode.Calculus.Sums 5s
+OK AnyHardCode.Protocol.Sessions 4s
+OK Shared.Complexity.PermGroups.Rules 7s
+OK AnyHardCode.Calculus.Logic 8s
+OK Shared.Algebra.Groups.AlternatingAut 11s
+OK AnyHardCode.Protocol.Conversation 6s
+OK Shared.Complexity.PermGroups.SmallIndex 4s
+OK AnyHardCode.Calculus.Gadgets 5s
+OK AnyHardCode.Calculus.Linear 5s
+OK Shared.Complexity.PermGroups.Stabilizers 4s
+OK AnyHardCode.Protocol.Attempts 7s
+OK Shared.Complexity.PermGroups.Homomorphisms 3s
+OK AnyHardCode.Calculus.Products 5s
+OK AnyHardCode.Calculus.Literals 6s
+OK Shared.Complexity.PermGroups.DisjointUnions 4s
+OK Shared.Complexity.PermGroups.Blocks 4s
+OK AnyHardCode.Calculus.Deduction 3s
+OK AnyHardCode.Calculus.Pairs 4s
+OK Shared.Complexity.PermGroups.Colorings 4s
+OK AnyHardCode.Calculus.Needed 4s
+OK AnyHardCode.Tactic.Derive 4s
+OK Shared.Complexity.PermGroups 3s
+OK AnyHardCode.Protocol.Staircase 4s
+OK AnyHardCode.Calculus.Trees 6s
+OK AnyHardCode.Advice.Algorithms.Sampling 5s
+OK AnyHardCode.Calculus.Cosets 11s
+OK AnyHardCode.Advice.Derivation.Loops 5s
+OK AnyHardCode.Advice.Derivation.Claims.Products 5s
+OK AnyHardCode.Advice.Algorithms.Cosets 7s
+OK AnyHardCode.Advice.Derivation.Giant.Setting 6s
+OK AnyHardCode.Advice.Derivation.Claims.Commutators 4s
+OK AnyHardCode.Calculus.Counting.Extension 11s
+OK AnyHardCode.Advice.Derivation.Claims.Cases 5s
+OK AnyHardCode.Advice.Groups.SmallIndex 4s
+OK AnyHardCode.Advice.Groups.Giants 4s
+OK AnyHardCode.Calculus.Counting.Thresholds 5s
+OK AnyHardCode.Advice.Derivation.Claims 3s
+OK AnyHardCode.Advice.Groups.ProductAction 5s
+OK AnyHardCode.Exponential.Cycle.PartialMaps 6s
+OK AnyHardCode.Advice.Derivation.Giant.Moves 6s
+OK AnyHardCode.Protocol.Run 3s
+OK AnyHardCode.Advice.Groups.Primitive 7s
+OK AnyHardCode.Calculus.Counting.Merge 12s
+OK AnyHardCode.Advice.Groups.PerfectGiants 6s
+OK AnyHardCode.Protocol.Lengths 5s
+OK AnyHardCode.Advice.Derivation.Pigeonhole 4s
+OK AnyHardCode.Advice.Groups.Fixing 5s
+OK AnyHardCode.Protocol.Simulation 4s
+OK AnyHardCode.Exponential.Cycle.Setting 11s
+OK AnyHardCode.Advice.Groups.SimpleQuotient 5s
+OK AnyHardCode.Advice.Derivation.Stabilizer 6s
+OK AnyHardCode.Protocol.Strings 5s
+OK AnyHardCode.Basic.Circuits 5s
+OK AnyHardCode.Exponential.Cycle.Claims 8s
+OK AnyHardCode.Advice.Groups.Supplement 4s
+OK AnyHardCode.Advice.Derivation.Giant.Free 7s
+OK AnyHardCode.Protocol.Secrecy 6s
+OK AnyHardCode.Protocol.FairCoins 5s
+OK AnyHardCode.Advice.Groups.LocalActions 8s
+OK AnyHardCode.Advice.Algorithms.Solvable 4s
+OK AnyHardCode.Advice.Groups.DirectFactors 6s
+OK AnyHardCode.Advice.Derivation.Giant.Exchange 11s
+OK AnyHardCode.Exponential.Cycle.Conjugation 6s
+OK AnyHardCode.Advice.Groups.Labels 4s
+OK AnyHardCode.Advice.Descent.Finds 7s
+OK AnyHardCode.Protocol.FromDerivation 5s
+OK AnyHardCode.Advice.Derivation.Giant.Exceptions 12s
+OK AnyHardCode.Advice.Derivation.Premises 5s
+OK AnyHardCode.Advice.Derivation.Covers 7s
+OK AnyHardCode.Protocol.RunningTime 11s
+OK AnyHardCode.Advice.Groups.Support 5s
+OK AnyHardCode.Advice.Algorithms.Generators 4s
+OK AnyHardCode.Advice.Algorithms.SelfReduction 6s
+OK AnyHardCode.LargeField.Solver.Tables 4s
+OK AnyHardCode.Advice.Derivation.Giant.Stages 13s
+OK AnyHardCode.Advice.Algorithms.Commutators 5s
+OK AnyHardCode.Advice.QuasiPolynomial 4s
+OK AnyHardCode.Exponential.Cycle.Generating 7s
+OK AnyHardCode.Advice.Derivation.Transitivity 5s
+OK AnyHardCode.Protocol.Cancellation.Attempt 5s
+OK AnyHardCode.Protocol.Agreement 6s
+OK AnyHardCode.Advice.Groups.Series 6s
+OK AnyHardCode.Advice.Derivation.Kernels 4s
+OK AnyHardCode.Advice.Descent.Wiring 5s
+OK AnyHardCode.Calculus.Hybrids 4s
+OK AnyHardCode.Protocol.Communication 7s
+OK AnyHardCode.Advice.Algorithms.StringIsomorphism 8s
+OK AnyHardCode.Advice.Plan.Layer 8s
+OK AnyHardCode.Exponential.Cycle.Images 7s
+OK AnyHardCode.Advice.Plan.Parts 5s
+OK AnyHardCode.Advice.Descent.Strings 8s
+OK AnyHardCode.Protocol.Cancellation 8s
+OK AnyHardCode.Advice.Derivation.Chain 7s
+OK AnyHardCode.Advice.Descent.Estimates 9s
+OK AnyHardCode.Advice.Descent.Tests 5s
+OK AnyHardCode.Codes.Masks 6s
+OK AnyHardCode.Advice.Descent.Setting 5s
+OK AnyHardCode.Exponential.FalseSymmetry.LocalMaps 6s
+OK AnyHardCode.LargeField.Solver.Rounding 4s
+OK AnyHardCode.Advice.Plan 5s
+OK AnyHardCode.Advice.Descent.Protocol 8s
+OK AnyHardCode.Codes.Matrices 6s
+OK AnyHardCode.Tactic.Size 5s
+OK AnyHardCode.Exponential.FalseSymmetry.Refinement 5s
+OK AnyHardCode.Advice.Descent.Narrowing 7s
+OK AnyHardCode.Exponential.Columns 7s
+OK AnyHardCode.Exponential.Cycle.Batches 13s
+OK AnyHardCode.Advice.Descent.FalseLabel 5s
+OK AnyHardCode.Calculus.Sizes.Soft 6s
+OK AnyHardCode.Exponential.Layouts.Test 7s
+OK AnyHardCode.Exponential.FalseSymmetry.Sorting 8s
+OK AnyHardCode.Advice.Descent.Step 6s
+OK AnyHardCode.Exponential.Layouts.Exchange 7s
+OK AnyHardCode.Exponential.Layouts.Definition 5s
+OK AnyHardCode.Calculus.Sizes.Small 5s
+OK AnyHardCode.Exponential.FalseSymmetry.Threshold 6s
+OK AnyHardCode.Advice.Descent.Loops 4s
+OK AnyHardCode.Exponential.FalseSymmetry.Definition 5s
+OK AnyHardCode.Exponential.Cycle.TwoCycles 23s
+OK AnyHardCode.Codes.Time 7s
+OK AnyHardCode.Exponential.Search.Minors 7s
+OK AnyHardCode.Exponential.FalseSymmetry.Blocks 9s
+OK AnyHardCode.Exponential.Layouts.Good 7s
+OK AnyHardCode.Exponential.Cycle.Pivot 16s
+OK AnyHardCode.Advice.Monomial.Programs 10s
+OK AnyHardCode.Advice.Masks 8s
+OK AnyHardCode.Exponential.Layouts.Random 5s
+OK AnyHardCode.LargeField.Solver.Machines 5s
+OK AnyHardCode.Advice.Descent.Solver 6s
+OK AnyHardCode.Exponential.FalseSymmetry.Colors 13s
+OK AnyHardCode.LargeField.Solver.Counters 6s
+OK AnyHardCode.Calculus.Split 7s
+OK AnyHardCode.Exponential.Layouts.Independence 5s
+OK AnyHardCode.Calculus.Sizes.Linear 6s
+OK AnyHardCode.Exponential.Search.Sieve 13s
+OK AnyHardCode.Advice.Monomial.Permutations 7s
+OK AnyHardCode.LargeField.Averaging.Chains 11s
+OK AnyHardCode.LargeField.Solver.Polling 5s
+OK AnyHardCode.Exponential.Layouts.Time 12s
+OK AnyHardCode.Protocol.Parallel 9s
+OK AnyHardCode.Exponential.Cycle.Orbits 8s
+OK AnyHardCode.Advice.Monomial.Induced 18s
+OK AnyHardCode.LargeField.Projectors 9s
+OK AnyHardCode.Exponential.Layouts.Lucky 6s
+OK AnyHardCode.LargeField.Solver.Graphs 6s
+OK AnyHardCode.Exponential.ColumnsTime 10s
+OK AnyHardCode.Basic.RandomCircuits 4s
+OK AnyHardCode.LargeField.Averaging.Counting 6s
+OK AnyHardCode.LargeField.Averaging.Orbit 9s
+OK AnyHardCode.Exponential.Layouts.Masks 7s
+OK AnyHardCode.Exponential.Search.Order 5s
+OK AnyHardCode.Calculus.Sizes.Logic 6s
+OK AnyHardCode.LargeField.Averaging.Transfer 6s
+OK AnyHardCode.Advice.Monomial.Circuits 10s
+OK AnyHardCode.LargeField.Averaging.Like 8s
+OK AnyHardCode.LargeField.Solver.Models 6s
+OK AnyHardCode.Exponential.FalseSymmetry.Domains 17s
+OK AnyHardCode.Advice.Descent 8s
+OK AnyHardCode.LargeField.Solver.Padding 8s
+OK AnyHardCode.LargeField.Solver.Colors 12s
+OK AnyHardCode.Definitions.Quantum 5s
+OK AnyHardCode.Exponential.Layouts.Likely 10s
+OK AnyHardCode.Exponential.Search.Matching 8s
+OK AnyHardCode.Calculus.Hiding 6s
+OK AnyHardCode.Exponential.Cycle.Stages 7s
+OK AnyHardCode.Protocol.Parallel.Time 10s
+OK AnyHardCode.Exponential.Layouts.Setting 10s
+OK AnyHardCode.Statements 7s
+OK AnyHardCode.LargeField.Averaging.Step 10s
+OK AnyHardCode.Calculus.Sizes.Trees 7s
+OK AnyHardCode.Exponential.Layouts.Active 7s
+OK AnyHardCode.Exponential.Search.Main 6s
+OK AnyHardCode.LargeField.Solver.Circuit 6s
+OK AnyHardCode.Protocol.Tracks.Track 6s
+OK AnyHardCode.LargeField.Marks 4s
+OK AnyHardCode.Calculus.Sizes.Long 4s
+OK AnyHardCode.Advice.Wreath 8s
+OK AnyHardCode.Protocol.Parallel.Sampled 4s
+OK AnyHardCode.Exponential.Layouts.Main 6s
+OK AnyHardCode.Calculus.Sizes.Crude 8s
+OK AnyHardCode.Exponential.Parameters 5s
+OK AnyHardCode.LargeField.Shapes 8s
+OK AnyHardCode.Exponential.Cycle.Ends 4s
+OK AnyHardCode.Calculus.Counting.Sizes 6s
+OK AnyHardCode.Exponential.FalseSymmetry.Solver 6s
+OK AnyHardCode.Advice.Monomial.Reduction 9s
+OK AnyHardCode.LargeField.Solver.Time 5s
+OK AnyHardCode.LargeField.Solver.OnStrings 4s
+OK AnyHardCode.Tactic.Small 3s
+OK AnyHardCode.LargeField.MarksTime 5s
+OK AnyHardCode.Protocol.Tracks.Attempt 4s
+OK AnyHardCode.LargeField.Sampled.Disguise 4s
+OK AnyHardCode.LargeField.Circuits 4s
+OK AnyHardCode.Exponential.Setup 4s
+OK AnyHardCode.Advice.Transporter 5s
+OK AnyHardCode.Exponential.Layouts.Ends 6s
+OK AnyHardCode.LargeField.Staircase 4s
+OK AnyHardCode.Protocol.Distinguisher 3s
+OK AnyHardCode.Advice.ProtocolOrSolver 4s
+OK AnyHardCode.LargeField.Sampled.Repetition 4s
+OK AnyHardCode.Exponential.FalseSymmetry.Circuit 6s
+OK AnyHardCode.LargeField.Solver 6s
+OK AnyHardCode.Exponential.FalseSymmetry.Parameters 9s
+OK AnyHardCode.Codes.RandomCopy 3s
+OK AnyHardCode.LargeField.Sampled.Trials 7s
+OK AnyHardCode.Protocol.Tracks 6s
+OK AnyHardCode.Advice.Corollaries 6s
+OK AnyHardCode.LargeField.Babai 3s
+OK AnyHardCode.Exponential.Cycle.Sizes 24s
+OK AnyHardCode.Examples.HardCode 3s
+OK AnyHardCode.LargeField.Sampled.Coordinate 3s
+OK AnyHardCode.Exponential.Refutations 3s
+OK AnyHardCode.Examples 3s
+OK AnyHardCode.LargeField.Sampled.Estimates 4s
+OK AnyHardCode.LargeField.Reduction 3s
+OK AnyHardCode.Exponential.FalseSymmetry.Main 5s
+OK AnyHardCode.LargeField.Sizes 16s
+OK AnyHardCode.Protocol.Textbook 3s
+OK AnyHardCode.LargeField.CrudeBounds 3s
+OK AnyHardCode.LargeField.Tests 3s
+OK AnyHardCode.LargeField.Sampled 5s
+OK AnyHardCode.Exponential.Protocol 4s
+OK AnyHardCode.Examples.WeaklyHard 4s
+OK AnyHardCode.Exponential.LargeLengths 4s
+OK AnyHardCode.LargeField.EveryCode 3s
+OK AnyHardCode.Examples.Advice 5s
+OK AnyHardCode.Examples.Unbounded 3s
+OK AnyHardCode.Examples.Quantum 3s
+OK AnyHardCode.Exponential.Main 4s
+OK AnyHardCode.Examples.Graphs 4s
+OK AnyHardCode.LargeField.Quantum 3s
+OK AnyHardCode.LargeField.OneHardCode 3s
+OK AnyHardCode.LargeField.SampledCodes 4s
+OK AnyHardCode.Main 2s
+built 498 of 498 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Complexity.Math.F2 3s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Bits.Basic 4s
+OK Shared.Algebra.Codes.Defs 2s
+OK Shared.Quantum.Definitions.Circuits 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Cryptography.Definitions.Encodings 2s
+OK Shared.Complexity.Definitions.Promise 3s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK AnyHardCode.Definitions 3s
+OK Shared.Quantum.Definitions.Efficient 2s
+OK AnyHardCode.Definitions.Advice 3s
+OK AnyHardCode.Definitions.Quantum 2s
+OK AnyHardCode.Statements 2s
+built 27 of 27 modules
+TRUSTED 4 files, 430 lines
+LIBRARY 23 files, 2015 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS AnyHardCode.every_code : AnyHardCode.Statements.EveryCode (3995 declarations replayed)
+PASS AnyHardCode.one_hard_code : AnyHardCode.Statements.OneHardCode (46 declarations replayed)
+PASS AnyHardCode.quantum_eavesdroppers : AnyHardCode.Statements.QuantumEavesdroppers (361 declarations replayed)
+PASS AnyHardCode.sampled_codes : AnyHardCode.Statements.SampledCodes (213 declarations replayed)
+PASS AnyHardCode.key_agreement_from_codes : AnyHardCode.Statements.KeyAgreementFromCodes (187 declarations replayed)
+PASS AnyHardCode.secure_protocol_or_solver : AnyHardCode.Statements.SecureProtocolOrSolver (2615 declarations replayed)
+PASS AnyHardCode.one_hard_code_with_advice : AnyHardCode.Statements.OneHardCodeWithAdvice (91 declarations replayed)
+PASS AnyHardCode.key_agreement_from_worst_case : AnyHardCode.Statements.KeyAgreementFromWorstCase (15 declarations replayed)
+PASS AnyHardCode.exponentially_hard_code : AnyHardCode.Statements.ExponentiallyHardCode (2279 declarations replayed)
+PROOF-ONLY AnyHardCode.LargeField.averagingStep.efficient [231 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.LargeField.staircase.efficient [261 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.LargeField.staircase_sizes [234 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.exists_protocol_of_refutation [79 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.LargeField.plant_splits [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.LargeField.exists_solver_of_tests [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.exists_small_or_giant [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.exists_plan [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.pigeonhole.efficient [206 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.subgroups_of_small_index [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.fixPoints.efficient [364 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.deriveLabel.efficient [403 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.exists_descent [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.codes_efficient [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.mem_closureIn [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Advice.series_eq_bot [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Setting.deriveCycle.efficient [422 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Setting.deriveCycle_costs [374 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.exists_protocol_at_linear_cost [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.eventually_falseSymmetry [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.Layout.active_and_hides [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AnyHardCode.mem_mon (0 declarations replayed)
+PROOF-ONLY AnyHardCode.le_of_prime_dvd_card_mon (2 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.copy_iff_equivalent (2 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.randomCopy_is_copy (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.zero_not_hard (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.exists_hard (15 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.zero_not_weaklyHard (2 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.exists_weaklyHard (26 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.isoFinder_exists (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.isoCircuit_exists (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.announce_isUniform [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.announce_error [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.announce_broken [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.quantumBroken_of_broken (4 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.hard_of_quantumHard (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.zero_quantumHard (8 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.productType_of_alternatingGroup_le (1 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.babai_of_babaiForStrings (16 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.announce_not_secure [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.secureAgainst_iff (5 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.parity_isUniform [2 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.parity_secure [2 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.not_hard_of_table (2 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.broken_by_table (11 declarations replayed)
+PROOF-ONLY AnyHardCode.Examples.all_strings_broken (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 9286af98af098d48 passed

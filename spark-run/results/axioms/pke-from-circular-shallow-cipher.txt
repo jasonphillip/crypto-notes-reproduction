@@ -1,0 +1,142 @@
+# lean exit status 0
+# theorems asked: 15
+'OwnKey.kdm_from_key_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.KDMFromKeyRecovery : Prop :=
+∀ (N : OwnKey.BlockLengths) (P : (n : ℕ) → Equiv.Perm (Cryptography.Str n)) (c : ℕ) (Z : ℕ → ℕ),
+  Shared.Superpolynomial Z →
+    (∀ᶠ (n : ℕ) in N.large, Complexity.HasCirc (⇑(P n)) (n ^ c) ∧ Complexity.HasCirc (⇑(Equiv.symm (P n))) (n ^ c)) →
+      (∀ᶠ (n : ℕ) in N.large, OwnKey.KeyRecoveryIsHard (⇑(P n)) (Z n)) →
+        ∃ d, ∃ δ > 0, ∀ᶠ (n : ℕ) in N.large, ∃ S, S.AffineKDMSecure ⌊↑(Z n) ^ δ⌋₊
+'OwnKey.carry_gives_and_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.CarryGivesAndGate : Prop :=
+∃ c,
+  ∀ (n T : ℕ) (P : Equiv.Perm (Cryptography.Str n)),
+    max n 2 ≤ T →
+      Complexity.HasCirc (⇑P) T →
+        ∃ gate,
+          Complexity.HasCirc gate (c * T) ∧
+            ∀ (k k' K₁ K₂ : Cryptography.Str n) (b₁ b₂ : Complexity.F2),
+              statDist
+                  ((Cryptography.examples 4 (OwnKey.mixedCipher ⇑P (k, k'))).map fun pairs =>
+                    gate ((b₁, b₂), (K₁ + b₁ • k, K₂ + b₂ • k), pairs))
+                  (law fun ρ => (ρ, OwnKey.andMask P K₁ K₂ ρ + (b₁ * b₂) • k)) ≤
+                2 * ↑(Complexity.num k') / 2 ^ n
+'OwnKey.ideal_cipher_is_circular_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.IdealCipherIsCircularSecure : Prop :=
+∀ (m : ℕ → ℕ),
+  Shared.PolyBounded m →
+    (∀ᶠ (n : ℕ) in Filter.atTop, 0 < m n) →
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ((Cryptography.idealCipher (OwnKey.Key (m n) n) (Cryptography.Str n)).pr fun O =>
+            ¬OwnKey.CircularSecureWithGates O ⌊2 ^ (↑n / 7)⌋₊ (2 ^ (-↑n / 7))) ≤
+          1 / 2 ^ n
+'OwnKey.ideal_cipher_is_almost_surely_circular_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.IdealCipherIsAlmostSurelyCircularSecure : Prop :=
+∀ (m : ℕ → ℕ),
+  Shared.PolyBounded m →
+    (∀ᶠ (n : ℕ) in Filter.atTop, 0 < m n) →
+      ∀ (Ω : Type) [inst : MeasurableSpace Ω] (Pr : MeasureTheory.Measure Ω)
+        (O : (n : ℕ) → Ω → OwnKey.CipherOracle (m n) n),
+        (∀ (n : ℕ),
+            ProbabilityTheory.HasLaw (O n)
+              (Cryptography.idealCipher (OwnKey.Key (m n) n) (Cryptography.Str n)).toMeasure Pr) →
+          ∀ᵐ (ω : Ω) ∂Pr,
+            ∀ᶠ (n : ℕ) in Filter.atTop, OwnKey.CircularSecureWithGates (O n ω) ⌊2 ^ (↑n / 7)⌋₊ (2 ^ (-↑n / 7))
+'OwnKey.mixed_cipher_with_ideal_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.MixedCipherWithIdealPermutation : Prop :=
+∀ (n p q : ℕ)
+  (D : Cryptography.QueryAlg (Bool × Cryptography.Str n ⊕ Bool × Cryptography.Str n) (Cryptography.Str n) Bool),
+  Cryptography.QueryAlg.CostsAtMost (Sum.elim 1 0) D q →
+    Cryptography.QueryAlg.CostsAtMost (Sum.elim 0 1) D p →
+      (D.advantage
+          (do
+            let P ← unif (Equiv.Perm (Cryptography.Str n))
+            let key ← unif (Cryptography.Str n × Cryptography.Str n)
+            pure (Sum.elim (OwnKey.mixedCipherOracle P key) (Cryptography.bothWays P)))
+          do
+          let P ← unif (Equiv.Perm (Cryptography.Str n))
+          let π ← unif (Equiv.Perm (Cryptography.Str n))
+          pure (Sum.elim (Cryptography.bothWays π) (Cryptography.bothWays P))) ≤
+        2 * ↑p * ↑q / 2 ^ n
+'OwnKey.mixed_cipher_resists_circuits_that_depend_on_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.MixedCipherResistsCircuitsThatDependOnP : Prop :=
+∀ (Ω : Type) [inst : MeasurableSpace Ω] (Pr : MeasureTheory.Measure Ω)
+  (P : (n : ℕ) → Ω → Equiv.Perm (Cryptography.Str n)),
+  (∀ (n : ℕ),
+      ProbabilityTheory.HasLaw (fun ω => Cryptography.bothWays (P n ω))
+        (Cryptography.idealPermutation (Cryptography.Str n)).toMeasure Pr) →
+    ∀ᵐ (ω : Ω) ∂Pr,
+      ∀ᶠ (n : ℕ) in Filter.atTop, OwnKey.MixedCipherIsSecureWithGates (P n ω) ⌊2 ^ (↑n / 8)⌋₊ (2 ^ (-↑n / 8))
+'OwnKey.assumptions_hold_without_efficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.AssumptionsHoldWithoutEfficiency : Prop :=
+∀ s < 1,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    (∃ E, OwnKey.CircularSecure E (OwnKey.subexponential s n) (1 / 3)) ∧
+      (∃ H, OwnKey.CircularCorrelationRobust H (OwnKey.subexponential s n)) ∧
+        ∃ P,
+          OwnKey.MixedCipherIsPseudorandom (⇑P) (OwnKey.subexponential s n) ∧
+            OwnKey.KeyRecoveryIsHard (⇑P) (OwnKey.subexponential s n)
+'OwnKey.random_function_is_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.RandomFunctionIsRobust : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ((unif (Cryptography.Str n → Cryptography.Str n)).pr fun H =>
+      ¬OwnKey.CircularCorrelationRobustWithGates H ⌊2 ^ (↑n / 8)⌋₊) ≤
+    1 / 2 ^ n
+'OwnKey.inversion_fails_at_powers_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.InversionFailsAtPowersOfTwo : Prop :=
+∃ c,
+  ∀ ε < 1,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      n.isPowerOfTwo →
+        ∀ (basis : Module.Basis (Fin n) Complexity.F2 (GaloisField 2 n)),
+          ¬Cryptography.Indist (n ^ c) ε (law (OwnKey.mixedCipher (OwnKey.inversion basis)))
+              (OwnKey.randomPermutation n)
+'OwnKey.inversion_is_linear_in_self_dual_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.InversionIsLinearInSelfDualBasis : Prop :=
+∀ (n : ℕ) (basis : Module.Basis (Fin n) Complexity.F2 (GaloisField 2 n)),
+  basis.traceDual = basis →
+    ∀ (k k' : Cryptography.Str n) (x : Fin 2 → Cryptography.Str n),
+      x 0 ≠ x 1 →
+        (∀ (i : Fin 2), x i ≠ k) →
+          have y := fun i => OwnKey.mixedCipher (OwnKey.inversion basis) (k, k') (x i);
+          have w := fun i => OwnKey.inversion basis (x i + k);
+          have o := fun i => if Complexity.num (w i) + Complexity.num k' < 2 ^ n then 0 else 1;
+          (w 0 + w 1) ⬝ᵥ OwnKey.inversion basis (x 0 + x 1) =
+            (w 0 + w 1) ⬝ᵥ OwnKey.subMod (y 0) (y 1) + w 0 ⬝ᵥ 1 + o 0 + o 1 +
+              if Complexity.num (y 0) < Complexity.num (y 1) then 1 else 0
+'OwnKey.encryption_from_counter_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.EncryptionFromCounterMode : Prop :=
+∀ (N : OwnKey.BlockLengths) (m : ℕ → ℕ) (E : (n : ℕ) → OwnKey.Key (m n) n → Cryptography.Str n → Cryptography.Str n)
+  (c : ℕ),
+  ∀ s > 0,
+    (∀ᶠ (n : ℕ) in N.large, m n ≤ n ^ c ∧ Complexity.HasCirc (Function.uncurry (E n)) (n ^ c)) →
+      (∀ᶠ (n : ℕ) in N.large, ∃ j, ∀ (k : OwnKey.Key (m n) n), OwnKey.HasDepth (fun x => E n k x j) (c * n.log2)) →
+        (∀ᶠ (n : ℕ) in N.large, OwnKey.CircularSecure (E n) (OwnKey.subexponential s n) (1 / 3)) →
+          ∀ (β : ℝ), OwnKey.PKE β
+'OwnKey.encryption_from_hash_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.EncryptionFromHashFunction : Prop :=
+∀ (N : OwnKey.BlockLengths) (H : (n : ℕ) → Cryptography.Str n → Cryptography.Str n) (c : ℕ),
+  ∀ s > 0,
+    (∀ᶠ (n : ℕ) in N.large, ∀ (j : Fin n), OwnKey.HasDepth (fun x => H n x j) (c * n.log2)) →
+      (∀ᶠ (n : ℕ) in N.large, OwnKey.CircularCorrelationRobust (H n) (OwnKey.subexponential s n)) →
+        ∀ (β : ℝ), OwnKey.PKE β
+'OwnKey.encryption_from_mixed_cipher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.EncryptionFromMixedCipher : Prop :=
+∀ (N : OwnKey.BlockLengths) (P : (n : ℕ) → Equiv.Perm (Cryptography.Str n)) (c : ℕ),
+  ∀ s > 0,
+    (∀ᶠ (n : ℕ) in N.large, Complexity.HasCirc (⇑(P n)) (n ^ c) ∧ Complexity.HasCirc (⇑(Equiv.symm (P n))) (n ^ c)) →
+      (∀ᶠ (n : ℕ) in N.large, ∀ (pos : 0 < n), OwnKey.HasDepth (fun x => (P n) x ⟨0, pos⟩) (c * n.log2)) →
+        (∀ᶠ (n : ℕ) in N.large, OwnKey.MixedCipherIsPseudorandom (⇑(P n)) (OwnKey.subexponential s n)) →
+          ∀ (β : ℝ), OwnKey.PKE β
+'OwnKey.encryption_from_key_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.EncryptionFromKeyRecovery : Prop :=
+OwnKey.ShallowPseudorandomFunctionExists →
+  ∀ (N : OwnKey.BlockLengths) (P : (n : ℕ) → Equiv.Perm (Cryptography.Str n)) (c : ℕ),
+    ∀ γ > 1,
+      (∀ᶠ (n : ℕ) in N.large, Complexity.HasCirc (⇑(P n)) (n ^ c) ∧ Complexity.HasCirc (⇑(Equiv.symm (P n))) (n ^ c)) →
+        (∀ᶠ (n : ℕ) in N.large, OwnKey.KeyRecoveryIsHard (⇑(P n)) (OwnKey.quasiPolynomial γ n)) → ∀ β < γ, OwnKey.PKE β
+'OwnKey.public_key_encryption_in_the_usual_sense' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OwnKey.Statements.PublicKeyEncryptionInTheUsualSense : Prop :=
+∀ β > 1,
+  OwnKey.PKE β →
+    Cryptography.EncryptionExists Cryptography.Polynomially ∧ Cryptography.CCAEncryptionExists Cryptography.Polynomially

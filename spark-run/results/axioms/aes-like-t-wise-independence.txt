@@ -1,0 +1,131 @@
+# lean exit status 0
+# theorems asked: 17
+'AESIndependence.aes_is_almost_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.AESIsAlmostIndependent : Prop :=
+∀ (t r : ℕ) (s : ℝ),
+  2 ≤ t →
+    t ≤ 2 ^ 128 - 2 →
+      0 < s →
+        3 + 47 * (128 * (↑t - 1) + s) ≤ ↑r → AESIndependence.PointwiseClose (AESIndependence.AES.rounds r) t (2 ^ (-s))
+'AESIndependence.aes_round_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.AESRoundCounts : Prop :=
+have Suffice := fun t rounds =>
+  ∀ r ≥ rounds, AESIndependence.PointwiseClose (AESIndependence.AES.rounds r) t (2 ^ (-128));
+Suffice 3 1401 ∧ Suffice 4 3587 ∧ Suffice 16 26627 ∧ ∀ (t : ℕ), 2 ≤ t → t ≤ 2 ^ 128 - 2 → Suffice t (6016 * t + 3)
+'AESIndependence.aes_halves_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.AESHalvesBias : Prop :=
+∀ (t r : ℕ),
+  2 ≤ t →
+    t ≤ 2 ^ 128 - 2 → 2 ≤ r → AESIndependence.ShrinksBias (AESIndependence.AES.rounds r) t (2 ^ (-((↑r - 2) / 47)))
+'AESIndependence.aes_resists_adaptive_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.AESResistsAdaptiveQueries : Prop :=
+∀ (r : ℕ),
+  ∃ E,
+    (∀ (keys : Fin (r + 1) → AESIndependence.AES.State), ⇑(E keys) = AESIndependence.AES.encrypt r keys) ∧
+      ∀ (t : ℕ) (ε : ℝ),
+        t ≤ 2 ^ 128 →
+          AESIndependence.PointwiseClose (AESIndependence.AES.rounds r) t ε →
+            Cryptography.QueryIndist t ε (law fun keys => Cryptography.bothWays (E keys))
+              (Cryptography.idealPermutation AESIndependence.AES.State)
+'AESIndependence.aes_range_is_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.AESRangeIsLargest : Prop :=
+∀ (r : ℕ) (s : ℝ), 0 < s → ¬AESIndependence.PointwiseClose (AESIndependence.AES.rounds r) (2 ^ 128 - 1) (2 ^ (-s))
+'AESIndependence.aes_needs_linearly_many_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.AESNeedsLinearlyManyRounds : Prop :=
+∀ (t r : ℕ) (s : ℝ),
+  2 ≤ t →
+    t ≤ 2 ^ 128 - 2 →
+      0 < s →
+        AESIndependence.PointwiseClose (AESIndependence.AES.rounds r) t (2 ^ (-s)) → (1 - 1.45 / 128) * ↑t ≤ ↑r + 1
+'AESIndependence.aes_limits_in_statistical_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.AESLimitsInStatisticalDistance : Prop :=
+have Near := fun t r ε =>
+  ∀ (x : Fin t → AESIndependence.AES.State),
+    Function.Injective x →
+      Close ε ((AESIndependence.AES.rounds r).map fun x_1 => x_1 ∘ x)
+        ((AESIndependence.uniformPermutation AESIndependence.AES.State).map fun x_1 => x_1 ∘ x);
+(∀ (r : ℕ) (ε : ℝ), Near (2 ^ 128 - 1) r ε → 1 / 2 ≤ ε) ∧
+  ∀ (t r : ℕ), 2 ≤ t → t ≤ 2 ^ 128 → Near t r (1 / 2) → (1 - 1.45 / 128) * ↑t ≤ ↑r + 1 + 1 / 128
+'AESIndependence.general_sboxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.GeneralSBoxes : Prop :=
+∀ (σ : AESIndependence.Setting) (S : Equiv.Perm σ.F),
+  (∀ (c : Fin σ.m) (i : Fin σ.a), σ.cipher.sbox c i = S) →
+    (∀ (c : Fin σ.m), AESIndependence.InvertibleBlocks (σ.cipher.mix c)) →
+      AESIndependence.Connected σ.cipher.shuffle →
+        AESIndependence.Generation S →
+          σ.CloseAfter (2 + 890 * σ.halvings / AESIndependence.spectralGap S) ∧
+            (10 ≤ σ.b → σ.CloseAfter (2 + 27 * σ.halvings / AESIndependence.spectralGap S)) ∧
+              (10 ≤ σ.b →
+                (∀ (c : Fin σ.m), AESIndependence.IsFieldLinear (σ.cipher.mix c)) →
+                  σ.CloseAfter (2 + 10 * σ.halvings / AESIndependence.spectralGap S))
+'AESIndependence.inversion_all_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.InversionAllInputs : Prop :=
+∀ (σ : AESIndependence.Setting),
+  σ.InversionBased →
+    σ.CloseAfter (2 ^ 30 * (↑σ.n * ↑σ.t + σ.s)) ∧
+      (3 ≤ σ.a → 10 ≤ σ.b → σ.CloseAfter (2 + 39 * σ.halvings)) ∧
+        (σ.a = 2 → 28 ≤ σ.b → σ.CloseAfter (2 + 86 * σ.halvings))
+'AESIndependence.inversion_few_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.InversionFewInputs : Prop :=
+(∀ (σ : AESIndependence.Setting),
+    σ.InversionBased →
+      3 ≤ σ.a →
+        AESIndependence.ShrinksBias (σ.cipher.rounds 3) σ.t (4 * (↑σ.t / 2 ^ σ.b) ^ (1 / 4)) ∧
+          (σ.m = 1 → AESIndependence.ShrinksBias (σ.cipher.rounds 2) σ.t (4 * (↑σ.t / 2 ^ σ.b) ^ (1 / 4)))) ∧
+  ∀ (σ : AESIndependence.Setting),
+    σ.InversionBased →
+      3 ≤ σ.a →
+        ∀ (δ : ℝ),
+          0 < δ →
+            ↑σ.t ≤ (2 ^ σ.b) ^ (1 - δ) →
+              σ.CloseAfter (2 ^ 21 * (↑σ.k * ↑σ.t + σ.s / ↑σ.b) / δ) ∧
+                (16 ≤ δ * ↑σ.b → σ.CloseAfter (3 + 24 * σ.halvings / (δ * ↑σ.b)))
+'AESIndependence.inversion_four_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.InversionFourBytes : Prop :=
+∀ (σ : AESIndependence.Setting),
+  σ.InversionBased →
+    σ.a = 4 →
+      σ.b = 8 →
+        (σ.t ≤ 4 → σ.CloseAfter (3 + 7 * σ.halvings)) ∧
+          (σ.t ≤ 16 → σ.CloseAfter (3 + 13 * σ.halvings)) ∧ σ.CloseAfter (3 + 47 * σ.halvings)
+'AESIndependence.three_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.ThreeInputs : Prop :=
+∀ (σ : AESIndependence.Setting),
+  σ.m = 4 →
+    σ.a = 4 →
+      σ.b = 8 →
+        σ.t = 3 →
+          σ.s = 128 →
+            (∀ (c : Fin σ.m) (i : Fin σ.a), AESIndependence.IsEquivalentToInversion (σ.cipher.sbox c i)) →
+              (∀ (c : Fin σ.m),
+                  AESIndependence.IsFieldLinear (σ.cipher.mix c) ∧ AESIndependence.InvertibleBlocks (σ.cipher.mix c)) →
+                AESIndependence.Connected σ.cipher.shuffle → σ.CloseAfter 1401
+'AESIndependence.lower_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.LowerBounds : Prop :=
+∀ (V : Type) [inst : AddCommGroup V] [inst_1 : Fintype V] (n t r : ℕ) (s : ℝ) (π : ℕ → Equiv.Perm V),
+  Fintype.card V = 2 ^ n →
+    2 ≤ t →
+      t ≤ 2 ^ n - 2 →
+        0 < s →
+          AESIndependence.PointwiseClose (AESIndependence.withRandomKeys π r) t (2 ^ (-s)) →
+            (2 ^ n).descFactorial t ≤ (2 ^ n) ^ (r + 1) ∧ (1 - 1.45 / ↑n) * ↑t ≤ ↑r + 1 ∧ s / ↑n ≤ ↑r
+'AESIndependence.range_is_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.RangeIsLargest : Prop :=
+∀ (σ : AESIndependence.Setting) (r : ℕ), ¬AESIndependence.PointwiseClose (σ.cipher.rounds r) (2 ^ σ.n - 1) (2 ^ (-σ.s))
+'AESIndependence.mds_has_invertible_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.MDSHasInvertibleBlocks : Prop :=
+∀ (W : Type) [inst : AddCommGroup W] [Fintype W] (a : ℕ) (M : (Fin a → W) ≃+ (Fin a → W)),
+  0 < a → AESIndependence.IsMDS M → AESIndependence.InvertibleBlocks M
+'AESIndependence.gap_iff_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.GapIffGeneration : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (b : ℕ),
+  Fintype.card F = 2 ^ b →
+    4 ≤ b → ∀ (S : Equiv.Perm F), 0 < AESIndependence.spectralGap S ↔ AESIndependence.Generation S
+'AESIndependence.gap_of_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AESIndependence.GapOfInversion : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (b : ℕ),
+  Fintype.card F = 2 ^ b →
+    ∀ (S : Equiv.Perm F),
+      AESIndependence.IsEquivalentToInversion S →
+        (5 ≤ b → AESIndependence.spectralGap S = 1 - (1 - 4 / 2 ^ b) ^ 2) ∧
+          (b = 4 → 1 - 0.9 ^ 2 ≤ AESIndependence.spectralGap S)

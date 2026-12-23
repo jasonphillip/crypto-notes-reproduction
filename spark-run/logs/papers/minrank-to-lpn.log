@@ -1,0 +1,354 @@
+# 2026-12-23T02:00:02Z  check.py minrank-to-lpn  JOBS=4
+OK PlainMinRank.Rules.SameLaw 5s
+OK BeyondAlekhnovich.Definitions 5s
+OK PlainMinRank.Definitions 5s
+OK BeyondAlekhnovich.Conventions.RareErrors 5s
+OK Shared.Complexity.Bits.Degree 11s
+OK BeyondAlekhnovich.Conventions.Rank 6s
+OK PlainMinRank.Rules.Affine 7s
+OK Shared.Complexity.Circuit.Degree 4s
+OK PlainMinRank.Definitions.Primitives 5s
+OK BeyondAlekhnovich.Conventions.Votes 3s
+OK PlainMinRank.Rules.Tactics 4s
+OK BeyondAlekhnovich.Garbling.Circuit 4s
+OK BeyondAlekhnovich.Conventions.Sizes 5s
+OK PlainMinRank.Region.Draw 5s
+OK PlainMinRank.Rules.Tests 3s
+OK BeyondAlekhnovich.Conventions.HybridStep 4s
+OK BeyondAlekhnovich.Garbling.Form 6s
+OK BeyondAlekhnovich.Conventions.Pseudorandom 6s
+OK PlainMinRank.Rules.Pseudorandom 6s
+OK PlainMinRank.Rules.Pads 5s
+OK BeyondAlekhnovich.Rewriting.Packing 7s
+OK BeyondAlekhnovich.Conventions.Families 8s
+OK BeyondAlekhnovich.Conventions.Rules 8s
+OK PlainMinRank.Rules.Noise 4s
+OK PlainMinRank.Rules.Regime 4s
+OK BeyondAlekhnovich.Conventions.Sums 4s
+OK BeyondAlekhnovich.Conventions.Hybrid 5s
+OK PlainMinRank.Rules.Monotone 4s
+OK PlainMinRank.BlowUp.Tiling 6s
+OK BeyondAlekhnovich.Garbling.Hiding 5s
+OK PlainMinRank.Rules.Compression 5s
+OK PlainMinRank.Region.PublicPart 4s
+OK BeyondAlekhnovich.Rewriting.Entries 5s
+OK BeyondAlekhnovich.Garbling.Pads 3s
+OK PlainMinRank.BlowUp 6s
+OK BeyondAlekhnovich.Conventions.Assumption 6s
+OK BeyondAlekhnovich.Shortening.Degree 4s
+OK Shared.Complexity.Bits.DegreeSmul 5s
+OK BeyondAlekhnovich.Garbling.Reduction 7s
+OK BeyondAlekhnovich.Shortening.Decoding 5s
+OK PlainMinRank.Region.PublicPad 7s
+OK BeyondAlekhnovich.Rewriting.Rule 7s
+OK BeyondAlekhnovich.Garbling.Circular 6s
+OK PlainMinRank.Garbling.Parts 3s
+OK BeyondAlekhnovich.Conventions.Degrees 4s
+OK BeyondAlekhnovich.Garbling.Coefficients 3s
+OK BeyondAlekhnovich.Conventions.Cosets 4s
+OK BeyondAlekhnovich.Shortening.Operators 5s
+OK BeyondAlekhnovich.Shortening.Seed 5s
+OK BeyondAlekhnovich.Conventions.Tuples 5s
+OK BeyondAlekhnovich.Garbling.Garble 8s
+OK PlainMinRank.Garbling.Wiring 12s
+OK BeyondAlekhnovich.UniformFactor.HiddenNoise 4s
+OK PlainMinRank.Region.Nest 9s
+OK BeyondAlekhnovich.UniformFactor.ShortNoise 6s
+OK BeyondAlekhnovich.Shortening.ProductsOfPads 9s
+OK MinRankToLPN.Definitions 2s
+OK PlainMinRank.Region.Forms 5s
+OK BeyondAlekhnovich.Shortening.Polynomial 4s
+OK BeyondAlekhnovich.UniformFactor.Cover 4s
+OK MinRankToLPN.Conventions 3s
+OK PlainMinRank.Garbling.Coefficients 7s
+OK MinRankToLPN.Merging.Encrypting 4s
+OK BeyondAlekhnovich.UniformFactor.Stack 5s
+OK MinRankToLPN.Factors.Rules 3s
+OK BeyondAlekhnovich.Shortening.Lower 5s
+OK BeyondAlekhnovich.UniformFactor.Absorb 4s
+OK MinRankToLPN.Merging.Generations 3s
+OK BeyondAlekhnovich.Shortening.Telescope 5s
+OK BeyondAlekhnovich.Shortening.Admissible 5s
+OK PlainMinRank.Garbling.Reduction 6s
+OK BeyondAlekhnovich.UniformFactor.Forms 2s
+OK PlainMinRank.Region.Arrow 11s
+OK MinRankToLPN.Factors.Thin 5s
+OK BeyondAlekhnovich.Shortening.Differences 4s
+OK MinRankToLPN.Merging.Survival 5s
+OK BeyondAlekhnovich.Shortening.Split 6s
+OK BeyondAlekhnovich.UniformFactor.Pads 5s
+OK PlainMinRank.Stages 3s
+OK PlainMinRank.Rules.Mimics 3s
+OK MinRankToLPN.Factors.Pad 4s
+OK PlainMinRank.Decomposition.Definitions 2s
+OK PlainMinRank.Garbling 7s
+OK MinRankToLPN.Merging.Sampling 5s
+OK PlainMinRank.Decomposition.Descriptions 5s
+OK PlainMinRank.Relations.Definitions 3s
+OK PlainMinRank.Region.Powers 9s
+OK MinRankToLPN.Factors.Keyed 4s
+OK PlainMinRank.Decomposition.Narrow 4s
+OK BeyondAlekhnovich.Shortening.Shorten 9s
+OK BeyondAlekhnovich.SecretList.BorderRank 5s
+OK BeyondAlekhnovich.Conventions.CosetRules 4s
+OK MinRankToLPN.Factors.Key 4s
+OK PlainMinRank.Cipher.AndGates 5s
+OK MinRankToLPN.Merging.Histories 5s
+OK BeyondAlekhnovich.UniformFactor.Lemma 8s
+OK MinRankToLPN.Merging.Selectors 6s
+OK PlainMinRank.Relations.Homogeneous 4s
+OK MinRankToLPN.Definitions.Merger 3s
+OK MinRankToLPN.Garbling.Block.Duals 3s
+OK PlainMinRank.Rules.FamilyPads 6s
+OK PlainMinRank.Region.RightFactor 7s
+OK Shared.Quantum.Circuits.Indist 3s
+OK MinRankToLPN.Garbling.Block.Contraction 4s
+OK PlainMinRank.Uniform.Inputs 5s
+OK MinRankToLPN.Garbling.Bits 4s
+OK MinRankToLPN.Factors.Tables 5s
+OK MinRankToLPN.Conventions.Reductions 4s
+OK MinRankToLPN.Factors.Lists 4s
+OK PlainMinRank.Uniform.Kinds 4s
+OK PlainMinRank.Decomposition.Trains 6s
+OK MinRankToLPN.Merging.Dealing 8s
+OK PlainMinRank.Decomposition.Independent 5s
+OK Shared.Complexity.Bits.Coeff 3s
+OK PlainMinRank.Region.Thin 9s
+OK PlainMinRank.Relations.Planting 5s
+OK MinRankToLPN.Garbling.Parts 3s
+OK BeyondAlekhnovich.Kronecker 6s
+OK MinRankToLPN.Garbling.Block.Encrypting 4s
+OK MinRankToLPN.Garbling.Block.Array 4s
+OK MinRankToLPN.Merging.Colourings 4s
+OK BeyondAlekhnovich.SecretList.MatrixProduct 5s
+OK PlainMinRank.Cipher.Elimination 3s
+OK PlainMinRank.Attackers.Circuits 5s
+OK PlainMinRank.OnePoint.Step 5s
+OK MinRankToLPN.Factors.Digits 4s
+OK PlainMinRank.Cipher.Ciphers 4s
+OK MinRankToLPN.Garbling.Block.Exact 4s
+OK PlainMinRank.Uniform.Absorb 4s
+OK MinRankToLPN.Conventions.Cosets 3s
+OK MinRankToLPN.Factors.AddMode 4s
+OK MinRankToLPN.Conventions.Robust 3s
+OK PlainMinRank.Cipher.Syndromes 6s
+OK PlainMinRank.Uniform.Garble 5s
+OK PlainMinRank.Decomposition.Widen 3s
+OK MinRankToLPN.Factors.Noise 4s
+OK MinRankToLPN.Garbling.Wires 4s
+OK MinRankToLPN.Factors.Extension 3s
+OK MinRankToLPN.Garbling.Gate 3s
+OK MinRankToLPN.Conventions.Estimation 4s
+OK PlainMinRank.Region.Round 8s
+OK MinRankToLPN.Ending.Coordinates 4s
+OK PlainMinRank.Attackers.Budget 3s
+OK PlainMinRank.Cipher.Hint 5s
+OK PlainMinRank.Relations.Contraction 4s
+OK PlainMinRank.Cipher.FromMinRank 5s
+OK PlainMinRank.Uniform.SystematicForm 5s
+OK MinRankToLPN.Garbling.Inputs.PlainPad 6s
+OK PlainMinRank.Decomposition.NarrowPads 3s
+OK MinRankToLPN.Conventions.Mixing 4s
+OK PlainMinRank.OnePoint.Recursion 5s
+OK MinRankToLPN.Merging.Expanding 7s
+OK BeyondAlekhnovich.SecretList.Pieces 3s
+OK MinRankToLPN.Factors.Fuse 6s
+OK MinRankToLPN.Garbling.Inputs.Literals 4s
+OK PlainMinRank.Region.Substitution 6s
+OK PlainMinRank.Region.Chains 5s
+OK PlainMinRank.Decomposition.Exponents 3s
+OK MinRankToLPN.Ending.Flooding 6s
+OK MinRankToLPN.Factors.Stage 4s
+OK MinRankToLPN.Garbling.Layers 7s
+OK PlainMinRank.Uniform.ExactRanks 4s
+OK BeyondAlekhnovich.SecretList.Listed 3s
+OK PlainMinRank.Uniform.Ladder 5s
+OK PlainMinRank.Uniform.LeftFactor 5s
+OK MinRankToLPN.Factors.Standing 7s
+OK MinRankToLPN.Garbling.Labels.Planted 6s
+OK PlainMinRank.Attackers.Levels 4s
+OK PlainMinRank.Decomposition.Parameters 9s
+OK MinRankToLPN.Conventions.Degree 3s
+OK MinRankToLPN.Garbling.Inputs.Construction 5s
+OK PlainMinRank.Cipher 8s
+OK MinRankToLPN.Ending.Errors 5s
+OK PlainMinRank.Decomposition.Regime 4s
+OK MinRankToLPN.Factors.Split 7s
+OK PlainMinRank.OnePoint 5s
+OK BeyondAlekhnovich.SecretList.List 7s
+OK PlainMinRank.Relations.Flooding 7s
+OK PlainMinRank.Uniform.Rows 6s
+OK MinRankToLPN.Ending.Blocks 5s
+OK PlainMinRank.Attackers.Primitives 6s
+OK MinRankToLPN.Garbling.Labels.Generator 6s
+OK PlainMinRank.Uniform.TwoSided 7s
+OK PlainMinRank.Region.TallInstance 4s
+OK PlainMinRank.Region.FiveStages 19s
+OK MinRankToLPN.Factors.Sizes 5s
+OK MinRankToLPN.Garbling.Circuit 6s
+OK MinRankToLPN.Merging.Formal 8s
+OK BeyondAlekhnovich.UniformNoise.Border 3s
+OK BeyondAlekhnovich.SecretList.Plant 4s
+OK PlainMinRank.Decomposition 4s
+OK MinRankToLPN.Garbling.Inputs.Hiding 4s
+OK MinRankToLPN.Factors.Imported 3s
+OK MinRankToLPN.Garbling.Block.Tensor 4s
+OK MinRankToLPN.Garbling.Labels.Commitment 4s
+OK MinRankToLPN.Garbling.Inputs.Sparse 4s
+OK MinRankToLPN.Statements.Merging 2s
+OK MinRankToLPN.Garbling.Labels.Quadratic 7s
+OK PlainMinRank.Primitives.Hardness 3s
+OK PlainMinRank.Relations.Parameters 5s
+OK PlainMinRank.Cipher.Planted 3s
+OK PlainMinRank.Uniform.Rounding 7s
+OK MinRankToLPN.Ending.Reduction 7s
+OK BeyondAlekhnovich.UniformNoise.Compress 5s
+OK MinRankToLPN.Merging 5s
+OK BeyondAlekhnovich.MatrixPads 5s
+OK MinRankToLPN.Garbling 5s
+OK MinRankToLPN.Circuits.Costs 6s
+OK MinRankToLPN.Factors 5s
+OK PlainMinRank.Uniform.Primitives 4s
+OK PlainMinRank.Region.Decrease 14s
+OK MinRankToLPN.Garbling.Block 4s
+OK MinRankToLPN.Ending 4s
+OK MinRankToLPN.Garbling.Inputs 4s
+OK MinRankToLPN.Garbling.Labels 3s
+OK PlainMinRank.Primitives.PlantedAndHints 4s
+OK PlainMinRank.Relations 7s
+OK PlainMinRank.Uniform.Circuits 4s
+OK PlainMinRank.Statements.Primitives 4s
+OK PlainMinRank.Primitives.Pads 6s
+OK MinRankToLPN.Conventions.Coarser 3s
+OK BeyondAlekhnovich.UniformNoise.BorderPads 5s
+OK MinRankToLPN.Circuits 6s
+OK PlainMinRank.Region 4s
+OK BeyondAlekhnovich.UniformNoise.TopUp 3s
+OK PlainMinRank.Uniform 3s
+OK MinRankToLPN.Reduction 7s
+OK PlainMinRank.Shapes 3s
+OK PlainMinRank.Statements 3s
+OK PlainMinRank.Primitives 5s
+OK PlainMinRank.Attackers.Matrices 4s
+OK BeyondAlekhnovich.UniformNoise.Pads 5s
+OK BeyondAlekhnovich.Statements 4s
+OK PlainMinRank.Equivalences 4s
+OK MinRankToLPN.OneSize 4s
+OK MinRankToLPN.Statements 3s
+OK PlainMinRank.Search 6s
+OK MinRankToLPN.Binary 5s
+OK MinRankToLPN.Statements.Exact 4s
+OK BeyondAlekhnovich.UniformNoise.Hides 5s
+OK MinRankToLPN.Statements.Subspace 3s
+OK Shared.Cryptography.Pseudorandom.OracleCircuits 5s
+OK MinRankToLPN.Main 5s
+OK BeyondAlekhnovich.MinRank.Tiles 5s
+OK BeyondAlekhnovich.MinRank.Independent 5s
+OK BeyondAlekhnovich.MinRank.Syndromes 5s
+OK BeyondAlekhnovich.MinRank.Scales 4s
+OK MinRankToLPN.Subspace 7s
+OK Shared.Cryptography.Noise.Sanity 4s
+OK BeyondAlekhnovich.MinRank.Squaring 6s
+OK BeyondAlekhnovich.Scheme.Correct 3s
+OK BeyondAlekhnovich.MinRank.Zeros 5s
+OK Shared.Cryptography.PublicKey.Notions 4s
+OK MinRankToLPN.Sanity.Noiseless 5s
+OK BeyondAlekhnovich.MinRank.Hints 7s
+OK BeyondAlekhnovich.MinRank.Pads 8s
+OK PlainMinRank.Sanity.Easy 4s
+OK BeyondAlekhnovich.Scheme.Secure 3s
+OK BeyondAlekhnovich.MinRank.Planted 11s
+OK BeyondAlekhnovich.MinRank.Search 3s
+OK BeyondAlekhnovich.MinRank.Imported 3s
+OK BeyondAlekhnovich.MinRank.Main 4s
+OK MinRankToLPN.Sanity 7s
+OK MinRankToLPN.Chain 4s
+built 455 of 455 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Probability.Definitions 6s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.LinearAlgebra.Definitions.Matrices 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 2s
+OK Shared.Complexity.Definitions.Promise 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK MinRankToLPN.Definitions.Merger 3s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK MinRankToLPN.Statements.Merging 3s
+OK PlainMinRank.Definitions 3s
+OK MinRankToLPN.Definitions 2s
+OK PlainMinRank.Definitions.Primitives 3s
+OK MinRankToLPN.Statements 3s
+OK MinRankToLPN.Statements.Exact 3s
+OK MinRankToLPN.Statements.Subspace 2s
+built 29 of 29 modules
+TRUSTED 8 files, 517 lines
+LIBRARY 21 files, 1733 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS MinRankToLPN.minRankImpliesLPN : MinRankToLPN.MinRankImpliesLPN (4490 declarations replayed)
+PASS MinRankToLPN.minRankImpliesFieldLPN : MinRankToLPN.MinRankImpliesFieldLPN (11 declarations replayed)
+PASS MinRankToLPN.minRankImpliesSubspaceWithNoise : MinRankToLPN.MinRankImpliesSubspaceWithNoise (25 declarations replayed)
+PASS MinRankToLPN.anAttackOnLPNBreaksMinRank : MinRankToLPN.AnAttackOnLPNBreaksMinRank (13 declarations replayed)
+PASS MinRankToLPN.anAttackOnLPNFindsTheSecret : MinRankToLPN.AnAttackOnLPNFindsTheSecret (137 declarations replayed)
+PASS MinRankToLPN.primitivesImplyLPN : MinRankToLPN.PrimitivesImplyLPN (8 declarations replayed)
+PASS MinRankToLPN.productsMerge : MinRankToLPN.ProductsMerge (2 declarations replayed)
+PROOF-ONLY MinRankToLPN.Factors.eventually_splits [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Factors.hasKey [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Factors.HasKeyedPad.hasLists [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.tablesExist [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Merging.exists_selector [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Merging.pr_reads_le [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Merging.exists_layout [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.canMerge (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.few_products (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Labels.quadratic_generator [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.hasBlock [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.hasLabels [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.hasInputPads [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.garbling [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Conditioning.estimation [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Conditioning.combine_twice [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Ending.blocks_flood [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Ending.few_missed [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.Ending.near_fieldLPN [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.fieldLPN_of_randomEquations [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.fieldLPN_of_supportLearning [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.fieldLPN_binary (0 declarations replayed)
+PROOF-ONLY MinRankToLPN.exists_binaryField (1 declarations replayed)
+PROOF-ONLY MinRankToLPN.lpn_is_far_from_uniform (17 declarations replayed)
+PROOF-ONLY MinRankToLPN.fieldLPN_one (2 declarations replayed)
+PROOF-ONLY MinRankToLPN.subspaceWithNoise_keep_one (1 declarations replayed)
+PROOF-ONLY MinRankToLPN.hard_for_boolean_circuits (5 declarations replayed)
+PROOF-ONLY MinRankToLPN.noiseless_lpn_is_easy (62 declarations replayed)
+PROOF-ONLY MinRankToLPN.noiseless_fieldLPN_is_easy (4 declarations replayed)
+PROOF-ONLY MinRankToLPN.noiseless_subspace_is_easy (1 declarations replayed)
+PROOF-ONLY MinRankToLPN.exists_constants (1 declarations replayed)
+PROOF-ONLY MinRankToLPN.MinRankIsHard.premises (3 declarations replayed)
+PROOF-ONLY MinRankToLPN.winograd (1 declarations replayed)
+PROOF-ONLY MinRankToLPN.winograd_rates (2 declarations replayed)
+PROOF-ONLY MinRankToLPN.merged_noise_is_sparse (1 declarations replayed)
+PROOF-ONLY MinRankToLPN.Merger.some_product_is_left (5 declarations replayed)
+PROOF-ONLY MinRankToLPN.not_canMerge_zero (6 declarations replayed)
+PROOF-ONLY MinRankToLPN.factors_for_one_percent (3 declarations replayed)
+PROOF-ONLY MinRankToLPN.sizes_are_enormous (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main d6d9dfac2ac0f0ab passed
+PASS MinRankToLPN.minRankLiesBetween : MinRankToLPN.MinRankLiesBetween (5698 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP chain f3b13b633152db23 passed

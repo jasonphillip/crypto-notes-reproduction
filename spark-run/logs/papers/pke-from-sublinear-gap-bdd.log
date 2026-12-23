@@ -1,0 +1,164 @@
+# 2026-12-23T02:08:09Z  check.py pke-from-sublinear-gap-bdd  JOBS=4
+OK LatticeGap.Gaussian.Forms 3s
+OK LatticeGap.Gaussian.Sums 3s
+OK Shared.LinearAlgebra.BlockDeterminant 3s
+OK LatticeGap.Gaussian.PoissonLine 3s
+OK Shared.Probability.Measure.Pi 3s
+OK LatticeGap.Gaussian.Sublattice 4s
+OK LatticeGap.Definitions.Algorithms 3s
+OK LatticeGap.Gaussian.Projection 4s
+OK Shared.Probability.Measure.Growth 3s
+OK LatticeGap.LatticeAlgorithms.Triangular 3s
+OK LatticeGap.Definitions.Scheme 4s
+OK LatticeGap.Gaussian.Poisson 4s
+OK LatticeGap.LatticeAlgorithms.GramSchmidt 3s
+OK Shared.Probability.Gaussian.Density 3s
+OK Shared.Probability.Measure.PoissonSummation 3s
+OK LatticeGap.Gaussian.Mass 4s
+OK LatticeGap.LatticeAlgorithms.Exchange 3s
+OK Shared.Probability.Gaussian.Basic 4s
+OK LatticeGap.Simulation.Spread 3s
+OK LatticeGap.Smoothing.Spanning 5s
+OK Shared.Probability.Gaussian.Discrete 4s
+OK LatticeGap.LatticeAlgorithms.LLL 4s
+OK LatticeGap.Smoothing.Determinants 5s
+OK LatticeGap.LatticeAlgorithms.Gram 2s
+OK LatticeGap.Sampling.Basic 3s
+OK LatticeGap.Smoothing.Modulo 4s
+OK Shared.Probability.Gaussian.Modular 4s
+OK LatticeGap.Sampling.Rejection 3s
+OK LatticeGap.LatticeAlgorithms.Time 4s
+OK LatticeGap.Definitions.Lattices 3s
+OK LatticeGap.Smoothing.RankSum 4s
+OK LatticeGap.LatticeAlgorithms.Cells 3s
+OK LatticeGap.Definitions.Problems 3s
+OK LatticeGap.LatticeAlgorithms.WideGaussian 4s
+OK LatticeGap.Simulation.Spanning 4s
+OK LatticeGap.Smoothing.RandomMatrix 3s
+OK LatticeGap.Sampling.Gaussian 3s
+OK LatticeGap.Sampling.Width 4s
+OK LatticeGap.Statements 3s
+OK LatticeGap.Simulation.Fourier 4s
+OK LatticeGap.Simulation.Square 4s
+OK LatticeGap.Gaussian.Floor 3s
+OK LatticeGap.Simulation.Ratio 6s
+OK LatticeGap.Simulation.Query 3s
+OK LatticeGap.LatticeAlgorithms.DualGaussian 4s
+OK LatticeGap.Gaussian.Basis 4s
+OK LatticeGap.Simulation.Sample 4s
+OK LatticeGap.Simulation.Distributions 3s
+OK LatticeGap.Scheme.Basic 3s
+OK LatticeGap.Simulation.Simulators 3s
+OK LatticeGap.Simulation.Threshold 4s
+OK LatticeGap.Problems.Basic 4s
+OK LatticeGap.Simulation.Ends 4s
+OK Shared.Complexity.Classes.RecognizedNumbers 3s
+OK LatticeGap.Sampling.FloorGaussian 5s
+OK LatticeGap.Sampling.Modulus 4s
+OK LatticeGap.Simulation.Widths 5s
+OK LatticeGap.Decoder.Rounds 5s
+OK LatticeGap.Simulation.Blur 5s
+OK LatticeGap.Problems.Coordinates 5s
+OK LatticeGap.Simulation.Hybrids 6s
+OK LatticeGap.Decoder.Normalize 6s
+OK LatticeGap.Decoder.Parities 5s
+OK LatticeGap.Sampling.Residues 3s
+OK LatticeGap.Simulation.Equations 5s
+OK LatticeGap.Decoder.Frequencies 6s
+OK LatticeGap.Problems.Best 4s
+OK LatticeGap.Problems.Perturbation 5s
+OK LatticeGap.Decoder.Decoder 5s
+OK LatticeGap.Scheme.Efficient 5s
+OK LatticeGap.Simulation.Efficient 8s
+OK LatticeGap.Simulation.Cipher 6s
+OK LatticeGap.Problems.NoRadius 6s
+OK Shared.Algebra.Fields.Squares 5s
+OK LatticeGap.Decoder.Efficient 9s
+OK LatticeGap.Simulation.UniformRatio 6s
+OK LatticeGap.Problems.GapSVP 9s
+OK LatticeGap.Sampling.PrimalityTest 5s
+OK LatticeGap.Scheme.Correct 16s
+OK LatticeGap.Simulation.Key 4s
+OK LatticeGap.Sanity.Easy 12s
+OK LatticeGap.Sanity.Problems 5s
+OK LatticeGap.Problems.UniqueSVP 8s
+OK LatticeGap.Security 7s
+OK LatticeGap.Smoothing.Theorem 4s
+OK LatticeGap.Sampling.Primes 6s
+OK LatticeGap.Sanity.Cubic 7s
+OK LatticeGap.Scheme.Small 6s
+OK LatticeGap.Existence 5s
+OK LatticeGap.Sanity.Security 4s
+OK LatticeGap.Sanity.Scheme 5s
+OK LatticeGap.Problems.Corollary 5s
+OK LatticeGap.Sanity 4s
+OK LatticeGap.Main 3s
+built 248 of 248 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.Probability.Definitions 6s
+OK LatticeGap.Definitions.Lattices 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Measure.Definitions 4s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Probability.Gaussian.Definitions 5s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK LatticeGap.Definitions.Algorithms 4s
+OK LatticeGap.Definitions.Scheme 4s
+OK LatticeGap.Definitions.Problems 4s
+OK LatticeGap.Statements 3s
+built 16 of 16 modules
+TRUSTED 5 files, 389 lines
+LIBRARY 11 files, 943 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS LatticeGap.encryption_from_decoding : LatticeGap.EncryptionFromDecoding (3302 declarations replayed)
+PASS LatticeGap.random_primes : LatticeGap.RandomPrimes (88 declarations replayed)
+PASS LatticeGap.scheme_is_efficient : LatticeGap.SchemeIsEfficient (0 declarations replayed)
+PASS LatticeGap.scheme_is_small : LatticeGap.SchemeIsSmall (17 declarations replayed)
+PASS LatticeGap.scheme_is_correct : LatticeGap.SchemeIsCorrect (0 declarations replayed)
+PASS LatticeGap.distinguisher_decodes : LatticeGap.DistinguisherDecodes (0 declarations replayed)
+PASS LatticeGap.secure_unless_easy : LatticeGap.SecureUnlessEasy (0 declarations replayed)
+PASS LatticeGap.other_problems : LatticeGap.OtherProblems (165 declarations replayed)
+PASS LatticeGap.smoothing : LatticeGap.Smoothing (24 declarations replayed)
+PASS LatticeGap.ratio_is_uniform : LatticeGap.RatioIsUniform (28 declarations replayed)
+PROOF-ONLY LatticeGap.isShortest_iff (0 declarations replayed)
+PROOF-ONLY LatticeGap.mem_dual (0 declarations replayed)
+PROOF-ONLY LatticeGap.floorGaussian_is_floor (1 declarations replayed)
+PROOF-ONLY LatticeGap.exists_bdd (6 declarations replayed)
+PROOF-ONLY LatticeGap.exists_bdd_on (0 declarations replayed)
+PROOF-ONLY LatticeGap.closest_is_unique (1 declarations replayed)
+PROOF-ONLY LatticeGap.exists_bdd_pr_lt (3 declarations replayed)
+PROOF-ONLY LatticeGap.easy_two_pow (34 declarations replayed)
+PROOF-ONLY LatticeGap.exists_hasUniqueShortest (2 declarations replayed)
+PROOF-ONLY LatticeGap.gapSVP_has_both_answers (2 declarations replayed)
+PROOF-ONLY LatticeGap.Reduction.IsPolyTime.samplable (0 declarations replayed)
+PROOF-ONLY LatticeGap.not_isSecure_inTheClear [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY LatticeGap.exists_distinguisher (2 declarations replayed)
+PROOF-ONLY LatticeGap.cubic_is_smooth [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY LatticeGap.parts_are_not_uniform [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY LatticeGap.theta_eq_dual [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.coset_mass_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.le_theta_atWidth [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.theta_atWidth_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.tail_mass_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.theta_le_of_long [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.theta_le_of_independent [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.IsNormalized.complete_eq [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.Input.le_pr_decode [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.exists_reduction_decode [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.IsSpread.close_unif [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.IsSpread.pr_related_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.Smoothing.spanning_mass_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.Smoothing.sum_det_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.hasUniformRatio_coefficientsAndError [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.close_blurredKey_unif [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.keySimulator_simulates [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LatticeGap.cipherSimulator_simulates [45 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 89d6df91adb9fecb passed

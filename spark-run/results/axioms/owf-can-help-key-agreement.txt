@@ -1,0 +1,102 @@
+# lean exit status 0
+# theorems asked: 13
+'OneWayHelp.helperIsFalsifiablePrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.HelperIsFalsifiablePrimitive : Prop :=
+OneWayHelp.helper.Falsifiable ∧ ∃ Z, OneWayHelp.helper.Implements Z ∧ Complexity.PolyTime (OneWayHelp.ask Z)
+'OneWayHelp.bothCanBeSecure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.BothCanBeSecure : Prop :=
+∃ x,
+  ((OneWayHelp.OWF OneWayHelp.Security.ordinary).joint OneWayHelp.helper).Implements x ∧
+    ((OneWayHelp.OWF OneWayHelp.Security.ordinary).joint OneWayHelp.helper).SecureRelativeTo x x
+'OneWayHelp.togetherTheyGiveKeyAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.TogetherTheyGiveKeyAgreement : Prop :=
+∃ C,
+  (∀ (x : ((ℓ : ℕ) → Cryptography.Str ℓ → Cryptography.Str ℓ) × ((κ : OneWayHelp.Param) → OneWayHelp.Helper κ)) (ℓ : ℕ),
+      (C x ℓ).messages = 3) ∧
+    ∀ (ε : ℕ → ℝ) (s : OneWayHelp.Security),
+      OneWayHelp.AgreementInRange ε →
+        OneWayHelp.IsConstruction (OneWayHelp.KA ε s) ((OneWayHelp.OWF s).joint OneWayHelp.helper) C ∧
+          OneWayHelp.HasSingleBlackBoxProof (OneWayHelp.KA ε s) ((OneWayHelp.OWF s).joint OneWayHelp.helper) C ∧
+            ∀ (x : ((OneWayHelp.OWF s).joint OneWayHelp.helper).Candidate),
+              ((OneWayHelp.OWF s).joint OneWayHelp.helper).Implements x →
+                OneWayHelp.PreservesSecurityOf (OneWayHelp.KA ε s) ((OneWayHelp.OWF s).joint OneWayHelp.helper) C x
+'OneWayHelp.noFullyBlackBoxReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.NoFullyBlackBoxReduction : Prop :=
+∀ (s : OneWayHelp.Security),
+  ¬OneWayHelp.ParameterAwareFullyBlackBox (OneWayHelp.OWF s) OneWayHelp.helper ∧
+    ∀ (ε : ℕ → ℝ),
+      OneWayHelp.AgreementInRange ε → ¬OneWayHelp.ParameterAwareFullyBlackBox (OneWayHelp.KA ε s) OneWayHelp.helper
+'OneWayHelp.noSemiBlackBoxReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.NoSemiBlackBoxReduction : Prop :=
+¬OneWayHelp.ForallExistsSemiBlackBox (OneWayHelp.OWF OneWayHelp.Security.ordinary) OneWayHelp.helper ∧
+  ∀ (ε : ℕ → ℝ),
+    OneWayHelp.AgreementInRange ε →
+      ¬OneWayHelp.ForallExistsSemiBlackBox (OneWayHelp.KA ε OneWayHelp.Security.ordinary) OneWayHelp.helper
+'OneWayHelp.separatingOracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.SeparatingOracle : Prop :=
+∃ Z,
+  OneWayHelp.helper.Implements Z ∧
+    OneWayHelp.helper.SecureRelativeTo Z Z ∧
+      (∀ (C : OneWayHelp.helper.Candidate → (OneWayHelp.OWF OneWayHelp.Security.ordinary).Candidate),
+          OneWayHelp.BlackBox C → ¬(OneWayHelp.OWF OneWayHelp.Security.ordinary).SecureRelativeTo Z (C Z)) ∧
+        ∀ (ε : ℕ → ℝ),
+          OneWayHelp.AgreementInRange ε →
+            ∀ (C : OneWayHelp.helper.Candidate → (OneWayHelp.KA ε OneWayHelp.Security.ordinary).Candidate),
+              OneWayHelp.BlackBox C →
+                (OneWayHelp.KA ε OneWayHelp.Security.ordinary).Implements (C Z) →
+                  ¬(OneWayHelp.KA ε OneWayHelp.Security.ordinary).SecureRelativeTo Z (C Z)
+'OneWayHelp.oneWayFunctionsAreNotUseless' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.OneWayFunctionsAreNotUseless : Prop :=
+∀ (ε : ℕ → ℝ),
+  OneWayHelp.AgreementInRange ε →
+    ∀ (𝒵 : Set OneWayHelp.Primitive),
+      OneWayHelp.helper ∈ 𝒵 →
+        (∀ X ∈ [OneWayHelp.ParameterAwareFullyBlackBox, OneWayHelp.SemiBlackBox, OneWayHelp.ForallExistsSemiBlackBox],
+            ∀
+              Y ∈
+                [OneWayHelp.ParameterAwareFullyBlackBox, OneWayHelp.SemiBlackBox, OneWayHelp.ForallExistsSemiBlackBox],
+              ¬OneWayHelp.Useless X Y (OneWayHelp.OWF OneWayHelp.Security.ordinary)
+                  (OneWayHelp.KA ε OneWayHelp.Security.ordinary) 𝒵) ∧
+          ¬OneWayHelp.Useless OneWayHelp.ParameterAwareFullyBlackBox OneWayHelp.ParameterAwareFullyBlackBox
+              (OneWayHelp.OWF OneWayHelp.Security.infinitelyOften) (OneWayHelp.KA ε OneWayHelp.Security.infinitelyOften)
+              𝒵
+'OneWayHelp.helperSufficesInfinitelyOften' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.HelperSufficesInfinitelyOften : Prop :=
+OneWayHelp.SemiBlackBox (OneWayHelp.OWF OneWayHelp.Security.infinitelyOften) OneWayHelp.helper ∧
+  ∀ (ε : ℕ → ℝ),
+    OneWayHelp.AgreementInRange ε →
+      OneWayHelp.SemiBlackBox (OneWayHelp.KA ε OneWayHelp.Security.infinitelyOften) OneWayHelp.helper
+'OneWayHelp.separationsHoldForAnyOutputLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.SeparationsHoldForAnyOutputLength : Prop :=
+(∀ (s : OneWayHelp.Security), ¬OneWayHelp.ParameterAwareFullyBlackBox (OneWayHelp.AnyLengthOWF s) OneWayHelp.helper) ∧
+  ¬OneWayHelp.ForallExistsSemiBlackBox (OneWayHelp.AnyLengthOWF OneWayHelp.Security.ordinary) OneWayHelp.helper
+'OneWayHelp.separationHoldsForAnyTimeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.SeparationHoldsForAnyTimeBound : Prop :=
+∀ (s : OneWayHelp.Security),
+  ¬OneWayHelp.ForallExistsFullyBlackBox (OneWayHelp.OWF s) OneWayHelp.helper ∧
+    ∀ (ε : ℕ → ℝ),
+      OneWayHelp.AgreementInRange ε → ¬OneWayHelp.ForallExistsFullyBlackBox (OneWayHelp.KA ε s) OneWayHelp.helper
+'OneWayHelp.arbitraryPrimitivesHelpVacuously' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.ArbitraryPrimitivesHelpVacuously : Prop :=
+∀ (s : OneWayHelp.Security) (ε : ℕ → ℝ),
+  OneWayHelp.AgreementInRange ε →
+    ∃ Z,
+      (∃ x, Z.Implements x ∧ Complexity.PolyTime (OneWayHelp.ask x)) ∧
+        (∀ (x : ((OneWayHelp.OWF s).joint Z).Candidate), ¬((OneWayHelp.OWF s).joint Z).SecureRelativeTo x x) ∧
+          OneWayHelp.SemiBlackBox (OneWayHelp.KA ε s) ((OneWayHelp.OWF s).joint Z) ∧
+            ¬OneWayHelp.ForallExistsSemiBlackBox (OneWayHelp.KA ε s) Z
+'OneWayHelp.hashFunctionsAreNotUseless' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.HashFunctionsAreNotUseless : Prop :=
+∀ (c : ℕ) (ε : ℕ → ℝ),
+  OneWayHelp.AgreementInRange ε →
+    ∀ (𝒵 : Set OneWayHelp.Primitive),
+      OneWayHelp.helper ∈ 𝒵 →
+        ∀ X ∈ [OneWayHelp.ParameterAwareFullyBlackBox, OneWayHelp.SemiBlackBox, OneWayHelp.ForallExistsSemiBlackBox],
+          ∀ Y ∈ [OneWayHelp.ParameterAwareFullyBlackBox, OneWayHelp.SemiBlackBox, OneWayHelp.ForallExistsSemiBlackBox],
+            ¬OneWayHelp.Useless X Y (OneWayHelp.CRHF c) (OneWayHelp.KA ε OneWayHelp.Security.ordinary) 𝒵
+'OneWayHelp.trapdoorFunctionsGiveHelper' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayHelp.TrapdoorFunctionsGiveHelper : Prop :=
+∀ (c : ℕ),
+  0 < c →
+    OneWayHelp.FullyBlackBox OneWayHelp.helper (OneWayHelp.TDF c) ∧
+      OneWayHelp.SemiBlackBox OneWayHelp.helper (OneWayHelp.TDF c)

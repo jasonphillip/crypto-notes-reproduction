@@ -1,0 +1,105 @@
+# lean exit status 0
+# theorems asked: 11
+'WorstCaseLpn.headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.Headline : Prop :=
+Cryptography.CCAEncryptionExists Cryptography.Polynomially ∨
+  ∃ q,
+    ∃ᶠ (N : ℕ) in Filter.atTop,
+      ∃ D, Cryptography.HasRandomCirc D (N ^ q) ∧ WorstCaseLpn.IsWorstCaseDistinguisher (1 / 10) D
+'WorstCaseLpn.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.MainTheorem : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    ((∀ (q : ℕ), ∀ᶠ (N : ℕ) in Filter.atTop, P.Hard N (N ^ q)) →
+        Cryptography.CCAEncryptionExists Cryptography.Polynomially) ∧
+      ∀ (δ : ℝ),
+        0 < δ →
+          (∀ᶠ (N : ℕ) in Filter.atTop, P.Hard N ⌊2 ^ ↑N ^ δ⌋₊) →
+            Cryptography.ObfuscationExists Cryptography.Subexponentially
+'WorstCaseLpn.main_theorem_on_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.MainTheoremOnMatrices : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    ((∀ (q : ℕ), ∀ᶠ (N : ℕ) in Filter.atTop, P.HardOnMatrices N (N ^ q)) →
+        Cryptography.CCAEncryptionExists Cryptography.Polynomially) ∧
+      ∀ (δ : ℝ),
+        0 < δ →
+          (∀ᶠ (N : ℕ) in Filter.atTop, P.HardOnMatrices N ⌊2 ^ ↑N ^ δ⌋₊) →
+            Cryptography.ObfuscationExists Cryptography.Subexponentially
+'WorstCaseLpn.exact_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.ExactTheorem : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    (P.PolynomiallyHard → Cryptography.CCAEncryptionExists Cryptography.Polynomially) ∧
+      (P.SubexponentiallyHard →
+        Cryptography.CCAEncryptionExists (Cryptography.AtSize fun x => 2 ^ x) ∧
+          ThreeXors.Paper.AlmostPerfectObfuscationExists (Cryptography.AtSize fun x => 2 ^ x))
+'WorstCaseLpn.all_conclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.AllConclusions : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    (P.PolynomiallyHard → ThreeXors.Paper.circuits.PolynomialConclusions) ∧
+      (P.SubexponentiallyHard → ThreeXors.Paper.circuits.SubexponentialConclusions)
+'WorstCaseLpn.any_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.AnyDistribution : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    ∀ (m : ℕ → ℕ) (μ : ℕ → ℝ) (𝒜 : (u : ℕ) → Law (Cryptography.Tuples (2 ^ u) (m u) P.k)),
+      (∀ᶠ (u : ℕ) in Filter.atTop, ⌊↑(2 ^ u) ^ P.σ⌋₊ ≤ m u ∧ μ u ≤ P.rate (2 ^ u)) →
+        (∀ (q : ℕ),
+            ∀ᶠ (u : ℕ) in Filter.atTop,
+              ∃ ε < 1 / 2,
+                Cryptography.Indist (2 ^ (q * u)) ε (WorstCaseLpn.samples (μ u) (𝒜 u))
+                  ((𝒜 u).prod (unif (Cryptography.Str (m u))))) →
+          Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'WorstCaseLpn.ordinary_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.OrdinaryMatrices : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    ∀ (m : ℕ → ℕ) (𝒜 : (N : ℕ) → Law (Matrix (Fin (m N)) (Fin N) Complexity.F2)),
+      (∀ᶠ (N : ℕ) in Filter.atTop,
+          ⌊↑N ^ P.σ⌋₊ ≤ m N ∧ ∀ A ∈ (𝒜 N).support, ∀ (i : Fin (m N)), hammingNorm (A i) = P.k) →
+        (∀ (q : ℕ),
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              ∃ ε < 1 / 2,
+                { matrix := 𝒜 N, secret := unif (Fin N → Complexity.F2),
+                      error := bernoulliBits (Fin (m N)) (P.rate N) }.DecisionHard
+                  (N ^ q) ε) →
+          Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'WorstCaseLpn.hard_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.HardDistribution : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN) (σ' : ℝ),
+  0 ≤ σ' →
+    σ' < P.σ →
+      ∃ c,
+        ∀ᶠ (u : ℕ) in Filter.atTop,
+          ∀ (K : ℕ),
+            P.Hard (2 ^ u) (2 ^ (K + c * u)) →
+              ∃ 𝒜,
+                Cryptography.Indist (2 ^ K) (1 / ↑u ^ 2) (WorstCaseLpn.samples (P.rate (2 ^ u)) 𝒜)
+                  (𝒜.prod (unif (Cryptography.Str ⌈2 ^ (σ' * ↑u)⌉₊)))
+'WorstCaseLpn.key_computes_its_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.KeyComputesItsLabels : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    ∃ c,
+      ∀ᶠ (v : ℕ) in Filter.atTop,
+        ∀ (K l : ℕ),
+          l ^ c ≤ 2 ^ v →
+            (∀ (u : ℕ), v ≤ c * u → u ≤ v → P.Hard (2 ^ u) (2 ^ (K + c * v))) →
+              ∃ n ≤ 2 ^ v, WorstCaseLpn.HardPlanted n l (2 ^ (c * v)) (2 ^ K)
+'WorstCaseLpn.circular_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.CircularSecurity : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    ∃ F,
+      ∀ᶠ (y : ℕ) in Filter.atTop,
+        ∀ (L : ℕ),
+          L ^ F ≤ 2 ^ y →
+            (∀ (u : ℕ), y ≤ F * u → u ≤ y → P.Hard (2 ^ u) (2 ^ (F * (L + y)))) → WorstCaseLpn.HintIsHard y L
+'WorstCaseLpn.hint_problem_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseLpn.HintProblemIsHard : Prop :=
+∀ (P : WorstCaseLpn.SparseLPN),
+  P.ConstantNoise ∨ P.LowNoise →
+    (P.PolynomiallyHard → ∀ (q : ℕ), ∀ᶠ (y : ℕ) in Filter.atTop, WorstCaseLpn.HintIsHard y (q * y)) ∧
+      (P.SubexponentiallyHard → ∃ r > 0, ∀ᶠ (y : ℕ) in Filter.atTop, WorstCaseLpn.HintIsHard y (2 ^ (y / r)))

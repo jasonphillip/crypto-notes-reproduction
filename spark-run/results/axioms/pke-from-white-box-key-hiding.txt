@@ -1,0 +1,274 @@
+# lean exit status 0
+# theorems asked: 35
+'WhiteBox.key_hiding_gives_public_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.KeyHidingGivesPublicKeys : Prop :=
+∀ (s : WhiteBox.Setting), s.HasCompiler → s.HasEncryption ∧ s.HasTransfer
+'WhiteBox.key_agreement_from_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.KeyAgreementFromGenerator : Prop :=
+∀ (s : WhiteBox.Setting) (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient s G →
+    WhiteBox.Generator.IsSecure s G →
+      ∃ r r' m KA,
+        WhiteBox.IsKeyAgreement s KA ∧
+          (∀ (t : ℕ), (KA t).messages = 2 * (p t).L + 1) ∧ ∀ (t : ℕ), (G t).error = 0 → (KA t).error = 0
+'WhiteBox.transfer_from_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.TransferFromGenerator : Prop :=
+∀ (s : WhiteBox.Setting) (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient s G →
+    WhiteBox.Generator.IsSecure s G →
+      ∃ r r' m OT,
+        WhiteBox.IsTransfer s OT ∧
+          (∀ (t : ℕ), (OT t).messages = 2 * (p t).L + 1) ∧
+            (∀ (t : ℕ) (μ : Complexity.F2 → Complexity.F2) (σ : Complexity.F2),
+                (G t).error = 0 → ((OT t).run μ σ).error = 0) ∧
+              (WhiteBox.Generator.HasUniformAccess G →
+                ∀ (μ : Complexity.F2 → Complexity.F2),
+                  Cryptography.Negligible fun t => statDist ((OT t).senderView μ 0) ((OT t).senderView μ 1))
+'WhiteBox.encryption_from_compiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.EncryptionFromCompiler : Prop :=
+∀ (s : WhiteBox.Setting) (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient s G →
+    WhiteBox.Generator.IsSecure s G →
+      (∀ (t : ℕ), (G t).IsCompiler) →
+        ∃ pk sk c E, WhiteBox.IsEncryption s E ∧ ∀ (t : ℕ), (G t).error = 0 → (E t).Correct 0
+'WhiteBox.universal_rounds_spread_addresses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.UniversalRoundsSpreadAddresses : Prop :=
+∀ (p : WhiteBox.Params) (μ : Law (WhiteBox.Rounds p)),
+  WhiteBox.IsUniversal μ →
+    (μ.ex fun P => ⨆ T, statDist (law (WhiteBox.accessPattern P T)) (unif (WhiteBox.Addresses p))) ≤
+      √(2 ^ ((p.a + p.b) * p.L) / 2 ^ p.n) / 2
+'WhiteBox.universal_rounds_give_uniform_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.UniversalRoundsGiveUniformAccess : Prop :=
+∀ (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)) (μ : (t : ℕ) → Law (WhiteBox.Rounds (p t))),
+  (∀ (t : ℕ), WhiteBox.IsUniversal (μ t)) →
+    (Cryptography.Negligible fun t => statDist (law fun ρ => (G t).round ((G t).pub ρ)) (μ t)) →
+      (∀ (t : ℕ), ((p t).a + (p t).b) * (p t).L + 2 * t ≤ (p t).n) → WhiteBox.Generator.HasUniformAccess G
+'WhiteBox.examples_of_universal_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.ExamplesOfUniversalRounds : Prop :=
+∀ (p : WhiteBox.Params) (Q : WhiteBox.Permutations p),
+  WhiteBox.IsUniversal (law fun P ℓ x => (P ℓ) x) ∧
+    WhiteBox.IsUniversal (law fun A ℓ x => (↑(A ℓ)).mulVec ((Q ℓ) x)) ∧
+      WhiteBox.IsUniversal (law fun B ℓ x => WhiteBox.shear (B ℓ) ((Q ℓ) x))
+'WhiteBox.ideal_programs_hide_the_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.IdealProgramsHideTheKey : Prop :=
+∀ (p : WhiteBox.Params) (q : ℕ)
+  (A :
+    WhiteBox.Addresses p →
+      WhiteBox.Entries p → Cryptography.QueryAlg (WhiteBox.IdealQuery p) (WhiteBox.Block p) (WhiteBox.Key p)),
+  1 ≤ q →
+    (∀ (c : WhiteBox.Addresses p) (s : WhiteBox.Entries p), (A c s).AtMost q) →
+      WhiteBox.idealSuccess A ≤
+        2 * ↑q * Real.exp (-(↑p.L - 3) / 64) + ↑q ^ 2 * 2 ^ (p.b + 1) / 2 ^ p.n + 1 / 2 ^ ((2 ^ p.a - 1) * p.b * p.L)
+'WhiteBox.ideal_programs_are_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.IdealProgramsAreSecure : Prop :=
+∀ (p : ℕ → WhiteBox.Params),
+  Filter.Tendsto (fun t => ↑(p t).L / Real.log ↑t) Filter.atTop Filter.atTop →
+    (∀ (t : ℕ), ((p t).a + (p t).b) * (p t).L + 2 * t ≤ (p t).n) →
+      (Cryptography.Negligible fun t =>
+          statDist (WhiteBox.idealAccess (p t))
+            (unif (WhiteBox.Permutations (p t) × WhiteBox.Key (p t) × WhiteBox.Addresses (p t)))) ∧
+        ∀ (d : ℕ)
+          (A :
+            (t : ℕ) →
+              WhiteBox.Addresses (p t) →
+                WhiteBox.Entries (p t) →
+                  Cryptography.QueryAlg (WhiteBox.IdealQuery (p t)) (WhiteBox.Block (p t)) (WhiteBox.Key (p t))),
+          (∀ (t : ℕ) (c : WhiteBox.Addresses (p t)) (s : WhiteBox.Entries (p t)), (A t c s).AtMost (t ^ d + d)) →
+            Cryptography.Negligible fun t => WhiteBox.idealSuccess (A t)
+'WhiteBox.ideal_compilers_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.IdealCompilersExist : Prop :=
+∀ (p : ℕ → WhiteBox.Params),
+  WhiteBox.Params.IsEfficient p →
+    Filter.Tendsto (fun t => ↑(p t).L / Real.log ↑t) Filter.atTop Filter.atTop →
+      (∀ (t : ℕ), ((p t).a + (p t).b) * (p t).L + 2 * t ≤ (p t).n) →
+        ∀ (B : WhiteBox.Oracle),
+          ∃ O G,
+            WhiteBox.Generator.IsEfficient (WhiteBox.Setting.oracles O B) G ∧
+              WhiteBox.Generator.IsSecure (WhiteBox.Setting.oracles O B) G ∧
+                WhiteBox.Generator.HasUniformAccess G ∧
+                  (∀ (t : ℕ), (G t).IsCompiler ∧ (G t).error = 0) ∧
+                    ∃ decrypt,
+                      WhiteBox.EfficientWith O decrypt ∧
+                        ∀ (t : ℕ) (W : Cryptography.Str (G t).length) (v : WhiteBox.Block (p t)),
+                          decrypt t (W, (G t).program W v) = v
+'WhiteBox.compiler_from_lwe' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.CompilerFromLWE : Prop :=
+∀ (s : WhiteBox.Setting), WhiteBox.SearchLWE s WhiteBox.gaussianNoise → s.HasModularCompiler
+'WhiteBox.compiler_from_lwe_with_any_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.CompilerFromLWEWithAnyNoise : Prop :=
+∀ (s : WhiteBox.Setting) (χ : ℕ → Law ℤ), WhiteBox.IsSmallNoise χ → WhiteBox.SearchLWE s χ → s.HasModularCompiler
+'WhiteBox.obfuscation_without_key_hiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.ObfuscationWithoutKeyHiding : Prop :=
+∃ Γ Break, Γ.Withstands Break ∧ ¬(WhiteBox.Setting.oracles Γ.oracle Break).HasGenerator
+'WhiteBox.no_black_box_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.NoBlackBoxConstruction : Prop :=
+¬∀ (Γ : WhiteBox.ObfuscationOracle),
+    ∃ p G,
+      ∀ (B : WhiteBox.Oracle),
+        Γ.Withstands B →
+          WhiteBox.Generator.IsEfficient (WhiteBox.Setting.oracles Γ.oracle B) G ∧
+            WhiteBox.Generator.IsSecure (WhiteBox.Setting.oracles Γ.oracle B) G
+'WhiteBox.public_keys_without_key_hiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.PublicKeysWithoutKeyHiding : Prop :=
+∀ (X : WhiteBox.Oracle),
+  ∃ Γ Break,
+    have s := WhiteBox.Setting.oracles Γ.oracle Break;
+    Complexity.PolyTimeWith Break X ∧
+      Γ.Withstands Break ∧
+        Γ.IsPseudorandom Break ∧
+          s.HasOneWayFunction ∧ s.HasErrorFreeEncryption ∧ s.HasErrorFreeTransfer ∧ ¬s.HasGenerator
+'WhiteBox.no_relativizing_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.NoRelativizingConstruction : Prop :=
+(WhiteBox.ImpagliazzoRudich → WhiteBox.Separated WhiteBox.Setting.HasOneWayFunction WhiteBox.Setting.HasGenerator) ∧
+  (WhiteBox.EncryptionWithoutTransfer →
+    WhiteBox.Separated WhiteBox.Setting.HasErrorFreeEncryption WhiteBox.Setting.HasGenerator)
+'WhiteBox.few_tables_are_insecure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.FewTablesAreInsecure : Prop :=
+∀ (s : WhiteBox.Setting) (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient s G →
+    (∃ c, ∀ (t : ℕ), 2 ^ ((p t).a * (p t).L) ≤ t ^ c + c) → ¬WhiteBox.Generator.IsSecure s G
+'WhiteBox.affine_rounds_are_insecure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.AffineRoundsAreInsecure : Prop :=
+∀ (s : WhiteBox.Setting) (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient s G →
+    (∀ (t : ℕ), (p t).UsesXor) →
+      (∀ (t : ℕ) (ρ : Cryptography.Str (G t).r₀ × WhiteBox.Key (p t) × Cryptography.Str (G t).r₁)
+          (ℓ : Fin ((p t).L + 1)),
+          ∃ A u, ∀ (x : WhiteBox.Block (p t)), (G t).round ((G t).pub ρ) ℓ x = A.mulVec x + u) →
+        ¬WhiteBox.Generator.IsSecure s G
+'WhiteBox.leakage_determines_the_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.LeakageDeterminesTheKey : Prop :=
+∀ (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Params.IsEfficient p →
+    (∀ (t : ℕ), (G t).IsCompiler) →
+      WhiteBox.Generator.IsCorrect G →
+        WhiteBox.Generator.HasUniformAccess G →
+          ∃ A,
+            (∀ (t : ℕ) (ρ₀ : Cryptography.Str (G t).r₀) (c : WhiteBox.Addresses (p t)) (s : WhiteBox.Entries (p t)),
+                (A t ρ₀ c s).AtMost (p t).keyLength) ∧
+              Cryptography.Negligible fun t =>
+                (unif ((G t).Coins × WhiteBox.Addresses (p t))).pr fun x =>
+                  match x with
+                  | (ρ, c) =>
+                    Cryptography.QueryAlg.run ((G t).program ((G t).pub ρ))
+                        (A t ρ.1 c (WhiteBox.entries ((G t).key ρ).1 c)) ≠
+                      (G t).key ρ
+'WhiteBox.leakage_can_be_guessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.LeakageCanBeGuessed : Prop :=
+∀ (s : WhiteBox.Setting) (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient s G →
+    (s.Unpredictable (fun t => (G t).withoutLeakage) fun t => 1 / 2 ^ ((p t).b * (p t).L + 1)) →
+      WhiteBox.Generator.UnbreakableUnderLeakage s G fun x => 1 / 2
+'WhiteBox.hiding_among_equivalent_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.HidingAmongEquivalentKeys : Prop :=
+∀ (p : ℕ → WhiteBox.Params),
+  WhiteBox.Params.IsEfficient p →
+    (∀ (t : ℕ), (p t).UsesXor ∧ (p t).n' = (p t).n ∧ ((p t).a + (p t).b) * (p t).L + 2 * t ≤ (p t).n) →
+      ∃ G,
+        (∀ (t : ℕ), (G t).IsCompiler ∧ (G t).error = 0) ∧
+          WhiteBox.Generator.HasUniformAccess G ∧
+            (∀ (t : ℕ) (A : Cryptography.Str (G t).length → Law (WhiteBox.Key (p t))),
+                WhiteBox.success A (G t).withoutLeakage ≤ 1 / 2 ^ ((p t).b * (p t).L)) ∧
+              ∀ (s : WhiteBox.Setting),
+                WhiteBox.Generator.IsEfficient s G ∧
+                  ∀ (d : ℕ), ¬WhiteBox.Generator.UnbreakableUnderLeakage s G fun t => 1 / ↑t ^ d
+'WhiteBox.precomputation_finds_the_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.PrecomputationFindsTheKey : Prop :=
+∀ (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient WhiteBox.Setting.nonuniform G →
+    WhiteBox.Generator.IsCorrect G →
+      WhiteBox.Generator.HasUniformAccess G →
+        (∀ (t : ℕ),
+            ∃ P,
+              ∀ (ρ : Cryptography.Str (G t).r₀ × WhiteBox.Key (p t) × Cryptography.Str (G t).r₁),
+                (G t).round ((G t).pub ρ) = P) →
+          ∃ A ε,
+            WhiteBox.Setting.nonuniform.Adversary A ∧
+              Cryptography.Negligible ε ∧
+                ∀ (t : ℕ), (1 - ε t) / 2 ^ ((p t).b * (p t).L) ≤ WhiteBox.success (A t) (G t).withoutLeakage
+'WhiteBox.pseudorandom_whitening_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.PseudorandomWhiteningSuffices : Prop :=
+∀ (s : WhiteBox.Setting) (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)),
+  WhiteBox.Generator.IsEfficient s G →
+    (∀ (t : ℕ), 0 < (p t).n') →
+      (s.Pseudorandom fun t =>
+          (G t).leakage.map fun x =>
+            match x with
+            | (view, k) => (view, k.2)) →
+        WhiteBox.Generator.UnbreakableUnderLeakage s G fun x => 1 / 3
+'WhiteBox.lookups_add_the_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.LookupsAddTheEntry : Prop :=
+∀ (p : WhiteBox.Params),
+  p.UsesXor →
+    ∀ (T : WhiteBox.Tables p) (ℓ : Fin p.L) (x : WhiteBox.Block p),
+      WhiteBox.lookup T ℓ x = x + WhiteBox.withWord 0 (T ℓ (WhiteBox.addr x))
+'WhiteBox.table_ciphers_are_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.TableCiphersArePermutations : Prop :=
+∀ (p : WhiteBox.Params) (P : WhiteBox.Permutations p) (k : WhiteBox.Key p),
+  Function.Bijective (WhiteBox.encrypt (fun x => ⇑(P x)) k)
+'WhiteBox.main_theorem_for_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.MainTheoremForCircuits : Prop :=
+∀ (p : ℕ → WhiteBox.Params) (G : (t : ℕ) → WhiteBox.Generator (p t)) (d : ℕ),
+  WhiteBox.Generator.IsEfficient WhiteBox.Setting.nonuniform G →
+    WhiteBox.Generator.IsCorrect G →
+      (Cryptography.Indistinguishable (fun t => (G t).access) fun x => unif ((G x).Coins × WhiteBox.Addresses (p x))) →
+        (Cryptography.WithAdvantage (fun t => 1 - 1 / ↑t ^ d) fun t => Cryptography.Unpredictable (G t).leakage) →
+          Cryptography.KeyAgreementIn (fun t => 2 * (p t).L + 1) Cryptography.Polynomially ∧
+            ((∀ (t : ℕ), (G t).IsCompiler) → Cryptography.EncryptionExists Cryptography.Polynomially)
+'WhiteBox.usual_lwe_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.UsualLWESuffices : Prop :=
+∀ (χ : ℕ → Law ℤ),
+  (Cryptography.Polynomially fun t => (WhiteBox.lweProblem t (χ t)).SearchHard) →
+    WhiteBox.SearchLWE WhiteBox.Setting.nonuniform χ
+'WhiteBox.oracle_machines_extend_machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.OracleMachinesExtendMachines : Prop :=
+∀ (X Y : ℕ → Type) [inst : (t : ℕ) → Complexity.Coded (X t)] [inst_1 : (t : ℕ) → Complexity.Coded (Y t)],
+  (∀ (f : (t : ℕ) → X t → Y t), WhiteBox.EfficientWith (fun x => false) f ↔ Cryptography.Efficient f) ∧
+    ((∃ c, ∀ (t : ℕ) (x : X t), Complexity.codeLength x ≤ t ^ c + c) →
+      ∀ (A : (t : ℕ) → X t → Law (Y t)), WhiteBox.PPTWith (fun x => false) A ↔ Cryptography.PPT A)
+'WhiteBox.reductions_can_run_adversaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.ReductionsCanRunAdversaries : Prop :=
+∀ (O A B : WhiteBox.Oracle),
+  Complexity.PolyTimeWith (O.join B) A →
+    ∀ (X Y : ℕ → Type) [inst : (t : ℕ) → Complexity.Coded (X t)] [inst_1 : (t : ℕ) → Complexity.Coded (Y t)]
+      (R : (t : ℕ) → X t → Law (Y t)), WhiteBox.PPTWith (O.join A) R → WhiteBox.PPTWith (O.join B) R
+'WhiteBox.unlimited_time_is_an_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.UnlimitedTimeIsAnOracle : Prop :=
+∀ (M : ℕ → Complexity.OracleAlgorithm WhiteBox.BitString WhiteBox.BitString Bool WhiteBox.BitString),
+  (∀ (i : ℕ),
+      ∃ c,
+        ∀ (x : WhiteBox.BitString) (answers : List Bool),
+          answers.length ≤ (M i).rounds x →
+            (M i).rounds x + List.length ((M i).query x answers) + List.length ((M i).output x answers) ≤
+              (List.length x + 1) ^ c) →
+    ∃ B, ∀ (O : WhiteBox.Oracle) (i : ℕ), Complexity.PolyTimeWith (O.join B) ((M i).run O)
+'WhiteBox.machines_can_use_the_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.MachinesCanUseTheOracle : Prop :=
+∀ (Γ : WhiteBox.ObfuscationOracle), WhiteBox.EfficientWith Γ.oracle fun x => Γ.ask
+'WhiteBox.machines_are_query_adversaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.MachinesAreQueryAdversaries : Prop :=
+∀ (O : WhiteBox.Oracle),
+  (∀ (A : ℕ → WhiteBox.BitString → Law WhiteBox.BitString),
+      WhiteBox.PPTWith O A → ∃ M, ∀ (t : ℕ) (y : WhiteBox.BitString), M.result O (t, y) = A t y) ∧
+    (∀ (A : ℕ → Unit → Law (WhiteBox.OracleCircuit × WhiteBox.OracleCircuit × WhiteBox.BitString)),
+        WhiteBox.PPTWith O A → ∃ M, ∀ (t : ℕ), M.result O t = A t ()) ∧
+      ∀ (A : ℕ → WhiteBox.BitString × WhiteBox.BitString → Law Bool),
+        WhiteBox.PPTWith O A → ∃ M, ∀ (t : ℕ) (x : WhiteBox.BitString × WhiteBox.BitString), M.result O (t, x) = A t x
+'WhiteBox.obfuscation_gives_public_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.ObfuscationGivesPublicKeys : Prop :=
+∀ (Γ : WhiteBox.ObfuscationOracle) (B : WhiteBox.Oracle),
+  Γ.Withstands B →
+    Γ.IsPseudorandom B →
+      (WhiteBox.Setting.oracles Γ.oracle B).HasEncryption ∧ (WhiteBox.Setting.oracles Γ.oracle B).HasTransfer
+'WhiteBox.the_hypothesis_can_be_met' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.TheHypothesisCanBeMet : Prop :=
+∃ O p G,
+  WhiteBox.Generator.IsEfficient (WhiteBox.Setting.relativeTo O) G ∧
+    WhiteBox.Generator.IsSecure (WhiteBox.Setting.relativeTo O) G ∧
+      ∀ (t : ℕ), (G t).IsCompiler ∧ (p t).UsesXor ∧ (p t).a = 1 ∧ (p t).b = 1
+'WhiteBox.unbreakability_is_not_automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WhiteBox.UnbreakabilityIsNotAutomatic : Prop :=
+∃ p G,
+  (∀ (t : ℕ), (G t).IsCompiler ∧ (G t).error = 0) ∧
+    WhiteBox.Generator.HasUniformAccess G ∧
+      ∀ (s : WhiteBox.Setting), WhiteBox.Generator.IsEfficient s G ∧ ¬WhiteBox.Generator.IsSecure s G

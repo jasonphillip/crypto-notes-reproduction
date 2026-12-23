@@ -1,0 +1,699 @@
+# 2026-12-23T01:48:04Z  check.py nash-hardness-from-lpn  JOBS=4
+OK Foundations.Machines.TM2 3s
+OK Foundations.Math.F2 3s
+OK Foundations.Math.Counting 3s
+OK Foundations.Prob.Law 4s
+OK Foundations.Model 3s
+OK Foundations.Machines.Poly 4s
+OK Foundations.Machines.Stacks 4s
+OK Foundations.Extra.Lemmas 4s
+OK Foundations.Circuit.Wires 3s
+OK Foundations.Bits.Basic 4s
+OK Foundations.Machines.Prob 3s
+OK Foundations.Machines.Prog 4s
+OK Foundations.Bits.Projection 3s
+OK Foundations.Extra.AnyInstance 3s
+OK Foundations.Machines 2s
+OK Foundations.Prob.Uniform 4s
+OK Foundations.Bits.Shift 3s
+OK Foundations.Bits.Binary 3s
+OK Foundations.Bits.Affine 5s
+OK Foundations.Prob.Part 3s
+OK Foundations.Notions.Circuits 3s
+OK Foundations.Extra 3s
+OK Foundations.Circuit.Boolean 4s
+OK Foundations.Program.Nodes 5s
+OK Foundations.Bits.Degree 7s
+OK Foundations.Notions.Statement 3s
+OK Foundations.Prob.Indist 5s
+OK Foundations.Prob.Triangular 8s
+OK Foundations.Notions.Tagged 3s
+OK Foundations.Circuit.Arith 6s
+OK Foundations.Bits.Strings 4s
+OK Foundations.Prob.Plant 3s
+OK Foundations.Prob.Hiding 6s
+OK ThreeXors.ThinTables.Tables.BlindTables 3s
+OK Foundations.Program.PathSum 4s
+OK Foundations.Bits.Renaming 3s
+OK Foundations.Notions.Kdm 4s
+OK Foundations.Notions.Agreement 4s
+OK Foundations.Program.Universal 4s
+OK ThreeXors.ThinTables.Tables.SubspacesAndPublicSeeds 3s
+OK ThreeXors.ThinTables.Windows.Literals 4s
+OK Foundations.Notions.Encryption 3s
+OK ThreeXors.Background.Probability.UniformOnSubspace 5s
+OK Foundations.Program.Closure 6s
+OK ThreeXors.Pads.Tree.DefinitionOfPads 5s
+OK ThreeXors.ThinTables.Windows.SetSystems 4s
+OK ThreeXors.Background.Probability.HybridOverSubspaces 6s
+OK ThreeXors.IndependentFactors.Share.SharingOfProducts 5s
+OK ThreeXors.Pads.Tree.ChoosingFamiliesOfPads 5s
+OK Foundations.Bits.DegreeSmul 4s
+OK Foundations.Math.FixedOrder 4s
+OK Foundations.Math.Sizes 7s
+OK ThreeXors.IndependentFactors.Share.SumsOverClasses 5s
+OK ThreeXors.ThinTables.Windows.StocksOfLiterals 5s
+OK ThreeXors.IndependentFactors.ShallowCircuit.ProgramsCarryingTables 5s
+OK Foundations.Circuit.Layers 6s
+OK ThreeXors.IndependentFactors.Share.ComposingWithInnerSharing 7s
+OK Foundations.Math.Growth 8s
+OK ThreeXors.Compression.NoiseSpaces.TracksColorsAndGrids 5s
+OK ThreeXors.Pads.Tree.ShapeOfTree 5s
+OK ThreeXors.IndependentFactors.Share.OperationsOnSharings 7s
+OK Foundations.Extra.Bounded 5s
+OK Foundations.Circuit.ClassW 8s
+OK ThreeXors.IndependentFactors.Rows.RowsAndTheirWindows 4s
+OK ThreeXors.IndependentFactors.Share.PostingLeftFactor 6s
+OK Foundations.PolyTime.Calculus.Term 5s
+OK ThreeXors.ThinTables.Windows.NamesOfFixedLength 6s
+OK ThreeXors.IndependentFactors.Share.SpacesOfOneStep 3s
+OK ThreeXors.ThinTables.Windows.NamedDisjointSets 6s
+OK ThreeXors.ThinTables.Windows.ChainOfLevels 5s
+OK ThreeXors.Compression.NoiseSpaces.FramesAndSlots 3s
+OK ThreeXors.Compression.NoiseSpaces.GridOperations 5s
+OK ThreeXors.Pads.Tree.TruncatedTree 5s
+OK Foundations.PolyTime.Calculus.Order 5s
+OK ThreeXors.IndependentFactors.Share.StagesAlongLevels 6s
+OK ThreeXors.Compression.NoiseSpaces.ValidGrids 7s
+OK Foundations.PolyTime.Calculus.Coded 5s
+OK ThreeXors.Compression.NoiseSpaces.FeasibleSets 10s
+OK ThreeXors.IndependentFactors.Shifts.Windows.SeparatingLiterals 4s
+OK ThreeXors.IndependentFactors.ShallowCircuit.MaskUnderTwoLabels 5s
+OK Foundations.Circuit.Degree 3s
+OK ThreeXors.IndependentFactors.Share.ConditionsOnWindows 6s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.GeneratorFromComponents 4s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.PolynomialsInSymbols 6s
+OK Foundations.PolyTime.Calculus.Basic 3s
+OK ThreeXors.Compression.NoiseSpaces.StatesAndMoves 5s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.TreeOfQuadraticGenerators 4s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.GeneratorAtPrescribedCut 4s
+OK ThreeXors.Compression.NoiseSpaces.IntersectionsOfGrids 8s
+OK ThreeXors.IndependentFactors.CopyAndOpen.CopiesAndOpenings 4s
+OK Foundations.Prob.Rare 5s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.ForestOfGenerators 5s
+OK Foundations.Math.ExpBounds 5s
+OK ThreeXors.Compression.NoiseSpaces.NoiseProductsAndNames 5s
+OK ThreeXors.ThinTables.Tables.RestrictionToPublicSet 4s
+OK ThreeXors.IndependentFactors.CopyAndOpen.AffineMapsAndPosts 6s
+OK Foundations.Prob.Hoeffding 4s
+OK ThreeXors.Compression.Noise.NoisePolynomial 3s
+OK Foundations.Math.Span 4s
+OK ThreeXors.Pads.Tree.SplittingCondition 3s
+OK Foundations.PolyTime.Calculus.Tactic 5s
+OK ThreeXors.Compression.NoiseSpaces.ComponentsOfFrameWindows 4s
+OK ThreeXors.ThinTables.Tables.ScalingAndMixing 3s
+OK ThreeXors.Pads.Tree.CompatibleSegments 8s
+OK ThreeXors.ThinTables.Windows.DimensionBound 3s
+OK Foundations.Prob.Sample 4s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.ExpansionInDescendants 6s
+OK ThreeXors.IndependentFactors.CopyAndOpen.MergingCopiedProducts 5s
+OK ThreeXors.Compression.NoiseSpaces.WindowsAndSpaces 4s
+OK ThreeXors.Compression.NoiseSpaces.SetsOfMoves 5s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.SplitMasksAndSharings 4s
+OK Foundations.Math.AtMost 3s
+OK Foundations.Math.CardPow 3s
+OK ThreeXors.IndependentFactors.CopyAndOpen.MergingPads 5s
+OK Foundations.Prob.Hits 3s
+OK ThreeXors.Compression.NoiseSpaces.PlainStates 5s
+OK Foundations.Prob.Independent 3s
+OK ThreeXors.ThinTables.Windows.LargeIntersections 4s
+OK ThreeXors.ThreeObjects.HintProblem.GeneralizedHintProblem 3s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.GeneratorOnSpaces 4s
+OK Foundations.Math.CardMaps 3s
+OK Foundations.Math.MatrixRank 4s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.PostingOneFactor 4s
+OK ThreeXors.Compression.NoiseSpaces.IntersectionsOfTags 5s
+OK Foundations.Circuit.Majority 6s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.SettingAndInclusions 3s
+OK ThreeXors.IndependentFactors.CopyAndOpen.WindowsOfCopies 4s
+OK Foundations.Math.CardEx 3s
+OK ThreeXors.Background.Probability.RandomCoversAndCodes 6s
+OK ThreeXors.Compression.NoiseSpaces.FeasibilityOfParts 3s
+OK Foundations.Math.BinomialMod2 3s
+OK ThreeXors.Background.Circuits.LayersWithPublicCoefficients 3s
+OK ThreeXors.Background.Arithmetic.Subcubes 3s
+OK ThreeXors.Compression.NoiseSpaces.TermsInHalves 6s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.WindowsOfOneStep 3s
+OK ThreeXors.Compression.NoiseSpaces.CountingGridsAndAssignments 3s
+OK ThreeXors.Background.Circuits.ValuesOfLayeredCircuits 4s
+OK ThreeXors.Compression.NoiseSpaces.CountingStatesAndOptions 4s
+OK ThreeXors.Background.Arithmetic.SizeOfSubcubes 4s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.LayeredWires 3s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.ProgramVertices 4s
+OK ThreeXors.IndependentFactors.Shifts.NoiseFactors.ErrorTermsAndInclusions 6s
+OK ThreeXors.Compression.NoiseSpaces.CountingWindowIndices 5s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.CircuitOfCiphertext 5s
+OK ThreeXors.Compression.NoiseSpaces.WindowsOfHelpers 4s
+OK ThreeXors.IndependentFactors.Shifts.NoiseFactors.BranchingProgramOfStacks 6s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.MasksAlongLevels 4s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.OpeningAtManyNames 9s
+OK ThreeXors.IndependentFactors.Shifts.NoiseFactors.ProgramsAndSites 4s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.SettingAndColors 3s
+OK ThreeXors.IndependentFactors.Share.CountingAggregatesAndRows 3s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.ProductsOverPositions 4s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.ErrorTermsAndRoots 5s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.NamesOfIndices 5s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.ValidErrorTerms 4s
+OK ThreeXors.IndependentFactors.Shifts.RepeatedOpening.ErrorTermNormalForm 10s
+OK Foundations.Circuit.Threshold 6s
+OK ThreeXors.Compression.NoiseSpaces.TermsFollowingAssignment 4s
+OK Foundations.Program.Fold 4s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.ColorsOfNodes 8s
+OK Foundations.Math.CardList 4s
+OK Foundations.PolyTime.Calculus.Strings 4s
+OK Foundations.Math.CardFinset 2s
+OK Foundations.Circuit.Simulation 7s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.RoughValidity 7s
+OK Foundations.Prob.Moments 4s
+OK Foundations.Prob.Majority 5s
+OK Foundations.PolyTime.Bits.Affine 5s
+OK ThreeXors.IndependentFactors.Share.IntersectionsInOneRound 10s
+OK ThreeXors.Compression.NoiseSpaces.SetsContainingBaseTerms 5s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.CountingWiresAndTargets 8s
+OK ThreeXors.ThinTables.Tables.IndistinguishabilityOnPublicSet 7s
+OK Foundations.Prob.XorLemma 9s
+OK Foundations.Math.Linear 7s
+OK Foundations.PolyTime.Search.Few 8s
+OK Foundations.Circuit.Local 6s
+OK ThreeXors.Compression.NoiseSpaces.ProductsAreThin 6s
+OK Foundations.PolyTime.Bits.Space 7s
+OK ThreeXors.IndependentFactors.Share.IntersectionsInAllRounds 8s
+OK ThreeXors.ThinTables.RunningTime.ComputingSetSystems 6s
+OK ThreeXors.Compression.Encoding.NoiseSystemRequirements 4s
+OK ThreeXors.Compression.NoiseSpaces.GridCutsAndContents 7s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.CountingByPass 9s
+OK Foundations.Bits.Linear 5s
+OK ThreeXors.IndependentFactors.CopyAndOpen.CombiningOpeningsAndSharings 7s
+OK ThreeXors.ThinTables.Tables.SumsOfBlindSpaces 3s
+OK Foundations.PolyTime.Bits.Linear 4s
+OK ThreeXors.IndependentFactors.CopyAndOpen.CopiesFromPads 9s
+OK Foundations.PolyTime.Program.Dag 4s
+OK Foundations.PolyTime.Search.FewConst 4s
+OK ThreeXors.Compression.NoiseSpaces.FewLargeWindows 3s
+OK ThreeXors.IndependentFactors.CopyAndOpen.IntersectionsInCopyWindows 6s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.ClassesAndUniformSums 4s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.RenamingsAndTargets 6s
+OK Foundations.Circuit.Gates 5s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.CountingErrorTerms 5s
+OK ThreeXors.IndependentFactors.Shifts.NoiseFactors.ToolsFromCodes 3s
+OK ThreeXors.Compression.RunningTime.GridsAndAtoms 6s
+OK Foundations.PolyTime.Bits.Spanned 5s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.SelectorsAndEdges 6s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.PadsAsCommonFactors 4s
+OK ThreeXors.IndependentFactors.Share.RowsWithPads 3s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.FinitenessOfIndexSets 3s
+OK ThreeXors.IndependentFactors.RunningTime.NamesOfFixedLength 5s
+OK Foundations.PolyTime.Search.Codable 3s
+OK Foundations.Circuit.GateGraph 4s
+OK Foundations.PolyTime.Circuit.Gates 4s
+OK Foundations.PolyTime.Program.Vector 4s
+OK ThreeXors.IndependentFactors.ShallowCircuit.AffineFormsInWires 7s
+OK Foundations.PolyTime.Calculus.Tagged 4s
+OK ThreeXors.IndependentFactors.Share.SecretMatrixCancellation 5s
+OK Foundations.PolyTime.Program.Graft 5s
+OK Foundations.PolyTime.Circuit.GateGraph 3s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.IdentityOfOneStep 5s
+OK ThreeXors.ThinTables.RunningTime.ListingTreePaths 4s
+OK Foundations.PolyTime.Program.Wiring 5s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.ProgramsWithNamedGates 6s
+OK Foundations.Prob.Tree 3s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.TemplateOfCodes 4s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.ViewOfHiddenTables 14s
+OK ThreeXors.Background.Garbling.NetsFromCircuits 4s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.ListsOfNamedWindows 5s
+OK Foundations.Circuit.Xor 4s
+OK ThreeXors.PublicKeys.PathHiding.TreePrograms 3s
+OK Foundations.Prob.Family 3s
+OK Foundations.Prob.Keeps 3s
+OK Foundations.Prob.Oracle 3s
+OK Foundations.Bridge.Circuit 4s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.OutputOfReduction 5s
+OK Foundations.PolyTime.Machine.StacksIn 3s
+OK Foundations.PolyTime.Circuit.Xor 3s
+OK Foundations.Prob.LinearHash 3s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.ChoiceOfWindows 4s
+OK Foundations.Prob.Queries 3s
+OK ThreeXors.Background.Garbling.PointAndPermute 5s
+OK Foundations.PolyTime.Circuit.ClassW 7s
+OK ThreeXors.PublicKeys.PathHiding.SimulationFromSiblings 4s
+OK ThreeXors.PublicKeys.Encryption.SchemesAndEncapsulations 4s
+OK Foundations.Prob.Beside 3s
+OK Foundations.PolyTime.Machine.Turing 5s
+OK ThreeXors.Background.Probability.TriangularHybridForPairs 3s
+OK ThreeXors.Compression.RunningTime.ColorsAndValidGrids 7s
+OK ThreeXors.PublicKeys.PathHiding.PseudorandomnessOfPuncturedKeys 3s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.MonomialsOfRows 5s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.ShortTermsInWindows 5s
+OK ThreeXors.IndependentFactors.Shifts.SharingPolynomials.SumsOfPseudorandomTables 4s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.IdentityOfReduction 18s
+OK ThreeXors.IndependentFactors.CopyAndOpen.OpeningGivenTables 4s
+OK ThreeXors.Compression.NoiseSystem.InputAndGuessSpaces 4s
+OK ThreeXors.PublicKeys.PathHiding.PuncturableKeyTree 4s
+OK ThreeXors.IndependentFactors.Shifts.Windows.RemainderWindowsAndClasses 4s
+OK ThreeXors.Background.Garbling.LocalityOfGarbling 3s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.AggregatesCoinsAndTables 7s
+OK ThreeXors.Compression.RunningTime.ColoredSetSystems 4s
+OK ThreeXors.Background.RandomizedEncodings.UnitriangularMatrices 5s
+OK ThreeXors.IndependentFactors.CopyAndOpen.OpeningsFromPads 5s
+OK Foundations.PolyTime.Circuit.Simulation 5s
+OK Foundations.PolyTime.Bridge.PolyTime 5s
+OK ThreeXors.Background.RandomizedEncodings.ShapeOfTriangularEncoding 3s
+OK Foundations.PolyTime.Circuit.Levels 4s
+OK Foundations.Math.Fold 3s
+OK ThreeXors.PublicKeys.PathHiding.GarblingTheObfuscator 9s
+OK ThreeXors.ThinTables.Windows.RelabelingSetSystems 5s
+OK ThreeXors.Background.RandomizedEncodings.TriangularEncoding 8s
+OK ThreeXors.PublicKeys.KeyEncapsulation.WordsBlocksAndTags 5s
+OK Foundations.Circuit.Select 3s
+OK ThreeXors.IndependentFactors.Share.OneStepFromRows 4s
+OK Foundations.PolyTime.Bridge.Formulas 4s
+OK ThreeXors.IndependentFactors.ShallowCircuit.FamiliesOfAffineForms 5s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.PseudorandomnessFromHintProblem 10s
+OK Foundations.PolyTime.Circuit.LevelsClassW 4s
+OK ThreeXors.ThreeObjects.HintProblem.ReductionsBetweenHintProblems 3s
+OK Foundations.PolyTime.Bridge.FormulaProgram 4s
+OK ThreeXors.IndependentFactors.Share.FromPadsAndRows 5s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.SizesOfIndexSets 4s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.WindowsAgreeWithLabels 4s
+OK Foundations.PolyTime.Circuit.Advice 11s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.SpacesFromWindowLists 3s
+OK Foundations.Circuit.Bilinear 3s
+OK ThreeXors.Background.RandomizedEncodings.PerfectEncodings 7s
+OK Foundations.Prob.Transpose 3s
+OK ThreeXors.IndependentFactors.ShallowCircuit.MonotonicityOfCarrying 3s
+OK ThreeXors.PublicKeys.PathHiding.AssemblingComponents 4s
+OK ThreeXors.IndependentFactors.QuadraticGenerator.GeneratorIsPseudorandom 4s
+OK Foundations.PolyTime.Bits.SpannedCases 5s
+OK ThreeXors.Background.Garbling.PolynomialTimeGarbling 7s
+OK Foundations.Prob.Hash 5s
+OK ThreeXors.PublicKeys.PathHiding.PuncturingNodeKey 7s
+OK ThreeXors.PublicKeys.KeyEncapsulation.CorrectnessOfChain 5s
+OK ThreeXors.PublicKeys.KeyEncapsulation.MakingBlocksUniform 4s
+OK ThreeXors.IndependentFactors.RunningTime.ListedFamiliesOfSpaces 4s
+OK ThreeXors.IndependentFactors.RunningTime.StagesOfSharing 18s
+OK Foundations.PolyTime.Bits.Compare 5s
+OK ThreeXors.Compression.Decoding.TableOfCellProgram 3s
+OK Foundations.Program.Vectors 4s
+OK Foundations.PolyTime.Machine.Circuit 5s
+OK ThreeXors.Compression.Encoding.GuessAndCheck 5s
+OK ThreeXors.IndependentFactors.RunningTime.CopiesAndOpenings 4s
+OK ThreeXors.Compression.Decoding.SeededCompressionSchemes 3s
+OK Foundations.PolyTime.Bits.LinearHash 4s
+OK ThreeXors.Compression.NoiseSystem.ConstantsOfPasses 4s
+OK ThreeXors.PublicKeys.KeyEncapsulation.SimulationOfChain 6s
+OK ThreeXors.Compression.Encoding.ChangingOnePoint 7s
+OK Foundations.Notions.ObfuscationLevels 4s
+OK Foundations.Prob.NearUniform 5s
+OK ThreeXors.PublicKeys.PathHiding.ExtendingContexts 5s
+OK ThreeXors.PublicKeys.Encryption.RunningTimeFromEncapsulation 4s
+OK Foundations.Prob.Collision 6s
+OK ThreeXors.PublicKeys.Encryption.MaskAndAuthenticate 13s
+OK ThreeXors.PublicKeys.PathHiding.SwitchingOneGate 5s
+OK ThreeXors.PublicKeys.CompressingObfuscator.CompressingLocalEncodings 4s
+OK Foundations.Notions.TwoModuli 4s
+OK Foundations.PolyTime.Circuit.GateAdvice 3s
+OK Foundations.Math.Log2 4s
+OK ThreeXors.Background.Garbling.DescriptionWithHiddenInputs 4s
+OK Foundations.PolyTime.Circuit.RichAdvice 3s
+OK Foundations.Prob.MapsIn 6s
+OK Foundations.Prob.HashGiven 4s
+OK Foundations.PolyTime.Bridge.Regime 4s
+OK Foundations.Bridge.Written 3s
+OK Foundations.PolyTime.Bits.Padding 3s
+OK Foundations.Bits.Views 3s
+OK Foundations.Math.Polylog 4s
+OK Foundations.PolyTime.Circuit.Stream 4s
+OK Foundations.PolyTime.Calculus.Budget 4s
+OK Foundations.Math.Diagonal 3s
+OK Foundations.Prob.Wrapped 3s
+OK Foundations.PolyTime.Search.First 4s
+OK Foundations.PolyTime.Program.SumCases 5s
+OK Foundations.Prob.Guess 4s
+OK Foundations.Prob.Exceptional 3s
+OK Foundations.Circuit.Indicators 4s
+OK Foundations.Bits.Blocks 5s
+OK Foundations.Notions.EveryLengthFree 4s
+OK ThreeXors.PublicKeys.PathHiding.EncodingRunningTime 15s
+OK ThreeXors.Background.Library 4s
+OK ThreeXors.PublicKeys.Encryption.OneBitScheme 3s
+OK ThreeXors.Background.Circuits.StretchingInPolynomialTime 4s
+OK ThreeXors.Compression.NoiseSystem.NumberOfCodes 4s
+OK ThreeXors.IndependentFactors.ShallowCircuit.LabelAndFunctionCircuits 3s
+OK ThreeXors.Definitions.Parities 1s
+OK ThreeXors.IndependentFactors.RunningTime.GeneratorAtPrescribedCut 3s
+OK ThreeXors.PublicKeys.KeyEncapsulation.GeneratorsByStretching 5s
+OK ThreeXors.PublicKeys.PathHiding.ComponentsFromGenerator 5s
+OK ThreeXors.PublicKeys.PathHiding.RenamingStatesAndCoins 4s
+OK ThreeXors.Definitions.GeneralTheorem 1s
+OK ThreeXors.Compression.Decoding.RandomTablesOfPrograms 3s
+OK ThreeXors.PublicKeys.CompressingObfuscator.OneRandomTranslate 5s
+OK ThreeXors.PublicKeys.CompressingObfuscator.ObfuscatorsAndGenerators 4s
+OK ThreeXors.ThreeObjects.MatrixAndFunction.GeneralizedWeakPseudorandomFunction 6s
+OK ThreeXors.Background.Garbling.ProgramsForChainGarbling 7s
+OK ThreeXors.Compression.RunningTime.PolynomialTimeFamilies 3s
+OK ThreeXors.PublicKeys.KeyEncapsulation.EncodingsOfPuncturedPrograms 3s
+OK ThreeXors.Pads.Splitting.MovingWindows 4s
+OK ThreeXors.IndependentFactors.Rows.PadsAndRows 4s
+OK ThreeXors.Compression.Decoding.EncodingOfCellProgram 6s
+OK ThreeXors.Pads.Tree.SizesOfSegments 6s
+OK ThreeXors.PublicKeys.CompressingObfuscator.IndependentCopies 13s
+OK ThreeXors.ThreeObjects.MatrixAndFunction.FunctionAndHintHypotheses 5s
+OK ThreeXors.PublicKeys.CompressingObfuscator.PolynomialTimeLocalEncoding 8s
+OK ThreeXors.PublicKeys.CompressingObfuscator.CircuitForOneCopy 5s
+OK ThreeXors.PublicKeys.PathHiding.PathHidingFromObfuscator 4s
+OK ThreeXors.PublicKeys.Encryption.LengtheningKeysAndCiphertexts 3s
+OK ThreeXors.Pads.TwoPartDecomposition.MasksAndLookupMatrices 3s
+OK ThreeXors.PublicKeys.Encryption.RandomMemberOfFamily 5s
+OK ThreeXors.Compression.Decoding.ShortEncodingsFromTables 9s
+OK ThreeXors.IndependentFactors.RunningTime.NoiseFactorSeedSpaces 13s
+OK ThreeXors.PublicKeys.CompressingObfuscator.ObfuscatorFromCompression 8s
+OK PathHiding.Reductions.Attribute 3s
+OK ThreeXors.PublicKeys.CompressingObfuscator.PolynomialTimeErrorRemoval 3s
+OK ThreeXors.Compression.NoiseSystem.SystemFromNoisePolynomials 6s
+OK ThreeXors.PublicKeys.Encryption.PublishingRandomString 5s
+OK ThreeXors.IndependentFactors.Shifts.Reduction.SizesOfIndexSets 8s
+OK PathHiding.Reductions.SmallRules 6s
+OK ThreeXors.IndependentFactors.RunningTime.AggregatesOfFirstComponent 10s
+OK PathHiding.Definitions.Obfuscators 3s
+OK ThreeXors.IndependentFactors.Shifts.Identity.IdentityForFirstComponent 16s
+OK ThreeXors.PublicKeys.Encryption.RepresentationOnStrings 4s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.SelectingSamples 3s
+OK ThreeXors.IndependentFactors.ShallowCircuit.ShallowLabelsFromHypotheses 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.PositionsAndKeyBits 4s
+OK ThreeXors.IndependentFactors.Shifts.NoiseFactors.IdentityAtCommonZeros 4s
+OK PathHiding.Definitions.Trees 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.BinaryPositionsAndSelection 5s
+OK PathHiding.Reductions.Alike 5s
+OK ThreeXors.Background.Probability.AveragingOverSecondComponent 5s
+OK PathHiding.Reductions.Small 5s
+OK ThreeXors.Background.Probability.AveragingAndRepetition 5s
+OK PathHiding.Trees.Basic 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.MomentsOfCombinedLists 8s
+OK Shared.Cryptography.Pseudorandom.Basic 6s
+OK ThreeXors.Background.Garbling.CostOfGarbling 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.PotentialAndRounding 8s
+OK PathHiding.Garbling.Gates 6s
+OK PathHiding.Trees.Pseudorandom 7s
+OK ThreeXors.ThreeObjects.HintProblem.HiddenBitsOfKey 6s
+OK ThreeXors.Pads.FewerFactors.ExpansionOverMovedPoints 6s
+OK PathHiding.Netlists 4s
+OK ThreeXors.Pads.TwoPartDecomposition.IngredientsOfMasks 6s
+OK Shared.Cryptography.Pseudorandom.Stream 5s
+OK ThreeXors.Pads.TwoPartDecomposition.ComposingMerges 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.DistinguisherToPredictor 9s
+OK ThreeXors.Pads.TwoPartDecomposition.RefereeAndPlayers 28s
+OK PathHiding.Garbling.Privacy 6s
+OK ThreeXors.ThinTables.Tables.Subcubes 5s
+OK ThreeXors.Background.Garbling.CostOfChainGarbling 6s
+OK ThreeXors.IndependentFactors.ShallowCircuit.PrescribedCircuitShape 4s
+OK ThreeXors.Pads.FewerFactors.ValuesAtMovedPoints 7s
+OK PathHiding.Garbling.Nodes 7s
+OK ThreeXors.Pads.TwoPartDecomposition.LinearMapsForMasks 6s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.PredictingOneSummand 6s
+OK ThreeXors.Pads.Splitting.SplittingWithExplicitWindows 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.NestedAveraging 5s
+OK ThreeXors.ThinTables.Tables.CriterionForBlindness 4s
+OK PathHiding.Trees.Keys 7s
+OK ThreeXors.Pads.TwoPartDecomposition.WhatTheRefereeKnows 8s
+OK ThreeXors.Pads.TwoPartDecomposition.SeparatingTwoStrings 6s
+OK ThreeXors.PublicKeys.PathHiding.MonotonicityOfEncodings 4s
+OK ThreeXors.PublicKeys.CircuitFamilies.LocalEncodingsOfCircuits 7s
+OK ThreeXors.PublicKeys.CircuitFamilies.ObfuscatorFromLocalEncodings 5s
+OK ThreeXors.IndependentFactors.Rows.RowsArePseudorandom 14s
+OK ThreeXors.ThreeObjects.MatrixAndFunction.ComposingLocalGenerators 7s
+OK ThreeXors.Pads.TwoPartDecomposition.DecodingFromTiles 7s
+OK ThreeXors.Pads.Tree.PadsFromSplitNodes 6s
+OK ThreeXors.Pads.TwoPartDecomposition.ParityCheckMatrices 6s
+OK ThreeXors.Pads.TwoPartDecomposition.MergingOneLevel 5s
+OK ThreeXors.Pads.Splitting.CombiningMovingWindows 5s
+OK ThreeXors.Pads.Tree.IndicesOfTwoSplittings 5s
+OK ThreeXors.Pads.TwoPartDecomposition.DescentOnDerivatives 8s
+OK ThreeXors.Background.Circuits.GaussianEliminationCircuit 8s
+OK ThreeXors.PublicKeys.CircuitFamilies.NoiseSystemAndGenerator 17s
+OK ThreeXors.Pads.FewerFactors.AssigningGroupsByHashing 8s
+OK ThreeXors.ThinTables.Tables.IndicatorsOfSubcubes 6s
+OK ThreeXors.AnyPredicate.ToParities.CandidatesFromDistinguisher 8s
+OK ThreeXors.PublicKeys.CircuitFamilies.ObfuscatorFromShortEncodings 5s
+OK ThreeXors.Definitions.QuasiPolynomial 1s
+OK ThreeXors.GeneralTheorem.Parameters.LossesAndPadding 6s
+OK ThreeXors.Pads.TwoPartDecomposition.ManyLookups 5s
+OK ThreeXors.GeneralTheorem.Parameters.PaddedCircuits 7s
+OK ThreeXors.PublicKeys.CircuitFamilies.PathHidingFromObfuscator 9s
+OK ThreeXors.Pads.TwoPartDecomposition.SeparatedSubsets 6s
+OK ThreeXors.Pads.TwoPartDecomposition.LowDegreeModuloProducts 6s
+OK ThreeXors.Statements.GeneralTheorem 1s
+OK ThreeXors.Pads.Splitting.SplittingWithMovingWindows 6s
+OK ThreeXors.Pads.Tree.SplittingLookupsAtNodes 13s
+OK ThreeXors.PublicKeys.CircuitFamilies.SeededShortEncodings 6s
+OK ThreeXors.Background.Probability.ChernoffForUnequalProbabilities 5s
+OK ThreeXors.AnyPredicate.ToParities.SearchAndDecisionProblems 6s
+OK ThreeXors.PublicKeys.CircuitFamilies.SmallerThanTruthTable 9s
+OK ThreeXors.Pads.TwoPartDecomposition.RefereeForLongStrings 8s
+OK ThreeXors.Pads.TwoPartDecomposition.MergingManyPointers 6s
+OK ThreeXors.Pads.FewerFactors.RepeatedCoversAndFibers 9s
+OK ThreeXors.GeneralTheorem.Parameters.RowsAndQuadraticGenerator 5s
+OK ThreeXors.PublicKeys.CircuitFamilies.ReadingCircuit 5s
+OK ThreeXors.PublicKeys.CircuitFamilies.LayeredCircuitsOfReduction 6s
+OK ThreeXors.GeneralTheorem.Parameters.TreeFitsCoordinates 9s
+OK ThreeXors.Pads.TwoPartDecomposition.MapsForLongStrings 7s
+OK ThreeXors.Pads.TwoPartDecomposition.LookupsOnMovingWindows 6s
+OK ThreeXors.ThinTables.Tables.PointAlongCut 3s
+OK ThreeXors.Pads.TwoPartDecomposition.HalvingTheDegree 5s
+OK ThreeXors.Pads.Tree.LookupsGivePads 6s
+OK ThreeXors.Pads.TwoPartDecomposition.BilinearMapFromDerivatives 4s
+OK ThreeXors.Pads.FewerFactors.ManyFactorsToFew 6s
+OK ThreeXors.Pads.TwoPartDecomposition.TilesMeetingDenseSets 4s
+OK ThreeXors.Pads.TwoPartDecomposition.RectangularBilinearMaps 4s
+OK ThreeXors.Pads.Splitting.SplittingAtTwoScales 4s
+OK ThreeXors.GeneralTheorem.Parameters.WeakeningDepthAndSecurity 4s
+OK ThreeXors.Pads.TwoPartDecomposition.IsolatingOneProduct 5s
+OK ThreeXors.ThreeObjects.MatrixAndFunction.LocalityGivesMatrix 6s
+OK ThreeXors.Background.Translation.LocalGeneratorHypothesis 4s
+OK Foundations.Prob.ClosePi 4s
+OK ThreeXors.Pads.Tree.DecompositionGivesPads 5s
+OK ThreeXors.PublicKeys.CircuitFamilies.PathHidingFromCompression 7s
+OK ThreeXors.Background.Translation.CircuitsFromGateLists 7s
+OK ThreeXors.PublicKeys.CircuitFamilies.ShortEncodingsFromNoise 8s
+OK ThreeXors.PublicKeys.CircuitFamilies.ParametersOfNoiseSystem 8s
+OK ThreeXors.AnyPredicate.ToParities.RejectionSampling 4s
+OK ThreeXors.AnyPredicate.ToParities.BlocksForListDecoder 5s
+OK ThreeXors.PublicKeys.CircuitFamilies.ObfuscatorByThresholds 7s
+OK ThreeXors.GeneralTheorem.ExplicitTree.MonotonicityOfHardness 5s
+OK ThreeXors.PublicKeys.CircuitFamilies.EncodingsFromLocalGenerator 7s
+OK ThreeXors.Background.Arithmetic.BestLevel 4s
+OK ThreeXors.GeneralTheorem.Parameters.ConclusionsFromLocalGenerator 7s
+OK ThreeXors.GeneralTheorem.ExplicitTree.TreeAndStatements 6s
+OK ThreeXors.PublicKeys.CircuitFamilies.FamiliesOfObfuscators 8s
+OK ThreeXors.PublicKeys.Obfuscation.PolynomialTimeObfuscators 8s
+OK ThreeXors.AnyPredicate.ToParities.ProjectingOneSample 6s
+OK ThreeXors.GeneralTheorem.Parameters.PairingTwoScales 9s
+OK ThreeXors.Statements.Quantum 1s
+OK ThreeXors.PublicKeys.CircuitFamilies.EncodingsFromPads 6s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.SortingByPositions 4s
+OK ThreeXors.GeneralTheorem.Parameters.ConstantsAtOneScale 9s
+OK ThreeXors.AnyPredicate.ToParities.SumOfNoisyParities 4s
+OK ThreeXors.AnyPredicate.ToParities.ScoreOfCandidate 5s
+OK ThreeXors.PublicKeys.Encryption.SchemeFromFamily 4s
+OK ThreeXors.PublicKeys.CircuitFamilies.ObfuscatorsWithSecurityMargin 8s
+OK ThreeXors.AnyPredicate.DistinctPositions.ConditioningOnDistinctness 4s
+OK ThreeXors.AnyPredicate.ToParities.WrongCandidatesDiffer 4s
+OK ThreeXors.Background.Translation.WeakeningBounds 5s
+OK ThreeXors.GeneralTheorem.Parameters.EncryptionFromTwoScales 18s
+OK ThreeXors.AnyPredicate.DistinctPositions.SearchAndDecision 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.OneMachinePerFamily 4s
+OK ThreeXors.AnyPredicate.DistinctPositions.SquareArray 7s
+OK ThreeXors.GeneralTheorem.Parameters.EncryptionAndObfuscation 4s
+OK ThreeXors.AnyPredicate.DistinctPositions.ScoreOfCandidate 6s
+OK ThreeXors.AnyPredicate.ToParities.BestCandidateCircuit 6s
+OK ThreeXors.AnyPredicate.ToParities.BalancedSetsOfPositions 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.EncryptionByMachines 4s
+OK ThreeXors.Background.Translation.EnumeratingLists 4s
+OK ThreeXors.AnyPredicate.DistinctPositions.ProjectingOneSample 6s
+OK ThreeXors.GeneralTheorem.ExplicitTree.PolynomialAndSubexponentialHardness 4s
+OK ThreeXors.AnyPredicate.DistinctPositions.SimulatingSamples 5s
+OK ThreeXors.AnyPredicate.ToParities.MinimalCharacter 5s
+OK NashFromLpn.Boxes.CoPaths 5s
+OK ThreeXors.AnyPredicate.ToParities.TranslatingPredicateAssumptions 4s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.BiasOfKey 6s
+OK NashFromLpn.Boxes.PuncturedKeys 4s
+OK ThreeXors.AnyPredicate.ToParities.KeyFromListDecoder 7s
+OK ThreeXors.AnyPredicate.ToParities.SelectingTheKey 4s
+OK ThreeXors.GeneralTheorem.ExplicitTree.ObfuscationByMachines 6s
+OK NashFromLpn.Boxes.Encodings 5s
+OK ThreeXors.AnyPredicate.DistinctPositions.IteratedSquareArray 5s
+OK ThreeXors.AnyPredicate.ToParities.ParityInsidePredicate 5s
+OK NashFromLpn.Boxes.Spare 7s
+OK ThreeXors.AnyPredicate.ToParities.PseudorandomnessHidesKey 9s
+OK ThreeXors.AnyPredicate.NoisyParities.WordFromNoisyBits 7s
+OK NashFromLpn.Boxes.Ideal 3s
+OK ThreeXors.AnyPredicate.DistinctPositions.ListOfCandidates 3s
+OK ThreeXors.AnyPredicate.DistinctPositions.SelectingFromList 4s
+OK ThreeXors.AnyPredicate.DistinctPositions.SimulatingNoisyParities 4s
+OK ThreeXors.StandardLpn.QuasiPolynomialObfuscation 5s
+OK NashFromLpn.Boxes.Lock 3s
+OK NashFromLpn.Boxes.ChangingALeaf 3s
+OK ThreeXors.AnyPredicate.DistinctPositions.TranslatingAssumptions 5s
+OK NashFromLpn.Boxes.Weldable 5s
+OK NashFromLpn.Definitions 7s
+OK ThreeXors.AnyPredicate.ToParities.PolynomialAndSubexponentialCases 7s
+OK ThreeXors.AnyPredicate.ToParities.ReductionAtOneLength 9s
+OK ThreeXors.AnyPredicate.DistinctPositions.DistinguisherFromKeyRecovery 9s
+OK ThreeXors.StandardLpn.ObjectsFromConstantNoise 11s
+OK ThreeXors.AnyPredicate.DistinctPositions.ReductionAtOneLength 7s
+OK NashFromLpn.Line.Pebbling 8s
+OK ThreeXors.StandardLpn.SamplerStepsFromBias 5s
+OK ThreeXors.AnyPredicate.ToParities.ParitiesFromSamples 6s
+OK ThreeXors.AnyPredicate.ToParities.ListDecoderFromDistinguisher 6s
+OK ThreeXors.StandardLpn.NoisyLowRankMatrix 6s
+OK NashFromLpn.Boxes.Welding 7s
+OK NashFromLpn.Games.Imitation 4s
+OK NashFromLpn.Games.FixedPoints 6s
+OK ThreeXors.PublicKeys.CircuitFamilies.ObfuscationFromEncodings 4s
+OK ThreeXors.StandardLpn.HardnessOfHintProblem 8s
+OK ThreeXors.StandardLpn.SchemesFromConstantNoise 6s
+OK ThreeXors.GeneralTheorem.ExplicitTree.SufficientConditionsForPads 5s
+OK NashFromLpn.Line.Snapshots 6s
+OK ThreeXors.StandardLpn.RareErrorsByWalk 8s
+OK ThreeXors.AnyPredicate.DistinctPositions.ReductionToNoisyParities 7s
+OK ThreeXors.StandardLpn.ShallowWeakPseudorandomFunction 9s
+OK NashFromLpn.Assumptions.BitsOfSecurity 7s
+OK NashFromLpn.Games.Sampling 5s
+OK NashFromLpn.Games.Tube 7s
+OK ThreeXors.StandardLpn.PadsByListingErrors 6s
+OK NashFromLpn.Games.Payoffs 11s
+OK NashFromLpn.Boxes.Hybrid 7s
+OK NashFromLpn.Line.AnyStep 7s
+OK NashFromLpn.Search.Codes 5s
+OK NashFromLpn.Statements 3s
+OK Shared.Cryptography.Noise.Sampling 6s
+OK ThreeXors.StandardLpn.InversePolynomialNoiseRate 9s
+OK ThreeXors.StandardLpn.MajorityOfNoiseBits 6s
+OK NashFromLpn.Assumptions.Companions 5s
+OK NashFromLpn.Search.Circuits 5s
+OK NashFromLpn.Sanity.PoincareMiranda 7s
+OK NashFromLpn.Line.Circuits 9s
+OK ThreeXors.AnyPredicate 4s
+OK NashFromLpn.Assumptions.Circuits 7s
+OK NashFromLpn.Boxes.RootStaysShut 8s
+OK NashFromLpn.Line.Sink 8s
+OK NashFromLpn.Boxes.RunningTime 9s
+OK ThreeXors.StandardLpn 5s
+OK NashFromLpn.Assumptions.Lpn 6s
+OK NashFromLpn.Games.RunningTime 8s
+OK NashFromLpn.Assumptions.HiddenSecret 6s
+OK NashFromLpn.Search.Reductions 4s
+OK NashFromLpn.Line 6s
+OK NashFromLpn.Sanity.Equilibria 7s
+OK NashFromLpn.Sanity.Assumptions 10s
+OK NashFromLpn.Games 5s
+OK NashFromLpn.Assumptions.LocalFunctions 7s
+OK NashFromLpn.Boxes 9s
+OK NashFromLpn.HardLines 4s
+OK NashFromLpn.Assumptions.FromThreeXors 16s
+OK NashFromLpn.Classes 6s
+OK NashFromLpn.Assumptions.Compression 6s
+OK NashFromLpn.Sanity.Algorithms 7s
+OK NashFromLpn.Sanity.Examples 6s
+OK NashFromLpn.GeneralTheorem 6s
+OK NashFromLpn.Sanity.RoughEquilibria 8s
+OK NashFromLpn.HardGames 4s
+OK NashFromLpn.Sanity.Witnesses 3s
+OK NashFromLpn.Assumptions 6s
+OK NashFromLpn.Sanity 4s
+OK NashFromLpn.Main 5s
+built 1300 of 1300 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Complexity.Math.F2 5s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK Shared.Complexity.Bits.Binary 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Cryptography.Definitions.LocalFunctions 4s
+OK Shared.Cryptography.Definitions.Obfuscation 4s
+OK PathHiding.Definitions.FunctionalEncryption 2s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK NashFromLpn.Definitions 4s
+OK PathHiding.Definitions.Obfuscators 4s
+OK Shared.Complexity.Definitions.Classes 4s
+OK NashFromLpn.Statements 4s
+built 23 of 23 modules
+TRUSTED 4 files, 401 lines
+LIBRARY 19 files, 1534 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS NashFromLpn.main_theorem : NashFromLpn.MainTheorem (27361 declarations replayed)
+PASS NashFromLpn.from_each_assumption : NashFromLpn.FromEachAssumption (0 declarations replayed)
+PASS NashFromLpn.from_functional_encryption : NashFromLpn.FromFunctionalEncryption (202 declarations replayed)
+PASS NashFromLpn.assumptions_give_primitives : NashFromLpn.AssumptionsGivePrimitives (0 declarations replayed)
+PASS NashFromLpn.general_theorem : NashFromLpn.GeneralTheorem (2 declarations replayed)
+PASS NashFromLpn.equilibria_reveal_ends : NashFromLpn.EquilibriaRevealEnds (0 declarations replayed)
+PASS NashFromLpn.metered_line_in_ppad_and_pls : NashFromLpn.MeteredLineInPPADAndPLS (22 declarations replayed)
+PASS NashFromLpn.search_lpn_suffices : NashFromLpn.SearchLpnSuffices (41 declarations replayed)
+PASS NashFromLpn.sink_is_only_solution : NashFromLpn.SinkIsOnlySolution (0 declarations replayed)
+PASS NashFromLpn.short_equilibria_exist : NashFromLpn.ShortEquilibriaExist (59 declarations replayed)
+PASS NashFromLpn.hard_for_algorithms : NashFromLpn.HardForAlgorithms (7 declarations replayed)
+PASS NashFromLpn.rough_equilibria_are_easy : NashFromLpn.RoughEquilibriaAreEasy (10 declarations replayed)
+PASS NashFromLpn.hard_games_separate_p_from_np : NashFromLpn.HardGamesSeparatePFromNP (351 declarations replayed)
+PROOF-ONLY NashFromLpn.lines_from_boxes [84 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.punctured_key [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.exists_boxEncoding [97 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Spare.publish_correct [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Spare.simulate_truth [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Spare.simulate_lie [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Spare.change_random_path [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Lock.opens_for_combination [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Lock.coPath_from_punctured_keys [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Lock.box_on_one_path [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Weldable.below_welded [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.weld_leaf [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.weld_box [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.root_stays_shut [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Walk.child_mem_config [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Walk.same_parent [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Walk.Computes.isLineThrough [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.exists_line [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Tube.cluster_shows_end [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Sampling.samples_stable [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Network.stable_of_equilibrium [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.hard_along_reduction [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.lpnIsHard_iff_decisionLPN (2 declarations replayed)
+PROOF-ONLY NashFromLpn.LpnIsHard.more_noise (6 declarations replayed)
+PROOF-ONLY NashFromLpn.sparseLpnIsHard_half [4 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY NashFromLpn.sparseLpn_guess_fails (2 declarations replayed)
+PROOF-ONLY NashFromLpn.goldreich_guess_fails (6 declarations replayed)
+PROOF-ONLY NashFromLpn.small_siblings [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.published_ideal [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.published_alike_welded [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Walk.config_steps [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Walk.ptime_config [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Walk.ptime_move [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.hardLinesExist_of_primitives [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Hardness.LowNoiseLpn.schemes [84 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Hardness.SomePredicateHides.schemes [88 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.SomeProblemIsHard.schemes [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Hardness.Obfuscators.compressing [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.HardLinesExist.hardGames [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NashFromLpn.Game.exists_rough_finder (0 declarations replayed)
+PROOF-ONLY NashFromLpn.lpn_is_easy_at_low_noise (54 declarations replayed)
+PROOF-ONLY NashFromLpn.goldreich_parity_is_easy (16 declarations replayed)
+PROOF-ONLY NashFromLpn.sparseLpn_is_easy_without_noise (5 declarations replayed)
+PROOF-ONLY NashFromLpn.pennies_fair [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY NashFromLpn.pennies_pure [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NashFromLpn.joined_isSingleLine [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY NashFromLpn.not_joined_isSingleLine [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NashFromLpn.Line.exists_isEnd (1 declarations replayed)
+PROOF-ONLY NashFromLpn.LocalSearch.exists_isOptimum (1 declarations replayed)
+PROOF-ONLY NashFromLpn.hard_lines_separate_p_from_np [4 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main db3473744ad0414f passed

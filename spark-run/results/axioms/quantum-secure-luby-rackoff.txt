@@ -1,0 +1,239 @@
+# lean exit status 0
+# theorems asked: 22
+'QuantumLubyRackoff.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.TwoRounds : Prop :=
+∃ C,
+  ∀ (n : ℕ) (keys : Law (Fin 3 → QuantumLubyRackoff.Word n)),
+    (∀ (i : Fin 3), (keys.map fun x => x i) = unif (QuantumLubyRackoff.Word n)) →
+      ∀
+        (A :
+          QuantumLubyRackoff.Attacker (QuantumLubyRackoff.Point 2 (QuantumLubyRackoff.Word n))
+            (QuantumLubyRackoff.Word n)),
+        QuantumLubyRackoff.advantage A (keys.bind QuantumLubyRackoff.evenMansourReal)
+            QuantumLubyRackoff.evenMansourIdeal ≤
+          C * √(↑A.queries ^ 3 / 2 ^ n)
+'QuantumLubyRackoff.two_rounds_given_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.TwoRoundsGivenKey : Prop :=
+∃ C,
+  ∀ (n : ℕ) (keys : Law (Fin 3 → QuantumLubyRackoff.Word n)),
+    (∀ (i : Fin 3), (keys.map fun x => x i) = unif (QuantumLubyRackoff.Word n)) →
+      ∀
+        (A :
+          QuantumLubyRackoff.Attacker (QuantumLubyRackoff.Point 2 (QuantumLubyRackoff.Word n))
+            (QuantumLubyRackoff.Word n))
+        (M :
+          (Fin 3 → QuantumLubyRackoff.Word n) →
+            Shared.Quantum.Op
+              ((QuantumLubyRackoff.Point 2 (QuantumLubyRackoff.Word n) × QuantumLubyRackoff.Word n) × A.Work)),
+        (∀ (k : Fin 3 → QuantumLubyRackoff.Word n), Shared.Quantum.IsEffect (M k)) →
+          QuantumLubyRackoff.advantageGivenKey A M keys QuantumLubyRackoff.evenMansourReal
+              QuantumLubyRackoff.evenMansourIdeal ≤
+            C * √(↑A.queries ^ 3 / 2 ^ n)
+'QuantumLubyRackoff.five_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FiveRounds : Prop :=
+∀ (n : ℕ) (f₁ f₅ : Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+  QuantumLubyRackoff.XorUniversal f₁ →
+    QuantumLubyRackoff.XorUniversal f₅ →
+      ∀ (A : QuantumLubyRackoff.Attacker (Bool × QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n)),
+        QuantumLubyRackoff.twoWayAdvantage A
+            (QuantumLubyRackoff.network
+              ![f₁, QuantumLubyRackoff.random, QuantumLubyRackoff.random, QuantumLubyRackoff.random, f₅]) ≤
+          QuantumLubyRackoff.fiveRoundBound n A.queries
+'QuantumLubyRackoff.five_rounds_given_outer_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FiveRoundsGivenOuterRounds : Prop :=
+∀ (n : ℕ) (f₁ f₅ : Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+  QuantumLubyRackoff.XorUniversal f₁ →
+    QuantumLubyRackoff.XorUniversal f₅ →
+      ∀ (A : QuantumLubyRackoff.Attacker (Bool × QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n))
+        (M :
+          (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n) ×
+              (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n) →
+            Shared.Quantum.Op (((Bool × QuantumLubyRackoff.Block n) × QuantumLubyRackoff.Block n) × A.Work)),
+        (∀
+            (k :
+              (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n) ×
+                (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+            Shared.Quantum.IsEffect (M k)) →
+          QuantumLubyRackoff.advantageGivenKey A M (f₁.prod f₅)
+              (fun x =>
+                match x with
+                | (g₁, g₅) =>
+                  (QuantumLubyRackoff.network
+                        ![Law.pure g₁, QuantumLubyRackoff.random, QuantumLubyRackoff.random, QuantumLubyRackoff.random,
+                          Law.pure g₅]).map
+                    Shared.Quantum.bothWays)
+              ((unif (Equiv.Perm (QuantumLubyRackoff.Block n))).map Shared.Quantum.bothWays) ≤
+            QuantumLubyRackoff.fiveRoundBound n A.queries
+'QuantumLubyRackoff.four_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FourRounds : Prop :=
+∀ (n : ℕ) (A : QuantumLubyRackoff.Attacker (QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n)),
+  QuantumLubyRackoff.forwardAdvantage A (QuantumLubyRackoff.network fun x => QuantumLubyRackoff.random) ≤
+    QuantumLubyRackoff.fourRoundBound n A.queries
+'QuantumLubyRackoff.four_rounds_against_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FourRoundsAgainstFunction : Prop :=
+∀ (n : ℕ) (A : QuantumLubyRackoff.Attacker (QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n)),
+  QuantumLubyRackoff.advantage A ((QuantumLubyRackoff.network fun x => QuantumLubyRackoff.random).map fun π => ⇑π)
+      (unif (QuantumLubyRackoff.Block n → QuantumLubyRackoff.Block n)) ≤
+    QuantumLubyRackoff.fourRoundFunctionBound n A.queries
+'QuantumLubyRackoff.five_round_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FiveRoundReduction : Prop :=
+∃ c,
+  ∀ (gates : Set Shared.Quantum.QGate),
+    Shared.Quantum.IsGateSet gates →
+      ∀ n ≥ 1,
+        ∀
+          (D :
+            QuantumLubyRackoff.CircuitAttacker gates (Bool × QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n)),
+          have q := D.circuit.queries;
+          ∃ D',
+            D'.circuit.queries ≤ 9 * q ∧
+              List.length D'.circuit ≤ List.length D.circuit + c * q * n ∧
+                D'.ancillas ≤ D.ancillas + c * q * n ∧
+                  ∀ (F : Law (Fin 5 × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+                    QuantumLubyRackoff.strongPrpAdvantage (QuantumLubyRackoff.keyedNetwork F) D -
+                        QuantumLubyRackoff.fiveRoundBound n q ≤
+                      QuantumLubyRackoff.prfAdvantage F D'
+'QuantumLubyRackoff.four_round_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FourRoundReduction : Prop :=
+∃ c,
+  ∀ (gates : Set Shared.Quantum.QGate),
+    Shared.Quantum.IsGateSet gates →
+      ∀ n ≥ 1,
+        ∀ (D : QuantumLubyRackoff.CircuitAttacker gates (QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n)),
+          have q := D.circuit.queries;
+          ∃ D',
+            D'.circuit.queries ≤ 7 * q ∧
+              List.length D'.circuit ≤ List.length D.circuit + c * q * n ∧
+                D'.ancillas ≤ D.ancillas + c * q * n ∧
+                  ∀ (F : Law (Fin 4 × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+                    QuantumLubyRackoff.prpAdvantage (QuantumLubyRackoff.keyedNetwork F) D -
+                        QuantumLubyRackoff.fourRoundBound n q ≤
+                      QuantumLubyRackoff.prfAdvantage F D'
+'QuantumLubyRackoff.five_rounds_strong_prp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FiveRoundsStrongPRP : Prop :=
+∀ (gates : Set Shared.Quantum.QGate),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (F : (n : ℕ) → Law (Fin 5 × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+      (QuantumLubyRackoff.QuantumSecure gates fun n => QuantumLubyRackoff.prfAdvantage (F n)) →
+        QuantumLubyRackoff.QuantumSecure gates fun n =>
+          QuantumLubyRackoff.strongPrpAdvantage (QuantumLubyRackoff.keyedNetwork (F n))
+'QuantumLubyRackoff.four_rounds_prp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FourRoundsPRP : Prop :=
+∀ (gates : Set Shared.Quantum.QGate),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (F : (n : ℕ) → Law (Fin 4 × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+      (QuantumLubyRackoff.QuantumSecure gates fun n => QuantumLubyRackoff.prfAdvantage (F n)) →
+        QuantumLubyRackoff.QuantumSecure gates fun n =>
+          QuantumLubyRackoff.prpAdvantage (QuantumLubyRackoff.keyedNetwork (F n))
+'QuantumLubyRackoff.network_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.NetworkEfficient : Prop :=
+∀ (r : ℕ) (Key : ℕ → Type) [inst : (n : ℕ) → Complexity.Coded (Key n)]
+  (F : (n : ℕ) → Key n → Fin r × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n),
+  (Cryptography.Efficient fun n => Function.uncurry (F n)) →
+    Cryptography.Efficient fun n =>
+      Function.uncurry fun k => Shared.Quantum.bothWays (QuantumLubyRackoff.feistel (Function.curry (F n k)))
+'QuantumLubyRackoff.independent_round_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.IndependentRoundKeys : Prop :=
+∀ (gates : Set Shared.Quantum.QGate),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (F : (n : ℕ) → Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+      QuantumLubyRackoff.SmallCircuits F →
+        (QuantumLubyRackoff.QuantumSecure gates fun n => QuantumLubyRackoff.prfAdvantage (F n)) →
+          (QuantumLubyRackoff.QuantumSecure gates fun n =>
+              QuantumLubyRackoff.strongPrpAdvantage (QuantumLubyRackoff.network fun x => F n)) ∧
+            QuantumLubyRackoff.QuantumSecure gates fun n =>
+              QuantumLubyRackoff.prpAdvantage (QuantumLubyRackoff.network fun x => F n)
+'QuantumLubyRackoff.universal_outer_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.UniversalOuterRounds : Prop :=
+∀ (gates : Set Shared.Quantum.QGate),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (H : (n : ℕ) → Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+      QuantumLubyRackoff.SmallCircuits H →
+        (∀ (n : ℕ), QuantumLubyRackoff.XorUniversal (H n)) →
+          ∀ (F : (n : ℕ) → Law (Fin 3 × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+            (QuantumLubyRackoff.QuantumSecure gates fun n => QuantumLubyRackoff.prfAdvantage (F n)) →
+              QuantumLubyRackoff.QuantumSecure gates fun n =>
+                QuantumLubyRackoff.strongPrpAdvantage
+                  (((H n).prod (H n)).bind fun x =>
+                    match x with
+                    | (h, h') =>
+                      (F n).map fun f =>
+                        QuantumLubyRackoff.feistel ![h, Function.curry f 0, Function.curry f 1, Function.curry f 2, h'])
+'QuantumLubyRackoff.five_rounds_limited_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FiveRoundsLimitedIndependence : Prop :=
+∀ (n : ℕ) (A : QuantumLubyRackoff.Attacker (Bool × QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n))
+  (f : Fin 5 → Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+  QuantumLubyRackoff.XorUniversal (f 0) →
+    QuantumLubyRackoff.XorUniversal (f 4) →
+      (∀ i ∈ [1, 2, 3], (f i).KWiseUniform (2 * A.queries)) →
+        QuantumLubyRackoff.twoWayAdvantage A (QuantumLubyRackoff.network f) ≤
+          QuantumLubyRackoff.fiveRoundBound n A.queries
+'QuantumLubyRackoff.four_rounds_limited_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FourRoundsLimitedIndependence : Prop :=
+∀ (n : ℕ) (A : QuantumLubyRackoff.Attacker (QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n))
+  (f : Fin 4 → Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+  (∀ (i : Fin 4), (f i).KWiseUniform (2 * A.queries)) →
+    QuantumLubyRackoff.forwardAdvantage A (QuantumLubyRackoff.network f) ≤
+        QuantumLubyRackoff.fourRoundBound n A.queries ∧
+      QuantumLubyRackoff.advantage A ((QuantumLubyRackoff.network f).map fun π => ⇑π)
+          (unif (QuantumLubyRackoff.Block n → QuantumLubyRackoff.Block n)) ≤
+        QuantumLubyRackoff.fourRoundFunctionBound n A.queries
+'QuantumLubyRackoff.five_rounds_surrounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FiveRoundsSurrounded : Prop :=
+∀ (n : ℕ) (f₁ f₅ : Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+  QuantumLubyRackoff.XorUniversal f₁ →
+    QuantumLubyRackoff.XorUniversal f₅ →
+      ∀ (outer : Law (Equiv.Perm (QuantumLubyRackoff.Block n) × Equiv.Perm (QuantumLubyRackoff.Block n)))
+        (A : QuantumLubyRackoff.Attacker (Bool × QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n)),
+        QuantumLubyRackoff.twoWayAdvantage A
+            (outer.bind fun x =>
+              match x with
+              | (π₁, π₂) =>
+                (QuantumLubyRackoff.network
+                      ![f₁, QuantumLubyRackoff.random, QuantumLubyRackoff.random, QuantumLubyRackoff.random, f₅]).map
+                  fun π => π₂ * π * π₁) ≤
+          QuantumLubyRackoff.fiveRoundBound n A.queries
+'QuantumLubyRackoff.five_or_more_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FiveOrMoreRounds : Prop :=
+∀ (n r : ℕ),
+  5 ≤ r →
+    ∀ (A : QuantumLubyRackoff.Attacker (Bool × QuantumLubyRackoff.Block n) (QuantumLubyRackoff.Block n)),
+      QuantumLubyRackoff.twoWayAdvantage A (QuantumLubyRackoff.network fun x => QuantumLubyRackoff.random) ≤
+        QuantumLubyRackoff.fiveRoundBound n A.queries
+'QuantumLubyRackoff.one_round_broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.OneRoundBroken : Prop :=
+∀ (n : ℕ),
+  ∃ A,
+    A.queries ≤ 20 * n ∧
+      ∀ (keys : Law (Fin 2 → QuantumLubyRackoff.Word n)),
+        1 - 1090 / 2 ^ n ≤
+          QuantumLubyRackoff.advantage A (keys.bind QuantumLubyRackoff.evenMansourReal)
+            QuantumLubyRackoff.evenMansourIdeal
+'QuantumLubyRackoff.three_rounds_broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.ThreeRoundsBroken : Prop :=
+∀ (n : ℕ),
+  ∃ A,
+    A.queries ≤ 20 * n ∧
+      ∀ (f : Fin 3 → Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+        1 - 1090 / 2 ^ n ≤ QuantumLubyRackoff.forwardAdvantage A (QuantumLubyRackoff.network f)
+'QuantumLubyRackoff.four_rounds_broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FourRoundsBroken : Prop :=
+∀ (n : ℕ),
+  ∃ A,
+    A.queries ≤ 20 * n ∧
+      ∀ (f : Fin 4 → Law (QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+        1 - 1090 / 2 ^ n ≤ QuantumLubyRackoff.twoWayAdvantage A (QuantumLubyRackoff.network f)
+'QuantumLubyRackoff.three_rounds_not_prp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.ThreeRoundsNotPRP : Prop :=
+∀ (gates : Set Shared.Quantum.QGate),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (F : (n : ℕ) → Law (Fin 3 × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+      ¬QuantumLubyRackoff.QuantumSecure gates fun n =>
+          QuantumLubyRackoff.prpAdvantage (QuantumLubyRackoff.keyedNetwork (F n))
+'QuantumLubyRackoff.four_rounds_not_strong_prp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumLubyRackoff.FourRoundsNotStrongPRP : Prop :=
+∀ (gates : Set Shared.Quantum.QGate),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (F : (n : ℕ) → Law (Fin 4 × QuantumLubyRackoff.Word n → QuantumLubyRackoff.Word n)),
+      ¬QuantumLubyRackoff.QuantumSecure gates fun n =>
+          QuantumLubyRackoff.strongPrpAdvantage (QuantumLubyRackoff.keyedNetwork (F n))

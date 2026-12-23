@@ -1,0 +1,230 @@
+# 2026-12-23T02:05:27Z  check.py t-wise-independence-linear-rounds  JOBS=4
+OK Shared.Algebra.Groups.Primitive 3s
+OK AESIndependence.Definitions.Independence 4s
+OK Shared.Algebra.Groups.Permutations 4s
+OK AESIndependence.Angles.Projection 5s
+OK AESIndependence.Definitions.AESLike 3s
+OK AESIndependence.Blocks.Binary 4s
+OK Shared.Algebra.Groups.Alternating 6s
+OK AESIndependence.Word.Field 3s
+OK AESIndependence.Angles.Representation 6s
+OK OptimalRounds.Definitions 5s
+OK Shared.Algebra.Groups.Subgroups 5s
+OK AESIndependence.Angles.Functions 5s
+OK AESIndependence.Angles.Damping 5s
+OK AESIndependence.Angles.Cosine 4s
+OK AESIndependence.Angles.Characters 6s
+OK AESIndependence.Rounds.Mixes 5s
+OK OptimalRounds.General.Closeness 5s
+OK AESIndependence.Angles.CosineRules 6s
+OK AESIndependence.AnySBox.Forms 4s
+OK AESIndependence.Blocks.Block 4s
+OK AESIndependence.Word.Scalings 4s
+OK AESIndependence.Angles.Orbits 4s
+OK AESIndependence.Blocks.Shears 4s
+OK AESIndependence.Angles.TwoProjections 5s
+OK AESIndependence.Word.Moebius 5s
+OK OptimalRounds.Sparse.ThreeRounds.SetsOfWords 3s
+OK AESIndependence.Blocks.Flips 3s
+OK AESIndependence.Word.OppositeRoots 3s
+OK AESIndependence.AnySBox.Covers 5s
+OK AESIndependence.Angles.Families 7s
+OK AESIndependence.Blocks.GeneratingLinear 6s
+OK AESIndependence.AnySBox.RandomMaps 4s
+OK AESIndependence.Blocks.GeneratingAlternating 5s
+OK AESIndependence.Blocks.Even 4s
+OK AESIndependence.AnySBox.NearlyOrthogonal 6s
+OK OptimalRounds.Sparse.ColumnGraph 5s
+OK AESIndependence.Blocks.Escape 6s
+OK AESIndependence.Blocks.Generation 5s
+OK Shared.Algebra.Groups.WordLength 5s
+OK AESIndependence.Blocks.ZeroSums 5s
+OK OptimalRounds.General.Transition 8s
+OK AESIndependence.AnySBox.Across 6s
+OK OptimalRounds.LowMC.Pairs 6s
+OK AESIndependence.Angles.Embedding 6s
+OK AESIndependence.Blocks.TwoShears 8s
+OK OptimalRounds.Sparse.Round 4s
+OK AESIndependence.AnySBox.Steps 7s
+OK AESIndependence.Blocks.RandomLinear 6s
+OK AESIndependence.Rounds.Keyed 5s
+OK OptimalRounds.Sparse.ThreeRounds.Joining 4s
+OK AESIndependence.AnySBox.Roots 4s
+OK AESIndependence.Blocks.RandomEven 4s
+OK OptimalRounds.Sparse.ThreeRounds.Balls 3s
+OK AESIndependence.AnySBox.RootAngles 4s
+OK AESIndependence.Blocks.Numbers 5s
+OK OptimalRounds.Sparse.ThreeRounds.LocalGap 4s
+OK OptimalRounds.LowMC.Functionals 3s
+OK OptimalRounds.Sparse.SlowBiases 2s
+OK AESIndependence.AnySBox.TwoTori 4s
+OK OptimalRounds.Sparse.Trails.Definitions 3s
+OK OptimalRounds.LowMC.Components 7s
+OK OptimalRounds.General.Conjugates 4s
+OK OptimalRounds.LowMC.Gates 4s
+OK AESIndependence.Rounds.Layers 6s
+OK OptimalRounds.Sparse.SetsOfWords 4s
+OK AESIndependence.Blocks 5s
+OK OptimalRounds.Sparse.ThreeRounds.GiantSet 4s
+OK OptimalRounds.LowMC.OneSBox 6s
+OK AESIndependence.AnySBox.LinearMaps 11s
+OK OptimalRounds.Sparse.Masks 5s
+OK OptimalRounds.Sparse.ThreeRounds.Truncation 8s
+OK OptimalRounds.FourWords.SlideAndTurn 7s
+OK OptimalRounds.Sparse.ThreeRounds.Patches 5s
+OK OptimalRounds.Sparse.MaximalCorrelation 6s
+OK OptimalRounds.General.Products 6s
+OK OptimalRounds.Sparse.ThreeRounds.Layers 3s
+OK OptimalRounds.Sparse.Separation.EfronStein 5s
+OK OptimalRounds.Sparse.Decomposes 3s
+OK OptimalRounds.LowMC.AffineFunctions 5s
+OK AESIndependence.AnySBox.EvenPermutations 4s
+OK OptimalRounds.FourWords.Shears 5s
+OK OptimalRounds.Sparse.FewWords 4s
+OK OptimalRounds.Sparse.LightCones.Labels 3s
+OK OptimalRounds.LowMC.Cells 4s
+OK OptimalRounds.Sparse.LightCones.Basic 3s
+OK OptimalRounds.Sparse.Trails.MarkovCipher 4s
+OK OptimalRounds.Sparse.ThreeRounds.Overlap 4s
+OK OptimalRounds.LowMC.Frequencies 4s
+OK OptimalRounds.Sparse.Trails.ActiveColumns 4s
+OK OptimalRounds.Sparse.ThreeRounds.Faults 3s
+OK OptimalRounds.Sparse.Trails.SBox 7s
+OK OptimalRounds.Sparse.LightCones.TimeExpanded 5s
+OK OptimalRounds.LowMC.Parts 5s
+OK OptimalRounds.Sparse.ThreeRounds.Constants 6s
+OK OptimalRounds.Sparse.ThreeRounds.Merging 4s
+OK OptimalRounds.LowMC.Cosines 6s
+OK OptimalRounds.Sparse.Separation.Parts 4s
+OK OptimalRounds.Sparse.ThreeRounds.Conjugation 4s
+OK AESIndependence.AnySBox 4s
+OK OptimalRounds.LowMC.RandomAffine 4s
+OK OptimalRounds.Sparse.Trails.OneColumn 4s
+OK AESIndependence.Rounds.MDS 3s
+OK OptimalRounds.General.Queries 3s
+OK OptimalRounds.FourWords.Multipliers 4s
+OK OptimalRounds.Sparse.Trails.Chain 3s
+OK OptimalRounds.General.NormToPointwise 4s
+OK OptimalRounds.Sparse.Separation.GenericTuples 6s
+OK OptimalRounds.Sparse.ThreeRounds.OneColumn 3s
+OK Shared.Algebra.Groups.AlternatingSimple 5s
+OK OptimalRounds.Sparse.ThreeRounds.Decomposition 4s
+OK OptimalRounds.General.Exponentials 4s
+OK OptimalRounds.Sparse.LightCones.DisjointParts 4s
+OK OptimalRounds.Sparse.Separation.Schedule 7s
+OK OptimalRounds.LowMC.OnePart 7s
+OK OptimalRounds.FourWords.Cosines 6s
+OK OptimalRounds.LowMC.QuadraticGates 7s
+OK OptimalRounds.Sparse.ThreeRounds.KeyGroups 6s
+OK OptimalRounds.Sparse.Asymptotics 3s
+OK OptimalRounds.FourWords.Generation 4s
+OK OptimalRounds.Sparse.Trails.OneRound 5s
+OK OptimalRounds.FourWords.OneMoreGroup 3s
+OK OptimalRounds.LowMC.Rounds.Collisions 5s
+OK OptimalRounds.General.LowerBounds 7s
+OK OptimalRounds.Sparse.ThreeRounds.Forgetting 4s
+OK OptimalRounds.Sparse.Separation.IntermediateDegrees 5s
+OK OptimalRounds.Sparse.Separation.Iteration 4s
+OK OptimalRounds.Sparse.TwoLargeSets 6s
+OK OptimalRounds.Sparse.Trails 3s
+OK OptimalRounds.Sparse.ThreeRounds 3s
+OK OptimalRounds.FourWords.ThreeSteps 6s
+OK OptimalRounds.LowMC.Rounds.Keys 5s
+OK OptimalRounds.LowMC.OneRound 8s
+OK OptimalRounds.General.Patterns 4s
+OK OptimalRounds.Sparse.SmallNorm 4s
+OK OptimalRounds.Sparse.Separation.Stages 5s
+OK OptimalRounds.Sparse.RandomGraph.Sparsity 9s
+OK OptimalRounds.FourWords.FourRounds 5s
+OK OptimalRounds.Statements 4s
+OK OptimalRounds.LowMC.FourStates 5s
+OK OptimalRounds.LowMC.Rounds.TwoCopies 6s
+OK OptimalRounds.Sparse.RandomGraph.Expansion 5s
+OK OptimalRounds.LowMC.Rounds.SizeOfTau 5s
+OK OptimalRounds.Sparse.Separation 4s
+OK OptimalRounds.FourWords.IdleKeyWords 5s
+OK OptimalRounds.FourWords.Even 4s
+OK OptimalRounds.General.Relabel 3s
+OK OptimalRounds.Sparse.Examples.MDS 3s
+OK OptimalRounds.LowMC 5s
+OK OptimalRounds.Sparse 4s
+OK OptimalRounds.FourWords 6s
+OK OptimalRounds.Sparse.Diffusion 4s
+OK OptimalRounds.Sparse.Examples 4s
+OK OptimalRounds.Sparse.Gates 2s
+OK OptimalRounds.Main 3s
+OK OptimalRounds.Sanity 4s
+built 226 of 226 modules
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 3s
+OK AESIndependence.Definitions.AES 2s
+OK AESIndependence.Definitions.Independence 2s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK AESIndependence.Definitions.AESLike 3s
+OK OptimalRounds.Definitions 3s
+OK OptimalRounds.Statements 3s
+built 8 of 8 modules
+TRUSTED 5 files, 533 lines
+LIBRARY 3 files, 344 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS OptimalRounds.closeness_gives_security : OptimalRounds.ClosenessGivesSecurity (128 declarations replayed)
+PASS OptimalRounds.rounds_are_necessary : OptimalRounds.RoundsAreNecessary (82 declarations replayed)
+PASS OptimalRounds.four_word_rounds : OptimalRounds.FourWordRounds (637 declarations replayed)
+PASS OptimalRounds.four_word_large_block : OptimalRounds.FourWordLargeBlock (7 declarations replayed)
+PASS OptimalRounds.four_word_128_bits : OptimalRounds.FourWord128Bits (4 declarations replayed)
+PASS OptimalRounds.four_word_norm : OptimalRounds.FourWordNorm (0 declarations replayed)
+PASS OptimalRounds.four_word_entropy : OptimalRounds.FourWordEntropy (6 declarations replayed)
+PASS OptimalRounds.four_word_wastes_half_the_key : OptimalRounds.FourWordWastesHalfTheKey (33 declarations replayed)
+PASS OptimalRounds.four_word_range_is_widest : OptimalRounds.FourWordRangeIsWidest (12 declarations replayed)
+PASS OptimalRounds.lowMC_secret_matrices : OptimalRounds.LowMCSecretMatrices (594 declarations replayed)
+PASS OptimalRounds.lowMC_public_matrices : OptimalRounds.LowMCPublicMatrices (46 declarations replayed)
+PASS OptimalRounds.lowMC_key_schedule : OptimalRounds.LowMCKeySchedule (21 declarations replayed)
+PASS OptimalRounds.lowMC_lower_bounds : OptimalRounds.LowMCLowerBounds (7 declarations replayed)
+PASS OptimalRounds.lowMC_size_of_tau : OptimalRounds.LowMCSizeOfTau (69 declarations replayed)
+PASS OptimalRounds.lowMC_large_block : OptimalRounds.LowMCLargeBlock (17 declarations replayed)
+PASS OptimalRounds.lowMC_sbox_qualifies : OptimalRounds.LowMCSBoxQualifies (5 declarations replayed)
+PASS OptimalRounds.lowMC_129_bits : OptimalRounds.LowMC129Bits (6 declarations replayed)
+PASS OptimalRounds.lowMC_partial_layers : OptimalRounds.LowMCPartialLayers (8 declarations replayed)
+PASS OptimalRounds.sparse_rounds : OptimalRounds.SparseRounds (1283 declarations replayed)
+PASS OptimalRounds.diffusion_is_necessary : OptimalRounds.DiffusionIsNecessary (14 declarations replayed)
+PASS OptimalRounds.sparse_gates : OptimalRounds.SparseGates (112 declarations replayed)
+PASS OptimalRounds.inversion_qualifies : OptimalRounds.InversionQualifies (214 declarations replayed)
+PASS OptimalRounds.sparse_ciphers_exist : OptimalRounds.SparseCiphersExist (78 declarations replayed)
+PROOF-ONLY OptimalRounds.sends_uniform [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.descFactorial_le_keys (0 declarations replayed)
+PROOF-ONLY OptimalRounds.four_word_fields_exist [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY OptimalRounds.lowMC_layers_exist (2 declarations replayed)
+PROOF-ONLY OptimalRounds.lowMC_sboxes_exist (5 declarations replayed)
+PROOF-ONLY OptimalRounds.LowMC.encrypt_bijective (0 declarations replayed)
+PROOF-ONLY OptimalRounds.LowMC.plane_survives_layer [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.LowMC.one_round [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.LowMC.τ_le_of_129_bits (0 declarations replayed)
+PROOF-ONLY OptimalRounds.FourWords.key_after_gate [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.FourWords.Spans.cosLE [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.FourWords.one_more_group [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.FourWords.four_gates [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.Sparse.four_layers_decompose [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.Sparse.three_rounds [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.Sparse.medp_and_melp [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.Sparse.two_large_sets [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.Sparse.small_norm [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.Sparse.small_separation [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.uniform_is_close (1 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.few_rounds_fail (1 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.linear_rounds_fail (3 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.linear_rounds_keep_bias (1 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.exists_of_forAllBut (2 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.identity_is_affine (2 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.identity_is_not_mds (1 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.identity_does_not_generate (1 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.first_matrix_is_idle (5 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.first_constant_is_idle (1 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.four_word_instance [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.lowMC_instance (2 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.sparse_instance (3 declarations replayed)
+PROOF-ONLY OptimalRounds.Sanity.sparse_designs_exist [2 declarations outside the trusted modules] (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main eeef784b70bc0458 passed

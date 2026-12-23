@@ -1,0 +1,163 @@
+# 2026-12-23T02:08:29Z  check.py weak-froberg-conjecture  JOBS=4
+OK Froberg.NoncommutativeRank.Telescoping 3s
+OK Froberg.Definitions 3s
+OK Froberg.Statements 3s
+OK Froberg.Background.Series 4s
+OK Froberg.Background.Dimension 4s
+OK Froberg.Elementary.Comparison 3s
+OK Froberg.Background.Cokernels 3s
+OK Froberg.Examples.Coefficients 4s
+OK Froberg.Elementary.OneVariable 4s
+OK Froberg.Dual.Subspaces 3s
+OK Froberg.Elementary.Semicontinuity 4s
+OK Froberg.CharacteristicTwo.Operators 6s
+OK Froberg.Background.GradedRings 6s
+OK Froberg.Dual.Images 3s
+OK Froberg.CharacteristicTwo.FreeModuleQ 4s
+OK Froberg.Examples.Functionals 3s
+OK Froberg.Background.Forms 3s
+OK Froberg.Dual.DirectSums 5s
+OK Froberg.GrowthOfQuotients.Powers.GeneratedSubmodule 5s
+OK Froberg.PolynomialSystems.Homogenization 4s
+OK Froberg.Background.ModSquares 6s
+OK Froberg.Dual.Graded 4s
+OK Froberg.Dual.Semicontinuity 4s
+OK Froberg.Dual.LeadingCoefficients 5s
+OK Froberg.Dual.PolynomialRing 5s
+OK Froberg.Quadrics.Mixing 6s
+OK Froberg.GrowthOfQuotients.Defect 4s
+OK Froberg.NoncommutativeRank.Corners 5s
+OK Froberg.Dual.Coordinates 4s
+OK Froberg.TwoConstructions.MapToModule.Layers 3s
+OK Froberg.TwoConstructions.ModuleToMap.Segre 4s
+OK Froberg.NoncommutativeRank 3s
+OK Froberg.Dual.Matrices 4s
+OK Froberg.GrowthOfQuotients.Powers.Linearization 5s
+OK Froberg.GrowthOfQuotients.Semicontinuity 5s
+OK Froberg.TwoConstructions.MapToModule.WorstQuotients 5s
+OK Froberg.GrowthOfQuotients.AdmissibleModules 5s
+OK Froberg.GrowthOfQuotients.Powers 3s
+OK Froberg.TwoConstructions.ModuleToMap.MatricesOnLine 5s
+OK Froberg.TwoConstructions.ModuleToMap.Block 4s
+OK Froberg.TwoConstructions.AdmissibleMaps 4s
+OK Froberg.GrowthOfQuotients.Inequalities 4s
+OK Froberg.GrowthOfQuotients.Mixing 4s
+OK Froberg.TwoConstructions.ModuleToMap.Rescaling 5s
+OK Froberg.TwoConstructions.ModuleToMap.Freeness 4s
+OK Froberg.TwoConstructions.MapToModule.Extension 6s
+OK Froberg.TwoConstructions.ModuleToMap.Degeneration 5s
+OK Froberg.TwoConstructions.ModuleToMap.GeneralMatrices 8s
+OK Froberg.TwoConstructions.MapToModule.Words 5s
+OK Froberg.TwoConstructions.ModuleToMap.OneLine 8s
+OK Froberg.TwoConstructions.ModuleToMap.TheMap 7s
+OK Froberg.Elementary.Freeness 14s
+OK Froberg.TwoConstructions.MapToModule.Estimate 8s
+OK Froberg.GrowthOfQuotients.Minimizing 4s
+OK Froberg.TwoConstructions.MapToModule.Deformation 6s
+OK Froberg.CharacteristicTwo.SquareZeroTuples 5s
+OK Froberg.TwoConstructions.MapToModule.FiniteDifferences 6s
+OK Froberg.TwoConstructions.ModuleToMap 6s
+OK Froberg.Quadrics.Derivative 7s
+OK Froberg.TwoConstructions.MapToModule 5s
+OK Froberg.CharacteristicTwo.AddingVariable 6s
+OK Froberg.GrowthOfQuotients.ReplacingForms 8s
+OK Froberg.TwoConstructions 4s
+OK Froberg.Induction.Series 6s
+OK Froberg.Duality.Contraction 7s
+OK Froberg.Induction.Step 5s
+OK Froberg.Quadrics.ProductRule 8s
+OK Froberg.Background.ChangeOfRing 5s
+OK Froberg.CharacteristicTwo.AddingMatrix 12s
+OK Froberg.CharacteristicTwo.Removing 6s
+OK Froberg.Duality 6s
+OK Froberg.Induction 4s
+OK Froberg.PolynomialSystems.Regularity 5s
+OK Froberg.CharacteristicTwo 6s
+OK Froberg.Quadrics.MakingFree 9s
+OK Froberg.MainTheorems 4s
+OK Froberg.Examples.PowersOfVariables 6s
+OK Froberg.Examples.OneQuadric 6s
+OK Froberg.PolynomialSystems 4s
+OK Froberg.Quadrics 6s
+OK Froberg.Examples.FiveCubes 4s
+OK Froberg.Examples 4s
+OK Froberg.Sanity 6s
+OK Froberg.SquareRoots 7s
+OK Froberg.Main 3s
+built 93 of 93 modules
+OK Froberg.Definitions 3s
+OK Froberg.Statements 3s
+built 2 of 2 modules
+TRUSTED 2 files, 218 lines
+LIBRARY 0 files, 0 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS Froberg.froberg_bound : Froberg.FrobergBound (903 declarations replayed)
+PASS Froberg.matrices_approach_series : Froberg.MatricesApproachSeries (42 declarations replayed)
+PASS Froberg.boolean_bound : Froberg.BooleanBound (396 declarations replayed)
+PASS Froberg.regularity_bound : Froberg.RegularityBound (10 declarations replayed)
+PASS Froberg.boolean_regularity_bound : Froberg.BooleanRegularityBound (8 declarations replayed)
+PASS Froberg.xl_bound : Froberg.XLBound (21 declarations replayed)
+PASS Froberg.commuting_tuple_bound : Froberg.CommutingTupleBound (83 declarations replayed)
+PASS Froberg.derivative_of_tuple : Froberg.DerivativeOfTuple (2 declarations replayed)
+PASS Froberg.twenty_quadrics : Froberg.TwentyQuadrics (16 declarations replayed)
+PASS Froberg.two_hundred_equations : Froberg.TwoHundredEquations (6 declarations replayed)
+PASS Froberg.five_cubes : Froberg.FiveCubes (27 declarations replayed)
+PASS Froberg.one_quadric : Froberg.OneQuadric (35 declarations replayed)
+PASS Froberg.easy_system : Froberg.EasySystem (5 declarations replayed)
+PROOF-ONLY Froberg.truncation_le_of_averaging [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.froberg_bound_of_quadrics (20 declarations replayed)
+PROOF-ONLY Froberg.ModSquares.mul_self_eq_zero (0 declarations replayed)
+PROOF-ONLY Froberg.one_tuple_approaches_series (1 declarations replayed)
+PROOF-ONLY Froberg.ratios_never_drop [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.eventually_cokerDim_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.exists_coordinates [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.exists_remainder (0 declarations replayed)
+PROOF-ONLY Froberg.exists_combination (0 declarations replayed)
+PROOF-ONLY Froberg.comparison [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.eventually_pencil_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.exists_close_to_best [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.IsModuleModSquares.derived [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.IsModuleModSquares.derived_isSplit [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.IsModuleModSquares.hat [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.product_rule_coeff [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.hasRoot [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.CommutingTuple.deform_generates [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.SquareZeroTuple.exists_stepDown [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.SquareZeroTuple.exists_stepUp [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.IsCoprimeFamily.exists_expansion [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.IsCoprimeFamily.isAlternating [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.noncommutative_rank [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.power_of_matrix [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.hInf_le_forms [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.hInf_le_beta [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.eventually_defectLE [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.minimizing_module [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.beta_lipschitz [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.one_more_power [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.module_to_map [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.map_to_module [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.induction_on_degree [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Dual.nearly_worst_sup [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Froberg.Sanity.regularSeries_mul_denominator (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.booleanSeries_mul_denominator (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.truncation_hilbertSeries (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.powers_of_variables (25 declarations replayed)
+PROOF-ONLY Froberg.Sanity.matrices_of_size_one (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.series_mul_size (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.commuting_is_needed (3 declarations replayed)
+PROOF-ONLY Froberg.Sanity.product_rule_for_prediction (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.hilbertSeries_poly (2 declarations replayed)
+PROOF-ONLY Froberg.Sanity.hilbertSeries_modSquares (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.firstNonpositive_squares (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.hilbertSeries_add_rank [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Froberg.Sanity.degreeOfRegularity_boolean (2 declarations replayed)
+PROOF-ONLY Froberg.Sanity.one_product (1 declarations replayed)
+PROOF-ONLY Froberg.Sanity.xlRows_le (2 declarations replayed)
+PROOF-ONLY Froberg.Sanity.xl_corank_add_rank (10 declarations replayed)
+PROOF-ONLY Froberg.Sanity.hilbertSeries_homogenize [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Froberg.Sanity.xl_powers_of_variables (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main e46230cae189cf11 passed

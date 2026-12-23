@@ -1,0 +1,257 @@
+# 2026-12-23T02:00:30Z  check.py inner-product-depth-two-threshold  JOBS=4
+OK ThresholdCircuits.Formulas.Defs 4s
+OK ThresholdCircuits.Definitions 4s
+OK ThresholdCircuits.Expansions.Defs 5s
+OK Shared.Algebra.MvPolynomial.Multiplicity 7s
+OK ThresholdCircuits.Regions.Tokens 5s
+OK ThresholdCircuits.Formulas.Basic 7s
+OK ThresholdCircuits.Expansions.Counters 6s
+OK ThresholdCircuits.Reductions.System 5s
+OK ThresholdCircuits.Statements 4s
+OK ThresholdCircuits.Regions.Strings 5s
+OK ThresholdCircuits.Geometry.Statements 4s
+OK ThresholdCircuits.Expansions.Basic 7s
+OK ThresholdCircuits.Networks.Factors 5s
+OK ThresholdCircuits.Tower.Defs 4s
+OK ThresholdCircuits.Expansions.Refines 5s
+OK ThresholdCircuits.LowerBounds.LowRank 7s
+OK ThresholdCircuits.Regions.Statement 3s
+OK ThresholdCircuits.Networks.Basic 6s
+OK ThresholdCircuits.Polynomial.Statement 5s
+OK ThresholdCircuits.Expansions.Functions 5s
+OK ThresholdCircuits.Regions.Tiles 7s
+OK ThresholdCircuits.Networks.Wires 7s
+OK ThresholdCircuits.Formulas.Program 7s
+OK ThresholdCircuits.Regions.Router 6s
+OK ThresholdCircuits.Formulas.Totals 8s
+OK ThresholdCircuits.Simulation.Arithmetic 8s
+OK ThresholdCircuits.LowerBounds.Hadamard 6s
+OK ThresholdCircuits.Networks.Legs 5s
+OK ThresholdCircuits.Regions.Merge 9s
+OK ThresholdCircuits.Geometry.Stable 4s
+OK ThresholdCircuits.LowerBounds.Operator 6s
+OK ThresholdCircuits.Polynomial.Transference.Seminorms 7s
+OK ThresholdCircuits.Formulas.Digits 6s
+OK ThresholdCircuits.LowerBounds.Cauchy 4s
+OK ThresholdCircuits.Regions.Entry 7s
+OK ThresholdCircuits.Regions.Refine 8s
+OK ThresholdCircuits.Geometry.EightPoint 4s
+OK ThresholdCircuits.Reductions.Loads 5s
+OK ThresholdCircuits.Regions.Stats 6s
+OK ThresholdCircuits.Explicit.Power 8s
+OK ThresholdCircuits.Geometry.Game 4s
+OK ThresholdCircuits.LowerBounds.ThreeCopies 5s
+OK ThresholdCircuits.Regions.Potential 6s
+OK ThresholdCircuits.LowerBounds.IntegerPolynomial 5s
+OK ThresholdCircuits.Simulation.Memory 5s
+OK ThresholdCircuits.Polynomial.Transference.Minkowski 6s
+OK ThresholdCircuits.Tower.Reads 3s
+OK ThresholdCircuits.Regions.Chart 5s
+OK ThresholdCircuits.Networks.Heights 4s
+OK ThresholdCircuits.Explicit.Defs 5s
+OK ThresholdCircuits.Diagonal.Program 3s
+OK ThresholdCircuits.Linear.Near 5s
+OK ThresholdCircuits.Tower.Walks 5s
+OK ThresholdCircuits.Tower.Sorting 6s
+OK ThresholdCircuits.Geometry.HahnBanach 6s
+OK ThresholdCircuits.Geometry.Norm 6s
+OK ThresholdCircuits.Regions.Stage 5s
+OK ThresholdCircuits.Shrink.Magnitudes 6s
+OK ThresholdCircuits.Diagonal.Machine 14s
+OK ThresholdCircuits.LowerBounds.Denominators 7s
+OK ThresholdCircuits.Geometry.Average 5s
+OK ThresholdCircuits.Polynomial.Transference.Induction 5s
+OK ThresholdCircuits.Explicit.IntegerRank 5s
+OK ThresholdCircuits.Networks.Kronecker 3s
+OK ThresholdCircuits.Formulas.Easy 4s
+OK ThresholdCircuits.Tower.Layout 4s
+OK ThresholdCircuits.Regions.Setting 5s
+OK ThresholdCircuits.Simulation.Program 5s
+OK ThresholdCircuits.Tower.Checker 6s
+OK ThresholdCircuits.Explicit.Merged 5s
+OK ThresholdCircuits.LowerBounds.Vanishing 4s
+OK ThresholdCircuits.Geometry.Duality 4s
+OK ThresholdCircuits.Linear.Many 7s
+OK ThresholdCircuits.Regions.Labels 3s
+OK ThresholdCircuits.Explicit.Moves 7s
+OK ThresholdCircuits.Shrink.Defs 7s
+OK ThresholdCircuits.Linear.Profiles 6s
+OK ThresholdCircuits.Geometry.Stationary 3s
+OK ThresholdCircuits.LowerBounds.Parameters 6s
+OK ThresholdCircuits.Polynomial.Transference 6s
+OK ThresholdCircuits.LowerBounds.Certificate 5s
+OK ThresholdCircuits.Tower.Memory 7s
+OK ThresholdCircuits.Diagonal.Step 7s
+OK ThresholdCircuits.Geometry.Obstruction 5s
+OK ThresholdCircuits.Explicit.Composition 4s
+OK ThresholdCircuits.Regions.Next 5s
+OK ThresholdCircuits.Simulation.Modulo 4s
+OK ThresholdCircuits.Explicit.Crossing 8s
+OK ThresholdCircuits.Geometry.Strip 5s
+OK ThresholdCircuits.Linear.Splitting 6s
+OK ThresholdCircuits.Expansions.Truncation 5s
+OK ThresholdCircuits.Shrink.Mosaic 4s
+OK ThresholdCircuits.LowerBounds.Rounding 5s
+OK ThresholdCircuits.LowerBounds.Division 7s
+OK ThresholdCircuits.Shrink.Entries 6s
+OK ThresholdCircuits.Polynomial.Symmetric 6s
+OK ThresholdCircuits.Linear.Short 4s
+OK ThresholdCircuits.Geometry.Geodesics 5s
+OK ThresholdCircuits.Regions.TokenNet 7s
+OK ThresholdCircuits.Networks.Plane 7s
+OK ThresholdCircuits.Shrink.Pool 5s
+OK ThresholdCircuits.Regions.Progress 6s
+OK ThresholdCircuits.LowerBounds.Patchwork 4s
+OK ThresholdCircuits.Simulation.Accepted 6s
+OK ThresholdCircuits.Explicit.System 5s
+OK ThresholdCircuits.Polynomial.Mixed 5s
+OK ThresholdCircuits.Simulation.Cost 6s
+OK ThresholdCircuits.Diagonal.Compile 6s
+OK ThresholdCircuits.Tower.Angles 6s
+OK ThresholdCircuits.Linear.Circuit 6s
+OK ThresholdCircuits.Diagonal.Processor 8s
+OK ThresholdCircuits.LowerBounds.Newman 8s
+OK ThresholdCircuits.Linear.Cell 5s
+OK ThresholdCircuits.Regions.Loads 5s
+OK ThresholdCircuits.Geometry.Curvature 6s
+OK ThresholdCircuits.Tower.Embed 8s
+OK ThresholdCircuits.Reductions.Gadget 5s
+OK ThresholdCircuits.Linear.System 6s
+OK ThresholdCircuits.Identity.Product 6s
+OK ThresholdCircuits.Shrink.Regions 11s
+OK ThresholdCircuits.Polynomial.Length 5s
+OK ThresholdCircuits.Simulation.Defeat 10s
+OK ThresholdCircuits.Tower.Shears 8s
+OK ThresholdCircuits.Shrink.Collect 11s
+OK ThresholdCircuits.LowerBounds.StrongRigidity 6s
+OK ThresholdCircuits.Explicit.Batch 8s
+OK ThresholdCircuits.LowerBounds.Search 7s
+OK ThresholdCircuits.Identity.Partitions.Basic 6s
+OK ThresholdCircuits.Identity.Partitions.Series 5s
+OK ThresholdCircuits.Linear.Grid 8s
+OK ThresholdCircuits.Regions.Outcomes 7s
+OK ThresholdCircuits.Shrink.Path 7s
+OK ThresholdCircuits.Explicit.Grid 7s
+OK ThresholdCircuits.Geometry.Flat 9s
+OK ThresholdCircuits.Regions.Start 6s
+OK ThresholdCircuits.Diagonal.Load 7s
+OK ThresholdCircuits.Geometry.TreePoincare 7s
+OK ThresholdCircuits.Geometry.Cutwidth 6s
+OK ThresholdCircuits.Regions.Rerouting 7s
+OK ThresholdCircuits.Shrink.Tiling 6s
+OK ThresholdCircuits.Geometry.Copies 7s
+OK ThresholdCircuits.Identity.Polynomials 7s
+OK ThresholdCircuits.Geometry.Kirszbraun 6s
+OK ThresholdCircuits.Explicit.Shifts 8s
+OK ThresholdCircuits.Identity.Partitions.Growth 9s
+OK ThresholdCircuits.Polynomial.Rectangle 11s
+OK ThresholdCircuits.Identity.Factorization 6s
+OK ThresholdCircuits.Tower.Translations 5s
+OK ThresholdCircuits.Linear.Retract 6s
+OK ThresholdCircuits.Linear.Parallelogram 5s
+OK ThresholdCircuits.Explicit.Common 7s
+OK ThresholdCircuits.LowerBounds.Classes 7s
+OK ThresholdCircuits.LowerBounds.Vote 9s
+OK ThresholdCircuits.LowerBounds.IntegerWeights 6s
+OK ThresholdCircuits.Explicit.GridExpansion 5s
+OK ThresholdCircuits.Geometry.Dichotomy 5s
+OK ThresholdCircuits.LowerBounds.Comparison 5s
+OK ThresholdCircuits.Geometry.Thin 7s
+OK ThresholdCircuits.Shrink.Step 7s
+OK ThresholdCircuits.Regions.Division 5s
+OK ThresholdCircuits.Shrink.Contract 5s
+OK ThresholdCircuits.Simulation.Speedup 6s
+OK ThresholdCircuits.Regions.Routers 5s
+OK ThresholdCircuits.Identity.Diagrams 4s
+OK ThresholdCircuits.Geometry.InnerNodes 6s
+OK ThresholdCircuits.Geometry.Trees 7s
+OK ThresholdCircuits.Tower.SpectralGap 6s
+OK ThresholdCircuits.Shrink.Thin 5s
+OK ThresholdCircuits.Tower.Vertices 7s
+OK ThresholdCircuits.Regions.Clusters 6s
+OK ThresholdCircuits.Diagonal.Universal 7s
+OK ThresholdCircuits.Identity.Rank 10s
+OK ThresholdCircuits.Polynomial.Separation 11s
+OK ThresholdCircuits.Linear.OneRound 9s
+OK ThresholdCircuits.Identity.Strings 8s
+OK ThresholdCircuits.LowerBounds.Frobenius 7s
+OK ThresholdCircuits.Linear.ShortensPlane 9s
+OK ThresholdCircuits.LowerBounds.SignRank 7s
+OK ThresholdCircuits.LowerBounds.CircuitMatrix 9s
+OK ThresholdCircuits.LowerBounds.Rigidity 8s
+OK ThresholdCircuits.Identity.WireMatrix 11s
+OK ThresholdCircuits.Tower.Existence 9s
+OK ThresholdCircuits.Shrink.Base 9s
+OK ThresholdCircuits.Explicit.ShortensPlane 19s
+OK ThresholdCircuits.Sanity 23s
+OK ThresholdCircuits.Regions.Main 4s
+OK ThresholdCircuits.LowerBounds.ExplicitRigidity 16s
+OK ThresholdCircuits.Geometry.Main 10s
+OK ThresholdCircuits.Identity 10s
+OK ThresholdCircuits.LowerBounds.Circuits 9s
+OK ThresholdCircuits.Linear.Gadget 8s
+OK ThresholdCircuits.Polynomial.Main 13s
+OK ThresholdCircuits.Simulation.Contradiction 5s
+OK ThresholdCircuits.Shrink.Recursion 14s
+OK ThresholdCircuits.LowerBounds.Communication 8s
+OK ThresholdCircuits.ExactSums 7s
+OK ThresholdCircuits.Main 4s
+built 266 of 266 modules
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK Shared.Algebra.Polynomial.Roots 5s
+OK Shared.Probability.Definitions 7s
+OK Shared.LinearAlgebra.Definitions.Spectral 5s
+OK Shared.Algebra.MvPolynomial.Basic 6s
+OK ThresholdCircuits.Definitions 6s
+OK Shared.Algebra.MvPolynomial.Functions 6s
+OK Shared.Algebra.MvPolynomial.Lines 7s
+OK Shared.Algebra.MvPolynomial.Multiplicity 10s
+OK ThresholdCircuits.Statements 4s
+built 12 of 12 modules
+TRUSTED 2 files, 285 lines
+LIBRARY 10 files, 1060 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS ThresholdCircuits.inner_product_is_hard : ThresholdCircuits.InnerProductIsHard (5203 declarations replayed)
+PASS ThresholdCircuits.circuit_tradeoff : ThresholdCircuits.CircuitTradeoff (0 declarations replayed)
+PASS ThresholdCircuits.rigidity : ThresholdCircuits.Rigidity (61 declarations replayed)
+PASS ThresholdCircuits.explicit_rigidity : ThresholdCircuits.ExplicitRigidity (0 declarations replayed)
+PASS ThresholdCircuits.preprocessing_does_not_help : ThresholdCircuits.PreprocessingDoesNotHelp (126 declarations replayed)
+PASS ThresholdCircuits.hierarchy_is_constant_depth : ThresholdCircuits.HierarchyIsConstantDepth (84 declarations replayed)
+PASS ThresholdCircuits.communication_classes_differ : ThresholdCircuits.CommunicationClassesDiffer (16 declarations replayed)
+PASS ThresholdCircuits.crossing_cannot_be_shortened : ThresholdCircuits.CrossingCannotBeShortened (10 declarations replayed)
+PASS ThresholdCircuits.crossing_theorem : ThresholdCircuits.CrossingTheorem (0 declarations replayed)
+PASS ThresholdCircuits.crossing_identity : ThresholdCircuits.CrossingIdentity (0 declarations replayed)
+PASS ThresholdCircuits.certificate : ThresholdCircuits.Certificate (0 declarations replayed)
+PASS ThresholdCircuits.probabilistic_sign_rank : ThresholdCircuits.ProbabilisticSignRank (5 declarations replayed)
+PROOF-ONLY ThresholdCircuits.polynomial_exists [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.CrossingTheorem.polynomialExists [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.Transference.transference [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.System.duality [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.System.IsObstruction.curvature [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.Geometry.fourPoint [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.System.Reroutes.dividesIntoRegions [119 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.Tower.DividesIntoRegions.formulasShrink [100 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.Tower.DividesIntoRegions.not_formulasShrink [99 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.LowerBounds.fraction_eq (0 declarations replayed)
+PROOF-ONLY ThresholdCircuits.innerProduct_examples (1 declarations replayed)
+PROOF-ONLY ThresholdCircuits.rank_walshHadamard (1 declarations replayed)
+PROOF-ONLY ThresholdCircuits.rank_walshHadamard_char_two (1 declarations replayed)
+PROOF-ONLY ThresholdCircuits.exists_law_with_right_signs (1 declarations replayed)
+PROOF-ONLY ThresholdCircuits.exists_depthTwoCircuit (2 declarations replayed)
+PROOF-ONLY ThresholdCircuits.exists_depthTwoCircuit_parity (3 declarations replayed)
+PROOF-ONLY ThresholdCircuits.exists_depthTwoCircuit_of_inSizeDepth (8 declarations replayed)
+PROOF-ONLY ThresholdCircuits.exists_circuitAfterPreprocessing (1 declarations replayed)
+PROOF-ONLY ThresholdCircuits.hasQuantifiers_one (3 declarations replayed)
+PROOF-ONLY ThresholdCircuits.disjointness_mem_PHcc (2 declarations replayed)
+PROOF-ONLY ThresholdCircuits.exists_not_mem_PSPACEcc (9 declarations replayed)
+PROOF-ONLY ThresholdCircuits.exists_crossing (3 declarations replayed)
+PROOF-ONLY ThresholdCircuits.Crossing.exists_network (4 declarations replayed)
+PROOF-ONLY ThresholdCircuits.Crossing.exists_sum_saving_all (2 declarations replayed)
+PROOF-ONLY ThresholdCircuits.Crossing.endsConnectedBy_sides (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main debe947a0ae38edd passed

@@ -1,0 +1,308 @@
+# 2026-12-23T01:59:20Z  check.py one-hard-code-suffices  JOBS=4
+OK PlainMinRank.Rules.SameLaw 4s
+OK OneHardCode.Rules.Scale 4s
+OK OneHardCode.Rules.Affine 5s
+OK PlainMinRank.Definitions 6s
+OK OneHardCode.Degree.Monomials 3s
+OK OneHardCode.Rules.Tactics 5s
+OK OneHardCode.Degree.Lines 7s
+OK PlainMinRank.Rules.Affine 6s
+OK PlainMinRank.Definitions.Primitives 4s
+OK OneHardCode.Rules.Draws 5s
+OK OneHardCode.Rules.AndGates 7s
+OK PlainMinRank.Rules.Tactics 7s
+OK OneHardCode.Hinting.Rearranging 4s
+OK OneHardCode.Degree.Translations 10s
+OK PlainMinRank.Rules.Tests 5s
+OK OneHardCode.Rules.Near 8s
+OK OneHardCode.Blocks.OneToOne 6s
+OK OneHardCode.Rules.FixDraw 6s
+OK PlainMinRank.Rules.Pseudorandom 5s
+OK OneHardCode.Rules.Conditioning 5s
+OK OneHardCode.Rules.Pseudorandom 5s
+OK OneHardCode.WorstCase.RandomCircuits 5s
+OK PlainMinRank.Rules.Pads 5s
+OK OneHardCode.Rules.Hiding 3s
+OK OneHardCode.Blocks.Hard 5s
+OK OneHardCode.Ring.Exponents 5s
+OK OneHardCode.Objects.Masks 4s
+OK PlainMinRank.Rules.Regime 5s
+OK OneHardCode.Objects.MinRank 4s
+OK OneHardCode.Objects.Conditions 3s
+OK PlainMinRank.Garbling.Parts 4s
+OK PlainMinRank.Rules.Noise 5s
+OK PlainMinRank.Rules.Compression 8s
+OK OneHardCode.Hinting.Degree 5s
+OK OneHardCode.Ring.Sums 5s
+OK PlainMinRank.Garbling.Wiring 10s
+OK OneHardCode.Ring.Programs 4s
+OK OneHardCode.Hinting.Tree 6s
+OK PlainMinRank.Generator.Program.Operators 10s
+OK PlainMinRank.Rules.Mimics 3s
+OK PlainMinRank.BlowUp.Tiling 4s
+OK PlainMinRank.Garbling.Coefficients 7s
+OK OneHardCode.Hinting.Cipher 6s
+OK OneHardCode.Pads.Basic 5s
+OK PlainMinRank.Stages 3s
+OK PlainMinRank.Garbling.Reduction 5s
+OK OneHardCode.Hinting.Schemes 5s
+OK OneHardCode.Ring.Experiments 4s
+OK OneHardCode.Hinting.Splitting 5s
+OK OneHardCode.Hinting.Tables 6s
+OK PlainMinRank.Generator.Program.Ingredients 6s
+OK OneHardCode.Hinting.Seal 10s
+OK OneHardCode.Hinting.Grid 8s
+OK OneHardCode.Pads.Anticommuting 16s
+OK PlainMinRank.BlowUp 7s
+OK OneHardCode.Garbling.LooksLike 6s
+OK OneHardCode.Definitions 4s
+OK PlainMinRank.Decomposition.Definitions 5s
+OK OneHardCode.Rules.Circuits 4s
+OK OneHardCode.WorstCase.XorLemma 4s
+OK PlainMinRank.Rules.Monotone 7s
+OK OneHardCode.Ring.Cipher 6s
+OK PlainMinRank.Garbling 9s
+OK OneHardCode.Blocks.Conditioning 5s
+OK OneHardCode.Blocks.Reductions 7s
+OK PlainMinRank.Generator.Program.Masks 11s
+OK OneHardCode.Hinting.Isolation 6s
+OK PlainMinRank.Relations.Definitions 3s
+OK PlainMinRank.Decomposition.Descriptions 8s
+OK OneHardCode.Hinting.Revealing 6s
+OK OneHardCode.Hinting.Family 10s
+OK PlainMinRank.Decomposition.Narrow 5s
+OK OneHardCode.Hinting.PublicIndex 8s
+OK OneHardCode.WorstCase.Distinguisher 4s
+OK OneHardCode.Pads.Words 8s
+OK PlainMinRank.Generator.Program.ReadOnce 8s
+OK OneHardCode.Garbling.Degree 6s
+OK PlainMinRank.Relations.Homogeneous 4s
+OK PlainMinRank.Rules.FamilyPads 7s
+OK OneHardCode.Ring.Graphs 7s
+OK OneHardCode.Blocks.Amplification 10s
+OK OneHardCode.Blocks.Decoding 5s
+OK OneHardCode.Garbling.Sharings 6s
+OK OneHardCode.Pads.Select 5s
+OK OneHardCode.Garbling.Sealed 5s
+OK OneHardCode.WorstCase.Erasures 10s
+OK OneHardCode.Blocks.LowRank 11s
+OK PlainMinRank.SingleMatrices.Swap 5s
+OK OneHardCode.WorstCase.Predictor 7s
+OK OneHardCode.Degree.Tables 5s
+OK PlainMinRank.Uniform.Inputs 7s
+OK OneHardCode.Degree.Truncation 16s
+OK PlainMinRank.Uniform.Kinds 6s
+OK OneHardCode.Hinting.OneWay 8s
+OK PlainMinRank.Decomposition.Trains 5s
+OK PlainMinRank.Decomposition.Independent 5s
+OK OneHardCode.Ring.Pass 5s
+OK OneHardCode.Degree.Mergeable 3s
+OK PlainMinRank.OnePoint.Step 6s
+OK OneHardCode.Pads.Routing 5s
+OK PlainMinRank.Relations.Planting 4s
+OK PlainMinRank.Generator.Program.Rounds 5s
+OK OneHardCode.Garbling.Gates 7s
+OK OneHardCode.Pads.Shorten 7s
+OK PlainMinRank.Rules.FirstPart 5s
+OK OneHardCode.Garbling.Hint 8s
+OK PlainMinRank.Uniform.Absorb 5s
+OK PlainMinRank.Uniform.Garble 5s
+OK PlainMinRank.Decomposition.Widen 5s
+OK OneHardCode.ToBits.LowRate 7s
+OK OneHardCode.Hinting.SumOfBits 10s
+OK OneHardCode.WorstCase.Elimination 5s
+OK OneHardCode.Degree.Halving 7s
+OK OneHardCode.MoreChecks.Decorrelation 7s
+OK OneHardCode.Rules.Opening 5s
+OK OneHardCode.MoreChecks.HiddenPoint 7s
+OK PlainMinRank.SingleMatrices.Anticommutation 6s
+OK OneHardCode.ToBits.Samples 8s
+OK OneHardCode.Pads.Kernel 5s
+OK PlainMinRank.SingleMatrices.Zones 9s
+OK OneHardCode.Ring.Chain 6s
+OK OneHardCode.Hinting.HiddenIndex 6s
+OK OneHardCode.Garbling.Cover 7s
+OK OneHardCode.Hinting.Nesting 7s
+OK PlainMinRank.Attackers.Circuits 6s
+OK OneHardCode.Hinting.Threshold 9s
+OK PlainMinRank.OnePoint.Recursion 9s
+OK OneHardCode.MoreChecks.Masks 9s
+OK OneHardCode.Stretch.Combine 4s
+OK OneHardCode.MoreChecks.NoisySums 5s
+OK PlainMinRank.Uniform.SystematicForm 7s
+OK OneHardCode.Stretch.Shorten 6s
+OK PlainMinRank.Decomposition.NarrowPads 4s
+OK PlainMinRank.Relations.Contraction 5s
+OK OneHardCode.WorstCase.Trial 5s
+OK OneHardCode.Objects.Code 6s
+OK OneHardCode.Key.Chistov 6s
+OK PlainMinRank.SingleMatrices.Independence 6s
+OK PlainMinRank.Generator.Program.Tower 7s
+OK PlainMinRank.Decomposition.Exponents 5s
+OK OneHardCode.Ring.Numbers 10s
+OK OneHardCode.Garbling.Inputs 5s
+OK PlainMinRank.Generator.Program.Relation 8s
+OK OneHardCode.MoreChecks.Problems 4s
+OK OneHardCode.Pads.Larger 8s
+OK OneHardCode.Pads.Merge 8s
+OK PlainMinRank.Uniform.ExactRanks 7s
+OK OneHardCode.Hinting.Powers 5s
+OK OneHardCode.Garbling.Wires 6s
+OK PlainMinRank.Uniform.Ladder 8s
+OK OneHardCode.MoreChecks.LowDegree 8s
+OK PlainMinRank.Attackers.Primitives 9s
+OK OneHardCode.Garbling.Ramp 6s
+OK OneHardCode.MinRank.Registers 9s
+OK OneHardCode.Stretch.Bits 8s
+OK PlainMinRank.Uniform.LeftFactor 6s
+OK PlainMinRank.SingleMatrices.TwoSided 8s
+OK PlainMinRank.Decomposition.Parameters 10s
+OK OneHardCode.Pads.Tall 9s
+OK OneHardCode.Key.Formulas 6s
+OK PlainMinRank.SingleMatrices.Halving 8s
+OK OneHardCode.Ring.Closing 8s
+OK PlainMinRank.Generator.Program.Parameters 9s
+OK OneHardCode.ToBits.IndependentNoise 12s
+OK OneHardCode.MoreChecks.Tensors 6s
+OK OneHardCode.GivenCode 10s
+OK OneHardCode.Hinting.Parity 11s
+OK OneHardCode.Hinting.HiddenBit 8s
+OK PlainMinRank.Relations.Flooding 5s
+OK PlainMinRank.Uniform.Rows 9s
+OK OneHardCode.Hinting.Supply 8s
+OK OneHardCode.MoreChecks.MaskedList 9s
+OK OneHardCode.Garbling.FewerShares 10s
+OK PlainMinRank.SingleMatrices.Hypothesis 5s
+OK PlainMinRank.Uniform.TwoSided 8s
+OK PlainMinRank.Generator.Lengthen 7s
+OK OneHardCode.Stretch.Sums 6s
+OK OneHardCode.Pads.Phases 7s
+OK OneHardCode.Garbling.Independent 6s
+OK PlainMinRank.Attackers.Budget 5s
+OK PlainMinRank.Decomposition 6s
+OK OneHardCode.WorstCase.Decoder 8s
+OK OneHardCode.Degree.Merging 11s
+OK OneHardCode.Stretch.RankPad 3s
+OK OneHardCode.Key.Span 6s
+OK OneHardCode.MinRank.Primitives 9s
+OK OneHardCode.Ring.Shares 4s
+OK OneHardCode.Ring.Supplies 4s
+OK PlainMinRank.Uniform.Rounding 6s
+OK PlainMinRank.Generator.Program 8s
+OK OneHardCode.Garbling.Lines 4s
+OK OneHardCode.MoreChecks.Embedding 8s
+OK PlainMinRank.Relations.Parameters 6s
+OK PlainMinRank.SingleMatrices 13s
+OK OneHardCode.Stretch.SparsePads 5s
+OK OneHardCode.Pads.Diagonal 14s
+OK OneHardCode.ToBits.ManySamples 9s
+OK OneHardCode.Hinting.Assembly 15s
+OK OneHardCode.MoreChecks.Syndromes 13s
+OK OneHardCode.Pads.Copies 25s
+OK OneHardCode.Stretch.Chain 8s
+OK PlainMinRank.Uniform.Primitives 12s
+OK OneHardCode.MoreChecks.Polynomials 26s
+OK PlainMinRank.Generator.Planted 11s
+OK OneHardCode.Key.Prange 14s
+OK OneHardCode.Ring.Stages 14s
+OK OneHardCode.Sanity 45s
+OK OneHardCode.WorstCase.Parameters 20s
+OK OneHardCode.Pads.FromCode 12s
+OK PlainMinRank.Relations 14s
+OK OneHardCode.MoreChecks.CodeLength 17s
+OK PlainMinRank.Uniform.Circuits 7s
+OK PlainMinRank.Statements.Primitives 7s
+OK OneHardCode.MinRank.Parameters 9s
+OK PlainMinRank.Generator.Standing 8s
+OK OneHardCode.Stretch.Links 12s
+OK PlainMinRank.Uniform 7s
+OK OneHardCode.Pads.Main 7s
+OK OneHardCode.MoreChecks 10s
+OK PlainMinRank.Generator.Hypothesis 5s
+OK OneHardCode.ToBits 19s
+OK OneHardCode.Stretch.CommonSupport 7s
+OK OneHardCode.Stretch.LongCodes 7s
+OK OneHardCode.MinRank.Hard 8s
+OK OneHardCode.Ring.Main 4s
+OK OneHardCode.Key.ShortKeys 8s
+OK OneHardCode.RandomCodes 13s
+OK OneHardCode.Statements 5s
+OK PlainMinRank.Generator 6s
+OK OneHardCode.WorstCase 5s
+OK OneHardCode.Stretch.Main 4s
+OK OneHardCode.Blocks.FromPlantedLists 12s
+OK OneHardCode.Main 4s
+OK OneHardCode 3s
+built 446 of 446 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.PolyTime 6s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK OneHardCode.Definitions 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK OneHardCode.Statements 2s
+built 14 of 14 modules
+TRUSTED 2 files, 118 lines
+LIBRARY 12 files, 1100 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS OneHardCode.one_hard_code_suffices : OneHardCode.OneHardCodeSuffices (6833 declarations replayed)
+PASS OneHardCode.some_lengths_suffice : OneHardCode.SomeLengthsSuffice (0 declarations replayed)
+PASS OneHardCode.fewer_errors : OneHardCode.FewerErrors (29 declarations replayed)
+PASS OneHardCode.worst_case_code_suffices : OneHardCode.WorstCaseCodeSuffices (290 declarations replayed)
+PASS OneHardCode.encryption_from_one_hard_code : OneHardCode.EncryptionFromOneHardCode (1203 declarations replayed)
+PASS OneHardCode.sampled_errors_suffice : OneHardCode.SampledErrorsSuffice (0 declarations replayed)
+PROOF-ONLY OneHardCode.veryHardCode_of_random (0 declarations replayed)
+PROOF-ONLY OneHardCode.VeryHardCodeOfLength.sampled (0 declarations replayed)
+PROOF-ONLY OneHardCode.veryHardCodeExists_one (2 declarations replayed)
+PROOF-ONLY OneHardCode.veryHardCodeExists_iff (5 declarations replayed)
+PROOF-ONLY OneHardCode.no_hard_code_without_errors (8 declarations replayed)
+PROOF-ONLY OneHardCode.syndromes_are_recognizable (10 declarations replayed)
+PROOF-ONLY OneHardCode.prange_limits_the_hardness (21 declarations replayed)
+PROOF-ONLY OneHardCode.sampledCode_one (1 declarations replayed)
+PROOF-ONLY OneHardCode.sampled_syndromes_are_recognizable (1 declarations replayed)
+PROOF-ONLY OneHardCode.random_codes_are_decodable (6 declarations replayed)
+PROOF-ONLY OneHardCode.prange_decodes_random_codes (8 declarations replayed)
+PROOF-ONLY OneHardCode.few_errors_are_decodable (5 declarations replayed)
+PROOF-ONLY OneHardCode.lpn_samples_are_recognizable (11 declarations replayed)
+PROOF-ONLY OneHardCode.lpn_is_easy_at_rate_one_over_k (2 declarations replayed)
+PROOF-ONLY OneHardCode.worst_case_codes_are_decodable (3 declarations replayed)
+PROOF-ONLY OneHardCode.worst_case_needs_codewords (2 declarations replayed)
+PROOF-ONLY OneHardCode.worstCase_of_random (9 declarations replayed)
+PROOF-ONLY OneHardCode.Pads.anticommute [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Pads.selects [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Pseudorandom.chain [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Near.given [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.truncates [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.MaskFamily.merges [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.matrixPads [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Hinting.Stretches.tree [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Hinting.exists_hintingCircuits [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.minRankIsHard [96 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.longCodes [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.sparsePads [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Key.prange [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.shortKeys [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Planting.PadsOnOneList.ring [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.plantedLists [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Planting.Sharing.independentPad [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.Planting.Sharing.fewerShares [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.remove_low_rank [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.CodeFamily.someBlocksAreHard [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.one_round [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.more_checks [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.NoisySamples.product [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.lpn_of_blocks [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneHardCode.decoding_of_all_rates (0 declarations replayed)
+PROOF-ONLY OneHardCode.veryHardCode_of_worstCase (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main bc813fa8f7f35505 passed

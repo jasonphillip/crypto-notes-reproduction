@@ -1,0 +1,59 @@
+# lean exit status 0
+# theorems asked: 13
+'NashFromLpn.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.MainTheorem : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 → NashFromLpn.LpnIsHard Cryptography.Polynomially δ → NashFromLpn.HardGamesExist Cryptography.Polynomially
+'NashFromLpn.from_each_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.FromEachAssumption : Prop :=
+NashFromLpn.AtBothLevels fun L =>
+  NashFromLpn.SomeProblemIsHard L → NashFromLpn.HardLinesExist L ∧ NashFromLpn.HardGamesExist L
+'NashFromLpn.from_functional_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.FromFunctionalEncryption : Prop :=
+PathHiding.FunctionalEncryptionExists Cryptography.Polynomially →
+  NashFromLpn.HardLinesExist Cryptography.Polynomially ∧ NashFromLpn.HardGamesExist Cryptography.Polynomially
+'NashFromLpn.assumptions_give_primitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.AssumptionsGivePrimitives : Prop :=
+NashFromLpn.AtBothLevels fun L =>
+  NashFromLpn.SomeProblemIsHard L → Cryptography.OneWayFunctionExists L ∧ PathHiding.CompressingObfuscatorExists L
+'NashFromLpn.general_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.GeneralTheorem : Prop :=
+NashFromLpn.AtBothLevels fun L =>
+  Cryptography.OneWayFunctionExists L → PathHiding.CompressingObfuscatorExists L → NashFromLpn.HardLinesExist L
+'NashFromLpn.equilibria_reveal_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.EquilibriaRevealEnds : Prop :=
+NashFromLpn.ReducesTo NashFromLpn.Line.IsEnd fun p => NashFromLpn.Game.IsEquilibrium (1 / (↑p.2 + 1)) p.1
+'NashFromLpn.metered_line_in_ppad_and_pls' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.MeteredLineInPPADAndPLS : Prop :=
+NashFromLpn.InPPAD NashFromLpn.MeteredLine.IsSolution ∧ NashFromLpn.InPLS NashFromLpn.MeteredLine.IsSolution
+'NashFromLpn.search_lpn_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.SearchLpnSuffices : Prop :=
+NashFromLpn.AtBothLevels fun L => ∀ (δ : ℝ), (Cryptography.SearchLPN L fun n => ↑n ^ (-δ)) → NashFromLpn.LpnIsHard L δ
+'NashFromLpn.sink_is_only_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.SinkIsOnlySolution : Prop :=
+∀ (I : NashFromLpn.MeteredLine) (x : ℕ → Cryptography.Str I.n) (t : ℕ),
+  I.IsLineThrough x t → ∀ (y : Cryptography.Str I.n), I.IsSolution y ↔ y = x t
+'NashFromLpn.short_equilibria_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.ShortEquilibriaExist : Prop :=
+∃ c,
+  ∀ (G : NashFromLpn.Game) (k : ℕ),
+    ∃ σ, NashFromLpn.Game.IsEquilibrium (1 / (↑k + 1)) G σ ∧ Complexity.codeLength σ ≤ (G.m + G.n + k) ^ c
+'NashFromLpn.hard_for_algorithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.HardForAlgorithms : Prop :=
+∀ (X : Type) [inst : Complexity.Coded X] (Y : X → Type) [inst_1 : (x : X) → Complexity.Coded (Y x)]
+  (Solves : ℕ → (x : X) → Y x → Prop) (μ : ℕ → Law X),
+  Cryptography.Samplable μ →
+    (Cryptography.Polynomially fun n => NashFromLpn.HardToSolve (Solves n) (μ n)) →
+      ∀ (A : (p : ℕ × X) → Law (Y p.2)),
+        Cryptography.Samplable A → Cryptography.Negligible fun n => (μ n).ex fun x => (A (n, x)).pr (Solves n x)
+'NashFromLpn.rough_equilibria_are_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.RoughEquilibriaAreEasy : Prop :=
+∀ (games : ℕ → Law NashFromLpn.Game),
+  Cryptography.Samplable games →
+    ∃ c,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ ε < 1, ¬NashFromLpn.HardToSolve (NashFromLpn.Game.IsEquilibrium (1 / 2)) (games n) (n ^ c) ε
+'NashFromLpn.hard_games_separate_p_from_np' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NashFromLpn.HardGamesSeparatePFromNP : Prop :=
+NashFromLpn.HardGamesExist Cryptography.Polynomially → Complexity.P ≠ Complexity.NP

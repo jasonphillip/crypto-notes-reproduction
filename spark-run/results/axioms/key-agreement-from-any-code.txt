@@ -1,0 +1,116 @@
+# lean exit status 0
+# theorems asked: 9
+'AnyHardCode.every_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.EveryCode : Prop :=
+∃ P,
+  AnyHardCode.IsUniform P ∧
+    (∀ (x : (s : AnyHardCode.Shape) × s.Code), Cryptography.Protocol.error (P x) ≤ 1 / 2 ^ x.fst.n) ∧
+      AnyHardCode.Statements.MachineReduction P ∧
+        AnyHardCode.Statements.CircuitReduction P ∧ AnyHardCode.Statements.CrudeBounds P
+'AnyHardCode.one_hard_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.OneHardCode : Prop :=
+∃ P,
+  AnyHardCode.IsUniform P ∧
+    (∀ (x : (s : AnyHardCode.Shape) × s.Code), Cryptography.Protocol.error (P x) ≤ 1 / 2 ^ x.fst.n) ∧
+      (AnyHardCode.Babai →
+        ∃ C,
+          ∀ (s : AnyHardCode.Shape) (x : s.Code) (T : ℝ),
+            AnyHardCode.Hard x T →
+              ∀ (S : ℕ) (η : ℝ),
+                AnyHardCode.Broken (P ⟨s, x⟩) S η → T < ↑S * ↑s.p ^ C / η ^ 2 + 2 ^ Real.logb 2 ↑s.p ^ C)
+'AnyHardCode.quantum_eavesdroppers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.QuantumEavesdroppers : Prop :=
+AnyHardCode.Babai →
+  ∀ (P : (s : AnyHardCode.Shape) × s.Code → AnyHardCode.BitAgreement),
+    AnyHardCode.Statements.MachineReduction P →
+      ∀ (advice : Shared.Quantum.Advice),
+        ∃ C,
+          ∀ (s : AnyHardCode.Shape) (x : s.Code) (T : ℝ),
+            AnyHardCode.QuantumHard advice x T →
+              ∀ (S : ℕ) (η : ℝ),
+                AnyHardCode.QuantumBroken advice (P ⟨s, x⟩) S η → T < ↑S * ↑s.p ^ C / η ^ 2 + 2 ^ Real.logb 2 ↑s.p ^ C
+'AnyHardCode.sampled_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.SampledCodes : Prop :=
+∀ (D : ℕ → Law ((s : AnyHardCode.Shape) × s.Code)) (b : ℕ),
+  Cryptography.Samplable D →
+    (∀ n ≥ 2, ∀ x ∈ (D n).support, x.fst.n = n) →
+      ∃ P,
+        AnyHardCode.IsUniform P ∧
+          (∀ᶠ (n : ℕ) in Filter.atTop, Cryptography.Protocol.error (P n) ≤ 2 * ↑n ^ (b + 1) / 2 ^ n) ∧
+            (AnyHardCode.Babai →
+              ∃ C,
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  ∀ (T : ℕ),
+                    AnyHardCode.WeaklyHard (D n) T (1 / ↑n ^ b) →
+                      ∀ (S : ℕ) (η : ℝ),
+                        AnyHardCode.Broken (P n) S η →
+                          1 / 2 ^ n ≤ η → ↑T < ↑S * ↑n ^ C / η ^ 3 + 2 ^ Real.logb 2 ↑n ^ C)
+'AnyHardCode.key_agreement_from_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.KeyAgreementFromCodes : Prop :=
+AnyHardCode.Babai →
+  ∀ (D : ℕ → Law ((s : AnyHardCode.Shape) × s.Code)) (b : ℕ),
+    Cryptography.Samplable D →
+      (∀ n ≥ 2, ∀ x ∈ (D n).support, x.fst.n = n) →
+        (∀ (c : ℕ), ∀ᶠ (n : ℕ) in Filter.atTop, AnyHardCode.WeaklyHard (D n) (2 ^ Nat.log 2 n ^ c) (1 / ↑n ^ b)) →
+          Cryptography.KeyAgreementExists Cryptography.Polynomially
+'AnyHardCode.secure_protocol_or_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.SecureProtocolOrSolver : Prop :=
+AnyHardCode.Maroti →
+  AnyHardCode.BabaiForStrings →
+    ∃ P,
+      AnyHardCode.IsUniform P ∧
+        ∀ (F : Type) [inst : Field F] [Finite F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (b : ℕ),
+          ∃ C,
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ (X : Type) [inst_4 : Complexity.Bits X] [Complexity.Faithful X]
+                [inst_6 : MulAction (↥(AnyHardCode.Mon F n))ᵐᵒᵖ X],
+                AnyHardCode.EfficientAction (↥(AnyHardCode.Mon F n)) X (n ^ b) (AnyHardCode.quasiPoly b n) →
+                  ∀ S ≥ 2,
+                    ∀ ℓ ≥ AnyHardCode.quasiPoly C n * Nat.log 2 S ^ C,
+                      AnyHardCode.Statements.EavesdropperSolvesSearch P (↥(AnyHardCode.Mon F n)) X S ℓ ((S * ℓ) ^ C) ∧
+                        AnyHardCode.Statements.SecureOrSolvable P (↥(AnyHardCode.Mon F n)) X S ℓ ((S * ℓ) ^ C)
+'AnyHardCode.one_hard_code_with_advice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.OneHardCodeWithAdvice : Prop :=
+AnyHardCode.Maroti →
+  AnyHardCode.BabaiForStrings →
+    AnyHardCode.Luks →
+      ∃ P,
+        AnyHardCode.IsUniform P ∧
+          ∀ (F : Type) [inst : Field F] [Finite F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+            ∃ C,
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ (x : AnyHardCode.Mat F n) (S : ℕ),
+                  2 ≤ S →
+                    AnyHardCode.Hard x (↑S ^ C * ↑(AnyHardCode.quasiPoly C n)) →
+                      ∃ z,
+                        List.length z ≤ AnyHardCode.quasiPoly C n * Nat.log 2 S ^ C ∧
+                          Cryptography.Protocol.error (P z) ≤ 1 / ↑S ∧
+                            ∀ (E : AnyHardCode.Eve), E.HasSize S → E.advantage (P z) ≤ 1 / ↑S
+'AnyHardCode.key_agreement_from_worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.KeyAgreementFromWorstCase : Prop :=
+AnyHardCode.Maroti →
+  AnyHardCode.BabaiForStrings →
+    AnyHardCode.Luks →
+      ∀ (F : Type) [inst : Field F] [Finite F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+        (∀ (C : ℕ),
+            ∃ᶠ (n : ℕ) in Filter.atTop,
+              ¬Complexity.HasCirc (fun x => decide (∃ h, AnyHardCode.Unmasks x.1 x.2 h)) (AnyHardCode.quasiPoly C n)) →
+          AnyHardCode.AuxiliaryInputKeyAgreement
+'AnyHardCode.exponentially_hard_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AnyHardCode.Statements.ExponentiallyHardCode : Prop :=
+∀ (F : Type) [inst : Field F] [Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (c c' : ℝ),
+  0 < c' →
+    c' < c →
+      ∃ C P,
+        AnyHardCode.IsUniform P ∧
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∀ (x : AnyHardCode.Mat F n),
+              ∀ l ∈ Finset.Icc 1 n,
+                ∀ σ ∈ Finset.Icc 1 n,
+                  have Q := P (⟨n, x⟩, l, σ);
+                  ↑Q.messages ≤ ↑n ^ 2 * Real.logb 2 ↑n ^ C ∧
+                    AnyHardCode.SendsAtMost Q (↑l * ↑σ * ↑n ^ 6.5 * Real.logb 2 ↑n ^ C) ∧
+                      Cryptography.Protocol.error Q ≤ 1 / 2 ^ l ∧
+                        (AnyHardCode.Hard x (2 ^ (c * ↑n)) →
+                          ∀ (S : ℕ) (η : ℝ), AnyHardCode.Broken Q S η → 1 / 2 ^ σ ≤ η → 2 ^ (c' * ↑n) < ↑S / η ^ 2)

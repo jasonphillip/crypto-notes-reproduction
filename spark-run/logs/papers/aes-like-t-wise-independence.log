@@ -1,0 +1,106 @@
+# 2026-12-23T02:07:22Z  check.py aes-like-t-wise-independence  JOBS=4
+OK AESIndependence.InversionColumn.Spans 4s
+OK AESIndependence.Columns.Graph 5s
+OK AESIndependence.Word.CountingZeros 7s
+OK AESIndependence.Word.GaussSums 8s
+OK AESIndependence.InversionColumn.Degree 5s
+OK AESIndependence.Columns.Euler 4s
+OK AESIndependence.Word.JucysMurphy 8s
+OK AESIndependence.Word.ProjectiveLine 6s
+OK AESIndependence.InversionColumn.OneEquation 6s
+OK AESIndependence.InversionColumn.Notation 3s
+OK AESIndependence.Angles.CommutingFamilies 7s
+OK AESIndependence.InversionColumn.Randomising 4s
+OK AESIndependence.Columns.Visits 3s
+OK AESIndependence.Word.Extension 3s
+OK AESIndependence.Columns.Orientation 3s
+OK AESIndependence.Columns.Words 5s
+OK AESIndependence.InversionColumn.Additions 5s
+OK AESIndependence.Word.Orderings 5s
+OK AESIndependence.Word.ManyInputs 6s
+OK AESIndependence.Word.SpectralGap 5s
+OK AESIndependence.Columns.Steps 3s
+OK AESIndependence.Angles.Spreading 4s
+OK AESIndependence.InversionColumn.ZeroEntry 5s
+OK AESIndependence.InversionColumn.Reduction 4s
+OK AESIndependence.InversionColumn.Directions 5s
+OK AESIndependence.InversionColumn.Torus 4s
+OK AESIndependence.Definitions.AES 3s
+OK AESIndependence.Rounds.Halving 5s
+OK AESIndependence.InversionColumn.FourCycle 5s
+OK AESIndependence.Word.Slowest 5s
+OK AESIndependence.Word.FewInputs 4s
+OK AESIndependence.Rounds.Probabilities 4s
+OK AESIndependence.InversionColumn.ThreeWords 5s
+OK AESIndependence.Statements 5s
+OK AESIndependence.Columns 7s
+OK AESIndependence.Word.Generation 4s
+OK AESIndependence.Rounds.SuperBox 5s
+OK AESIndependence.InversionColumn.TwoWords 4s
+OK AESIndependence.InversionColumn.Remainder 6s
+OK AESIndependence.Word 6s
+OK AESIndependence.InversionColumn.Estimates 3s
+OK AESIndependence.Theorems.Setting 5s
+OK AESIndependence.InversionColumn.Forms 6s
+OK AESIndependence.Examples 3s
+OK AESIndependence.AES.Field 5s
+OK AESIndependence.Theorems.AnySBox 4s
+OK AESIndependence.Theorems.Limits 4s
+OK AESIndependence.InversionColumn 6s
+OK AESIndependence.AES.Design 5s
+OK AESIndependence.AES.TestVector 6s
+OK AESIndependence.Theorems.Inversion 4s
+OK AESIndependence.Toy 4s
+OK AESIndependence.AES.Relabelling 4s
+OK AESIndependence.Theorems.FewInputs 5s
+OK AESIndependence.Main 3s
+OK AESIndependence.Sanity 5s
+built 149 of 149 modules
+OK Shared.Probability.Definitions 3s
+OK AESIndependence.Definitions.AES 2s
+OK AESIndependence.Definitions.Independence 2s
+OK Shared.Cryptography.Definitions.Queries 2s
+OK AESIndependence.Definitions.AESLike 3s
+OK AESIndependence.Statements 3s
+built 6 of 6 modules
+TRUSTED 4 files, 362 lines
+LIBRARY 2 files, 287 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS AESIndependence.aes_is_almost_independent : AESIndependence.AESIsAlmostIndependent (1579 declarations replayed)
+PASS AESIndependence.aes_round_counts : AESIndependence.AESRoundCounts (290 declarations replayed)
+PASS AESIndependence.aes_halves_bias : AESIndependence.AESHalvesBias (2 declarations replayed)
+PASS AESIndependence.aes_resists_adaptive_queries : AESIndependence.AESResistsAdaptiveQueries (59 declarations replayed)
+PASS AESIndependence.aes_range_is_largest : AESIndependence.AESRangeIsLargest (10 declarations replayed)
+PASS AESIndependence.aes_needs_linearly_many_rounds : AESIndependence.AESNeedsLinearlyManyRounds (44 declarations replayed)
+PASS AESIndependence.aes_limits_in_statistical_distance : AESIndependence.AESLimitsInStatisticalDistance (17 declarations replayed)
+PASS AESIndependence.general_sboxes : AESIndependence.GeneralSBoxes (97 declarations replayed)
+PASS AESIndependence.inversion_all_inputs : AESIndependence.InversionAllInputs (123 declarations replayed)
+PASS AESIndependence.inversion_few_inputs : AESIndependence.InversionFewInputs (12 declarations replayed)
+PASS AESIndependence.inversion_four_bytes : AESIndependence.InversionFourBytes (4 declarations replayed)
+PASS AESIndependence.three_inputs : AESIndependence.ThreeInputs (3 declarations replayed)
+PASS AESIndependence.lower_bounds : AESIndependence.LowerBounds (0 declarations replayed)
+PASS AESIndependence.range_is_largest : AESIndependence.RangeIsLargest (5 declarations replayed)
+PASS AESIndependence.mds_has_invertible_blocks : AESIndependence.MDSHasInvertibleBlocks (2 declarations replayed)
+PASS AESIndependence.gap_iff_generation : AESIndependence.GapIffGeneration (3 declarations replayed)
+PASS AESIndependence.gap_of_inversion : AESIndependence.GapOfInversion (0 declarations replayed)
+PROOF-ONLY AESIndependence.AES.test_vector [2 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY AESIndependence.AES.inversionBased [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AESIndependence.exists_inversionBased (22 declarations replayed)
+PROOF-ONLY AESIndependence.generation_of_inversion (2 declarations replayed)
+PROOF-ONLY AESIndependence.exists_generalSBoxes (1 declarations replayed)
+PROOF-ONLY AESIndependence.not_invertibleBlocks_refl (2 declarations replayed)
+PROOF-ONLY AESIndependence.not_connected_one (2 declarations replayed)
+PROOF-ONLY AESIndependence.not_generation_linear (2 declarations replayed)
+PROOF-ONLY AESIndependence.not_close_of_shuffle_one (4 declarations replayed)
+PROOF-ONLY AESIndependence.not_close_of_linear (1 declarations replayed)
+PROOF-ONLY AESIndependence.limits_for_attackers (6 declarations replayed)
+PROOF-ONLY AESIndependence.sends_uniformPermutation (0 declarations replayed)
+PROOF-ONLY AESIndependence.ShrinksBias.pointwiseClose (0 declarations replayed)
+PROOF-ONLY AESIndependence.mixes_of_spectralGap [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AESIndependence.HasGap.affine [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AESIndependence.cosLE_toy [14 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 38ec98cb6d55e4d9 passed

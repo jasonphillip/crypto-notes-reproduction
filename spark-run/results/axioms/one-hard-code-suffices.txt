@@ -1,0 +1,47 @@
+# lean exit status 0
+# theorems asked: 6
+'OneHardCode.one_hard_code_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneHardCode.OneHardCodeSuffices : Prop :=
+∀ (a : ℝ), 0 < a → a < 1 → OneHardCode.VeryHardCodeExists a → OneHardCode.RandomCodesAreHard
+'OneHardCode.some_lengths_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneHardCode.SomeLengthsSuffice : Prop :=
+∀ (a c c' : ℝ) (B : ℕ),
+  0 < a →
+    a < 1 →
+      0 < c →
+        (∀ᶠ (N : ℕ) in Filter.atTop, ∃ N', N ≤ N' ∧ N' ≤ B * N ∧ OneHardCode.VeryHardCodeOfLength a c c' N') →
+          OneHardCode.RandomCodesAreHard
+'OneHardCode.fewer_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneHardCode.FewerErrors : Prop :=
+∀ (a c : ℝ),
+  0 < a →
+    a < 1 →
+      0 < c →
+        (∀ᶠ (N : ℕ) in Filter.atTop,
+            OneHardCode.WithBitsOfSecurity (c * ↑N ^ a) (OneHardCode.RandomCodeIsHard N (N / 2) ⌈↑N ^ a⌉₊)) →
+          OneHardCode.RandomCodesAreHard ∧
+            ∀ (δ : ℝ),
+              0 < δ →
+                Cryptography.Polynomially fun n S ε =>
+                  ∀ (t : ℕ), ↑n ^ δ ≤ ↑t → t ≤ n / 2 → OneHardCode.RandomCodeIsHard n (n / 2) t S ε
+'OneHardCode.worst_case_code_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneHardCode.WorstCaseCodeSuffices : Prop :=
+∀ (a γ c C : ℝ),
+  0 < a →
+    a < 1 →
+      0 < γ →
+        0 < c →
+          (∀ᶠ (N : ℕ) in Filter.atTop,
+              OneHardCode.WorstCaseCodeIsHard N (γ * ↑N) (↑N ^ (a - 1)) ⌊2 ^ (c * ↑N ^ a)⌋₊ (↑N ^ (-C))) →
+            OneHardCode.VeryHardCodeExists a ∧ OneHardCode.RandomCodesAreHard
+'OneHardCode.encryption_from_one_hard_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneHardCode.EncryptionFromOneHardCode : Prop :=
+∀ (a : ℝ), 0 < a → a < 1 → OneHardCode.VeryHardCodeExists a → Cryptography.EncryptionExists Cryptography.Polynomially
+'OneHardCode.sampled_errors_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneHardCode.SampledErrorsSuffice : Prop :=
+∀ (a c c' : ℝ) (c₀ B : ℕ),
+  0 < a →
+    a < 1 →
+      0 < c →
+        (∀ᶠ (N : ℕ) in Filter.atTop, ∃ N', N ≤ N' ∧ N' ≤ B * N ∧ OneHardCode.SampledCodeOfLength a c c' c₀ N') →
+          OneHardCode.RandomCodesAreHard

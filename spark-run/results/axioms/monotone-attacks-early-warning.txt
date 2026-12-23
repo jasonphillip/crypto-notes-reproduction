@@ -1,0 +1,264 @@
+# lean exit status 0
+# theorems asked: 38
+'EarlyWarning.prange_is_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.PrangeIsMonotone : Prop :=
+∀ (coins : Law (EarlyWarning.Row ↪ EarlyWarning.Position)),
+  (EarlyWarning.decoding coins).IsMonotone EarlyWarning.prange 384 (1 / 2 ^ 15)
+'EarlyWarning.stern_is_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.SternIsMonotone : Prop :=
+(∀ (s : EarlyWarning.Split) (p : ℕ) (coins : Law (Equiv.Perm EarlyWarning.Position)) (σ : ℝ),
+    2 ^ (-σ) ≤ EarlyWarning.density (s.pattern p) EarlyWarning.t →
+      (EarlyWarning.decoding coins).IsMonotone
+        (fun x =>
+          match x with
+          | (H, y, π) => EarlyWarning.stern p (H, y, s.permute π))
+        (σ + 1 / 2 ^ 15) (1 / 2 ^ 15)) ∧
+  ∃ s, s.window.card = 2 ∧ 2 ^ (-369) ≤ EarlyWarning.density (s.pattern 1) EarlyWarning.t
+'EarlyWarning.fewer_errors_are_easier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.FewerErrorsAreEasier : Prop :=
+∀ (Ω : Type) [inst : Finite Ω] [inst_1 : Nonempty Ω] (S : Set (List Ω)),
+  EarlyWarning.DownwardClosed S →
+    ∀ (v n : ℕ), 1 ≤ v → v ≤ n → EarlyWarning.density S n ^ (↑v / ↑n) ≤ EarlyWarning.density S v
+'EarlyWarning.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.Scaling : Prop :=
+∀ (Ω Setup Input Output : Type) [inst : Finite Ω] [inst_1 : Nonempty Ω] (P : EarlyWarning.Problem Ω Setup Input Output)
+  (A : Input → Output) (s a : ℝ),
+  P.IsMonotone A s a → ∀ (v : ℕ), 1 ≤ v → v ≤ EarlyWarning.t → 2 ^ (-a - (s - a) / ↑EarlyWarning.t * ↑v) ≤ P.success A v
+'EarlyWarning.splitting_warns' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.SplittingWarns : Prop :=
+∀ (Ω Setup Input Output : Type) [inst : Finite Ω] [inst_1 : Nonempty Ω] (P : EarlyWarning.Problem Ω Setup Input Output)
+  (A : Input → Output) (s a : ℝ),
+  P.IsMonotone A s a →
+    ∀ (plan : EarlyWarning.Plan),
+      plan.IsValid →
+        ((binomial plan.N (2 ^ (-a) * EarlyWarning.survival ((s - a) / ↑EarlyWarning.t) 0 plan.generations)).pr fun x =>
+            plan.N₀ ≤ x) ≤
+          EarlyWarning.warns (P.splittingTest plan) A
+'EarlyWarning.warns_at_178' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.WarnsAt178 : Prop :=
+∀ (Coins : Type) (coins : Law Coins),
+  (EarlyWarning.decoding coins).Attains ((EarlyWarning.decoding coins).splittingTest EarlyWarning.mainPlan) 60 40.5 178
+'EarlyWarning.warns_at_178_if_faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.WarnsAt178IfFaster : Prop :=
+∀ (g : ℝ),
+  0 ≤ g →
+    g ≤ 40.5 →
+      ∃ plan,
+        plan.IsValid ∧
+          plan.N + plan.B ≤ 2 ^ 30 ∧
+            ∀ (Coins : Type) (coins : Law Coins),
+              (EarlyWarning.decoding coins).Attains ((EarlyWarning.decoding coins).splittingTest plan) 60 g 178
+'EarlyWarning.detection_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.DetectionLevels : Prop :=
+∀ (Coins : Type) (coins : Law Coins)
+  (test :
+    EarlyWarning.Test (EarlyWarning.ParityCheck × EarlyWarning.Syndrome × Coins) (Option EarlyWarning.ErrorVector))
+  (g level : ℝ),
+  (test, g, level) ∈ EarlyWarning.tableOfLevels coins → (EarlyWarning.decoding coins).Attains test 60 g level
+'EarlyWarning.levels_for_uneven_luck' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.LevelsForUnevenLuck : Prop :=
+∀ (Coins : Type) (coins : Law Coins) (A : EarlyWarning.Decoder Coins),
+  have P := EarlyWarning.decoding coins;
+  (P.IsMonotone A (134 - 40.5) 1 →
+      EarlyWarning.Detects (P.challengeTest (EarlyWarning.affordableCalls 60 40.5) 62 6) A) ∧
+    (P.IsMonotone A (171 - 40.5) 1 → EarlyWarning.Detects (P.splittingTest EarlyWarning.mainPlan) A)
+'EarlyWarning.levels_with_larger_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.LevelsWithLargerBudget : Prop :=
+∃ N v N₀ plan,
+  plan.IsValid ∧
+    ∀ (Coins : Type) (coins : Law Coins),
+      have P := EarlyWarning.decoding coins;
+      P.Attains (P.challengeTest N v N₀) 70 40.5 178 ∧ P.Attains (P.splittingTest plan) 70 49 178
+'EarlyWarning.black_box_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.BlackBoxLimit : Prop :=
+∀ (Coins : Type) (coins : Law Coins) (g : ℝ) (b : ℕ),
+  1 ≤ g →
+    g ≤ 60 →
+      1 ≤ b →
+        b ≤ 2 * EarlyWarning.k →
+          have β := ↑b / (2 * ↑EarlyWarning.k);
+          ∀
+            (test :
+              EarlyWarning.Test (EarlyWarning.ParityCheck × EarlyWarning.Syndrome × Coins)
+                (Option EarlyWarning.ErrorVector)),
+            (EarlyWarning.decoding coins).IsSound test 60 g →
+              ∃ A,
+                (EarlyWarning.decoding coins).MonotoneWorkFactorLE A g (g + 1e-3 - ↑EarlyWarning.t * Real.logb 2 β) ∧
+                  EarlyWarning.warns test A ≤ 1 / 2 ^ 20 + 2 ^ (60 - g) * β ^ (⌊g⌋₊ + 1)
+'EarlyWarning.unattainable_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.UnattainableLevels : Prop :=
+∀ (Coins : Type) (coins : Law Coins)
+  (test :
+    EarlyWarning.Test (EarlyWarning.ParityCheck × EarlyWarning.Syndrome × Coins) (Option EarlyWarning.ErrorVector)),
+  have P := EarlyWarning.decoding coins;
+  ¬P.Attains test 60 40.5 224 ∧ ¬P.Attains test 60 44 181 ∧ ∀ (g : ℝ), 46 ≤ g → g ≤ 161 → ¬P.Attains test 60 g 162
+'EarlyWarning.merge_tree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.MergeTreeBound : Prop :=
+∀ (Coins : Type) (coins : Law Coins) (A : EarlyWarning.Decoder Coins) (H : EarlyWarning.ParityCheck) (v d : ℕ) (T : ℝ),
+  EarlyWarning.MergesLists coins A H v d T →
+    (coins.ex fun c => (EarlyWarning.χ v).pr fun e => A (H, Matrix.mulVec H e, c) = some e) ≤
+      T / 2 * ‖WithLp.toLp (1 + 1 / ↑d) (EarlyWarning.firstEntries v).mass‖
+'EarlyWarning.merge_trees_are_within_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.MergeTreesAreWithinBaseline : Prop :=
+∀ (Coins : Type) (coins : Law Coins) (A : EarlyWarning.Decoder Coins) (g : ℝ),
+  have P := EarlyWarning.decoding coins;
+  (EarlyWarning.IsMergeTreeDecoder coins A 2 (2 ^ g) →
+      P.success A EarlyWarning.t ≤ 2 ^ g / 2 ^ 384 ∧ P.WithinBaseline A g) ∧
+    (EarlyWarning.IsMergeTreeDecoder coins A 3 (2 ^ g) →
+      P.success A EarlyWarning.t ≤ 2 ^ g / 2 ^ 382 ∧ ∀ v ≤ 170, P.success A v ≤ 2 ^ (g - ↑v))
+'EarlyWarning.quiet_on_merge_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.QuietOnMergeTrees : Prop :=
+∀ (Coins : Type) (coins : Law Coins)
+  (test :
+    EarlyWarning.Test (EarlyWarning.ParityCheck × EarlyWarning.Syndrome × Coins) (Option EarlyWarning.ErrorVector))
+  (g level : ℝ),
+  (test, g, level) ∈ EarlyWarning.tableOfLevels coins →
+    ∀ (A : EarlyWarning.Decoder Coins),
+      EarlyWarning.IsMergeTreeDecoder coins A 3 (2 ^ g) → EarlyWarning.IsQuietOn test A
+'EarlyWarning.attempt_succeeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.AttemptSucceeds : Prop :=
+(∀ (O : EarlyWarning.Hashes), 0.863 ≤ (EarlyWarning.attempt O).pr fun a => a.recovered = some a.secret) ∧
+  (((unif EarlyWarning.Hashes).bind EarlyWarning.attempt).pr fun a =>
+      a.succeeded = true ∧ a.recovered ≠ some a.secret) ≤
+    1 / 2 ^ 512
+'EarlyWarning.parties_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.PartiesAgree : Prop :=
+(((unif EarlyWarning.Hashes).bind EarlyWarning.exchange).pr fun run => ¬∃ a ∈ run, a.recipientKey = some a.senderKey) <
+    1 / 2 ^ 286 ∧
+  (((unif EarlyWarning.Hashes).bind EarlyWarning.exchange).ex fun run => ↑run.length) ≤ 1.16
+'EarlyWarning.message_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.MessageSizes : Prop :=
+EarlyWarning.TakesBytes EarlyWarning.PublicKey 983072 ∧ EarlyWarning.TakesBytes EarlyWarning.Ciphertext 983554
+'EarlyWarning.security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.Security : Prop :=
+∀ (ops : Set (ℕ → ℕ → ℕ)),
+  EarlyWarning.DecodingCosts ops (2 ^ 162) →
+    ∀ (A : EarlyWarning.Hashes → EarlyWarning.View → Law Bool) (T : ℝ),
+      2 ^ 38 ≤ T → EarlyWarning.RunsWithHashes ops A T → EarlyWarning.advantage A ≤ T / 2 ^ 128
+'EarlyWarning.test_on_the_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.TestOnTheExchange : Prop :=
+∀ (Coins : Type) (coins : Law Coins),
+  have test := (EarlyWarning.messageRecovery coins).splittingTest EarlyWarning.exchangePlan;
+  EarlyWarning.Procedure.CallsAtMost test (EarlyWarning.affordableCalls 60 40.5) ∧
+    ∀ (A : EarlyWarning.RecoveryAttack Coins),
+      ((EarlyWarning.messageRecovery coins).MonotoneWorkFactorLE A 40.5 167 → EarlyWarning.Detects test A) ∧
+        ∀ (ops : Set (ℕ → ℕ → ℕ)),
+          EarlyWarning.RunsWithHashes ops (fun O messages => coins.map fun c => A (O, messages, c)) (2 ^ 40.5) →
+            ¬EarlyWarning.IsQuietOn test A →
+              ∃ v ≤ 120,
+                ∃ D, EarlyWarning.RunsIn ops D (2 ^ 40.5 + 2 ^ 37) ∧ 2 ^ (40.5 - ↑v) < EarlyWarning.distinguishes D v
+'EarlyWarning.prange_merges_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.PrangeMergesLists : Prop :=
+∀ (coins : Law (EarlyWarning.Row ↪ EarlyWarning.Position)),
+  EarlyWarning.IsMergeTreeDecoder coins EarlyWarning.prange 1 3 ∧
+    EarlyWarning.IsQuietOn ((EarlyWarning.decoding coins).splittingTest EarlyWarning.mainPlan) EarlyWarning.prange
+'EarlyWarning.stern_merges_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.SternMergesLists : Prop :=
+∀ (coins : Law EarlyWarning.Split),
+  (∀ (p : ℕ), EarlyWarning.IsMergeTreeDecoder coins (EarlyWarning.stern p) 1 (2 ^ (32 * p + 2))) ∧
+    EarlyWarning.IsQuietOn ((EarlyWarning.decoding coins).splittingTest EarlyWarning.mainPlan) (EarlyWarning.stern 1)
+'EarlyWarning.strong_monotone_decoders_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.StrongMonotoneDecodersExist : Prop :=
+∀ (Coins : Type) (coins : Law Coins), ∃ A, (EarlyWarning.decoding coins).MonotoneWorkFactorLE A 40.5 178
+'EarlyWarning.strong_monotone_recovery_attacks_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.StrongMonotoneRecoveryAttacksExist : Prop :=
+∀ (Coins : Type) (coins : Law Coins), ∃ A, (EarlyWarning.messageRecovery coins).MonotoneWorkFactorLE A 40.5 167
+'EarlyWarning.recovery_at_full_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.RecoveryAtFullSize : Prop :=
+∀ (Coins : Type) (coins : Law Coins) (A : EarlyWarning.RecoveryAttack Coins),
+  (EarlyWarning.messageRecovery coins).success A EarlyWarning.t =
+    (unif EarlyWarning.Hashes).ex fun O =>
+      (EarlyWarning.attempt O).ex fun a => coins.pr fun c => A (O, (a.pk, a.ct), c) = a.secret
+'EarlyWarning.monotone_work_factor_is_a_work_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.MonotoneWorkFactorIsAWorkFactor : Prop :=
+∀ (ops : Set (ℕ → ℕ → ℕ)) (Coins : Type) (coins : Law Coins) (A : EarlyWarning.Decoder Coins) (g c : ℝ),
+  EarlyWarning.RunsIn ops (fun x => coins.map fun r => (A (x.1, x.2, r)).getD 0) (2 ^ g) →
+    (EarlyWarning.decoding coins).MonotoneWorkFactorLE A g c → c < 162 → ¬EarlyWarning.DecodingCosts ops (2 ^ 162)
+'EarlyWarning.hardness_depends_on_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.HardnessDependsOnCost : Prop :=
+∀ (ops : Set (ℕ → ℕ → ℕ)), EarlyWarning.DecodingCosts ops (2 ^ 16) ∧ ¬EarlyWarning.DecodingCosts ops (2 ^ 401)
+'EarlyWarning.guessing_does_not_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.GuessingDoesNotDecode : Prop :=
+∀ (guess : EarlyWarning.ParityCheck → Law EarlyWarning.ErrorVector),
+  (EarlyWarning.decodes fun x => guess x.1) ≤ 1 / 2 ^ 383
+'EarlyWarning.programs_read_few_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.ProgramsReadFewWords : Prop :=
+∀ (ops : Set (ℕ → ℕ → ℕ)) (α β : Type) [inst : EarlyWarning.Words α] [inst_1 : EarlyWarning.Words β] (A : α → Law β)
+  (T : ℝ),
+  EarlyWarning.RunsIn ops A T →
+    ∃ places,
+      ↑places.card ≤ 3 * T ∧
+        ∀ (x y : α), (∀ p ∈ places, EarlyWarning.Words.write x p = EarlyWarning.Words.write y p) → A x = A y
+'EarlyWarning.honest_parties_are_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.HonestPartiesAreEfficient : Prop :=
+EarlyWarning.RunsWithHashes ∅
+    (fun O x =>
+      (unif EarlyWarning.Seed).bind fun seed =>
+        ((EarlyWarning.χ EarlyWarning.t).iid (Fin EarlyWarning.J)).map (EarlyWarning.keyGen O seed))
+    (2 ^ 38) ∧
+  EarlyWarning.RunsWithHashes ∅
+      (fun O pk =>
+        (unif EarlyWarning.Secret).bind fun P =>
+          ((EarlyWarning.χ EarlyWarning.t).iid (Fin EarlyWarning.J)).map (EarlyWarning.encapsulate O pk P))
+      (2 ^ 38) ∧
+    EarlyWarning.RunsWithHashes ∅
+      (fun O x =>
+        have key := EarlyWarning.decapsulate O x.1 x.2.1 x.2.2;
+        Law.pure (key.isSome, key.getD 0))
+      (2 ^ 38)
+'EarlyWarning.game_can_be_won' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.GameCanBeWon : Prop :=
+∃ A, EarlyWarning.RunsWithHashes ∅ A (2 ^ 190) ∧ 0.99 ≤ EarlyWarning.advantage A
+'EarlyWarning.two_properties_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.TwoPropertiesSuffice : Prop :=
+∀ (Ω Setup Input Output : Type) [inst : Finite Ω] [inst_1 : Nonempty Ω] (P : EarlyWarning.Problem Ω Setup Input Output)
+  (A : Input → Output) (S : Setup → Set (List Ω)) (g c : ℝ),
+  have μ := fun ρ => EarlyWarning.density (S ρ) EarlyWarning.t;
+  (∀ (ρ : Setup), EarlyWarning.DownwardClosed (S ρ)) →
+    (∀ (ρ : Setup), ∀ x ∈ S ρ, P.Solves A ρ x) →
+      P.setup.variance μ ≤ (25e-3 * P.setup.ex μ) ^ 2 →
+        g + 1 ≤ c → 2 ^ (g - c) ≤ P.setup.ex μ → P.MonotoneWorkFactorLE A g c
+'EarlyWarning.loops_take_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.LoopsTakeSteps : Prop :=
+have decrement :=
+  EarlyWarning.Instruction.mulAdd ⟨2 ^ 16, EarlyWarning.LoopsTakeSteps._proof_1⟩ (EarlyWarning.Operand.register ())
+    (EarlyWarning.Operand.const 1) (EarlyWarning.Operand.const 65535) ();
+∀ (O : EarlyWarning.noOracles.Oracles) (x : Empty → ℕ) (s : EarlyWarning.State Unit) (T : ℕ),
+  s.register () < 2 ^ 16 →
+    ((∃ μ,
+        EarlyWarning.Runs O x
+          [EarlyWarning.Command.whileDo (EarlyWarning.Operand.register ()) [EarlyWarning.Command.instruction decrement]]
+          s T μ) ↔
+      2 * s.register () + 1 ≤ T)
+'EarlyWarning.hash_is_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.HashIsOneWay : Prop :=
+∀ (ops : Set (ℕ → ℕ → ℕ))
+  (A : EarlyWarning.Hashes → EarlyWarning.Key → Law (EarlyWarning.PublicKey × EarlyWarning.Body × EarlyWarning.Secret))
+  (T : ℝ),
+  EarlyWarning.RunsWithHashes ops A T →
+    ∀ (key : EarlyWarning.Key),
+      ((unif EarlyWarning.Hashes).ex fun O => (A O key).pr fun p => (O.F p).2 = key) ≤ (T + 1) / 2 ^ 256
+'EarlyWarning.prange_is_within_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.PrangeIsWithinBaseline : Prop :=
+∀ (coins : Law (EarlyWarning.Row ↪ EarlyWarning.Position)),
+  (EarlyWarning.decoding coins).WithinBaseline EarlyWarning.prange 40.5 ∧
+    ¬(EarlyWarning.decoding coins).MonotoneWorkFactorLE EarlyWarning.prange 40.5 178
+'EarlyWarning.luck_in_the_coins_hides' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.LuckInTheCoinsHides : Prop :=
+∃ A,
+  have P := EarlyWarning.decoding (unif (Fin 100 → Bool));
+  P.IsMonotone A 101 101 ∧ EarlyWarning.IsQuietOn (P.splittingTest EarlyWarning.mainPlan) A
+'EarlyWarning.harmful_removal_hides' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.HarmfulRemovalHides : Prop :=
+∀ (Coins : Type) (coins : Law Coins),
+  ∃ A,
+    have P := EarlyWarning.decoding coins;
+    0.9999 ≤ P.success A EarlyWarning.t ∧ EarlyWarning.IsQuietOn (P.splittingTest EarlyWarning.mainPlan) A
+'EarlyWarning.recovery_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EarlyWarning.RecoveryIsHard : Prop :=
+∀ (ops : Set (ℕ → ℕ → ℕ)),
+  EarlyWarning.DecodingCosts ops (2 ^ 162) →
+    ∀ (Coins : Type) (coins : Law Coins) (A : EarlyWarning.RecoveryAttack Coins) (T : ℝ),
+      2 ^ 38 ≤ T →
+        EarlyWarning.RunsWithHashes ops (fun O messages => coins.map fun c => A (O, messages, c)) T →
+          (EarlyWarning.messageRecovery coins).success A EarlyWarning.t ≤ T / 2 ^ 128

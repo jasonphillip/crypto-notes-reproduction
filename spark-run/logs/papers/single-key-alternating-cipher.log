@@ -1,0 +1,167 @@
+# 2026-12-23T02:05:44Z  check.py single-key-alternating-cipher  JOBS=4
+OK OneKey.Game.PartialPerm 5s
+OK OneKey.Definitions 5s
+OK Shared.Probability.Concentration.Martingale 6s
+OK Shared.Probability.Matrix.GoldenThompson 10s
+OK OneKey.Ratio.Paths 6s
+OK OneKey.Game.History 6s
+OK OneKey.Game.Advantage 6s
+OK OneKey.Words 6s
+OK OneKey.Counting.Markov 5s
+OK Shared.Probability.Matrix.Azuma 7s
+OK OneKey.Ratio.PathLemma 7s
+OK OneKey.Counting.ChainSystem 4s
+OK OneKey.OnePermutation.Heights 5s
+OK OneKey.Game.Martingale 6s
+OK OneKey.OnePermutation.Routes 6s
+OK OneKey.ThreeRounds.Sample 5s
+OK OneKey.Counting.Quota 6s
+OK OneKey.Counting.Sample 7s
+OK OneKey.OnePermutation.Forest 6s
+OK OneKey.ThreeRounds.Compression 5s
+OK OneKey.Events.MatrixAzuma 6s
+OK OneKey.ThreeRounds.Survival 7s
+OK OneKey.OnePermutation.Weights 5s
+OK OneKey.ThreeRounds.Regime 4s
+OK OneKey.Counting.Compression 6s
+OK OneKey.Events.Discrepancy 6s
+OK OneKey.Counting.Family 8s
+OK OneKey.OnePermutation.Completion 7s
+OK OneKey.Counting.Rates 9s
+OK OneKey.Events.Guessing 10s
+OK OneKey.ThreeRounds.Triples 15s
+OK OneKey.OnePermutation.Cost 11s
+OK OneKey.Events.Chains 4s
+OK OneKey.Events.SumCapture 5s
+OK OneKey.Events.Probes 9s
+OK OneKey.Events.Coincidence 3s
+OK OneKey.OnePermutation.Merge 4s
+OK OneKey.Statements 3s
+OK OneKey.Counting.Spread 5s
+OK OneKey.ThreeRounds.Middle 6s
+OK OneKey.Events.Prediction 4s
+OK OneKey.Events.Codegree 5s
+OK OneKey.Game.HCoefficient 4s
+OK OneKey.Ratio.Composition 4s
+OK OneKey.OnePermutation.HalfEdges 4s
+OK OneKey.OnePermutation.Penalty 4s
+OK OneKey.ThreeRounds.Predictions 5s
+OK OneKey.OnePermutation.Vertices 4s
+OK OneKey.OnePermutation.Success 4s
+OK OneKey.Counting.Induction 4s
+OK OneKey.Events.Typical 6s
+OK OneKey.Cipher 4s
+OK OneKey.Numerics 5s
+OK OneKey.Ratio.RatioLemma 3s
+OK OneKey.OnePermutation.Potential 6s
+OK OneKey.OnePermutation.Start 4s
+OK OneKey.FewKeys 4s
+OK OneKey.OnePermutation.GoodKeys 4s
+OK OneKey.ThreeRounds.Crowded 12s
+OK OneKey.ThreeRounds.Spread 9s
+OK OneKey.Advantage.Codebook 5s
+OK OneKey.ThreeRounds.Bias 5s
+OK OneKey.Advantage.UniformKey 8s
+OK OneKey.Known.Distinguishers 4s
+OK OneKey.ThreeRounds.LengthFour 9s
+OK OneKey.Game.KeyLists 6s
+OK OneKey.Known.RandomQueries 5s
+OK OneKey.Advantage.AnyKey 3s
+OK OneKey.OnePermutation.BadKeys 4s
+OK OneKey.ThreeRounds.ExplicitBound 6s
+OK OneKey.Known.IndependentKeys 7s
+OK OneKey.Known.Slide 4s
+OK OneKey.Advantage.Main 4s
+OK OneKey.OnePermutation.Theorem 5s
+OK OneKey.Known.GenericAttack 7s
+OK OneKey.Known.TryingKeys 3s
+OK OneKey.Known.ManyChains 5s
+OK OneKey.Rotation 3s
+OK OneKey.FullChains 4s
+OK OneKey.ThreeRounds.Table 3s
+OK OneKey.JustAsMany 3s
+OK OneKey.Sanity 5s
+OK OneKey.SumCapture 4s
+OK OneKey.Main 2s
+built 126 of 126 modules
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Queries 2s
+OK OneKey.Definitions 2s
+OK OneKey.Statements 2s
+built 4 of 4 modules
+TRUSTED 2 files, 263 lines
+LIBRARY 2 files, 287 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS OneKey.one_key_suffices : OneKey.OneKeySuffices (1207 declarations replayed)
+PASS OneKey.repeated_key_is_secure : OneKey.RepeatedKeyIsSecure (7 declarations replayed)
+PASS OneKey.explicit_bound : OneKey.ExplicitBound (455 declarations replayed)
+PASS OneKey.real_block_sizes : OneKey.RealBlockSizes (19 declarations replayed)
+PASS OneKey.one_permutation_suffices : OneKey.OnePermutationSuffices (431 declarations replayed)
+PASS OneKey.rotated_key_is_secure : OneKey.RotatedKeyIsSecure (14 declarations replayed)
+PASS OneKey.just_as_many_queries : OneKey.JustAsManyQueries (93 declarations replayed)
+PASS OneKey.main_estimate : OneKey.MainEstimate (21 declarations replayed)
+PASS OneKey.few_keys_have_a_chain : OneKey.FewKeysHaveAChain (3 declarations replayed)
+PASS OneKey.few_keys_have_a_chain_on_128_bits : OneKey.FewKeysHaveAChainOn128Bits (15 declarations replayed)
+PASS OneKey.sum_capture_theorem : OneKey.SumCaptureTheorem (4 declarations replayed)
+PASS OneKey.independent_keys_are_secure : OneKey.IndependentKeysAreSecure (50 declarations replayed)
+PASS OneKey.real_block_sizes_for_independent_keys : OneKey.RealBlockSizesForIndependentKeys (3 declarations replayed)
+PASS OneKey.trade_off_is_optimal : OneKey.TradeOffIsOptimal (0 declarations replayed)
+PASS OneKey.exponent_is_optimal : OneKey.ExponentIsOptimal (0 declarations replayed)
+PASS OneKey.trying_keys_works : OneKey.TryingKeysWorks (11 declarations replayed)
+PASS OneKey.identical_rounds_fall : OneKey.IdenticalRoundsFall (15 declarations replayed)
+PASS OneKey.more_chains_than_keys : OneKey.MoreChainsThanKeys (25 declarations replayed)
+PROOF-ONLY OneKey.keyAlternating_three (1 declarations replayed)
+PROOF-ONLY OneKey.repeatedKey_eq_bijectiveSchedule (1 declarations replayed)
+PROOF-ONLY OneKey.rotate_one (1 declarations replayed)
+PROOF-ONLY OneKey.rotate_apply (0 declarations replayed)
+PROOF-ONLY OneKey.isLinkSet_two (1 declarations replayed)
+PROOF-ONLY OneKey.repeatedKey_has_a_public_sum (9 declarations replayed)
+PROOF-ONLY OneKey.known_keys_fall (1 declarations replayed)
+PROOF-ONLY OneKey.independent_lt_repeated (4 declarations replayed)
+PROOF-ONLY OneKey.not_withstands_repeatedKey (2 declarations replayed)
+PROOF-ONLY OneKey.four_rounds_outlast_three (8 declarations replayed)
+PROOF-ONLY OneKey.identical_rounds_do_not_match (5 declarations replayed)
+PROOF-ONLY OneKey.chain_encrypts (3 declarations replayed)
+PROOF-ONLY OneKey.most_keys_can_have_a_chain (1 declarations replayed)
+PROOF-ONLY OneKey.identity_captures (3 declarations replayed)
+PROOF-ONLY OneKey.Adv_le_iff (0 declarations replayed)
+PROOF-ONLY OneKey.randomized_le_Adv (1 declarations replayed)
+PROOF-ONLY OneKey.Adv_zero (0 declarations replayed)
+PROOF-ONLY OneKey.Adv_le_of_deficit [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.deficit_le_chains [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.path_lemma [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.Events.pr_not_typical [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.pr_many_coincidences (0 declarations replayed)
+PROOF-ONLY OneKey.Events.Increments.azuma [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.sum_capture [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.Events.pr_not_prediction [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.ChainSystem.Typical.card_rich_le [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.Counting.Family.half_uncrowded [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.Counting.Family.le_predictions [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.few_keys_have_many_chains [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.Adv_uniformKey_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.AlmostUniform.Adv_le_of_lists [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.AlmostUniform.Adv_le_of_dominates [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.Adv_le_codebook [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.AlmostUniform.Adv_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.ThreeRounds.compression [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.ThreeRounds.few_triples [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.ThreeRounds.Middle.few_crowded [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.ThreeRounds.Middle.few_spread [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.ThreeRounds.IsPlain.few_keys_have_a_chain [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.uniform_key [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.Events.pr_many_joining [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.RareSums.ex_card_bad_le [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.Good.deficit_le [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.exists_state [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.State.le_weight_of_mem_starts [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.State.le_weight_of_query [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.State.le_success [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.OnePermutation.State.one_sub_risk_le [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneKey.pr_sum_rotatedKey_le (0 declarations replayed)
+PROOF-ONLY OneKey.no_more_queries (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 4a08e551dc66f617 passed

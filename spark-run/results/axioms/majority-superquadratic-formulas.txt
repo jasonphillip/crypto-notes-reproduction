@@ -1,0 +1,201 @@
+# lean exit status 0
+# theorems asked: 30
+'Majority.monotone_formula_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.MonotoneFormulaBound : Prop :=
+∀ (n : ℕ), ↑n ^ (5 / 2) / 1500 ≤ ↑(Majority.Lmon (Majority.majority n))
+'Majority.average_share_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.AverageShareBound : Prop :=
+∀ (n : ℕ) (F : Complexity.DeMorganFormula (Fin n)),
+  F.IsMonotone → F.eval = Majority.majority n → ↑n ^ (3 / 2) / 1500 ≤ ↑F.size / ↑n
+'Majority.quoted_size_is_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.QuotedSizeIsImpossible : Prop :=
+∀ (C : ℝ), ∀ᶠ (n : ℕ) in Filter.atTop, C * ↑n ^ (1 + √2) < ↑(Majority.Lmon (Majority.majority n))
+'Majority.sensitivity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.SensitivityBound : Prop :=
+∀ (n : ℕ) (f : Majority.BoolFn (Fin n)),
+  Monotone f → Majority.score (5 / 2) f ≤ ↑(Majority.Lmon f) ∧ Majority.totalInfluence f ≤ ↑(Majority.Lmon f) ^ (2 / 5)
+'Majority.score_is_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.ScoreIsSubadditive : Prop :=
+∀ (n : ℕ) (f g : Majority.BoolFn (Fin n)),
+  Monotone f →
+    Monotone g →
+      (Majority.score (5 / 2) fun x => f x && g x) ≤ Majority.score (5 / 2) f + Majority.score (5 / 2) g ∧
+        (Majority.score (5 / 2) fun x => f x || g x) ≤ Majority.score (5 / 2) f + Majority.score (5 / 2) g
+'Majority.two_variables_limit_the_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.TwoVariablesLimitTheExponent : Prop :=
+have xor₂ := fun x => x 0 ^^ x 1;
+have and₂ := fun x => x 0 && x 1;
+(∀ q > 2, ↑(Majority.L xor₂) < Majority.score q xor₂) ∧
+  ∀ q > Real.logb 2 6, ↑(Majority.Lmon and₂) < Majority.score q and₂
+'Majority.monotone_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.MonotoneDepthBound : Prop :=
+∀ (n size depth : ℕ),
+  Complexity.InSizeDepth Complexity.GateSet.monotone (Majority.majority n) size depth →
+    2.5 * Real.logb 2 ↑n - 11 ≤ ↑depth
+'Majority.monotone_threshold_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.MonotoneThresholdBound : Prop :=
+∀ (n k : ℕ),
+  1 ≤ k →
+    k ≤ n →
+      have r := min k (n - k + 1);
+      ↑n * ↑r ^ (3 / 2) / 531 ≤ ↑(Majority.Lmon (Majority.threshold n k))
+'Majority.monotone_shrinkage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.MonotoneShrinkage : Prop :=
+∃ C,
+  ∀ (n : ℕ) (f : Majority.BoolFn (Fin n)) (p : ℝ),
+    Monotone f →
+      0 < p →
+        p ≤ 1 →
+          ((Complexity.randomRestriction (Fin n) p).ex fun ρ => ↑(Majority.Lmon (Majority.restrict f ρ))) ≤
+            C * (p ^ (5 / 2) * ↑(Majority.Lmon f) + p * ↑(Majority.Lmon f) ^ (2 / 5))
+'Majority.formula_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.FormulaBound : Prop :=
+∃ c₀ > 0, ∀ (n : ℕ), c₀ * ↑n ^ 2 * Majority.gain n ≤ ↑(Majority.L (Majority.majority n))
+'Majority.parity_shrinkage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.ParityShrinkage : Prop :=
+∃ ε₀ > 0,
+  ∀ (ε : ℝ),
+    0 < ε →
+      ε ≤ ε₀ →
+        have M := 2 ^ ε ^ (-400000);
+        ∀ (n : ℕ) (f : Majority.BoolFn (Fin n)),
+          ∃ p,
+            1 / M ≤ p ∧
+              p ≤ 1 ∧
+                ((Complexity.randomRestriction (Fin n) p).ex fun ρ => ↑(Majority.Lxor (Majority.restrict f ρ))) ≤
+                  ε * p ^ 2 * ↑(Majority.L f) + M
+'Majority.low_weight_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.LowWeightApproximation : Prop :=
+∀ (ι : Type) (F : Complexity.DeMorganFormula ι),
+  F.IsMonotone →
+    ∃ a,
+      ↑a.totalDegree ≤ √(207 * ↑F.size) ∧
+        Majority.weight a ≤ 2 ^ (55 * √↑F.size) ∧
+          ∀ (z : ι → Bool),
+            have value := (MvPolynomial.eval (cubePoint z)) a;
+            0 ≤ value ∧ value ≤ 1 ∧ |value - if F.eval z = true then 1 else 0| ≤ 1 / 3
+'Majority.quadratic_with_parity_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.QuadraticWithParityLeaves : Prop :=
+∃ c₂ > 0,
+  ∀ (n k : ℕ) (f : Majority.BoolFn (Fin n)),
+    1 ≤ k →
+      k < n →
+        Majority.JumpsAt f k →
+          have r := min k (n - k);
+          c₂ * ↑r ^ 2 ≤ ↑(Majority.Lxor f)
+'Majority.jump_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.JumpBound : Prop :=
+∃ c₀ > 0,
+  ∀ (n k : ℕ) (f : Majority.BoolFn (Fin n)),
+    1 ≤ k →
+      k < n →
+        Majority.JumpsAt f k →
+          have r := min k (n - k);
+          c₀ * ↑n * ↑r * Majority.gain r ≤ ↑(Majority.L f)
+'Majority.counting_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.CountingBound : Prop :=
+∃ c₀ > 0, ∀ q ≥ 3, ∀ᶠ (n : ℕ) in Filter.atTop, c₀ * ↑n ^ 2 * Majority.gain n ≤ ↑(Majority.L (Majority.divisible n q))
+'Majority.most_symmetric_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.MostSymmetricFunctions : Prop :=
+∃ c₀ > 0,
+  ∃ c₁ > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ((unif (Fin (n + 1) → Bool)).pr fun v => ↑(Majority.L (Majority.symmetricFn v)) < c₀ * ↑n ^ 2 * Majority.gain n) ≤
+        2 ^ (-c₁ * ↑n)
+'Majority.second_bit_is_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.SecondBitIsEasy : Prop :=
+(∀ (n k : ℕ), Majority.JumpsAt (Majority.secondBit n) k) ∧
+  ∃ C, ∀ (n : ℕ), ↑(Majority.L (Majority.secondBit n)) ≤ C * ↑n ^ 2 * Real.logb 2 ↑n ^ 2
+'Majority.some_function_resists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.SomeFunctionResists : Prop :=
+∃ c > 0,
+  ∀ (p₀ p₁ A : ℝ),
+    0 < p₀ →
+      p₀ ≤ p₁ →
+        p₁ ≤ 1 →
+          ∃ n f,
+            ∀ (p : ℝ),
+              p₀ ≤ p →
+                p ≤ p₁ →
+                  c / (1 + Real.logb 2 (p₁ / p₀)) * p ^ 2 * ↑(Majority.L f) + A <
+                    (Complexity.randomRestriction (Fin n) p).ex fun ρ => ↑(Majority.Lxor (Majority.restrict f ρ))
+'Majority.monotone_circuit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.MonotoneCircuitBound : Prop :=
+∀ ε > 0,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (size : ℕ),
+      Complexity.InSize Complexity.GateSet.monotone (Majority.majority n) size →
+        (1 / 2 - ε) * ↑n * Real.logb 2 (Real.logb 2 ↑n) ≤ ↑size
+'Majority.threshold_circuit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.ThresholdCircuitBound : Prop :=
+∀ (n k ℓ ν : ℕ) (f : Majority.BoolFn (Fin n)) (C : Complexity.Circuit (Fin n) Unit),
+  Majority.IsGapThreshold f k ℓ →
+    C.Over Majority.andOrNot →
+      Majority.negations C ≤ ν →
+        Majority.Computes C f →
+          have μ := max ℓ (2 ^ ν);
+          have d := Real.logb 2 (Real.logb 2 (↑k / ↑μ));
+          1 ≤ ℓ → 4 * μ ≤ k → 2 * k ≤ n + ℓ → (↑n - ↑k) * (d - 2 * Real.logb 2 d - 10) ≤ ↑C.size
+'Majority.alternation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.AlternationBound : Prop :=
+∀ (n k ℓ : ℕ) (f : Majority.BoolFn (Fin n)) (C : Complexity.Circuit (Fin n) Unit),
+  Majority.IsGapThreshold f k ℓ →
+    C.Over Complexity.GateSet.binary →
+      Majority.Computes C f →
+        have d := Real.logb 2 (Real.logb 2 (↑k / ↑ℓ));
+        1 ≤ ℓ →
+          4 * ℓ ≤ k →
+            2 * k ≤ n + ℓ → (↑n - ↑k) * (d - 2 * Real.logb 2 d - 10) ≤ ∑ j, ↑(Majority.alternation fun x => C.value x j)
+'Majority.linear_size_negations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.LinearSizeNegations : Prop :=
+∀ (c : ℕ),
+  ∀ ε > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (κ : Type) (C : Complexity.Circuit (Fin n) κ),
+        C.Over Majority.andOrNot →
+          Majority.MajorityParityOrInverter C →
+            C.size ≤ c * n → (1 / 2 - ε) * Real.logb 2 ↑n * ↑(Majority.logStar n) ≤ ↑(Majority.negations C)
+'Majority.log_depth_negations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.LogDepthNegations : Prop :=
+∀ (c : ℕ),
+  ∃ c',
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (κ : Type) (C : Complexity.Circuit (Fin n) κ),
+        C.Over Majority.andOrNot →
+          Majority.MajorityParityOrInverter C →
+            C.size ≤ c * n →
+              C.DepthAtMost (c * Nat.log 2 n) → ↑n ^ (1 - c' / ↑(Majority.logStar n)) ≤ ↑(Majority.negations C)
+'Majority.sizes_are_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.SizesAreAttained : Prop :=
+∀ (n : ℕ) (f : Majority.BoolFn (Fin n)),
+  (∃ F, F.eval = f ∧ F.size = Majority.L f) ∧
+    (∃ F, Majority.evalParities F = f ∧ F.size = Majority.Lxor f) ∧
+      (Monotone f ↔ ∃ F, F.IsMonotone ∧ F.eval = f ∧ F.size = Majority.Lmon f)
+'Majority.size_of_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.SizeOfParity : Prop :=
+∀ n ≥ 1,
+  have f := Majority.parity Finset.univ;
+  n ^ 2 ≤ Majority.L f ∧ Majority.L f ≤ 4 * n ^ 2 ∧ Majority.Lxor f = 1
+'Majority.restriction_probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.RestrictionProbabilities : Prop :=
+∀ (n : ℕ) (p : ℝ) (ρ : Complexity.Restriction (Fin n)),
+  0 ≤ p → p ≤ 1 → (Complexity.randomRestriction (Fin n) p).mass ρ = ∏ i, if ρ i = none then p else (1 - p) / 2
+'Majority.circuits_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.CircuitsExist : Prop :=
+∀ (n : ℕ) (f : Majority.BoolFn (Fin n)),
+  (Monotone f → ∃ size, Complexity.InSize Complexity.GateSet.monotone f size) ∧
+    ∃ size, Complexity.InSize Majority.andOrNot f size
+'Majority.inverters_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.InvertersExist : Prop :=
+∀ (n : ℕ),
+  ∃ C,
+    C.Over Majority.andOrNot ∧
+      (∀ (i : Fin n), Majority.Computes C fun x => !x i) ∧ C.size = n ∧ C.DepthAtMost 1 ∧ Majority.negations C = n
+'Majority.alternation_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.AlternationExamples : Prop :=
+∀ (n : ℕ),
+  (∀ (f : Majority.BoolFn (Fin n)), Monotone f → Majority.alternation f ≤ 1) ∧
+    Majority.alternation (Majority.parity Finset.univ) = n
+'Majority.log_star_of_towers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Majority.LogStarOfTowers : Prop :=
+Monotone Majority.logStar ∧ Majority.logStar 1 = 0 ∧ ∀ n ≥ 1, Majority.logStar (2 ^ n) = Majority.logStar n + 1

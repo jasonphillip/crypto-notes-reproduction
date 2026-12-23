@@ -1,0 +1,91 @@
+# lean exit status 0
+# theorems asked: 10
+'LatticeGap.encryption_from_decoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.EncryptionFromDecoding : Prop :=
+¬LatticeGap.BDDIsEasy LatticeGap.gap →
+  ∀ (P : LatticeGap.PrimeChoice),
+    ∃ E,
+      (∀ (n : ℕ), LatticeGap.Implements (1 / 2 ^ n) (E n) (LatticeGap.scheme P n n)) ∧
+        Cryptography.Encryption.IsEfficient E ∧
+          (∃ δ, Cryptography.Negligible δ ∧ ∀ (n : ℕ), (E n).Correct (δ n)) ∧ LatticeGap.IsSecure E
+'LatticeGap.random_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.RandomPrimes : Prop :=
+∃ P, ∀ (n : ℕ) (q q' : LatticeGap.Modulus n), (P.law n).mass q = (P.law n).mass q'
+'LatticeGap.scheme_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.SchemeIsEfficient : Prop :=
+∀ (P : LatticeGap.PrimeChoice),
+  (LatticeGap.NearlySamplable fun p => (LatticeGap.scheme P p.1 p.2).gen) ∧
+    (LatticeGap.NearlySamplable fun x => (LatticeGap.scheme P x.fst.1 x.fst.2).enc x.snd.1 x.snd.2) ∧
+      Cryptography.Efficient fun p => Function.uncurry (LatticeGap.scheme P p.1 p.2).dec
+'LatticeGap.scheme_is_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.SchemeIsSmall : Prop :=
+∃ C,
+  ∀ (P : LatticeGap.PrimeChoice) (n ℓ : ℕ) (μ : Complexity.F2),
+    1 ≤ ℓ →
+      ℓ ≤ n →
+        ∀ v ∈ (LatticeGap.view P n ℓ μ).support,
+          Complexity.codeLength v.1 ≤ C * n ^ 3 ∧ Complexity.codeLength v.2 ≤ C * ℓ * n ^ 2
+'LatticeGap.scheme_is_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.SchemeIsCorrect : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ∀ (P : LatticeGap.PrimeChoice) (ℓ : ℕ), (LatticeGap.scheme P n ℓ).Correct (Real.exp (-↑ℓ / 8))
+'LatticeGap.distinguisher_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.DistinguisherDecodes : Prop :=
+∀ (P : LatticeGap.PrimeChoice),
+  ∃ R,
+    R.IsPolyTime ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ ℓ ≤ n,
+          ∀ (ε : ℝ),
+            2 ^ (-↑n / 100) ≤ ε →
+              ∀ (D : LatticeGap.View n ℓ → Law Complexity.F2),
+                ε ≤ Cryptography.advantage D (LatticeGap.view P n ℓ 0) (LatticeGap.view P n ℓ 1) →
+                  ∀ (t : LatticeGap.Target) (d : ℚ),
+                    t.IsBDD d n (LatticeGap.gap n) →
+                      1 - 1 / 2 ^ n ≤
+                        (R.run { n := n, ℓ := ℓ, inverseAdvantage := ⌈1 / ε⌉₊, target := t, radius := { val := d } }
+                              D).pr
+                          t.IsClosest
+'LatticeGap.secure_unless_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.SecureUnlessEasy : Prop :=
+∀ (P : LatticeGap.PrimeChoice),
+  (LatticeGap.IsSecure fun n => LatticeGap.scheme P n n) ∨ LatticeGap.BDDIsEasy LatticeGap.gap
+'LatticeGap.other_problems' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.OtherProblems : Prop :=
+∃ C,
+  0 < C ∧
+    (LatticeGap.BDDIsEasy LatticeGap.gap →
+      (LatticeGap.DecodingIsEasy fun n => 3.25 * ↑n ^ (3 / 4)) ∧
+        (LatticeGap.UniqueSVPIsEasy fun n => 3.25 * ↑n ^ (3 / 4)) ∧
+          LatticeGap.GapSVPIsEasy fun n => C * ↑n ^ (5 / 4) / √(Real.logb 2 ↑n))
+'LatticeGap.smoothing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.Smoothing : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ∀ (q : ℕ) [inst : NeZero q],
+    Nat.Prime q →
+      2 ^ n ≤ q →
+        ∀ (N : ℕ) (B : Fin n → LatticeGap.Space N),
+          LinearIndependent ℝ B →
+            LatticeGap.mass 1 ↑(LatticeGap.lattice B) ≤ 1 + 1 / 2 ^ n →
+              ∃ M,
+                (unif (LatticeGap.Mat n q)).ex M ≤ 1 + 2 ^ (-↑n / 50) ∧
+                  ∀ (A : LatticeGap.Mat n q),
+                    HasSum
+                      (fun Y => ∏ i, LatticeGap.rho (0.99 * √↑q) ((↑Y).1 i) * LatticeGap.rho (0.99 * √↑q) ((↑Y).2 i))
+                      (M A)
+'LatticeGap.ratio_is_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LatticeGap.RatioIsUniform : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ∀ (q : ℕ) [inst : NeZero q],
+    Nat.Prime q →
+      2 ^ n ≤ q →
+        ∀ (N : ℕ) (B : Fin n → LatticeGap.Space N),
+          LinearIndependent ℝ B →
+            LatticeGap.mass 1 ↑(LatticeGap.lattice B) ≤ 1 + 1 / 2 ^ n →
+              ∀ s ≥ √↑q / 0.99,
+                ∃ μ,
+                  LatticeGap.IsDualGaussian B s μ ∧
+                    Close (2 ^ (-↑n / 55))
+                      ((μ.iid (Fin (LatticeGap.side n))).bind fun V₁ =>
+                        (μ.iid (Fin (LatticeGap.side n))).bind fun V₂ => LatticeGap.ratio (Matrix.of V₁) (Matrix.of V₂))
+                      ((unif (LatticeGap.Mat n q)).map some)

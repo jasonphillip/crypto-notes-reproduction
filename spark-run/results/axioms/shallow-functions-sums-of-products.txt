@@ -1,0 +1,154 @@
+# lean exit status 0
+# theorems asked: 16
+'SumsOfProducts.shallow_functions_are_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.ShallowFunctionsAreShortSums : Prop :=
+∀ (d : ℝ),
+  ∃ c,
+    ∃ ε > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (T : ℕ),
+          Real.logb 2 ↑n ^ c ≤ ↑T →
+            ∀ (f : SumsOfProducts.BoolFun (Fin n)),
+              SumsOfProducts.HasDepth f (d * Real.logb 2 ↑n) → SumsOfProducts.IsSumOfProducts T (↑n ^ (1 - ε)) f
+'SumsOfProducts.shallow_circuits_are_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.ShallowCircuitsAreShortSums : Prop :=
+∀ (d : ℝ),
+  ∃ c,
+    ∃ ε > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (T : ℕ),
+          Real.logb 2 ↑n ^ c ≤ ↑T →
+            ∀ (f : (Fin n → Bool) → Bool) (D : ℕ),
+              ↑D ≤ d * Real.logb 2 ↑n →
+                Complexity.InDepth f D →
+                  SumsOfProducts.IsSumOfProducts T (↑n ^ (1 - ε)) fun x =>
+                    if (f fun i => decide (x i = 1)) = true then 1 else 0
+'SumsOfProducts.small_formulas_are_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.SmallFormulasAreShortSums : Prop :=
+∀ (a : ℕ),
+  ∃ c,
+    ∃ ε > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (T : ℕ),
+          Real.logb 2 ↑n ^ c ≤ ↑T →
+            ∀ (F : Complexity.DeMorganFormula (Fin n)),
+              F.size ≤ n ^ a →
+                SumsOfProducts.IsSumOfProducts T (↑n ^ (1 - ε)) fun x =>
+                  if (F.eval fun i => decide (x i = 1)) = true then 1 else 0
+'SumsOfProducts.nc1_has_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.NC1HasShortSums : Prop :=
+∀ L ∈ Complexity.NC 1,
+  ∃ c,
+    ∃ ε > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (T : ℕ),
+          Real.logb 2 ↑n ^ c ≤ ↑T →
+            SumsOfProducts.IsSumOfProducts T (↑n ^ (1 - ε)) fun x =>
+              if (Complexity.atLength L n fun i => decide (x i = 1)) = true then 1 else 0
+'SumsOfProducts.layered_functions_are_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.LayeredFunctionsAreShortSums : Prop :=
+∀ (r A : ℕ),
+  ∃ c,
+    ∃ ε > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (T : ℕ),
+          Real.logb 2 ↑n ^ c ≤ ↑T →
+            ∀ (f : SumsOfProducts.BoolFun (Fin n)),
+              SumsOfProducts.IsLayered r (n ^ A) ⌊↑n ^ (1 / 10)⌋₊ f → SumsOfProducts.IsSumOfProducts T (↑n ^ (1 - ε)) f
+'SumsOfProducts.shallow_functions_are_layered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.ShallowFunctionsAreLayered : Prop :=
+∀ (d : ℝ),
+  ∃ r A,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (f : SumsOfProducts.BoolFun (Fin n)),
+        SumsOfProducts.HasDepth f (d * Real.logb 2 ↑n) → SumsOfProducts.IsLayered r (n ^ A) ⌊↑n ^ (1 / 10)⌋₊ f
+'SumsOfProducts.one_digest_for_many_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.OneDigestForManyGates : Prop :=
+∀ (A : ℕ),
+  ∃ D,
+    ∀ᶠ (t : ℕ) in Filter.atTop,
+      ∀ (n K : ℕ) (B : Fin t → Set (Fin n)),
+        SumsOfProducts.DisjointBlocks B →
+          K ≤ t ^ A →
+            ∀ (args : Fin (t ^ A) → (Fin n → ZMod 2) →ₗ[ZMod 2] Fin K → ZMod 2),
+              ∃ digest,
+                (∀ (k : Fin (K * t)), HasDegreeLE (fun x => digest x k) D) ∧
+                  ∀ (j : Fin (t ^ A)) (gate : SumsOfProducts.BoolFun (Fin K)),
+                    ∃ ofDigest share,
+                      (∀ (i : Fin t), SumsOfProducts.Ignores (share i) (B i)) ∧
+                        ∀ (x : Fin n → ZMod 2), gate ((args j) x) = ofDigest (digest x) + ∑ i, share i x
+'SumsOfProducts.small_views_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.SmallViewsSuffice : Prop :=
+∀ (d : ℝ),
+  ∃ δ > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ K σ V,
+        ↑K ≤ ↑n ^ (1 / 10) ∧
+          ↑σ ≤ ↑n ^ (1 - δ) ∧
+            ∀ (f : SumsOfProducts.BoolFun (Fin n)),
+              SumsOfProducts.HasDepth f (d * Real.logb 2 ↑n) →
+                SumsOfProducts.HasProtocol (fun a x => (V a) x) (↑n ^ (1 / 5)) f
+'SumsOfProducts.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.NormalForm : Prop :=
+∀ (r A : ℕ),
+  ∃ e ≥ 1,
+    ∀ᶠ (K : ℕ) in Filter.atTop,
+      ∀ (n : ℕ),
+        K ≤ n →
+          n ≤ K ^ A →
+            ∃ σ V,
+              σ ^ e * K ≤ n ^ e ∧
+                ∀ p ≤ K ^ A,
+                  ∀ (f : SumsOfProducts.BoolFun (Fin n ⊕ Fin p)),
+                    SumsOfProducts.IsLayered r (K ^ A) K f →
+                      ∃ χ,
+                        (∀ (μ : Fin (K ^ 2) → ZMod 2) (a : Fin K),
+                            SumsOfProducts.HasBranchingProgram (2 ^ K ^ 3) (χ μ a)) ∧
+                          ∀ (k : Fin n → ZMod 2) (x : Fin p → ZMod 2),
+                            have product := fun μ => ∏ a, χ μ a (Sum.elim ((V a) k) x);
+                            f (Sum.elim k x) = ∑ μ, product μ ∧
+                              ∀ (μ μ' : Fin (K ^ 2) → ZMod 2), product μ = 1 → product μ' = 1 → μ = μ'
+'SumsOfProducts.from_views_to_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.FromViewsToBlocks : Prop :=
+∃ C ≥ 1,
+  ∀ᶠ (ℓ : ℕ) in Filter.atTop,
+    ∀ (m h σ K T : ℕ) (Λ : ℝ),
+      2 ≤ m →
+        1 ≤ h →
+          1 ≤ σ →
+            m ^ h ≤ 2 ^ ℓ →
+              ℓ ^ (C * h) * σ ≤ 2 ^ ℓ →
+                K ≤ m ^ h →
+                  m * ℓ ^ C ≤ T →
+                    ↑(ℓ ^ C * (m ^ h + m * ℓ ^ (C * h) * σ)) ≤ Λ →
+                      ∀ (X : Type) [Finite X] (V : Fin K → (X → ZMod 2) →ₗ[ZMod 2] Fin σ → ZMod 2)
+                        (χ : Fin K → SumsOfProducts.BoolFun (Fin σ)),
+                        SumsOfProducts.IsSumOfProducts T Λ fun x => ∏ a, χ a ((V a) x)
+'SumsOfProducts.every_function_is_a_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.EveryFunctionIsASum : Prop :=
+∀ (n T : ℕ), 2 ≤ T → ∀ (f : SumsOfProducts.BoolFun (Fin n)), SumsOfProducts.IsSumOfProducts T (↑n / ↑T) f
+'SumsOfProducts.random_functions_are_long_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.RandomFunctionsAreLongSums : Prop :=
+∀ (n T : ℕ) (B : Fin T → Set (Fin n)) (Λ : ℝ),
+  (∀ (i : Fin T), n / T ≤ (B i).ncard) →
+    Λ ≤ ↑(n / T) - Real.logb 2 ↑T - 1 → {f | SumsOfProducts.IsSumOnBlocks B Λ f}.ncard ≤ 2 ^ 2 ^ (n - 1)
+'SumsOfProducts.few_functions_are_shorter_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.FewFunctionsAreShorterSums : Prop :=
+∀ (n T : ℕ), ∀ Λ ≤ ↑(n / T) - Real.logb 2 ↑T - 1, {f | SumsOfProducts.IsSumOfProducts T Λ f}.ncard ≤ 2 ^ 2 ^ (n - 1)
+'SumsOfProducts.two_blocks_are_too_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.TwoBlocksAreTooFew : Prop :=
+∀ (m : ℕ),
+  SumsOfProducts.HasDepth (SumsOfProducts.equality m) (Real.logb 2 ↑m + 2) ∧
+    ∀ (Λ : ℝ), SumsOfProducts.IsSumOnBlocks (SumsOfProducts.halves m) Λ (SumsOfProducts.equality m) → ↑m ≤ Λ
+'SumsOfProducts.protocols_give_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.ProtocolsGiveSums : Prop :=
+∀ (X : Type) (T : ℕ) (B : Fin T → Set X) (Λ : ℝ) (f : SumsOfProducts.BoolFun X),
+  SumsOfProducts.HasProtocol (fun i => SumsOfProducts.foreheadView (B i)) Λ f →
+    SumsOfProducts.IsDisjointSumOnBlocks B Λ f
+'SumsOfProducts.cancellation_helps' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumsOfProducts.CancellationHelps : Prop :=
+∀ (m : ℕ),
+  SumsOfProducts.IsSumOnBlocks (SumsOfProducts.halves m) (Real.logb 2 ↑m) (SumsOfProducts.innerProduct m) ∧
+    ∀ (Λ : ℝ),
+      SumsOfProducts.IsDisjointSumOnBlocks (SumsOfProducts.halves m) Λ (SumsOfProducts.innerProduct m) →
+        2 ^ m - 1 ≤ 2 ^ Λ

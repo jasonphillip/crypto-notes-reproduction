@@ -1,0 +1,150 @@
+# lean exit status 0
+# theorems asked: 18
+'OneKey.one_key_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.OneKeySuffices : Prop :=
+∀ (n r qe qp : ℕ) (δ : ℝ) (keys : Law (Fin (r + 1) → OneKey.Block n)),
+  1 ≤ n →
+    1 ≤ r →
+      1 ≤ qe →
+        1 ≤ qp →
+          (∀ (i : Fin (r + 1)) (a : OneKey.Block n), (keys.pr fun k => k i = a) ≤ δ) →
+            OneKey.Adv keys OneKey.keyAlternating qe qp ≤ (256 * ↑r * ↑n) ^ (3 * r) * δ * ↑qp * ↑qe ^ (1 / ↑r)
+'OneKey.repeated_key_is_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.RepeatedKeyIsSecure : Prop :=
+∀ (n r q : ℕ),
+  1 ≤ n →
+    1 ≤ r →
+      1 ≤ q →
+        OneKey.Adv (OneKey.repeatedKey n r) OneKey.keyAlternating q q ≤
+          (256 * ↑r * ↑n) ^ (3 * r) * ↑q ^ ((↑r + 1) / ↑r) / 2 ^ n
+'OneKey.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.ExplicitBound : Prop :=
+∀ (n r q : ℕ) (γ : Fin (r + 1) → Equiv.Perm (OneKey.Block n)),
+  64 ≤ n →
+    3 ≤ r →
+      1 ≤ q →
+        q ≤ 2 ^ n →
+          have N := 2 ^ n;
+          OneKey.Adv (OneKey.bijectiveSchedule γ) OneKey.keyAlternating q q ≤
+            (↑r + 1) * Real.log (6 * N / ↑q) * (5 * ↑q ^ 2 / (2 * N ^ (3 / 2)) + 2 ^ 12 * ↑n * ↑q / N)
+'OneKey.real_block_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.RealBlockSizes : Prop :=
+(∀ (γ : Fin (3 + 1) → Equiv.Perm (OneKey.Block 128)),
+    OneKey.Withstands (OneKey.bijectiveSchedule γ) 91.4 (1 / 2) ∧
+      OneKey.Withstands (OneKey.bijectiveSchedule γ) 69.5 (1 / 2 ^ 32)) ∧
+  ∀ (γ : Fin (3 + 1) → Equiv.Perm (OneKey.Block 256)),
+    OneKey.Withstands (OneKey.bijectiveSchedule γ) 187 (1 / 2) ∧
+      OneKey.Withstands (OneKey.bijectiveSchedule γ) 171.3 (1 / 2 ^ 32)
+'OneKey.one_permutation_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.OnePermutationSuffices : Prop :=
+∀ (r : ℕ),
+  2 ≤ r →
+    ∃ C,
+      ∀ (n q : ℕ) (δ : ℝ) (keys : Law (Fin (r + 1) → OneKey.Block n)),
+        1 ≤ n →
+          1 ≤ q →
+            (∀ (S : Finset (Fin (r + 1))) (a : OneKey.Block n),
+                OneKey.IsLinkSet S → (keys.pr fun k => ∑ i ∈ S, k i = a) ≤ δ) →
+              OneKey.Adv keys OneKey.onePermutation q q ≤ C * ↑n ^ (3 * r) * δ * ↑q ^ ((↑r + 1) / ↑r)
+'OneKey.rotated_key_is_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.RotatedKeyIsSecure : Prop :=
+∀ (r : ℕ),
+  2 ≤ r →
+    ∃ C,
+      ∀ (n q : ℕ),
+        r < n →
+          1 ≤ q →
+            OneKey.Adv (OneKey.rotatedKey n r) OneKey.onePermutation q q ≤
+              C * ↑n ^ (3 * r) * ↑q ^ ((↑r + 1) / ↑r) / 2 ^ n
+'OneKey.just_as_many_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.JustAsManyQueries : Prop :=
+(∀ (r : ℕ),
+    1 ≤ r → OneKey.MatchesIndependentKeys r fun n q => OneKey.Adv (OneKey.repeatedKey n r) OneKey.keyAlternating q q) ∧
+  ∀ (r : ℕ),
+    2 ≤ r → OneKey.MatchesIndependentKeys r fun n q => OneKey.Adv (OneKey.rotatedKey n r) OneKey.onePermutation q q
+'OneKey.main_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.MainEstimate : Prop :=
+∀ (n r q : ℕ) (M : ℝ) (D : Cryptography.QueryAlg (OneKey.Query (Fin r) (OneKey.Block n)) (OneKey.Block n) Bool),
+  1 ≤ n →
+    1 ≤ r →
+      1 ≤ q →
+        OneKey.IsDistinguisher q q D →
+          have W := (64 * ↑r * ↑n) ^ 3;
+          W ^ r * ↑q ≤ M →
+            (OneKey.idealWorld.ex fun O =>
+                ↑{K | W ^ (r + 1).choose 2 * ↑q ^ (r + 1) / M ^ r < ↑(OneKey.chainsFor D O K).card}.card) ≤
+              2 * M
+'OneKey.few_keys_have_a_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.FewKeysHaveAChain : Prop :=
+∀ (n r q : ℕ) (D : Cryptography.QueryAlg (OneKey.Query (Fin r) (OneKey.Block n)) (OneKey.Block n) Bool),
+  1 ≤ n →
+    1 ≤ r →
+      1 ≤ q →
+        OneKey.IsDistinguisher q q D →
+          (OneKey.idealWorld.ex fun O => ↑{K | (OneKey.chainsFor D O K).Nonempty}.card) ≤
+            (256 * ↑r * ↑n) ^ (3 * r) * ↑q ^ ((↑r + 1) / ↑r)
+'OneKey.few_keys_have_a_chain_on_128_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.FewKeysHaveAChainOn128Bits : Prop :=
+∀ (D : Cryptography.QueryAlg (OneKey.Query (Fin 3) (OneKey.Block 128)) (OneKey.Block 128) Bool),
+  OneKey.IsDistinguisher (2 ^ 89) (2 ^ 89) D →
+    (OneKey.idealWorld.ex fun O => ↑{K | (OneKey.chainsFor D O K).Nonempty}.card) ≤ 2 ^ 120
+'OneKey.sum_capture_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.SumCaptureTheorem : Prop :=
+∀ (n q μ : ℕ) (K : Type) [inst : Fintype K] (ψ ψ' : K → Equiv.Perm (OneKey.Block n))
+  (D : Cryptography.QueryAlg (OneKey.Query Empty (OneKey.Block n)) (OneKey.Block n) Bool),
+  4 * q ≤ 2 ^ n →
+    OneKey.IsDistinguisher q 0 D →
+      (∀ (v u : OneKey.Block n), {k | (ψ k) v = u}.card ≤ μ) →
+        (∀ (v u : OneKey.Block n), {k | (ψ' k) v = u}.card ≤ μ) →
+          (OneKey.idealWorld.pr fun O =>
+              ∃ V U,
+                ↑μ * (4 * ↑q * ↑U.card * ↑V.card / (3 * 2 ^ n) + 4 * √(↑n * ↑q * ↑U.card * ↑V.card)) <
+                  ↑{x |
+                        match x with
+                        | (k, a, u, v, b) =>
+                          a ∈ V ∧ OneKey.Learns D O none u v ∧ b ∈ U ∧ (ψ k) a = u ∧ (ψ' k) v = b}.card) ≤
+            2 * 2 ^ n * Real.exp (-2 * ↑n)
+'OneKey.independent_keys_are_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.IndependentKeysAreSecure : Prop :=
+∀ (n r qe qp : ℕ), OneKey.Adv (OneKey.independentKeys n r) OneKey.keyAlternating qe qp ≤ ↑qe * (4 * ↑qp / 2 ^ n) ^ r
+'OneKey.real_block_sizes_for_independent_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.RealBlockSizesForIndependentKeys : Prop :=
+(OneKey.Withstands (OneKey.independentKeys 128 3) 94.2 (1 / 2) ∧
+    OneKey.Withstands (OneKey.independentKeys 128 3) 86.5 (1 / 2 ^ 32)) ∧
+  OneKey.Withstands (OneKey.independentKeys 256 3) 190.2 (1 / 2) ∧
+    OneKey.Withstands (OneKey.independentKeys 256 3) 182.5 (1 / 2 ^ 32)
+'OneKey.trade_off_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.TradeOffIsOptimal : Prop :=
+∀ (r : ℕ),
+  1 ≤ r →
+    ∃ C,
+      ∀ (n qe qp : ℕ) (keys : Law (Fin (r + 1) → OneKey.Block n)),
+        qe ≤ 2 ^ n →
+          qp ≤ 2 ^ n →
+            C * (2 ^ n) ^ r ≤ qe * qp ^ r →
+              1 / 2 ≤ OneKey.Adv keys OneKey.keyAlternating qe qp ∧ 1 / 2 ≤ OneKey.Adv keys OneKey.onePermutation qe qp
+'OneKey.exponent_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.ExponentIsOptimal : Prop :=
+∀ (r : ℕ),
+  1 ≤ r →
+    ∃ C,
+      ∀ (n q : ℕ) (keys : Law (Fin (r + 1) → OneKey.Block n)),
+        C ≤ ↑n →
+          C * (2 ^ n) ^ (↑r / (↑r + 1)) ≤ ↑q →
+            1 / 2 ≤ OneKey.Adv keys OneKey.keyAlternating q q ∧ 1 / 2 ≤ OneKey.Adv keys OneKey.onePermutation q q
+'OneKey.trying_keys_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.TryingKeysWorks : Prop :=
+∀ (n r q : ℕ),
+  2 ≤ n → 2 ≤ q → q ≤ 2 ^ n → ↑q / (5 * 2 ^ n) ≤ OneKey.Adv (OneKey.repeatedKey n r) OneKey.keyAlternating q q
+'OneKey.identical_rounds_fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.IdenticalRoundsFall : Prop :=
+∃ C, ∀ (n r q : ℕ), C ≤ ↑n → C * √(2 ^ n) ≤ ↑q → 1 / 2 ≤ OneKey.Adv (OneKey.repeatedKey n r) OneKey.onePermutation q q
+'OneKey.more_chains_than_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneKey.MoreChainsThanKeys : Prop :=
+∀ (n m : ℕ),
+  m ≤ n →
+    ∃ D,
+      OneKey.IsDistinguisher (2 ^ m) (2 ^ m) D ∧
+        ((2 ^ m) ^ 3 / 2 ^ n ≤ OneKey.idealWorld.ex fun O => ∑ K, ↑(OneKey.chainsFor D O K).card) ∧
+          ∀ (O : OneKey.Query (Fin 3) (OneKey.Block n) → OneKey.Block n),
+            {K | (OneKey.chainsFor D O K).Nonempty}.card ≤ 2 ^ m

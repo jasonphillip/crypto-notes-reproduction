@@ -1,0 +1,172 @@
+# 2026-12-23T02:06:42Z  check.py monotone-attacks-early-warning  JOBS=4
+OK EarlyWarning.Definitions.Programs 3s
+OK Shared.Probability.Computing.Binomial 3s
+OK Shared.Probability.Divergence.ChiSquared 4s
+OK EarlyWarning.Definitions.Procedures 4s
+OK EarlyWarning.Programs.Words 3s
+OK Shared.Probability.Divergence.Information 3s
+OK EarlyWarning.Definitions.Tests 3s
+OK EarlyWarning.Background.Divergence 3s
+OK EarlyWarning.Definitions.Decoding 3s
+OK EarlyWarning.Programs.Runs 4s
+OK EarlyWarning.Programs.Dialogues 5s
+OK EarlyWarning.Tests.Procedures 6s
+OK EarlyWarning.Background.RandomLists 5s
+OK EarlyWarning.Programs.Translation 6s
+OK EarlyWarning.Definitions.MergeTrees 5s
+OK EarlyWarning.Definitions.Exchange 6s
+OK EarlyWarning.Tests.Shearer 6s
+OK EarlyWarning.Programs.Routines 6s
+OK EarlyWarning.Background.RandomCode 9s
+OK EarlyWarning.Tests.Trees 5s
+OK EarlyWarning.Statements.Tests 3s
+OK EarlyWarning.Tests.Averaging 5s
+OK EarlyWarning.Programs.Calculus 7s
+OK EarlyWarning.Programs.Oracles 8s
+OK EarlyWarning.Failure.Supports 5s
+OK EarlyWarning.Tests.Soundness 4s
+OK EarlyWarning.Background.Parameters 3s
+OK EarlyWarning.Programs.Elimination 5s
+OK EarlyWarning.Failure.InnerProducts 4s
+OK EarlyWarning.Search.Okamoto 4s
+OK EarlyWarning.Failure.Types 3s
+OK EarlyWarning.Tests.Convexity 5s
+OK EarlyWarning.Search.Variance 4s
+OK EarlyWarning.Search.Distinguishers 2s
+OK EarlyWarning.Failure.SecondMoment 4s
+OK EarlyWarning.Programs.HashInterface 4s
+OK EarlyWarning.Correctness.ReedSolomon 3s
+OK EarlyWarning.Correctness.Messages 4s
+OK EarlyWarning.Search.Decoder 4s
+OK EarlyWarning.Programs.Hashes 6s
+OK EarlyWarning.Tests.Detection 5s
+OK EarlyWarning.Failure.OneFactor 5s
+OK EarlyWarning.Failure.Tables 3s
+OK EarlyWarning.Tests.Numbers 12s
+OK EarlyWarning.Background.Monotone 2s
+OK EarlyWarning.Correctness.Attempts 5s
+OK EarlyWarning.Failure.Product 4s
+OK EarlyWarning.MergeTrees.Norms 4s
+OK EarlyWarning.Search.Rates 5s
+OK EarlyWarning.Background.Columns 4s
+OK EarlyWarning.Background.UniqueDecoding 3s
+OK EarlyWarning.Tests 4s
+OK EarlyWarning.Search.Counter 3s
+OK EarlyWarning.Failure.Weights 4s
+OK EarlyWarning.Failure.Terms 7s
+OK EarlyWarning.Security.Simulators 4s
+OK EarlyWarning.Hybrid.Finders 3s
+OK EarlyWarning.MergeTrees.Mass 7s
+OK EarlyWarning.Definitions.Hardness 3s
+OK EarlyWarning.MergeTrees.Sums 5s
+OK EarlyWarning.Limit.Weights 4s
+OK EarlyWarning.Search.Time 4s
+OK EarlyWarning.Search.Success 4s
+OK EarlyWarning.Hybrid.Hybrids 4s
+OK EarlyWarning.Statements.Sanity 3s
+OK EarlyWarning.Sanity.BerlekampWelch 4s
+OK EarlyWarning.Security.Listing 3s
+OK EarlyWarning.Failure.Independent 4s
+OK EarlyWarning.Failure.Evaluation 6s
+OK EarlyWarning.Search.Integration 4s
+OK EarlyWarning.Programs.Scheme 7s
+OK EarlyWarning.MergeTrees 4s
+OK EarlyWarning.Failure 4s
+OK EarlyWarning.Limit.Boxes 5s
+OK EarlyWarning.Hybrid.Time 3s
+OK EarlyWarning.Search 3s
+OK EarlyWarning.Sanity.Decapsulation 4s
+OK EarlyWarning.Security.OneAttempt 3s
+OK EarlyWarning.Background.Restarts 4s
+OK EarlyWarning.Sanity.Decoders 3s
+OK EarlyWarning.Hybrid.Instances 3s
+OK EarlyWarning.Statements.Exchange 3s
+OK EarlyWarning.Sanity.Queries 3s
+OK EarlyWarning.Security.Recovery 3s
+OK EarlyWarning.Hybrid 3s
+OK EarlyWarning.Security.FailedAttempts 3s
+OK EarlyWarning.Sanity.Stern 4s
+OK EarlyWarning.Correctness 3s
+OK EarlyWarning.Sanity.Winning 5s
+OK EarlyWarning.Sanity.Recovery 3s
+OK EarlyWarning.Sanity.HonestParties 3s
+OK EarlyWarning.Stern 6s
+OK EarlyWarning.Sanity.Assumption 3s
+OK EarlyWarning.Sanity.Hiding 4s
+OK EarlyWarning.Sanity.OneWay 3s
+OK EarlyWarning.Sanity.Reading 4s
+OK EarlyWarning.Sanity.Loops 3s
+OK EarlyWarning.Sanity.TwoProperties 3s
+OK EarlyWarning.Limit 4s
+OK EarlyWarning.Security 5s
+OK EarlyWarning.ExchangeTest 4s
+OK EarlyWarning.Sanity 3s
+OK EarlyWarning.Prange 3s
+OK EarlyWarning.Statements 3s
+OK EarlyWarning.Main 2s
+built 155 of 155 modules
+OK Shared.Probability.Definitions 3s
+OK EarlyWarning.Definitions.Procedures 2s
+OK EarlyWarning.Definitions.Programs 3s
+OK EarlyWarning.Definitions.Tests 3s
+OK EarlyWarning.Definitions.Decoding 3s
+OK EarlyWarning.Definitions.Hardness 3s
+OK EarlyWarning.Definitions.MergeTrees 3s
+OK EarlyWarning.Definitions.Exchange 3s
+OK EarlyWarning.Statements.Tests 2s
+OK EarlyWarning.Statements.Exchange 2s
+OK EarlyWarning.Statements.Sanity 3s
+built 11 of 11 modules
+TRUSTED 10 files, 1094 lines
+LIBRARY 1 files, 202 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS EarlyWarning.prange_is_monotone : EarlyWarning.PrangeIsMonotone (354 declarations replayed)
+PASS EarlyWarning.stern_is_monotone : EarlyWarning.SternIsMonotone (66 declarations replayed)
+PASS EarlyWarning.fewer_errors_are_easier : EarlyWarning.FewerErrorsAreEasier (170 declarations replayed)
+PASS EarlyWarning.scaling : EarlyWarning.Scaling (5 declarations replayed)
+PASS EarlyWarning.splitting_warns : EarlyWarning.SplittingWarns (175 declarations replayed)
+PASS EarlyWarning.warns_at_178 : EarlyWarning.WarnsAt178 (136 declarations replayed)
+PASS EarlyWarning.warns_at_178_if_faster : EarlyWarning.WarnsAt178IfFaster (28 declarations replayed)
+PASS EarlyWarning.detection_levels : EarlyWarning.DetectionLevels (53 declarations replayed)
+PASS EarlyWarning.levels_for_uneven_luck : EarlyWarning.LevelsForUnevenLuck (8 declarations replayed)
+PASS EarlyWarning.levels_with_larger_budget : EarlyWarning.LevelsWithLargerBudget (18 declarations replayed)
+PASS EarlyWarning.black_box_limit : EarlyWarning.BlackBoxLimit (49 declarations replayed)
+PASS EarlyWarning.unattainable_levels : EarlyWarning.UnattainableLevels (23 declarations replayed)
+PASS EarlyWarning.merge_tree_bound : EarlyWarning.MergeTreeBound (58 declarations replayed)
+PASS EarlyWarning.merge_trees_are_within_baseline : EarlyWarning.MergeTreesAreWithinBaseline (46 declarations replayed)
+PASS EarlyWarning.quiet_on_merge_trees : EarlyWarning.QuietOnMergeTrees (4 declarations replayed)
+PASS EarlyWarning.attempt_succeeds : EarlyWarning.AttemptSucceeds (450 declarations replayed)
+PASS EarlyWarning.parties_agree : EarlyWarning.PartiesAgree (53 declarations replayed)
+PASS EarlyWarning.message_sizes : EarlyWarning.MessageSizes (53 declarations replayed)
+PASS EarlyWarning.security : EarlyWarning.Security (917 declarations replayed)
+PASS EarlyWarning.test_on_the_exchange : EarlyWarning.TestOnTheExchange (42 declarations replayed)
+PASS EarlyWarning.prange_merges_lists : EarlyWarning.PrangeMergesLists (15 declarations replayed)
+PASS EarlyWarning.stern_merges_lists : EarlyWarning.SternMergesLists (29 declarations replayed)
+PASS EarlyWarning.strong_monotone_decoders_exist : EarlyWarning.StrongMonotoneDecodersExist (4 declarations replayed)
+PASS EarlyWarning.strong_monotone_recovery_attacks_exist : EarlyWarning.StrongMonotoneRecoveryAttacksExist (22 declarations replayed)
+PASS EarlyWarning.recovery_at_full_size : EarlyWarning.RecoveryAtFullSize (4 declarations replayed)
+PASS EarlyWarning.monotone_work_factor_is_a_work_factor : EarlyWarning.MonotoneWorkFactorIsAWorkFactor (3 declarations replayed)
+PASS EarlyWarning.hardness_depends_on_cost : EarlyWarning.HardnessDependsOnCost (12 declarations replayed)
+PASS EarlyWarning.guessing_does_not_decode : EarlyWarning.GuessingDoesNotDecode (6 declarations replayed)
+PASS EarlyWarning.programs_read_few_words : EarlyWarning.ProgramsReadFewWords (30 declarations replayed)
+PASS EarlyWarning.honest_parties_are_efficient : EarlyWarning.HonestPartiesAreEfficient (85 declarations replayed)
+PASS EarlyWarning.game_can_be_won : EarlyWarning.GameCanBeWon (30 declarations replayed)
+PASS EarlyWarning.two_properties_suffice : EarlyWarning.TwoPropertiesSuffice (5 declarations replayed)
+PASS EarlyWarning.loops_take_steps : EarlyWarning.LoopsTakeSteps (14 declarations replayed)
+PASS EarlyWarning.hash_is_one_way : EarlyWarning.HashIsOneWay (6 declarations replayed)
+PASS EarlyWarning.prange_is_within_baseline : EarlyWarning.PrangeIsWithinBaseline (3 declarations replayed)
+PASS EarlyWarning.luck_in_the_coins_hides : EarlyWarning.LuckInTheCoinsHides (9 declarations replayed)
+PASS EarlyWarning.harmful_removal_hides : EarlyWarning.HarmfulRemovalHides (4 declarations replayed)
+PASS EarlyWarning.recovery_is_hard : EarlyWarning.RecoveryIsHard (2 declarations replayed)
+PROOF-ONLY EarlyWarning.Tests.shearer [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EarlyWarning.Tests.decaysGently_survival [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EarlyWarning.splitting_false_warning [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EarlyWarning.plans_are_valid (1 declarations replayed)
+PROOF-ONLY EarlyWarning.Fits.unique (0 declarations replayed)
+PROOF-ONLY EarlyWarning.Finder.exists_hybrids [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EarlyWarning.sqrt_accepts_le [5 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3acbb109f5cd43f7 passed

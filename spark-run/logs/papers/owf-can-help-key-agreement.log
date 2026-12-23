@@ -1,0 +1,173 @@
+# 2026-12-23T02:03:27Z  check.py owf-can-help-key-agreement  JOBS=4
+OK OneWayHelp.Inverter.Value 3s
+OK OneWayHelp.Definitions.Reductions 4s
+OK OneWayHelp.Inverter.Norms 4s
+OK OneWayHelp.Machines.Calculus 5s
+OK OneWayHelp.Definitions.Standard 4s
+OK OneWayHelp.Inverter.Patterns 5s
+OK OneWayHelp.Inverter.Hypercontractivity 5s
+OK OneWayHelp.Inverter.Sensitivity 7s
+OK OneWayHelp.Definitions.Helper 3s
+OK OneWayHelp.Inverter.Tensorization 5s
+OK OneWayHelp.Inverter.Codewords 4s
+OK OneWayHelp.World.Implementation 4s
+OK Shared.Probability.Concentration.Rare 4s
+OK OneWayHelp.Inverter.Sizes 3s
+OK Shared.Cryptography.OneWay.ManyBits 4s
+OK OneWayHelp.Machines.Tactic 5s
+OK OneWayHelp.Inverter.Definition 4s
+OK OneWayHelp.World.Visits 3s
+OK OneWayHelp.World.Execution 4s
+OK OneWayHelp.World.Reads 3s
+OK OneWayHelp.Inverter.Glimpses 6s
+OK OneWayHelp.World.GroundRules 4s
+OK OneWayHelp.World.Replacement 6s
+OK OneWayHelp.Inverter.Replace 7s
+OK OneWayHelp.Machines.Oracles 4s
+OK OneWayHelp.Inverter.Alice 6s
+OK OneWayHelp.Inverter.Bob 4s
+OK OneWayHelp.World.Hybrid 5s
+OK OneWayHelp.Inverter.Stable 5s
+OK OneWayHelp.World.Surprises 4s
+OK OneWayHelp.Inverter.Honest 6s
+OK OneWayHelp.Protocol.Estimates 6s
+OK OneWayHelp.World.Random 5s
+OK OneWayHelp.Generator.Forecasts 5s
+OK OneWayHelp.Machines.Injective 5s
+OK OneWayHelp.World.Preimages 5s
+OK OneWayHelp.World.Security 5s
+OK OneWayHelp.Protocol.Amplification 5s
+OK OneWayHelp.Generator.Learning 5s
+OK Shared.Cryptography.OneWay.Column 4s
+OK OneWayHelp.World.Simulation 4s
+OK OneWayHelp.Separation.BorelCantelli 4s
+OK OneWayHelp.World.Valid 3s
+OK OneWayHelp.World.Sessions 3s
+OK Shared.Cryptography.OneWay.Staircase 4s
+OK OneWayHelp.Machines.Primitives 5s
+OK OneWayHelp.Protocol.ThreeMessages 5s
+OK Shared.Cryptography.OneWay.NextBits 6s
+OK OneWayHelp.Separation.RandomTables 4s
+OK OneWayHelp.World.Sampler 7s
+OK OneWayHelp.Separation.Padding 3s
+OK OneWayHelp.Separation.Attack 3s
+OK Shared.Cryptography.OneWay.Losses 4s
+OK OneWayHelp.Machines.Queries 4s
+OK OneWayHelp.Generator.Hybrids 4s
+OK OneWayHelp.Protocol.Basic 4s
+OK OneWayHelp.Machines.Exchanges 5s
+OK OneWayHelp.Generator.Inversion 3s
+OK OneWayHelp.Machines.Random 4s
+OK OneWayHelp.Often.Simulator 5s
+OK OneWayHelp.Generator.Statement 4s
+OK OneWayHelp.Often.Yao 4s
+OK Shared.Cryptography.OneWay.Construction 6s
+OK OneWayHelp.Separation.Efficient 3s
+OK OneWayHelp.Protocol.Eavesdropper 5s
+OK OneWayHelp.Protocol.Strings 4s
+OK OneWayHelp.Separation.StableAttack 7s
+OK OneWayHelp.Often.TwoInversions 3s
+OK OneWayHelp.Protocol.Hybrids 6s
+OK OneWayHelp.Often.Universal 3s
+OK OneWayHelp.Generator.Reduction 6s
+OK OneWayHelp.Separation.OneWorld 5s
+OK OneWayHelp.Separation.Schedule 3s
+OK OneWayHelp.Generator.TrainingTime 9s
+OK OneWayHelp.Separation.Eavesdropping 3s
+OK OneWayHelp.Often.NoHardPuzzles 5s
+OK OneWayHelp.Statements 2s
+OK OneWayHelp.Machines.Reduces 5s
+OK OneWayHelp.Separation.Hiding 5s
+OK OneWayHelp.Protocol.Reduction 14s
+OK OneWayHelp.Separation.Relative 4s
+OK OneWayHelp.Separation.Puzzles 5s
+OK OneWayHelp.Remarks.Statements 3s
+OK OneWayHelp.Protocol.Together 7s
+OK OneWayHelp.Protocol.Falsifiable 6s
+OK OneWayHelp.Generator.Time 11s
+OK OneWayHelp.Remarks.Guessing 5s
+OK OneWayHelp.Separation.BothSecure 3s
+OK OneWayHelp.Separation.SemiBlackBox 6s
+OK OneWayHelp.Remarks.Substrings 4s
+OK OneWayHelp.Often.Theorem 7s
+OK OneWayHelp.Conjecture 5s
+OK OneWayHelp.Generator.Main 7s
+OK OneWayHelp.Separation.FullyBlackBox 4s
+OK OneWayHelp.Remarks.Trapdoor 6s
+OK OneWayHelp.Main 4s
+OK OneWayHelp.Remarks.AnyTimeBound 5s
+OK OneWayHelp.Remarks.Vacuous 6s
+OK OneWayHelp.Remarks.IdealTrapdoor 9s
+OK OneWayHelp.Sanity 6s
+OK OneWayHelp.Remarks.Hashing 6s
+OK OneWayHelp.Remarks.Rounding 6s
+OK OneWayHelp.Remarks.AnyLength 5s
+OK OneWayHelp.Remarks.Sanity 4s
+built 257 of 257 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK OneWayHelp.Definitions.Reductions 2s
+OK OneWayHelp.Definitions.Standard 4s
+OK OneWayHelp.Definitions.Helper 3s
+OK OneWayHelp.Statements 3s
+OK OneWayHelp.Remarks.Statements 6s
+built 13 of 13 modules
+TRUSTED 5 files, 573 lines
+LIBRARY 8 files, 764 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS OneWayHelp.helperIsFalsifiablePrimitive : OneWayHelp.HelperIsFalsifiablePrimitive (1437 declarations replayed)
+PASS OneWayHelp.bothCanBeSecure : OneWayHelp.BothCanBeSecure (785 declarations replayed)
+PASS OneWayHelp.togetherTheyGiveKeyAgreement : OneWayHelp.TogetherTheyGiveKeyAgreement (734 declarations replayed)
+PASS OneWayHelp.noFullyBlackBoxReduction : OneWayHelp.NoFullyBlackBoxReduction (685 declarations replayed)
+PASS OneWayHelp.noSemiBlackBoxReduction : OneWayHelp.NoSemiBlackBoxReduction (89 declarations replayed)
+PASS OneWayHelp.separatingOracle : OneWayHelp.SeparatingOracle (0 declarations replayed)
+PASS OneWayHelp.oneWayFunctionsAreNotUseless : OneWayHelp.OneWayFunctionsAreNotUseless (13 declarations replayed)
+PASS OneWayHelp.helperSufficesInfinitelyOften : OneWayHelp.HelperSufficesInfinitelyOften (173 declarations replayed)
+PASS OneWayHelp.separationsHoldForAnyOutputLength : OneWayHelp.SeparationsHoldForAnyOutputLength (17 declarations replayed)
+PASS OneWayHelp.separationHoldsForAnyTimeBound : OneWayHelp.SeparationHoldsForAnyTimeBound (6 declarations replayed)
+PASS OneWayHelp.arbitraryPrimitivesHelpVacuously : OneWayHelp.ArbitraryPrimitivesHelpVacuously (15 declarations replayed)
+PASS OneWayHelp.hashFunctionsAreNotUseless : OneWayHelp.HashFunctionsAreNotUseless (45 declarations replayed)
+PASS OneWayHelp.trapdoorFunctionsGiveHelper : OneWayHelp.TrapdoorFunctionsGiveHelper (52 declarations replayed)
+PROOF-ONLY OneWayHelp.exists_generator [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.Puzzles.exists_good_solver [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.Basic.wins_or_distinguishes [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.invert_stable [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.helper_secure [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.hat_rarely_large [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.exists_sampler [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.exists_world [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayHelp.not_violated_iff_negligible (6 declarations replayed)
+PROOF-ONLY OneWayHelp.agreementInRange_const (1 declarations replayed)
+PROOF-ONLY OneWayHelp.agreementInRange_overwhelming (2 declarations replayed)
+PROOF-ONLY OneWayHelp.ask_determines (10 declarations replayed)
+PROOF-ONLY OneWayHelp.challenger_is_interactive [5 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY OneWayHelp.reductions_to_themselves (2 declarations replayed)
+PROOF-ONLY OneWayHelp.helper_can_be_insecure (1 declarations replayed)
+PROOF-ONLY OneWayHelp.keyAgreement_can_be_secure (1 declarations replayed)
+PROOF-ONLY OneWayHelp.not_hasTables_of_silent (3 declarations replayed)
+PROOF-ONLY OneWayHelp.oneWay_falsifiable (1 declarations replayed)
+PROOF-ONLY OneWayHelp.not_falsifiable_infinitelyOften (1 declarations replayed)
+PROOF-ONLY OneWayHelp.plainFunction_useless [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayHelp.infinitelyOften_useless (2 declarations replayed)
+PROOF-ONLY OneWayHelp.exactHelper_secure_iff [1 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY OneWayHelp.together_with_exactHelper [1 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY OneWayHelp.exactHelper_alone [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayHelp.trapdoor_can_be_implemented (1 declarations replayed)
+PROOF-ONLY OneWayHelp.trapdoor_can_be_secure (74 declarations replayed)
+PROOF-ONLY OneWayHelp.ask_determines_remarks (7 declarations replayed)
+PROOF-ONLY OneWayHelp.not_fullyBlackBox (3 declarations replayed)
+PROOF-ONLY OneWayHelp.ParameterAwareFullyBlackBox.forallExists (3 declarations replayed)
+PROOF-ONLY OneWayHelp.hash_and_helper_can_be_secure (8 declarations replayed)
+PROOF-ONLY OneWayHelp.hash_can_be_insecure (2 declarations replayed)
+PROOF-ONLY OneWayHelp.wideFunctions_not_useless [2 declarations outside the trusted modules] (11 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main f345bf694ef0fd43 passed

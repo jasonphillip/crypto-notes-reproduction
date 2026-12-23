@@ -1,6 +1,6 @@
 # Results for each note
 
-Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
+Checked 163 of 204 notes as of 23 December 2026 02:11 UTC. 163 pass.
 
 | Note | Result | Theorems | Minutes | Title |
 |---:|:---|---:|---:|:---|
@@ -16,12 +16,18 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [35](https://github.com/anthropics/crypto-notes/tree/main/notes/000035-sparse-lpn-search-to-decision) | pass | 29 | 1.0 | One-way means pseudorandom for sparse LPN and Goldreich's function |
 | [36](https://github.com/anthropics/crypto-notes/tree/main/notes/000036-goldreich-from-sparse-lpn) | pass | 18 | 4.1 | Goldreich's generator from sparse LPN |
 | [37](https://github.com/anthropics/crypto-notes/tree/main/notes/000037-dual-distance-not-sufficient) | pass | 13 | 2.2 | Neither dual distance nor expansion makes noisy 3-XOR hard |
+| [39](https://github.com/anthropics/crypto-notes/tree/main/notes/000039-pke-from-circular-shallow-cipher) | pass | 15 | 17.6 | A shallow cipher that can encrypt its own key gives public-key encryption |
 | [42](https://github.com/anthropics/crypto-notes/tree/main/notes/000042-pke-from-mod2-mod3-prf) | pass | 10 | 8.3 | Public-key encryption from the mod-2/mod-3 function |
 | [43](https://github.com/anthropics/crypto-notes/tree/main/notes/000043-pke-from-variable-density-lpn) | pass | 13 | 1.8 | Variable-density LPN implies public-key encryption |
+| [45](https://github.com/anthropics/crypto-notes/tree/main/notes/000045-pke-from-white-box-key-hiding) | pass | 35 | 4.0 | White-box key hiding under leakage implies public-key encryption |
+| [47](https://github.com/anthropics/crypto-notes/tree/main/notes/000047-key-agreement-from-any-code) | pass | 9 | 8.4 | Key agreement from any one hard code |
 | [48](https://github.com/anthropics/crypto-notes/tree/main/notes/000048-key-agreement-from-tensor-isomorphism) | pass | 17 | 6.0 | Key agreement from tensor isomorphism |
 | [49](https://github.com/anthropics/crypto-notes/tree/main/notes/000049-pke-from-code-equivalence) | pass | 30 | 4.3 | Public-key encryption from code equivalence over large fields |
 | [50](https://github.com/anthropics/crypto-notes/tree/main/notes/000050-key-agreement-from-composable-keys) | pass | 17 | 4.3 | Key agreement from a cipher whose keys compose like permutations |
 | [51](https://github.com/anthropics/crypto-notes/tree/main/notes/000051-key-agreement-from-symmetric-actions) | pass | 11 | 4.0 | Key agreement from any exponentially quantum-hard action of the symmetric group |
+| [54](https://github.com/anthropics/crypto-notes/tree/main/notes/000054-nash-hardness-from-lpn) | pass | 13 | 20.1 | Finding a Nash equilibrium is hard if LPN is |
+| [57](https://github.com/anthropics/crypto-notes/tree/main/notes/000057-one-hard-code-suffices) | pass | 6 | 8.7 | One very hard code makes random codes hard |
+| [58](https://github.com/anthropics/crypto-notes/tree/main/notes/000058-minrank-to-lpn) | pass | 8 | 7.3 | MinRank implies LPN |
 | [59](https://github.com/anthropics/crypto-notes/tree/main/notes/000059-lwe-kem-from-one-instance) | pass | 14 | 3.4 | Making one LWE instance look like many |
 | [60](https://github.com/anthropics/crypto-notes/tree/main/notes/000060-quantum-decoding-search-to-decision) | pass | 5 | 2.1 | A quantum search-to-decision reduction for decoding without the quadratic loss |
 | [61](https://github.com/anthropics/crypto-notes/tree/main/notes/000061-ring-lpn-search-to-decision) | pass | 13 | 3.2 | Search to decision for low-noise ring-LPN |
@@ -29,6 +35,8 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [65](https://github.com/anthropics/crypto-notes/tree/main/notes/000065-pke-from-planted-xor) | pass | 16 | 3.9 | Public-key encryption from planted XOR |
 | [67](https://github.com/anthropics/crypto-notes/tree/main/notes/000067-pke-from-oil-and-vinegar) | pass | 20 | 3.2 | Oil and vinegar implies public-key encryption |
 | [69](https://github.com/anthropics/crypto-notes/tree/main/notes/000069-lpn-from-worst-case-decoding) | pass | 12 | 3.4 | LPN from decoding a worst-case code |
+| [70](https://github.com/anthropics/crypto-notes/tree/main/notes/000070-pke-from-worst-case-sparse-lpn) | pass | 11 | 14.4 | Public-key encryption from sparse LPN with a worst-case matrix |
+| [71](https://github.com/anthropics/crypto-notes/tree/main/notes/000071-pke-from-sublinear-gap-bdd) | pass | 10 | 2.9 | Public-key encryption from worst-case lattice decoding with a sublinear gap |
 | [72](https://github.com/anthropics/crypto-notes/tree/main/notes/000072-pke-from-worst-case-equivalence) | pass | 10 | 4.0 | Public-key encryption from worst-case code equivalence |
 | [73](https://github.com/anthropics/crypto-notes/tree/main/notes/000073-pke-from-dnf-learning-hardness) | pass | 9 | 4.5 | Public-key encryption if DNF is hard to learn |
 | [78](https://github.com/anthropics/crypto-notes/tree/main/notes/000078-key-agreement-against-log-depth) | pass | 16 | 4.7 | Key agreement against logarithmic depth, from NC ≠ NC¹ |
@@ -42,6 +50,7 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [87](https://github.com/anthropics/crypto-notes/tree/main/notes/000087-pke-from-ro-needs-quantum-key) | pass | 11 | 3.5 | Public-key encryption from a random oracle needs a quantum public key |
 | [89](https://github.com/anthropics/crypto-notes/tree/main/notes/000089-unconditional-pke-constant-depth) | pass | 14 | 3.3 | Unconditional public-key encryption in constant depth |
 | [90](https://github.com/anthropics/crypto-notes/tree/main/notes/000090-broken-pke-designs) | pass | 34 | 1.4 | Which public-key designs get broken |
+| [91](https://github.com/anthropics/crypto-notes/tree/main/notes/000091-monotone-attacks-early-warning) | pass | 38 | 3.0 | Would we see a break coming? Errors in the role of rounds |
 | [92](https://github.com/anthropics/crypto-notes/tree/main/notes/000092-alekhnovich-kem-size-lower-bound) | pass | 12 | 3.0 | Why encryption from random codes is so large |
 | [94](https://github.com/anthropics/crypto-notes/tree/main/notes/000094-sponge-quantum-indifferentiable) | pass | 20 | 3.8 | The sponge is a random oracle up to the quantum collision attack |
 | [95](https://github.com/anthropics/crypto-notes/tree/main/notes/000095-quantum-collisions-need-memory) | pass | 32 | 3.9 | Fast quantum collision finding needs memory |
@@ -55,9 +64,13 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [103](https://github.com/anthropics/crypto-notes/tree/main/notes/000103-o2h-constant-loss) | pass | 19 | 3.0 | One-way to hiding with constant loss |
 | [104](https://github.com/anthropics/crypto-notes/tree/main/notes/000104-six-round-feistel-ideal-cipher) | pass | 18 | 3.4 | Six Feistel rounds make an ideal cipher |
 | [105](https://github.com/anthropics/crypto-notes/tree/main/notes/000105-six-round-luby-rackoff-bound) | pass | 12 | 2.2 | A sharper bound for six Luby-Rackoff rounds, without mirror theory |
+| [106](https://github.com/anthropics/crypto-notes/tree/main/notes/000106-single-key-alternating-cipher) | pass | 18 | 2.8 | One key suffices for key-alternating ciphers |
 | [107](https://github.com/anthropics/crypto-notes/tree/main/notes/000107-tweakable-spn-half-rounds) | pass | 15 | 2.5 | Tweakable ciphers in half the rounds |
 | [108](https://github.com/anthropics/crypto-notes/tree/main/notes/000108-short-proof-mirror-theorem) | pass | 22 | 2.0 | A short proof of Patarin's mirror theorem |
+| [110](https://github.com/anthropics/crypto-notes/tree/main/notes/000110-quantum-secure-luby-rackoff) | pass | 22 | 3.7 | One more round makes Luby-Rackoff and Even-Mansour quantum-secure |
 | [112](https://github.com/anthropics/crypto-notes/tree/main/notes/000112-quantum-feistel-beyond-birthday) | pass | 10 | 2.8 | Feistel networks resist quantum queries far beyond the birthday bound |
+| [113](https://github.com/anthropics/crypto-notes/tree/main/notes/000113-aes-like-t-wise-independence) | pass | 17 | 2.0 | AES with independent round keys is almost *t*-wise independent |
+| [114](https://github.com/anthropics/crypto-notes/tree/main/notes/000114-t-wise-independence-linear-rounds) | pass | 23 | 4.2 | *t*-wise independence in *O*(*t*) rounds |
 | [115](https://github.com/anthropics/crypto-notes/tree/main/notes/000115-reversible-circuits-spectral-gap) | pass | 14 | 3.8 | Random reversible circuits have spectral gap Θ(1/*n*) |
 | [116](https://github.com/anthropics/crypto-notes/tree/main/notes/000116-spn-prp-from-lpn) | pass | 4 | 2.9 | A substitution-permutation network with a security proof from LPN |
 | [118](https://github.com/anthropics/crypto-notes/tree/main/notes/000118-secret-sharing-superlinear-shares) | pass | 18 | 1.8 | Secret sharing needs superlinear shares |
@@ -74,6 +87,7 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [131](https://github.com/anthropics/crypto-notes/tree/main/notes/000131-black-box-hypothesis-false) | pass | 12 | 4.6 | The black-box hypothesis is false under standard assumptions |
 | [132](https://github.com/anthropics/crypto-notes/tree/main/notes/000132-pke-perfect-correctness) | pass | 7 | 2.6 | Perfect correctness from subexponential security |
 | [133](https://github.com/anthropics/crypto-notes/tree/main/notes/000133-statistical-difference-in-szk) | pass | 23 | 3.8 | Statistical Difference is in SZK for all constant thresholds |
+| [134](https://github.com/anthropics/crypto-notes/tree/main/notes/000134-owf-can-help-key-agreement) | pass | 13 | 3.2 | One-way functions can help key agreement |
 | [135](https://github.com/anthropics/crypto-notes/tree/main/notes/000135-ggm-depth-necessary) | pass | 26 | 1.9 | The depth of GGM is necessary for black-box pseudorandom functions |
 | [136](https://github.com/anthropics/crypto-notes/tree/main/notes/000136-nike-party-separation) | pass | 12 | 2.8 | No black-box way to add a party to non-interactive key exchange |
 | [137](https://github.com/anthropics/crypto-notes/tree/main/notes/000137-collisions-unlikely-np-hard) | pass | 11 | 2.7 | Finding hash collisions is not NP-hard unless the polynomial hierarchy collapses |
@@ -85,10 +99,12 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [143](https://github.com/anthropics/crypto-notes/tree/main/notes/000143-beyond-five-n-gates) | pass | 10 | 17.3 | Sumset extractors need 5.23n gates |
 | [144](https://github.com/anthropics/crypto-notes/tree/main/notes/000144-multiplicative-complexity-lower-bound) | pass | 23 | 2.8 | An explicit function that needs nearly 3n/2 AND gates |
 | [145](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound) | pass | 11 | 4.8 | A superlinear lower bound for circuits with arbitrary gates |
+| [146](https://github.com/anthropics/crypto-notes/tree/main/notes/000146-inner-product-depth-two-threshold) | pass | 12 | 7.0 | Inner product is hard for depth-two threshold circuits |
 | [147](https://github.com/anthropics/crypto-notes/tree/main/notes/000147-parity-threshold-circuit-size) | pass | 9 | 1.3 | How many threshold gates parity needs |
 | [148](https://github.com/anthropics/crypto-notes/tree/main/notes/000148-forrelation-not-in-ac0p) | pass | 15 | 3.5 | Forrelation is not in AC⁰[p] |
 | [149](https://github.com/anthropics/crypto-notes/tree/main/notes/000149-inner-product-not-in-ac0-parity) | pass | 29 | 2.3 | Inner product is not in AC⁰ of parities |
 | [150](https://github.com/anthropics/crypto-notes/tree/main/notes/000150-depth-three-lower-bound) | pass | 6 | 1.7 | Depth-three circuits beyond 2^√n |
+| [151](https://github.com/anthropics/crypto-notes/tree/main/notes/000151-majority-superquadratic-formulas) | pass | 30 | 2.9 | Majority needs superquadratic formulas |
 | [152](https://github.com/anthropics/crypto-notes/tree/main/notes/000152-tight-krw-conjecture-false) | pass | 22 | 2.7 | Tight forms of the KRW conjecture are false |
 | [153](https://github.com/anthropics/crypto-notes/tree/main/notes/000153-matching-monotone-exponential) | pass | 11 | 2.7 | Monotone circuits for perfect matching need size 2<sup>Ω(n)</sup> |
 | [154](https://github.com/anthropics/crypto-notes/tree/main/notes/000154-matching-no-small-sdp) | pass | 16 | 3.2 | Perfect matching has no small semidefinite program |
@@ -97,6 +113,7 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [158](https://github.com/anthropics/crypto-notes/tree/main/notes/000158-range-avoidance-ma-oracle) | pass | 16 | 3.1 | Range avoidance with a Merlin-Arthur oracle |
 | [159](https://github.com/anthropics/crypto-notes/tree/main/notes/000159-rank-method-barrier) | pass | 31 | 2.7 | A barrier for rank methods against arithmetic circuits |
 | [160](https://github.com/anthropics/crypto-notes/tree/main/notes/000160-circuit-size-to-depth) | pass | 8 | 2.6 | Circuits of size *t* have depth about *t*<sup>3/4</sup> |
+| [161](https://github.com/anthropics/crypto-notes/tree/main/notes/000161-shallow-functions-sums-of-products) | pass | 16 | 3.3 | Every shallow function is a short sum of products |
 | [162](https://github.com/anthropics/crypto-notes/tree/main/notes/000162-ram-time-in-less-space) | pass | 20 | 2.7 | Random-access time *t* fits in space about *t*<sup>2/3</sup> |
 | [164](https://github.com/anthropics/crypto-notes/tree/main/notes/000164-branching-program-time-space) | pass | 11 | 2.9 | A time-space lower bound of n log(n/S) for Boolean branching programs |
 | [165](https://github.com/anthropics/crypto-notes/tree/main/notes/000165-ram-nondeterministic-linear-time) | pass | 11 | 3.2 | Nondeterministic linear time beats deterministic linear time on word RAMs |
@@ -141,6 +158,7 @@ Checked 145 of 204 notes as of 23 December 2026 02:05 UTC. 145 pass.
 | [209](https://github.com/anthropics/crypto-notes/tree/main/notes/000209-or-probabilistic-degree-real) | pass | 14 | 1.8 | The probabilistic degree of OR over the reals is logarithmic |
 | [210](https://github.com/anthropics/crypto-notes/tree/main/notes/000210-gowers-u4-polynomial-inverse) | pass | 6 | 1.8 | A polynomial inverse theorem for the Gowers U⁴ norm |
 | [211](https://github.com/anthropics/crypto-notes/tree/main/notes/000211-partition-rank-vs-analytic-rank) | pass | 15 | 2.0 | Partition rank is linear in analytic rank |
+| [212](https://github.com/anthropics/crypto-notes/tree/main/notes/000212-weak-froberg-conjecture) | pass | 13 | 2.6 | Fröberg's series is a lower bound in every degree |
 | [213](https://github.com/anthropics/crypto-notes/tree/main/notes/000213-additive-basis-conjecture-proof) | pass | 21 | 2.6 | A proof of the additive basis conjecture |
 | [214](https://github.com/anthropics/crypto-notes/tree/main/notes/000214-list-1-2-3-conjecture) | pass | 28 | 1.1 | Nonzero permanents and the List 1-2-3 Conjecture |
 | [215](https://github.com/anthropics/crypto-notes/tree/main/notes/000215-modulo-orientations-from-networks) | pass | 31 | 2.0 | Flows and orientations from electrical networks |

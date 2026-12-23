@@ -1,0 +1,171 @@
+# 2026-12-23T02:08:49Z  check.py majority-superquadratic-formulas  JOBS=4
+OK Majority.Definitions.Functions 3s
+OK Shared.Probability.Fourier.Polynomial 3s
+OK Majority.Background.ListSums 3s
+OK Majority.Approximation.Networks 4s
+OK Majority.Definitions.Formulas 2s
+OK Majority.Circuits.RandomInput 4s
+OK Majority.Background.Cube 4s
+OK Majority.Approximation.Hardy 4s
+OK Majority.Approximation.Weight 4s
+OK Majority.Statements.Formulas 3s
+OK Majority.Background.FormulaSize 3s
+OK Majority.Background.Restrictions 4s
+OK Majority.Approximation.Readers 4s
+OK Majority.Background.Xor 3s
+OK Majority.Circuits.Histories 4s
+OK Majority.Slack.Blocks 3s
+OK Majority.Approximation.Walk 4s
+OK Majority.Approximation.Gadgets 6s
+OK Majority.SmallFormulas.Degree 6s
+OK Majority.Slack.Forms 6s
+OK Majority.Slack.Measure 4s
+OK Majority.DecisionLists.Basic 3s
+OK Majority.Slack.Simple 4s
+OK Majority.Slack.Faces 4s
+OK Majority.Approximation 7s
+OK Majority.SmallFormulas.TwoStages 5s
+OK Majority.Slack.Clean 5s
+OK Majority.Background.Segments 6s
+OK Majority.SmallFormulas.FourierTails 7s
+OK Majority.DecisionLists.IndexFunction 6s
+OK Majority.Definitions.Circuits 3s
+OK Majority.Slack.Closure 7s
+OK Majority.DecisionLists.Live 3s
+OK Majority.SmallFormulas.RestrictedDegree 5s
+OK Majority.Background.MonotoneSize 5s
+OK Majority.Circuits.Nodes 4s
+OK Majority.Slack 5s
+OK Majority.SmallFormulas 6s
+OK Majority.Circuits.QuietInput 7s
+OK Majority.ParityShrinkage.Mass 5s
+OK Majority.DecisionLists.TinyTests 7s
+OK Majority.SensitivityMoment.Inequalities 10s
+OK Majority.SensitivityMoment.MixedFaces 5s
+OK Shared.Probability.Fourier.Abelian 8s
+OK Majority.ParityShrinkage.Defects 5s
+OK Majority.Circuits.Spreading 5s
+OK Majority.DecisionLists.NarrowTests 7s
+OK Majority.ParityShrinkage.Parameters 7s
+OK Majority.SensitivityMoment.Subadditivity 7s
+OK Majority.ParityLeaves.Bernstein 6s
+OK Majority.Circuits.Subcubes 6s
+OK Shared.Probability.Concentration.WithoutReplacement 7s
+OK Majority.DecisionLists.SimpleTests 6s
+OK Majority.ParityShrinkage.DefectiveSegments 7s
+OK Majority.ParityLeaves.SpectralNorm 4s
+OK Majority.Statements.MonotoneFormulas 4s
+OK Majority.Circuits.NotGates 5s
+OK Majority.Background.RareVariables 3s
+OK Majority.SensitivityMoment.Tilt 5s
+OK Majority.ParityLeaves.Waves 6s
+OK Majority.SensitivityMoment.TwoVariables 3s
+OK Majority.ParityShrinkage.Waste 7s
+OK Majority.Circuits.Rounds 4s
+OK Majority.Limits.InnerProduct 7s
+OK Majority.SensitivityMoment 6s
+OK Majority.MonotoneShrinkage.LowSensitivity 5s
+OK Majority.ParityShrinkage.OneScale 6s
+OK Majority.Circuits.Alternation 5s
+OK Majority.ParityShrinkage.Scales 6s
+OK Majority.Statements.Circuits 4s
+OK Majority.ParityLeaves 6s
+OK Majority.Circuits.Markov 4s
+OK Majority.MonotoneShrinkage.Pieces 3s
+OK Majority.Limits.Resisting 9s
+OK Majority.ParityShrinkage 5s
+OK Majority.MonotoneShrinkage.Critical 3s
+OK Majority.Circuits.Counting 6s
+OK Majority.SymmetricFunctions.Survival 3s
+OK Majority.Circuits 11s
+OK Majority.Circuits.Depth 5s
+OK Majority.SymmetricFunctions.Gain 5s
+OK Majority.Circuits.Sorting 4s
+OK Majority.Circuits.LogStar 3s
+OK Majority.Statements.Sanity 4s
+OK Majority.MonotoneShrinkage 5s
+OK Majority.SymmetricFunctions 5s
+OK Majority.FewNegations 6s
+OK Majority.Sanity 5s
+OK Majority.Limits.SecondBit 7s
+built 174 of 174 modules
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Formula 0s
+OK Shared.Algebra.MvPolynomial.Defs 2s
+OK Shared.Probability.Definitions 3s
+OK Shared.Complexity.Definitions.RandomRestriction 2s
+OK Shared.Probability.Fourier.Definitions 2s
+OK Majority.Definitions.Functions 2s
+OK Majority.Definitions.Circuits 3s
+OK Majority.Definitions.Formulas 3s
+OK Majority.Statements.Sanity 3s
+OK Majority.Statements.MonotoneFormulas 3s
+OK Majority.Statements.Formulas 3s
+OK Majority.Statements.Circuits 4s
+built 14 of 14 modules
+TRUSTED 7 files, 376 lines
+LIBRARY 7 files, 557 lines
+PASS Majority.monotone_circuit_bound : Majority.MonotoneCircuitBound (429 declarations replayed)
+PASS Majority.threshold_circuit_bound : Majority.ThresholdCircuitBound (0 declarations replayed)
+PASS Majority.alternation_bound : Majority.AlternationBound (15 declarations replayed)
+PASS Majority.linear_size_negations : Majority.LinearSizeNegations (70 declarations replayed)
+PASS Majority.log_depth_negations : Majority.LogDepthNegations (18 declarations replayed)
+PROOF-ONLY Majority.Circuits.exists_constant_subcube [12 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP circuits 32202f8c8ef8c2cf passed
+PASS Majority.monotone_formula_bound : Majority.MonotoneFormulaBound (408 declarations replayed)
+PASS Majority.average_share_bound : Majority.AverageShareBound (3 declarations replayed)
+PASS Majority.quoted_size_is_impossible : Majority.QuotedSizeIsImpossible (2 declarations replayed)
+PASS Majority.sensitivity_bound : Majority.SensitivityBound (15 declarations replayed)
+PASS Majority.score_is_subadditive : Majority.ScoreIsSubadditive (4 declarations replayed)
+PASS Majority.two_variables_limit_the_exponent : Majority.TwoVariablesLimitTheExponent (23 declarations replayed)
+PASS Majority.monotone_depth_bound : Majority.MonotoneDepthBound (89 declarations replayed)
+PASS Majority.monotone_threshold_bound : Majority.MonotoneThresholdBound (4 declarations replayed)
+PASS Majority.monotone_shrinkage : Majority.MonotoneShrinkage (195 declarations replayed)
+PROOF-ONLY Majority.Moment.weightedScore_and_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Majority.Moment.weightedScore_or_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Majority.weightedScore_le_Lmon [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Majority.monotone_restrict (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP monotone 009be31360677c3e passed
+CONTROL the wrong proof was rejected
+PASS Majority.formula_bound : Majority.FormulaBound (1527 declarations replayed)
+PASS Majority.parity_shrinkage : Majority.ParityShrinkage (0 declarations replayed)
+PASS Majority.low_weight_approximation : Majority.LowWeightApproximation (0 declarations replayed)
+PASS Majority.quadratic_with_parity_leaves : Majority.QuadraticWithParityLeaves (3 declarations replayed)
+PASS Majority.jump_bound : Majority.JumpBound (3 declarations replayed)
+PASS Majority.counting_bound : Majority.CountingBound (8 declarations replayed)
+PASS Majority.most_symmetric_functions : Majority.MostSymmetricFunctions (23 declarations replayed)
+PASS Majority.second_bit_is_easy : Majority.SecondBitIsEasy (31 declarations replayed)
+PASS Majority.some_function_resists : Majority.SomeFunctionResists (45 declarations replayed)
+PROOF-ONLY Majority.le_of_segments [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Majority.tendsto_gain (0 declarations replayed)
+PROOF-ONLY Majority.Limits.card_le_sqrt_Lxor (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP formulas e359a1c66f4466dd passed
+CONTROL the theorem restated as True was rejected
+PASS Majority.sizes_are_attained : Majority.SizesAreAttained (54 declarations replayed)
+PASS Majority.size_of_parity : Majority.SizeOfParity (141 declarations replayed)
+PASS Majority.restriction_probabilities : Majority.RestrictionProbabilities (24 declarations replayed)
+PASS Majority.circuits_exist : Majority.CircuitsExist (116 declarations replayed)
+PASS Majority.inverters_exist : Majority.InvertersExist (6 declarations replayed)
+PASS Majority.alternation_examples : Majority.AlternationExamples (16 declarations replayed)
+PASS Majority.log_star_of_towers : Majority.LogStarOfTowers (22 declarations replayed)
+PROOF-ONLY Majority.ones_eq_card (0 declarations replayed)
+PROOF-ONLY Majority.parity_eq_decide (2 declarations replayed)
+PROOF-ONLY Majority.jump_examples (16 declarations replayed)
+PROOF-ONLY Majority.majority_with_parity_leaves (432 declarations replayed)
+PROOF-ONLY Majority.range_of_rates_is_needed (69 declarations replayed)
+PROOF-ONLY Majority.gap_threshold_examples (4 declarations replayed)
+PROOF-ONLY Majority.counting_circuits_exist (50 declarations replayed)
+PROOF-ONLY Majority.majority_upper_bounds (125 declarations replayed)
+PROOF-ONLY Majority.exists_circuit_with_few_negations (26 declarations replayed)
+PROOF-ONLY Majority.logStar_le_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP sanity 3624d1bb9c2e7771 passed
+CONTROL the ill-typed definition was rejected

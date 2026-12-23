@@ -1,0 +1,211 @@
+# lean exit status 0
+# theorems asked: 23
+'OptimalRounds.closeness_gives_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.ClosenessGivesSecurity : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : Nonempty V] (E : Law (V → V)) (t : ℕ) (ε : ℝ),
+  (∀ e ∈ E.support, Function.Bijective e) →
+    t ≤ Fintype.card V →
+      (AESIndependence.PointwiseClose E t ε → OptimalRounds.SeparationAtMost E t ε) ∧
+        (OptimalRounds.SeparationAtMost E t ε → OptimalRounds.ResistsQueries E t ε) ∧
+          (OptimalRounds.ResistsQueries E t ε → OptimalRounds.StatisticallyClose E t ε)
+'OptimalRounds.rounds_are_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.RoundsAreNecessary : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : AddCommGroup V] (n t r : ℕ) (s : ℝ) (π : ℕ → Equiv.Perm V),
+  Fintype.card V = 2 ^ n →
+    OptimalRounds.InRange n t s →
+      have E := AESIndependence.withRandomKeys π r;
+      (AESIndependence.PointwiseClose E t (2 ^ (-s)) → s / ↑n ≤ ↑r) ∧
+        (OptimalRounds.SeparationAtMost E t (2 ^ (-s)) → (1 - 1.45 / ↑n) * ↑t ≤ ↑r + 1) ∧
+          (OptimalRounds.StatisticallyClose E t (1 / 2) →
+            (1 - 1.45 / ↑n) * ↑t ≤ ↑r + 1 + 1 / ↑n ∧ (t ^ 2 ≤ 2 ^ n → t ≤ r + 1))
+'OptimalRounds.four_word_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.FourWordRounds : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n t r : ℕ) (s : ℝ),
+  Fintype.card F ^ 4 = 2 ^ n →
+    56 ≤ n →
+      OptimalRounds.InRange n t s →
+        4 * ⌈(↑n * (↑t - 1) + s) / (↑n / 8 - Real.logb 2 5.2)⌉₊ ≤ r →
+          AESIndependence.PointwiseClose (OptimalRounds.fourWordCipher F r) t (2 ^ (-s)) ∧
+            OptimalRounds.ResistsQueries (OptimalRounds.fourWordCipher F r) t (2 ^ (-s))
+'OptimalRounds.four_word_large_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.FourWordLargeBlock : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    ∃ n₀,
+      ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n t r : ℕ) (s : ℝ),
+        Fintype.card F ^ 4 = 2 ^ n →
+          n₀ ≤ n →
+            OptimalRounds.InRange n t s →
+              (32 + δ) * (↑t + s / ↑n) + 4 ≤ ↑r →
+                AESIndependence.PointwiseClose (OptimalRounds.fourWordCipher F r) t (2 ^ (-s))
+'OptimalRounds.four_word_128_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.FourWord128Bits : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (r : ℕ),
+  Fintype.card F = 2 ^ 32 →
+    (∀ (t : ℕ),
+        OptimalRounds.InRange 128 t 128 →
+          37.6 * ↑t + 4 ≤ ↑r → AESIndependence.PointwiseClose (OptimalRounds.fourWordCipher F r) t (2 ^ (-128))) ∧
+      (132 ≤ r → AESIndependence.PointwiseClose (OptimalRounds.fourWordCipher F r) 4 (2 ^ (-64)))
+'OptimalRounds.four_word_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.FourWordNorm : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n t : ℕ),
+  Fintype.card F ^ 4 = 2 ^ n →
+    56 ≤ n → t + 2 ≤ 2 ^ n → AESIndependence.ShrinksBias (OptimalRounds.fourWordCipher F 4) t (5.2 / √↑(Fintype.card F))
+'OptimalRounds.four_word_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.FourWordEntropy : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n t : ℕ),
+  Fintype.card F ^ 4 = 2 ^ n →
+    56 ≤ n →
+      t + 2 ≤ 2 ^ n →
+        ∀ (μ : Law (Fin t → Fin 4 → F)),
+          (∀ x ∈ μ.support, Function.Injective x) →
+            have p₀ := 1 / ↑((2 ^ n).descFactorial t);
+            (μ.bind fun x => (OptimalRounds.fourWordCipher F 4).map fun x_1 => x_1 ∘ x).collision - p₀ ≤
+              5.2 ^ 2 / ↑(Fintype.card F) * (μ.collision - p₀)
+'OptimalRounds.four_word_wastes_half_the_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.FourWordWastesHalfTheKey : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n r : ℕ),
+  Fintype.card F ^ 4 = 2 ^ n →
+    (OptimalRounds.fourWordCipher F r =
+        law fun keys =>
+          ⇑(AESIndependence.keyAlternating (fun x => OptimalRounds.fourWordRound F) r fun j =>
+              if j = 0 then keys j else ![keys j 0, keys j 1, 0, 0])) ∧
+      ∀ (t : ℕ) (s : ℝ),
+        OptimalRounds.InRange n t s →
+          AESIndependence.PointwiseClose (OptimalRounds.fourWordCipher F r) t (2 ^ (-s)) → (2 - 2.9 / ↑n) * ↑t - 2 ≤ ↑r
+'OptimalRounds.four_word_range_is_widest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.FourWordRangeIsWidest : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n r : ℕ) (ε : ℝ),
+  Fintype.card F ^ 4 = 2 ^ n →
+    56 ≤ n → ε < 1 → ¬AESIndependence.PointwiseClose (OptimalRounds.fourWordCipher F r) (2 ^ n - 1) ε
+'OptimalRounds.lowMC_secret_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCSecretMatrices : Prop :=
+∀ (L : OptimalRounds.LowMC) (t r : ℕ) (s : ℝ),
+  24 ≤ L.n →
+    OptimalRounds.InRange L.n t s →
+      AESIndependence.ShrinksBias (L.withSecretMatrices r) t (L.τ ^ r) ∧
+        (L.τ ^ r ≤ 2 ^ (-(↑L.n * ↑t + s)) → AESIndependence.PointwiseClose (L.withSecretMatrices r) t (2 ^ (-s)))
+'OptimalRounds.lowMC_public_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCPublicMatrices : Prop :=
+∀ (L : OptimalRounds.LowMC) (t r : ℕ) (s : ℝ),
+  24 ≤ L.n →
+    OptimalRounds.InRange L.n t s →
+      (OptimalRounds.ForAllBut (2 ^ (3 * ↑L.n * (↑t - 1) + 2 * s) * L.τ ^ r) fun M =>
+          AESIndependence.PointwiseClose (L.withMatrices M) t (2 ^ (-s))) ∧
+        OptimalRounds.ForAllBut (2 ^ (2 * ↑L.n * (↑t - 1) + 2 * s - 2) * L.τ ^ r) fun M =>
+          OptimalRounds.StatisticallyClose (L.withMatrices M) t (2 ^ (-s))
+'OptimalRounds.lowMC_key_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCKeySchedule : Prop :=
+∀ (L : OptimalRounds.LowMC) (t r K : ℕ) (s : ℝ),
+  24 ≤ L.n →
+    OptimalRounds.InRange L.n t s →
+      have Ξ := 2 ^ (↑L.n * ↑t - ↑K) + 2 ^ (↑L.n * (↑t - 1)) * L.τ ^ r;
+      (OptimalRounds.ForAllBut (2 ^ (2 * ↑L.n * ↑t + 2 * s) * Ξ) fun x =>
+          match x with
+          | (M, G) => AESIndependence.PointwiseClose (L.withSchedule M G) t (2 ^ (-s))) ∧
+        OptimalRounds.ForAllBut (2 ^ (↑L.n * ↑t + 2 * s - 2) * Ξ) fun x =>
+          match x with
+          | (M, G) => OptimalRounds.StatisticallyClose (L.withSchedule M G) t (2 ^ (-s))
+'OptimalRounds.lowMC_lower_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCLowerBounds : Prop :=
+∀ (L : OptimalRounds.LowMC) (t r : ℕ) (s : ℝ) (M : L.Matrices r),
+  OptimalRounds.InRange L.n t s →
+    (AESIndependence.PointwiseClose (L.withMatrices M) t (2 ^ (-s)) → (↑L.n - 1.45) * ↑t ≤ ↑L.n + 3 * ↑L.g * ↑r) ∧
+      ∀ (K : ℕ) (G : L.Schedule r K),
+        AESIndependence.PointwiseClose (L.withSchedule M G) t (2 ^ (-s)) → (↑L.n - 1.45) * ↑t ≤ ↑K
+'OptimalRounds.lowMC_size_of_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCSizeOfTau : Prop :=
+∀ (L : OptimalRounds.LowMC),
+  24 ≤ L.n →
+    L.τ < 0.85 ∧
+      ∀ (t : ℕ) (c : ℝ),
+        4 ≤ t → t ≤ 2 ^ L.n → AESIndependence.ShrinksBias (L.withSecretMatrices 1) t c → L.β ^ L.g - 5 / 2 ^ L.n ≤ c
+'OptimalRounds.lowMC_large_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCLargeBlock : Prop :=
+(∀ δ > 0, OptimalRounds.RoundsPerInput 0 (2 + δ) (4 + δ) (6 + δ)) ∧
+  OptimalRounds.RoundsPerInput 1 2.52 5.04 7.55 ∧ OptimalRounds.RoundsPerInput 3 4.43 8.85 13.3
+'OptimalRounds.lowMC_sbox_qualifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCSBoxQualifies : Prop :=
+Function.Bijective OptimalRounds.lowMCSBox ∧ OptimalRounds.affineComponents OptimalRounds.lowMCSBox = 0
+'OptimalRounds.lowMC_129_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMC129Bits : Prop :=
+∀ (L : OptimalRounds.LowMC) (t r : ℕ),
+  ⇑L.sbox = OptimalRounds.lowMCSBox →
+    L.g = 43 →
+      L.rest = 0 →
+        OptimalRounds.InRange 129 t 128 →
+          7.31 * ↑t ≤ ↑r →
+            OptimalRounds.ForAllBut (2 ^ (-128)) fun M =>
+              AESIndependence.PointwiseClose (L.withMatrices M) t (2 ^ (-128))
+'OptimalRounds.lowMC_partial_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.LowMCPartialLayers : Prop :=
+∃ C,
+  ∀ (L : OptimalRounds.LowMC) (t r : ℕ) (s : ℝ),
+    24 ≤ L.n →
+      OptimalRounds.InRange L.n t s →
+        C * (↑L.n * ↑t + s) / ↑L.g ≤ ↑r →
+          AESIndependence.PointwiseClose (L.withSecretMatrices r) t (2 ^ (-s)) ∧
+            (OptimalRounds.ForAllBut (2 ^ (-s)) fun M =>
+                AESIndependence.PointwiseClose (L.withMatrices M) t (2 ^ (-s))) ∧
+              ∀ (K : ℕ),
+                3 * ↑L.n * ↑t + 3 * s + 1 ≤ ↑K →
+                  OptimalRounds.ForAllBut (2 ^ (-s)) fun x =>
+                    match x with
+                    | (M, G) => AESIndependence.PointwiseClose (L.withSchedule M G) t (2 ^ (-s))
+'OptimalRounds.sparse_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.SparseRounds : Prop :=
+∀ (a b : ℕ),
+  4 ≤ a →
+    3 ≤ b →
+      ∃ C,
+        0 < C ∧
+          ∀ (m : ℕ),
+            0 < m →
+              have k := ↑m * ↑a;
+              OptimalRounds.ForAllBut (C / k) fun ϖ =>
+                ∀ (S : Equiv.Perm (OptimalRounds.Word b))
+                  (M : Fin m → (Fin a → OptimalRounds.Word b) ≃+ (Fin a → OptimalRounds.Word b)),
+                  AESIndependence.Generation S →
+                    (∀ (c : Fin m), AESIndependence.IsMDS (M c)) →
+                      ∀ (t r : ℕ),
+                        2 ≤ t →
+                          ↑t ≤ 2 ^ (k / C) →
+                            have E := OptimalRounds.sparseCipher S M ϖ r;
+                            (C * Real.logb 2 k ≤ ↑r → AESIndependence.ShrinksBias E t (2 ^ (-k))) ∧
+                              (∀ (s : ℝ),
+                                  0 < s →
+                                    C * (↑t + s / (k * ↑b)) * Real.logb 2 k ≤ ↑r →
+                                      AESIndependence.PointwiseClose E t (2 ^ (-s))) ∧
+                                (C * (↑t + Real.logb 2 k) ≤ ↑r →
+                                  OptimalRounds.SeparationAtMost E t (2 ^ (-k / C)) ∧
+                                    OptimalRounds.ResistsQueries E t (2 ^ (-k / C)))
+'OptimalRounds.diffusion_is_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.DiffusionIsNecessary : Prop :=
+∀ (m a b t r : ℕ) (s : ℝ) (E : AESIndependence.Cipher (OptimalRounds.Word b) m a),
+  OptimalRounds.InRange (m * a * b) t s →
+    OptimalRounds.SeparationAtMost (E.rounds r) t (2 ^ (-s)) ∨ OptimalRounds.StatisticallyClose (E.rounds r) t (1 / 2) →
+      m * a ≤ a ^ r
+'OptimalRounds.sparse_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.SparseGates : Prop :=
+∀ (a b : ℕ),
+  ∃ C,
+    ∀ (m r : ℕ) (E : AESIndependence.Cipher (OptimalRounds.Word b) m a),
+      Complexity.HasCirc
+        (fun x =>
+          match (motive :=
+            (Fin (r + 1) → Fin m → Fin a → OptimalRounds.Word b) × (Fin m → Fin a → OptimalRounds.Word b) →
+              Fin m → Fin a → OptimalRounds.Word b)
+            x with
+          | (keys, x) => (AESIndependence.keyAlternating (fun x => E.round) r keys) x)
+        (C * m * (r + 1))
+'OptimalRounds.inversion_qualifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.InversionQualifies : Prop :=
+∀ (F : Type) [inst : Field F] (b : ℕ) (A B : F ≃+ OptimalRounds.Word b) (c : OptimalRounds.Word b)
+  (S : Equiv.Perm (OptimalRounds.Word b)), 3 ≤ b → (∀ (x : F), S (B x) = A x⁻¹ + c) → AESIndependence.Generation S
+'OptimalRounds.sparse_ciphers_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OptimalRounds.SparseCiphersExist : Prop :=
+(∀ (a b : ℕ), 2 * a ≤ 2 ^ b → ∃ M, AESIndependence.IsMDS M) ∧
+  (∀ b ≥ 3, ∃ S, AESIndependence.Generation S) ∧
+    have bits := fun x i => if x[i] = true then 1 else 0;
+    ∃ S,
+      (∀ (x : AESIndependence.AES.Byte), S (bits x) = bits (AESIndependence.AES.sbox x)) ∧ AESIndependence.Generation S

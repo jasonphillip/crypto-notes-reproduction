@@ -1,0 +1,148 @@
+# 2026-12-23T02:04:49Z  check.py shallow-functions-sums-of-products  JOBS=4
+OK SumsOfProducts.Tools.Counting 4s
+OK Shared.Algebra.SubmoduleProduct 4s
+OK SumsOfProducts.Tools.ShortSums 5s
+OK SumsOfProducts.Definitions 6s
+OK Shared.Algebra.Codes.GilbertVarshamov 5s
+OK Shared.Algebra.MvPolynomial.Derivative 7s
+OK SumsOfProducts.Knowledge 7s
+OK SumsOfProducts.Views.Codes 8s
+OK SumsOfProducts.SharedSpaces 6s
+OK SumsOfProducts.Degrees.Spaces 5s
+OK SumsOfProducts.Referee.Bilinear 4s
+OK SumsOfProducts.Referee.Determinant 8s
+OK SumsOfProducts.Referee.Exposing 4s
+OK SumsOfProducts.Circuits 6s
+OK SumsOfProducts.Referee.Sections 7s
+OK SumsOfProducts.Referee.Decoder 4s
+OK SumsOfProducts.Referee.Moves 6s
+OK SumsOfProducts.Digest.Players 6s
+OK SumsOfProducts.Referee.Good 7s
+OK SumsOfProducts.Referee.Derivatives 4s
+OK SumsOfProducts.Digest.Dealing 5s
+OK SumsOfProducts.Referee.Division 6s
+OK SumsOfProducts.Referee.Fraction 5s
+OK SumsOfProducts.Referee.MoreDerivatives 6s
+OK SumsOfProducts.Messages 4s
+OK SumsOfProducts.Digest.Round 5s
+OK SumsOfProducts.Referee.Digits 4s
+OK SumsOfProducts.Views.TensorFamilies 6s
+OK SumsOfProducts.Digest.Batch 4s
+OK SumsOfProducts.Splitting.Basic 6s
+OK SumsOfProducts.Splitting.Teams 4s
+OK SumsOfProducts.Referee.ShortMaps 8s
+OK SumsOfProducts.Views.Constructions 7s
+OK SumsOfProducts.Degrees.Phases 7s
+OK SumsOfProducts.Referee 4s
+OK SumsOfProducts.Degrees.DedekindMertens 8s
+OK SumsOfProducts.Gathering.Identity 6s
+OK SumsOfProducts.Degrees.Interpolation 9s
+OK SumsOfProducts.Gathering.Rows 7s
+OK SumsOfProducts.Digest 8s
+OK SumsOfProducts.Views.OneAxis 6s
+OK SumsOfProducts.Degrees.Lowering 5s
+OK SumsOfProducts.Degrees.Chains 6s
+OK SumsOfProducts.Splitting.FromDigests 7s
+OK SumsOfProducts.Gathering.Labels 7s
+OK SumsOfProducts.Views.Transfer 7s
+OK SumsOfProducts.Blocks.Parameters 6s
+OK SumsOfProducts.Splitting.Exchange 6s
+OK SumsOfProducts.Blocks.Rewriting 4s
+OK SumsOfProducts.Views 7s
+OK SumsOfProducts.Layers.Shares 6s
+OK SumsOfProducts.Blocks.Classes 6s
+OK SumsOfProducts.Splitting.Tree 8s
+OK SumsOfProducts.Blocks.Guessing 4s
+OK Shared.ProofSystems.Communication 0s
+OK SumsOfProducts.NormalForm.BranchingPrograms 6s
+OK SumsOfProducts.Splitting 4s
+OK SumsOfProducts.Products 4s
+OK SumsOfProducts.Blocks.Loading 7s
+OK Shared.ProofSystems.Communication.Rectangles 1s
+OK SumsOfProducts.Tools.Roots 5s
+OK SumsOfProducts.Gathering 7s
+OK SumsOfProducts.Statements 5s
+OK SumsOfProducts.Blocks.Turn 6s
+OK SumsOfProducts.NormalForm.Protocols 5s
+OK SumsOfProducts.Formulas 7s
+OK SumsOfProducts.Blocks.Absorbing 9s
+OK SumsOfProducts.Layers.AllDigits 10s
+OK Shared.ProofSystems.Communication.Discrepancy 5s
+OK SumsOfProducts.Parameters 12s
+OK SumsOfProducts.Layers.SmallViews 4s
+OK SumsOfProducts.Blocks.Tree 6s
+OK Shared.Complexity.Boolean.Spira 4s
+OK SumsOfProducts.NC1 3s
+OK SumsOfProducts.Blocks.Foreheads 3s
+OK SumsOfProducts.Remarks.MostFunctions 4s
+OK SumsOfProducts.Remarks.TwoBlocks 5s
+OK SumsOfProducts.Layers.OneLayer 8s
+OK SumsOfProducts.Blocks 6s
+OK SumsOfProducts.Remarks.Foreheads 4s
+OK SumsOfProducts.Digest.Game 4s
+OK SumsOfProducts.Layers.AllLayers 6s
+OK SumsOfProducts.Layers 8s
+OK SumsOfProducts.NormalForm 4s
+OK SumsOfProducts.Main 3s
+OK SumsOfProducts.Remarks.Sanity 6s
+built 132 of 132 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Formula 0s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Complexity.Definitions.BooleanMeasures 4s
+OK SumsOfProducts.Definitions 6s
+OK Shared.Complexity.Definitions.Encoding 7s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Definitions.CircuitClasses 2s
+OK SumsOfProducts.Statements 2s
+built 12 of 12 modules
+TRUSTED 2 files, 260 lines
+LIBRARY 10 files, 776 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS SumsOfProducts.shallow_functions_are_short_sums : SumsOfProducts.ShallowFunctionsAreShortSums (1592 declarations replayed)
+PASS SumsOfProducts.shallow_circuits_are_short_sums : SumsOfProducts.ShallowCircuitsAreShortSums (46 declarations replayed)
+PASS SumsOfProducts.small_formulas_are_short_sums : SumsOfProducts.SmallFormulasAreShortSums (114 declarations replayed)
+PASS SumsOfProducts.nc1_has_short_sums : SumsOfProducts.NC1HasShortSums (5 declarations replayed)
+PASS SumsOfProducts.layered_functions_are_short_sums : SumsOfProducts.LayeredFunctionsAreShortSums (0 declarations replayed)
+PASS SumsOfProducts.shallow_functions_are_layered : SumsOfProducts.ShallowFunctionsAreLayered (0 declarations replayed)
+PASS SumsOfProducts.one_digest_for_many_gates : SumsOfProducts.OneDigestForManyGates (22 declarations replayed)
+PASS SumsOfProducts.small_views_suffice : SumsOfProducts.SmallViewsSuffice (14 declarations replayed)
+PASS SumsOfProducts.normal_form : SumsOfProducts.NormalForm (0 declarations replayed)
+PASS SumsOfProducts.from_views_to_blocks : SumsOfProducts.FromViewsToBlocks (0 declarations replayed)
+PASS SumsOfProducts.every_function_is_a_sum : SumsOfProducts.EveryFunctionIsASum (5 declarations replayed)
+PASS SumsOfProducts.random_functions_are_long_sums : SumsOfProducts.RandomFunctionsAreLongSums (11 declarations replayed)
+PASS SumsOfProducts.few_functions_are_shorter_sums : SumsOfProducts.FewFunctionsAreShorterSums (3 declarations replayed)
+PASS SumsOfProducts.two_blocks_are_too_few : SumsOfProducts.TwoBlocksAreTooFew (16 declarations replayed)
+PASS SumsOfProducts.protocols_give_sums : SumsOfProducts.ProtocolsGiveSums (8 declarations replayed)
+PASS SumsOfProducts.cancellation_helps : SumsOfProducts.CancellationHelps (28 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_division [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_digest [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.split_lists [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.split_bits [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.gather_digit [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_transferSystem [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_conversation [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.Degrees.chain_halves [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.Degrees.lower_degrees [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.Degrees.merge_vectors [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.depth_is_needed (12 declarations replayed)
+PROOF-ONLY SumsOfProducts.equality_needs_all_bits (2 declarations replayed)
+PROOF-ONLY SumsOfProducts.pathSum_three (1 declarations replayed)
+PROOF-ONLY SumsOfProducts.onBits_mem_ofDepth [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumsOfProducts.Formula.inDepth (10 declarations replayed)
+PROOF-ONLY SumsOfProducts.bothBits_needs_two_arguments [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_not_layered (2 declarations replayed)
+PROOF-ONLY SumsOfProducts.bothBits_has_size_two [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_large_program (10 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_not_sum_on_views (1 declarations replayed)
+PROOF-ONLY SumsOfProducts.exists_without_protocol (2 declarations replayed)
+PROOF-ONLY SumsOfProducts.digest_serves_few_gates (4 declarations replayed)
+PROOF-ONLY SumsOfProducts.views_to_blocks_has_content (8 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main acb8b60d6dce1962 passed

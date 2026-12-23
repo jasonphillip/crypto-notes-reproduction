@@ -1,0 +1,124 @@
+# lean exit status 0
+# theorems asked: 12
+'ThresholdCircuits.inner_product_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.InnerProductIsHard : Prop :=
+∀ α > 0,
+  ∃ c > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (C : ThresholdCircuits.DepthTwoCircuit (Fin n ⊕ Fin n)),
+        (1 / 2 + α ≤ ThresholdCircuits.fraction fun x y => C.eval (Sum.elim x y) = ThresholdCircuits.innerProduct x y) →
+          2 ^ (c * ↑n ^ (1 / 12)) ≤ ↑C.size
+'ThresholdCircuits.circuit_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.CircuitTradeoff : Prop :=
+∃ c > 0,
+  ∀ n ≥ 1,
+    ∀ α > 0,
+      ∀ (C : ThresholdCircuits.DepthTwoCircuit (Fin n ⊕ Fin n)),
+        (1 / 2 + α ≤ ThresholdCircuits.fraction fun x y => C.eval (Sum.elim x y) = ThresholdCircuits.innerProduct x y) →
+          c * ↑n ^ (1 / 4) ≤
+            α⁻¹ ^ 6 * Real.logb 2 (2 / α) * Real.logb 2 (2 * ↑C.size * ↑n) ^ 2 * Real.logb 2 (2 * ↑C.size * ↑n / α)
+'ThresholdCircuits.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.Rigidity : Prop :=
+∃ c > 0,
+  ∀ (F : Type) [inst : Field F],
+    2 ≠ 0 →
+      ∀ n ≥ 1,
+        ∀ α > 0,
+          ∀ (L : Matrix (ThresholdCircuits.Bits n) (ThresholdCircuits.Bits n) F),
+            (1 / 2 + α ≤ ThresholdCircuits.fraction fun x y => L x y = ThresholdCircuits.walshHadamard F n x y) →
+              2 ^ (c * α ^ 2 * √↑n) ≤ 1 + ↑L.rank
+'ThresholdCircuits.explicit_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.ExplicitRigidity : Prop :=
+∀ (F : Type) [inst : Field F],
+  ∀ n ≥ 4000,
+    Even n →
+      ∀ (L : Matrix (ThresholdCircuits.Bits n) (ThresholdCircuits.Bits n) F),
+        CharZero F ∧ ↑L.rank ≤ 2 ^ (√↑n / 3) ∨ 2 ≠ 0 ∧ ↑L.rank ≤ 2 ^ (√↑n / 45) - 1 →
+          1 / 2 ^ 256 / 3 < ThresholdCircuits.fraction fun x y => L x y ≠ ThresholdCircuits.walshHadamard F n x y
+'ThresholdCircuits.preprocessing_does_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.PreprocessingDoesNotHelp : Prop :=
+∀ h ≥ 1,
+  ∃ c > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (s : ℕ),
+        ThresholdCircuits.HasCircuitAfterPreprocessing ThresholdCircuits.innerProduct s h →
+          2 ^ (c * ↑n ^ (1 / (2 * ↑h + 2))) ≤ ↑s
+'ThresholdCircuits.hierarchy_is_constant_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.HierarchyIsConstantDepth : Prop :=
+∀ (f : ThresholdCircuits.Problem),
+  f ∈ ThresholdCircuits.PHcc ↔
+    ∃ s h, Shared.QuasiPolyBounded s ∧ ∀ (n : ℕ), ThresholdCircuits.HasCircuitAfterPreprocessing (f n) (s n) h
+'ThresholdCircuits.communication_classes_differ' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.CommunicationClassesDiffer : Prop :=
+@ThresholdCircuits.innerProduct ∉ ThresholdCircuits.PHcc ∧
+  @ThresholdCircuits.innerProduct ∈ ThresholdCircuits.ParityPcc ∧
+    ThresholdCircuits.ParityPcc ⊆ ThresholdCircuits.PSPACEcc ∧
+      ¬ThresholdCircuits.ParityPcc ⊆ ThresholdCircuits.PHcc ∧ ThresholdCircuits.PHcc ⊂ ThresholdCircuits.PSPACEcc
+'ThresholdCircuits.crossing_cannot_be_shortened' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.CrossingCannotBeShortened : Prop :=
+∀ (X : ThresholdCircuits.Crossing) (L₁ saving : ℝ) (D : ℕ) (G : Fin D → X.Network) (coefficient : Fin D → ℝ),
+  X.EndsConnectedBy L₁ →
+    (∀ (i : Fin D), ThresholdCircuits.Network.length (G i) ≤ X.length - saving) →
+      ∑ i, coefficient i • ThresholdCircuits.Network.value (G i) = 1 → saving < L₁ * ↑(Nat.clog 2 D) + 2 * L₁ + 2
+'ThresholdCircuits.crossing_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.CrossingTheorem : Prop :=
+∀ (X : ThresholdCircuits.Crossing) (L₁ saving : ℝ) (D j₀ : ℕ) (G : Fin D → X.Network) (Z : Fin j₀ → X.Operator ℤ)
+  (Y : Fin j₀ → X.Operator ℝ) (Γ δ θ : ℝ),
+  X.EndsConnectedBy L₁ →
+    (∀ (i : Fin D),
+        ThresholdCircuits.Network.IsIntegral (G i) ∧ ThresholdCircuits.Network.length (G i) ≤ X.length - saving) →
+      ∑ j, 2 ^ ↑j • Z j = 1 →
+        (∀ (j : Fin j₀), Y j ∈ Submodule.span ℝ (Set.range fun i => ThresholdCircuits.Network.value (G i))) →
+          ∑ j, Matrix.opNorm (Y j) ≤ Γ →
+            ∑ j, (Matrix.map (Z j) Int.cast - Y j).opNorm ≤ δ →
+              1 ≤ Γ →
+                0 < δ →
+                  δ < 1 → 0 < θ → θ < 1 → 4 * Γ ^ θ * δ ^ (1 - θ) ≤ 1 → θ * (saving - L₁ * ↑(Nat.clog 2 D)) < L₁ + 1
+'ThresholdCircuits.crossing_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.CrossingIdentity : Prop :=
+∃ C,
+  ∀ (N n₁ n₂ : ℕ),
+    1 ≤ N →
+      n₁ ≤ N →
+        n₂ ≤ N →
+          ∃ m ≤ C * N ^ 2,
+            ∃ T,
+              (∀ (a : ThresholdCircuits.Bits n₁) (b : ThresholdCircuits.Bits n₂) (c : ThresholdCircuits.Bits n₁)
+                  (d : ThresholdCircuits.Bits n₂), ∑ j, T j a b c d = if a = c ∧ b = d then 1 else 0) ∧
+                ∀ (j : Fin m),
+                  ∃ r r',
+                    (Matrix.of fun ab cd => T j ab.1 ab.2 cd.1 cd.2).rank ≤ 2 ^ r ∧
+                      (Matrix.of fun ad cb => T j ad.1 cb.2 cb.1 ad.2).rank ≤ 2 ^ r' ∧
+                        √(↑r ^ 2 + ↑r' ^ 2) ≤ √(2 * (↑n₁ ^ 2 + ↑n₂ ^ 2)) + ↑C * Real.logb 2 (2 * ↑N)
+'ThresholdCircuits.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.Certificate : Prop :=
+∀ n ≥ 4000,
+  Even n →
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∃ G,
+        G.IsHomogeneous (3 * N) ∧
+          (∀ (m : ThresholdCircuits.Bits n × ThresholdCircuits.Bits n →₀ ℕ), ∃ z e, G.coeff m = ↑z / 2 ^ e) ∧
+            (∃ z, z ≠ 0 ∧ (MvPolynomial.eval fun p => ThresholdCircuits.walshHadamard ℂ n p.1 p.2) G = ↑z) ∧
+              (∀ (M : ThresholdCircuits.Bits n × ThresholdCircuits.Bits n → ℂ),
+                  (∀ (p : ThresholdCircuits.Bits n × ThresholdCircuits.Bits n), ‖M p‖ ≤ 1) →
+                    ‖(MvPolynomial.eval M) G‖ ≤ 64 ^ N) ∧
+                ∀ (L E : Matrix (ThresholdCircuits.Bits n) (ThresholdCircuits.Bits n) ℂ),
+                  ↑L.rank ≤ 2 ^ (√↑n / 3) →
+                    (ThresholdCircuits.fraction fun x1 x2 => E x1 x2 ≠ 0) ≤ 1 / 2 ^ 256 / 3 →
+                      G.VanishesToOrder (fun p => (L + E) p.1 p.2) ⌈↑N / 2⌉₊
+'ThresholdCircuits.probabilistic_sign_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThresholdCircuits.ProbabilisticSignRank : Prop :=
+∃ c > 0,
+  ∀ n ≥ 2,
+    Even n →
+      ∀ (R : ℕ) (B γ p : ℝ),
+        1 ≤ R →
+          2 ≤ B →
+            0 < γ →
+              ∀ (μ : Law (Matrix (ThresholdCircuits.Bits n) (ThresholdCircuits.Bits n) ℝ)),
+                (∀ P ∈ μ.support, P.rank ≤ R ∧ ∀ (x y : ThresholdCircuits.Bits n), 1 ≤ |P x y| ∧ |P x y| ≤ 2 ^ B) →
+                  (∀ (x y : ThresholdCircuits.Bits n),
+                      ThresholdCircuits.walshHadamard ℝ n x y = 1 → p + γ ≤ μ.pr fun P => 0 < P x y) →
+                    (∀ (x y : ThresholdCircuits.Bits n),
+                        ThresholdCircuits.walshHadamard ℝ n x y = -1 → (μ.pr fun P => 0 < P x y) ≤ p) →
+                      c * ↑n ^ (1 / 4) ≤ γ⁻¹ ^ 6 * Real.logb 2 (2 / γ) * Real.logb 2 B ^ 2 * Real.logb 2 (2 * ↑R / γ)

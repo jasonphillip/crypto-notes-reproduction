@@ -1,0 +1,75 @@
+# lean exit status 0
+# theorems asked: 8
+'MinRankToLPN.minRankImpliesLPN' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.MinRankImpliesLPN : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  MinRankToLPN.MinRankIsHard 𝒞 level →
+    ∀ (η : ℝ),
+      0 < η →
+        η < 1 / 2 →
+          ∀ (D : ℕ → ℕ), Shared.PolyBounded D → PlainMinRank.Hard 𝒞 level fun k => (Cryptography.lpn k (D k) η).sample
+'MinRankToLPN.minRankImpliesFieldLPN' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.MinRankImpliesFieldLPN : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  MinRankToLPN.MinRankIsHard 𝒞 level →
+    ∀ (K : ℕ → MinRankToLPN.BinaryField),
+      (Shared.PolyBounded fun k => (K k).degree) →
+        ∀ (π : ℝ),
+          0 < π → π < 1 → ∀ (D : ℕ → ℕ), Shared.PolyBounded D → PlainMinRank.Hard 𝒞 level fun k => (K k).lpn k (D k) π
+'MinRankToLPN.minRankImpliesSubspaceWithNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.MinRankImpliesSubspaceWithNoise : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  MinRankToLPN.MinRankIsHard 𝒞 level →
+    ∀ (δ : ℝ),
+      0 < δ →
+        ∀ (f : ℕ → ℕ),
+          (∀ᶠ (k : ℕ) in Filter.atTop, 1 ≤ f k ∧ ↑(f k) ≤ ↑k ^ (1 - δ)) →
+            ∀ (π : ℝ),
+              0 < π →
+                π < 1 →
+                  ∀ (D : ℕ → ℕ),
+                    Shared.PolyBounded D →
+                      PlainMinRank.Hard 𝒞 level fun k => MinRankToLPN.subspaceWithNoise k (f k) (D k) π
+'MinRankToLPN.anAttackOnLPNBreaksMinRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.AnAttackOnLPNBreaksMinRank : Prop :=
+∀ (η : ℝ),
+  0 < η →
+    η < 1 / 2 →
+      (¬Cryptography.DecisionLPN Cryptography.Polynomially fun x => η) →
+        ¬PlainMinRank.Hard PlainMinRank.Circuits.classical PlainMinRank.Growth.polynomial
+            (PlainMinRank.minRankAt (3 / 4) (1 / 2))
+'MinRankToLPN.anAttackOnLPNFindsTheSecret' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.AnAttackOnLPNFindsTheSecret : Prop :=
+∀ (η : ℝ),
+  0 < η →
+    η < 1 / 2 →
+      (¬Cryptography.DecisionLPN Cryptography.Polynomially fun x => η) →
+        ∀ (x y : ℝ), PlainMinRank.FewMatrices x y → ¬PlainMinRank.SecretIsHardToFind PlainMinRank.Growth.polynomial x y
+'MinRankToLPN.primitivesImplyLPN' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.PrimitivesImplyLPN : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (κ : PlainMinRank.Constants) (b : ℕ) (π : ℝ),
+  0 < π →
+    π < 1 →
+      ∃ B C,
+        0 < B ∧
+          ∀ᶠ (k : ℕ) in Filter.atTop,
+            ∀ S > 0,
+              Nat.log 2 S ^ C ≤ k →
+                𝒞.HasPrimitives κ B (Nat.log 2 k) (k ^ C * S ^ 4) (1 / ↑(k ^ C * S ^ 4)) →
+                  ∀ (K : MinRankToLPN.BinaryField),
+                    K.degree ≤ k ^ b → ∀ D ≤ k ^ b, 𝒞.LooksUniform (K.lpn k D π) S (1 / ↑S)
+'MinRankToLPN.productsMerge' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.ProductsMerge : Prop :=
+∀ g ≥ 2,
+  ∀ b ≥ 1,
+    ∀ e ≥ 1,
+      have G := 2 ^ 13 * b ^ 2 * g;
+      ∃ a, e ≤ a ∧ a ≤ e * 2 ^ (9 * G ^ 2) ∧ MinRankToLPN.CanMerge g e a (g * b) (G ^ 2)
+'MinRankToLPN.minRankLiesBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinRankToLPN.MinRankLiesBetween : Prop :=
+(∀ (δ : ℝ),
+    0 < δ →
+      (Cryptography.DecisionLPN Cryptography.Polynomially fun k => ↑k ^ (-δ)) →
+        PlainMinRank.RegionIsHard PlainMinRank.Circuits.classical PlainMinRank.Growth.polynomial) ∧
+  (PlainMinRank.RegionIsHard PlainMinRank.Circuits.classical PlainMinRank.Growth.polynomial →
+    ∀ (η : ℝ), 0 < η → η < 1 / 2 → Cryptography.DecisionLPN Cryptography.Polynomially fun x => η)

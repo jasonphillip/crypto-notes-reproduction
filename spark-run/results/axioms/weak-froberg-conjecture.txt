@@ -1,0 +1,91 @@
+# lean exit status 0
+# theorems asked: 13
+'Froberg.froberg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.FrobergBound.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] (n m : ℕ) (d : Fin m → ℕ) (f : Fin m → Froberg.Poly F n),
+  (∀ (i : Fin m), 1 ≤ d i) →
+    (∀ (i : Fin m), MvPolynomial.IsHomogeneous (f i) (d i)) →
+      Froberg.CoeffLE (Froberg.truncation (Froberg.regularSeries n d))
+        (Froberg.hilbertSeries (Froberg.Poly.forms F n) f)
+'Froberg.matrices_approach_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.MatricesApproachSeries.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] [Infinite F] (n m : ℕ) (d : Fin m → ℕ),
+  (∀ (i : Fin m), 1 ≤ d i) →
+    ∀ (e : ℕ),
+      IsGLB
+        (Set.range fun Y =>
+          (PowerSeries.coeff e) (Froberg.normalizedSeries (Froberg.Poly.forms F n) fun i => Y.matrix i ^ d i))
+        ((PowerSeries.coeff e) (Froberg.truncation (Froberg.regularSeries n d)))
+'Froberg.boolean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.BooleanBound.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] [CharP F 2] (n m d : ℕ) (f : Fin m → Froberg.ModSquares F n),
+  1 ≤ d →
+    n ≤ d * m →
+      (∀ (i : Fin m), f i ∈ Froberg.ModSquares.forms F n d) →
+        Froberg.CoeffLE (Froberg.truncation (Froberg.booleanSeries n m d))
+          (Froberg.hilbertSeries (Froberg.ModSquares.forms F n) f)
+'Froberg.regularity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.RegularityBound.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] (n m : ℕ) (g : Fin m → Froberg.Poly F n),
+  (∀ (i : Fin m), 1 ≤ MvPolynomial.totalDegree (g i)) →
+    Froberg.firstNonpositive (Froberg.regularSeries n fun i => MvPolynomial.totalDegree (g i)) ≤
+      Froberg.degreeOfRegularity g
+'Froberg.boolean_regularity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.BooleanRegularityBound : Prop :=
+∀ (n m : ℕ) (g : Fin m → Froberg.Poly (ZMod 2) n),
+  n ≤ 2 * m →
+    (∀ (i : Fin m), MvPolynomial.totalDegree (g i) = 2) →
+      Froberg.firstNonpositive (Froberg.booleanSeries n m 2) ≤
+        Froberg.degreeOfRegularity (Fin.append g fun j => MvPolynomial.X j ^ 2 - MvPolynomial.X j)
+'Froberg.xl_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.XLBound.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] (n m : ℕ) (g : Fin m → Froberg.Poly F n) (D : ℕ),
+  (∀ (i : Fin m), 1 ≤ MvPolynomial.totalDegree (g i)) →
+    (PowerSeries.coeff D) (Froberg.truncation (Froberg.regularSeries (n + 1) fun i => MvPolynomial.totalDegree (g i))) ≤
+      ↑(Froberg.dimModulo (MvPolynomial.restrictTotalDegree (Fin n) F D) (Froberg.xlRows g D))
+'Froberg.commuting_tuple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.CommutingTupleBound.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] (n m : ℕ) (d : Fin m → ℕ),
+  (∀ (i : Fin m), 1 ≤ d i) →
+    ∀ (A : Froberg.CommutingTuple (Froberg.ModSquares.forms F n) d),
+      Froberg.CoeffLE (Froberg.truncation ((1 + PowerSeries.X) ^ n * ∏ i, (1 - PowerSeries.X ^ d i))) A.series
+'Froberg.derivative_of_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.DerivativeOfTuple.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] [Infinite F] (n m : ℕ) (d : Fin m → ℕ),
+  (∀ (i : Fin m), 1 ≤ d i) →
+    have G := ∑ i, ↑(d i) • (PowerSeries.X ^ (d i - 1) * (1 - PowerSeries.X ^ d i)⁻¹);
+    ∀ (A : Froberg.CommutingTuple (Froberg.ModSquares.forms F n) d),
+      ∃ B, Froberg.CoeffLE (↑n • B.series) ((1 + PowerSeries.X) * (PowerSeries.derivative A.series + G * A.series))
+'Froberg.twenty_quadrics' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.TwentyQuadrics.{u} : Prop :=
+(PowerSeries.coeff 5) (Froberg.truncation (Froberg.regularSeries 14 fun x => 2)) = 28 ∧
+  ∀ (F : Type u) [inst : Field F] (f : Fin 20 → Froberg.Poly F 14),
+    (∀ (i : Fin 20), MvPolynomial.IsHomogeneous (f i) 2) →
+      28 ≤ (PowerSeries.coeff 5) (Froberg.hilbertSeries (Froberg.Poly.forms F 14) f)
+'Froberg.two_hundred_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.TwoHundredEquations.{u} : Prop :=
+Froberg.firstNonpositive (Froberg.regularSeries 100 fun x => 2) = 14 ∧
+  ∀ (F : Type u) [inst : Field F] (g : Fin 200 → Froberg.Poly F 100),
+    (∀ (i : Fin 200), MvPolynomial.totalDegree (g i) = 2) → 14 ≤ Froberg.degreeOfRegularity g
+'Froberg.five_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.FiveCubes : Prop :=
+(PowerSeries.coeff 4) (Froberg.truncation (Froberg.regularSeries 3 fun x => 3)) = 0 ∧
+  ∀ (ℓ : Fin 5 → Froberg.Poly ℂ 3),
+    (∀ (i : Fin 5), MvPolynomial.IsHomogeneous (ℓ i) 1) →
+      1 ≤ (PowerSeries.coeff 4) (Froberg.hilbertSeries (Froberg.Poly.forms ℂ 3) fun i => ℓ i ^ 3)
+'Froberg.one_quadric' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.OneQuadric.{u} : Prop :=
+(PowerSeries.coeff 10) (Froberg.truncation (Froberg.booleanSeries 12 1 2)) = 65 ∧
+  ∀ (F : Type u) [inst : Field F] [CharP F 2],
+    have f :=
+      (Froberg.ModSquares.mk F 12)
+        (MvPolynomial.X 0 * MvPolynomial.X 1 + MvPolynomial.X 2 * MvPolynomial.X 3 +
+                MvPolynomial.X 4 * MvPolynomial.X 5 +
+              MvPolynomial.X 6 * MvPolynomial.X 7 +
+            MvPolynomial.X 8 * MvPolynomial.X 9 +
+          MvPolynomial.X 10 * MvPolynomial.X 11);
+    f ∈ Froberg.ModSquares.forms F 12 2 ∧
+      (PowerSeries.coeff 10) (Froberg.hilbertSeries (Froberg.ModSquares.forms F 12) ![f]) = 1
+'Froberg.easy_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Froberg.EasySystem.{u} : Prop :=
+∀ (F : Type u) [inst : Field F] (n : ℕ), (Froberg.degreeOfRegularity fun j => MvPolynomial.X j ^ 2 - 1) = ↑n + 1

@@ -1,0 +1,203 @@
+# 2026-12-23T02:04:29Z  check.py quantum-secure-luby-rackoff  JOBS=4
+OK Shared.Quantum.Definitions.CompressedOracle 5s
+OK Shared.Quantum.Compressed.Hybrid 5s
+OK Shared.Quantum.Permutation.Definitions 5s
+OK QuantumLubyRackoff.Method.Rms 6s
+OK QuantumLubyRackoff.Definitions 4s
+OK Shared.Quantum.Permutation.Compression 6s
+OK Shared.Quantum.Permutation.Polar 6s
+OK Shared.Quantum.Compressed.Cells 8s
+OK QuantumLubyRackoff.Method.Purified 4s
+OK Shared.Quantum.Permutation.Databases 3s
+OK QuantumLubyRackoff.Xor 3s
+OK Shared.Quantum.Compressed.Oracle 5s
+OK QuantumLubyRackoff.Method.Hybrid 5s
+OK Shared.Quantum.Permutation.Degree 4s
+OK QuantumLubyRackoff.FourRounds.Generic 7s
+OK QuantumLubyRackoff.Statements 3s
+OK Shared.Quantum.Permutation.Oracles 5s
+OK QuantumLubyRackoff.Feistel.Cells 7s
+OK Shared.Quantum.Circuits.Oracles 5s
+OK Shared.Quantum.Permutation.Construction 5s
+OK QuantumLubyRackoff.FiveRounds.Forests 5s
+OK QuantumLubyRackoff.Feistel.Triples 5s
+OK QuantumLubyRackoff.FiveRounds.Rigid 3s
+OK QuantumLubyRackoff.FourRounds.PartialEntries 7s
+OK QuantumLubyRackoff.Pseudorandom.Statements 5s
+OK Shared.Quantum.Circuits.Queries 4s
+OK Shared.Quantum.Permutation.Transpositions 5s
+OK QuantumLubyRackoff.FiveRounds.Good 5s
+OK QuantumLubyRackoff.FourRounds.Shifts 7s
+OK QuantumLubyRackoff.Pseudorandom.Circuits 4s
+OK Shared.Quantum.Compressed.Transition 6s
+OK QuantumLubyRackoff.FiveRounds.Reading 4s
+OK QuantumLubyRackoff.FiveRounds.Rematchings 5s
+OK QuantumLubyRackoff.FourRounds.Readings 5s
+OK QuantumLubyRackoff.FiveRounds.Spread 4s
+OK QuantumLubyRackoff.Method.IdealWorld 4s
+OK Shared.Quantum.Permutation.Symmetry 4s
+OK QuantumLubyRackoff.Pseudorandom.Reversible 4s
+OK QuantumLubyRackoff.FourRounds.Orthogonality 7s
+OK QuantumLubyRackoff.FourRounds.Place 4s
+OK Shared.Quantum.Permutation.Central 5s
+OK QuantumLubyRackoff.FiveRounds.Decompression 6s
+OK QuantumLubyRackoff.FiveRounds.Extending 6s
+OK QuantumLubyRackoff.FiveRounds.Map 6s
+OK QuantumLubyRackoff.FiveRounds.Averages 4s
+OK QuantumLubyRackoff.FourRounds.Entry 6s
+OK QuantumLubyRackoff.Pseudorandom.Substitution 7s
+OK QuantumLubyRackoff.Method.Sums 6s
+OK QuantumLubyRackoff.FiveRounds.Risk 7s
+OK QuantumLubyRackoff.FiveRounds.Interference 5s
+OK QuantumLubyRackoff.FiveRounds.OldEntry 5s
+OK Shared.Quantum.Permutation.Estimate 10s
+OK Shared.Quantum.Switching.Reciprocals 8s
+OK Shared.Quantum.Queries.PolynomialMethod 6s
+OK QuantumLubyRackoff.Method.Measurement 9s
+OK QuantumLubyRackoff.FourRounds.Constants 9s
+OK QuantumLubyRackoff.FourRounds.Growth 6s
+OK Shared.Quantum.Switching.Kernels 7s
+OK QuantumLubyRackoff.FourRounds.OldEntry 7s
+OK QuantumLubyRackoff.FourRounds.NewEntry 6s
+OK QuantumLubyRackoff.Pseudorandom.Rounds 7s
+OK QuantumLubyRackoff.FiveRounds.NewEntry 9s
+OK QuantumLubyRackoff.FiveRounds.LastCell 7s
+OK QuantumLubyRackoff.Attacks.Agreement 6s
+OK QuantumLubyRackoff.FourRounds.ShiftsSmall 8s
+OK Shared.Quantum.Switching 4s
+OK QuantumLubyRackoff.Method 5s
+OK QuantumLubyRackoff.FiveRounds.BadPart 5s
+OK QuantumLubyRackoff.FiveRounds.Constants 5s
+OK QuantumLubyRackoff.FiveRounds.Network 3s
+OK QuantumLubyRackoff.Attacks.Queries 7s
+OK QuantumLubyRackoff.Pseudorandom.Classical 5s
+OK QuantumLubyRackoff.TwoRounds.Graph 10s
+OK Shared.Quantum.Permutation.Kim 5s
+OK QuantumLubyRackoff.TwoRounds.OneBlock 8s
+OK Shared.Quantum.Permutation.Soundness 6s
+OK QuantumLubyRackoff.FourRounds.OneQuery 5s
+OK QuantumLubyRackoff.Pseudorandom.Reduction 6s
+OK QuantumLubyRackoff.Method.Controlled 5s
+OK QuantumLubyRackoff.Attacks.Sampling 8s
+OK QuantumLubyRackoff.FiveRounds 10s
+OK Shared.Quantum.Permutation.Commute 7s
+OK QuantumLubyRackoff.FourRounds 7s
+OK QuantumLubyRackoff.Corollaries.Networks 5s
+OK QuantumLubyRackoff.Examples 7s
+OK QuantumLubyRackoff.Pseudorandom.Hybrids 5s
+OK QuantumLubyRackoff.Corollaries 3s
+OK QuantumLubyRackoff.TwoRounds.Map 5s
+OK QuantumLubyRackoff.TwoRounds.RealWorld 4s
+OK QuantumLubyRackoff.Attacks 9s
+OK QuantumLubyRackoff.Pseudorandom.Efficient 4s
+OK Shared.Quantum.Permutation.Products 5s
+OK QuantumLubyRackoff.Pseudorandom.Keys 4s
+OK QuantumLubyRackoff.TwoRounds.Key 6s
+OK QuantumLubyRackoff.TwoRounds.PublicQuery 3s
+OK QuantumLubyRackoff.TwoRounds.CipherQuery 3s
+OK QuantumLubyRackoff.Pseudorandom.Multiplication 4s
+OK QuantumLubyRackoff.TwoRounds.Constants 5s
+OK QuantumLubyRackoff.TwoRounds.Worlds 5s
+OK QuantumLubyRackoff.Pseudorandom 5s
+OK QuantumLubyRackoff.Pseudorandom.Simon 10s
+OK Shared.Quantum.Permutation.Families 4s
+OK QuantumLubyRackoff.Pseudorandom.Examples 5s
+OK QuantumLubyRackoff.TwoRounds 3s
+built 256 of 256 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Circuits 5s
+OK Shared.Cryptography.Definitions.Algorithms 5s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Quantum.Definitions.Queries 5s
+OK Shared.Quantum.Definitions.Adversaries 4s
+OK Shared.Complexity.Definitions.Classes 4s
+OK QuantumLubyRackoff.Definitions 4s
+OK Shared.Complexity.Definitions.Promise 2s
+OK QuantumLubyRackoff.Statements 3s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK QuantumLubyRackoff.Pseudorandom.Statements 4s
+built 21 of 21 modules
+TRUSTED 3 files, 342 lines
+LIBRARY 18 files, 1718 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS QuantumLubyRackoff.two_rounds : QuantumLubyRackoff.TwoRounds (1228 declarations replayed)
+PASS QuantumLubyRackoff.two_rounds_given_key : QuantumLubyRackoff.TwoRoundsGivenKey (0 declarations replayed)
+PASS QuantumLubyRackoff.five_rounds : QuantumLubyRackoff.FiveRounds (435 declarations replayed)
+PASS QuantumLubyRackoff.five_rounds_given_outer_rounds : QuantumLubyRackoff.FiveRoundsGivenOuterRounds (5 declarations replayed)
+PASS QuantumLubyRackoff.four_rounds : QuantumLubyRackoff.FourRounds (471 declarations replayed)
+PASS QuantumLubyRackoff.four_rounds_against_function : QuantumLubyRackoff.FourRoundsAgainstFunction (0 declarations replayed)
+PASS QuantumLubyRackoff.five_round_reduction : QuantumLubyRackoff.FiveRoundReduction (351 declarations replayed)
+PASS QuantumLubyRackoff.four_round_reduction : QuantumLubyRackoff.FourRoundReduction (5 declarations replayed)
+PASS QuantumLubyRackoff.five_rounds_strong_prp : QuantumLubyRackoff.FiveRoundsStrongPRP (47 declarations replayed)
+PASS QuantumLubyRackoff.four_rounds_prp : QuantumLubyRackoff.FourRoundsPRP (3 declarations replayed)
+PASS QuantumLubyRackoff.network_efficient : QuantumLubyRackoff.NetworkEfficient (746 declarations replayed)
+PASS QuantumLubyRackoff.independent_round_keys : QuantumLubyRackoff.IndependentRoundKeys (655 declarations replayed)
+PASS QuantumLubyRackoff.universal_outer_rounds : QuantumLubyRackoff.UniversalOuterRounds (11 declarations replayed)
+PASS QuantumLubyRackoff.five_rounds_limited_independence : QuantumLubyRackoff.FiveRoundsLimitedIndependence (4 declarations replayed)
+PASS QuantumLubyRackoff.four_rounds_limited_independence : QuantumLubyRackoff.FourRoundsLimitedIndependence (2 declarations replayed)
+PASS QuantumLubyRackoff.five_rounds_surrounded : QuantumLubyRackoff.FiveRoundsSurrounded (0 declarations replayed)
+PASS QuantumLubyRackoff.five_or_more_rounds : QuantumLubyRackoff.FiveOrMoreRounds (0 declarations replayed)
+PASS QuantumLubyRackoff.one_round_broken : QuantumLubyRackoff.OneRoundBroken (125 declarations replayed)
+PASS QuantumLubyRackoff.three_rounds_broken : QuantumLubyRackoff.ThreeRoundsBroken (16 declarations replayed)
+PASS QuantumLubyRackoff.four_rounds_broken : QuantumLubyRackoff.FourRoundsBroken (16 declarations replayed)
+PASS QuantumLubyRackoff.three_rounds_not_prp : QuantumLubyRackoff.ThreeRoundsNotPRP (142 declarations replayed)
+PASS QuantumLubyRackoff.four_rounds_not_strong_prp : QuantumLubyRackoff.FourRoundsNotStrongPRP (3 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.evenMansour_one (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.evenMansour_two (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.feistel_words (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.feistel_textbook [2 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.independent_keys (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.equal_keys (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.xorUniversal_random (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.xorUniversal_mul (3 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.uniform_function_secure (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.identity_insecure (4 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.bound_for_128_bits (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.bound_for_1600_bits (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.secretMultiplier_qualifies [2 declarations outside the trusted modules] (25 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.exists_table [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.multiplications_efficient [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.SmallCircuits.of_efficient (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Reduction.oracleGate_mulVec_toBools [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.EvenMansour.advantage_le (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.xorUniversal_of_kWiseUniform (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.not_xorUniversal_pure (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.two_rounds_need_uniform_keys (2 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.five_rounds_need_universal_last (2 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.exists_effect (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.revealed_key_helps (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Reduction.exists_kWiseUniform (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.identity_insecure_bothWays (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.zero_function_insecure (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.adding_key_efficient (1 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.multiplications_strong_prp [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.ErrorAtMost.run_close [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.EvenMansour.one_query [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.IsTriple.same_words [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.IsTriple.subset [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.Universal.ex_risk_le [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.new_entry [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.old_entry [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.bad_databases [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.small_error [108 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Five.small_loss [104 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Four.shiftInvariant_small [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Four.ShiftFree.orthogonal_in_expectation [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumLubyRackoff.Four.one_query [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Shared.Quantum.IdealOracle.exists_permutation_embedding [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Shared.Quantum.IdealOracle.exists_family_embedding [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Shared.Quantum.QueryAlgorithm.switching (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main ba0333e8a5a04632 passed
