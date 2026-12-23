@@ -1,0 +1,314 @@
+# lean exit status 0
+# theorems asked: 29
+'AaronsonAmbainis.simulation_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.SimulationTheorem : Prop :=
+∃ C,
+  ∀ (n T : ℕ) (A : Shared.Quantum.QueryAlgorithm (Fin n × Bool) Bool) (ε δ : ℝ),
+    1 ≤ T →
+      A.queries ≤ T →
+        0 < ε →
+          ε ≤ 1 →
+            0 < δ →
+              δ ≤ 1 / 2 →
+                ∃ g,
+                  ↑g.depth ≤ C * ↑T ^ 5 * Real.log (1 / δ) ^ 3 / ε ^ 3 ∧
+                    ((unif (Fin n → Bool)).pr fun x => ε < |A.acceptance (Shared.Quantum.phaseOracle x) - g.eval x|) ≤ δ
+'AaronsonAmbainis.random_oracle_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.RandomOracleSimulation : Prop :=
+∀ (X Y : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] (T : ℕ) (A : Shared.Quantum.QueryAlgorithm (X × Y) Bool) (ε δ : ℝ),
+  1 ≤ T →
+    A.queries ≤ T →
+      0 < ε →
+        ε ≤ 1 →
+          0 < δ →
+            δ ≤ 1 →
+              ∃ g,
+                g.AtMost ⌊2 ^ 26 * ↑T ^ 5 * ↑⌈Real.logb 2 (3 / δ)⌉₊ ^ 3 / ε ^ 3⌋₊ ∧
+                  (∀ (H : X → Y), Cryptography.QueryAlg.run H g ∈ Set.Icc 0 1) ∧
+                    ((unif (X → Y)).pr fun H =>
+                        ε < |A.acceptance (Shared.Quantum.standardOracle H) - Cryptography.QueryAlg.run H g|) ≤
+                      δ
+'AaronsonAmbainis.influential_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.InfluentialVariable : Prop :=
+∀ (n d : ℕ) (f : (Fin n → Bool) → ℝ) (V : ℝ),
+  1 ≤ d →
+    HasCubeDegreeLE f d →
+      (∀ (x : Fin n → Bool), f x ∈ Set.Icc 0 1) →
+        (unif (Fin n → Bool)).variance f = V →
+          0 < V →
+            ∃ i,
+              V ^ 3 / (2 ^ 21 * ↑d ^ 8) ≤ AaronsonAmbainis.bitInfluence f i ∧
+                V ^ (3 / 2) / (1350 * ↑d ^ 4) ≤ AaronsonAmbainis.bitInfluenceL1 f i
+'AaronsonAmbainis.aaronson_ambainis_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.AaronsonAmbainisConjecture : Prop :=
+∃ C,
+  ∀ (n d : ℕ) (p : MvPolynomial (Fin n) ℝ) (ε : ℝ),
+    1 ≤ d →
+      p.totalDegree ≤ d →
+        (∀ x ∈ AaronsonAmbainis.booleanCube n, (MvPolynomial.eval x) p ∈ Set.Icc 0 1) →
+          0 < ε →
+            (ε ≤
+                (AaronsonAmbainis.booleanCube n).expect fun x =>
+                  ((MvPolynomial.eval x) p - (AaronsonAmbainis.booleanCube n).expect fun y => (MvPolynomial.eval y) p) ^
+                    2) →
+              ∃ i,
+                (ε / ↑d) ^ C ≤
+                  (AaronsonAmbainis.booleanCube n).expect fun x =>
+                    ((MvPolynomial.eval x) p - (MvPolynomial.eval (Function.update x i (1 - x i))) p) ^ 2
+'AaronsonAmbainis.certificate_from_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.CertificateFromDegree : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (f : ((i : Ω.Coord) → Ω.Value i) → ℝ) (d : ℕ),
+  AaronsonAmbainis.DegreeAtMost d f →
+    (∀ (x : (i : Ω.Coord) → Ω.Value i), f x ∈ Set.Icc 0 1) →
+      ∃ W, AaronsonAmbainis.IsCertificate f W (Real.pi ^ 2 * ↑d ^ 2 / 2)
+'AaronsonAmbainis.determinant_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.DeterminantLemma : Prop :=
+∀ (ι : Type) [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Finset (ι → Bool)) (a : ι → ℝ) (Q : (ι → Bool) → Finset ι)
+  (κ : (ι → Bool) → ℝ),
+  (∀ (j : ι), 0 ≤ a j) →
+    (∀ s ∈ A, ∀ (S : Finset ι), ∑ j ∈ S, a j < κ s → S ⊆ Q s → AaronsonAmbainis.flipBits S s ∈ A) →
+      (∀ s ∈ A, ∀ (S : Finset ι), ∑ j ∈ S, a j < κ s → Disjoint S (Q s) → AaronsonAmbainis.flipBits S sᶜ ∉ A) →
+        ∑ s ∈ A, κ s ≤ ∑ j, a j * ↑{s ∈ A | AaronsonAmbainis.flipBits {j} s ∉ A}.card
+'AaronsonAmbainis.variance_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.VarianceInequality : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (f : ((i : Ω.Coord) → Ω.Value i) → ℝ)
+  (W : ((i : Ω.Coord) → Ω.Value i) → Ω.Coord → ℝ) (L : ℝ),
+  0 < L →
+    AaronsonAmbainis.IsCertificate f W L →
+      Ω.law.variance f ^ (3 / 2) ≤ 108 * L * ∑ i, AaronsonAmbainis.expectedWeight W i * AaronsonAmbainis.meanChange f i
+'AaronsonAmbainis.small_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.SmallVariance : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (f : ((i : Ω.Coord) → Ω.Value i) → ℝ)
+  (W : ((i : Ω.Coord) → Ω.Value i) → Ω.Coord → ℝ) (L ξ : ℝ),
+  0 < L →
+    AaronsonAmbainis.IsCertificate f W L →
+      0 < ξ → (∀ (i : Ω.Coord), AaronsonAmbainis.expectedWeight W i ≤ ξ) → Ω.law.variance f ^ (3 / 2) ≤ 108 * L ^ 2 * ξ
+'AaronsonAmbainis.influential_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.InfluentialCoordinate : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (f : ((i : Ω.Coord) → Ω.Value i) → ℝ) (d : ℕ) (V : ℝ),
+  1 ≤ d →
+    AaronsonAmbainis.DegreeAtMost d f →
+      (∀ (x : (i : Ω.Coord) → Ω.Value i), f x ∈ Set.Icc 0 1) →
+        Ω.law.variance f = V →
+          0 < V →
+            ∃ i,
+              V ^ 3 / (2 ^ 23 * ↑d ^ 8) ≤ AaronsonAmbainis.meanSquareChange f i ∧
+                V ^ (3 / 2) / (2700 * ↑d ^ 4) ≤ AaronsonAmbainis.meanChange f i
+'AaronsonAmbainis.thin_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.ThinTails : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (f : ((i : Ω.Coord) → Ω.Value i) → ℝ)
+  (W : ((i : Ω.Coord) → Ω.Value i) → Ω.Coord → ℝ) (L ε m : ℝ) (k : ℕ),
+  0 < L →
+    AaronsonAmbainis.IsCertificate f W L →
+      0 < ε →
+        1 ≤ k →
+          (∀ (i : Ω.Coord), AaronsonAmbainis.expectedWeight W i ≤ ε ^ 3 / (2 ^ 10 * ↑k ^ 2 * L ^ 2)) →
+            AaronsonAmbainis.IsMedian f m → (Ω.law.pr fun x => ε < |f x - m|) ≤ 2 / 2 ^ k
+'AaronsonAmbainis.thin_tails_from_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.ThinTailsFromSquares : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (f : ((i : Ω.Coord) → Ω.Value i) → ℝ)
+  (W : ((i : Ω.Coord) → Ω.Value i) → Ω.Coord → ℝ) (L ε m : ℝ) (k : ℕ),
+  0 < L →
+    AaronsonAmbainis.AreWeights W L →
+      (∀ (x z : (i : Ω.Coord) → Ω.Value i), (f z - f x) ^ 2 ≤ AaronsonAmbainis.changedWeight (W x) x z) →
+        0 < ε →
+          1 ≤ k →
+            (∀ (i : Ω.Coord), AaronsonAmbainis.expectedWeight W i ≤ ε ^ 6 / (2 ^ 13 * ↑k ^ 2 * L ^ 2)) →
+              AaronsonAmbainis.IsMedian f m → (Ω.law.pr fun x => ε < |f x - m|) ≤ 2 / 2 ^ k
+'AaronsonAmbainis.polynomial_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.PolynomialSimulation : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (f : ((i : Ω.Coord) → Ω.Value i) → ℝ) (d : ℕ) (ε : ℝ),
+  1 ≤ d →
+    AaronsonAmbainis.DegreeAtMost d f →
+      (∀ (x : (i : Ω.Coord) → Ω.Value i), f x ∈ Set.Icc 0 1) →
+        0 < ε →
+          ε ≤ 1 →
+            AaronsonAmbainis.ApproximableInMeanSquare f ε (2 ^ 14 * ↑d ^ 6 / ε ^ (3 / 2)) ∧
+              ∀ (k : ℕ),
+                1 ≤ k → AaronsonAmbainis.ApproximableOnMostInputs f ε (3 / 2 ^ k) (2 ^ 18 * ↑d ^ 6 * ↑k ^ 3 / ε ^ 3)
+'AaronsonAmbainis.quantum_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.QuantumSimulation : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (O : AaronsonAmbainis.QuantumAccess Ω)
+  (A : Shared.Quantum.QueryAlgorithm O.Query Bool) (T : ℕ) (ε : ℝ),
+  1 ≤ T →
+    A.queries ≤ T →
+      0 < ε →
+        ε ≤ 1 →
+          AaronsonAmbainis.ApproximableInMeanSquare (fun x => A.acceptance (O.oracle x)) ε
+              (2 ^ 17 * ↑T ^ 5 / ε ^ (3 / 2)) ∧
+            ∀ (k : ℕ),
+              1 ≤ k →
+                AaronsonAmbainis.ApproximableOnMostInputs (fun x => A.acceptance (O.oracle x)) ε (3 / 2 ^ k)
+                  (2 ^ 26 * ↑T ^ 5 * ↑k ^ 3 / ε ^ 3)
+'AaronsonAmbainis.simulation_on_product_spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.SimulationOnProductSpaces : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (O : AaronsonAmbainis.QuantumAccess Ω)
+  (A : Shared.Quantum.QueryAlgorithm O.Query Bool) (T : ℕ) (ε δ : ℝ),
+  1 ≤ T →
+    A.queries ≤ T →
+      0 < ε →
+        ε ≤ 1 →
+          0 < δ →
+            δ ≤ 1 →
+              AaronsonAmbainis.ApproximableOnMostInputs (fun x => A.acceptance (O.oracle x)) ε δ
+                (2 ^ 26 * ↑T ^ 5 * ↑⌈Real.logb 2 (3 / δ)⌉₊ ^ 3 / ε ^ 3)
+'AaronsonAmbainis.find_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.FindVanishing : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (U V : Type) [inst : AddCommGroup U] [Module ℝ U] [inst_2 : AddCommGroup V]
+  [Module ℝ V] (a : ((i : Ω.Coord) → Ω.Value i) → U) (b : ((i : Ω.Coord) → Ω.Value i) → V) (A B : ℕ),
+  AaronsonAmbainis.DegreeAtMost A a →
+    AaronsonAmbainis.DegreeAtMost B b →
+      (∀ (x : (i : Ω.Coord) → Ω.Value i), a x = 0 ∨ b x = 0) →
+        ∃ t,
+          t.DepthAtMost (Real.pi ^ 2 * ↑A ^ 2 * ↑B / 2) ∧
+            ∀ (x : (i : Ω.Coord) → Ω.Value i), if t.eval x = true then b x = 0 else a x = 0
+'AaronsonAmbainis.separating_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.SeparatingTree : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (K U V : Type) [inst : LinearOrder K] [Finite K] [Nonempty K]
+  [inst_3 : AddCommGroup U] [Module ℝ U] [inst_5 : AddCommGroup V] [Module ℝ V]
+  (a : K → ((i : Ω.Coord) → Ω.Value i) → U) (b : K → ((i : Ω.Coord) → Ω.Value i) → V) (A B : ℕ),
+  (∀ (k : K), AaronsonAmbainis.DegreeAtMost A (a k)) →
+    (∀ (k : K), AaronsonAmbainis.DegreeAtMost B (b k)) →
+      AaronsonAmbainis.HaveDisjointSupports a b → ∃ t, t.Separates a b ∧ t.DepthAtMost (Real.pi ^ 2 * ↑A ^ 2 * ↑B / 2)
+'AaronsonAmbainis.separating_tree_in_few_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.SeparatingTreeInFewRounds : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (K U V : Type) [inst : LinearOrder K] [Finite K] [Nonempty K]
+  [inst_3 : AddCommGroup U] [Module ℝ U] [inst_5 : AddCommGroup V] [Module ℝ V]
+  (a : K → ((i : Ω.Coord) → Ω.Value i) → U) (b : K → ((i : Ω.Coord) → Ω.Value i) → V) (A B : ℕ),
+  1 ≤ A →
+    1 ≤ B →
+      (∀ (k : K), AaronsonAmbainis.DegreeAtMost A (a k)) →
+        (∀ (k : K), AaronsonAmbainis.DegreeAtMost B (b k)) →
+          AaronsonAmbainis.HaveDisjointSupports a b →
+            ∃ t,
+              t.Separates a b ∧
+                ∀ (x : (i : Ω.Coord) → Ω.Value i), ↑(t.queries x) < Real.pi ^ 2 * ↑A ^ 2 * ↑B ∧ t.rounds x < 2 * B
+'AaronsonAmbainis.separating_tree_for_subcubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.SeparatingTreeForSubcubes : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (K U V : Type) [inst : LinearOrder K] [Finite K] [Nonempty K]
+  [inst_3 : AddCommGroup U] [Module ℝ U] [inst_5 : AddCommGroup V] [Module ℝ V]
+  (a : K → ((i : Ω.Coord) → Ω.Value i) → U) (b : K → ((i : Ω.Coord) → Ω.Value i) → V) (A B : ℕ),
+  (∀ (k : K), AaronsonAmbainis.SupportIsUnionOfSubcubes A (a k)) →
+    (∀ (k : K), AaronsonAmbainis.DegreeAtMost B (b k)) →
+      AaronsonAmbainis.HaveDisjointSupports a b →
+        ∃ t, t.Separates a b ∧ ∀ (x : (i : Ω.Coord) → Ω.Value i), t.queries x ≤ A * B ∧ t.rounds x ≤ B
+'AaronsonAmbainis.nondeterministic_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.NondeterministicDegreeBound : Prop :=
+∀ (n A B : ℕ) (f : (Fin n → Bool) → Bool) (p q : (Fin n → Bool) → ℝ),
+  HasCubeDegreeLE p A →
+    (∀ (x : Fin n → Bool), p x ≠ 0 ↔ f x = true) →
+      HasCubeDegreeLE q B →
+        (∀ (x : Fin n → Bool), q x ≠ 0 ↔ f x = false) → Complexity.HasDecisionTree f ⌊Real.pi ^ 2 * ↑A ^ 2 * ↑B / 2⌋₊
+'AaronsonAmbainis.rational_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.RationalDegreeBound : Prop :=
+∀ (n d : ℕ) (f : (Fin n → Bool) → Bool) (p q : (Fin n → Bool) → ℝ),
+  HasCubeDegreeLE p d →
+    HasCubeDegreeLE q d →
+      (∀ (x : Fin n → Bool), q x ≠ 0 ∧ p x / q x = if f x = true then 1 else 0) →
+        Complexity.HasDecisionTree f (5 * d ^ 3)
+'AaronsonAmbainis.polynomial_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.PolynomialCompatibility : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (d : ℕ) (F G : Law (((i : Ω.Coord) → Ω.Value i) → ℂ)),
+  1 ≤ d →
+    (∀ f ∈ F.support, AaronsonAmbainis.IsUnitPolynomial d f) →
+      (∀ (i : Ω.Coord), (F.ex fun x => AaronsonAmbainis.influence x i) ≤ 1 / (15 * ↑d ^ 4)) →
+        (∀ g ∈ G.support, AaronsonAmbainis.IsUnitPolynomial d g) →
+          (∀ (i : Ω.Coord), (G.ex fun x => AaronsonAmbainis.influence x i) ≤ 1 / (15 * ↑d ^ 4)) →
+            ∃ f ∈ F.support, ∃ g ∈ G.support, ∃ x, f x * g x ≠ 0
+'AaronsonAmbainis.polynomial_compatibility_for_measures' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.PolynomialCompatibilityForMeasures : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (d : ℕ) (S T : Type) [inst : MeasurableSpace S] [inst_1 : MeasurableSpace T]
+  (F : MeasureTheory.Measure S) (G : MeasureTheory.Measure T) [MeasureTheory.IsProbabilityMeasure F]
+  [MeasureTheory.IsProbabilityMeasure G] (f : S → ((i : Ω.Coord) → Ω.Value i) → ℂ)
+  (g : T → ((i : Ω.Coord) → Ω.Value i) → ℂ),
+  1 ≤ d →
+    (∀ (s : S), AaronsonAmbainis.IsUnitPolynomial d (f s)) →
+      (∀ (i : Ω.Coord),
+          MeasureTheory.Integrable (fun s => AaronsonAmbainis.influence (f s) i) F ∧
+            ∫ (s : S), AaronsonAmbainis.influence (f s) i ∂F ≤ 1 / (15 * ↑d ^ 4)) →
+        (∀ (t : T), AaronsonAmbainis.IsUnitPolynomial d (g t)) →
+          (∀ (i : Ω.Coord),
+              MeasureTheory.Integrable (fun t => AaronsonAmbainis.influence (g t) i) G ∧
+                ∫ (t : T), AaronsonAmbainis.influence (g t) i ∂G ≤ 1 / (15 * ↑d ^ 4)) →
+            ∃ x, 0 < F {s | f s x ≠ 0} ∧ 0 < G {t | g t x ≠ 0}
+'AaronsonAmbainis.polynomial_compatibility_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.PolynomialCompatibilityConjecture : Prop :=
+∀ (n d : ℕ) (F G : MeasureTheory.Measure ((Fin n → Bool) → ℂ)) [MeasureTheory.IsProbabilityMeasure F]
+  [MeasureTheory.IsProbabilityMeasure G],
+  1 ≤ d →
+    AaronsonAmbainis.HasSmallInfluences F d (1 / (15 * ↑d ^ 4)) →
+      AaronsonAmbainis.HasSmallInfluences G d (1 / (15 * ↑d ^ 4)) → ∃ f ∈ F.support, ∃ g ∈ G.support, ∃ x, f x * g x ≠ 0
+'AaronsonAmbainis.rational_degree_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.RationalDegreeGap : Prop :=
+∀ (d : ℕ),
+  ∃ n f p q,
+    HasCubeDegreeLE p d ∧
+      HasCubeDegreeLE q d ∧
+        (∀ (x : Fin n → Bool), q x ≠ 0 ∧ p x / q x = if f x = true then 1 else 0) ∧
+          ∀ (D : ℕ), Complexity.HasDecisionTree f D → d ^ 2 ≤ D
+'AaronsonAmbainis.incompatible_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.IncompatiblePolynomials : Prop :=
+∀ (Y : Type) [inst : Fintype Y] [inst_1 : DecidableEq Y] [inst_2 : Nontrivial Y] (d : ℕ),
+  2 ≤ d →
+    ∃ n F G,
+      (∀ f ∈ F.support, AaronsonAmbainis.IsUnitPolynomial d f) ∧
+        (∀ (i : (AaronsonAmbainis.ProductSpace.uniform (Fin n) Y).Coord),
+            (F.ex fun x => AaronsonAmbainis.influence x i) ≤ 80 * (Real.logb 2 ↑d / ↑d) ^ 2) ∧
+          (∀ g ∈ G.support, AaronsonAmbainis.IsUnitPolynomial d g) ∧
+            (∀ (i : (AaronsonAmbainis.ProductSpace.uniform (Fin n) Y).Coord),
+                (G.ex fun x => AaronsonAmbainis.influence x i) ≤ 80 * (Real.logb 2 ↑d / ↑d) ^ 2) ∧
+              ∀ f ∈ F.support,
+                ∀ g ∈ G.support,
+                  ∀
+                    (x :
+                      (i : (AaronsonAmbainis.ProductSpace.uniform (Fin n) Y).Coord) →
+                        (AaronsonAmbainis.ProductSpace.uniform (Fin n) Y).Value i),
+                    f x * g x = 0
+'AaronsonAmbainis.cubic_eavesdropper' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.CubicEavesdropper : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (O : AaronsonAmbainis.QuantumAccess Ω) (Key : Type) [Fintype Key] [Nonempty Key]
+  (P : AaronsonAmbainis.Protocol O (Option Key) (Option Key)) (qA qB : ℕ),
+  1 ≤ qA →
+    1 ≤ qB →
+      P.QueriesAtMost qA qB →
+        P.KeysNeverDiffer →
+          ∃ eve,
+            P.KeyIsFoundBy eve ∧
+              ∀ (t : List P.Message) (H : (i : Ω.Coord) → Ω.Value i),
+                ↑((eve t).queries H) ≤ Real.pi ^ 2 / 2 * min (↑qA ^ 2 * ↑qB) (↑qA * ↑qB ^ 2) ∧
+                  ↑((eve t).queries H) < 0.62 * (↑qA + ↑qB) ^ 3
+'AaronsonAmbainis.eavesdropper_in_few_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.EavesdropperInFewRounds : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (O : AaronsonAmbainis.QuantumAccess Ω) (Key : Type) [Fintype Key] [Nonempty Key]
+  (P : AaronsonAmbainis.Protocol O (Option Key) (Option Key)) (qA qB : ℕ),
+  1 ≤ qA →
+    1 ≤ qB →
+      P.QueriesAtMost qA qB →
+        P.KeysNeverDiffer →
+          ∃ eve,
+            P.KeyIsFoundBy eve ∧
+              ∀ (t : List P.Message) (H : (i : Ω.Coord) → Ω.Value i),
+                ↑((eve t).queries H) < Real.pi ^ 2 * ↑qA ^ 2 * ↑qB ∧ (eve t).rounds H < 2 * qB
+'AaronsonAmbainis.eavesdropper_for_classical_alice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.EavesdropperForClassicalAlice : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (O : AaronsonAmbainis.QuantumAccess Ω) (Key : Type) [Fintype Key] [Nonempty Key]
+  (P : AaronsonAmbainis.Protocol O (Option Key) (Option Key)) (qA qB : ℕ),
+  P.conversation.AliceQueriesClassically →
+    P.QueriesAtMost qA qB →
+      P.KeysNeverDiffer →
+        ∃ eve,
+          P.KeyIsFoundBy eve ∧
+            ∀ (t : List P.Message) (H : (i : Ω.Coord) → Ω.Value i), (eve t).queries H ≤ qA * qB ∧ (eve t).rounds H ≤ qB
+'AaronsonAmbainis.quantum_last_message' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AaronsonAmbainis.QuantumLastMessage : Prop :=
+∀ (Ω : AaronsonAmbainis.ProductSpace) (O : AaronsonAmbainis.QuantumAccess Ω) (Key : Type) [inst : Fintype Key]
+  [inst_1 : DecidableEq Key] [Nonempty Key] (P : AaronsonAmbainis.Protocol O Unit Unit)
+  (M : AaronsonAmbainis.LastMessage P Key) (qA qB : ℕ),
+  M.QueriesAtMost qA qB →
+    (∀ (H : (i : Ω.Coord) → Ω.Value i) (t : List P.Message) (a b : Key), a ≠ b → M.prob id H t a b = 0) →
+      ∃ eve,
+        ∀ (t : List P.Message) (H : (i : Ω.Coord) → Ω.Value i),
+          ↑((eve t).queries H) ≤ 4 * Real.pi ^ 2 * min (↑qA ^ 2 * ↑qB) (↑qA * ↑qB ^ 2) ∧
+            Shared.Quantum.IsInstrument ((eve t).eval H) ∧
+              ∀ (k a b : Key), M.prob ((eve t).eval H k) H t a b = if a = k ∧ b = k then M.prob id H t k k else 0

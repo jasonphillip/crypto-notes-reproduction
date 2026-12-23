@@ -1,0 +1,76 @@
+# lean exit status 0
+# theorems asked: 13
+'FourSphere.sphere_unrecognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.SphereUnrecognizable : Prop :=
+FourSphere.Unrecognizable (FourSphere.standardSphere 4)
+'FourSphere.round_sphere_unrecognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.RoundSphereUnrecognizable : Prop :=
+¬FourSphere.DecidableFrom (fun x => (↑x).faces) {M | FourSphere.IsSmoothing 4 FourSphere.RoundSphere (↑M).space} ∧
+  ¬FourSphere.DecidableFrom (fun x => (↑x).faces) {M | Nonempty (↑(↑M).space ≃ₜ FourSphere.RoundSphere)}
+'FourSphere.sphere_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.SphereReduction : Prop :=
+∀ (n : ℕ) (relators : List (FourSphere.Word n)),
+  ∃ M,
+    (Computable fun w => (↑(M w)).faces) ∧
+      ∀ (w : FourSphere.Word n),
+        (↑(M w)).HasHomologyOfSphere 4 ∧
+          (w ∈ Complexity.wordProblem relators →
+              FourSphere.PLHomeomorphic (↑(M w)).space (FourSphere.standardSphere 4)) ∧
+            (w ∉ Complexity.wordProblem relators →
+              ∃ x, FourSphere.ContainsFreeGroup (FundamentalGroup (↑(↑(M w)).space) x))
+'FourSphere.no_manifold_recognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.NoManifoldRecognizable : Prop :=
+∀ (N : FourSphere.TriangulatedManifold 4), FourSphere.Unrecognizable (↑N).space
+'FourSphere.no_smooth_manifold_recognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.NoSmoothManifoldRecognizable : Prop :=
+∀ (N : FourSphere.TriangulatedManifold 4) (N' : Type) [inst : TopologicalSpace N']
+  [inst_1 : ChartedSpace (EuclideanSpace ℝ (Fin 4)) N']
+  [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) (↑⊤) N'],
+  FourSphere.IsSmoothing 4 N' (↑N).space →
+    ¬FourSphere.DecidableFrom (fun x => (↑x).faces) {M | FourSphere.IsSmoothing 4 N' (↑M).space}
+'FourSphere.no_manifold_recognizable_in_any_sense' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.NoManifoldRecognizableInAnySense : Prop :=
+∀ (N : FourSphere.TriangulatedManifold 4) (same : Set (FourSphere.TriangulatedManifold 4)),
+  (∀ (M : FourSphere.TriangulatedManifold 4), FourSphere.PLHomeomorphic (↑M).space (↑N).space → M ∈ same) →
+    (∀ M ∈ same, Nonempty (ContinuousMap.HomotopyEquiv ↑(↑M).space ↑(↑N).space)) →
+      ¬FourSphere.DecidableFrom (fun x => (↑x).faces) same
+'FourSphere.unknot_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.UnknotReduction : Prop :=
+∀ (n : ℕ) (relators : List (FourSphere.Word n)),
+  ∃ K,
+    (Computable fun w => (↑(K w)).data) ∧
+      ∀ (w : List (Fin n × Bool)),
+        (w ∈ Complexity.wordProblem relators → (↑(K w)).IsUnknotted) ∧
+          (w ∉ Complexity.wordProblem relators →
+            ∃ x, FourSphere.ContainsFreeGroup (FundamentalGroup (↑(↑(K w)).complement) x))
+'FourSphere.unknot_unrecognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.UnknotUnrecognizable : Prop :=
+¬FourSphere.DecidableFrom (fun x => (↑x).data) {K | (↑K).IsUnknotted} ∧
+  ¬FourSphere.DecidableFrom (fun x => (↑x).data) {K | (↑K).BoundsBall}
+'FourSphere.unknot_unrecognizable_in_any_sense' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.UnknotUnrecognizableInAnySense : Prop :=
+∀ (unknots : Set FourSphere.TwoKnot),
+  (∀ (K : FourSphere.TwoKnot), (↑K).IsUnknotted → K ∈ unknots) →
+    (∀ K ∈ unknots, ∀ (x : ↑(↑K).complement), IsMulCommutative (FundamentalGroup (↑(↑K).complement) x)) →
+      ¬FourSphere.DecidableFrom (fun x => (↑x).data) unknots
+'FourSphere.knot_with_unsolvable_word_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.KnotWithUnsolvableWordProblem : Prop :=
+∃ K x, FourSphere.HasUnsolvableWordProblem (FundamentalGroup (↑(↑K).complement) x)
+'FourSphere.no_computable_bound_on_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.NoComputableBoundOnMoves : Prop :=
+¬∃ f,
+    Computable f ∧
+      ∀ (M : FourSphere.TriangulatedManifold 4),
+        FourSphere.PLHomeomorphic (↑M).space (FourSphere.standardSphere 4) →
+          FourSphere.SimplicialComplex.WithinMoves (f (↑M).faces.card) (↑M)
+            (FourSphere.SimplicialComplex.simplexBoundary 5)
+'FourSphere.five_manifolds_unrecognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.FiveManifoldsUnrecognizable : Prop :=
+¬FourSphere.DecidableFrom (fun x => (↑x).faces) {K | FourSphere.IsPLManifold 5 (↑K).space} ∧
+  ¬FourSphere.DecidableFrom (fun x => (↑x).faces) {K | Nonempty (ChartedSpace (EuclideanSpace ℝ (Fin 5)) ↑(↑K).space)}
+'FourSphere.five_manifolds_unrecognizable_in_any_sense' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourSphere.FiveManifoldsUnrecognizableInAnySense : Prop :=
+∀ (manifolds : Set { K // K.HasDimension 5 }),
+  (∀ (K : { K // K.HasDimension 5 }), FourSphere.IsPLManifold 5 (↑K).space → K ∈ manifolds) →
+    (∀ K ∈ manifolds, Nonempty (ChartedSpace (EuclideanHalfSpace 5) ↑(↑K).space)) →
+      ¬FourSphere.DecidableFrom (fun x => (↑x).faces) manifolds

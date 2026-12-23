@@ -1,0 +1,233 @@
+# 2026-12-23T00:50:59Z  check.py four-sphere-recognition-undecidable  JOBS=4
+OK FourSphere.Semilinear.Attribute 0s
+OK Shared.Complexity.Computability.Attr 0s
+OK Shared.Complexity.PolyTime.Binary.Digits 4s
+OK FourSphere.Definitions.PiecewiseLinear 4s
+OK Shared.Complexity.Definitions.Partrec 4s
+OK Shared.Complexity.Computability.Terms 5s
+OK FourSphere.Homotopy.Defs 3s
+OK FourSphere.Topology.OpenEmbedding 5s
+OK Shared.Complexity.PolyTime.Binary.Nat 5s
+OK FourSphere.Definitions.Complexes 3s
+OK Shared.Complexity.Computability.Tactic 6s
+OK Shared.Algebra.Groups.Defs 3s
+OK FourSphere.Homotopy.Paths 5s
+OK Shared.Complexity.PolyTime.Binary.Int 5s
+OK Shared.Complexity.Computability.Loops 4s
+OK FourSphere.Definitions.Knots 3s
+OK Shared.Complexity.PolyTime.Binary.ZMod 3s
+OK FourSphere.Homotopy.Holonomy 5s
+OK Shared.Complexity.Computability.Algebra 4s
+OK FourSphere.Definitions.Smooth 3s
+OK Shared.Algebra.Groups.Subgroups 5s
+OK FourSphere.Homotopy.Marking 4s
+OK Shared.Complexity.Computability.Rules 5s
+OK Shared.Complexity.Definitions.WordProblem 2s
+OK FourSphere.Homotopy.Gluing 6s
+OK FourSphere.Homotopy.Equivalence 4s
+OK Shared.Complexity.Computability.Search 4s
+OK Shared.Complexity.Computability.PartrecTrees 4s
+OK Shared.Algebra.Groups.PresentationDefs 2s
+OK FourSphere.Homotopy.Nerve 4s
+OK Shared.Complexity.Computability.Partrec 3s
+OK Shared.Complexity.Classes.RecognizedNumbers 3s
+OK FourSphere.Semilinear.Formula 5s
+OK FourSphere.Statements 4s
+OK FourSphere.Homotopy.Shells 3s
+OK Shared.Algebra.Groups.FreeGroup 4s
+OK FourSphere.Semilinear.Defs 3s
+OK Shared.Complexity.Computability.PartrecTypes 3s
+OK FourSphere.Homotopy.VanKampen 4s
+OK FourSphere.Tubes.Defs 3s
+OK FourSphere.Semilinear.Logic 5s
+OK FourSphere.Homotopy.Circle 7s
+OK FourSphere.Groups.Defs 3s
+OK FourSphere.Semilinear.Automation 4s
+OK FourSphere.Triangulation.PiecewiseLinear 5s
+OK Shared.Complexity.Computability.WhilePrograms 4s
+OK Shared.Complexity.Definitions.CounterMachine 0s
+OK FourSphere.Groups.Basic 4s
+OK FourSphere.Semilinear.Arithmetic 5s
+OK Shared.Complexity.Computability.CounterMachines 3s
+OK FourSphere.Homotopy.Spheres 4s
+OK FourSphere.Groups.Conjugation 3s
+OK FourSphere.Semilinear.FirstOrder 3s
+OK FourSphere.Homology.Simplices 3s
+OK Shared.Complexity.Computability.Collatz 4s
+OK FourSphere.Groups.Amalgams 4s
+OK FourSphere.Semilinear.Search 3s
+OK Shared.Complexity.Computability.TermsToCounters 4s
+OK Shared.Complexity.Computability.TwoCounters 4s
+OK FourSphere.KnotGroup.Involutions 4s
+OK FourSphere.Semilinear.Tactic 3s
+OK FourSphere.TwistSpin.LocalEmbedding 3s
+OK Shared.Complexity.Computability.ColouredLines 3s
+OK FourSphere.TwistSpin.Lattice 4s
+OK FourSphere.Tubes.Basic 4s
+OK FourSphere.KnotGroup.Dials 3s
+OK FourSphere.Homotopy.LocalKnot 3s
+OK FourSphere.Sliding.Slides 3s
+OK FourSphere.Semilinear.Cells 6s
+OK FourSphere.Tubes.Patch 3s
+OK FourSphere.Homotopy.Codimension 5s
+OK FourSphere.Triangulation.Bridge 3s
+OK FourSphere.Sliding.Nudges 4s
+OK FourSphere.Tubes.Collar 4s
+OK FourSphere.Triangulation.Realization 5s
+OK FourSphere.Sliding.Squeezing 5s
+OK FourSphere.Tubes.Fibres 6s
+OK FourSphere.Sliding.Twists 5s
+OK FourSphere.Triangulation.Barycentric 5s
+OK FourSphere.TwistSpin.Unknot 4s
+OK FourSphere.TwistSpin.Rotation 12s
+OK FourSphere.Triangulation.Sphere 4s
+OK FourSphere.Sliding.GeneralPosition 3s
+OK FourSphere.Surgery.Defs 6s
+OK FourSphere.Sliding.Dragging 4s
+OK FourSphere.Homotopy.Punctured 4s
+OK FourSphere.KnotGroup.TriangleGroup 5s
+OK FourSphere.Codes 3s
+OK FourSphere.KnotGroup.Membership 8s
+OK Shared.Complexity.Computability.Minsky 4s
+OK FourSphere.TwistSpin.Spinning 5s
+OK FourSphere.Homotopy.FiniteGeneration 5s
+OK FourSphere.Homology.Walls 7s
+OK Shared.Complexity.Computability.CollatzGroup 6s
+OK FourSphere.Semilinear.Extension 3s
+OK FourSphere.Triangulation.Algorithm 5s
+OK FourSphere.Homology.Chains 5s
+OK FourSphere.Triangulation.Cube 9s
+OK FourSphere.Homology.Thin 5s
+OK FourSphere.Sliding.Avoidance 5s
+OK FourSphere.Homology.Potentials 3s
+OK FourSphere.TwistSpin.Boxes 11s
+OK FourSphere.Homotopy 3s
+OK FourSphere.Consequences.Suspension 6s
+OK FourSphere.TwistSpin.Turtle 14s
+OK FourSphere.Homotopy.Hypersurface 7s
+OK FourSphere.KnotGroup.Relations 4s
+OK FourSphere.KnotGroup.Trefoils 6s
+OK FourSphere.Surgery.Existence 4s
+OK FourSphere.Surgery.FundamentalGroup 6s
+OK FourSphere.Triangulation.Knots 6s
+OK FourSphere.Sliding.Pushing 6s
+OK Shared.Algebra.Groups.SemidirectProduct 3s
+OK FourSphere.Homology.Skeleta 5s
+OK FourSphere.Homology.Valuation 3s
+OK FourSphere.Sliding.Splicing 5s
+OK Shared.Complexity.Computability.NovikovBoone 4s
+OK FourSphere.Consequences.Separation 3s
+OK FourSphere.TwistSpin.Group 6s
+OK FourSphere.KnotGroup.NontrivialCase.Encoding 8s
+OK FourSphere.Consequences.FiveManifolds 5s
+OK FourSphere.Surgery.Double 5s
+OK FourSphere.Homology.Duality 4s
+OK FourSphere.Homology.Euler 5s
+OK FourSphere.TwistSpin.Trefoil 16s
+OK FourSphere.Homology.Comparison 6s
+OK FourSphere.Sliding 5s
+OK FourSphere.KnotGroup.Presentation 5s
+OK FourSphere.Consequences.EdgeLabels 3s
+OK FourSphere.Homology.LowDimensions 5s
+OK FourSphere.KnotGroup.TrivialCase 7s
+OK FourSphere.Triangulation 3s
+OK FourSphere.Constructions.Links 4s
+OK FourSphere.Surgery.Cancellation 6s
+OK FourSphere.Groups.AfterSurgery 5s
+OK FourSphere.Surgery.Algorithm 6s
+OK FourSphere.Triangulation.FundamentalGroup 4s
+OK FourSphere.KnotGroup.NontrivialCase 6s
+OK FourSphere.KnotGroup.Dominoes 6s
+OK FourSphere.TwistSpin 8s
+OK FourSphere.Consequences.BistellarMoves 6s
+OK FourSphere.Groups.Grushko 7s
+OK FourSphere.Homology.Sphere 5s
+OK FourSphere.Consequences.Combinatorial 10s
+OK FourSphere.Consequences.Smoothing 10s
+OK FourSphere.KnotGroup.Parameters 7s
+OK FourSphere.Surgery.Invariants 5s
+OK FourSphere.Constructions.Knots 5s
+OK FourSphere.Consequences.Balls 11s
+OK FourSphere.Constructions.Manifolds 4s
+OK FourSphere.KnotGroup 4s
+OK FourSphere.Consequences.Example 4s
+OK FourSphere.Homology.Examples 3s
+OK FourSphere.Main 4s
+OK FourSphere.Sanity 5s
+built 200 of 200 modules
+OK FourSphere.Definitions.PiecewiseLinear 3s
+OK Shared.Complexity.Definitions.WordProblem 3s
+OK Shared.Complexity.Definitions.Partrec 3s
+OK FourSphere.Definitions.Complexes 3s
+OK FourSphere.Definitions.Knots 3s
+OK FourSphere.Definitions.Smooth 3s
+OK FourSphere.Statements 3s
+built 7 of 7 modules
+TRUSTED 5 files, 337 lines
+LIBRARY 2 files, 57 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS FourSphere.sphere_unrecognizable : FourSphere.SphereUnrecognizable (3863 declarations replayed)
+PASS FourSphere.round_sphere_unrecognizable : FourSphere.RoundSphereUnrecognizable (43 declarations replayed)
+PASS FourSphere.sphere_reduction : FourSphere.SphereReduction (222 declarations replayed)
+PASS FourSphere.no_manifold_recognizable : FourSphere.NoManifoldRecognizable (0 declarations replayed)
+PASS FourSphere.no_smooth_manifold_recognizable : FourSphere.NoSmoothManifoldRecognizable (0 declarations replayed)
+PASS FourSphere.no_manifold_recognizable_in_any_sense : FourSphere.NoManifoldRecognizableInAnySense (0 declarations replayed)
+PASS FourSphere.unknot_reduction : FourSphere.UnknotReduction (110 declarations replayed)
+PASS FourSphere.unknot_unrecognizable : FourSphere.UnknotUnrecognizable (60 declarations replayed)
+PASS FourSphere.unknot_unrecognizable_in_any_sense : FourSphere.UnknotUnrecognizableInAnySense (0 declarations replayed)
+PASS FourSphere.knot_with_unsolvable_word_problem : FourSphere.KnotWithUnsolvableWordProblem (9 declarations replayed)
+PASS FourSphere.no_computable_bound_on_moves : FourSphere.NoComputableBoundOnMoves (74 declarations replayed)
+PASS FourSphere.five_manifolds_unrecognizable : FourSphere.FiveManifoldsUnrecognizable (84 declarations replayed)
+PASS FourSphere.five_manifolds_unrecognizable_in_any_sense : FourSphere.FiveManifoldsUnrecognizableInAnySense (5 declarations replayed)
+PROOF-ONLY FourSphere.infiniteOrder_letter [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.IsBlock.centralizes_of_commute [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.dials_mem [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.starWord_mem_iff [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.exists_parameters [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.main_proposition [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.exists_test [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.isKnotGroup_block [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.IsFramed.exists_cancelling_meridians [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.exists_detours [102 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.KnotGroup.dominoes [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.Dominoes.isKnotGroup [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.exists_twoKnot_knotGroup [52 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FourSphere.IsKnotGroup.exists_manifolds [113 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.IsKnotGroup.exists_knots [101 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.exists_effective_doubleSurgery [97 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.exists_computable_triangulation [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.exists_computable_twoKnots [89 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.standard_sphere (1 declarations replayed)
+PROOF-ONLY FourSphere.isSmoothing_roundSphere (0 declarations replayed)
+PROOF-ONLY FourSphere.uniqueDiffOn_cornerSimplex (0 declarations replayed)
+PROOF-ONLY FourSphere.circle_group (1 declarations replayed)
+PROOF-ONLY FourSphere.homeomorphic_of_plHomeomorphic (1 declarations replayed)
+PROOF-ONLY FourSphere.PlacedPair.IsUnknotted.group (1 declarations replayed)
+PROOF-ONLY FourSphere.both_kinds_of_knot (1 declarations replayed)
+PROOF-ONLY FourSphere.Homology.exists_homologyClass [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourSphere.threeSphere_not_homologySphere (2 declarations replayed)
+PROOF-ONLY FourSphere.circle_has_homology (5 declarations replayed)
+PROOF-ONLY FourSphere.exists_bistellarMove (4 declarations replayed)
+PROOF-ONLY FourSphere.bistellarMove_symm (1 declarations replayed)
+PROOF-ONLY FourSphere.SimplicialComplex.one_move_away [1 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY FourSphere.euler_characteristic_decidable (1 declarations replayed)
+PROOF-ONLY FourSphere.size_of_knot_computable (2 declarations replayed)
+PROOF-ONLY FourSphere.not_isPLOn_sq (2 declarations replayed)
+PROOF-ONLY FourSphere.isPLManifold_iff_links [1 declarations outside the trusted modules] (35 declarations replayed)
+PROOF-ONLY FourSphere.SimplicialComplex.nonempty_chartedSpace (0 declarations replayed)
+PROOF-ONLY FourSphere.SimplicialComplex.nonempty_chartedSpace_halfSpace (1 declarations replayed)
+PROOF-ONLY FourSphere.TriangulatedManifold.hasDimension (0 declarations replayed)
+PROOF-ONLY FourSphere.solid_simplex_not_manifold (2 declarations replayed)
+PROOF-ONLY FourSphere.threeSphere_not_manifold (2 declarations replayed)
+PROOF-ONLY FourSphere.IsSmoothing.nonempty_homeomorph (0 declarations replayed)
+PROOF-ONLY FourSphere.PlacedPair.IsUnknotted.boundsBall (0 declarations replayed)
+PROOF-ONLY FourSphere.PlacedPair.BoundsBall.commutative (0 declarations replayed)
+PROOF-ONLY FourSphere.PlacedPair.IsTwoKnot.subdivision (6 declarations replayed)
+PROOF-ONLY FourSphere.PlacedPair.data_injective (1 declarations replayed)
+PROOF-ONLY FourSphere.ContainsFreeGroup.not_commutative (0 declarations replayed)
+PROOF-ONLY FourSphere.PlacedPair.IsUnknotted.solvable (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 4e5d53867f6da185 passed

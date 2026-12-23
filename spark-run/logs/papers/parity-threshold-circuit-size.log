@@ -1,0 +1,66 @@
+# 2026-12-23T00:59:09Z  check.py parity-threshold-circuit-size  JOBS=4
+OK ParityThreshold.Definitions 2s
+OK ParityThreshold.Subcube.FreeBits 4s
+OK ParityThreshold.Subcube.Turning 4s
+OK ParityThreshold.Subcube.Parameters 6s
+OK ParityThreshold.Statements 3s
+OK ParityThreshold.Parity.Depth 3s
+OK ParityThreshold.Subcube.Dial 4s
+OK ParityThreshold.Threshold 3s
+OK ParityThreshold.Subcube.Optimal 3s
+OK ParityThreshold.Subcube.Margins 3s
+OK ParityThreshold.Subcube.EqualWeights 4s
+OK ParityThreshold.Parity.Counting 6s
+OK ParityThreshold.Subcube.Allocation 4s
+OK ParityThreshold.Subcube.Candidates 3s
+OK ParityThreshold.Subcube 4s
+OK ParityThreshold.Parity.Layers 3s
+OK ParityThreshold.Parity 4s
+OK ParityThreshold.Examples 4s
+built 55 of 55 modules
+OK Shared.Complexity.Definitions.Formula 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.BooleanMeasures 2s
+OK Shared.Probability.Definitions 3s
+OK ParityThreshold.Definitions 3s
+OK ParityThreshold.Statements 2s
+built 6 of 6 modules
+TRUSTED 2 files, 122 lines
+LIBRARY 4 files, 415 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS ParityThreshold.counting_circuit : ParityThreshold.CountingCircuit (123 declarations replayed)
+PASS ParityThreshold.parity_lower_bound : ParityThreshold.ParityLowerBound (502 declarations replayed)
+PASS ParityThreshold.counting_is_optimal : ParityThreshold.CountingIsOptimal (25 declarations replayed)
+PASS ParityThreshold.most_inputs_need_fewer_gates : ParityThreshold.MostInputsNeedFewerGates (151 declarations replayed)
+PASS ParityThreshold.common_subcube : ParityThreshold.CommonSubcube (3 declarations replayed)
+PASS ParityThreshold.large_common_subcube : ParityThreshold.LargeCommonSubcube (2 declarations replayed)
+PASS ParityThreshold.every_exponent_above_one : ParityThreshold.EveryExponentAboveOne (2 declarations replayed)
+PASS ParityThreshold.subcube_is_optimal : ParityThreshold.SubcubeIsOptimal (3 declarations replayed)
+PASS ParityThreshold.weights_are_arbitrary : ParityThreshold.WeightsAreArbitrary (0 declarations replayed)
+PROOF-ONLY ParityThreshold.few_bits_turn [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.dial_turns [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.exists_wide_margins (2 declarations replayed)
+PROOF-ONLY ParityThreshold.MostProfitable.narrow_if_on [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.MostProfitable.wide_if_off [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.MostProfitable.few_sold [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.Parameters.geometric [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.Parameters.total_degree [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.exists_candidates [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.exists_free_bits (0 declarations replayed)
+PROOF-ONLY ParityThreshold.Layers.product_of_widths [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityThreshold.size_lower_bound (0 declarations replayed)
+PROOF-ONLY ParityThreshold.inSizeDepth_iff_paths (1 declarations replayed)
+PROOF-ONLY ParityThreshold.every_parity_circuit_has_depth (3 declarations replayed)
+PROOF-ONLY ParityThreshold.exists_exact_depth (13 declarations replayed)
+PROOF-ONLY ParityThreshold.comparison_needs_large_weights (18 declarations replayed)
+PROOF-ONLY ParityThreshold.parity_of_999_bits (1 declarations replayed)
+PROOF-ONLY ParityThreshold.parity_two (1 declarations replayed)
+PROOF-ONLY ParityThreshold.xor_is_not_threshold (1 declarations replayed)
+PROOF-ONLY ParityThreshold.many_gates_in_depth_three (21 declarations replayed)
+PROOF-ONLY ParityThreshold.hundred_free_bits (1 declarations replayed)
+PROOF-ONLY ParityThreshold.many_gates_leave_free_bits (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3f6ea795aee64d22 passed

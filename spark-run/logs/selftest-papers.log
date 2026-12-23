@@ -1,0 +1,63 @@
+accepted: the paper without a fault
+refused: restated as True
+refused: states a proposition of the library
+refused: states a proposition of the definitions
+refused: proves the other statement
+refused: proves an unused statement
+refused: statement left out
+refused: statement redefined beside the proof
+refused: universe fixed
+refused: name of Mathlib shadowed
+refused: instance shadowed
+refused: instance shadowed in the library
+refused: macro under a statement
+refused: unknown name bound
+refused: opaque under a statement
+refused: axiom
+refused: axiom added by a program
+refused: compiled evaluation
+refused: sorry in the library
+refused: sorry in a needed paper
+refused: sorry that nothing uses
+refused: sorry added by a program
+refused: unchecked lemma in the library
+refused: unchecked lemma that no group imports
+refused: unchecked lemma under a given name
+refused: kernel switched off by a flag
+refused: untrusted import
+refused: untrusted import on one line
+refused: definitions not listed
+refused: trusted module missing
+refused: paper declared a library
+refused: theorem listed as a step too
+refused: no theorems
+refused: no groups
+refused: theorem missing
+refused: definition listed as a theorem
+refused: term with forged flags
+refused: import by path
+refused: program not listed
+refused: program that writes files
+refused: private instance
+refused: instance with an internal name
+refused: instance on a reducible type
+refused: instance of an abbreviated class
+refused: instance with an argument
+refused: unchecked lemma that nothing uses
+refused: token that hides code
+refused: weak flag
+refused: statement with a parameter left open
+refused: private name that shadows
+refused: renamed to a name of Mathlib
+refused: exported under a name of Mathlib
+refused: macro after a raw string
+refused: notation turned
+refused: macro glued to a comment
+refused: macro between quoted names
+refused: private statement left open
+refused: step whose name forges a line
+refused: compiled files swapped
+refused: compiled files swapped and keys forged
+refused: compiled files of another Mathlib
+refused: compiled files of other included data
+exit=0

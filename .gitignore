@@ -1,0 +1,8 @@
+/repo/
+/out/
+/out-selftest/
+/results/
+/logs/
+/queue.txt
+/control.json
+__pycache__/

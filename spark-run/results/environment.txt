@@ -1,0 +1,11 @@
+crypto-notes commit: a9d52cd52f439085d5bcb306a8c318cd258878e9
+crypto-notes commit date: 2026-12-22T18:49:43+00:00
+tracked files changed in our copy: 0
+machine: NVIDIA DGX Spark, 20 Arm cores (Cortex-X925 and Cortex-A725), 121 GB memory
+host kernel: 7.0.0-1027 (aarch64)
+container image: ubuntu:24.04 base, id 20fd7f9f1cdd
+lean: Lean (version 4.34.1, aarch64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib commit: d13f23b723b8a846827a245b89c10fc7d3f11612
+python: Python 3.12.3
+container os: Ubuntu 24.04.5 LTS
+runner: 3 to 5 papers at a time, JOBS=4 each, no network, repo mounted read-only

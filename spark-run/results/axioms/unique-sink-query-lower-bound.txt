@@ -1,0 +1,54 @@
+# lean exit status 0
+# theorems asked: 8
+'UniqueSink.sink_needs_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.SinkNeedsQueries : Prop :=
+UniqueSink.QueryBound UniqueSink.findSink
+'UniqueSink.sink_needs_queries_in_worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.SinkNeedsQueriesInWorstCase : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  have p := UniqueSink.findSink n;
+  have B := ↑n ^ (Real.logb 2 ↑n / 17);
+  (∀ (tree : Cryptography.QueryAlg (UniqueSink.Vertex n) p.Answer (UniqueSink.Vertex n)),
+      (∀ (s : p.Input), p.IsSolution s (Cryptography.QueryAlg.run (p.answer s) tree)) →
+        ∃ s, B ≤ ↑(Cryptography.QueryAlg.asked (p.answer s) tree).length) ∧
+    (∀ (A : UniqueSink.Randomized p) (Q : ℕ), A.AtMost Q → (∀ (s : p.Input), 2 / 3 ≤ A.success (Law.pure s)) → B ≤ ↑Q) ∧
+      ∀ (A : UniqueSink.Quantum p), (∀ (s : p.Input), 2 / 3 ≤ A.success (Law.pure s)) → B ≤ ↑A.queries
+'UniqueSink.sink_needs_expected_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.SinkNeedsExpectedQueries : Prop :=
+∃ o,
+  Filter.Tendsto o Filter.atTop (nhds 0) ∧
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ μ,
+        ∀ (A : UniqueSink.Randomized (UniqueSink.findSink n)),
+          A.success μ = 1 → ↑n ^ ((1 / 16 - o n) * Real.logb 2 ↑n) ≤ A.expectedQueries μ
+'UniqueSink.pivot_rules_are_slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.PivotRulesAreSlow : Prop :=
+∀ (c d : ℕ),
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (A : UniqueSink.RandomizedInRounds (UniqueSink.findSink n)),
+      (∀ (s : (UniqueSink.findSink n).Input), A.success (Law.pure s) = 1) →
+        (∀ (s : (UniqueSink.findSink n).Input),
+            ∀ tree ∈ Law.support A,
+              ∀ step ∈ Cryptography.QueryAlg.asked (List.map ((UniqueSink.findSink n).answer s)) tree,
+                step.length ≤ n ^ c) →
+          ∃ s,
+            ↑n ^ d ≤
+              A.ex fun tree => ↑(Cryptography.QueryAlg.asked (List.map ((UniqueSink.findSink n).answer s)) tree).length
+'UniqueSink.sink_needs_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.SinkNeedsRounds : Prop :=
+UniqueSink.RoundBound UniqueSink.findSink
+'UniqueSink.values_do_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.ValuesDoNotHelp : Prop :=
+UniqueSink.QueryBound UniqueSink.findMinimum ∧ UniqueSink.RoundBound UniqueSink.findMinimum
+'UniqueSink.explicit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.ExplicitBounds : Prop :=
+UniqueSink.ExplicitBound UniqueSink.findSink ∧ UniqueSink.ExplicitBound UniqueSink.findMinimum
+'UniqueSink.hard_cubes_yield_to_jumping' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UniqueSink.HardCubesYieldToJumping : Prop :=
+∃ o,
+  Filter.Tendsto o Filter.atTop (nhds 0) ∧
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ μ,
+        UniqueSink.NeedsQueries μ (↑n ^ ((1 / 16 - o n) * Real.logb 2 ↑n)) ∧
+          ∀ s ∈ μ.support,
+            ∀ (v : UniqueSink.Vertex n), ∃ k, ↑k ≤ ↑n ^ (Real.logb 2 ↑n / 8 + 1) ∧ ↑s ((UniqueSink.jump ↑s)^[k] v) = ∅

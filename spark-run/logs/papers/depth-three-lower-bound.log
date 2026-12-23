@@ -1,0 +1,82 @@
+# 2026-12-23T01:00:49Z  check.py depth-three-lower-bound  JOBS=4
+OK DepthThree.Definitions 3s
+OK DepthThree.Product.Golomb 4s
+OK DepthThree.Correlation 4s
+OK DepthThree.Circuits 5s
+OK DepthThree.Statements 5s
+OK DepthThree.Product.Hankel 4s
+OK DepthThree.Decomposition 5s
+OK DepthThree.Cover 5s
+OK DepthThree.RandomForm 7s
+OK DepthThree.WidthReduction 7s
+OK DepthThree.UnionBound 6s
+OK DepthThree.Product.Criterion 8s
+OK DepthThree.Parities 9s
+OK DepthThree.Product 6s
+OK DepthThree.SizeOfForm 7s
+OK DepthThree.GreaterDepth 10s
+OK DepthThree.Explicit 6s
+OK DepthThree.Main 7s
+OK DepthThree.Sanity 7s
+built 114 of 114 modules
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.RandomRestriction 3s
+OK Shared.Probability.Fourier.Definitions 4s
+OK DepthThree.Definitions 3s
+OK DepthThree.Statements 2s
+built 12 of 12 modules
+TRUSTED 2 files, 146 lines
+LIBRARY 10 files, 873 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS DepthThree.main_theorem : DepthThree.MainTheorem (1727 declarations replayed)
+PASS DepthThree.every_depth : DepthThree.EveryDepth (140 declarations replayed)
+PASS DepthThree.product_of_three : DepthThree.ProductOfThree (108 declarations replayed)
+PASS DepthThree.width_reduction : DepthThree.WidthReduction (4 declarations replayed)
+PASS DepthThree.correlation_bound : DepthThree.CorrelationBound (7 declarations replayed)
+PASS DepthThree.size_of_form : DepthThree.SizeOfForm (0 declarations replayed)
+PROOF-ONLY DepthThree.size_le_iff (0 declarations replayed)
+PROOF-ONLY DepthThree.HasCircuit.of_literals (5 declarations replayed)
+PROOF-ONLY DepthThree.HasCircuit.without_negations (17 declarations replayed)
+PROOF-ONLY DepthThree.isGreatest_cnfCorrelation (4 declarations replayed)
+PROOF-ONLY DepthThree.cnfCorrelation_fill (2 declarations replayed)
+PROOF-ONLY DepthThree.tripleProduct_eq_coeff (4 declarations replayed)
+PROOF-ONLY DepthThree.existsUnique_mem_group (5 declarations replayed)
+PROOF-ONLY DepthThree.not_hasDegreeLE_prod (1 declarations replayed)
+PROOF-ONLY DepthThree.isExplicitCubic_parity (3 declarations replayed)
+PROOF-ONLY DepthThree.size_parity_le (2 declarations replayed)
+PROOF-ONLY DepthThree.size_three_parity_lt (1 declarations replayed)
+PROOF-ONLY DepthThree.half_le_cnfCorrelation (1 declarations replayed)
+PROOF-ONLY DepthThree.correlation_form_zero (1 declarations replayed)
+PROOF-ONLY DepthThree.not_nearlyOrthogonalOn_one [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY DepthThree.narrow_iff_cnf [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.degree_formOfParities (0 declarations replayed)
+PROOF-ONLY DepthThree.isExplicitCubic_hardPolynomial [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.size_three_hardPolynomial [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.size_three_of_uncorrelated (0 declarations replayed)
+PROOF-ONLY DepthThree.decomposition [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.union_bound (0 declarations replayed)
+PROOF-ONLY DepthThree.pr_orthogonal_le (0 declarations replayed)
+PROOF-ONLY DepthThree.pr_form_correlated_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.defeatsWide_of_defeatsNarrow [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.size_of_uncorrelated_after_restriction (0 declarations replayed)
+PROOF-ONLY DepthThree.eventually_size_deep_ge [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.size_formOfParities_le (0 declarations replayed)
+PROOF-ONLY DepthThree.eventually_size_deep_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.criterion [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.nearOrthogonality_tripleProduct [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.pr_far_from_golomb [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.pr_no_golomb [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.pr_rank_small [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthThree.lindsey (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main dc66d8fdc8a7c09b passed

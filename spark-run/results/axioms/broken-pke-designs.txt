@@ -1,0 +1,274 @@
+# lean exit status 0
+# theorems asked: 34
+'BrokenDesigns.broken_submissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.BrokenSubmissions : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.submissions | d.special = true}) = (37, 65) ∧
+  BrokenDesigns.percent BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.submissions | d.special = true}) = 57 ∧
+    BrokenDesigns.count BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.submissions | d.generic = true}) = (4, 60) ∧
+      BrokenDesigns.percent BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.submissions | d.generic = true}) = 7
+'BrokenDesigns.broken_proposals' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.BrokenProposals : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.proposals | d.special = true}) = (70, 292) ∧
+  BrokenDesigns.percent BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.proposals | d.special = true}) = 24 ∧
+    BrokenDesigns.count BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.proposals | d.generic = true}) = (12, 186) ∧
+      BrokenDesigns.percent BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.proposals | d.generic = true}) = 6
+'BrokenDesigns.weakened_submissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.WeakenedSubmissions : Prop :=
+{d ∈ BrokenDesigns.submissions | d.special = true ∧ d.weakened = true}.card = 15 ∧
+  {d ∈ BrokenDesigns.submissions | d.generic = true ∧ d.weakened = true}.card = 8 ∧
+    BrokenDesigns.percent (fun d => decide (d.broken = true ∨ d.weakened = true))
+          ({d ∈ BrokenDesigns.submissions | d.special = true}) =
+        80 ∧
+      BrokenDesigns.percent (fun d => decide (d.broken = true ∨ d.weakened = true))
+          ({d ∈ BrokenDesigns.submissions | d.generic = true}) =
+        20
+'BrokenDesigns.opening_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.OpeningExample : Prop :=
+(∃ d ∈ BrokenDesigns.submissions, d.name = "Rainbow" ∧ d.special = true ∧ d.brokenIn 2022 = true) ∧
+  ∃ d ∈ BrokenDesigns.submissions,
+    d.name = "MQDSS" ∧ d.generic = true ∧ d.outcome = BrokenDesigns.Outcome.none ∧ d.flaw = true
+'BrokenDesigns.graders_named_the_designs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.GradersNamedTheDesigns : Prop :=
+(∀ d ∈ BrokenDesigns.submissions, d.both BrokenDesigns.Report.named = true) ∧
+  BrokenDesigns.count (fun d => d.both BrokenDesigns.Report.named) BrokenDesigns.proposals = (419, 478) ∧
+    BrokenDesigns.count
+        (fun d =>
+          decide
+            (d.first.recallsFate = some BrokenDesigns.Answer.y ∨ d.second.recallsFate = some BrokenDesigns.Answer.y))
+        ({d ∈ BrokenDesigns.proposals | d.broken = true}) =
+      (70, 82)
+'BrokenDesigns.overruling_the_graders' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.OverrulingTheGraders : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.broken
+      ({d ∈ BrokenDesigns.submissions | d.generic = true ∧ d.trapdoorOrHint = true}) =
+    (0, 18) ∧
+  {d ∈ BrokenDesigns.submissions |
+          d.generic = true ∧
+            d.trapdoorOrHint = true ∧
+              ¬(d.both fun x => decide (x.trapdoor = BrokenDesigns.Answer.y)) = true ∧
+                ¬(d.both fun x => decide (x.hint = BrokenDesigns.Answer.y)) = true}.card =
+      5 ∧
+    BrokenDesigns.percent BrokenDesigns.Design.broken
+          ({d ∈ BrokenDesigns.submissions | d.special = true ∨ d.trapdoorOrHint = true}) =
+        45 ∧
+      BrokenDesigns.percent BrokenDesigns.Design.broken
+          ({d ∈ BrokenDesigns.submissions | d.generic = true ∧ ¬d.trapdoorOrHint = true}) =
+        10
+'BrokenDesigns.breaks_of_2026' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.BreaksOf2026 : Prop :=
+{d ∈ BrokenDesigns.submissions | d.brokenIn 2026 = true}.card = 0 ∧
+  {d ∈ BrokenDesigns.proposals | d.brokenIn 2026 = true}.card = 7 ∧
+    (∀ d ∈ BrokenDesigns.proposals, d.brokenIn 2026 = true → d.special = true) ∧
+      Finset.image BrokenDesigns.Design.id ({d ∈ BrokenDesigns.proposals | d.brokenIn 2026 = true ∧ d.year < 2024}) =
+          {"2020/628", "2020/1141", "2021/1600"} ∧
+        {d ∈ BrokenDesigns.proposals | d.brokenIn 2026 = true ∧ 2024 ≤ d.year}.card = 4 ∧
+          {d ∈ BrokenDesigns.proposals |
+                  d.brokenIn 2026 = true ∧
+                    (d.both fun x => decide (x.recallsFate = some BrokenDesigns.Answer.n)) = true}.card =
+              2 ∧
+            ∀ d ∈ BrokenDesigns.proposals,
+              d.brokenIn 2026 = true →
+                (d.both fun x => decide (x.recallsFate = some BrokenDesigns.Answer.n)) = true → 2024 ≤ d.year
+'BrokenDesigns.a_third_had_trouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.AThirdHadTrouble : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.hadTrouble ({d ∈ BrokenDesigns.submissions | d.generic = true}) = (20, 60) ∧
+  BrokenDesigns.count (fun d => d.has BrokenDesigns.Report.reduction)
+      ({d ∈ BrokenDesigns.submissions | d.generic = true ∧ d.hadTrouble = true}) =
+    (13, 20)
+'BrokenDesigns.most_use_lattices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.MostUseLattices : Prop :=
+BrokenDesigns.count (fun d => decide (d.name ∈ BrokenDesigns.latticeSchemes))
+    ({d ∈ BrokenDesigns.submissions | d.generic = true}) =
+  (33, 60)
+'BrokenDesigns.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.Samples : Prop :=
+List.map (fun s => {d ∈ BrokenDesigns.submissions | d.sample = s}.card) BrokenDesigns.competitions = [69, 16, 40] ∧
+  BrokenDesigns.submissions.card = 125 ∧
+    BrokenDesigns.proposals.card = 478 ∧ ∀ d ∈ BrokenDesigns.proposals, 2005 ≤ d.year ∧ d.year ≤ 2025
+'BrokenDesigns.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.Scale : Prop :=
+∀ e ∈ [("FrodoKEM", 1), ("HQC", 2), ("MQDSS", 3), ("Rainbow", 4), ("WalnutDSA", 5)],
+  ∃ d ∈ BrokenDesigns.submissions, d.name = e.1 ∧ d.grade = e.2
+'BrokenDesigns.graders_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.GradersAgree : Prop :=
+BrokenDesigns.percent BrokenDesigns.Design.sameSide BrokenDesigns.designs = 95
+'BrokenDesigns.gap_in_each_competition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.GapInEachCompetition : Prop :=
+List.map
+      (fun s =>
+        BrokenDesigns.count BrokenDesigns.Design.broken
+          ({d ∈ BrokenDesigns.submissions | d.sample = s ∧ d.special = true}))
+      BrokenDesigns.competitions =
+    [(20, 35), (5, 8), (12, 22)] ∧
+  List.map
+      (fun s =>
+        BrokenDesigns.count BrokenDesigns.Design.broken
+          ({d ∈ BrokenDesigns.submissions | d.sample = s ∧ d.generic = true}))
+      BrokenDesigns.competitions =
+    [(3, 34), (1, 8), (0, 18)]
+'BrokenDesigns.by_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.ByGrade : Prop :=
+List.map (fun g => BrokenDesigns.count BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.submissions | d.grade = g}))
+      [1, 2, 3, 4, 5] =
+    [(0, 6), (3, 39), (1, 15), (23, 47), (14, 18)] ∧
+  List.map (fun g => BrokenDesigns.count BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.proposals | d.grade = g}))
+        [1, 2, 3, 4, 5] =
+      [(0, 22), (3, 99), (9, 65), (46, 190), (24, 102)] ∧
+    List.map (fun g => BrokenDesigns.percent BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.proposals | d.grade = g}))
+        [1, 2, 3, 4, 5] =
+      [0, 3, 14, 24, 24]
+'BrokenDesigns.entered_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.EnteredTwice : Prop :=
+(∀ n ∈ ["AIMer", "Enhanced pqsigRM", "HAETAE"], {d ∈ BrokenDesigns.submissions | d.name = n}.card = 2) ∧
+  (Finset.image BrokenDesigns.Design.name ({d ∈ BrokenDesigns.submissions | d.special = true ∧ d.broken = true})).card =
+      36 ∧
+    (Finset.image BrokenDesigns.Design.name ({d ∈ BrokenDesigns.submissions | d.special = true})).card = 63 ∧
+      (Finset.image BrokenDesigns.Design.name
+              ({d ∈ BrokenDesigns.submissions | d.generic = true ∧ d.broken = true})).card =
+          4 ∧
+        (Finset.image BrokenDesigns.Design.name ({d ∈ BrokenDesigns.submissions | d.generic = true})).card = 59
+'BrokenDesigns.half_unexamined' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.HalfUnexamined : Prop :=
+BrokenDesigns.rate (fun d => decide ¬d.analyzed = true) ({d ∈ BrokenDesigns.proposals | d.special = true}) = 1 / 2
+'BrokenDesigns.breaks_come_quickly' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.BreaksComeQuickly : Prop :=
+BrokenDesigns.count (fun d => decide (∃ y ∈ d.attackYear, y ≤ d.year + 1))
+    ({d ∈ BrokenDesigns.submissions | d.special = true ∧ d.broken = true}) =
+  (32, 37)
+'BrokenDesigns.broken_generic_designs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.BrokenGenericDesigns : Prop :=
+Finset.image BrokenDesigns.Design.name ({d ∈ BrokenDesigns.submissions | d.generic = true ∧ d.broken = true}) =
+    {"Lepton", "RQC", "Ouroboros-R", "GCKSign"} ∧
+  Finset.image BrokenDesigns.Design.name
+        ({d ∈ BrokenDesigns.submissions | d.generic = true ∧ d.broken = true ∧ d.remark = true}) =
+      {"RQC", "Ouroboros-R", "GCKSign"} ∧
+    {"GCKSign", "RQC and HQC (only RQC is broken)"} ⊆
+        Finset.image BrokenDesigns.Design.name ({d ∈ BrokenDesigns.proposals | d.generic = true ∧ d.broken = true}) ∧
+      (Finset.image BrokenDesigns.Design.name ({d ∈ BrokenDesigns.designs | d.generic = true ∧ d.broken = true}) \
+            {"RQC and HQC (only RQC is broken)"}).card =
+        14
+'BrokenDesigns.protocol_flaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.ProtocolFlaws : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.flaw ({d ∈ BrokenDesigns.submissions | d.generic = true}) = (10, 60) ∧
+  BrokenDesigns.count BrokenDesigns.Design.flaw ({d ∈ BrokenDesigns.submissions | d.special = true}) = (6, 65)
+'BrokenDesigns.unfamiliar_proposals' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.UnfamiliarProposals : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.broken
+      ({d ∈ BrokenDesigns.proposals | (d.both fun x => decide ¬x.named = true) = true}) =
+    (0, 26) ∧
+  BrokenDesigns.count BrokenDesigns.Design.broken
+        ({d ∈ BrokenDesigns.proposals |
+          (d.both fun x => decide (x.recallsFate = some BrokenDesigns.Answer.n)) = true ∧ d.special = true}) =
+      (10, 161) ∧
+    BrokenDesigns.count BrokenDesigns.Design.broken
+        ({d ∈ BrokenDesigns.proposals |
+          (d.both fun x => decide (x.recallsFate = some BrokenDesigns.Answer.n)) = true ∧ d.generic = true}) =
+      (2, 102)
+'BrokenDesigns.one_in_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.OneInTen : Prop :=
+have standing := {d ∈ BrokenDesigns.proposals | ¬d.broken = true ∨ d.brokenIn 2026 = true};
+have recent := {d ∈ standing | 2024 ≤ d.year};
+BrokenDesigns.count BrokenDesigns.Design.special standing = (229, 403) ∧
+  (∀ foreshadowed ⊆ {d ∈ BrokenDesigns.proposals | d.brokenIn 2026 = true},
+      foreshadowed.card = 3 →
+        BrokenDesigns.percent (fun four => decide (∀ d ∈ four, d.special = true))
+            (Finset.powersetCard 4 (standing \ foreshadowed)) =
+          10) ∧
+    BrokenDesigns.count BrokenDesigns.Design.special recent = (49, 82) ∧
+      BrokenDesigns.percent (fun four => decide (∀ d ∈ four, d.special = true)) (Finset.powersetCard 4 recent) = 12
+'BrokenDesigns.within_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.WithinFamilies : Prop :=
+have families := Finset.image BrokenDesigns.Design.family BrokenDesigns.proposals;
+have members := fun f => {d ∈ BrokenDesigns.proposals | d.family = f};
+|BrokenDesigns.riskRatio BrokenDesigns.proposals - 3.7| < 5e-2 ∧
+  families.card = 29 ∧
+    |BrokenDesigns.mantelHaenszel families members - 2.2| < 5e-2 ∧
+      {f ∈ families | ∀ d ∈ members f, d.special = true}.card = 8 ∧
+        |BrokenDesigns.mantelHaenszel
+                (families \ {some BrokenDesigns.Family.other, some BrokenDesigns.Family.«other multivariate»}) members -
+              1.7| <
+          5e-2
+'BrokenDesigns.counting_shor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.CountingShor : Prop :=
+have fails := fun d =>
+  decide
+    (d.broken = true ∨
+      d.family = some BrokenDesigns.Family.«factoring-based» ∨
+        d.family = some BrokenDesigns.Family.«discrete-log/pairing/class group»);
+BrokenDesigns.percent fails ({d ∈ BrokenDesigns.proposals | d.special = true}) = 32 ∧
+  BrokenDesigns.percent fails ({d ∈ BrokenDesigns.proposals | d.generic = true}) = 24
+'BrokenDesigns.rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.Rings : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.broken
+      ({d ∈ BrokenDesigns.designs | d.generic = true ∧ d.has BrokenDesigns.Report.ring = true}) =
+    (10, 154) ∧
+  BrokenDesigns.count BrokenDesigns.Design.broken
+        ({d ∈ BrokenDesigns.designs | d.generic = true ∧ ¬d.has BrokenDesigns.Report.ring = true}) =
+      (6, 92) ∧
+    BrokenDesigns.count BrokenDesigns.Design.broken ({d ∈ BrokenDesigns.designs | d.grade = 1}) = (0, 28) ∧
+      round
+          (28 *
+            BrokenDesigns.rate BrokenDesigns.Design.broken
+              ({d ∈ BrokenDesigns.designs | d.generic = true ∧ d.grade ≠ 1})) =
+        2
+'BrokenDesigns.disguises_and_hints' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.DisguisesAndHints : Prop :=
+BrokenDesigns.count BrokenDesigns.Design.broken
+      ({d ∈ BrokenDesigns.submissions | d.trapdoorOrHint = true ∧ ¬d.has BrokenDesigns.Report.reduction = true}) =
+    (34, 68) ∧
+  BrokenDesigns.count BrokenDesigns.Design.weakened
+      ({d ∈ BrokenDesigns.submissions | d.trapdoorOrHint = true ∧ ¬d.has BrokenDesigns.Report.reduction = true}) =
+    (15, 68)
+'BrokenDesigns.other_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.OtherRun : Prop :=
+(∀ d ∈ BrokenDesigns.submissions, (d.both fun x => x.otherGrade.isSome) = true) ∧
+  {d ∈ BrokenDesigns.proposals | (d.both fun x => x.otherGrade.isSome) = true}.card = 84 ∧
+    {d ∈ BrokenDesigns.submissions | d.specialInOtherRun ≠ d.special}.card = 4
+'BrokenDesigns.oddities' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.Oddities : Prop :=
+∀
+  e ∈
+    [("nist2017-sphincs+", 2), ("nist2023-faest", 3), ("nist2017-picnic", 4), ("nist2023-aimer", 5),
+      ("nist2017-pqntrusign", 2), ("2017/995", 4)],
+  ∃ d ∈ BrokenDesigns.designs, d.id = e.1 ∧ d.grade = e.2
+'BrokenDesigns.bernsteins_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.BernsteinsCount : Prop :=
+BrokenDesigns.count (fun d => decide (d.name ∈ BrokenDesigns.bernsteinsList))
+      ({d ∈ BrokenDesigns.submissions | d.sample = BrokenDesigns.Sample.«NIST 2017» ∧ d.special = true}) =
+    (27, 35) ∧
+  BrokenDesigns.count (fun d => decide (d.name ∈ BrokenDesigns.bernsteinsList))
+        ({d ∈ BrokenDesigns.submissions | d.sample = BrokenDesigns.Sample.«NIST 2017» ∧ d.generic = true}) =
+      (6, 34) ∧
+    Finset.image BrokenDesigns.Design.name
+        ({d ∈ BrokenDesigns.submissions |
+          d.sample = BrokenDesigns.Sample.«NIST 2017» ∧ d.generic = true ∧ d.name ∈ BrokenDesigns.bernsteinsList}) =
+      {"EMBLEM and R.EMBLEM", "HILA5", "Lepton", "Ouroboros-R", "Round2", "RQC"}
+'BrokenDesigns.table_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.Table1 : Prop :=
+∀ r ∈ BrokenDesigns.table1, r.1.row = r.2
+'BrokenDesigns.gap_in_every_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.GapInEveryRow : Prop :=
+∀ r ∈ BrokenDesigns.table1, r.1.Gap 2 BrokenDesigns.submissions ∧ r.1.Gap 2 BrokenDesigns.proposals
+'BrokenDesigns.table_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.Table2 : Prop :=
+∀ r ∈ BrokenDesigns.table2, r.1.row = r.2
+'BrokenDesigns.reduction_implies_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.ReductionImpliesGeneric : Prop :=
+∀ d ∈ BrokenDesigns.designs, d.has BrokenDesigns.Report.reduction = true → d.generic = true
+'BrokenDesigns.room_for_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.RoomForError : Prop :=
+BrokenDesigns.Withstands BrokenDesigns.submissions 2 12 ∧
+  BrokenDesigns.Withstands BrokenDesigns.proposals 2 9 ∧
+    BrokenDesigns.Withstands BrokenDesigns.submissions 1 23 ∧ BrokenDesigns.Withstands BrokenDesigns.proposals 1 24
+'BrokenDesigns.close_calls' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BrokenDesigns.CloseCalls : Prop :=
+have against :=
+  have __src := BrokenDesigns.mainCount;
+  { takesPart := __src.takesPart, feature := __src.feature,
+    failed := fun d =>
+      if d.special = true then decide (d.broken = true ∧ ¬d.remark = true)
+      else decide (d.broken = true ∨ d.remark = true) };
+BrokenDesigns.count BrokenDesigns.Design.remark BrokenDesigns.submissions = (39, 125) ∧
+  BrokenDesigns.count BrokenDesigns.Design.remark BrokenDesigns.proposals = (69, 478) ∧
+    against.row = [(30, 65, 46), (15, 60, 25), (56, 292, 19), (26, 186, 14)] ∧
+      ∀ S ∈ [BrokenDesigns.submissions, BrokenDesigns.proposals], against.Gap 1 S ∧ ¬against.Gap 2 S

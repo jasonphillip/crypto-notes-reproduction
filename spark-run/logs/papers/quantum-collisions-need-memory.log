@@ -1,0 +1,211 @@
+# 2026-12-23T00:52:34Z  check.py quantum-collisions-need-memory  JOBS=4
+OK Shared.Probability.Entropy.Definitions 3s
+OK Shared.Probability.Fourier.Characters 3s
+OK CollisionMemory.Definitions 3s
+OK CollisionMemory.Analysis.Exponential 5s
+OK Shared.Probability.LeftoverHash 3s
+OK Shared.Probability.Fourier.ComplexMean 4s
+OK Shared.Probability.Fourier.CharacterSums 5s
+OK CollisionMemory.Analysis.Gram 4s
+OK CollisionMemory.Model.QueryStates 4s
+OK CollisionMemory.Analysis.Taylor 5s
+OK Shared.Probability.Fourier.Abelian 5s
+OK CollisionMemory.Clusters.Exponents 3s
+OK Shared.LinearAlgebra.Enclosures 6s
+OK CollisionMemory.Analysis.GramOrder 5s
+OK CollisionMemory.Dial.Basic 3s
+OK CollisionMemory.Moments.Fourier 5s
+OK CollisionMemory.Moments.Energy 4s
+OK CollisionMemory.Clusters.Identities 6s
+OK CollisionMemory.Clusters.Characters 5s
+OK CollisionMemory.Moments.Logarithm 6s
+OK CollisionMemory.Surroundings.Exponent 6s
+OK CollisionMemory.Surroundings.Multipliers 3s
+OK CollisionMemory.Clusters.Dial 5s
+OK CollisionMemory.Moments.Interpolation 5s
+OK CollisionMemory.Moments.Blocks 5s
+OK Shared.LinearAlgebra.Numerical 4s
+OK CollisionMemory.Clusters.Sensitivity 3s
+OK CollisionMemory.Moments.OneQuery 5s
+OK CollisionMemory.Surroundings.TinySettings 8s
+OK CollisionMemory.Analysis.TwoVariables 5s
+OK CollisionMemory.Surroundings.Contraction 4s
+OK Shared.Quantum.Compressed.Hybrid 6s
+OK Shared.Probability.PMF 3s
+OK Shared.LinearAlgebra.MarkovCoefficients 5s
+OK Shared.Quantum.Compressed.Purified 4s
+OK CollisionMemory.Moments.Run 5s
+OK CollisionMemory.Reaction.Matchings 4s
+OK Shared.Probability.Concentration.SubGaussian 4s
+OK CollisionMemory.Dial.Coefficients 6s
+OK CollisionMemory.Surroundings.AtZero 6s
+OK Shared.Quantum.Compressed.Oracle 5s
+OK CollisionMemory.Surroundings.Product 4s
+OK Shared.LinearAlgebra.Sums 5s
+OK CollisionMemory.Analysis.Bernstein 6s
+OK CollisionMemory.Moments.Resampling 5s
+OK CollisionMemory.Reaction.Kernels 4s
+OK CollisionMemory.Statements 3s
+OK CollisionMemory.Short.Weights 4s
+OK CollisionMemory.Clusters.Tiers 5s
+OK Shared.Probability.Concentration.Chernoff 5s
+OK Shared.Probability.Concentration.Hoeffding 4s
+OK CollisionMemory.Dial.RealAxis 6s
+OK Shared.Quantum.Mixed.Dilation 4s
+OK CollisionMemory.Surroundings.Shifts 5s
+OK CollisionMemory.Moments.Repeats 4s
+OK Shared.Quantum.Compressed.Transition 5s
+OK CollisionMemory.Reaction.Component 7s
+OK CollisionMemory.Short.Forms 5s
+OK CollisionMemory.Short.Square 6s
+OK CollisionMemory.Short.Rates 4s
+OK CollisionMemory.Permutations.Bags 5s
+OK CollisionMemory.Dial.Segment 6s
+OK CollisionMemory.Moments 6s
+OK CollisionMemory.Model.Cutting 4s
+OK CollisionMemory.Model.Outputs 5s
+OK Shared.Probability.Concentration.Binomial 4s
+OK Shared.Algebra.MvPolynomial.Lines 5s
+OK CollisionMemory.Levels.Bounds 4s
+OK CollisionMemory.Short.Arithmetic 11s
+OK Shared.Algebra.Polynomial.Roots 3s
+OK CollisionMemory.Surroundings 4s
+OK CollisionMemory.Permutations.Labels 4s
+OK CollisionMemory.Reaction.Ranks 5s
+OK CollisionMemory.Short.Sandwich 6s
+OK Shared.Quantum.Compressed.Outputs 6s
+OK Shared.Algebra.Polynomial.Lagrange 4s
+OK CollisionMemory.Tests.Statements 3s
+OK Shared.Algebra.MvPolynomial.Symmetrization 4s
+OK CollisionMemory.Planting 3s
+OK Shared.Quantum.Algorithms.Amplification 5s
+OK CollisionMemory.Short 6s
+OK CollisionMemory.Levels 8s
+OK CollisionMemory.Tests.Unitaries 4s
+OK CollisionMemory.Permutations.Polynomials 4s
+OK CollisionMemory.Permutations.Shuffling 3s
+OK CollisionMemory.Reaction.Effect 5s
+OK CollisionMemory.Parameters 3s
+OK Shared.Quantum.Switching.Reciprocals 5s
+OK CollisionMemory.Reaction.Finding 5s
+OK Shared.Quantum.Switching.Kernels 4s
+OK CollisionMemory.Permutations.SubPool 3s
+OK CollisionMemory.Attained.Hits 5s
+OK CollisionMemory.Attained.Statements 3s
+OK Shared.Quantum.Compressed.Collisions 4s
+OK CollisionMemory.Iteration 7s
+OK CollisionMemory.Tests.Channels 4s
+OK CollisionMemory.Permutations.HybridStep 4s
+OK CollisionMemory.Reaction.SecondOrder 4s
+OK CollisionMemory.Attained.Catalyst 3s
+OK CollisionMemory.Loss 4s
+OK Shared.Quantum.Switching 3s
+OK CollisionMemory.Reaction.Slope 4s
+OK CollisionMemory.Permutations.Pool 5s
+OK CollisionMemory.Parallel.Databases 5s
+OK CollisionMemory.Explicit.FirstLevel 5s
+OK CollisionMemory.Attained.Search 7s
+OK CollisionMemory.Attained.Printing 4s
+OK CollisionMemory.Reaction 5s
+OK CollisionMemory.ManyCollisions.Segments 4s
+OK CollisionMemory.ManyCollisions.FewQueries 3s
+OK CollisionMemory.LargeDomains 4s
+OK CollisionMemory.Permutations.AddPairs 5s
+OK CollisionMemory.Permutations.FreeValues 4s
+OK CollisionMemory.Attained.LearningGraph 4s
+OK Shared.Probability.Concentration.CountingEvents 3s
+OK CollisionMemory.Permutations.RemovePairs 3s
+OK Shared.Probability.Birthday 4s
+OK CollisionMemory.Parallel.Sequential 4s
+OK CollisionMemory.Explicit.ClosedFormula 9s
+OK CollisionMemory.Attained.Repeating 4s
+OK CollisionMemory.OneCollision 4s
+OK CollisionMemory.Tests.Probabilities 3s
+OK CollisionMemory.Parallel.Rounds 6s
+OK Shared.Probability.Part 4s
+OK CollisionMemory.ManyCollisions 6s
+OK CollisionMemory.Attained.Walk 5s
+OK CollisionMemory.Attained.TableAndSearch 3s
+OK CollisionMemory.Permutations.Hybrids 4s
+OK CollisionMemory.DoubleEncryption.Reduction 3s
+OK CollisionMemory.ManyCollisions.Disjoint 4s
+OK CollisionMemory.Permutations.TwoToOne 3s
+OK CollisionMemory.Tests.Sanity 4s
+OK CollisionMemory.Attained.Switching 4s
+OK CollisionMemory.Permutations 4s
+OK CollisionMemory.DoubleEncryption 4s
+OK CollisionMemory.Attained.ManyCollisions 4s
+OK CollisionMemory.Claws 3s
+OK CollisionMemory.Attained.Distinctness 3s
+OK CollisionMemory.Parallel 3s
+OK CollisionMemory.Explicit.RealSizes 12s
+OK CollisionMemory.Distinctness 3s
+OK CollisionMemory.BestLevels 3s
+OK CollisionMemory.DistinctCollisions 4s
+OK CollisionMemory.Main 3s
+built 215 of 215 modules
+OK Shared.Probability.Definitions 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK CollisionMemory.Definitions 3s
+OK CollisionMemory.Attained.Statements 3s
+OK CollisionMemory.Statements 5s
+OK CollisionMemory.Tests.Statements 3s
+built 9 of 9 modules
+TRUSTED 4 files, 456 lines
+LIBRARY 5 files, 622 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS CollisionMemory.collision_tradeoff : CollisionMemory.CollisionTradeoff (1561 declarations replayed)
+PASS CollisionMemory.no_speedup_without_memory : CollisionMemory.NoSpeedupWithoutMemory (3 declarations replayed)
+PASS CollisionMemory.fastest_needs_table : CollisionMemory.FastestNeedsTable (31 declarations replayed)
+PASS CollisionMemory.many_collisions_tradeoff : CollisionMemory.ManyCollisionsTradeoff (73 declarations replayed)
+PASS CollisionMemory.distinct_collisions_tradeoff : CollisionMemory.DistinctCollisionsTradeoff (31 declarations replayed)
+PASS CollisionMemory.distinctness_tradeoff : CollisionMemory.DistinctnessTradeoff (92 declarations replayed)
+PASS CollisionMemory.double_encryption_tradeoff : CollisionMemory.DoubleEncryptionTradeoff (64 declarations replayed)
+PASS CollisionMemory.switching_tradeoff : CollisionMemory.SwitchingTradeoff (402 declarations replayed)
+PASS CollisionMemory.collision_problem_tradeoff : CollisionMemory.CollisionProblemTradeoff (6 declarations replayed)
+PASS CollisionMemory.parallel_tradeoff : CollisionMemory.ParallelTradeoff (172 declarations replayed)
+PASS CollisionMemory.million_bits : CollisionMemory.MillionBits (50 declarations replayed)
+PASS CollisionMemory.real_sizes : CollisionMemory.RealSizes (183 declarations replayed)
+PASS CollisionMemory.above_cube_root : CollisionMemory.AboveCubeRoot (6 declarations replayed)
+PASS CollisionMemory.closed_formula : CollisionMemory.ClosedFormula (0 declarations replayed)
+PASS CollisionMemory.size_of_loss : CollisionMemory.SizeOfLoss (2 declarations replayed)
+PASS CollisionMemory.collision_bound : CollisionMemory.CollisionBound (0 declarations replayed)
+PASS CollisionMemory.planted_bound : CollisionMemory.PlantedBound (7 declarations replayed)
+PASS CollisionMemory.large_domains : CollisionMemory.LargeDomains (0 declarations replayed)
+PASS CollisionMemory.many_collisions_bound : CollisionMemory.ManyCollisionsBound (2 declarations replayed)
+PASS CollisionMemory.claw_bound : CollisionMemory.ClawBound (16 declarations replayed)
+PASS CollisionMemory.double_encryption_bound : CollisionMemory.DoubleEncryptionBound (0 declarations replayed)
+PASS CollisionMemory.switching_bound : CollisionMemory.SwitchingBound (2 declarations replayed)
+PASS CollisionMemory.table_and_search : CollisionMemory.TableAndSearch (109 declarations replayed)
+PASS CollisionMemory.many_collisions_attained : CollisionMemory.ManyCollisionsAttained (72 declarations replayed)
+PASS CollisionMemory.distinctness_attained : CollisionMemory.DistinctnessAttained (89 declarations replayed)
+PASS CollisionMemory.double_encryption_attained : CollisionMemory.DoubleEncryptionAttained (14 declarations replayed)
+PASS CollisionMemory.switching_attained : CollisionMemory.SwitchingAttained (27 declarations replayed)
+PASS CollisionMemory.covers_unitaries : CollisionMemory.CoversUnitaries (5 declarations replayed)
+PASS CollisionMemory.tradeoff_for_unitaries : CollisionMemory.TradeoffForUnitaries (5 declarations replayed)
+PASS CollisionMemory.covers_parallel : CollisionMemory.CoversParallel (7 declarations replayed)
+PASS CollisionMemory.covers_channels : CollisionMemory.CoversChannels (69 declarations replayed)
+PASS CollisionMemory.covers_printing : CollisionMemory.CoversPrinting (23 declarations replayed)
+PROOF-ONLY CollisionMemory.Algorithm.exists_law (0 declarations replayed)
+PROOF-ONLY CollisionMemory.distinct_pair_possible (3 declarations replayed)
+PROOF-ONLY CollisionMemory.twoToOne_possible (0 declarations replayed)
+PROOF-ONLY CollisionMemory.idle_exists (1 declarations replayed)
+PROOF-ONLY CollisionMemory.space_needed (3 declarations replayed)
+PROOF-ONLY CollisionMemory.exists_reader (3 declarations replayed)
+PROOF-ONLY CollisionMemory.not_needsQueries (2 declarations replayed)
+PROOF-ONLY CollisionMemory.writeOnly_needed (5 declarations replayed)
+PROOF-ONLY CollisionMemory.collision_le_slope [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionMemory.size_short [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionMemory.sum_over_memory [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionMemory.Dial.BoundedSegment.slope_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionMemory.join_segments [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionMemory.Climbs.exists_bound [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionMemory.Parallel.collision_le [1 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 9f632ec0d19ee3d8 passed

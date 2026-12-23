@@ -1,0 +1,258 @@
+# 2026-12-23T00:52:14Z  check.py sponge-quantum-indifferentiable  JOBS=4
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Quantum.Permutation.Definitions 3s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Quantum.Circuits.Implementable 4s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.Promise 3s
+OK Shared.Quantum.Permutation.Compression 4s
+OK Shared.Quantum.Circuits.Reversible 4s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Quantum.Circuits.Parallel 4s
+OK QuantumSponge.Definitions.Model 3s
+OK Shared.Quantum.Permutation.Databases 5s
+OK Shared.Quantum.Definitions.CompressedOracle 3s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK Shared.Quantum.Permutation.Oracles 3s
+OK Shared.Quantum.Circuits.Measuring 5s
+OK Shared.Quantum.Permutation.Degree 3s
+OK Shared.Complexity.Circuit.OnBits 3s
+OK QuantumSponge.Iteration 3s
+OK Shared.Quantum.Compressed.Cells 4s
+OK Shared.Quantum.Permutation.Soundness 4s
+OK QuantumSponge.Definitions.Constructions 3s
+OK Shared.Quantum.Circuits.Attackers 5s
+OK QuantumSponge.Filing.Trees 4s
+OK QuantumSponge.Worlds.Masks 5s
+OK Shared.Quantum.Circuits.Phases 4s
+OK QuantumSponge.Worlds.Reading 3s
+OK QuantumSponge.Circuit.Cheap 4s
+OK Shared.Complexity.Circuit.Sorting 5s
+OK QuantumSponge.Filing.Cells 5s
+OK Shared.Quantum.Circuits.Oracles 4s
+OK QuantumSponge.Definitions.Circuits 4s
+OK QuantumSponge.Circuit.Words 6s
+OK Shared.Quantum.Circuits.GateSets 4s
+OK QuantumSponge.Filing.Tables 3s
+OK QuantumSponge.Simulator 4s
+OK QuantumSponge.Filing.Products 4s
+OK QuantumSponge.Hashing.Amplitudes 4s
+OK QuantumSponge.Circuit.Arrays 4s
+OK QuantumSponge.Filing.Fibres 6s
+OK QuantumSponge.Circuit.Basic 3s
+OK QuantumSponge.Filing.Map 5s
+OK QuantumSponge.Circuit.Runs 4s
+OK Shared.Quantum.Compressed.Stateful 4s
+OK QuantumSponge.Search 5s
+OK QuantumSponge.Hashing.Scheme 3s
+OK QuantumSponge.Circuit.Held 4s
+OK QuantumSponge.Circuit.Family 4s
+OK QuantumSponge.Filing.Answers 5s
+OK QuantumSponge.Circuit.Fast 4s
+OK QuantumSponge.Circuit.Ranks 5s
+OK QuantumSponge.Filing.OnePath 4s
+OK QuantumSponge.Filing.Find 7s
+OK QuantumSponge.Hashing.Growing 3s
+OK QuantumSponge.Worlds.Hybrid 4s
+OK QuantumSponge.Filing.OffTree 4s
+OK QuantumSponge.Circuit.Lists 4s
+OK QuantumSponge.Circuit.Exchange 4s
+OK QuantumSponge.Circuit.Local 3s
+OK QuantumSponge.Circuit.Paths 4s
+OK Shared.Quantum.Circuits.Control 5s
+OK QuantumSponge.Hashing.Rows 4s
+OK QuantumSponge.Filing.Routes 5s
+OK QuantumSponge.Filing.Extend 6s
+OK QuantumSponge.Worlds.Tracking 4s
+OK Shared.Quantum.Algorithms.Gram 4s
+OK QuantumSponge.Circuit.Gates 5s
+OK QuantumSponge.Filing.Gamma 4s
+OK QuantumSponge.Circuit.Trees 6s
+OK Shared.Quantum.Algorithms.Conversion 3s
+OK QuantumSponge.Circuit.FreeValues 3s
+OK Shared.Quantum.Permutation.Polar 4s
+OK QuantumSponge.Hashing.SpongeScheme 4s
+OK QuantumSponge.Filing.Calls 7s
+OK Shared.Quantum.Algorithms.Implementation 3s
+OK QuantumSponge.Circuit.HashGate 4s
+OK QuantumSponge.Circuit.Cells 4s
+OK QuantumSponge.Circuit.Entries 3s
+OK QuantumSponge.Hashing.Steps 3s
+OK QuantumSponge.Circuit.Parameters 5s
+OK Shared.Quantum.Permutation.Construction 5s
+OK Shared.Quantum.Permutation.Transpositions 5s
+OK QuantumSponge.Circuit.Oracle 4s
+OK QuantumSponge.Circuit.Encoding 5s
+OK QuantumSponge.Filing.HashQueries 6s
+OK QuantumSponge.Hashing.Algorithm 5s
+OK Shared.Quantum.Permutation.Symmetry 4s
+OK QuantumSponge.Filing.Size 7s
+OK QuantumSponge.Circuit.Memory 4s
+OK QuantumSponge.Worlds.Bridge 7s
+OK Shared.Quantum.Algorithms.Realization 5s
+OK Shared.Quantum.Permutation.Central 4s
+OK QuantumSponge.Hashing.Decoding 7s
+OK Shared.Quantum.Algorithms.Oracles 7s
+OK QuantumSponge.Worlds.Purification 4s
+OK QuantumSponge.Circuit.Route 5s
+OK QuantumSponge.Filing.Matching 5s
+OK QuantumSponge.Parties.Queries 3s
+OK Shared.Cryptography.Definitions.Transcripts 3s
+OK QuantumSponge.Circuit.Compression 5s
+OK Shared.Quantum.Definitions.QueryCost 4s
+OK QuantumSponge.Purified 5s
+OK QuantumSponge.Definitions.Games 3s
+OK QuantumSponge.Hashing.QueryCount 5s
+OK QuantumSponge.Parties.Scripts 4s
+OK Shared.Cryptography.Ideal.Basic 5s
+OK Shared.Quantum.Permutation.Estimate 8s
+OK QuantumSponge.Parties.Runs 3s
+OK Shared.Quantum.Algorithms.Composition 4s
+OK QuantumSponge.Circuit.Fetch 4s
+OK QuantumSponge.Hashing.Bits 3s
+OK QuantumSponge.Parties.Mean 4s
+OK QuantumSponge.Unpadded 3s
+OK QuantumSponge.Circuit.Slots 4s
+OK QuantumSponge.Hashing.Padding 4s
+OK QuantumSponge.Statements 5s
+OK QuantumSponge.Hashing.Transfer 5s
+OK Shared.Quantum.Algorithms.Examples 3s
+OK QuantumSponge.Parties.Inlining 5s
+OK Shared.Cryptography.Ideal.Simulation 4s
+OK Shared.Quantum.Permutation.Products 5s
+OK Shared.Quantum.Algorithms.Grover 4s
+OK Shared.Quantum.Algorithms.Classical 3s
+OK QuantumSponge.Circuit.Answer 4s
+OK Shared.Quantum.Permutation.Kim 3s
+OK QuantumSponge.Attack.Distinguisher 3s
+OK QuantumSponge.Circuit.Unpadding 4s
+OK QuantumSponge.Parties.Substitution 3s
+OK QuantumSponge.Hashing.Sponge 3s
+OK QuantumSponge.Circuit.Respond 4s
+OK QuantumSponge.Attack.CollisionSearch 3s
+OK QuantumSponge.Attack.Ideal 3s
+OK QuantumSponge.Hashing.MultiRate 4s
+OK Shared.Quantum.Permutation.Value 3s
+OK QuantumSponge.Attack.Parameters 4s
+OK QuantumSponge.Attack.Messages 5s
+OK QuantumSponge.Games.InPlace 4s
+OK QuantumSponge.Circuit.Rates 4s
+OK QuantumSponge.Games.Merging 4s
+OK QuantumSponge.Attack.LengthExtension 8s
+OK Shared.Quantum.Permutation.Functions 3s
+OK QuantumSponge.Attack.Tightness 4s
+OK QuantumSponge.Games.Numbers 4s
+OK QuantumSponge.Circuit.Main 4s
+OK QuantumSponge.Hashing.Functions 3s
+OK QuantumSponge.Games.Substitution 3s
+OK QuantumSponge.Hashing.Variants 4s
+OK QuantumSponge.Games.Rounds 3s
+OK QuantumSponge.Games.Adversaries 4s
+OK QuantumSponge.Sanity 7s
+OK QuantumSponge.Games.Composition 3s
+OK QuantumSponge.Hashing.Paths 6s
+OK QuantumSponge.Games.EfficientComposition 5s
+OK Shared.Quantum.Permutation.Families 3s
+OK QuantumSponge.Main 3s
+built 212 of 212 modules
+OK Shared.Complexity.Definitions.Bits 2s
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Circuits 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK QuantumSponge.Definitions.Model 3s
+OK QuantumSponge.Definitions.Games 2s
+OK QuantumSponge.Definitions.Circuits 3s
+OK QuantumSponge.Definitions.Constructions 3s
+OK QuantumSponge.Statements 4s
+built 12 of 12 modules
+TRUSTED 5 files, 652 lines
+LIBRARY 7 files, 841 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS QuantumSponge.sponge_is_indifferentiable : QuantumSponge.SpongeIsIndifferentiable (1734 declarations replayed)
+PASS QuantumSponge.table : QuantumSponge.Table (9 declarations replayed)
+PASS QuantumSponge.tightness : QuantumSponge.Tightness (502 declarations replayed)
+PASS QuantumSponge.construction_queries : QuantumSponge.ConstructionQueries (45 declarations replayed)
+PASS QuantumSponge.without_padding : QuantumSponge.WithoutPadding (4 declarations replayed)
+PASS QuantumSponge.every_rate : QuantumSponge.EveryRate (9 declarations replayed)
+PASS QuantumSponge.multi_rate : QuantumSponge.MultiRate (30 declarations replayed)
+PASS QuantumSponge.sha3_family : QuantumSponge.SHA3Family (34 declarations replayed)
+PASS QuantumSponge.encoded_family : QuantumSponge.EncodedFamily (2 declarations replayed)
+PASS QuantumSponge.ascon_family : QuantumSponge.AsconFamily (6 declarations replayed)
+PASS QuantumSponge.iterated_constructions : QuantumSponge.IteratedConstructions (150 declarations replayed)
+PASS QuantumSponge.sponge_over_function : QuantumSponge.SpongeOverFunction (33 declarations replayed)
+PASS QuantumSponge.chopped_merkle_damgard : QuantumSponge.ChoppedMerkleDamgard (16 declarations replayed)
+PASS QuantumSponge.prefix_free_merkle_damgard : QuantumSponge.PrefixFreeMerkleDamgard (13 declarations replayed)
+PASS QuantumSponge.composition : QuantumSponge.Composition (69 declarations replayed)
+PASS QuantumSponge.search_games : QuantumSponge.SearchGames (4 declarations replayed)
+PASS QuantumSponge.simulator_circuits : QuantumSponge.SimulatorCircuits (1313 declarations replayed)
+PASS QuantumSponge.efficient_simulator : QuantumSponge.EfficientSimulator (88 declarations replayed)
+PASS QuantumSponge.efficient_composition : QuantumSponge.EfficientComposition (85 declarations replayed)
+PASS QuantumSponge.efficient_family : QuantumSponge.EfficientFamily (27 declarations replayed)
+PROOF-ONLY Shared.Quantum.IdealOracle.exists_permutation_embedding [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Shared.Quantum.IdealOracle.exists_function_embedding [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Shared.Quantum.IdealOracle.exists_family_embedding [22 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Shared.Quantum.IdealOracle.Embedding.Close.missing_le [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Shared.Quantum.IdealOracle.Embedding.Close.soundness [23 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.Reaches.of_onTree [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.Good.reaches_insert [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.Good.insert_fresh [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Iteration.prob_false_label_le [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Iteration.prob_missing_label_le [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.adjoint_mem [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.raises_size_call [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.ReadsPath.raises_size [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.norm_Γ_le [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.search_error [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.extend_error [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.tracks_call [90 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.ReadsPath.tracks [74 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.norm_adjoint_commutator_le [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.World.hybrid [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.withinBounds [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.algorithm_eq [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.Serves.three_queries [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Setting.Serves.one_query [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Scheme.simulates [87 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.Scheme.sponge_simulates [84 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumSponge.independent_finalization (2 declarations replayed)
+PROOF-ONLY QuantumSponge.exists_simulator (1 declarations replayed)
+PROOF-ONLY QuantumSponge.Simulator.isIsometry_call (2 declarations replayed)
+PROOF-ONLY QuantumSponge.Simulator.blind_without_queries (2 declarations replayed)
+PROOF-ONLY QuantumSponge.Distinguisher.probFrom_nonneg (1 declarations replayed)
+PROOF-ONLY QuantumSponge.real_total (2 declarations replayed)
+PROOF-ONLY QuantumSponge.ideal_total (1 declarations replayed)
+PROOF-ONLY QuantumSponge.pIdeal_eq_mean (2 declarations replayed)
+PROOF-ONLY QuantumSponge.integrable_success (1 declarations replayed)
+PROOF-ONLY QuantumSponge.integrable_acceptance_circuits [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumSponge.readsFinitely_hashGate [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumSponge.readsFinitely_familyGate [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumSponge.success_relay [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY QuantumSponge.success_nonneg (1 declarations replayed)
+PROOF-ONLY QuantumSponge.length_blocks (0 declarations replayed)
+PROOF-ONLY QuantumSponge.getD_blocks (0 declarations replayed)
+PROOF-ONLY QuantumSponge.usual_padding (1 declarations replayed)
+PROOF-ONLY QuantumSponge.sha3_padding (1 declarations replayed)
+PROOF-ONLY QuantumSponge.pad101_appends (2 declarations replayed)
+PROOF-ONLY QuantumSponge.pad101_examples (1 declarations replayed)
+PROOF-ONLY QuantumSponge.unpads_usualPadding (0 declarations replayed)
+PROOF-ONLY QuantumSponge.sha3_usual (1 declarations replayed)
+PROOF-ONLY QuantumSponge.sha3_apart (1 declarations replayed)
+PROOF-ONLY QuantumSponge.apart_of_affixes (1 declarations replayed)
+PROOF-ONLY QuantumSponge.apart_of_bytes (2 declarations replayed)
+PROOF-ONLY QuantumSponge.customization_apart (1 declarations replayed)
+PROOF-ONLY QuantumSponge.iterated_example (2 declarations replayed)
+PROOF-ONLY QuantumSponge.half_le_of_collision (1 declarations replayed)
+PROOF-ONLY QuantumSponge.not_indifferentiable_zero_padding (6 declarations replayed)
+PROOF-ONLY QuantumSponge.half_le_of_extension [1 declarations outside the trusted modules] (27 declarations replayed)
+PROOF-ONLY QuantumSponge.not_indifferentiable_length_extension (5 declarations replayed)
+PROOF-ONLY QuantumSponge.not_indifferentiable_beyond (1 declarations replayed)
+PROOF-ONLY QuantumSponge.efficient_family_simulator (0 declarations replayed)
+PROOF-ONLY QuantumSponge.PermutationQuery.gate_eq [2 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main ce8478d1d2572ff7 passed

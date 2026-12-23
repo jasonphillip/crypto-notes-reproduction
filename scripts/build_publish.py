@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""Builds the public folder from the run's records: README.md, RESULTS.md, the results and the logs.
+
+usage: python3 build_publish.py REPRODUCTION_FOLDER
+
+Every number in the README is computed here from results/papers.jsonl, the checker's logs and results/axioms/.
+The script stops if a number that a sentence relies on does not hold (an axiom outside the standard three, a
+self-test that did not refuse every fault).
+"""
+from __future__ import annotations
+
+import datetime
+import re
+import shutil
+import sys
+from pathlib import Path
+from typing import Any
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))   # the scripts folder; python3 -I leaves it out
+from collate import from_log, load, minutes, notes  # noqa: E402
+
+FEATURED = [18, 19, 20, 21, 94, 95, 96, 97, 139, 140, 141, 142]
+STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
+LICENSE = '''MIT License
+
+Copyright (c) 2026 Jason Phillip
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+'''
+
+
+def when(stamp: str) -> datetime.datetime:
+    return datetime.datetime.strptime(stamp, '%Y-%m-%dT%H:%M:%SZ')
+
+
+def span(seconds: float) -> str:
+    hours, rest = divmod(int(seconds) // 60, 60)
+    return '%d h %d min' % (hours, rest) if hours else '%d min' % rest
+
+
+def lean_lines(folder: Path) -> int:
+    return sum(len(f.read_text(errors='replace').splitlines()) for f in folder.rglob('*.lean'))
+
+
+def row(number: int, title: str, name: str, rec: dict[str, Any]) -> str:
+    link = '[%d](https://github.com/anthropics/crypto-notes/tree/main/notes/%06d-%s)' % (number, number, name)
+    title = title.replace('\u2013', '-').replace('\u2014', '-').replace('|', '\\|')
+    return '| %s | %s | %d | %s | %s |' % (link, 'pass' if rec['exit'] == 0 else 'fail', rec['pass_lines'], minutes(rec['wall_s']), title)
+
+
+def axioms(folder: Path, names: set[str]) -> tuple[int, int, set[str]]:
+    """Notes with an answer, theorems answered, and every axiom that Lean named."""
+    covered, answered, used = 0, 0, set()
+    for name in sorted(names):
+        path = folder / (name + '.txt')
+        if not path.exists():
+            continue
+        text = path.read_text(errors='replace')
+        header = re.search(r'^# theorems asked: (\d+)', text, re.M)
+        if header is None:
+            sys.exit('axioms: %s has no header' % name)
+        asked = int(header.group(1))
+        found = re.findall(r"'[^']+' depends on axioms: \[([^\]]*)\]|'[^']+' (does not depend on any axioms)", text)
+        if len(found) != asked or not text.startswith('# lean exit status 0'):
+            sys.exit('axioms: %s has %d answers for %d theorems' % (name, len(found), asked))
+        covered += 1
+        answered += asked
+        for listed, _ in found:
+            used |= {a.strip() for a in listed.replace('\n', ' ').split(',') if a.strip()}
+    return covered, answered, used
+
+
+def main() -> None:
+    base = Path(sys.argv[1]).resolve()
+    repo, pub = base / 'repo', base / 'publish'
+    known, recs = notes(repo), load(base / 'results' / 'papers.jsonl')
+    rows = sorted((known[n][0], known[n][1], n, r) for n, r in recs.items() if n in known)
+    passed = [r for r in rows if r[3]['exit'] == 0]
+    failed = [r for r in rows if r[3]['exit'] != 0]
+    logs = base / 'logs' / 'papers'
+    seen = {name: from_log(logs, name) for _, _, name, _ in passed}
+    done, total = len(rows), len(known)
+    first, last = min(when(r[3]['started']) for r in rows), max(when(r[3]['finished']) for r in rows)
+
+    if done == total and not failed:
+        headline = ("I re-ran the proof checker for all %d Lean theory notes in Anthropic's crypto-notes on an NVIDIA DGX Spark, "
+                    'starting about six hours after the release. All %d pass.' % (total, total))
+    elif not failed:
+        headline = ("I'm re-running the proof checker for the %d Lean theory notes in Anthropic's crypto-notes on an NVIDIA DGX "
+                    'Spark. The run started about six hours after the release. %d are checked so far and all %d pass.'
+                    % (total, done, done))
+    else:
+        headline = ("I re-ran the proof checker for the %d Lean theory notes in Anthropic's crypto-notes on an NVIDIA DGX Spark, "
+                    "starting about six hours after the release. %d of the %d checked pass, and the %d that don't are at "
+                    'the top of RESULTS.md with the checker\'s output.' % (total, len(passed), done, len(failed)))
+
+    covered, answered, used = axioms(base / 'results' / 'axioms', {r[2] for r in passed})
+    if used - STANDARD:
+        sys.exit('axioms: Lean named %s' % sorted(used - STANDARD))
+    if covered == len(passed):
+        axiom_line = 'Across the %d notes that pass, all %s main theorems depend on those three axioms and on no others.' % (
+            covered, format(answered, ','))
+    else:
+        axiom_line = 'It has run on %d notes so far, and all %s of their main theorems depend on those three axioms and on no others.' % (
+            covered, format(answered, ','))
+
+    selftest = (base / 'logs' / 'selftest-papers.log').read_text(errors='replace') if (base / 'logs' / 'selftest-papers.log').exists() else ''
+    refused = len(re.findall(r'^refused:', selftest, re.M))
+    if 'exit=0' in selftest and refused == 61 and 'accepted: the paper without a fault' in selftest:
+        selftest_line = ('The same folder has a self-test that plants 61 more faults in a small paper, one at a time. On this machine the '
+                         'checker refused all 61, and [the log](spark-run/logs/selftest-papers.log) names each one.')
+    else:
+        sys.exit('self-test: %d refused, finished=%s' % (refused, 'exit=' in selftest))
+
+    walls = sorted(r[3]['wall_s'] for r in rows)
+    typical = 'The median note took %s minutes and the longest took %s.' % (minutes(walls[len(walls) // 2]), minutes(walls[-1]))
+    own_lines = sum(lean_lines(next((repo / 'notes').glob('%06d-*' % number)) / 'lean') for number, _, _, _ in passed)
+    trusted_lines = sum(x['trusted_lines'] for x in seen.values())
+    trusted = ('Across the %d notes that pass%s, the notes\' own trusted files come to %s lines out of %s lines of Lean.' % (
+        len(passed), '' if done == total else ' so far', format(trusted_lines, ','), format(own_lines, ',')))
+    lean139 = format(lean_lines(next((repo / 'notes').glob('000139-*')) / 'lean'), ',')
+    featured = '\n'.join(row(*r) for r in rows if r[0] in FEATURED)
+
+    fill = {'HEADLINE': headline, 'DONE': str(done), 'PASSED': str(len(passed)),
+            'STAMP': last.strftime('%-d %B %Y %H:%M UTC'), 'THEOREMS': format(sum(r[3]['pass_lines'] for r in passed), ','),
+            'CONTROLS': format(sum(x['controls'] for x in seen.values()), ','), 'WALL': span((last - first).total_seconds()),
+            'CPUH': '%.1f' % (sum(r[3]['cpu_s'] or 0 for r in rows) / 3600), 'AXIOMS': axiom_line, 'SELFTEST': selftest_line,
+            'FEATURED': featured, 'TYPICAL': typical, 'LEAN139': lean139, 'TRUSTED': trusted}
+    text = (base / 'scripts' / 'README.template.md').read_text()
+    for key, value in fill.items():
+        text = text.replace('@@%s@@' % key, value)
+    if '@@' in text:
+        sys.exit('README: a placeholder was left unfilled')
+
+    pub.mkdir(exist_ok=True)
+    (pub / 'README.md').write_text(text)
+    table = ['# Results for each note', '',
+             'Checked %d of %d notes as of %s. %d pass.' % (done, total, fill['STAMP'], len(passed)), '']
+    if failed:
+        table += ['## Notes that did not pass', '']
+        for number, title, name, rec in failed:
+            table += ['- Note %d, %s: exit status %s. Last line of the checker: `%s`. Full output: [spark-run/logs/papers/%s.log](spark-run/logs/papers/%s.log)'
+                      % (number, title, rec['exit'], rec['last_line'], name, name)]
+        table += ['']
+    table += ['| Note | Result | Theorems | Minutes | Title |', '|---:|:---|---:|---:|:---|'] + [row(*r) for r in rows]
+    (pub / 'RESULTS.md').write_text('\n'.join(table) + '\n')
+    (pub / 'LICENSE').write_text(LICENSE)
+    shutil.copy2(base / 'scripts' / 'CLAUDE.public.md', pub / 'CLAUDE.md')
+    (pub / '.gitignore').write_text('/repo/\n/out/\n/out-selftest/\n/results/\n/logs/\n/queue.txt\n/control.json\n__pycache__/\n')
+
+    mine = pub / 'spark-run'   # the records of this run; a reader's own run writes to results/ and logs/
+    for folder in (mine / 'results' / 'axioms', mine / 'logs' / 'papers', pub / 'scripts', pub / 'docker'):
+        folder.mkdir(parents=True, exist_ok=True)
+    tsv = ['note\tname\ttitle\tresult\ttheorems\tlemmas_proof_only\tmodules\ttrusted_lines\twall_min\tcpu_min\tstarted_utc']
+    for number, title, name, rec in rows:
+        info = seen.get(name) or from_log(logs, name)
+        tsv.append('\t'.join([str(number), name, title, 'pass' if rec['exit'] == 0 else 'fail (exit %s)' % rec['exit'],
+                              str(rec['pass_lines']), str(rec['proof_only_lines']), str(info['modules']), str(info['trusted_lines']),
+                              minutes(rec['wall_s']), minutes(rec['cpu_s']), rec['started']]))
+        shutil.copy2(logs / (name + '.log'), mine / 'logs' / 'papers' / (name + '.log'))
+        answer = base / 'results' / 'axioms' / (name + '.txt')
+        if answer.exists():
+            shutil.copy2(answer, mine / 'results' / 'axioms' / (name + '.txt'))
+    (mine / 'results' / 'papers.tsv').write_text('\n'.join(tsv) + '\n')
+    shutil.copy2(base / 'results' / 'papers.jsonl', mine / 'results' / 'papers.jsonl')
+    shutil.copy2(base / 'results' / 'environment.txt', mine / 'results' / 'environment.txt')
+    shutil.copy2(base / 'logs' / 'selftest-papers.log', mine / 'logs' / 'selftest-papers.log')
+    shutil.copy2(base / 'docker' / 'Dockerfile', pub / 'docker' / 'Dockerfile')
+    for script in ('run_papers.py', 'make_queue.py', 'collate.py', 'axioms.py', 'build_publish.py', 'start_runner.sh', 'run_axioms.sh',
+                   'README.template.md'):
+        if (base / 'scripts' / script).exists():
+            shutil.copy2(base / 'scripts' / script, pub / 'scripts' / script)
+    print('built %s: %d notes, %d pass, %d fail; axioms on %d notes, %d theorems' % (pub, done, len(passed), len(failed), covered, answered))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,99 @@
+# 2026-12-23T00:59:49Z  check.py decoding-np-hard  JOBS=4
+OK Shared.Complexity.Classes.Advice 3s
+OK Shared.Complexity.Circuit.PPoly 4s
+OK DecodingHard.Definitions 4s
+OK Shared.Complexity.Classes.Amplification 4s
+OK Shared.Algebra.Codes.SmallBiasLinear 3s
+OK Shared.Complexity.Machines.Space 4s
+OK DecodingHard.Sets 4s
+OK Shared.Complexity.Classes.Randomized 4s
+OK DecodingHard.Background.Codes 4s
+OK DecodingHard.Background.Unambiguous 3s
+OK DecodingHard.Spurious 4s
+OK DecodingHard.Background.Randomized 5s
+OK DecodingHard.Statements 3s
+OK DecodingHard.Circuits 5s
+OK DecodingHard.Weights 5s
+OK DecodingHard.Background.Collapse 4s
+OK Shared.Complexity.Machines.Universal 5s
+OK DecodingHard.Isolation 4s
+OK Shared.Complexity.Machines.Halting 3s
+OK Shared.Probability.Concentration.HammingBall 5s
+OK DecodingHard.Reduction 6s
+OK Shared.Algebra.Codes.Random 4s
+OK Shared.Complexity.Machines.PSPACE 4s
+OK DecodingHard.Tight 4s
+OK DecodingHard.Hardness 4s
+OK Shared.Complexity.Machines.Hierarchy 3s
+OK DecodingHard.Converses 3s
+OK DecodingHard.GoodCodes 6s
+OK DecodingHard.Sanity 4s
+OK DecodingHard 2s
+built 188 of 188 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Probability.Entropy.Definitions 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Satisfiability 2s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Complexity.Definitions.CircuitClasses 2s
+OK Shared.Complexity.Definitions.Promise 3s
+OK DecodingHard.Definitions 5s
+OK DecodingHard.Statements 3s
+built 18 of 18 modules
+TRUSTED 2 files, 222 lines
+LIBRARY 16 files, 1368 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS DecodingHard.bounded_distance_decoding_is_hard : DecodingHard.BoundedDistanceDecodingIsHard (2737 declarations replayed)
+PASS DecodingHard.barg_vardy : DecodingHard.BargVardy (17 declarations replayed)
+PASS DecodingHard.correcting_is_hard : DecodingHard.CorrectingIsHard (9 declarations replayed)
+PASS DecodingHard.finding_is_hard : DecodingHard.FindingIsHard (5 declarations replayed)
+PASS DecodingHard.complete_for_promise_UP : DecodingHard.CompleteForPromiseUP (17 declarations replayed)
+PASS DecodingHard.deterministic_hardness_iff : DecodingHard.DeterministicHardnessIff (10 declarations replayed)
+PASS DecodingHard.good_codes_are_hard : DecodingHard.GoodCodesAreHard (76 declarations replayed)
+PASS DecodingHard.one_light_word : DecodingHard.OneLightWord (0 declarations replayed)
+PASS DecodingHard.heavy_words_stay_heavy : DecodingHard.HeavyWordsStayHeavy (2 declarations replayed)
+PASS DecodingHard.converses : DecodingHard.Converses (11 declarations replayed)
+PROOF-ONLY DecodingHard.twenty_questions [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.crowd [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.Spurious.codim_cancelling [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.Spurious.codim_spoiling [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.rwt_word_only [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.rwt_word_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.Spurious.le_rwt_word [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.reflects_word [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.γ_is_attained [14 declarations outside the trusted modules] (69 declarations replayed)
+PROOF-ONLY DecodingHard.solutions_system [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.exists_isolating [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.isolate [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.uniqueSolvability_reducesTo_BDD [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DecodingHard.exists_balanced (0 declarations replayed)
+PROOF-ONLY DecodingHard.exists_lengthening (0 declarations replayed)
+PROOF-ONLY DecodingHard.pr_good_extension (0 declarations replayed)
+PROOF-ONLY DecodingHard.NP_eq_RP_of_subset_BPP (0 declarations replayed)
+PROOF-ONLY DecodingHard.exists_quadratic_iff [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY DecodingHard.BDD_examples [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY DecodingHard.inUP_syndromeDecoding (5 declarations replayed)
+PROOF-ONLY DecodingHard.correctable_one_error (3 declarations replayed)
+PROOF-ONLY DecodingHard.not_correctable_half (2 declarations replayed)
+PROOF-ONLY DecodingHard.exists_inGoodCode (4 declarations replayed)
+PROOF-ONLY DecodingHard.reduces_BDD_iff (24 declarations replayed)
+PROOF-ONLY DecodingHard.exists_not_reduces_BDD (218 declarations replayed)
+PROOF-ONLY DecodingHard.hasSmallCircuits_ofSet (1 declarations replayed)
+PROOF-ONLY DecodingHard.P_subset_UP (1 declarations replayed)
+PROOF-ONLY DecodingHard.UP_subset_NP (0 declarations replayed)
+PROOF-ONLY DecodingHard.Reflects.le_light (2 declarations replayed)
+PROOF-ONLY DecodingHard.light_lt_heavy (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main d079fdd860cb3b85 passed

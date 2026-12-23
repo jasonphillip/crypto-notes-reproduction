@@ -1,0 +1,123 @@
+# lean exit status 0
+# theorems asked: 14
+'WeightedVote.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.MainTheorem : Prop :=
+∀ (d : ℕ) (η : ℕ → ℝ),
+  WeightedVote.BelowHalf d η →
+    Cryptography.DecisionLPN Cryptography.Polynomially η →
+      (∃ R T,
+          Complexity.PolyTime R ∧
+            Complexity.PolyTime T ∧
+              (WeightedVote.ExplicitTC0 fun N => Function.uncurry (WeightedVote.vote N (R N) (T N))) ∧
+                WeightedVote.IsWeakPRF Cryptography.Polynomially fun N => WeightedVote.vote N (R N) (T N)) ∧
+        ∃ k F,
+          Complexity.PolyTime k ∧
+            (WeightedVote.ExplicitNC1 fun N => Function.uncurry (F N)) ∧ WeightedVote.IsPRF Cryptography.Polynomially F
+'WeightedVote.concrete_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.ConcreteSecurity : Prop :=
+∀ (N q R T L s : ℕ) (η ε : ℝ),
+  WeightedVote.LargeLevels η L T →
+    ↑L + Real.logb 2 ↑T ≤ ↑R →
+      (Cryptography.lpn N q η).DecisionHard (s + 168 * q * R * T * (N + R)) ε →
+        Cryptography.Pseudorandom ((law (WeightedVote.vote N R T)).bind (Cryptography.examples q)) s
+          (↑R * ↑T * (ε + ↑q / 2 ^ L))
+'WeightedVote.numerical_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.NumericalExample : Prop :=
+∀ (N q s : ℕ) (ε : ℝ),
+  (Cryptography.lpn N q (1 / 4)).DecisionHard (s + 2 ^ 27 * q * (N + 161)) ε →
+    Cryptography.Pseudorandom ((law (WeightedVote.vote N 161 4833)).bind (Cryptography.examples q)) s
+      (2 ^ 20 * ε + ↑q / 2 ^ 128)
+'WeightedVote.blurring' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.Blurring : Prop :=
+∀ (η : ℝ) (L T : ℕ),
+  WeightedVote.LargeLevels η L T →
+    ∃ K,
+      (∀ (y : Complexity.F2), ∀ z ∈ (K y).support, |z| ≤ ↑T) ∧
+        ∀ (v : Complexity.F2),
+          Close (1 / 2 ^ (L + 2)) ((bernoulliBit η).bind fun e => K (v + e))
+            (law fun coins => WeightedVote.tally coins + 2 * WeightedVote.sign v)
+'WeightedVote.weak_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.WeakFunction : Prop :=
+∀ (d : ℕ),
+  have f := fun N => WeightedVote.vote N (WeightedVote.levels d N) (WeightedVote.levelSize d N);
+  (WeightedVote.ExplicitTC0 fun N => Function.uncurry (f N)) ∧
+    (WeightedVote.ExplicitNC1 fun N => Function.uncurry (f N)) ∧
+      ∀ (η : ℕ → ℝ),
+        WeightedVote.BelowHalf d η →
+          ∀ L ∈ [Cryptography.Polynomially, WeightedVote.QuasiPolynomially, Cryptography.Subexponentially],
+            Cryptography.DecisionLPN L η → WeightedVote.IsWeakPRF L f
+'WeightedVote.few_voters' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.FewVoters : Prop :=
+∀ (η : ℝ),
+  0 ≤ η →
+    η < 1 / 2 →
+      ∃ R T C,
+        Complexity.PolyTime R ∧
+          Complexity.PolyTime T ∧
+            (∀ N ≥ 2, R N * T N ≤ C * N.log2 ^ 4) ∧
+              (WeightedVote.ExplicitAC0 fun N v => WeightedVote.winner v) ∧
+                ((Cryptography.DecisionLPN Cryptography.Polynomially fun x => η) →
+                  WeightedVote.IsWeakPRF Cryptography.Polynomially fun N => WeightedVote.vote N (R N) (T N))
+'WeightedVote.weak_to_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.WeakToFull : Prop :=
+∀ (k : ℕ → ℕ) (f : (N : ℕ) → Cryptography.Str (k N) → Cryptography.Str N → Complexity.F2),
+  Complexity.PolyTime k →
+    (WeightedVote.ExplicitNC1 fun N => Function.uncurry (f N)) →
+      (WeightedVote.ExplicitNC1 fun N => Function.uncurry (WeightedVote.forest f N)) ∧
+        ∀ L ∈ [Cryptography.Polynomially, WeightedVote.QuasiPolynomially],
+          WeightedVote.IsWeakPRF L f → WeightedVote.IsPRF L (WeightedVote.forest f)
+'WeightedVote.forest_of_votes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.ForestOfVotes : Prop :=
+∀ (d : ℕ),
+  ∃ k f,
+    (∀ (N : ℕ), law (f N) = law (WeightedVote.vote N (WeightedVote.levels d N) (WeightedVote.levelSize d N))) ∧
+      Complexity.PolyTime k ∧
+        (WeightedVote.ExplicitNC1 fun N => Function.uncurry (WeightedVote.forest f N)) ∧
+          ∀ (η : ℕ → ℝ),
+            WeightedVote.BelowHalf d η →
+              ∀ L ∈ [Cryptography.Polynomially, WeightedVote.QuasiPolynomially],
+                Cryptography.DecisionLPN L η → WeightedVote.IsPRF L (WeightedVote.forest f)
+'WeightedVote.full_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.FullFunction : Prop :=
+∀ (d : ℕ),
+  ∃ k F,
+    Complexity.PolyTime k ∧
+      (WeightedVote.ExplicitNC1 fun N => Function.uncurry (F N)) ∧
+        ∀ (η : ℕ → ℝ),
+          WeightedVote.BelowHalf d η →
+            ∀ L ∈ [Cryptography.Polynomially, WeightedVote.QuasiPolynomially],
+              Cryptography.DecisionLPN L η → WeightedVote.IsPRF L F
+'WeightedVote.vote_not_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.VoteNotFull : Prop :=
+∀ (R T : ℕ → ℕ), ¬WeightedVote.IsPRF Cryptography.Polynomially fun N => WeightedVote.vote N (R N) (T N)
+'WeightedVote.top_level_leans' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.TopLevelLeans : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (N R T : ℕ) (t : Fin T) (x : Cryptography.Str N),
+      x ≠ 0 →
+        ((unif (Fin (R + 1) → Fin T → Cryptography.Str N)).pr fun σ =>
+              WeightedVote.vote N (R + 1) T σ x = 1 ↔ WeightedVote.sign (x ⬝ᵥ σ (Fin.last R) t) = 1) -
+            1 / 2 ∈
+          Set.Icc (c / √↑T) (1 / √↑T)
+'WeightedVote.top_level_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.TopLevelExposed : Prop :=
+∃ c,
+  ∀ (N R T : ℕ),
+    ∃ list,
+      Cryptography.HasOracleCirc (fun O x => list O) ((N + T + 2) ^ c) ∧
+        ((unif (Fin (R + 1) → Fin T → Cryptography.Str N)).pr fun σ =>
+            ∃ t, σ (Fin.last R) t ∉ Set.range (list (WeightedVote.vote N (R + 1) T σ))) ≤
+          ↑c * ↑T ^ 2 / 2 ^ N
+'WeightedVote.small_levels_broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.SmallLevelsBroken : Prop :=
+∃ c,
+  ∀ (N R T : ℕ),
+    0 < T →
+      ∃ q ≤ (N + 2) ^ (c * T),
+        ¬Cryptography.Pseudorandom ((law (WeightedVote.vote N (R + 1) T)).bind (Cryptography.examples q))
+            ((N + 2) ^ (c * T)) (1 / 2)
+'WeightedVote.forest_not_subexponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WeightedVote.ForestNotSubexponential : Prop :=
+∀ (k : ℕ → ℕ) (f : (N : ℕ) → Cryptography.Str (k N) → Cryptography.Str N → Complexity.F2),
+  ¬WeightedVote.IsPRF Cryptography.Subexponentially (WeightedVote.forest f)

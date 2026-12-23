@@ -1,0 +1,112 @@
+# lean exit status 0
+# theorems asked: 11
+'Superlinear.superlinear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.SuperlinearBound : Prop :=
+∃ L ∈ Complexity.P,
+  ∃ c > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (s : ℕ), Complexity.InSize Complexity.GateSet.binary (Complexity.atLength L n) s → ↑n * Real.logb 2 ↑n ^ c < ↑s
+'Superlinear.no_linear_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.NoLinearCircuits : Prop :=
+∃ L ∈ Complexity.P, ∀ (C : ℕ), L ∉ Complexity.SIZE fun n => C * n
+'Superlinear.lookupParity_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.LookupParityIsHard : Prop :=
+Superlinear.lookupParity ∈ Complexity.P ∧
+  ∃ c > 0,
+    ∀ (k : ℕ),
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        Superlinear.NeedsMoreThan k (fun x answer => answer = Complexity.atLength Superlinear.lookupParity n x)
+          (↑n * Real.logb 2 ↑n ^ c)
+'Superlinear.sorting_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.SortingIsHard : Prop :=
+∃ c > 0, ∀ (k : ℕ), ∃ᶠ (w : ℕ) in Filter.atTop, Superlinear.NeedsMoreThan k (Superlinear.Sorts w) (↑w ^ (1 + c) * 2 ^ w)
+'Superlinear.solving_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.SolvingIsHard : Prop :=
+∃ A,
+  Complexity.PolyTime A ∧
+    (∀ (n : ℕ), Superlinear.Sparse (A n)) ∧
+      ∃ c > 0,
+        ∀ (k : ℕ),
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            Superlinear.NeedsMoreThan k (Superlinear.FirstCoordinate (A n)) (↑n * Real.logb 2 ↑n ^ c)
+'Superlinear.checking_is_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.CheckingIsEasy : Prop :=
+∃ C,
+  ∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) Complexity.F2),
+    Superlinear.Sparse A →
+      Complexity.HasCirc
+        (fun x =>
+          match x with
+          | (u, v, x) => decide ((A + Matrix.diagonal u).mulVec x = v))
+        (C * n)
+'Superlinear.guessing_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.GuessingIsHard : Prop :=
+∀ (K : ℕ),
+  ∃ δ > 0,
+    ∀ (k : ℕ),
+      ∀ᶠ (p : ℕ) in Filter.atTop,
+        ∃ d w,
+          d.isPowerOfTwo ∧
+            w.isPowerOfTwo ∧
+              ↑p ^ δ ≤ ↑d ∧
+                d ≤ w ∧
+                  w ≤ p ∧ ∀ (t : ℕ), t.isPowerOfTwo → Superlinear.NoPredictor k t w (d ^ K) (2 ^ (-(↑t * 2 ^ w / ↑d)))
+'Superlinear.no_cheap_data_movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.NoCheapDataMovement : Prop :=
+∃ δ > 0,
+  ∀ᶠ (p : ℕ) in Filter.atTop,
+    129 ∣ p → ∀ (κ : ℕ), Superlinear.LookupsHaveOverhead p κ → Superlinear.TranslationsHaveOverhead p κ → ↑p ^ δ < ↑κ
+'Superlinear.channels_add_nothing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.ChannelsAddNothing : Prop :=
+∀ (α β : Type) [inst : Complexity.Bits α] [inst_1 : Complexity.Bits β] (k s : ℕ) (f : α → Law β),
+  Superlinear.HasChannelCirc k f s → Superlinear.HasQuantumCirc (3 * k) f s
+'Superlinear.wires_add_nothing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.WiresAddNothing : Prop :=
+∀ (α β : Type) [inst : Complexity.Bits α] [inst_1 : Complexity.Bits β] (s : ℕ),
+  (∀ (f : α → β), Complexity.HasCirc f s → Superlinear.HasWiredCirc (fun x => Law.pure (f x)) s) ∧
+    (∀ (f : α → Law β), Superlinear.HasChannelCirc 2 f s → Superlinear.HasWiredCirc f s) ∧
+      ∀ (f : α → Law β), Superlinear.HasWiredCirc f s → Superlinear.HasChannelCirc 4 f s
+'Superlinear.wired_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superlinear.WiredBounds : Prop :=
+(Superlinear.lookupParity ∈ Complexity.P ∧
+    ∃ c > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (C : Superlinear.WiredCircuit (Complexity.Idx (Fin n → Bool)) (Complexity.Idx Bool)),
+          (C.Solves fun x answer => answer = Complexity.atLength Superlinear.lookupParity n x) →
+            ↑n * Real.logb 2 ↑n ^ c < ↑C.size) ∧
+  (∃ c > 0,
+      ∃ᶠ (w : ℕ) in Filter.atTop,
+        ∀
+          (C :
+            Superlinear.WiredCircuit
+              (Complexity.Idx ((Superlinear.Word w → Superlinear.Word w) × (Superlinear.Word w → Superlinear.Word w)))
+              (Complexity.Idx (Superlinear.Word w → Superlinear.Word w))),
+          C.Solves (Superlinear.Sorts w) → ↑w ^ (1 + c) * 2 ^ w < ↑C.size) ∧
+    (∃ A,
+        Complexity.PolyTime A ∧
+          (∀ (n : ℕ), Superlinear.Sparse (A n)) ∧
+            ∃ c > 0,
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀
+                  (C :
+                    Superlinear.WiredCircuit (Complexity.Idx (Superlinear.Word n × Superlinear.Word n))
+                      (Complexity.Idx Complexity.F2)),
+                  C.Solves (Superlinear.FirstCoordinate (A n)) → ↑n * Real.logb 2 ↑n ^ c < ↑C.size) ∧
+      ∃ δ > 0,
+        ∀ᶠ (p : ℕ) in Filter.atTop,
+          ∃ d w,
+            d.isPowerOfTwo ∧
+              w.isPowerOfTwo ∧
+                ↑p ^ δ ≤ ↑d ∧
+                  d ≤ w ∧
+                    w ≤ p ∧
+                      ∀ (t : ℕ),
+                        t.isPowerOfTwo →
+                          ∀ (labels : Superlinear.Lists t w (2 * w))
+                            (C :
+                              Superlinear.WiredCircuit
+                                (Complexity.Idx
+                                  (Superlinear.Lists t w (2 * w) × Superlinear.Lists t w w × Superlinear.Lists t w w))
+                                Unit),
+                            C.size ≤ d ^ 3 * (t * w * 2 ^ w) →
+                              Superlinear.meanCorrelation labels C.bias < 2 ^ (-(↑t * 2 ^ w / ↑d))

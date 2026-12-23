@@ -1,0 +1,168 @@
+# 2026-12-23T00:55:29Z  check.py shallow-prf-from-lpn  JOBS=4
+OK Shared.Cryptography.Levels 4s
+OK Shared.Cryptography.Indist 5s
+OK Shared.LinearAlgebra.Growth 5s
+OK WeightedVote.Circuits.Networks 5s
+OK WeightedVote.Definitions.Trees 3s
+OK Shared.Complexity.Math.Log2 3s
+OK Shared.Cryptography.Definitions.Protocols 2s
+OK Shared.Cryptography.Asymptotics 4s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Ensembles 4s
+OK WeightedVote.Circuits.Rules 6s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK Shared.Probability.Triangular 3s
+OK Shared.Cryptography.Definitions.Indifferentiability 3s
+OK Shared.Cryptography.Definitions.OracleProtocols 3s
+OK Shared.Cryptography.Definitions.KEM 3s
+OK Shared.Cryptography.Definitions.Obfuscation 3s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK Shared.Cryptography.Definitions.LocalFunctions 3s
+OK Shared.Cryptography.Pseudorandom.OracleCircuits 3s
+OK WeightedVote.Definitions.ExplicitCircuits 3s
+OK WeightedVote.Definitions.Vote 2s
+OK Shared.Cryptography.Definitions 2s
+OK WeightedVote.Definitions.Security 3s
+OK Shared.Cryptography.Sampling 4s
+OK Shared.Cryptography.Monotonic 3s
+OK WeightedVote.Circuits.Counting 5s
+OK WeightedVote.Vote.Basic 3s
+OK WeightedVote.Statements 3s
+OK Shared.Cryptography.Noise.Circuits 3s
+OK Shared.Complexity.Circuit.Majority 4s
+OK WeightedVote.Vote.Coins 3s
+OK Shared.Cryptography.Pseudorandom.Basic 3s
+OK Shared.Cryptography.Noise.UniformMatrices 4s
+OK Shared.Cryptography.Efficient 3s
+OK Shared.Cryptography.OneWay.Sampling 4s
+OK WeightedVote.Vote.Blurring 4s
+OK Shared.Cryptography.Noise.Basic 4s
+OK Shared.Complexity.Definitions.Formula 0s
+OK Shared.Cryptography.OneWay.Counting 4s
+OK WeightedVote.Circuits.Simulations 4s
+OK Shared.Cryptography.Ideal.Distinguishing 3s
+OK Shared.Complexity.Boolean.SwitchingWeights 5s
+OK Shared.Cryptography.Pseudorandom.LazyCircuits 5s
+OK Shared.Complexity.Definitions.BooleanMeasures 4s
+OK Shared.Cryptography.Spaces 4s
+OK Shared.Cryptography.OneWay.ListDecoding 4s
+OK Shared.Cryptography.Noise.ManySecrets 3s
+OK Shared.Cryptography.Writing 4s
+OK Shared.Algebra.MvPolynomial.Nullstellensatz 5s
+OK WeightedVote.Vote.OneVoter 4s
+OK Shared.Cryptography.Noise.Reductions 5s
+OK Shared.Complexity.Boolean.Formula 5s
+OK Shared.Cryptography.Ideal.Transcripts 3s
+OK Shared.Probability.Fourier.Bias 3s
+OK WeightedVote.Vote.Addition 4s
+OK WeightedVote.Vote.Rounding 4s
+OK Shared.Complexity.Bits.Degree 6s
+OK WeightedVote.Circuits.Unrolling 4s
+OK WeightedVote.Limits.WeightedMajority 6s
+OK WeightedVote.Tree.Tables 4s
+OK Shared.Cryptography.Noise.Elimination 7s
+OK Shared.Cryptography.OneWay.GoldreichLevin 5s
+OK Shared.Cryptography.Strings 5s
+OK Shared.Complexity.Definitions.RandomRestriction 4s
+OK Shared.Algebra.MvPolynomial.FiniteField 5s
+OK Shared.Complexity.PolyTime.Bits.Renaming 4s
+OK Shared.Cryptography.Noise.Blocks 4s
+OK WeightedVote.Tree.Hashing 5s
+OK WeightedVote.Vote.Hybrids 7s
+OK Shared.Complexity.Boolean.Switching 7s
+OK WeightedVote.Limits.TopLevel 5s
+OK Shared.Probability.Fourier.Chang 4s
+OK WeightedVote.Circuits.Inputs 4s
+OK Shared.Complexity.Boolean.Depth 5s
+OK Shared.Algebra.Codes.ReedMullerDefs 4s
+OK Shared.Cryptography.Noise.NormalForm 8s
+OK Shared.Complexity.PolyTime.Rules 4s
+OK Shared.Cryptography.Noise.SearchToDecision 5s
+OK WeightedVote.Tree.Heights 4s
+OK WeightedVote.Tree.OneTree 5s
+OK Shared.Cryptography.Basic 3s
+OK Shared.Algebra.Codes.ReedMuller 3s
+OK WeightedVote.Limits.ChosenInputs 4s
+OK Shared.Complexity.PolyTime.Machine.Turing 3s
+OK WeightedVote.Examples 4s
+OK WeightedVote.Levels 3s
+OK Shared.Cryptography.Noise.Rates 4s
+OK Shared.Complexity.Boolean.FourierTail 6s
+OK WeightedVote.Limits.SmallLevels 6s
+OK WeightedVote.Tree.Depth 4s
+OK Shared.Complexity.Boolean.Simulations 4s
+OK WeightedVote.Vote.Depth 10s
+OK WeightedVote.Tree.Security 3s
+OK WeightedVote.Limits.ShortHash 4s
+OK WeightedVote.Vote.Asymptotics 4s
+OK WeightedVote.Circuits.Keys 4s
+OK Shared.Cryptography.Noise.Sanity 5s
+OK Shared.Cryptography.Noise.LPN 7s
+OK Shared.Complexity.Boolean.Classes 3s
+OK WeightedVote.Main 3s
+OK Shared.Complexity.Machines.StackEquivalence 3s
+OK WeightedVote.Sanity 4s
+built 244 of 244 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK WeightedVote.Definitions.ExplicitCircuits 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK WeightedVote.Definitions.Trees 3s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK WeightedVote.Definitions.Vote 2s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK WeightedVote.Definitions.Security 2s
+OK WeightedVote.Statements 3s
+built 18 of 18 modules
+TRUSTED 5 files, 307 lines
+LIBRARY 13 files, 1222 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS WeightedVote.main_theorem : WeightedVote.MainTheorem (2474 declarations replayed)
+PASS WeightedVote.concrete_security : WeightedVote.ConcreteSecurity (7 declarations replayed)
+PASS WeightedVote.numerical_example : WeightedVote.NumericalExample (5 declarations replayed)
+PASS WeightedVote.blurring : WeightedVote.Blurring (0 declarations replayed)
+PASS WeightedVote.weak_function : WeightedVote.WeakFunction (0 declarations replayed)
+PASS WeightedVote.few_voters : WeightedVote.FewVoters (26 declarations replayed)
+PASS WeightedVote.weak_to_full : WeightedVote.WeakToFull (0 declarations replayed)
+PASS WeightedVote.forest_of_votes : WeightedVote.ForestOfVotes (0 declarations replayed)
+PASS WeightedVote.full_function : WeightedVote.FullFunction (0 declarations replayed)
+PASS WeightedVote.vote_not_full : WeightedVote.VoteNotFull (6 declarations replayed)
+PASS WeightedVote.top_level_leans : WeightedVote.TopLevelLeans (52 declarations replayed)
+PASS WeightedVote.top_level_exposed : WeightedVote.TopLevelExposed (127 declarations replayed)
+PASS WeightedVote.small_levels_broken : WeightedVote.SmallLevelsBroken (147 declarations replayed)
+PASS WeightedVote.forest_not_subexponential : WeightedVote.ForestNotSubexponential (19 declarations replayed)
+PROOF-ONLY WeightedVote.isWeakPRF_iff [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WeightedVote.ExplicitNC1.efficient [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WeightedVote.belowHalf_const (1 declarations replayed)
+PROOF-ONLY WeightedVote.more_noise (51 declarations replayed)
+PROOF-ONLY WeightedVote.lpn_hard_at_half (8 declarations replayed)
+PROOF-ONLY WeightedVote.lpn_easy_without_noise (61 declarations replayed)
+PROOF-ONLY WeightedVote.few_examples (4 declarations replayed)
+PROOF-ONLY WeightedVote.constant_levels_fail (3 declarations replayed)
+PROOF-ONLY WeightedVote.decisionLPN_iff (1 declarations replayed)
+PROOF-ONLY WeightedVote.quasiPolynomially_between [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY WeightedVote.polylog_levels_fail (7 declarations replayed)
+PROOF-ONLY WeightedVote.table_secure [4 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY WeightedVote.root_two (1 declarations replayed)
+PROOF-ONLY WeightedVote.forest_zero (1 declarations replayed)
+PROOF-ONLY Complexity.polyTime_iff_tm2 (43 declarations replayed)
+PROOF-ONLY WeightedVote.explicit_iff_tm2 (1 declarations replayed)
+PROOF-ONLY WeightedVote.explicit_mem_classes [8 declarations outside the trusted modules] (52 declarations replayed)
+PROOF-ONLY WeightedVote.parity_not_explicitAC0 [2 declarations outside the trusted modules] (166 declarations replayed)
+PROOF-ONLY WeightedVote.vote_at_zero_input (1 declarations replayed)
+PROOF-ONLY WeightedVote.top_level_polynomial_vanishes (0 declarations replayed)
+PROOF-ONLY WeightedVote.prf_oneTree (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 8b6d9291a3c5cf61 passed

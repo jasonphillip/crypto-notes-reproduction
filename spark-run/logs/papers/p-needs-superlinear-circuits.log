@@ -1,0 +1,380 @@
+# 2026-12-23T00:48:59Z  check.py p-needs-superlinear-circuits  JOBS=4
+OK Shared.Complexity.PolyTime.Calculus.Attr 0s
+OK Shared.Complexity.Definitions.Bits 2s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Complexity.Math.Counting 3s
+OK Shared.Complexity.Math.Sizes 3s
+OK Shared.Complexity.Math.F2 3s
+OK Shared.Probability.Definitions 2s
+OK Shared.Complexity.Math.ListSum 2s
+OK Shared.Complexity.PolyTime.Calculus.Term 3s
+OK Shared.LinearAlgebra.Positivity 2s
+OK Shared.Complexity.Bits.Basic 3s
+OK Shared.Probability.Expectation 3s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.PolyTime.Calculus.Order 2s
+OK Shared.Complexity.Math.Roots 2s
+OK Shared.Complexity.Bits.Projection 2s
+OK Shared.Probability.Events 3s
+OK Shared.Complexity.PolyTime.Calculus.Coded 2s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Complexity.Bits.Affine 3s
+OK Shared.Complexity.PolyTime.Calculus.Basic 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 3s
+OK Shared.Complexity.Circuit.Wires 2s
+OK Shared.Complexity.Bits.Shift 2s
+OK Shared.Complexity.Definitions.Oracle 2s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.PolyTime.Calculus.Tactic 3s
+OK Shared.Complexity.Circuit.Boolean 3s
+OK Shared.Probability.Product 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Complexity.PolyTime.Calculus.Loop 3s
+OK Shared.Complexity.PolyTime.Calculus.Pull 3s
+OK Shared.Probability.Fourier.Definitions 2s
+OK Shared.Quantum.Definitions.Circuits 2s
+OK Shared.Complexity.Definitions.CircuitClasses 2s
+OK Shared.Complexity.Definitions.Netlist 2s
+OK Superlinear.Gates.Tactic 3s
+OK Shared.Complexity.PolyTime.Calculus.Nat 4s
+OK Superlinear.Definitions 3s
+OK Shared.Complexity.Bits.Binary 3s
+OK Shared.Complexity.Circuit.Gates 3s
+OK Shared.Complexity.PolyTime.Calculus.List 3s
+OK Shared.Complexity.Circuit.Bool 3s
+OK Superlinear.Gates.Strings 3s
+OK Shared.LinearAlgebra.Jensen 3s
+OK Shared.Complexity.PolyTime.Calculus.Table 3s
+OK Shared.Complexity.Circuit.Numbers 2s
+OK Superlinear.Gates.Rules 3s
+OK Shared.Probability.Fourier.Cube 3s
+OK Shared.Complexity.PolyTime.Calculus.Types 5s
+OK Superlinear.Gates.Numbers 4s
+OK Shared.LinearAlgebra.Convexity 4s
+OK Shared.LinearAlgebra.Estimates 5s
+OK Superlinear.Indicator 3s
+OK Shared.LinearAlgebra.Means 4s
+OK Superlinear.SignedSums 4s
+OK Shared.LinearAlgebra.Definitions.Growth 2s
+OK Shared.LinearAlgebra.Binomial 5s
+OK Shared.Probability.Fourier.Binary 4s
+OK Superlinear.Oracles.Kernels 3s
+OK Superlinear.Selection.Signs 4s
+OK Shared.Probability.Concentration.Jensen 4s
+OK Superlinear.Routing.Ranks 3s
+OK Superlinear.Selection.Expander 3s
+OK Superlinear.Oracles.Fourier 3s
+OK Superlinear.Routing.Letters 3s
+OK Superlinear.SignedSelection 4s
+OK Superlinear.Oracles.Runs 4s
+OK Superlinear.Sums.Sites 3s
+OK Superlinear.Oracles.Computes 3s
+OK Superlinear.Oracles.SelectedEdges 3s
+OK Shared.LinearAlgebra.Limits 3s
+OK Superlinear.Routing.Tools 3s
+OK Superlinear.Oracles.Selection 4s
+OK Superlinear.Saving.Interpolation 3s
+OK Superlinear.Sums.ArraySums 4s
+OK Superlinear.Levels.SmallBias 3s
+OK Superlinear.Routing.LightArrays 4s
+OK Superlinear.Oracles.Correction 3s
+OK Shared.LinearAlgebra.Growth.LeadingTerm 4s
+OK Superlinear.Saving.Expansion 3s
+OK Superlinear.Routing.Bins 5s
+OK Superlinear.Sums.ModOne 3s
+OK Superlinear.Gates.Reads 3s
+OK Superlinear.Levels.SignedMeasure 4s
+OK Superlinear.Routing.Sparse 4s
+OK Shared.Complexity.Circuit.GateGraphOps 3s
+OK Superlinear.Routing.Hop 3s
+OK Shared.LinearAlgebra.Logb 3s
+OK Superlinear.Levels.Cells 3s
+OK Superlinear.Saving.Identity 4s
+OK Superlinear.Sums.InvariantSums 3s
+OK Superlinear.Networks.Basic 4s
+OK Shared.LinearAlgebra.Growth.Exponential 5s
+OK Superlinear.Levels.Masks 3s
+OK Shared.Complexity.PolyTime.Circuit.GateGraphOps 4s
+OK Superlinear.Routing.ThreeHops 4s
+OK Shared.LinearAlgebra.Growth.Rules 4s
+OK Superlinear.Sums.Easy 4s
+OK Superlinear.Levels.Phase 3s
+OK Shared.LinearAlgebra.VectorNorm 6s
+OK Superlinear.Oracles.Circuits 7s
+OK Superlinear.Networks.Merge 6s
+OK Shared.Complexity.PolyTime.Circuit.Sized 5s
+OK Superlinear.Saving.Gadgets 4s
+OK Superlinear.Levels.Recovery 4s
+OK Superlinear.Networks.Boxes 3s
+OK Shared.LinearAlgebra.GrowthTactic 7s
+OK Superlinear.Routing.Scan 3s
+OK Superlinear.Compaction.Error 4s
+OK Superlinear.Halving.Powers 3s
+OK Superlinear.Networks.Subgroup 4s
+OK Superlinear.Selection.AtEachSite 3s
+OK Superlinear.Routing.Transport 4s
+OK Superlinear.Halving.Steps 3s
+OK Superlinear.Levels.Layer 3s
+OK Shared.Quantum.Circuits.Wires 4s
+OK Superlinear.Networks.Loops 3s
+OK Superlinear.Routing.CountingSort 4s
+OK Superlinear.Routing.Envelopes 3s
+OK Shared.Algebra.Codes.Defs 3s
+OK Superlinear.Saving.Pairing 4s
+OK Superlinear.Oracles.Mixtures 5s
+OK Superlinear.Oracles.Batches 3s
+OK Superlinear.Saving.Pair 4s
+OK Superlinear.Compaction.Round 5s
+OK Superlinear.Saving.Indexing 3s
+OK Superlinear.Sums.Counters 5s
+OK Shared.LinearAlgebra.OperatorNorm 10s
+OK Superlinear.Routing.Delivery 5s
+OK Shared.Algebra.Counting.Independent 5s
+OK Superlinear.Levels.Layers 5s
+OK Shared.Complexity.DataMovement.BigO 4s
+OK Superlinear.Saving.Bounds 5s
+OK Superlinear.Balancing.Detours 4s
+OK Superlinear.Levels.Bilinear 4s
+OK Shared.Algebra.Codes.Basic 5s
+OK Superlinear.Routing.RadixSort 4s
+OK Superlinear.Oracles.Pooling 5s
+OK Shared.LinearAlgebra.Determinant 5s
+OK Shared.Quantum.Circuits.Gates 4s
+OK Superlinear.Saving.Rewiring 4s
+OK Superlinear.Saving.Plan 4s
+OK Shared.Probability.RandomLinear 3s
+OK Superlinear.Compaction 4s
+OK Superlinear.Saving.Choosing 4s
+OK Superlinear.Balancing.Walks 6s
+OK Shared.Algebra.Counting.Subspaces 5s
+OK Shared.Complexity.DataMovement.Comparison 3s
+OK Shared.Complexity.DataMovement.Peeling 4s
+OK Shared.Complexity.Circuit.Benes 4s
+OK Superlinear.LinearSystems.Grid 3s
+OK Superlinear.Saving.Coloring 4s
+OK Superlinear.LinearSystems.Systems 3s
+OK Superlinear.Oracles.Compaction 5s
+OK Shared.Complexity.LinearSize.FewEdges 2s
+OK Superlinear.Routing.LongerArrays 4s
+OK Superlinear.Balancing.Rerouted 3s
+OK Superlinear.Levels.Flatten 5s
+OK Superlinear.Levels.Generators 3s
+OK Shared.Algebra.Codes.Dual 4s
+OK Shared.Complexity.LinearSize.Expanders 4s
+OK Shared.LinearAlgebra.OperatorNormBounds 5s
+OK Shared.Complexity.DataMovement.Pratt 4s
+OK Shared.Quantum.Circuits.Basic 3s
+OK Shared.Algebra.Codes.Volume 4s
+OK Superlinear.Sums.Tseitin 3s
+OK Superlinear.Routing.Exceptions 3s
+OK Superlinear.Balancing.Ports 3s
+OK Superlinear.Saving.Rewriting 5s
+OK Superlinear.Universal.PermutationNetwork 4s
+OK Shared.Algebra.Counting.RandomMatrix 6s
+OK Superlinear.Halving.Scales 3s
+OK Shared.Complexity.DataMovement.Steering 3s
+OK Superlinear.LinearSystems.Characters 4s
+OK Superlinear.Saving.Covering 4s
+OK Superlinear.LinearSystems.BilinearAlgorithm 4s
+OK Superlinear.LinearSystems.Sparsify 5s
+OK Superlinear.Predictors.Butterfly 3s
+OK Superlinear.Levels.Sizes 3s
+OK Shared.LinearAlgebra.Frobenius 5s
+OK Superlinear.LinearSystems.GridSystem 3s
+OK Shared.Complexity.PolyTime.Calculus.Budget 3s
+OK Superlinear.Gates.Translate 3s
+OK Superlinear.Levels.Keys 4s
+OK Shared.Complexity.LinearSize.XorProgram 3s
+OK Superlinear.Balancing.Round 5s
+OK Shared.Algebra.Codes.GilbertVarshamov 4s
+OK Superlinear.Quantum.Gates 3s
+OK Shared.Complexity.Boolean.Basic 4s
+OK Superlinear.LinearSystems.RankDegree 3s
+OK Superlinear.Balancing.Links 4s
+OK Shared.Quantum.Entropy.Weights 3s
+OK Shared.Complexity.DataMovement.Concentrator 6s
+OK Superlinear.Degree.Translating 4s
+OK Superlinear.LinearSystems.Switches 3s
+OK Superlinear.Sums.Cells 3s
+OK Superlinear.Oracles.Removal 4s
+OK Superlinear.Universal.Fetching 3s
+OK Shared.Quantum.Definitions.Information 3s
+OK Superlinear.Levels.Shift 4s
+OK Shared.Complexity.LinearSize.Encoder 4s
+OK Superlinear.LinearSystems.SparseSolutions 4s
+OK Superlinear.LinearSystems.TallMatrices 4s
+OK Shared.LinearAlgebra.RankNormalForm 6s
+OK Superlinear.Quantum.Registers 4s
+OK Superlinear.LinearSystems.HardMatrix 6s
+OK Superlinear.Saving.Step 3s
+OK Shared.Quantum.Entropy.Basic 4s
+OK Superlinear.Networks.Normalization 3s
+OK Shared.Complexity.DataMovement.Scan 5s
+OK Shared.Complexity.Boolean.Network 3s
+OK Shared.LinearAlgebra.SingularValues 13s
+OK Shared.Complexity.LinearSize.Tanner 3s
+OK Shared.Complexity.LinearSize.InnerCode 3s
+OK Superlinear.Levels.Approximation 7s
+OK Superlinear.Degree.Transposition 6s
+OK Shared.Complexity.DataMovement.UnequalSteps 3s
+OK Superlinear.LinearSystems.LowDegree 6s
+OK Superlinear.Levels.Switches 5s
+OK Superlinear.Levels.Copies 4s
+OK Superlinear.Universal.Simulation 5s
+OK Superlinear.Oracles 5s
+OK Superlinear.Balancing.Nodes 4s
+OK Superlinear.Balancing.Wires 3s
+OK Superlinear.Levels.Transfer 3s
+OK Superlinear.Degree.Digits 3s
+OK Shared.Complexity.LinearSize.Spielman 4s
+OK Shared.Complexity.DataMovement.Search 4s
+OK Superlinear.LinearSystems.Embedding 4s
+OK Shared.Complexity.DataMovement.Compaction 5s
+OK Superlinear.Quantum.Paths 5s
+OK Superlinear.LinearSystems.ChangeOfBasis 4s
+OK Superlinear.Quantum.LocalOperators 4s
+OK Shared.Complexity.Boolean.Compose 5s
+OK Superlinear.Saving 4s
+OK Superlinear.Quantum.Closure 3s
+OK Superlinear.LinearSystems.HighRank 4s
+OK Shared.Quantum.Entropy.Subsystems 4s
+OK Superlinear.Degree 5s
+OK Superlinear.Bundles.ToNetwork 3s
+OK Superlinear.Levels.Predictor 4s
+OK Superlinear.Universal.Descriptions 5s
+OK Superlinear.Balancing 3s
+OK Superlinear.Bundles.FromGates 4s
+OK Superlinear.Levels.NextLevel 4s
+OK Shared.Complexity.DataMovement.Segments 5s
+OK Superlinear.Definitions.Channels 3s
+OK Superlinear.Quantum.Observable 4s
+OK Superlinear.Levels.Codes 4s
+OK Superlinear.Quantum.Rounding 4s
+OK Superlinear.LinearSystems.Predictor 4s
+OK Superlinear.Bundles.BackToGates 6s
+OK Superlinear.Halving.Stage 6s
+OK Shared.Complexity.Boolean.GateSets 6s
+OK Superlinear.Wires.Dyads 4s
+OK Superlinear.Sanity.Channels 3s
+OK Superlinear.Universal 5s
+OK Superlinear.Halving.Pieces 5s
+OK Superlinear.Levels.AllLevels 7s
+OK Superlinear.Definitions.Wires 4s
+OK Superlinear.Statements 4s
+OK Superlinear.Bundles.ExactLookups 5s
+OK Superlinear.Levels.Overhead 6s
+OK Superlinear.Quantum.ToSignedSum 4s
+OK Superlinear.Quantum.Batches 3s
+OK Superlinear.LinearSystems.Parameters 6s
+OK Shared.Quantum.Mixed.Purification 3s
+OK Superlinear.Language.Parts 4s
+OK Superlinear.Wires.History 4s
+OK Superlinear.Predictors.ExactParity 4s
+OK Superlinear.Quantum.OneDigit 4s
+OK Superlinear.Language.Layout 4s
+OK Shared.Complexity.Circuit.Bridge 3s
+OK Superlinear.Halving.ManyStages 7s
+OK Superlinear.Diagonalization 4s
+OK Superlinear.Language.PolynomialTime 3s
+OK Superlinear.Quantum 4s
+OK Superlinear.Quantum.Dilation 5s
+OK Superlinear.Predictors 3s
+OK Superlinear.Sorting 3s
+OK Superlinear.LinearSystems 3s
+OK Superlinear.DataMovement 3s
+OK Superlinear.Wires.FourQubits 3s
+OK Superlinear.Language 6s
+OK Superlinear.Sanity.Tasks 5s
+OK Superlinear.Wires.Boolean 3s
+OK Superlinear.Sanity.Networks 3s
+OK Superlinear.Wires.TwoQubits 5s
+OK Superlinear.Sanity.Wires 4s
+OK Superlinear.Main 3s
+OK Superlinear.Statements.Wires 3s
+OK Superlinear.Quantum.SharedModel 3s
+OK Superlinear.Wires 3s
+OK Superlinear.Sanity 3s
+built 368 of 368 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Fourier.Definitions 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Circuits 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK Superlinear.Definitions 3s
+OK Superlinear.Definitions.Channels 3s
+OK Superlinear.Definitions.Wires 3s
+OK Superlinear.Statements 4s
+OK Superlinear.Statements.Wires 3s
+built 19 of 19 modules
+TRUSTED 5 files, 353 lines
+LIBRARY 14 files, 1375 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS Superlinear.superlinear_bound : Superlinear.SuperlinearBound (5965 declarations replayed)
+PASS Superlinear.no_linear_circuits : Superlinear.NoLinearCircuits (4 declarations replayed)
+PASS Superlinear.lookupParity_is_hard : Superlinear.LookupParityIsHard (0 declarations replayed)
+PASS Superlinear.sorting_is_hard : Superlinear.SortingIsHard (9 declarations replayed)
+PASS Superlinear.solving_is_hard : Superlinear.SolvingIsHard (649 declarations replayed)
+PASS Superlinear.checking_is_easy : Superlinear.CheckingIsEasy (7 declarations replayed)
+PASS Superlinear.guessing_is_hard : Superlinear.GuessingIsHard (0 declarations replayed)
+PASS Superlinear.no_cheap_data_movement : Superlinear.NoCheapDataMovement (0 declarations replayed)
+PASS Superlinear.channels_add_nothing : Superlinear.ChannelsAddNothing (103 declarations replayed)
+PASS Superlinear.wires_add_nothing : Superlinear.WiresAddNothing (248 declarations replayed)
+PASS Superlinear.wired_bounds : Superlinear.WiredBounds (31 declarations replayed)
+PROOF-ONLY Superlinear.universal_sum [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.no_halving [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.crossing_wires [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.translations_or_lookups_expensive (0 declarations replayed)
+PROOF-ONLY Superlinear.signed_predictor_bound [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.quantum_predictor_bound [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.HasQuantumCirc.of_hasCirc (0 declarations replayed)
+PROOF-ONLY Superlinear.HasQuantumCirc.of_hasQCirc [9 declarations outside the trusted modules] (19 declarations replayed)
+PROOF-ONLY Superlinear.HasQuantumCirc.hasChannelCirc (5 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.lookupParity_solvable [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.sorting_solvable [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.firstCoordinate_solvable [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.hadamard_tosses_coin (55 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.exists_perfect_predictor [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.lookups_have_overhead (2 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.translations_have_overhead (1 declarations replayed)
+PROOF-ONLY Complexity.hasCirc_iff_inSize (0 declarations replayed)
+PROOF-ONLY Superlinear.lookupParity_is_hard_for_channels (1 declarations replayed)
+PROOF-ONLY Superlinear.NoPredictor.sorting (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.onQubits_eq_tensor [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.inputDensity_eq_tensor (0 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.every_circuit_counts (0 declarations replayed)
+PROOF-ONLY Superlinear.WiredCircuit.exists_channels (0 declarations replayed)
+PROOF-ONLY Superlinear.WiredCircuit.exists_law [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.classical_wires_are_measured [2 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY Superlinear.saving_step [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.stage_of_translations [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.Stage.halving_of_lookups [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.cheap_data_movement_of_predictors [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.Quantum.exists_signedSum [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superlinear.sorting_and_guessing_are_hard (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.lookupParity_follows_address [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.sorts_iff (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.firstCoordinate_iff (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.sparse_ones (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.meanCorrelation_constant (6 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.translations_need_gates (3 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.lookups_need_gates (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.every_unitary_circuit_counts (10 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.wired_circuits_solve (1 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.sorting_by_network (4 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.predictor_by_network (4 declarations replayed)
+PROOF-ONLY Superlinear.Sanity.both_have_overhead (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 774318aacf2aca37 passed

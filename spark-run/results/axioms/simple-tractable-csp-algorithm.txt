@@ -1,0 +1,86 @@
+# lean exit status 0
+# theorems asked: 13
+'TractableCSP.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.MainTheorem : Prop :=
+∀ (d r : ℕ), 2 ≤ d → 2 ≤ r → ∃ k₀, ∀ (k : ℕ), k₀ ≤ k → TractableCSP.CorrectAt d r k
+'TractableCSP.explicit_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.ExplicitLevel : Prop :=
+∀ (d r : ℕ), 2 ≤ d → 2 ≤ r → ∀ (k : ℕ), TractableCSP.levelBound d r ≤ k → TractableCSP.CorrectAt d r k
+'TractableCSP.level_three_for_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.LevelThreeForBits : Prop :=
+∀ (k : ℕ), 3 ≤ k → TractableCSP.CorrectAt 2 3 k
+'TractableCSP.running_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.RunningTime : Prop :=
+Complexity.PolyTimeIn
+  (fun x =>
+    match x with
+    | (k, fst, ⟨q, ⟨fst_1, ⟨n, snd⟩⟩⟩) => (q * n + 1) ^ k)
+  fun x =>
+  match x with
+  | (k, d, ⟨fst, ⟨fst_1, ⟨fst_2, I⟩⟩⟩) => decide (TractableCSP.Accepts k d I)
+'TractableCSP.polynomial_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.PolynomialTime : Prop :=
+∀ (D : Type) [inst : Fintype D] [Nonempty D] (Γ : TractableCSP.ConstraintLanguage D) (k d : ℕ),
+  Complexity.PolyDecidable {I | TractableCSP.Accepts k d I.snd}
+'TractableCSP.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.Dichotomy : Prop :=
+∀ (D : Type) [Fintype D] [Nonempty D] (Γ : TractableCSP.ConstraintLanguage D),
+  (TractableCSP.Tractable Γ → Complexity.language (TractableCSP.CSP Γ) ∈ Complexity.P) ∧
+    (¬TractableCSP.Tractable Γ → Complexity.CompleteFor Complexity.NP (TractableCSP.CSP Γ))
+'TractableCSP.mistakes_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.MistakesCancel : Prop :=
+∀ (D V : Type) [inst : Fintype D] [Nonempty D] [inst_2 : Fintype V] [inst_3 : DecidableEq V] (p k : ℕ)
+  (Z : Set (TractableCSP.Partial V D)) (z : TractableCSP.Partial V D),
+  Nat.Prime p →
+    (TractableCSP.vars z).card ≤ k →
+      (TractableCSP.Extendable (ZMod p) k Z z ↔
+        ∃ m row,
+          m % p = 1 ∧
+            ∀ (y : TractableCSP.Partial V D),
+              (TractableCSP.vars y).card ≤ k →
+                y ∉ Z ∨ TractableCSP.vars y = TractableCSP.vars z ∧ y ≠ z →
+                  p ∣ {i | ∀ v ∈ TractableCSP.vars y, y v = some (row i v)}.card)
+'TractableCSP.weakening' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.Weakening : Prop :=
+∀ (D V : Type) [inst : Fintype D] [inst_1 : Fintype V] [inst_2 : DecidableEq V] (Γ : TractableCSP.ConstraintLanguage D)
+  (I : TractableCSP.Instance Γ V) (k d : ℕ),
+  (TractableCSP.HasSolution I → TractableCSP.CohomologicalAccepts k I) ∧
+    (TractableCSP.CohomologicalAccepts k I → TractableCSP.Accepts k d I)
+'TractableCSP.cohomological_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.CohomologicalCorollary : Prop :=
+∀ (d r : ℕ),
+  2 ≤ d →
+    2 ≤ r →
+      ∀ (k : ℕ),
+        TractableCSP.levelBound d r ≤ k →
+          ∀ (D : Type) [inst : Fintype D] [Nonempty D] (Γ : TractableCSP.ConstraintLanguage D),
+            TractableCSP.TractableWithin d r Γ →
+              ∀ (V : Type) [inst_2 : Fintype V] [inst_3 : DecidableEq V] (I : TractableCSP.Instance Γ V),
+                TractableCSP.CohomologicalAccepts k I ↔ TractableCSP.HasSolution I
+'TractableCSP.rank_logic_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.RankLogicCorollary : Prop :=
+∀ (D : Type) [Fintype D] [Nonempty D] (Γ : TractableCSP.ConstraintLanguage D),
+  TractableCSP.Tractable Γ →
+    ∃ φ,
+      ∀ (V : Type) [inst : Fintype V] (I : TractableCSP.Instance Γ V),
+        φ.Holds (TractableCSP.structureOf I) Empty.elim ↔ TractableCSP.HasSolution I
+'TractableCSP.LichterPago.is_tractable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.LichterPago.IsTractable : Prop :=
+TractableCSP.Tractable TractableCSP.LichterPago.orLanguage
+'TractableCSP.LichterPago.final_check_fooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.LichterPago.FinalCheckFooled : Prop :=
+∀ (k : ℕ),
+  ∃ n₂ n₃ X₂ X₃,
+    ¬TractableCSP.LichterPago.Solvable X₂ ∧
+      ¬TractableCSP.LichterPago.Solvable X₃ ∧
+        ¬TractableCSP.HasSolution (TractableCSP.LichterPago.either X₂ X₃) ∧
+          ∃ Z ⊆ TractableCSP.partialSolutions k (TractableCSP.LichterPago.either X₂ X₃),
+            Z.Nonempty ∧
+              (∀ z ∈ Z, TractableCSP.Consistent k Z z) ∧
+                ∀ (Λ : Type) [inst : CommRing Λ], TractableCSP.Extendable Λ k Z fun x => none
+'TractableCSP.LichterPago.not_fooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TractableCSP.LichterPago.NotFooled : Prop :=
+∀ (n₂ n₃ : ℕ) (X₂ : TractableCSP.LichterPago.System 2 n₂) (X₃ : TractableCSP.LichterPago.System 3 n₃),
+  ¬TractableCSP.LichterPago.Solvable X₂ →
+    ¬TractableCSP.LichterPago.Solvable X₃ →
+      ∀ (k d : ℕ), 4 ≤ k → 3 ≤ d → ¬TractableCSP.Accepts k d (TractableCSP.LichterPago.either X₂ X₃)

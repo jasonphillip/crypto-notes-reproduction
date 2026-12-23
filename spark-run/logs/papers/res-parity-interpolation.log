@@ -1,0 +1,94 @@
+# 2026-12-23T01:02:29Z  check.py res-parity-interpolation  JOBS=4
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.Derivation.Basic 0s
+OK Shared.ProofSystems.Resolution 0s
+OK Shared.ProofSystems.Resolution.Basic 0s
+OK Shared.ProofSystems.ParityResolution 0s
+OK Shared.ProofSystems.ParityResolution.Basic 0s
+OK ParityInterpolation.Games.Sampling 3s
+OK ParityInterpolation.Games.Instances 4s
+OK Shared.Complexity.Classes.OracleCalculus 5s
+OK ParityInterpolation.Refutations.Equations 4s
+OK ParityInterpolation.Definitions 5s
+OK ParityInterpolation.Games.Raising 6s
+OK Shared.Complexity.Classes.Oracle 4s
+OK ParityInterpolation.Games.Doubling 7s
+OK ParityInterpolation.Refutations.Game 7s
+OK ParityInterpolation.Time.Oracles 5s
+OK ParityInterpolation.Time.Recursion 7s
+OK ParityInterpolation.Games.Constants 7s
+OK ParityInterpolation.Statements 4s
+OK ParityInterpolation.Refutations.Renumbering 3s
+OK Shared.Complexity.Boolean.Counting 4s
+OK ParityInterpolation.Games.Levels 4s
+OK ParityInterpolation.Games.Exploring 6s
+OK ParityInterpolation.Time.Steps 7s
+OK ParityInterpolation.Time.Levels 5s
+OK ParityInterpolation.SmallStrategies 4s
+OK ParityInterpolation.Interpolation 3s
+OK ParityInterpolation.Interpolants 5s
+OK ParityInterpolation.KeyExchange 5s
+OK ParityInterpolation.Sanity 6s
+built 146 of 146 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.ParityResolution 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.ProofSystems.Expansion 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK ParityInterpolation.Definitions 4s
+OK ParityInterpolation.Statements 3s
+built 11 of 11 modules
+TRUSTED 2 files, 179 lines
+LIBRARY 9 files, 770 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS ParityInterpolation.interpolation : ParityInterpolation.Interpolation (2092 declarations replayed)
+PASS ParityInterpolation.small_strategies : ParityInterpolation.SmallStrategies (0 declarations replayed)
+PASS ParityInterpolation.interpolants : ParityInterpolation.Interpolants (473 declarations replayed)
+PASS ParityInterpolation.eavesdropper : ParityInterpolation.Eavesdropper (22 declarations replayed)
+PASS ParityInterpolation.eavesdropper_circuit : ParityInterpolation.EavesdropperCircuit (5 declarations replayed)
+PASS ParityInterpolation.long_proofs_of_agreement : ParityInterpolation.LongProofsOfAgreement (63 declarations replayed)
+PROOF-ONLY ParityInterpolation.exists_splitting_form [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Dispute.ptime_node [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Dispute.Valid.truthful_wins [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Dispute.Valid.card_truthful [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.quotas_suffice [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.parameters_suffice [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.quotas_multiply [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Solves.doubleDepth [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Callable.doubleDepth [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Solves.raiseQuotas [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.oTime_raiseQuotas [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.level_solves [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.ptime_level [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Game.named_ne [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.Game.existsUnique_winner (12 declarations replayed)
+PROOF-ONLY ParityInterpolation.names_the_loser (1 declarations replayed)
+PROOF-ONLY ParityInterpolation.tree_alice [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY ParityInterpolation.tree_bob [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ParityInterpolation.OutputsWith.mono (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.OutputsWith.unique (5 declarations replayed)
+PROOF-ONLY ParityInterpolation.OutputsWith.few_questions (2 declarations replayed)
+PROOF-ONLY ParityInterpolation.tree_needs_questions [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ParityInterpolation.ptime_of_outputsWith [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.small_strategies_with_bits (1 declarations replayed)
+PROOF-ONLY ParityInterpolation.interpolation_with_names (5 declarations replayed)
+PROOF-ONLY ParityInterpolation.polyDecidable_follows [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ParityInterpolation.Refutes.not_both (4 declarations replayed)
+PROOF-ONLY ParityInterpolation.shared_is_needed (14 declarations replayed)
+PROOF-ONLY ParityInterpolation.refutes_example (2 declarations replayed)
+PROOF-ONLY ParityInterpolation.ProvesAgreement.not_zero_one (2 declarations replayed)
+PROOF-ONLY ParityInterpolation.exists_proof_of_agreement [1 declarations outside the trusted modules] (40 declarations replayed)
+PROOF-ONLY ParityInterpolation.exists_cnfs_of_circuits (40 declarations replayed)
+PROOF-ONLY ParityInterpolation.circuit_from_transcript [2 declarations outside the trusted modules] (22 declarations replayed)
+PROOF-ONLY ParityInterpolation.exists_exchange_of_circuits [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ParityInterpolation.short_proof_of_agreement [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ParityInterpolation.exists_secure_exchange (27 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all f15b6dcc2c143735 passed

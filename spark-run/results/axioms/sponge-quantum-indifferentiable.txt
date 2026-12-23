@@ -1,0 +1,210 @@
+# lean exit status 0
+# theorems asked: 20
+'QuantumSponge.sponge_is_indifferentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.SpongeIsIndifferentiable : Prop :=
+∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (pad : List QuantumSponge.Bit → List (QuantumSponge.Word r)) (d : ℕ∞),
+  8 ≤ r →
+    QuantumSponge.SpongeCompliant pad →
+      QuantumSponge.Indifferentiable Shared.Quantum.bothWays (QuantumSponge.permutationSponge iv pad d) c 3
+'QuantumSponge.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.Table : Prop :=
+∀ (r c : ℕ) (bits : ℝ),
+  (r, c, bits) ∈
+      [(1344, 256, 82.0), (1152, 448, 146.0), (1088, 512, 167.3), (832, 768, 252.7), (576, 1024, 338.0),
+        (64, 256, 82.0)] →
+    ∀ (iv : QuantumSponge.Word (r + c)) (pad : List QuantumSponge.Bit → List (QuantumSponge.Word r)) (d : ℕ∞),
+      QuantumSponge.SpongeCompliant pad →
+        have C := QuantumSponge.permutationSponge iv pad d;
+        ∃ S,
+          (∀ (t : ℕ), S.queries t ≤ 3) ∧
+            ∀
+              (D :
+                QuantumSponge.HashDistinguisher ((Bool × QuantumSponge.Word (r + c)) × QuantumSponge.Word (r + c))
+                  (List QuantumSponge.Bit)),
+              ↑(QuantumSponge.Distinguisher.cost 1 C.cost D) ≤ 2 ^ bits →
+                |QuantumSponge.pReal C (QuantumSponge.Party.oracle Shared.Quantum.bothWays) D -
+                      QuantumSponge.pIdeal S D| ≤
+                  1 / 2
+'QuantumSponge.tightness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.Tightness : Prop :=
+∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (suffix : ℕ → List QuantumSponge.Bit) (d : ℕ∞) (n : ℕ),
+  1 ≤ r →
+    1 ≤ d →
+      1 ≤ n →
+        (∀ (m : ℕ), (suffix m).length ≤ 2 * r) →
+          have C := QuantumSponge.permutationSponge iv (fun M => QuantumSponge.blocks r (M ++ suffix M.length)) d;
+          ∃ D,
+            ↑(QuantumSponge.Distinguisher.cost 1 C.cost D) ≤
+                2 * 10 ^ 6 * (1 + ↑c / ↑r) * (2 ^ (↑c / 3) + Real.log (2 * ↑n) ^ 2) ∧
+              ∀
+                (S :
+                  QuantumSponge.Simulator ((Bool × QuantumSponge.Word (r + c)) × QuantumSponge.Word (r + c)) C.length),
+                (∀ t < QuantumSponge.Distinguisher.cost 1 (fun x => 0) D, S.queries t ≤ n) →
+                  1 / 16 ≤
+                    QuantumSponge.pReal C (QuantumSponge.Party.oracle Shared.Quantum.bothWays) D -
+                      QuantumSponge.pIdeal S D
+'QuantumSponge.construction_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.ConstructionQueries : Prop :=
+∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (paths : Finset (List (QuantumSponge.Word r))),
+  8 ≤ r →
+    [] ∉ paths →
+      (∀ (p : List (QuantumSponge.Word r)) (m : QuantumSponge.Word r), p ++ [m] ∈ paths → p = [] ∨ p ∈ paths) →
+        ∃ S,
+          (∀ (t : ℕ),
+              QuantumSponge.UsesQueries (fun f => Shared.Quantum.either 1 (Shared.Quantum.standardOracle f))
+                (fun x => S.call x t) 3) ∧
+            ∀ (q : ℕ)
+              (D :
+                QuantumSponge.Distinguisher ((Bool × QuantumSponge.Word (r + c)) × QuantumSponge.Word (r + c))
+                  QuantumSponge.ConstructionQuery.Register Unit),
+              QuantumSponge.Distinguisher.cost 1 (fun x => x.cost) D ≤ q →
+                QuantumSponge.WithinBounds c q
+                  ((unif (Equiv.Perm (QuantumSponge.Word (r + c)))).ex fun φ =>
+                    D.acceptance (QuantumSponge.Party.oracle Shared.Quantum.bothWays) φ fun x =>
+                      x.op fun p i => (QuantumSponge.absorb (⇑φ) iv ↑p).bit ↑i)
+                  ((unif (↥paths → QuantumSponge.Word r)).ex fun f => D.acceptance S f fun x => x.op f)
+'QuantumSponge.without_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.WithoutPadding : Prop :=
+∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)),
+  8 ≤ r →
+    QuantumSponge.Indifferentiable Shared.Quantum.bothWays (QuantumSponge.permutationSponge iv (fun p => ↑p) ↑r) c 3
+'QuantumSponge.every_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.EveryRate : Prop :=
+∀ (r c : ℕ) (iv : QuantumSponge.Word (r + (c + 7))) (pad : List QuantumSponge.Bit → List (QuantumSponge.Word r))
+  (d : ℕ∞),
+  1 ≤ r →
+    QuantumSponge.SpongeCompliant pad →
+      QuantumSponge.Indifferentiable Shared.Quantum.bothWays (QuantumSponge.permutationSponge iv pad d) c 3
+'QuantumSponge.multi_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.MultiRate : Prop :=
+∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)),
+  8 ≤ r →
+    QuantumSponge.Indifferentiable Shared.Quantum.bothWays
+      (QuantumSponge.Mode.family fun r' => QuantumSponge.permutationSponge iv (QuantumSponge.pad101 ↑r') ⊤) c 3
+'QuantumSponge.sha3_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.SHA3Family : Prop :=
+∀ (inUse : Finset QuantumSponge.SHA3),
+  ∀ f ∈ inUse,
+    (∀ g ∈ inUse, f.capacity ≤ g.capacity) →
+      QuantumSponge.Indifferentiable Shared.Quantum.bothWays (QuantumSponge.Mode.family fun g => (↑g).mode) f.capacity 3
+'QuantumSponge.encoded_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.EncodedFamily : Prop :=
+∀ (ι Msg : Type) [inst : DecidableEq ι] [inst_1 : DecidableEq Msg] (r c : ℕ) (iv : QuantumSponge.Word (r + c))
+  (rate : ι → ℕ) (encode : ι → Msg → List QuantumSponge.Bit) (d : ι → ℕ∞),
+  8 ≤ r →
+    (∀ (i : ι), rate i ∈ Finset.Icc 1 r) →
+      (∀ (i j : ι) (M M' : Msg), rate i = rate j → encode i M = encode j M' → i = j ∧ M = M') →
+        QuantumSponge.Indifferentiable Shared.Quantum.bothWays
+          (QuantumSponge.Mode.family fun i =>
+            QuantumSponge.permutationSponge iv (fun M => QuantumSponge.pad101 (rate i) (encode i M)) (d i))
+          c 3
+'QuantumSponge.ascon_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.AsconFamily : Prop :=
+∀ (ι : Type) [inst : DecidableEq ι] (r c : ℕ) (iv : QuantumSponge.Word (r + c))
+  (start : ι → List (QuantumSponge.Word r)) (pad : ι → List QuantumSponge.Bit → List (QuantumSponge.Word r))
+  (d : ι → ℕ∞),
+  8 ≤ r →
+    (∀ (i j : ι), start i <+: start j → i = j) →
+      (∀ (i : ι), QuantumSponge.SpongeCompliant (pad i)) →
+        QuantumSponge.Indifferentiable Shared.Quantum.bothWays
+          (QuantumSponge.Mode.family fun i => QuantumSponge.permutationSponge iv (fun M => start i ++ pad i M) (d i)) c
+          3
+'QuantumSponge.iterated_constructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.IteratedConstructions : Prop :=
+∀ (Block Ω : Type) [Fintype Block] [inst : DecidableEq Block] [inst_1 : Fintype Ω] [inst_2 : DecidableEq Ω] (r c n : ℕ)
+  (C : QuantumSponge.Iterated Block Ω r c),
+  n = 3 ∨ n = 1 ∧ C.IgnoresOuter →
+    ∃ S,
+      (∀ (t : ℕ),
+          QuantumSponge.UsesQueries (fun s => Shared.Quantum.either 1 (Shared.Quantum.standardOracle (C.output s)))
+            (fun x => S.call x t) n) ∧
+        ∀ (q : ℕ)
+          (D :
+            QuantumSponge.Distinguisher (Ω × QuantumSponge.Word (r + c)) QuantumSponge.ConstructionQuery.Register Unit),
+          QuantumSponge.Distinguisher.cost 1 (fun x => x.cost) D ≤ q →
+            QuantumSponge.WithinBounds c q
+              ((unif (Ω → QuantumSponge.Word (r + c))).ex fun φ =>
+                D.acceptance (QuantumSponge.Party.oracle id) φ fun x => x.op (C.output (C.state φ)))
+              ((unif (↥C.paths → QuantumSponge.Word (r + c))).ex fun s => D.acceptance S s fun x => x.op (C.output s))
+'QuantumSponge.sponge_over_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.SpongeOverFunction : Prop :=
+∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (pad : List QuantumSponge.Bit → List (QuantumSponge.Word r)) (d : ℕ∞),
+  1 ≤ r → QuantumSponge.SpongeCompliant pad → QuantumSponge.Indifferentiable id (QuantumSponge.sponge id iv pad d) c 3
+'QuantumSponge.chopped_merkle_damgard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.ChoppedMerkleDamgard : Prop :=
+∀ (Block : Type) [inst : Fintype Block] [inst_1 : DecidableEq Block] (r c : ℕ) (iv : QuantumSponge.Word (r + c))
+  (pad : List QuantumSponge.Bit → List Block),
+  (∀ (M : List QuantumSponge.Bit), pad M ≠ []) →
+    Function.Injective pad → QuantumSponge.Indifferentiable id (QuantumSponge.merkleDamgard iv pad r) c 3
+'QuantumSponge.prefix_free_merkle_damgard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.PrefixFreeMerkleDamgard : Prop :=
+∀ (Msg Block : Type) [inst : DecidableEq Msg] [inst_1 : Fintype Block] [inst_2 : DecidableEq Block] (c : ℕ)
+  (iv : QuantumSponge.Word c) (pad : Msg → List Block),
+  (∀ (M : Msg), pad M ≠ []) →
+    (∀ (M M' : Msg), pad M <+: pad M' → M = M') →
+      QuantumSponge.Indifferentiable id (QuantumSponge.merkleDamgard iv pad c) c 1
+'QuantumSponge.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.Composition : Prop :=
+∀ (Φ Z Msg Q : Type) [inst : Finite Φ] [inst_1 : Nonempty Φ] [inst_2 : Fintype Z] [inst_3 : DecidableEq Z]
+  [inst_4 : DecidableEq Msg] [inst_5 : Fintype Q] [DecidableEq Q] (b c n : ℕ) (answer : Φ → Z → QuantumSponge.Word b)
+  (C : QuantumSponge.Mode Φ Msg),
+  QuantumSponge.Indifferentiable answer C c n →
+    ∀ (A : QuantumSponge.Adversary Q (Z × QuantumSponge.Word b)) (T : ℕ),
+      A.queries ≤ T →
+        ∃ requests B,
+          B.queries ≤ n * T ∧
+            C.cost requests ≤ T ∧
+              ∀ (q : ℕ) (game : QuantumSponge.HashDistinguisher Q Msg),
+                QuantumSponge.Distinguisher.cost 0 C.cost game ≤ q →
+                  QuantumSponge.WithinBounds c (T + q)
+                    ((unif Φ).ex fun φ =>
+                      QuantumSponge.Distinguisher.success game (QuantumSponge.hashQuery C.length (C.hash φ)) A
+                        (Shared.Quantum.standardOracle (answer φ)))
+                    (∫ (H : QuantumSponge.Hash Msg),
+                      QuantumSponge.Distinguisher.success game (QuantumSponge.hashQuery C.length H) B
+                        (QuantumSponge.hashQuery C.length H requests) ∂QuantumSponge.randomOracle Msg)
+'QuantumSponge.search_games' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.SearchGames : Prop :=
+∀ (c q : ℕ) (p p' : ℝ), 0 ≤ p' → QuantumSponge.WithinBounds c q p p' → p ≤ 2 * p' + 288 * ↑q ^ 2 * (↑q + 4) / 2 ^ c
+'QuantumSponge.simulator_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.SimulatorCircuits : Prop :=
+∃ K,
+  ∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (pad : List QuantumSponge.Bit → List (QuantumSponge.Word r)) (d : ℕ∞)
+    (σ : ℕ → ℕ),
+    8 ≤ r →
+      QuantumSponge.SpongeCompliant pad →
+        (∀ (ℓ : ℕ), QuantumSponge.Unpads pad ℓ (σ ℓ)) →
+          ∃ S,
+            QuantumSponge.Simulates Shared.Quantum.bothWays (QuantumSponge.permutationSponge iv pad d) S c 3 ∧
+              S.HasCircuits (QuantumSponge.hashGate d) 3 (fun t => K * t * (r + c + Nat.log 2 t)) fun t =>
+                QuantumSponge.quasilinear K ((t + 1) * (r + c)) + K * σ (t + 2)
+'QuantumSponge.efficient_simulator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.EfficientSimulator : Prop :=
+∃ K,
+  ∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (pad : List QuantumSponge.Bit → List (QuantumSponge.Word r)) (d : ℕ∞),
+    8 ≤ r →
+      QuantumSponge.UsualPadding pad →
+        ∃ S,
+          QuantumSponge.Simulates Shared.Quantum.bothWays (QuantumSponge.permutationSponge iv pad d) S c 3 ∧
+            S.HasCircuits (QuantumSponge.hashGate d) 3 (fun t => K * t * (r + c + Nat.log 2 t)) fun t =>
+              QuantumSponge.quasilinear K ((t + 1) * (r + c))
+'QuantumSponge.efficient_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.EfficientComposition : Prop :=
+∃ K,
+  ∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (pad : List QuantumSponge.Bit → List (QuantumSponge.Word r)) (d : ℕ∞),
+    8 ≤ r →
+      QuantumSponge.UsualPadding pad →
+        QuantumSponge.Composes (QuantumSponge.permutationSponge iv pad d) (QuantumSponge.hashGate d) c 3 fun T =>
+          T * QuantumSponge.quasilinear K (T * (r + c))
+'QuantumSponge.efficient_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumSponge.EfficientFamily : Prop :=
+∀ (ι : Type) [inst : Fintype ι] [inst_1 : DecidableEq ι],
+  ∃ K,
+    ∀ (r c : ℕ) (iv : QuantumSponge.Word (r + c)) (rate : ι → ℕ) (suffix : ι → List QuantumSponge.Bit) (d : ι → ℕ∞),
+      8 ≤ r →
+        (∀ (i : ι), rate i ∈ Finset.Icc 1 r ∧ (suffix i).length ≤ 8) →
+          (∀ (i j : ι), rate i = rate j → suffix i <:+ suffix j → i = j) →
+            QuantumSponge.Composes
+              (QuantumSponge.Mode.family fun i =>
+                QuantumSponge.permutationSponge iv (fun M => QuantumSponge.pad101 (rate i) (M ++ suffix i)) (d i))
+              (QuantumSponge.familyGate d) c (3 * Fintype.card ι) fun T => T * QuantumSponge.quasilinear K (T * (r + c))

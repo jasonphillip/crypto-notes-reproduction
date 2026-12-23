@@ -1,0 +1,313 @@
+# lean exit status 0
+# theorems asked: 32
+'CollisionMemory.collision_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.CollisionTradeoff : Prop :=
+∀ p > 0,
+  CollisionMemory.Tradeoff 1 fun N x T S =>
+    ∃ M A, CollisionMemory.Algorithm.Within A T S ∧ p ≤ CollisionMemory.collisionProb A
+'CollisionMemory.no_speedup_without_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.NoSpeedupWithoutMemory : Prop :=
+∀ p > 0,
+  ∀ ε > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ [inst : NeZero N] (M T S : ℕ) (A : CollisionMemory.CollisionFinder M N),
+        CollisionMemory.Algorithm.Within A T S →
+          p ≤ CollisionMemory.collisionProb A → ↑S ≤ ↑N ^ ε → ↑N ^ (1 / 2 - ε) ≤ ↑T
+'CollisionMemory.fastest_needs_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.FastestNeedsTable : Prop :=
+∀ p > 0,
+  ∀ (C : ℝ),
+    ∃ c > 0,
+      ∀ᶠ (N : ℕ) in Filter.atTop,
+        ∀ [inst : NeZero N] (M T S : ℕ) (A : CollisionMemory.CollisionFinder M N),
+          CollisionMemory.Algorithm.Within A T S →
+            p ≤ CollisionMemory.collisionProb A → ↑T ≤ C * ↑N ^ (1 / 3) → c * ↑N ^ (1 / 3) ≤ ↑S
+'CollisionMemory.many_collisions_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.ManyCollisionsTradeoff : Prop :=
+∀ p > 0,
+  ∀ ε > 0,
+    ∃ δ > 0,
+      ∀ᶠ (N : ℕ) in Filter.atTop,
+        ∀ [inst : NeZero N] (M : ℕ),
+          Real.logb 2 ↑M ≤ ↑N ^ δ →
+            ∀ k ≥ 1,
+              ∀ T ≥ 1,
+                ∀ S ≥ 1,
+                  ∀ (A : CollisionMemory.Algorithm (Fin M) (Fin N) (Finset (Fin M × Fin M))),
+                    A.Within T S →
+                      (S < k → A.WriteOnly) →
+                        p ≤ CollisionMemory.manyCollisionsProb k A → ↑k ^ 2 * ↑N ^ (1 - ε) ≤ ↑T ^ 2 * ↑S
+'CollisionMemory.distinct_collisions_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.DistinctCollisionsTradeoff : Prop :=
+∀ p > 0,
+  ∀ ε > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ [inst : NeZero N],
+        ∀ M ≤ N,
+          ∀ k ≥ 1,
+            ∀ T ≥ 1,
+              ∀ S ≥ 1,
+                ∀ (A : CollisionMemory.Algorithm (Fin M) (Fin N) (Finset (Fin M × Fin M))),
+                  A.Within T S →
+                    A.WriteOnly →
+                      (p ≤
+                          (unif (Fin M → Fin N)).ex fun f =>
+                            A.prob f fun pairs => (∀ q ∈ pairs, CollisionMemory.IsCollision f q) ∧ k ≤ pairs.card) →
+                        ↑k ^ 2 * ↑N ^ (1 - ε) ≤ ↑T ^ 2 * ↑S
+'CollisionMemory.distinctness_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.DistinctnessTradeoff : Prop :=
+CollisionMemory.Tradeoff 2 fun M x T S =>
+  ∃ N ≥ M ^ 2, ∃ A, A.Within T S ∧ A.Separates (fun f => ∃ p, CollisionMemory.IsCollision f p) Function.Injective
+'CollisionMemory.double_encryption_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.DoubleEncryptionTradeoff : Prop :=
+∀ p > 0,
+  CollisionMemory.Tradeoff 2 fun M x T S =>
+    ∃ n A, (∀ (ϖ : Equiv.Perm (Fin n)), (A ϖ).Within T S) ∧ p ≤ CollisionMemory.doubleEncryptionAdvantage A
+'CollisionMemory.switching_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.SwitchingTradeoff : Prop :=
+∀ p > 0,
+  CollisionMemory.Tradeoff 1 fun M x T S =>
+    ∃ A,
+      A.Within T S ∧
+        (p ≤ CollisionMemory.advantage A (CollisionMemory.randomPermutation (Fin M)) (unif (Fin M → Fin M)) ∨
+          Even M ∧ p ≤ CollisionMemory.advantage A (CollisionMemory.randomTwoToOne (Fin M)) (unif (Fin M → Fin M)) ∨
+            Even M ∧
+              p ≤
+                CollisionMemory.advantage A (CollisionMemory.randomTwoToOne (Fin M))
+                  (CollisionMemory.randomPermutation (Fin M)))
+'CollisionMemory.collision_problem_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.CollisionProblemTradeoff : Prop :=
+CollisionMemory.Tradeoff 1 fun M x T S =>
+  Even M ∧ ∃ N ≥ M, ∃ A, A.Within T S ∧ A.Separates CollisionMemory.IsTwoToOne Function.Injective
+'CollisionMemory.parallel_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.ParallelTradeoff : Prop :=
+∀ p > 0,
+  ∀ ε > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ [inst : NeZero N] (M D : ℕ),
+        D ≥ 1 →
+          ∀ S ≥ 1,
+            ∀ w ≤ S,
+              ∀ (A : CollisionMemory.Algorithm (Fin w → Fin M) (Fin w → Fin N) (Fin M × Fin M)),
+                A.Within D S →
+                  (p ≤ (unif (Fin M → Fin N)).ex fun f => A.prob (fun x => f ∘ x) (CollisionMemory.IsCollision f)) →
+                    ↑N ^ (1 - ε) ≤ ↑D ^ 2 * ↑S ^ 3 ∧ ↑N ^ (2 / 5 - ε) ≤ ↑D * ↑S
+'CollisionMemory.million_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.MillionBits : Prop :=
+CollisionMemory.NeedsQueries 256 20 91.1
+'CollisionMemory.real_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.RealSizes : Prop :=
+CollisionMemory.NeedsQueries 256 10 93.5 ∧
+  CollisionMemory.NeedsQueries 256 20 91.1 ∧
+    CollisionMemory.NeedsQueries 256 30 89.2 ∧
+      CollisionMemory.NeedsQueries 256 40 87.3 ∧
+        CollisionMemory.NeedsQueries 256 50 85.7 ∧
+          CollisionMemory.NeedsQueries 384 20 144.2 ∧
+            CollisionMemory.NeedsQueries 384 40 139.1 ∧
+              CollisionMemory.NeedsQueries 384 60 134.2 ∧
+                CollisionMemory.NeedsQueries 384 80 130.4 ∧
+                  CollisionMemory.NeedsQueries 512 20 199.0 ∧
+                    CollisionMemory.NeedsQueries 512 40 193.1 ∧
+                      CollisionMemory.NeedsQueries 512 60 187.5 ∧ CollisionMemory.NeedsQueries 512 80 182.3
+'CollisionMemory.above_cube_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.AboveCubeRoot : Prop :=
+CollisionMemory.NeedsQueries 256 53 (256 / 3)
+'CollisionMemory.closed_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.ClosedFormula : Prop :=
+∀ (M N T S : ℕ) [inst : NeZero N] (A : CollisionMemory.CollisionFinder M N),
+  3 ≤ N →
+    2 ^ 10 ≤ S →
+      2 ^ 30 * S ≤ T →
+        CollisionMemory.Algorithm.Within A T S →
+          CollisionMemory.collisionProb A ≤ 54 * (CollisionMemory.Λ T S ^ 2 * ↑S * ↑T ^ 8) ^ (1 / 3) / ↑N
+'CollisionMemory.size_of_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.SizeOfLoss : Prop :=
+∃ C,
+  ∀ (T S ℓ : ℕ),
+    1 ≤ S →
+      S ≤ T →
+        2 ≤ ℓ →
+          ∃ h ≥ 1,
+            CollisionMemory.W T S h ℓ ≤ ↑S * ↑T ^ 2 * 2 ^ (C * (√(Real.logb 2 ↑T * Real.logb 2 ↑ℓ) + Real.logb 2 ↑ℓ))
+'CollisionMemory.collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.CollisionBound : Prop :=
+∀ (M N T S h ℓ : ℕ) [inst : NeZero N],
+  CollisionMemory.Parameters M N T S h ℓ →
+    ∀ (A : CollisionMemory.CollisionFinder M N),
+      CollisionMemory.Algorithm.Fits A T S → CollisionMemory.collisionProb A ≤ CollisionMemory.W T S h ℓ / ↑N
+'CollisionMemory.planted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.PlantedBound : Prop :=
+∀ (M N T S h ℓ : ℕ) [inst : NeZero M] [inst_1 : NeZero N],
+  CollisionMemory.Parameters M N T S h ℓ →
+    ∀ (A : CollisionMemory.Algorithm (Fin M) (Fin N) Bool),
+      A.Fits T S →
+        CollisionMemory.advantage A (CollisionMemory.plantedCollision (Fin M) (Fin N)) (unif (Fin M → Fin N)) ≤
+          CollisionMemory.W T S h ℓ / ↑M ^ 2
+'CollisionMemory.large_domains' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.LargeDomains : Prop :=
+∀ (N T S : ℕ) [inst : NeZero N] (p₀ : ℝ),
+  2 ≤ N →
+    (∀ (A : CollisionMemory.CollisionFinder (N ^ 2) N),
+        CollisionMemory.Algorithm.Within A T S → CollisionMemory.collisionProb A ≤ p₀) →
+      ∀ (M : ℕ) (A : CollisionMemory.CollisionFinder M N),
+        CollisionMemory.Algorithm.Within A T S → CollisionMemory.collisionProb A ≤ p₀ + 27 * (2 * ↑T + 2) ^ 3 / ↑N ^ 2
+'CollisionMemory.many_collisions_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.ManyCollisionsBound : Prop :=
+∀ (M N T S h ℓ k : ℕ) [inst : NeZero N],
+  CollisionMemory.Parameters M N T S h ℓ →
+    1 ≤ k →
+      k ≤ 2 * S →
+        ∀ (A : CollisionMemory.Algorithm (Fin M) (Fin N) (Finset (Fin M × Fin M))),
+          A.Fits T S → CollisionMemory.manyCollisionsProb k A ≤ (CollisionMemory.W T S h ℓ / (↑k ^ 2 * ↑N)) ^ k
+'CollisionMemory.claw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.ClawBound : Prop :=
+∀ (M₁ M₂ N T S h ℓ : ℕ) [inst : NeZero M₁] [inst_1 : NeZero M₂] [inst_2 : NeZero N],
+  CollisionMemory.Parameters (M₁ + M₂) N T S h ℓ →
+    ∀ (A : CollisionMemory.Algorithm (Fin M₁ ⊕ Fin M₂) (Fin N) Bool),
+      A.Fits T S →
+        CollisionMemory.advantage A (CollisionMemory.plantedClaw (Fin M₁) (Fin M₂) (Fin N))
+            (unif (Fin M₁ ⊕ Fin M₂ → Fin N)) ≤
+          45 * (CollisionMemory.W T S h ℓ / 10000) / (↑M₁ * ↑M₂)
+'CollisionMemory.double_encryption_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.DoubleEncryptionBound : Prop :=
+∀ (M n T S h ℓ : ℕ) [inst : NeZero M],
+  CollisionMemory.Parameters M (M ^ 4) T S h ℓ →
+    ∀ (A : Equiv.Perm (Fin n) → CollisionMemory.Algorithm (Fin M) (Equiv.Perm (Fin n)) Bool),
+      (∀ (ϖ : Equiv.Perm (Fin n)), (A ϖ).Fits T S) →
+        CollisionMemory.doubleEncryptionAdvantage A ≤ CollisionMemory.W T S h ℓ / ↑M ^ 2 + 2 / ↑M
+'CollisionMemory.switching_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.SwitchingBound : Prop :=
+∀ (M T S h ℓ : ℕ) [inst : NeZero M],
+  CollisionMemory.Parameters M (M ^ 2) T S h ℓ →
+    ∀ (A : CollisionMemory.Algorithm (Fin M) (Fin M) Bool),
+      A.Fits T S →
+        CollisionMemory.advantage A (CollisionMemory.randomPermutation (Fin M)) (unif (Fin M → Fin M)) ≤
+            5 * CollisionMemory.W T S h ℓ * Real.logb 2 ↑M ^ 2 / ↑M ∧
+          (Even M →
+            CollisionMemory.advantage A (CollisionMemory.randomTwoToOne (Fin M)) (unif (Fin M → Fin M)) ≤
+              CollisionMemory.W T S h ℓ * Real.logb 2 ↑M / ↑M)
+'CollisionMemory.table_and_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.TableAndSearch : Prop :=
+∃ p > 0,
+  ∃ C,
+    ∀ (N s : ℕ) [inst : NeZero N],
+      2 ≤ N →
+        1 ≤ s →
+          s ^ 3 ≤ N →
+            ∃ A S,
+              ↑A.queries ≤ C * √(↑N / ↑s) ∧
+                Fintype.card ((Fin N × Fin N) × A.Work) ≤ 2 ^ S ∧
+                  ↑S ≤ C * ↑s * Real.logb 2 ↑N ∧
+                    p ≤
+                      (unif (Fin N → Fin N)).ex fun f =>
+                        A.prob (Shared.Quantum.standardOracle f) (CollisionMemory.IsCollision f)
+'CollisionMemory.many_collisions_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.ManyCollisionsAttained : Prop :=
+∃ p > 0,
+  ∃ C,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ [inst : NeZero N] (k s : ℕ),
+        1 ≤ k →
+          C * ↑k * Real.logb 2 ↑N ^ 2 ≤ ↑N →
+            1 ≤ s →
+              s ^ 3 ≤ k ^ 2 * N →
+                ∃ A,
+                  A.Within ⌈C * ↑k * √(↑N / ↑s) * Real.logb 2 ↑N ^ 2⌉₊ ⌈C * ↑s * Real.logb 2 ↑N⌉₊ ∧
+                    A.WriteOnly ∧ p ≤ CollisionMemory.manyCollisionsProb k A
+'CollisionMemory.distinctness_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.DistinctnessAttained : Prop :=
+∃ C,
+  ∀ (M N s : ℕ),
+    2 ≤ M →
+      M ≤ N →
+        1 ≤ s →
+          s ^ 3 ≤ M ^ 2 →
+            ∃ A,
+              A.Within ⌈C * ↑M / √↑s⌉₊ ⌈C * ↑s * Real.logb 2 ↑N⌉₊ ∧
+                A.KeepsNoRecord ∧ A.Separates (fun f => ∃ p, CollisionMemory.IsCollision f p) Function.Injective
+'CollisionMemory.double_encryption_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.DoubleEncryptionAttained : Prop :=
+∃ C,
+  ∀ (M n s : ℕ) [inst : NeZero M],
+    16 ≤ M →
+      M ≤ n →
+        1 ≤ s →
+          s ^ 3 ≤ M ^ 2 →
+            ∃ A,
+              (∀ (ϖ : Equiv.Perm (Fin n)),
+                  (A ϖ).Within ⌈C * ↑M / √↑s⌉₊ ⌈C * ↑s * Real.logb 2 ↑n⌉₊ ∧ (A ϖ).KeepsNoRecord) ∧
+                1 / 4 ≤ CollisionMemory.doubleEncryptionAdvantage A
+'CollisionMemory.switching_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.SwitchingAttained : Prop :=
+∃ p > 0,
+  ∃ C,
+    ∀ (M s : ℕ) [inst : NeZero M],
+      2 ≤ M →
+        1 ≤ s →
+          s ^ 3 ≤ M →
+            ∃ A,
+              A.Within ⌈C * √(↑M / ↑s)⌉₊ ⌈C * ↑s * Real.logb 2 ↑M⌉₊ ∧
+                A.KeepsNoRecord ∧
+                  p ≤ CollisionMemory.advantage A (CollisionMemory.randomPermutation (Fin M)) (unif (Fin M → Fin M)) ∧
+                    (Even M →
+                        p ≤
+                          CollisionMemory.advantage A (CollisionMemory.randomTwoToOne (Fin M))
+                            (CollisionMemory.randomPermutation (Fin M))) ∧
+                      A.Separates CollisionMemory.IsTwoToOne Function.Injective
+'CollisionMemory.covers_unitaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.CoversUnitaries : Prop :=
+∀ (X Y Out : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype Out] (A : Shared.Quantum.QueryAlgorithm (X × Y) Out) (S : ℕ),
+  Fintype.card ((X × Y) × A.Work) ≤ 2 ^ S →
+    ∃ B, B.Within A.queries S ∧ ∀ (f : X → Y) (E : Out → Prop), B.prob f E = A.prob (Shared.Quantum.standardOracle f) E
+'CollisionMemory.tradeoff_for_unitaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.TradeoffForUnitaries : Prop :=
+∀ p > 0,
+  CollisionMemory.Tradeoff 1 fun N x T S =>
+    ∃ M A,
+      A.queries ≤ T ∧
+        Fintype.card ((Fin M × Fin N) × A.Work) ≤ 2 ^ S ∧
+          p ≤
+            (unif (Fin M → Fin N)).ex fun f => A.prob (Shared.Quantum.standardOracle f) (CollisionMemory.IsCollision f)
+'CollisionMemory.covers_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.CoversParallel : Prop :=
+∀ (X Y Out : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Y] [inst_3 : DecidableEq Y]
+  [inst_4 : AddCommGroup Y] [inst_5 : Fintype Out] (w : ℕ) (A : Shared.Quantum.QueryAlgorithm (Fin w → X × Y) Out)
+  (S : ℕ),
+  Fintype.card ((Fin w → X × Y) × A.Work) ≤ 2 ^ S →
+    ∃ B,
+      B.Within A.queries S ∧
+        ∀ (f : X → Y) (E : Out → Prop),
+          B.prob (fun x => f ∘ x) E = A.prob (Shared.Quantum.parallel w (Shared.Quantum.standardOracle f)) E
+'CollisionMemory.covers_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.CoversChannels : Prop :=
+∀ (X Y Work Out : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Work] [inst_3 : DecidableEq Work]
+  [inst_4 : Fintype Out] (T S : ℕ) (U : X → Y → Shared.Quantum.Op Work) (ρ : Shared.Quantum.Op (X × Work))
+  (Φ : ℕ → Shared.Quantum.Op (X × Work) → Shared.Quantum.Op (X × Work)) (effect : Out → Shared.Quantum.Op (X × Work)),
+  Fintype.card (X × Work) ≤ 2 ^ S →
+    (∀ (j : X) (y : Y), Shared.Quantum.IsUnitary (U j y)) →
+      Shared.Quantum.IsDensity ρ →
+        (∀ (t : ℕ), Shared.Quantum.IsChannel (Φ t)) →
+          Shared.Quantum.IsPOVM effect →
+            ∃ B,
+              B.Within T S ∧
+                ∀ (f : X → Y) (o : Out),
+                  (B.prob f fun x => x = o) =
+                    Shared.Quantum.expectation (effect o)
+                      (CollisionMemory.runChannels ρ Φ (Shared.Quantum.controlled fun j => U j (f j)) T)
+'CollisionMemory.covers_printing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionMemory.CoversPrinting : Prop :=
+∀ (X Y Work : Type) [inst : Fintype X] [inst_1 : DecidableEq X] [inst_2 : Fintype Work] [inst_3 : DecidableEq Work]
+  (T S : ℕ) (U : X → Y → Shared.Quantum.Op Work) (ρ : Shared.Quantum.Op (X × Work))
+  (Φ : ℕ → Finset (X × X) → Shared.Quantum.Op (X × Work) → Shared.Quantum.Op (X × Work)),
+  Fintype.card (X × Work) ≤ 2 ^ S →
+    (∀ (j : X) (y : Y), Shared.Quantum.IsUnitary (U j y)) →
+      Shared.Quantum.IsDensity ρ →
+        (∀ (t : ℕ), Shared.Quantum.IsInstrument (Φ t)) →
+          ∃ B,
+            B.Within T S ∧
+              B.WriteOnly ∧
+                ∀ (f : X → Y) (o : Finset (X × X)),
+                  (B.prob f fun x => x = o) =
+                    (Matrix.trace
+                        (CollisionMemory.runPrinting ρ Φ (Shared.Quantum.controlled fun j => U j (f j)) T o)).re

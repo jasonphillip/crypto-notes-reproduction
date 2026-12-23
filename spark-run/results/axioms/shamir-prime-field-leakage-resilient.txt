@@ -1,0 +1,347 @@
+# lean exit status 0
+# theorems asked: 24
+'ShamirLeakage.one_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.OneBit : Prop :=
+∀ (α : ℝ),
+  0 < α →
+    ∀ (base : ℝ),
+      2 / Real.pi < base →
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (t : ℕ),
+            α * ↑n ≤ ↑t →
+              t ≤ n →
+                ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                  ShamirLeakage.ValidPoints z →
+                    ∀ (L : ShamirLeakage.Leakage (ZMod p) n 1) (s s' : ZMod p),
+                      (ShamirLeakage.shamir t z).advantage L s s' ≤ base ^ t
+'ShamirLeakage.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.Conjecture : Prop :=
+∀ (α : ℝ),
+  0 < α →
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (t : ℕ),
+        α * ↑n ≤ ↑t →
+          t ≤ n →
+            ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+              ShamirLeakage.ValidPoints z →
+                ∀ (L : ShamirLeakage.Leakage (ZMod p) n 1) (s s' : ZMod p),
+                  (ShamirLeakage.shamir t z).advantage L s s' < 0.64 ^ t
+'ShamirLeakage.logarithmically_many_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.LogarithmicallyManyBits : Prop :=
+∀ (α : ℝ),
+  0 < α →
+    ∃ c,
+      0 < c ∧
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (t m : ℕ),
+            α * ↑n ≤ ↑t →
+              t ≤ n →
+                1 ≤ m →
+                  ↑m ≤ c * Real.logb 2 ↑n →
+                    ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                      ShamirLeakage.ValidPoints z →
+                        ∀ (L : ShamirLeakage.Leakage (ZMod p) n m) (s s' : ZMod p),
+                          (ShamirLeakage.shamir t z).advantage L s s' ≤ Real.exp (-↑n ^ 0.9)
+'ShamirLeakage.local_leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.LocalLeakage : Prop :=
+∃ a,
+  ∀ (n t θ k d m : ℕ),
+    t ≤ n →
+      k + θ + 1 = t →
+        1 ≤ k →
+          9 * n ≤ d * k →
+            1 ≤ m →
+              ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                ShamirLeakage.ValidPoints z →
+                  (↑m * 2 ^ (a * d) ≤ Real.logb 2 ↑k →
+                      (ShamirLeakage.shamir t z).Resilient θ m (Real.exp (-↑k / 4 ^ m))) ∧
+                    ∀ (γ : ℝ),
+                      0 < γ →
+                        γ ≤ 1 →
+                          ↑m / γ * 2 ^ (a * d) ≤ Real.logb 2 ↑k →
+                            (ShamirLeakage.shamir t z).Resilient θ m ((ShamirLeakage.arcFactor m + γ) ^ k)
+'ShamirLeakage.constant_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.ConstantRatio : Prop :=
+∃ a,
+  ∀ (α : ℝ) (n t θ k m : ℕ),
+    0 < α →
+      t ≤ n →
+        k + θ + 1 = t →
+          α * ↑n ≤ ↑k →
+            1 ≤ m →
+              ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                ShamirLeakage.ValidPoints z →
+                  (↑m * 2 ^ (↑a / α) ≤ Real.logb 2 ↑n →
+                      (ShamirLeakage.shamir t z).Resilient θ m (Real.exp (-↑k / 4 ^ m))) ∧
+                    ∀ (γ : ℝ),
+                      0 < γ →
+                        γ ≤ 1 →
+                          ↑m / γ * 2 ^ (↑a / α) ≤ Real.logb 2 ↑n →
+                            (ShamirLeakage.shamir t z).Resilient θ m ((ShamirLeakage.arcFactor m + γ) ^ k)
+'ShamirLeakage.vanishing_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.VanishingRatio : Prop :=
+∃ a,
+  ∀ (n t θ k m : ℕ),
+    4 ≤ n →
+      t ≤ n →
+        k + θ + 1 = t →
+          ↑a * ↑n / Real.logb 2 (Real.logb 2 ↑n) ≤ ↑k →
+            1 ≤ m →
+              ↑m ≤ √(Real.logb 2 ↑n) / 2 →
+                ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                  ShamirLeakage.ValidPoints z → (ShamirLeakage.shamir t z).Resilient θ m (Real.exp (-↑k / 4 ^ m))
+'ShamirLeakage.adaptive_leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.AdaptiveLeakage : Prop :=
+∃ a,
+  ∀ (n t θ k d : ℕ) (C : ℝ),
+    t ≤ n →
+      k + θ + 1 = t →
+        1 ≤ k →
+          9 * n ≤ d * k →
+            1 ≤ C →
+              C * 2 ^ (a * d) ≤ Real.logb 2 ↑k →
+                ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                  ShamirLeakage.ValidPoints z →
+                    (ShamirLeakage.shamir t z).AdaptivelyResilient θ (C * ↑k) (4 * Real.exp (-↑k / (48 * 16 ^ C)))
+'ShamirLeakage.adaptive_constant_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.AdaptiveConstantRatio : Prop :=
+∀ (α : ℝ),
+  0 < α →
+    ∃ c,
+      0 < c ∧
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (t θ : ℕ),
+            ↑θ + α * ↑n ≤ ↑t →
+              t ≤ n →
+                ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                  ShamirLeakage.ValidPoints z →
+                    (ShamirLeakage.shamir t z).AdaptivelyResilient θ (c * ↑n * Real.logb 2 ↑n) (Real.exp (-↑n ^ 0.9))
+'ShamirLeakage.repair_bandwidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.RepairBandwidth : Prop :=
+∀ (α : ℝ),
+  0 < α →
+    ∃ c,
+      0 < c ∧
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (t : ℕ),
+            α * ↑n ≤ ↑t →
+              t ≤ n →
+                ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z₀ : ZMod p) (z : Fin n → ZMod p),
+                  Function.Injective z →
+                    (∀ (i : Fin n), z i ≠ z₀) →
+                      ∀ (A : ShamirLeakage.Adversary (ZMod p) n) (decode : List Bool → ZMod p),
+                        (∀ (f : Polynomial (ZMod p)),
+                            f.natDegree < t →
+                              ShamirLeakage.Adversary.shares (fun i => Polynomial.eval (z i) f) A = [] ∧
+                                decode (ShamirLeakage.Adversary.bits (fun i => Polynomial.eval (z i) f) A) =
+                                  Polynomial.eval z₀ f) →
+                          ∃ f,
+                            f.natDegree < t ∧
+                              c * ↑n * Real.logb 2 ↑n ≤
+                                ↑(ShamirLeakage.Adversary.bits (fun i => Polynomial.eval (z i) f) A).length
+'ShamirLeakage.product_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.ProductSets : Prop :=
+∃ a,
+  ∀ (n k d : ℕ) (C : ℝ),
+    1 ≤ k →
+      k ≤ n →
+        9 * n ≤ d * k →
+          1 ≤ C →
+            C * 2 ^ (a * d) ≤ Real.logb 2 ↑k →
+              ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+                n < p →
+                  ∀ (z v y : Fin n → ZMod p),
+                    Function.Injective z →
+                      (∀ (i : Fin n), v i ≠ 0) →
+                        ∀ (A : Fin n → Finset (ZMod p)),
+                          have density := ∏ i, ↑(A i).card / ↑p;
+                          2 ^ (-(C * ↑k)) ≤ density →
+                            |((ShamirLeakage.grsCoset k z v y).pr fun x => ∀ (i : Fin n), x i ∈ A i) - density| ≤
+                              Real.exp (-↑k / (3 * 16 ^ C)) * density
+'ShamirLeakage.polynomial_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.PolynomialIntersection : Prop :=
+∀ (α μ : ℝ),
+  0 < α →
+    0 < μ →
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+          n < p →
+            ∀ (z : Fin n → ZMod p),
+              Function.Injective z →
+                ∀ (A : Fin n → Finset (ZMod p)),
+                  (∀ (i : Fin n), μ * ↑p ≤ ↑(A i).card) →
+                    ∃ f, ↑f.natDegree < α * ↑n ∧ ∀ (i : Fin n), Polynomial.eval (z i) f ∈ A i
+'ShamirLeakage.above_one_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.AboveOneHalf : Prop :=
+∀ (α : ℝ) (m : ℕ),
+  1 / 2 < α →
+    1 ≤ m →
+      ∃ D,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (t : ℕ),
+            α * ↑n ≤ ↑t →
+              t ≤ n →
+                ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (z : Fin n → ZMod p),
+                  ShamirLeakage.ValidPoints z →
+                    ∀ (L : ShamirLeakage.Leakage (ZMod p) n m) (s s' : ZMod p),
+                      (ShamirLeakage.shamir t z).advantage L s s' ≤ ↑n ^ D * ShamirLeakage.arcFactor m ^ t
+'ShamirLeakage.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.Expansion : Prop :=
+∃ a, ∀ (d k : ℕ) (C : ℝ), 1 ≤ C → C * 2 ^ (a * d) ≤ Real.logb 2 ↑k → ShamirLeakage.ExpansionHolds d C k
+'ShamirLeakage.few_large_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.FewLargeRelations : Prop :=
+∃ a,
+  ∀ (d k : ℕ) (C : ℝ),
+    1 ≤ d →
+      1 ≤ C →
+        C * 2 ^ (a * d) ≤ Real.logb 2 ↑k →
+          ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (I : Finset (ZMod p)),
+            ShamirLeakage.IsConfiguration I d k →
+              ∀ (Ψ : ZMod p → Finset (ZMod p → ℂ)),
+                (∀ (z : ZMod p), ↑(Ψ z).card ≤ 2 ^ C) →
+                  (∀ (z : ZMod p), ∀ φ ∈ Ψ z, ∀ (x : ZMod p), ‖φ x‖ ≤ 1) →
+                    ∃ 𝓡,
+                      ↑𝓡.card ≤ Real.exp (↑k ^ (1 / 3)) ∧
+                        ∀ (ψ : ZMod p → ZMod p → ℂ), (∀ (z : ZMod p), ψ z ∈ Ψ z) → ShamirLeakage.ListsLarge 𝓡 C ψ
+'ShamirLeakage.few_long_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.FewLongRelations : Prop :=
+∃ a,
+  ∀ (n k d : ℕ) (C γ : ℝ),
+    1 ≤ k →
+      k ≤ n →
+        9 * n ≤ d * k →
+          1 ≤ C →
+            0 < γ →
+              γ ≤ 1 →
+                C / γ * 2 ^ (a * d) ≤ Real.logb 2 ↑k →
+                  ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+                    n < p →
+                      ∀ (z v y : Fin n → ZMod p),
+                        Function.Injective z →
+                          (∀ (i : Fin n), v i ≠ 0) →
+                            ∀ (B : Type) [inst_1 : Fintype B],
+                              ↑(Fintype.card B) ≤ 2 ^ C →
+                                ∀ (A : Fin n → B → Finset (ZMod p)),
+                                  ∃ r W,
+                                    ↑r ≤ Real.exp (↑k ^ (1 / 3)) ∧
+                                      (∀ (j : Fin r), (1 - γ) * ↑k ≤ ↑(W j).card) ∧
+                                        ∀ (b : Fin n → B),
+                                          have μ := fun i => ↑(A i (b i)).card / ↑p;
+                                          |((ShamirLeakage.grsCoset k z v y).pr fun x =>
+                                                  ∀ (i : Fin n), x i ∈ A i (b i)) -
+                                                ∏ i, μ i| ≤
+                                            2 ^ (-(C * ↑k)) +
+                                              ∑ j,
+                                                ∏ i,
+                                                  if i ∈ W j then
+                                                    min (μ i) (Real.sin (Real.pi * μ i) / Real.pi + 2 ^ (-(C / γ)))
+                                                  else μ i
+'ShamirLeakage.coset_leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.CosetLeakage : Prop :=
+∃ a,
+  ∀ (n k d m : ℕ),
+    1 ≤ k →
+      k ≤ n →
+        9 * n ≤ d * k →
+          1 ≤ m →
+            ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+              n < p →
+                ∀ (z v y : Fin n → ZMod p),
+                  Function.Injective z →
+                    (∀ (i : Fin n), v i ≠ 0) →
+                      ∀ (L : ShamirLeakage.Leakage (ZMod p) n m),
+                        have leak := fun x i => L i (x i);
+                        have Δ := 2 * statDist ((ShamirLeakage.grsCoset k z v y).map leak) (law leak);
+                        (↑m * 2 ^ (a * d) ≤ Real.logb 2 ↑k → Δ ≤ Real.exp (-↑k / 4 ^ m)) ∧
+                          ∀ (γ : ℝ),
+                            0 < γ →
+                              γ ≤ 1 → ↑m / γ * 2 ^ (a * d) ≤ Real.logb 2 ↑k → Δ ≤ (ShamirLeakage.arcFactor m + γ) ^ k
+'ShamirLeakage.reed_solomon_list_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.ReedSolomonListRecovery : Prop :=
+∀ (ρ ρ' : ℝ) (ℓ : ℕ),
+  0 < ρ →
+    ρ < ρ' →
+      ∃ D,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (I : Finset (ZMod p)),
+            I.card = n →
+              n < p →
+                ∀ (S : ZMod p → Finset (ZMod p)),
+                  (∀ (z : ZMod p), (S z).card ≤ ℓ) →
+                    ∀ (Φ : Finset (Polynomial (ZMod p))),
+                      (∀ g ∈ Φ, ↑g.natDegree ≤ ρ * ↑n ∧ ρ' * ↑n ≤ ↑{z ∈ I | Polynomial.eval z g ∈ S z}.card) →
+                        Φ.card ≤ n ^ D
+'ShamirLeakage.list_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.ListRecovery : Prop :=
+∀ (δ ℓ τ : ℝ) (D a b p : ℕ) [inst : Fact (Nat.Prime p)] (I : Finset (ZMod p)),
+  0 < δ →
+    δ ≤ 1 / 3 →
+      1 ≤ ℓ →
+        D = ⌈(2000 * ℓ / δ ^ 3) ^ (2 / δ)⌉₊ →
+          12 * D ^ 4 < I.card →
+            I.card < p →
+              ↑I.card / 2 ≤ τ →
+                (1 + 3 * δ) * (↑a + ↑b + 2 * ↑D) ≤ τ →
+                  ∀ (S : ZMod p → Finset (ZMod p)),
+                    (∀ (z : ZMod p), ↑(S z).card ≤ ℓ) →
+                      ∀ (Φ : Finset (Polynomial (ZMod p) × Polynomial (ZMod p))),
+                        (∀ φ ∈ Φ, ∀ φ' ∈ Φ, φ.1 * φ'.2 = φ'.1 * φ.2 → φ = φ') →
+                          (∀ φ ∈ Φ,
+                              φ.1.natDegree ≤ a ∧
+                                φ.2.natDegree ≤ b ∧
+                                  τ ≤
+                                    ↑{z ∈ I |
+                                          Polynomial.eval z φ.2 ≠ 0 ∧
+                                            Polynomial.eval z φ.1 / Polynomial.eval z φ.2 ∈ S z}.card) →
+                            Φ.card ≤ I.card ^ (7 * D)
+'ShamirLeakage.power_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.PowerRelations : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Finite F] (n t j : ℕ) (z : Fin n → F),
+  ShamirLeakage.ValidPoints z →
+    ∀ (T : Finset (Fin n)),
+      j * (t - 1) < T.card → ∃ w, ∀ (s : F), ∀ x ∈ (ShamirLeakage.shamir t z s).support, ∑ i ∈ T, w i * x i ^ j = s ^ j
+'ShamirLeakage.binary_fields_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.BinaryFieldsFail : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Finite F] [CharP F 2] (n t : ℕ),
+  1 ≤ t →
+    t ≤ n →
+      ∀ (z : Fin n → F),
+        ShamirLeakage.ValidPoints z →
+          ∀ (bit : F →+ ZMod 2), ∃ L, ∀ (s s' : F), bit s ≠ bit s' → (ShamirLeakage.shamir t z).advantage L s s' = 1
+'ShamirLeakage.base_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.BaseIsSharp : Prop :=
+∀ (n t p : ℕ) [inst : Fact (Nat.Prime p)],
+  1 ≤ t →
+    t ≤ n →
+      ∀ (z : Fin n → ZMod p),
+        ShamirLeakage.ValidPoints z → ∃ L s s', (2 / Real.pi) ^ t ≤ (ShamirLeakage.shamir t z).advantage L s s'
+'ShamirLeakage.logarithm_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.LogarithmIsSharp : Prop :=
+∀ (n t m p : ℕ) [inst : Fact (Nat.Prime p)],
+  1 ≤ t →
+    t ≤ n →
+      4 * t ≤ 2 ^ m →
+        ∀ (z : Fin n → ZMod p), ShamirLeakage.ValidPoints z → ∃ L s s', (ShamirLeakage.shamir t z).advantage L s s' = 1
+'ShamirLeakage.low_thresholds_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.LowThresholdsFail : Prop :=
+∀ (β ε : ℝ),
+  β < 1 →
+    0 < ε →
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (t : ℕ),
+          ↑t ≤ β * ↑n / Real.logb 2 ↑n →
+            ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+              p ≤ 2 * n →
+                ∀ (z : Fin n → ZMod p),
+                  ShamirLeakage.ValidPoints z →
+                    ∃ L, ∀ (s s' : ZMod p), s ≠ s' → 1 - ε ≤ (ShamirLeakage.shamir t z).advantage L s s'
+'ShamirLeakage.other_codes_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShamirLeakage.OtherCodesFail : Prop :=
+∀ (n t : ℕ),
+  1 ≤ t →
+    ↑t ≤ 6 / 10 ^ 7 * ↑n →
+      ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+        (n + 1).choose t + 1 < p →
+          ∃ code L,
+            ShamirLeakage.IsMDS code t ∧
+              ∀ x ∈ code, ∀ x' ∈ code, x 0 = 0 → x' 0 = ↑((p - 1) / 2) → ∃ i, L i (x i.succ) ≠ L i (x' i.succ)

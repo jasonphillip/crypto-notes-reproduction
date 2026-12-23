@@ -1,0 +1,129 @@
+# lean exit status 0
+# theorems asked: 14
+'UnconditionalEncryption.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.MainTheorem : Prop :=
+∃ c > 0,
+  ∃ S,
+    Complexity.PolyTime S ∧
+      ∀ (arity : ℕ),
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          (S n).size ≤ n ∧
+            (S n).PerfectlyCorrect ∧
+              (S n).Secure (↑n * Real.logb 2 ↑n ^ c) (2 ^ (-(↑n / Real.logb 2 ↑n))) ∧
+                (S n).QuantumSecure arity (↑n * Real.logb 2 ↑n ^ c) (2 ^ (-(↑n / Real.logb 2 ↑n)))
+'UnconditionalEncryption.tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.Tradeoff : Prop :=
+∃ S, ∃ c > 0, UnconditionalEncryption.HasGap S c
+'UnconditionalEncryption.lower_bound_is_unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.LowerBoundIsUnavoidable : Prop :=
+∀ (ℓ : ℕ → ℕ) (S : (n : ℕ) → UnconditionalEncryption.Scheme (ℓ n)),
+  Complexity.PolyTime S →
+    ∃ L ∈ Complexity.NP,
+      ∀ (n T : ℕ),
+        0 < ℓ n →
+          (S n).size ≤ n →
+            (S n).PerfectlyCorrect →
+              (S n).Secure (↑T) (1 / 4) → ¬Complexity.InSize Complexity.GateSet.binary (Complexity.atLength L n) T
+'UnconditionalEncryption.key_defeats_low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.KeyDefeatsLowDegree : Prop :=
+∀ (P : UnconditionalEncryption.Protocol) (h d : ℕ),
+  P.IsStandard h →
+    256 * d < P.N →
+      ∀ (A : P.Transcript → P.Table → ℝ),
+        (∀ (t : P.Transcript) (b : P.Table), |A t b| ≤ 1) →
+          (∀ (t : P.Transcript), Cube.DegreeLE (A t) d) →
+            |(unif (P.Table × P.Coins)).ex fun x =>
+                  match x with
+                  | (b, ω) => A (P.transcript b ω) b * bitSign (P.key b ω)| ≤
+              1 / 16
+'UnconditionalEncryption.few_lookups_are_cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.FewLookupsAreCheap : Prop :=
+∃ C,
+  ∀ (v w q : ℕ),
+    1 ≤ v →
+      q * v ^ 5 ≤ 2 ^ v →
+        Complexity.HasCirc
+          (fun x i =>
+            match x, i with
+            | (database, address), i => database (address i))
+          (C * (2 ^ v * w))
+'UnconditionalEncryption.construction_is_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.ConstructionIsSmall : Prop :=
+∃ S,
+  UnconditionalEncryption.IsTheConstruction S ∧
+    (Complexity.PolyTime fun a => S a.1 a.2) ∧
+      ∃ C,
+        UnconditionalEncryption.ForLargeRatios fun n ℓ =>
+          (S n ℓ).size ≤ n ∧ (S n ℓ).size ≤ C * (S n ℓ).pkLength ∧ (S n ℓ).PerfectlyCorrect
+'UnconditionalEncryption.construction_is_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.ConstructionIsSecure : Prop :=
+∃ c > 0,
+  ∀ (S : ℕ → (ℓ : ℕ) → UnconditionalEncryption.Scheme ℓ),
+    UnconditionalEncryption.IsTheConstruction S →
+      ∀ (arity : ℕ),
+        UnconditionalEncryption.ForLargeRatios fun n ℓ =>
+          (S n ℓ).Secure ((↑n / ↑ℓ) ^ c * ↑n) (1 / 2 ^ ℓ) ∧ (S n ℓ).QuantumSecure arity ((↑n / ↑ℓ) ^ c * ↑n) (1 / 2 ^ ℓ)
+'UnconditionalEncryption.broken_by_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.BrokenByCircuits : Prop :=
+∀ (S : ℕ → (ℓ : ℕ) → UnconditionalEncryption.Scheme ℓ),
+  UnconditionalEncryption.IsTheConstruction S →
+    ∃ C,
+      UnconditionalEncryption.ForLargeRatios fun n ℓ =>
+        have S := S n ℓ;
+        ∃ eve,
+          ↑(UnconditionalEncryption.gates eve) ≤ C * (↑n / ↑ℓ) ^ (1 / 400) * ↑n ∧
+            ∀ (x : UnconditionalEncryption.Str S.genCoins) (m : UnconditionalEncryption.Str ℓ)
+              (y : UnconditionalEncryption.Str S.encCoins),
+              eve.run (Sum.elim (S.publicKey x) (S.encrypt (S.publicKey x) m y)) = m
+'UnconditionalEncryption.exponent_at_most' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.ExponentAtMost : Prop :=
+∀ (S : ℕ → (ℓ : ℕ) → UnconditionalEncryption.Scheme ℓ),
+  UnconditionalEncryption.IsTheConstruction S →
+    ∀ c > 1 / 400, UnconditionalEncryption.ForLargeRatios fun n ℓ => ¬(S n ℓ).Secure ((↑n / ↑ℓ) ^ c * ↑n) (1 / 4)
+'UnconditionalEncryption.reuse_closes_the_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.ReuseClosesTheGap : Prop :=
+∀ (S : ℕ → (ℓ : ℕ) → UnconditionalEncryption.Scheme ℓ),
+  UnconditionalEncryption.IsTheConstruction S →
+    ∃ C,
+      UnconditionalEncryption.ForLargeRatios fun n ℓ =>
+        have S := S n ℓ;
+        ∃ t prepare decrypt,
+          (∀ (x : UnconditionalEncryption.Str S.genCoins) (m : UnconditionalEncryption.Str ℓ)
+              (y : UnconditionalEncryption.Str S.encCoins),
+              decrypt.run (Sum.elim (prepare.run (S.publicKey x)) (S.encrypt (S.publicKey x) m y)) = m) ∧
+            ∀ (E : Complexity.Netlist (Fin S.pkLength ⊕ Fin ℓ ⊕ Fin S.encCoins) (Fin S.ctLength)),
+              (∀ (x : UnconditionalEncryption.Str S.genCoins) (m : Fin ℓ → Complexity.F2)
+                  (y : Fin S.encCoins → Complexity.F2),
+                  E.run (Sum.elim (S.publicKey x) (Sum.elim m y)) = S.encrypt (S.publicKey x) m y) →
+                ↑(UnconditionalEncryption.gates prepare) ≤
+                    C * (↑n / ↑ℓ) ^ (1 / 400) * ↑(UnconditionalEncryption.gates E) ∧
+                  (↑n / ↑ℓ) ^ (1 / 20) * ↑(UnconditionalEncryption.gates decrypt) ≤ ↑(UnconditionalEncryption.gates E)
+'UnconditionalEncryption.starting_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.StartingSize : Prop :=
+∀ (n ℓ w : ℕ),
+  ↑n / ↑ℓ ≤ Real.logb 2 ↑n →
+    1 < w →
+      UnconditionalEncryption.IsWordLength n ℓ (UnconditionalEncryption.maxWordLength n ℓ) w → 2 ^ 5200 ≤ Real.logb 2 ↑n
+'UnconditionalEncryption.broken_by_RAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.BrokenByRAM : Prop :=
+∃ program,
+  ∀ (c₀ : ℕ),
+    ∃ C,
+      UnconditionalEncryption.ForLargeRatios fun n ℓ =>
+        ∀ (D : UnconditionalEncryption.Design ℓ),
+          D.IsStandard c₀ n (UnconditionalEncryption.maxWordLength n ℓ) →
+            Complexity.len D.PublicKey ≤ n ∧
+              ∀ (pad : Complexity.Netlist (Fin D.k) (Fin ℓ)),
+                UnconditionalEncryption.gates pad ≤ c₀ * ℓ →
+                  (∀ (κ : Fin D.k → Complexity.F2), pad.run κ = D.G.mulVec κ) →
+                    ∀ (x : D.GenCoins) (m : UnconditionalEncryption.Str ℓ) (γ : D.EncCoins),
+                      program.Outputs (C * Nat.log 2 n) (D.input pad (D.publicKey x) (D.encrypt (D.publicKey x) m γ)) []
+                        (UnconditionalEncryption.words m) (C * Complexity.len D.PublicKey)
+'UnconditionalEncryption.channels_add_no_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.ChannelsAddNoPower : Prop :=
+∀ (ℓ arity : ℕ) (S : UnconditionalEncryption.Scheme ℓ) (T ε : ℝ),
+  S.QuantumSecure (3 * arity) T ε →
+    ∀ (A : UnconditionalEncryption.ChannelAdversary S arity), ↑A.size ≤ T → A.advantage ≤ ε
+'UnconditionalEncryption.wires_add_no_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+def UnconditionalEncryption.WiresAddNoPower : Prop :=
+∀ (ℓ : ℕ) (S : UnconditionalEncryption.Scheme ℓ) (T ε : ℝ), S.QuantumSecure 12 T ε → S.WiredSecure T ε

@@ -1,0 +1,161 @@
+# 2026-12-23T00:55:09Z  check.py shamir-prime-field-leakage-resilient  JOBS=4
+OK Shared.Algebra.Polynomial.Taylor 3s
+OK ShamirLeakage.Background.Counting 4s
+OK ShamirLeakage.Background.Mean 4s
+OK ShamirLeakage.ListRecovery.Simplex 5s
+OK ShamirLeakage.ListRecovery.Taylor 3s
+OK Shared.Algebra.MvPolynomial.Derivative 4s
+OK ShamirLeakage.Background.RandomPoly 3s
+OK ShamirLeakage.Definitions.Relations 3s
+OK ShamirLeakage.ListRecovery.HiddenDerivatives 5s
+OK ShamirLeakage.ListRecovery.Separant 4s
+OK Shared.Algebra.MvPolynomial.Dimension 4s
+OK ShamirLeakage.Definitions.Leakage 3s
+OK ShamirLeakage.ListRecovery.Triangular 3s
+OK ShamirLeakage.Background.Fourier 3s
+OK ShamirLeakage.Statements 3s
+OK Shared.Algebra.Additive.Sumsets 3s
+OK ShamirLeakage.Relations.Orthogonal 3s
+OK ShamirLeakage.ListRecovery.Ansatz 9s
+OK ShamirLeakage.Background.Weyl 4s
+OK ShamirLeakage.ListRecovery.Elimination 4s
+OK ShamirLeakage.ListRecovery.Interpolation 4s
+OK ShamirLeakage.Affine.Dilates 5s
+OK Shared.Algebra.Additive.BalogSzemerediGowers 8s
+OK ShamirLeakage.ListRecovery.RationalFunctions 4s
+OK ShamirLeakage.ListRecovery.Pade 4s
+OK ShamirLeakage.Affine.Statement 2s
+OK ShamirLeakage.Relations.Basic 4s
+OK ShamirLeakage.Affine.Counting 3s
+OK ShamirLeakage.ListRecovery 5s
+OK ShamirLeakage.Background.LargeK 5s
+OK ShamirLeakage.Relations.Linear 3s
+OK ShamirLeakage.Affine.Quadruples 4s
+OK ShamirLeakage.Relations.Few 4s
+OK ShamirLeakage.Background.Differencing 4s
+OK ShamirLeakage.Affine.Pieces 4s
+OK ShamirLeakage.Affine.Spread 4s
+OK ShamirLeakage.Relations.Count 5s
+OK ShamirLeakage.Relations.Term 4s
+OK ShamirLeakage.Relations.Bias 5s
+OK ShamirLeakage.Inverse.Directions 4s
+OK ShamirLeakage.Relations.Correct 3s
+OK ShamirLeakage.Affine.Codes 3s
+OK ShamirLeakage.Background.Spectrum 4s
+OK ShamirLeakage.Inverse.Slopes 4s
+OK ShamirLeakage.Relations.SmallModulus 4s
+OK ShamirLeakage.Affine 5s
+OK Shared.Probability.Concentration.Moments 4s
+OK ShamirLeakage.Inverse.Pair 4s
+OK ShamirLeakage.Inverse.Statement 3s
+OK ShamirLeakage.Inverse.Local 4s
+OK ShamirLeakage.Inverse.Fit 4s
+OK ShamirLeakage.Inverse.FewPairs 5s
+OK ShamirLeakage.Inverse.Descent 4s
+OK ShamirLeakage.Expansion.OneRelation 6s
+OK ShamirLeakage.Expansion.Split 7s
+OK ShamirLeakage.Relations.Large 5s
+OK ShamirLeakage.Inverse.Cover 4s
+OK ShamirLeakage.Inverse.LinearTerms 6s
+OK ShamirLeakage.Expansion.Separate 4s
+OK ShamirLeakage.Inverse.SelectPair 5s
+OK ShamirLeakage.Leakage.Sine 7s
+OK ShamirLeakage.Leakage.Fading 5s
+OK ShamirLeakage.Expansion.FromInverse 5s
+OK ShamirLeakage.Inverse 5s
+OK ShamirLeakage.Leakage.Arc 5s
+OK ShamirLeakage.Attacks.OtherCodes.Forms 4s
+OK ShamirLeakage.Leakage.Cosets 3s
+OK ShamirLeakage.Expansion 3s
+OK ShamirLeakage.Attacks.OtherCodes.Subcode 3s
+OK ShamirLeakage.Attacks.Relations 4s
+OK ShamirLeakage.AboveOneHalf.Weights 4s
+OK ShamirLeakage.Leakage.LongTerms 5s
+OK ShamirLeakage.Attacks.OtherCodes.Separation 9s
+OK ShamirLeakage.Leakage.DecisionTrees 5s
+OK ShamirLeakage.Attacks.Certain 4s
+OK ShamirLeakage.Leakage.Estimate 4s
+OK ShamirLeakage.Attacks.OtherCodes 5s
+OK ShamirLeakage.Sanity.Sharing 5s
+OK ShamirLeakage.AboveOneHalf.Terms 5s
+OK ShamirLeakage.Leakage.ProductSets 5s
+OK ShamirLeakage.Leakage.Local 6s
+OK ShamirLeakage.Sanity.Relations 5s
+OK ShamirLeakage.Leakage.Adaptive 5s
+OK ShamirLeakage.Sanity.Leakage 8s
+OK ShamirLeakage.Leakage.ManyParties 5s
+OK ShamirLeakage.Attacks.LowThresholds 4s
+OK ShamirLeakage.Attacks.HalfCircle 5s
+OK ShamirLeakage.Leakage.Ratios 6s
+OK ShamirLeakage.Leakage.Repair 4s
+OK ShamirLeakage.AboveOneHalf 4s
+OK ShamirLeakage.Leakage.Headline 5s
+OK ShamirLeakage.Leakage.Intersection 3s
+OK ShamirLeakage.Main 3s
+built 138 of 138 modules
+OK ShamirLeakage.Definitions.Relations 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Algebra.Codes.Defs 3s
+OK ShamirLeakage.Definitions.Leakage 3s
+OK ShamirLeakage.Statements 4s
+built 6 of 6 modules
+TRUSTED 3 files, 395 lines
+LIBRARY 3 files, 384 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS ShamirLeakage.one_bit : ShamirLeakage.OneBit (1621 declarations replayed)
+PASS ShamirLeakage.conjecture : ShamirLeakage.Conjecture (2 declarations replayed)
+PASS ShamirLeakage.logarithmically_many_bits : ShamirLeakage.LogarithmicallyManyBits (3 declarations replayed)
+PASS ShamirLeakage.local_leakage : ShamirLeakage.LocalLeakage (0 declarations replayed)
+PASS ShamirLeakage.constant_ratio : ShamirLeakage.ConstantRatio (4 declarations replayed)
+PASS ShamirLeakage.vanishing_ratio : ShamirLeakage.VanishingRatio (4 declarations replayed)
+PASS ShamirLeakage.adaptive_leakage : ShamirLeakage.AdaptiveLeakage (52 declarations replayed)
+PASS ShamirLeakage.adaptive_constant_ratio : ShamirLeakage.AdaptiveConstantRatio (2 declarations replayed)
+PASS ShamirLeakage.repair_bandwidth : ShamirLeakage.RepairBandwidth (6 declarations replayed)
+PASS ShamirLeakage.product_sets : ShamirLeakage.ProductSets (0 declarations replayed)
+PASS ShamirLeakage.polynomial_intersection : ShamirLeakage.PolynomialIntersection (5 declarations replayed)
+PASS ShamirLeakage.above_one_half : ShamirLeakage.AboveOneHalf (41 declarations replayed)
+PASS ShamirLeakage.expansion : ShamirLeakage.Expansion (0 declarations replayed)
+PASS ShamirLeakage.few_large_relations : ShamirLeakage.FewLargeRelations (0 declarations replayed)
+PASS ShamirLeakage.few_long_relations : ShamirLeakage.FewLongRelations (0 declarations replayed)
+PASS ShamirLeakage.coset_leakage : ShamirLeakage.CosetLeakage (0 declarations replayed)
+PASS ShamirLeakage.reed_solomon_list_recovery : ShamirLeakage.ReedSolomonListRecovery (0 declarations replayed)
+PASS ShamirLeakage.list_recovery : ShamirLeakage.ListRecovery (0 declarations replayed)
+PASS ShamirLeakage.power_relations : ShamirLeakage.PowerRelations (7 declarations replayed)
+PASS ShamirLeakage.binary_fields_fail : ShamirLeakage.BinaryFieldsFail (8 declarations replayed)
+PASS ShamirLeakage.base_is_sharp : ShamirLeakage.BaseIsSharp (24 declarations replayed)
+PASS ShamirLeakage.logarithm_is_sharp : ShamirLeakage.LogarithmIsSharp (7 declarations replayed)
+PASS ShamirLeakage.low_thresholds_fail : ShamirLeakage.LowThresholdsFail (15 declarations replayed)
+PASS ShamirLeakage.other_codes_fail : ShamirLeakage.OtherCodesFail (77 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.exists_validPoints_iff (3 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.exists_small_prime (2 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.advantage_eq_one_of_point_zero (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.shamir_eq_conditioned [1 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.shares_uniform (5 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.five_parties (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.arcFactor_one (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.exists_additive_bit (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.vanishing_ratio_applies (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Resilience.eventually_ample [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.resilient_of_adaptivelyResilient (15 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.not_resilient (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.not_adaptivelyResilient (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.exists_repair (2 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.exists_codeword (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.massey_threshold [1 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.exists_massey_eq_shamir [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShamirLeakage.Sanity.massey_advantage_eq_one [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.Relation.sum_eq (1 declarations replayed)
+PROOF-ONLY ShamirLeakage.exists_exact_relation (4 declarations replayed)
+PROOF-ONLY ShamirLeakage.lower_degree_is_not_enough (7 declarations replayed)
+PROOF-ONLY ShamirLeakage.exists_relation_with_modulus [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY ShamirLeakage.Relation.term_trivial [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShamirLeakage.Relation.Equivalent.trans (0 declarations replayed)
+PROOF-ONLY ShamirLeakage.Relation.Equivalent.term_eq (0 declarations replayed)
+PROOF-ONLY ShamirLeakage.Relation.far_of_not_equivalent (0 declarations replayed)
+PROOF-ONLY ShamirLeakage.expansion_at_constant_rate (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 2e7dbd866ba8716f passed

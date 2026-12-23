@@ -1,0 +1,72 @@
+# 2026-12-23T01:01:19Z  check.py adaptive-coin-flipping-bound  JOBS=4
+OK AdaptiveCoinFlipping.Definitions 3s
+OK Shared.Probability.Measure.Definitions 4s
+OK AdaptiveCoinFlipping.Value 3s
+OK AdaptiveCoinFlipping.Forcing 5s
+OK AdaptiveCoinFlipping.Statements 5s
+OK Shared.Probability.Measure.Measurable 4s
+OK Shared.Probability.Gaussian.Definitions 4s
+OK AdaptiveCoinFlipping.Tilt 4s
+OK AdaptiveCoinFlipping.Attack 5s
+OK Shared.Probability.Measure.Integral 4s
+OK AdaptiveCoinFlipping.Examples.Polls 4s
+OK AdaptiveCoinFlipping.Model 4s
+OK AdaptiveCoinFlipping.Suspicion 4s
+OK Shared.Probability.Measure.Product 4s
+OK Shared.Probability.Measure.Calculus 3s
+OK AdaptiveCoinFlipping.Tails 3s
+OK Shared.Probability.Measure.Pi 4s
+OK AdaptiveCoinFlipping.Heads 5s
+OK AdaptiveCoinFlipping.Examples.Veto 5s
+OK Shared.Probability.Gaussian.Density 6s
+OK Shared.Probability.Measure.Growth 5s
+OK AdaptiveCoinFlipping.Main 6s
+OK AdaptiveCoinFlipping.Sanity 4s
+OK AdaptiveCoinFlipping.Order 5s
+OK AdaptiveCoinFlipping.PrivateCoins 4s
+OK Shared.Probability.Gaussian.Basic 6s
+OK Shared.Probability.Gaussian.Vector 4s
+OK Shared.Probability.Gaussian.Linear 6s
+OK Shared.Probability.Gaussian.CentralLimit 5s
+OK AdaptiveCoinFlipping.Examples.Margin 3s
+OK AdaptiveCoinFlipping.Examples.Majority 5s
+OK AdaptiveCoinFlipping 3s
+built 58 of 58 modules
+OK Shared.Probability.Definitions 4s
+OK AdaptiveCoinFlipping.Definitions 3s
+OK AdaptiveCoinFlipping.Statements 3s
+built 3 of 3 modules
+TRUSTED 2 files, 241 lines
+LIBRARY 1 files, 202 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS AdaptiveCoinFlipping.main_theorem : AdaptiveCoinFlipping.MainTheorem (265 declarations replayed)
+PASS AdaptiveCoinFlipping.twelve_root_n : AdaptiveCoinFlipping.TwelveRootN (113 declarations replayed)
+PASS AdaptiveCoinFlipping.benOr_linial_conjecture : AdaptiveCoinFlipping.BenOrLinialConjecture (7 declarations replayed)
+PASS AdaptiveCoinFlipping.majority_best_attack : AdaptiveCoinFlipping.MajorityBestAttack (52 declarations replayed)
+PASS AdaptiveCoinFlipping.majority_limit : AdaptiveCoinFlipping.MajorityLimit (121 declarations replayed)
+PASS AdaptiveCoinFlipping.majority_withstands : AdaptiveCoinFlipping.MajorityWithstands (7 declarations replayed)
+PASS AdaptiveCoinFlipping.majority_ninety_nine_percent : AdaptiveCoinFlipping.MajorityNinetyNinePercent (34 declarations replayed)
+PASS AdaptiveCoinFlipping.dependence_on_epsilon : AdaptiveCoinFlipping.DependenceOnEpsilon (7 declarations replayed)
+PASS AdaptiveCoinFlipping.veto_is_one_sided : AdaptiveCoinFlipping.VetoIsOneSided (33 declarations replayed)
+PASS AdaptiveCoinFlipping.no_corruptions : AdaptiveCoinFlipping.NoCorruptions (2 declarations replayed)
+PASS AdaptiveCoinFlipping.elections_fail : AdaptiveCoinFlipping.ElectionsFail (5 declarations replayed)
+PASS AdaptiveCoinFlipping.main_theorem_private_coins : AdaptiveCoinFlipping.MainTheoremPrivateCoins (38 declarations replayed)
+PASS AdaptiveCoinFlipping.honest_round : AdaptiveCoinFlipping.HonestRound (5 declarations replayed)
+PASS AdaptiveCoinFlipping.coins_do_not_help : AdaptiveCoinFlipping.CoinsDoNotHelp (2 declarations replayed)
+PASS AdaptiveCoinFlipping.order_does_not_help : AdaptiveCoinFlipping.OrderDoesNotHelp (8 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.canForce_tails [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.exists_steering [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.canForce_heads [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.Steering.invariant [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.Attack.canForce [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.PrivateCoinProtocol.outcome_memoryless [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.impossible_messages_are_barred [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.veto_withstands_zero_not_one (1 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.order_can_follow_the_votes (1 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.private_no_corruptions (1 declarations replayed)
+PROOF-ONLY AdaptiveCoinFlipping.private_coins_persist [1 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main e8a0e3cc6d9543ac passed

@@ -1,0 +1,208 @@
+# 2026-12-23T00:49:39Z  check.py simple-tractable-csp-algorithm  JOBS=4
+OK Shared.Complexity.Bits.Strings 3s
+OK Shared.Complexity.PolyTime.Machine.Poly 3s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.PolyTime.Calculus.Algebra 4s
+OK Shared.Complexity.PolyTime.Machine.TM2 3s
+OK Shared.Complexity.Machines.Basic 3s
+OK Shared.Complexity.PolyTime.Calculus.Finset 4s
+OK Shared.Complexity.Bits.Renaming 3s
+OK Shared.Complexity.PolyTime.Machine.Stacks 4s
+OK Shared.Complexity.Machines.StackMachine 3s
+OK Shared.Complexity.PolyTime.Calculus.Strings 4s
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Complexity.PolyTime.Machine.Compile 4s
+OK Shared.Complexity.PolyTime.Bits.Positions 3s
+OK Shared.Algebra.Graphs.Basic 3s
+OK Shared.Complexity.Machines.Commands 4s
+OK Shared.Algebra.Graphs.MultigraphDefs 3s
+OK Shared.Algebra.Graphs.Walks 3s
+OK Shared.Complexity.PolyTime.Bits.Affine 4s
+OK Shared.Complexity.Machines.Terms 6s
+OK Shared.Complexity.PolyTime.Search.Numbering 4s
+OK Shared.Complexity.Machines.Simulation 3s
+OK Shared.Complexity.PolyTime.Bits.Space 3s
+OK Shared.Complexity.Circuit.GateGraph 3s
+OK Shared.Complexity.PolyTime.Calculus.Parse 3s
+OK Shared.Algebra.Graphs.Multigraph 4s
+OK Shared.Complexity.PolyTime.Circuit.Gates 3s
+OK TractableCSP.Definitions 3s
+OK Shared.Complexity.PolyTime.Bridge 3s
+OK Shared.Complexity.PolyTime.Attr 0s
+OK Shared.Complexity.PolyTime.Circuit.GateGraph 3s
+OK Shared.Complexity.Classes.Recognized 3s
+OK Shared.Complexity.PolyTime.Facts 3s
+OK Shared.Complexity.PolyTime.Calculus.Tagged 4s
+OK Shared.Complexity.PolyTime.Circuit.Cells 4s
+OK Shared.Algebra.Graphs.Mixing 5s
+OK Shared.Complexity.PolyTime.Machine.Symbols 3s
+OK TractableCSP.Algebras 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreLists 4s
+OK Shared.Complexity.PolyTime.Machine.Locality 4s
+OK TractableCSP.PGroups.Degree 3s
+OK TractableCSP.Tables 5s
+OK Shared.Complexity.Classes.Membership 4s
+OK Shared.Algebra.Graphs.Families 7s
+OK Shared.Complexity.PolyTime.Machine.StacksIn 3s
+OK Shared.Complexity.PolyTime.Tactic 4s
+OK Shared.Complexity.PolyTime.Machine.PolyBd 3s
+OK TractableCSP.TaylorAlgebras.Absorption 4s
+OK TractableCSP.StableFamilies 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreNumbers 4s
+OK Shared.Complexity.PolyTime.Machine.Gates 4s
+OK TractableCSP.PartialAssignments 3s
+OK Shared.Complexity.Classes.Witness 4s
+OK TractableCSP.PGroups 6s
+OK Shared.Complexity.PolyTime.Circuit.GateAdvice 3s
+OK TractableCSP.Algorithm.Pseudodistributions 5s
+OK Shared.Complexity.PolyTime.Machine.Circuit 3s
+OK Shared.Algebra.Graphs.Margulis 7s
+OK TractableCSP.RankLogic.Ranks 3s
+OK TractableCSP.RankLogic.Definitions 3s
+OK TractableCSP.Multisorted 3s
+OK Shared.Complexity.PolyTime.Calculus.Matrix 3s
+OK Shared.Complexity.PolyTime.Circuit.Netlist 3s
+OK TractableCSP.TaylorAlgebras.Quotients 4s
+OK TractableCSP.Deletion 3s
+OK TractableCSP.AffineCase.Terms 4s
+OK TractableCSP.AffineCase.Permutations 3s
+OK TractableCSP.Iteration 4s
+OK TractableCSP.RankLogic.Definable 4s
+OK TractableCSP.Algorithm 3s
+OK Shared.ProofSystems.CNF 0s
+OK TractableCSP.Votes 4s
+OK TractableCSP.AffineCase 4s
+OK Shared.Complexity.Machines.Time 4s
+OK TractableCSP.TaylorAlgebras 5s
+OK Shared.Complexity.Circuit.Verifier 3s
+OK TractableCSP.Polymorphisms 3s
+OK Shared.Complexity.Definitions.Satisfiability 2s
+OK Shared.Algebra.Graphs.Expanders 3s
+OK TractableCSP.Induction.ListOfAlgebras 3s
+OK TractableCSP.Statements 3s
+OK Shared.Complexity.PolyTime.Search.Graphs 3s
+OK Shared.Complexity.PolyTime.Search.Elimination 5s
+OK TractableCSP.Siggers.Walks 4s
+OK Shared.Complexity.Circuit.CookLevin 4s
+OK TractableCSP.Languages 3s
+OK TractableCSP.Hardness.Core 4s
+OK TractableCSP.SumOfRows 4s
+OK TractableCSP.UnaryPolymorphism 4s
+OK TractableCSP.RankLogic.Isomorphisms 3s
+OK TractableCSP.RankLogic.System 4s
+OK TractableCSP.RankLogic.Codes 6s
+OK TractableCSP.Induction.Retraction 3s
+OK TractableCSP.RunningTime.LinearSystem 4s
+OK TractableCSP.Hardness.Positions 3s
+OK TractableCSP.LichterPago.LocalDistributions 4s
+OK Shared.Algebra.Graphs.CubicExpanders 6s
+OK TractableCSP.RunningTime.Constraints 3s
+OK TractableCSP.Bits 6s
+OK TractableCSP.Hardness.Identifying 3s
+OK TractableCSP.Siggers 4s
+OK TractableCSP.LichterPago.Statements 3s
+OK TractableCSP.Induction 4s
+OK TractableCSP.Hardness 4s
+OK TractableCSP.RankLogic 5s
+OK TractableCSP.RunningTime 8s
+OK TractableCSP.LichterPago.Tseitin 6s
+OK TractableCSP.RankLogic.PolynomialTime 3s
+OK TractableCSP.Main 3s
+OK TractableCSP.GlobalSections 4s
+OK TractableCSP.LichterPago 6s
+OK TractableCSP.Examples 6s
+built 147 of 147 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK TractableCSP.Definitions 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK TractableCSP.RankLogic.Definitions 3s
+OK TractableCSP.LichterPago.Statements 3s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK TractableCSP.Statements 2s
+built 9 of 9 modules
+TRUSTED 4 files, 344 lines
+LIBRARY 5 files, 480 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS TractableCSP.main_theorem : TractableCSP.MainTheorem (605 declarations replayed)
+PASS TractableCSP.explicit_level : TractableCSP.ExplicitLevel (0 declarations replayed)
+PASS TractableCSP.level_three_for_bits : TractableCSP.LevelThreeForBits (31 declarations replayed)
+PASS TractableCSP.running_time : TractableCSP.RunningTime (950 declarations replayed)
+PASS TractableCSP.polynomial_time : TractableCSP.PolynomialTime (10 declarations replayed)
+PASS TractableCSP.dichotomy : TractableCSP.Dichotomy (624 declarations replayed)
+PASS TractableCSP.mistakes_cancel : TractableCSP.MistakesCancel (3 declarations replayed)
+PASS TractableCSP.weakening : TractableCSP.Weakening (2 declarations replayed)
+PASS TractableCSP.cohomological_corollary : TractableCSP.CohomologicalCorollary (2 declarations replayed)
+PASS TractableCSP.rank_logic_corollary : TractableCSP.RankLogicCorollary (150 declarations replayed)
+PASS TractableCSP.LichterPago.is_tractable : TractableCSP.LichterPago.IsTractable (28 declarations replayed)
+PASS TractableCSP.LichterPago.final_check_fooled : TractableCSP.LichterPago.FinalCheckFooled (260 declarations replayed)
+PASS TractableCSP.LichterPago.not_fooled : TractableCSP.LichterPago.NotFooled (0 declarations replayed)
+PROOF-ONLY TractableCSP.deletion_stops (0 declarations replayed)
+PROOF-ONLY TractableCSP.accepts_iff_exists_family (0 declarations replayed)
+PROOF-ONLY TractableCSP.multisorted_theorem [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.levelBound_bits (1 declarations replayed)
+PROOF-ONLY TractableCSP.twoSAT_tractable [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY TractableCSP.linearEquations_tractable [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TractableCSP.oneInThree_not_tractable [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY TractableCSP.twoSAT_in_P [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TractableCSP.oneInThree_np_complete [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TractableCSP.level_one_fails [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY TractableCSP.hasSolution_iff_hom [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY TractableCSP.structureOf_surjective (1 declarations replayed)
+PROOF-ONLY TractableCSP.Formula.holds_iff_of_isomorphic (4 declarations replayed)
+PROOF-ONLY TractableCSP.LichterPago.hasSolution_either (0 declarations replayed)
+PROOF-ONLY TractableCSP.Table.Supported.sum_mem [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.FitTogether.exists_weights [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.Accepts.exists_stable [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.Stable.accepts [12 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TractableCSP.Stable.extend [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.Stable.condition [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.Stable.image [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.MinimalCounterexample.subdirect_family [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.MinimalCounterexample.unary_injective [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.MinimalCounterexample.solvable [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.three_cases [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.tree_transitive [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.full_of_center [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.Rigid.exists_hom [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.Rigid.affine [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.shrinks_of_absorbing [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.shrinks_of_complete [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.voting [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.restrict_to_absorbing [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.choose_absorbing [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.SubdirectlyComplete.exists_vote [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.restrict_to_fiber [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.smaller_instance [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.PGroups.extends_to_solution [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.PGroups.degree_indicator [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.PGroups.descend [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.affine_case [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.AffineCase.exists_maltsev [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.AffineCase.list_injective [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.AffineCase.exists_cyclic [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.AffineCase.isPGroup_translations [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.AffineCase.card_le_two_pow (0 declarations replayed)
+PROOF-ONLY TractableCSP.accepts_definable (0 declarations replayed)
+PROOF-ONLY TractableCSP.np_complete (0 declarations replayed)
+PROOF-ONLY TractableCSP.allEquations_tractable [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TractableCSP.smaller_primes_fail [1 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY TractableCSP.taylor_is_needed [3 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY TractableCSP.equationsOnBits_not_tractable [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY TractableCSP.prime_solves_its_powers [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TractableCSP.Formula.polyDecidable (26 declarations replayed)
+PROOF-ONLY TractableCSP.Tractable.exists_arity_four (0 declarations replayed)
+PROOF-ONLY TractableCSP.Bits.classification [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.LichterPago.exists_deceptive_system [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TractableCSP.exists_stage_iff (0 declarations replayed)
+PROOF-ONLY TractableCSP.Multisorted.Solvable.exists_stableFor [30 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY TractableCSP.cycle_stable [36 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY TractableCSP.extendable_iff_section [1 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY TractableCSP.cohomologicalAccepts_iff_sections [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TractableCSP.sections_decide [2 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all 882f4d2e8dd9357a passed

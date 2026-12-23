@@ -1,0 +1,88 @@
+# 2026-12-23T01:02:54Z  check.py hypercube-slicing-lower-bound  JOBS=4
+OK HypercubeSlicing.Background.Pairing 3s
+OK HypercubeSlicing.Definitions 3s
+OK HypercubeSlicing.Statements 3s
+OK HypercubeSlicing.Background.Hyperplanes 4s
+OK HypercubeSlicing.Slicing.Exponents 4s
+OK HypercubeSlicing.Slicing.Influence 3s
+OK HypercubeSlicing.Parity.Threshold 4s
+OK HypercubeSlicing.Logarithm 4s
+OK HypercubeSlicing.Constructions 5s
+OK HypercubeSlicing.Slicing.Experiment 3s
+OK HypercubeSlicing.Parity.UsualCircuit 3s
+OK HypercubeSlicing.Slicing.SlicedOnce 3s
+OK HypercubeSlicing.Slicing.HiddenEdges 4s
+OK HypercubeSlicing.Slicing.SmallSpread 4s
+OK HypercubeSlicing.Slicing 4s
+OK HypercubeSlicing.SlicingNumber 4s
+OK HypercubeSlicing.Geometry 4s
+OK HypercubeSlicing.Parity 5s
+OK HypercubeSlicing.Parity.GatesAndWires 3s
+OK HypercubeSlicing.Examples 3s
+OK HypercubeSlicing 2s
+built 49 of 49 modules
+OK Shared.Complexity.Definitions.Formula 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.BooleanMeasures 4s
+OK Shared.Probability.Fourier.Definitions 2s
+OK HypercubeSlicing.Definitions 2s
+OK HypercubeSlicing.Statements 3s
+built 7 of 7 modules
+TRUSTED 2 files, 168 lines
+LIBRARY 5 files, 479 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS HypercubeSlicing.vertex_on_few_sliced_edges : HypercubeSlicing.VertexOnFewSlicedEdges (310 declarations replayed)
+PASS HypercubeSlicing.many_hyperplanes_needed : HypercubeSlicing.ManyHyperplanesNeeded (9 declarations replayed)
+PASS HypercubeSlicing.vertex_on_few_affinely_sliced_edges : HypercubeSlicing.VertexOnFewAffinelySlicedEdges (22 declarations replayed)
+PASS HypercubeSlicing.many_affine_hyperplanes_needed : HypercubeSlicing.ManyAffineHyperplanesNeeded (5 declarations replayed)
+PASS HypercubeSlicing.every_vertex_on_many_sliced_edges : HypercubeSlicing.EveryVertexOnManySlicedEdges (6 declarations replayed)
+PASS HypercubeSlicing.slicing_number_bounds : HypercubeSlicing.SlicingNumberBounds (22 declarations replayed)
+PASS HypercubeSlicing.exponent_is_one : HypercubeSlicing.ExponentIsOne (56 declarations replayed)
+PASS HypercubeSlicing.every_bit_feeds_many_gates : HypercubeSlicing.EveryBitFeedsManyGates (27 declarations replayed)
+PASS HypercubeSlicing.parity_needs_many_gates_and_wires : HypercubeSlicing.ParityNeedsManyGatesAndWires (70 declarations replayed)
+PASS HypercubeSlicing.usual_parity_circuit : HypercubeSlicing.UsualParityCircuit (18 declarations replayed)
+PASS HypercubeSlicing.admissible_exponents_find_vertex : HypercubeSlicing.AdmissibleExponentsFindVertex (0 declarations replayed)
+PASS HypercubeSlicing.admissible_exponents_exist : HypercubeSlicing.AdmissibleExponentsExist (0 declarations replayed)
+PASS HypercubeSlicing.admissible_exponents_are_large : HypercubeSlicing.AdmissibleExponentsAreLarge (20 declarations replayed)
+PROOF-ONLY HypercubeSlicing.ex_signChanges_le [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.sum_Inf_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.mass_tossDown [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.admissible_coinTosses [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.mass_weightedBy [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.mass_experiment [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.pr_le_of_partners (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.pr_sliced_of_large_spread_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.pr_smallSpread_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.le_Inf_quotient [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.no_collision [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.eq_of_same_partner [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.exists_vertex_of_sliced_once [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY HypercubeSlicing.many_gates_determine_parity (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.every_bit_is_wired_to_many_gates (4 declarations replayed)
+PROOF-ONLY HypercubeSlicing.ex_card_small_exponents_le (10 declarations replayed)
+PROOF-ONLY HypercubeSlicing.le_sum_pr_large_exponent (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.halving_slicesEveryEdge [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.layer_slicesEveryEdge [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.paterson_slicesEveryEdge [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.exists_slicesEveryEdge (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.slices_from_either_end (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.touching_is_not_slicing (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.parallel_is_not_slicing (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.slices_iff_sOppSide [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.slicesEveryEdge_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HypercubeSlicing.exists_affine_hyperplanes (2 declarations replayed)
+PROOF-ONLY HypercubeSlicing.dependsOnBit_iff_changes (2 declarations replayed)
+PROOF-ONLY HypercubeSlicing.isThreshold_iff_threshold_gate (6 declarations replayed)
+PROOF-ONLY HypercubeSlicing.slicingNumber_two (5 declarations replayed)
+PROOF-ONLY HypercubeSlicing.slicingNumber_million (2 declarations replayed)
+PROOF-ONLY HypercubeSlicing.parity_is_not_threshold (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.fixed_exponents_are_not_admissible (2 declarations replayed)
+PROOF-ONLY HypercubeSlicing.exists_layers_for_parity (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.halving_slices_once [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY HypercubeSlicing.exists_smallSpread [4 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main cfbda3d87ef8bd84 passed

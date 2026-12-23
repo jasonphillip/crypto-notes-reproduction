@@ -1,0 +1,196 @@
+# 2026-12-23T00:56:04Z  check.py unconditional-pke  JOBS=4
+OK UnconditionalEncryption.Definitions 3s
+OK UnconditionalEncryption.Degree.Slope 5s
+OK Shared.Complexity.DataMovement.Multiselection 6s
+OK UnconditionalEncryption.Puzzles 4s
+OK Shared.Complexity.WordRAM.Language 7s
+OK UnconditionalEncryption.Statements 3s
+OK UnconditionalEncryption.ToPermutation.Selection 5s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK UnconditionalEncryption.Construction 4s
+OK UnconditionalEncryption.GoodSystems.Solutions 3s
+OK UnconditionalEncryption.Size.Cheap 5s
+OK UnconditionalEncryption.Parameters 3s
+OK UnconditionalEncryption.Degree.Planting 5s
+OK UnconditionalEncryption.ToPermutation.Shuffle 5s
+OK UnconditionalEncryption.Degree.Rows 3s
+OK UnconditionalEncryption.Statements.Construction 3s
+OK UnconditionalEncryption.Statements.RandomAccess 3s
+OK UnconditionalEncryption.Lookups 3s
+OK UnconditionalEncryption.Degree.TwoLevels 4s
+OK UnconditionalEncryption.Size.Execution 6s
+OK UnconditionalEncryption.Degree.Flags 4s
+OK UnconditionalEncryption.Degree.Bias 3s
+OK UnconditionalEncryption.Estimates 4s
+OK UnconditionalEncryption.Size.Cells 6s
+OK UnconditionalEncryption.GoodSystems.RandomTests 4s
+OK UnconditionalEncryption.Attack.RAM.Formula 5s
+OK UnconditionalEncryption.ToPermutation.Planting 4s
+OK UnconditionalEncryption.ToParity.Behavior 3s
+OK UnconditionalEncryption.Degree.IdealExecution 7s
+OK UnconditionalEncryption.GoodSystems 4s
+OK UnconditionalEncryption.Degree.ComputedTable 4s
+OK UnconditionalEncryption.Size.StandardProtocol 3s
+OK Shared.Complexity.WordRAM.Basic 4s
+OK UnconditionalEncryption.KeyLength 5s
+OK Shared.Complexity.DataMovement.Superconcentrator 5s
+OK UnconditionalEncryption.Size.Algorithms 8s
+OK UnconditionalEncryption.Security.Strategy 4s
+OK Shared.Complexity.DataMovement.Median 5s
+OK UnconditionalEncryption.Attack.RAM.Pointers 6s
+OK UnconditionalEncryption.ToPermutation 4s
+OK Shared.Complexity.WordRAM.CompileExpr 6s
+OK UnconditionalEncryption.Size.Search 4s
+OK UnconditionalEncryption.Degree 4s
+OK UnconditionalEncryption.ToParity.ManyExecutions 4s
+OK UnconditionalEncryption.Pad 4s
+OK UnconditionalEncryption.Security.Quantum 4s
+OK UnconditionalEncryption.ToParity.OneParity 5s
+OK UnconditionalEncryption.Attack.RAM.Sizes 7s
+OK UnconditionalEncryption.Size.StandardDesign 4s
+OK UnconditionalEncryption.Security.HardLength 4s
+OK Shared.Complexity.DataMovement.Sorting 3s
+OK UnconditionalEncryption.ToParity 4s
+OK UnconditionalEncryption.Size.Netlists 4s
+OK Shared.Complexity.WordRAM.Compile 5s
+OK UnconditionalEncryption.Attack.FromTables 5s
+OK UnconditionalEncryption.Security.Boolean 3s
+OK UnconditionalEncryption.LowerBound 3s
+OK UnconditionalEncryption.Statements.Channels 3s
+OK UnconditionalEncryption.Attack.RAM.Compile 4s
+OK UnconditionalEncryption.Security 3s
+OK UnconditionalEncryption.Size 5s
+OK UnconditionalEncryption.Attack.Tables 3s
+OK UnconditionalEncryption.Attack.RAM.Input 8s
+OK UnconditionalEncryption.Channels.Dilation 4s
+OK UnconditionalEncryption.Statements.Attacks 2s
+OK UnconditionalEncryption.Guessing 3s
+OK UnconditionalEncryption.Attack.EncryptionCost.BobsFlag 4s
+OK UnconditionalEncryption.Statements.Wires 3s
+OK UnconditionalEncryption.Attack.EncryptionCost.Sensitivity 3s
+OK UnconditionalEncryption.Unavoidable 3s
+OK UnconditionalEncryption.Attack.RAM.Script 5s
+OK UnconditionalEncryption.Attack.RAM.Keys 7s
+OK UnconditionalEncryption.Main 4s
+OK UnconditionalEncryption.Example 4s
+OK UnconditionalEncryption.Attack.Circuits 5s
+OK UnconditionalEncryption.Wires.Boolean 4s
+OK UnconditionalEncryption.Wires.Phase 5s
+OK UnconditionalEncryption.Channels 5s
+OK UnconditionalEncryption.Attack.RAM.Tables 10s
+OK UnconditionalEncryption.Attack.RAM.Pad 8s
+OK UnconditionalEncryption.Attack.EncryptionCost 3s
+OK UnconditionalEncryption.Wires 5s
+OK UnconditionalEncryption.Sanity 6s
+OK UnconditionalEncryption.Attack.RAM 4s
+OK UnconditionalEncryption.Attack.Reuse 4s
+OK UnconditionalEncryption.Attack.StartingSize 3s
+OK UnconditionalEncryption.Attack 2s
+built 456 of 456 modules
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Complexity.Math.Counting 4s
+OK Shared.Complexity.Math.F2 4s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Circuit.Wires 3s
+OK Shared.Complexity.Bits.Basic 4s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Quantum.Definitions.Circuits 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Bits.Projection 3s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Probability.Fourier.Definitions 4s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Bits.Shift 3s
+OK Shared.Complexity.Bits.Affine 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Circuit.Boolean 4s
+OK Shared.Complexity.Definitions.CircuitClasses 2s
+OK Shared.Complexity.Circuit.Gates 3s
+OK Superlinear.Definitions 3s
+OK Superlinear.Definitions.Channels 2s
+OK Shared.Complexity.Circuit.Bool 2s
+OK Superlinear.Definitions.Wires 3s
+OK UnconditionalEncryption.Definitions 3s
+OK UnconditionalEncryption.Statements.Channels 3s
+OK UnconditionalEncryption.Statements 3s
+OK UnconditionalEncryption.Statements.Wires 4s
+OK UnconditionalEncryption.Puzzles 4s
+OK UnconditionalEncryption.Construction 3s
+OK UnconditionalEncryption.Parameters 3s
+OK UnconditionalEncryption.Statements.Construction 2s
+OK UnconditionalEncryption.Statements.RandomAccess 3s
+OK UnconditionalEncryption.Statements.Attacks 2s
+built 39 of 39 modules
+TRUSTED 13 files, 1083 lines
+LIBRARY 26 files, 3075 lines
+PASS UnconditionalEncryption.channels_add_no_power : UnconditionalEncryption.ChannelsAddNoPower (298 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.channels_simulate_unitaries (9 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP channels 707bd5b32aaa7414 passed
+PASS UnconditionalEncryption.broken_by_circuits : UnconditionalEncryption.BrokenByCircuits (1438 declarations replayed)
+PASS UnconditionalEncryption.exponent_at_most : UnconditionalEncryption.ExponentAtMost (43 declarations replayed)
+PASS UnconditionalEncryption.reuse_closes_the_gap : UnconditionalEncryption.ReuseClosesTheGap (82 declarations replayed)
+PASS UnconditionalEncryption.starting_size : UnconditionalEncryption.StartingSize (3 declarations replayed)
+PASS UnconditionalEncryption.broken_by_RAM : UnconditionalEncryption.BrokenByRAM (801 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Protocol.eveKey_eq [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Implementation.le_gates_enc (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.RAM.attack_prints [186 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Design.IsStandard.exists_padCircuit (2 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.words_message (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP attacks 30b040af5bfe7658 passed
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS UnconditionalEncryption.main_theorem : UnconditionalEncryption.MainTheorem (6897 declarations replayed)
+PASS UnconditionalEncryption.tradeoff : UnconditionalEncryption.Tradeoff (0 declarations replayed)
+PASS UnconditionalEncryption.lower_bound_is_unavoidable : UnconditionalEncryption.LowerBoundIsUnavoidable (326 declarations replayed)
+PASS UnconditionalEncryption.key_defeats_low_degree : UnconditionalEncryption.KeyDefeatsLowDegree (10 declarations replayed)
+PASS UnconditionalEncryption.few_lookups_are_cheap : UnconditionalEncryption.FewLookupsAreCheap (8 declarations replayed)
+PASS UnconditionalEncryption.construction_is_small : UnconditionalEncryption.ConstructionIsSmall (0 declarations replayed)
+PASS UnconditionalEncryption.construction_is_secure : UnconditionalEncryption.ConstructionIsSecure (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Protocol.keys_agree (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Example.execution [9 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.exists_good (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Protocol.exists_isStandard (1 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.key_needs_high_degree [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.exists_slope_formula (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.PuzzleSystem.Good.planted_looksUniform [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.one_execution_to_parity (3 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.fetch_bits [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.permuting_is_expensive [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.exists_pad [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.adversary_to_parity [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Design.parity_to_permutation [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.adversary_to_predictor [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.secure_of_noPredictor [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Scheme.not_secure_of_guess (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.quantum_probabilities_sum_to_one (1 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.quantum_simulates_boolean (26 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.BooleanAdversary.exists_swapped (4 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.QuantumAdversary.exists_swapped (2 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.ForLargeRatios.eventually (1 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.MainTheorem.superlinear (2 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Protocol.alice_reads (2 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Protocol.bob_reads (1 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Protocol.exists_predictor (7 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.Example.not_good [1 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 293edc3e104ad609 passed
+PASS UnconditionalEncryption.wires_add_no_power : UnconditionalEncryption.WiresAddNoPower (521 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.main_theorem_for_wires (6729 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.tradeoff_for_wires (1 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.WiredAdversary.exists_channels [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UnconditionalEncryption.wires_simulate_boolean (43 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP wires 70e2e584774f2988 passed

@@ -1,0 +1,90 @@
+# 2026-12-23T00:58:04Z  check.py unique-sink-query-lower-bound  JOBS=4
+OK Shared.Quantum.Definitions.Puncturing 4s
+OK UniqueSink.Prediction.Schedule 4s
+OK UniqueSink.Definitions 4s
+OK Shared.Probability.Concentration.WithoutReplacement 5s
+OK Shared.Quantum.Queries.Hybrid 3s
+OK UniqueSink.LowerBounds.Simulation 3s
+OK UniqueSink.Statements 3s
+OK UniqueSink.Construction.Runs 5s
+OK UniqueSink.LowerBounds.Hybrid 3s
+OK UniqueSink.LowerBounds.Parameters 5s
+OK UniqueSink.UniqueSinks 4s
+OK UniqueSink.Construction.Phase 5s
+OK UniqueSink.LowerBounds.Hardness 3s
+OK UniqueSink.Construction 3s
+OK UniqueSink.Jumping 4s
+OK UniqueSink.Prediction.Spread 5s
+OK UniqueSink.Prediction 5s
+OK UniqueSink.LowerBounds 3s
+OK UniqueSink.Main 5s
+OK UniqueSink.Examples 5s
+built 66 of 66 modules
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK UniqueSink.Definitions 2s
+OK UniqueSink.Statements 3s
+built 8 of 8 modules
+TRUSTED 2 files, 254 lines
+LIBRARY 6 files, 707 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS UniqueSink.sink_needs_queries : UniqueSink.SinkNeedsQueries (744 declarations replayed)
+PASS UniqueSink.sink_needs_queries_in_worst_case : UniqueSink.SinkNeedsQueriesInWorstCase (13 declarations replayed)
+PASS UniqueSink.sink_needs_expected_queries : UniqueSink.SinkNeedsExpectedQueries (5 declarations replayed)
+PASS UniqueSink.pivot_rules_are_slow : UniqueSink.PivotRulesAreSlow (11 declarations replayed)
+PASS UniqueSink.sink_needs_rounds : UniqueSink.SinkNeedsRounds (12 declarations replayed)
+PASS UniqueSink.values_do_not_help : UniqueSink.ValuesDoNotHelp (51 declarations replayed)
+PASS UniqueSink.explicit_bounds : UniqueSink.ExplicitBounds (5 declarations replayed)
+PASS UniqueSink.hard_cubes_yield_to_jumping : UniqueSink.HardCubesYieldToJumping (34 declarations replayed)
+PROOF-ONLY UniqueSink.survives_run [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Instance.writes [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Phase.Fails.many_persistent [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Phase.Passes.many_persistent [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Phase.hidden [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.exists_witness_of_history_lt [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Script.KeepsLightBlocks.isUniqueSinkOrientation [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Script.KeepsLightBlocks.progress [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Script.KeepsLightBlocks.isAcyclic [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Script.descent_value [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.pr_not_survives_le [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.holds [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.HoldsOut.resists [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Parameters.resists [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Parameters.cubes_resist [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.eventually_parameters [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.Instance.jump_reaches_sink [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY UniqueSink.pivot_rules_with_adaptive_looks (1 declarations replayed)
+PROOF-ONLY UniqueSink.findSink_solvable [2 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY UniqueSink.findMinimum_solvable [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY UniqueSink.Problem.Solvable.randomized [2 declarations outside the trusted modules] (46 declarations replayed)
+PROOF-ONLY UniqueSink.Problem.Solvable.quantum [2 declarations outside the trusted modules] (112 declarations replayed)
+PROOF-ONLY UniqueSink.Problem.Solvable.randomizedInRounds [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY UniqueSink.Problem.Solvable.quantumInRounds [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY UniqueSink.quantumInRounds_of_parallel (2 declarations replayed)
+PROOF-ONLY UniqueSink.quantumInRounds_of_quantum (7 declarations replayed)
+PROOF-ONLY UniqueSink.grover_finds_the_sink (96 declarations replayed)
+PROOF-ONLY UniqueSink.jumping_solves_hard_cubes (8 declarations replayed)
+PROOF-ONLY UniqueSink.edge_rules_reach_the_sink (1 declarations replayed)
+PROOF-ONLY UniqueSink.edge_rules_are_slow (1 declarations replayed)
+PROOF-ONLY UniqueSink.NeedsQueries.any_coins (2 declarations replayed)
+PROOF-ONLY UniqueSink.NeedsRounds.any_coins (2 declarations replayed)
+PROOF-ONLY UniqueSink.expected_queries_with_any_coins (2 declarations replayed)
+PROOF-ONLY UniqueSink.isUniqueSinkOrientation_iff (5 declarations replayed)
+PROOF-ONLY UniqueSink.square_with_refusals [25 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY UniqueSink.square_without_refusals (1 declarations replayed)
+PROOF-ONLY UniqueSink.square_in_binary (1 declarations replayed)
+PROOF-ONLY UniqueSink.square_with_two_sinks (1 declarations replayed)
+PROOF-ONLY UniqueSink.square_without_sink (1 declarations replayed)
+PROOF-ONLY UniqueSink.cube_with_two_sinks_on_a_face (1 declarations replayed)
+PROOF-ONLY UniqueSink.exists_cyclic (1 declarations replayed)
+PROOF-ONLY UniqueSink.quadratic_queries_fail (2 declarations replayed)
+PROOF-ONLY UniqueSink.quadratic_quantum_queries_fail (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main fc35e52b911e6f89 passed

@@ -1,0 +1,89 @@
+# 2026-12-23T00:58:24Z  check.py cube-essential-cover-size  JOBS=4
+OK List123.Background.Polynomials 3s
+OK Shared.Algebra.FractionRing 3s
+OK List123.Identity.Flats 4s
+OK List123.Background.Saturation 4s
+OK EssentialCovers.Definitions 3s
+OK Shared.Algebra.Graphs.PlanarDefs 3s
+OK Shared.LinearAlgebra.Permanent 4s
+OK List123.Background.RationalFunctions 5s
+OK List123.Definitions 2s
+OK EssentialCovers.Basic 3s
+OK Shared.ProofSystems.Expansion 3s
+OK List123.Statements 3s
+OK List123.Identity.Fractions 5s
+OK List123.Forms 3s
+OK EssentialCovers.Freezing 3s
+OK EssentialCovers.Background 3s
+OK List123.Nullstellensatz 4s
+OK List123.PermanentAsCoefficient 3s
+OK List123.Identity.BrionVergne 6s
+OK List123.Identity.Parameters 8s
+OK Shared.ProofSystems.Expansion.Basic 3s
+OK EssentialCovers.Staircase 3s
+OK EssentialCovers.Arrangements 4s
+OK EssentialCovers.UpperBound 4s
+OK List123.Identity.Steps 6s
+OK List123.Identity.Independence 5s
+OK EssentialCovers.Statements 4s
+OK EssentialCovers.WhyTwo.Clauses 3s
+OK List123.Identity.Routes 6s
+OK EssentialCovers.WhyTwo.Layers 6s
+OK List123.Identity.AllRoutes 5s
+OK List123.Identity.ReadingOff 4s
+OK List123.Refined 5s
+OK List123.Criterion 4s
+OK List123.Splitting 4s
+OK EssentialCovers.CrowdedSet 4s
+OK List123.Applications.Permanents 4s
+OK EssentialCovers.LowerBound 3s
+OK EssentialCovers.WhyTwo.Terms 3s
+OK EssentialCovers.WhyTwo.Nonnegative 2s
+OK EssentialCovers.WhyTwo.Twice 3s
+OK EssentialCovers.Examples 5s
+OK EssentialCovers.Main 3s
+built 55 of 55 modules
+OK Shared.ProofSystems.CNF 0s
+OK EssentialCovers.Definitions 3s
+OK Shared.ProofSystems.Expansion 3s
+OK EssentialCovers.Statements 3s
+built 4 of 4 modules
+TRUSTED 2 files, 205 lines
+LIBRARY 2 files, 58 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS EssentialCovers.smallest_cover : EssentialCovers.SmallestCover (482 declarations replayed)
+PASS EssentialCovers.smallest_arrangement : EssentialCovers.SmallestArrangement (36 declarations replayed)
+PASS EssentialCovers.smallest_system : EssentialCovers.SmallestSystem (3 declarations replayed)
+PASS EssentialCovers.pairing_is_essential : EssentialCovers.PairingIsEssential (2 declarations replayed)
+PASS EssentialCovers.cover_has_crowded_set : EssentialCovers.CoverHasCrowdedSet (5 declarations replayed)
+PASS EssentialCovers.irredundant_cover_is_crowded : EssentialCovers.IrredundantCoverIsCrowded (2 declarations replayed)
+PASS EssentialCovers.nondegenerate_cover : EssentialCovers.NondegenerateCover (5 declarations replayed)
+PASS EssentialCovers.tarsi : EssentialCovers.Tarsi (22 declarations replayed)
+PASS EssentialCovers.cover_iff_product_vanishes : EssentialCovers.CoverIffProductVanishes (8 declarations replayed)
+PASS EssentialCovers.surviving_term_suffices : EssentialCovers.SurvivingTermSuffices (6 declarations replayed)
+PASS EssentialCovers.no_cancellation : EssentialCovers.NoCancellation (16 declarations replayed)
+PASS EssentialCovers.saxton : EssentialCovers.Saxton (11 declarations replayed)
+PASS EssentialCovers.term_survives_unless_crowded : EssentialCovers.TermSurvivesUnlessCrowded (9 declarations replayed)
+PASS EssentialCovers.characteristic_zero : EssentialCovers.CharacteristicZero (0 declarations replayed)
+PASS EssentialCovers.modulo_primes : EssentialCovers.ModuloPrimes (6 declarations replayed)
+PROOF-ONLY EssentialCovers.staircase (0 declarations replayed)
+PROOF-ONLY EssentialCovers.layers_nondegenerate [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EssentialCovers.tarsi_sharp (4 declarations replayed)
+PROOF-ONLY EssentialCovers.coeff_product [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EssentialCovers.exists_survives_of_two_each (19 declarations replayed)
+PROOF-ONLY EssentialCovers.exists_arrangement_iff (0 declarations replayed)
+PROOF-ONLY EssentialCovers.two_hyperplanes [1 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY EssentialCovers.three_hyperplanes [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EssentialCovers.not_essential [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EssentialCovers.pairing_three (3 declarations replayed)
+PROOF-ONLY EssentialCovers.two_steps_essential [2 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY EssentialCovers.two_steps_crowded [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY EssentialCovers.two_steps_frozen [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY EssentialCovers.two_steps_face [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EssentialCovers.product_diagonals [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY EssentialCovers.diagonals_cancel [1 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main a90d79b86f2363d0 passed

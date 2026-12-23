@@ -1,0 +1,216 @@
+# 2026-12-23T00:49:19Z  check.py aaronson-ambainis-proof  JOBS=4
+OK Shared.Algebra.MvPolynomial.Defs 2s
+OK Shared.Quantum.Vectors 4s
+OK Shared.LinearAlgebra.Orthonormal 5s
+OK Shared.Algebra.MvPolynomial.Basic 3s
+OK Shared.Probability.Conditioning 3s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Operators 4s
+OK Shared.LinearAlgebra.Derivative 3s
+OK Shared.LinearAlgebra.Compactness 2s
+OK Shared.LinearAlgebra.SpectralTheorem 6s
+OK Shared.Probability.Uniform 3s
+OK Shared.Algebra.MvPolynomial.Functions 3s
+OK Shared.LinearAlgebra.MeanValue 3s
+OK Shared.LinearAlgebra.Chebyshev 3s
+OK Shared.Probability.Distance 3s
+OK Shared.Algebra.MvPolynomial.Multilinear 4s
+OK Shared.LinearAlgebra.Spectral 8s
+OK Shared.Algebra.MvPolynomial.SchwartzZippel 4s
+OK Shared.LinearAlgebra.Markov 6s
+OK Shared.Probability.Bernoulli 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK Shared.Quantum.Definitions.Degree 2s
+OK Shared.Probability.Basic 2s
+OK Shared.Algebra.MvPolynomial.Cube 3s
+OK AaronsonAmbainis.Definitions.ProductSpaces 3s
+OK Shared.Quantum.Queries.Degree 3s
+OK AaronsonAmbainis.Certificates.Sensitivity 3s
+OK Shared.Algebra.MvPolynomial.Homogeneous 3s
+OK AaronsonAmbainis.Basics.Degree 3s
+OK AaronsonAmbainis.Statements.ProductSpaces 3s
+OK AaronsonAmbainis.Certificates.Switches 4s
+OK Shared.Probability.Duality.Farkas 6s
+OK Shared.Algebra.MvPolynomial.Determinant 3s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.LinearAlgebra.MatrixFunctions 19s
+OK Shared.LinearAlgebra.Definitions.Matrices 3s
+OK AaronsonAmbainis.Definitions.Protocols 3s
+OK AaronsonAmbainis.Basics.Subcubes 3s
+OK Shared.Quantum.Mixed.Density 4s
+OK AaronsonAmbainis.Determinant.Order 3s
+OK Shared.LinearAlgebra.Subspaces 4s
+OK AaronsonAmbainis.Determinant.Matrix 5s
+OK AaronsonAmbainis.Statements.DisjointSupports 3s
+OK AaronsonAmbainis.DisjointSupports.Monomials 3s
+OK Shared.Quantum.Mixed.PartialTrace 5s
+OK AaronsonAmbainis.Certificates 4s
+OK AaronsonAmbainis.Basics.Redrawing 3s
+OK Shared.Probability.Fourier.Degree 4s
+OK Shared.Quantum.Mixed.Channels 5s
+OK AaronsonAmbainis.Determinant.Shortcuts 4s
+OK AaronsonAmbainis.Determinant.InnerEdges 4s
+OK Shared.Probability.Independence 3s
+OK AaronsonAmbainis.DisjointSupports.Weights 3s
+OK AaronsonAmbainis.Concentration.Setting 3s
+OK Shared.Quantum.Queries.Basic 3s
+OK AaronsonAmbainis.KeyAgreement.ProductStates 5s
+OK AaronsonAmbainis.Determinant 3s
+OK AaronsonAmbainis.Basics.Trees 3s
+OK Shared.LinearAlgebra.Rank 4s
+OK AaronsonAmbainis.KeyAgreement.Counting 7s
+OK Shared.Quantum.Queries.PolynomialMethod 4s
+OK AaronsonAmbainis.Concentration.OneLevel 5s
+OK AaronsonAmbainis.DisjointSupports.RunningTotals 3s
+OK AaronsonAmbainis.Basics.QuantumQueries 3s
+OK Shared.Probability.Fourier.EfronStein 4s
+OK Shared.LinearAlgebra.Loewner 10s
+OK AaronsonAmbainis.DisjointSupports.Trees 3s
+OK AaronsonAmbainis.Concentration.AllLevels 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK AaronsonAmbainis.KeyAgreement.Branches 5s
+OK Shared.Probability.Concentration.Chebyshev 4s
+OK AaronsonAmbainis.Simulation.Hybrid 4s
+OK AaronsonAmbainis.DisjointSupports 4s
+OK Shared.LinearAlgebra.Projections 12s
+OK Shared.Quantum.Queries.Influence 3s
+OK AaronsonAmbainis.Simulation.Greedy 3s
+OK AaronsonAmbainis.Statements.Introduction 3s
+OK AaronsonAmbainis.Basics.Uniform 3s
+OK AaronsonAmbainis.Statements.Conjecture 2s
+OK AaronsonAmbainis.KeyAgreement.PairsOfOracles 3s
+OK AaronsonAmbainis.KeyAgreement.Measurements 3s
+OK AaronsonAmbainis.Concentration.Variance 11s
+OK AaronsonAmbainis.Simulation.Moments 5s
+OK AaronsonAmbainis.Simulation.Approximation 3s
+OK AaronsonAmbainis.Concentration.Tails 4s
+OK AaronsonAmbainis.KeyAgreement.LastMessage 3s
+OK AaronsonAmbainis.InfluentialVariable 5s
+OK AaronsonAmbainis.Statements.KeyAgreement 3s
+OK AaronsonAmbainis.Compatibility.Leaves 3s
+OK AaronsonAmbainis.Simulation.ProductSpaces 4s
+OK Shared.Complexity.Boolean.DecisionTree 6s
+OK AaronsonAmbainis.KeyAgreement 4s
+OK AaronsonAmbainis.Compatibility.Revealment 5s
+OK Shared.Probability.Fourier.Noise 4s
+OK Shared.Quantum.Queries.Indicators 3s
+OK AaronsonAmbainis.Simulation 5s
+OK AaronsonAmbainis.Compatibility.Influences 3s
+OK AaronsonAmbainis.Statements.Sharpness 3s
+OK AaronsonAmbainis.Sanity.Algorithms 5s
+OK AaronsonAmbainis.Sharpness.RareEvents 4s
+OK AaronsonAmbainis.Compatibility.Fourier 4s
+OK AaronsonAmbainis.Sanity.ProtocolExamples 10s
+OK AaronsonAmbainis.Compatibility 4s
+OK AaronsonAmbainis.Sharpness.Incompatible 6s
+OK AaronsonAmbainis.Sharpness.Grid 3s
+OK AaronsonAmbainis.Sanity.ProtocolProbabilities 10s
+OK AaronsonAmbainis.Sanity.Compatibility 4s
+OK AaronsonAmbainis.Sanity.Superposition 4s
+OK AaronsonAmbainis.RationalDegree 3s
+OK AaronsonAmbainis.Sanity.Separating 3s
+OK AaronsonAmbainis.Main 2s
+built 121 of 121 modules
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK AaronsonAmbainis.Statements.Conjecture 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 5s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Quantum.Definitions.Mixed 2s
+OK Shared.Quantum.Definitions.Degree 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK AaronsonAmbainis.Statements.Introduction 3s
+OK AaronsonAmbainis.Definitions.ProductSpaces 3s
+OK AaronsonAmbainis.Statements.ProductSpaces 3s
+OK AaronsonAmbainis.Statements.DisjointSupports 3s
+OK AaronsonAmbainis.Definitions.Protocols 4s
+OK AaronsonAmbainis.Statements.Sharpness 3s
+OK AaronsonAmbainis.Statements.KeyAgreement 2s
+built 17 of 17 modules
+TRUSTED 8 files, 741 lines
+LIBRARY 9 files, 817 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS AaronsonAmbainis.simulation_theorem : AaronsonAmbainis.SimulationTheorem (739 declarations replayed)
+PASS AaronsonAmbainis.random_oracle_simulation : AaronsonAmbainis.RandomOracleSimulation (13 declarations replayed)
+PASS AaronsonAmbainis.influential_variable : AaronsonAmbainis.InfluentialVariable (20 declarations replayed)
+PASS AaronsonAmbainis.aaronson_ambainis_conjecture : AaronsonAmbainis.AaronsonAmbainisConjecture (11 declarations replayed)
+PASS AaronsonAmbainis.certificate_from_degree : AaronsonAmbainis.CertificateFromDegree (0 declarations replayed)
+PASS AaronsonAmbainis.determinant_lemma : AaronsonAmbainis.DeterminantLemma (0 declarations replayed)
+PASS AaronsonAmbainis.variance_inequality : AaronsonAmbainis.VarianceInequality (0 declarations replayed)
+PASS AaronsonAmbainis.small_variance : AaronsonAmbainis.SmallVariance (5 declarations replayed)
+PASS AaronsonAmbainis.influential_coordinate : AaronsonAmbainis.InfluentialCoordinate (0 declarations replayed)
+PASS AaronsonAmbainis.thin_tails : AaronsonAmbainis.ThinTails (8 declarations replayed)
+PASS AaronsonAmbainis.thin_tails_from_squares : AaronsonAmbainis.ThinTailsFromSquares (5 declarations replayed)
+PASS AaronsonAmbainis.polynomial_simulation : AaronsonAmbainis.PolynomialSimulation (4 declarations replayed)
+PASS AaronsonAmbainis.quantum_simulation : AaronsonAmbainis.QuantumSimulation (0 declarations replayed)
+PASS AaronsonAmbainis.simulation_on_product_spaces : AaronsonAmbainis.SimulationOnProductSpaces (0 declarations replayed)
+PASS AaronsonAmbainis.find_vanishing : AaronsonAmbainis.FindVanishing (65 declarations replayed)
+PASS AaronsonAmbainis.separating_tree : AaronsonAmbainis.SeparatingTree (21 declarations replayed)
+PASS AaronsonAmbainis.separating_tree_in_few_rounds : AaronsonAmbainis.SeparatingTreeInFewRounds (7 declarations replayed)
+PASS AaronsonAmbainis.separating_tree_for_subcubes : AaronsonAmbainis.SeparatingTreeForSubcubes (7 declarations replayed)
+PASS AaronsonAmbainis.nondeterministic_degree_bound : AaronsonAmbainis.NondeterministicDegreeBound (4 declarations replayed)
+PASS AaronsonAmbainis.rational_degree_bound : AaronsonAmbainis.RationalDegreeBound (4 declarations replayed)
+PASS AaronsonAmbainis.polynomial_compatibility : AaronsonAmbainis.PolynomialCompatibility (55 declarations replayed)
+PASS AaronsonAmbainis.polynomial_compatibility_for_measures : AaronsonAmbainis.PolynomialCompatibilityForMeasures (5 declarations replayed)
+PASS AaronsonAmbainis.polynomial_compatibility_conjecture : AaronsonAmbainis.PolynomialCompatibilityConjecture (76 declarations replayed)
+PASS AaronsonAmbainis.rational_degree_gap : AaronsonAmbainis.RationalDegreeGap (31 declarations replayed)
+PASS AaronsonAmbainis.incompatible_polynomials : AaronsonAmbainis.IncompatiblePolynomials (69 declarations replayed)
+PASS AaronsonAmbainis.cubic_eavesdropper : AaronsonAmbainis.CubicEavesdropper (221 declarations replayed)
+PASS AaronsonAmbainis.eavesdropper_in_few_rounds : AaronsonAmbainis.EavesdropperInFewRounds (2 declarations replayed)
+PASS AaronsonAmbainis.eavesdropper_for_classical_alice : AaronsonAmbainis.EavesdropperForClassicalAlice (2 declarations replayed)
+PASS AaronsonAmbainis.quantum_last_message : AaronsonAmbainis.QuantumLastMessage (98 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.sum_distance_le_boundary (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.FallsAndRises.one_level [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.FallsAndRises.one_level_strict [4 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.exists_median (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.IsCertificate.weighted_changes_le (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.nondeterministic_le_rational (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.greedy_mean_queries_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.greedy_queries_tail [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.degree_acceptance (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.spectral_sensitivity_acceptance [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Compatibility.revealment [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.degreeAtMost_iff_polynomial (5 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.QueryTree.hasDecisionTree (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.phaseAccess_oracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.standardAccess_oracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.exists_bounded_polynomial (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.exists_unbounded_polynomial (13 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.isCertificate_average (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.IsCertificate.eq_of_size_zero (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.exists_deutsch (2 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.deutsch_forces_queries (6 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Sanity.separation_hypotheses_can_be_met [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Sanity.separation_forces_query [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Compatibility.influence_eq_sum_fourierWeight (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.HasSmallInfluences.integrable (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Sanity.compatibility_hypotheses_can_be_met (8 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Sanity.compatibility_needs_small_influences (6 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Procedure.isInstrument (17 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Protocol.prob_isDistribution (27 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.LastMessage.prob_isDistribution (5 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.LastMessage.prob_isDistribution_under_attack (0 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Procedure.exists_of_queryAlgorithm [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Protocol.exists_counted (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Protocol.prob_pos_of_counted (39 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Protocol.queriesAtMost_of_circuits [3 declarations outside the trusted modules] (21 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.LastMessage.queriesAtMost_of_circuits [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.bothLookUp_prob [5 declarations outside the trusted modules] (29 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.bothLookUp_hypotheses [5 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.bothLookUp_forces_query [5 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.bothLookUp_makes_queries [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.bobGuesses_keys_differ [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.earlyOrLate_queries [5 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.sendRegister_prob [6 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.sendRegister_hypotheses [6 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.sendNothing_hypotheses [6 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.sendNothing_forces_query [6 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.sendNothing_makes_queries [6 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY AaronsonAmbainis.Example.exists_quantum_advantage [1 declarations outside the trusted modules] (10 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all 3fa193b914a01398 passed

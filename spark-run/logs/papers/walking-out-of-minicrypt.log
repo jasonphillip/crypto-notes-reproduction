@@ -1,0 +1,470 @@
+# 2026-12-23T00:56:29Z  check.py walking-out-of-minicrypt  JOBS=4
+OK SearchToDecision.Definitions 3s
+OK SearchToDecision.Circuits.Counting 4s
+OK Shared.LinearAlgebra.Blocks 4s
+OK SearchToDecision.Analysis.Mean 5s
+OK WalkingOut.Oracle.Tools.Resampling 3s
+OK WalkingOut.Oracle.Tools.Queries 3s
+OK SearchToDecision.Circuits.Machine 3s
+OK SearchToDecision.Codes.FullRank 3s
+OK SearchToDecision.Circuits.Composition 4s
+OK SearchToDecision.Codes.Monomial 6s
+OK SearchToDecision.Analysis.Fourier 6s
+OK WalkingOut.Oracle.Forest.Definitions 3s
+OK SearchToDecision.Circuits.Samples 3s
+OK SearchToDecision.Circuits.Polynomial 4s
+OK SearchToDecision.Analysis.Noise 5s
+OK SearchToDecision.Codes.LowWeight 4s
+OK SearchToDecision.Circuits.Estimates 3s
+OK SearchToDecision.Circuits.Matrices 4s
+OK SearchToDecision.Solvers.Finds 3s
+OK SearchToDecision.Codes.Generators 3s
+OK SearchToDecision.Circuits.Tests 4s
+OK SearchToDecision.Solvers.Basic 4s
+OK SearchToDecision.Counting.Indices 5s
+OK SearchToDecision.Codes.Echelon 4s
+OK SearchToDecision.Circuits.Threshold 11s
+OK SearchToDecision.Labels.RandomEquations 5s
+OK SearchToDecision.Codes.RowReduction 3s
+OK SearchToDecision.Circuits.Elimination 4s
+OK SearchToDecision.Invariants.Basic 3s
+OK SearchToDecision.Labels.LargeRank 4s
+OK SearchToDecision.Labels.SmallRank 5s
+OK SearchToDecision.Invariants.Setting 3s
+OK SearchToDecision.Cancellation.Shear 6s
+OK SearchToDecision.Codes.Shortening 4s
+OK SearchToDecision.Counting.Families 4s
+OK SearchToDecision.Invariants.Eventually 6s
+OK SearchToDecision.Analysis.Resampling 3s
+OK SearchToDecision.Circuits.Echelon 6s
+OK SearchToDecision.Counting.Terms 6s
+OK SearchToDecision.Labels.Rigid 5s
+OK SearchToDecision.Labels.Correlation 5s
+OK SearchToDecision.Analysis.Gowers 3s
+OK SearchToDecision.Cancellation.Steady 5s
+OK SearchToDecision.Circuits.RowReduction 4s
+OK SearchToDecision.Analysis.NoiseSpectrum 4s
+OK SearchToDecision.Codes.ExtraColumns 4s
+OK SearchToDecision.Labels.Shortlist 4s
+OK SearchToDecision.Uniformity.HeavyFrequency 5s
+OK SearchToDecision.Cancellation.LevelInequality 5s
+OK SearchToDecision.Counting.SignedShifts 5s
+OK SearchToDecision.Uniformity.GowersNorm 4s
+OK SearchToDecision.Labels.Subtraction 4s
+OK SearchToDecision.Labels.Guessing 3s
+OK SearchToDecision.Uniformity.Isolation 4s
+OK SearchToDecision.RareSets.MiddlePoints 5s
+OK SearchToDecision.Short.Subcodes 7s
+OK SearchToDecision.Labels.Solver 5s
+OK SearchToDecision.Uniformity.Correlogram 6s
+OK SearchToDecision.RareSets.Mass 4s
+OK SearchToDecision.Cancellation.Rescaling 4s
+OK SearchToDecision.Uniformity.GoldreichLevin 4s
+OK SearchToDecision.Labels.Labeling 5s
+OK SearchToDecision.RareSets.Regular 4s
+OK SearchToDecision.Cancellation.Form 4s
+OK Shared.Probability.Entropy.Shannon 3s
+OK SearchToDecision.Uniformity.Agreement 4s
+OK SearchToDecision.Analysis.Quantile 3s
+OK SearchToDecision.Cancellation.ColumnSums 3s
+OK SearchToDecision.Labels.Comparing 5s
+OK SearchToDecision.Labels.Separation 4s
+OK WalkingOut.Oracle.Forest.Heights 3s
+OK SearchToDecision.RareSets.Doubling 7s
+OK SearchToDecision.Uniformity.Separating 5s
+OK SearchToDecision.RareSets.Reaches 5s
+OK Shared.Probability.Entropy.Conditional 4s
+OK SearchToDecision.Cancellation.Domination 6s
+OK SearchToDecision.Labels.Common 8s
+OK SearchToDecision.Cancellation.Conditioning 6s
+OK Shared.Cryptography.ExtraGates.Definitions 5s
+OK WalkingOut.Oracle.Eve.Ideal.Answers 3s
+OK SearchToDecision.RareSets.FirstStep 5s
+OK WalkingOut.Oracle.Forest.Collisions 3s
+OK Shared.Cryptography.ExtraGates.Wires 3s
+OK SearchToDecision.RareSets.Escape 5s
+OK SearchToDecision.Invariants.Concentrated 3s
+OK WalkingOut.Oracle.Eve.Turns 3s
+OK SearchToDecision.Uniformity.Typical 3s
+OK SearchToDecision.Uniformity.Matching 5s
+OK SearchToDecision.Counting.LongerCodes 6s
+OK SearchToDecision.Counting.Moments 4s
+OK WalkingOut.Definitions.KeyAgreement 3s
+OK SearchToDecision.Solvers.Scalars 5s
+OK SearchToDecision.Uniformity.Concentration 3s
+OK SearchToDecision.Cancellation.Bound 6s
+OK SearchToDecision.Codes.RandomCodes 4s
+OK WalkingOut.Oracle.Eve.Ideal.Experiment 4s
+OK Shared.Cryptography.ExtraGates.Rules 3s
+OK SearchToDecision.Counting.Lists 5s
+OK WalkingOut.Oracle.Eve.Ideal.Runs 4s
+OK WalkingOut.Definitions.Conversation 3s
+OK SearchToDecision.RareSets.NotUniform 6s
+OK Shared.Probability.Entropy.MinEntropy 4s
+OK SearchToDecision.Uniformity.Gowers 6s
+OK WalkingOut.Definitions.Codes 4s
+OK WalkingOut.Definitions.Oracle 3s
+OK SearchToDecision.Solvers.Repetition 5s
+OK SearchToDecision.Counting.Count 5s
+OK WalkingOut.Oracle.Eve.Ideal.Invariants 3s
+OK Shared.Cryptography.ExtraGates.Indist 3s
+OK SearchToDecision.Counting.AsSubtraction 6s
+OK SearchToDecision.Solvers.BlackBox 3s
+OK SearchToDecision.Cancellation.OneColumn 5s
+OK WalkingOut.Definitions.Staircases 3s
+OK SearchToDecision.Invariants.ColumnOperations 4s
+OK Walking.Definitions.RandomOracle 0s
+OK WalkingOut.Definitions.Walk 4s
+OK SearchToDecision.Counting.NeighborVariance 5s
+OK SearchToDecision.LargeNorm.IdleColumns 7s
+OK SearchToDecision.RareSets.Symmetrized 7s
+OK Shared.Cryptography.Definitions.Encodings 5s
+OK SearchToDecision.Solvers.Distinguisher 7s
+OK WalkingOut.Runs.Implements 4s
+OK SearchToDecision.Sanity.BlindSolver 5s
+OK SearchToDecision.LargeNorm.Cutoffs 4s
+OK SearchToDecision.FirstInvariant.ColumnMean 3s
+OK Shared.Cryptography.PublicKey.Transcripts 3s
+OK WalkingOut.Oracle.Eve.Ideal.GivenTheView 3s
+OK SearchToDecision.Sanity.AnyOutput 3s
+OK WalkingOut.Definitions.Secrets 2s
+OK WalkingOut.Definitions.Pairs 3s
+OK WalkingOut.Oracle.Eve.Coupling.Apart 3s
+OK Walking.Minicrypt.HeavyQueries.FiniteSums 1s
+OK WalkingOut.Runs.MajorityVote 4s
+OK SearchToDecision.Counting.FarIndices 6s
+OK SearchToDecision.RareSets.Boundary 5s
+OK WalkingOut.Runs.Layouts 3s
+OK SearchToDecision.FirstInvariant.Influence 5s
+OK SearchToDecision.Counting.EqualIndices 5s
+OK SearchToDecision.Sanity 4s
+OK SearchToDecision.LargeNorm.PowerSaving 5s
+OK WalkingOut.Runs.Plans 3s
+OK WalkingOut.Oracle.Eve.Ideal.Stages 5s
+OK Shared.Complexity.PolyTime.Search.Echelon 5s
+OK WalkingOut.Statements 4s
+OK Shared.Complexity.PolyTime.Search.Determinant 4s
+OK WalkingOut.Staircases.SignedCancellation 3s
+OK SearchToDecision.LargeNorm.Unmarking 4s
+OK SearchToDecision.Rounds.Cases 3s
+OK SearchToDecision.LargeNorm.Chain 5s
+OK WalkingOut.Oracle.Eve.Coupling.Beliefs 3s
+OK SearchToDecision.Short.PairTest 4s
+OK Shared.Complexity.PolyTime.Calculus.Blocks 3s
+OK WalkingOut.Runs.Messages 4s
+OK Walking.Minicrypt.HeavyQueries.TimedGame 0s
+OK SearchToDecision.FirstInvariant.SpectralGap 4s
+OK WalkingOut.Runs.Strings 3s
+OK SearchToDecision.Counting.Noticeable 6s
+OK SearchToDecision.RareSets.Spreading 7s
+OK WalkingOut.Oracle.Eve.Ideal.Intersections 3s
+OK SearchToDecision.LargeNorm.Unrepeated 5s
+OK WalkingOut.Runs.Conversation 3s
+OK WalkingOut.Runs.Branching 2s
+OK WalkingOut.Oracle.Eve.Ideal.Repeats 3s
+OK SearchToDecision.RareSets.OneThreshold 7s
+OK WalkingOut.Oracle.WalkExists.Tests 3s
+OK Shared.Complexity.PolyTime 2s
+OK SearchToDecision.LargeNorm.Moments 3s
+OK WalkingOut.Oracle.WalkExists.DetachedTree 3s
+OK WalkingOut.Codes.Action 4s
+OK SearchToDecision.Uniformity.SomeSubtraction 5s
+OK WalkingOut.Oracle.Forest.Drops 3s
+OK SearchToDecision.Short.Hybrid 5s
+OK WalkingOut.Oracle.Tools.Circuits 4s
+OK WalkingOut.Runs.PolynomialTime 4s
+OK WalkingOut.Staircases.Recipe 3s
+OK Walking.Minicrypt.HeavyQueries.ExchangingViews 1s
+OK WalkingOut.Runs.Hybrids 3s
+OK SearchToDecision.Uniformity.Subtracted 4s
+OK WalkingOut.Oracle.Eve.Coupling.TrueAnswers 4s
+OK WalkingOut.Runs.Protocol 4s
+OK WalkingOut.Oracle.Eve.Coupling.Calm 4s
+OK WalkingOut.Oracle.Construction.Walk 5s
+OK SearchToDecision.FirstInvariant.Mixing 7s
+OK WalkingOut.Oracle.Eve.Coupling.TwoTapes 5s
+OK SearchToDecision.LargeNorm.Count 6s
+OK WalkingOut.Oracle.WalkExists.HighTop 4s
+OK WalkingOut.Oracle.Eve.RealEve 3s
+OK WalkingOut.Oracle.Forest.Restrictions 3s
+OK WalkingOut.Codes.Moves 4s
+OK WalkingOut.Oracle.WalkExists.FreshStrings 4s
+OK SearchToDecision.Rounds.NotUniform 6s
+OK WalkingOut.Codes.RowReduction 4s
+OK WalkingOut.ComputationalWalks.Protocol 3s
+OK SearchToDecision.Rounds.TwoOutcomes 6s
+OK WalkingOut.Oracle.Construction.Strings 3s
+OK WalkingOut.Staircases.RecipeCircuits 4s
+OK WalkingOut.Oracle.Eve.Coupling.SameSession 5s
+OK SearchToDecision.Short.ColumnTest 5s
+OK Shared.Probability.Concentration.Martingale 4s
+OK WalkingOut.Oracle.Forest.Revealing 3s
+OK WalkingOut.Oracle.Eve.Coupling.Merging 3s
+OK SearchToDecision.Rounds.LargeNorm 3s
+OK WalkingOut.Oracle.Construction.Gates 4s
+OK WalkingOut.Oracle.Tools.AlmostSurely 3s
+OK WalkingOut.Oracle.WalkExists.DetachedGame 3s
+OK WalkingOut.Oracle.Eve.Shortfall 3s
+OK SearchToDecision.FirstInvariant.Amplify 6s
+OK WalkingOut.Codes.PolynomialTime 5s
+OK Walking.Minicrypt.HeavyQueries.FixedThreshold 0s
+OK Shared.Cryptography.Noise.FixedWeight 5s
+OK WalkingOut.ComputationalWalks.Circuits 6s
+OK WalkingOut.Staircases.Routes 4s
+OK SearchToDecision.Rounds.Iteration 4s
+OK Shared.Cryptography.Approximate 4s
+OK WalkingOut.Oracle.WalkExists.Games 4s
+OK WalkingOut.Oracle.Construction.Union 3s
+OK SearchToDecision.FirstInvariant.Hybrid 6s
+OK WalkingOut.Oracle.Construction.AllLengths 4s
+OK WalkingOut.Oracle.Construction.Sparse 7s
+OK WalkingOut.Oracle.Eve.OnAverage 3s
+OK SearchToDecision.Solvers.Guessing 5s
+OK SearchToDecision.Labels.Exponential 4s
+OK WalkingOut.SmallMemory.Forgetful 3s
+OK WalkingOut.Oracle.Forest.Advice 4s
+OK WalkingOut.ComputationalWalks.OneEntry 4s
+OK WalkingOut.Security.NoTrace 5s
+OK Walking.Minicrypt.RandomOracle.RisingThreshold.Eavesdropper 5s
+OK WalkingOut.Staircases.Efficiency 4s
+OK WalkingOut.Codes.Circuits 4s
+OK WalkingOut.Oracle.WalkExists.OnAverage 4s
+OK WalkingOut.DiffieHellman.Offsets 5s
+OK WalkingOut.Oracle.Eve.Parameters 6s
+OK WalkingOut.Oracle.Construction.Joined 4s
+OK SearchToDecision.WeakSolver 6s
+OK WalkingOut.SmallMemory.Parties 5s
+OK WalkingOut.Security.Systematic 5s
+OK Walking.Minicrypt.HeavyQueries.TotalProbability 0s
+OK Shared.Cryptography.Approximate.Permutations 6s
+OK WalkingOut.DiffieHellman.Permutations 4s
+OK WalkingOut.Oracle.Construction.Translation 4s
+OK Walking.Minicrypt.RandomOracle.RisingThreshold.Schedules 0s
+OK SearchToDecision.Solvers.Amplification 6s
+OK WalkingOut.Oracle.Eve.Protocols 7s
+OK WalkingOut.Staircases.Codes.Relations 5s
+OK WalkingOut.DiffieHellman.PermutationCircuits 4s
+OK WalkingOut.Staircases.Conditions 5s
+OK WalkingOut.ComputationalWalks.Relays 5s
+OK WalkingOut.DiffieHellman.Circuits 3s
+OK Walking.Minicrypt.HeavyQueries.ProtocolAsGame 1s
+OK WalkingOut.Oracle.WalkExists.OneDistinguisher 5s
+OK WalkingOut.Oracle.Eve.OneProtocol 4s
+OK WalkingOut.Runs.Sampling 3s
+OK WalkingOut.SmallMemory.Turns 4s
+OK WalkingOut.Security.Hiding 8s
+OK Walking.Minicrypt.RandomOracle.RisingThreshold.BuildingSchedules 4s
+OK SearchToDecision.Statements 5s
+OK SearchToDecision.LongReduction 8s
+OK WalkingOut.Oracle.Construction.Helper 6s
+OK WalkingOut.Security.Cancellation 4s
+OK WalkingOut.Oracle.Eve.AllProtocols 5s
+OK WalkingOut.Staircases.Hiding 9s
+OK WalkingOut.Staircases.Codes.ZeroColumns 4s
+OK WalkingOut.Oracle.Construction.SmallTables 6s
+OK WalkingOut.DiffieHellman.Groups 7s
+OK WalkingOut.SmallMemory.Coins 4s
+OK WalkingOut.DiffieHellman.Hiding 4s
+OK WalkingOut.ComputationalWalks.Conditions 4s
+OK WalkingOut.Oracle.WalkExists.AllCircuits 5s
+OK WalkingOut.Runs.FairCoins 3s
+OK WalkingOut.Oracle.Construction.Efficient 4s
+OK WalkingOut.Security 5s
+OK WalkingOut.Oracle.Eve.NoAgreement 6s
+OK Walking.Minicrypt.RandomOracle.RisingThreshold.ShortSchedules 0s
+OK WalkingOut.SmallMemory.Names 5s
+OK WalkingOut.Runs.Machines 4s
+OK WalkingOut.Staircases.Codes.Valid 3s
+OK SearchToDecision.Main 5s
+OK WalkingOut.DiffieHellman.ElGamal 6s
+OK WalkingOut.ComputationalWalks 3s
+OK WalkingOut.SmallMemory.Sequence 4s
+OK WalkingOut.Oracle.Eve.Circuits 6s
+OK Walking.Minicrypt.RandomOracle.RisingThreshold.ChoiceOfThresholds 2s
+OK WalkingOut.Oracle.WalkExists.Parameters 3s
+OK WalkingOut.Staircases 3s
+OK Shared.Cryptography.OneWay.Transcripts 3s
+OK WalkingOut.SearchToDecision 4s
+OK Shared.Cryptography.PublicKey.Guessing 4s
+OK WalkingOut.Machines 3s
+OK WalkingOut.SmallMemory.Circuits 7s
+OK WalkingOut.Security.Asymptotics 4s
+OK Walking.Statements.RandomOracle 0s
+OK WalkingOut.Staircases.Codes.Circuits 5s
+OK WalkingOut.DiffieHellman 4s
+OK WalkingOut.OneMask 4s
+OK WalkingOut.Oracle 4s
+OK WalkingOut.SmallMemory 3s
+OK WalkingOut.Sanity.Oracle 4s
+OK WalkingOut.MainTheorem 4s
+OK Walking.Minicrypt.RandomOracle 0s
+OK WalkingOut.Staircases.Codes 3s
+OK WalkingOut.Codes.Efficiency 3s
+OK WalkingOut.Sanity.DiffieHellman 4s
+OK Walking.Sanity 0s
+OK WalkingOut.Sanity.Security 3s
+OK WalkingOut.Sanity.Examples 6s
+OK WalkingOut.Sanity.Assumption 3s
+OK WalkingOut.Main 3s
+built 471 of 471 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Cryptography.Definitions.Protocols 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Math.F2 6s
+OK Shared.Algebra.Codes.Defs 3s
+OK Shared.Cryptography.ExtraGates.Definitions 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK Shared.Complexity.Bits.Basic 4s
+OK Walking.Definitions.RandomOracle 0s
+OK Walking.Statements.RandomOracle 0s
+OK Shared.Cryptography.Definitions.Encodings 4s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK SearchToDecision.Definitions 3s
+OK WalkingOut.Definitions.KeyAgreement 3s
+OK WalkingOut.Definitions.Codes 3s
+OK WalkingOut.Definitions.Conversation 3s
+OK WalkingOut.Definitions.Oracle 4s
+OK WalkingOut.Definitions.Walk 4s
+OK WalkingOut.Definitions.Staircases 4s
+OK WalkingOut.Definitions.Secrets 3s
+OK WalkingOut.Definitions.Pairs 3s
+OK WalkingOut.Statements 4s
+built 29 of 29 modules
+TRUSTED 12 files, 1258 lines
+LIBRARY 17 files, 1386 lines
+PASS Walking.random_oracle_upper_bound : Walking.Statements.RandomOracleUpperBound (621 declarations replayed)
+PROOF-ONLY Walking.Sanity.eve_has_to_ask [5 declarations outside the trusted modules] (25 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP random-oracle 8770c8ccb72ea637 passed
+CONTROL the wrong proof was rejected
+PASS WalkingOut.computational_walks_give_agreement : WalkingOut.Statements.ComputationalWalksGiveAgreement (1942 declarations replayed)
+PASS WalkingOut.no_constant_number : WalkingOut.Statements.NoConstantNumber (1555 declarations replayed)
+PASS WalkingOut.oracle_separation : WalkingOut.Statements.OracleSeparation (23 declarations replayed)
+PROOF-ONLY WalkingOut.WalkMaps.Suits.cancels [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.agreementIn_of_conversations [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Forest.advice_lemma [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Forest.drops_are_rare [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Description.exists_eval [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Forests.computation_is_free [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Shape.child_looks_detached [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Shape.average_advantage_le [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Admissible.ae_walk [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Ideal.Attack.independent_given_view [100 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Ideal.Attack.intersections_are_rare [109 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Ideal.Attack.pr_ideal_le_real [131 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Ideal.CoupledQuery.height_is_true [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Ideal.Attack.Calm.real_eq_ideal [137 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Oracle.Forests.ae_broken [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.no_agreement_with_all_gates [1 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.no_walk_with_all_gates [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.walks_are_long (28 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP oracle 1f9c5f8dc023c47e passed
+PASS WalkingOut.walks_are_protocols : WalkingOut.Statements.WalksAreProtocols (520 declarations replayed)
+PASS WalkingOut.signed_cancellation : WalkingOut.Statements.SignedCancellation (175 declarations replayed)
+PASS WalkingOut.staircase_theorem : WalkingOut.Statements.StaircaseTheorem (229 declarations replayed)
+PASS WalkingOut.codes_form_a_staircase : WalkingOut.Statements.CodesFormAStaircase (1273 declarations replayed)
+PASS WalkingOut.non_commutative_diffie_hellman : WalkingOut.Statements.NonCommutativeDiffieHellman (150 declarations replayed)
+PASS WalkingOut.one_step_is_el_gamal : WalkingOut.Statements.OneStepIsElGamal (35 declarations replayed)
+PROOF-ONLY WalkingOut.Behavior.telescoping [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Behavior.lead_eq [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Behavior.Cancels.secure [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Staircase.read_reaches_bottom [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Staircase.read_tests_uniform_point [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Staircase.relay_is_stop [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Staircase.relay_looks_like_stop [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Staircase.top_hides_the_bit [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Staircase.bottom_is_rare (0 declarations replayed)
+PROOF-ONLY WalkingOut.Staircase.Efficient.sized [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.CodeStaircase.relation_along_route [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.CodeStaircase.pr_hasZeroColumn_le (0 declarations replayed)
+PROOF-ONLY WalkingOut.CodeStaircase.hiding_iff [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Descent.offsetOf_advance [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Descent.onPairs_valid [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.descent_abelian [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.descent_nilpotent [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.descent_symmetric [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.descent_alternating [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.mask_hides_pair [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.hiding_of_ddh (0 declarations replayed)
+PROOF-ONLY WalkingOut.ElGamal.run_is_encryption [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.symmetric_group_is_efficient (5 declarations replayed)
+PROOF-ONLY WalkingOut.regular_action_is_efficient (1 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.ddh_without_gates (3 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.ddh_needs_a_large_orbit (2 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.ddh_fails_for_the_regular_action (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP staircases 05562801c11bab57 passed
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+REST 1 modules from WalkingOut.Main, 0 theorems, passed
+PASS WalkingOut.key_agreement_from_code_equivalence : WalkingOut.Statements.KeyAgreementFromCodeEquivalence (5007 declarations replayed)
+PASS WalkingOut.out_of_minicrypt : WalkingOut.Statements.OutOfMinicrypt (7 declarations replayed)
+PASS WalkingOut.key_agreement_by_the_walk : WalkingOut.Statements.KeyAgreementByTheWalk (0 declarations replayed)
+PASS WalkingOut.security_under_search : WalkingOut.Statements.SecurityUnderSearch (0 declarations replayed)
+PASS WalkingOut.walk_runs_in_polynomial_time : WalkingOut.Statements.WalkRunsInPolynomialTime (0 declarations replayed)
+PASS WalkingOut.walk_is_efficient : WalkingOut.Statements.WalkIsEfficient (149 declarations replayed)
+PASS WalkingOut.security_under_decision : WalkingOut.Statements.SecurityUnderDecision (0 declarations replayed)
+PASS WalkingOut.search_to_decision : WalkingOut.Statements.DecisionFromSearch (15 declarations replayed)
+PASS WalkingOut.revealing_the_masks : WalkingOut.Statements.RevealingTheMasks (16 declarations replayed)
+PASS WalkingOut.small_memory : WalkingOut.Statements.SmallMemory (221 declarations replayed)
+PASS WalkingOut.no_stronger_than_one_mask : WalkingOut.Statements.NoStrongerThanOneMask (17 declarations replayed)
+PROOF-ONLY WalkingOut.Code.isReducedRowEchelon_matrix (0 declarations replayed)
+PROOF-ONLY WalkingOut.Code.ofGenerator_matrix (0 declarations replayed)
+PROOF-ONLY WalkingOut.Code.matrix_eq (0 declarations replayed)
+PROOF-ONLY WalkingOut.matrix_baseCode (0 declarations replayed)
+PROOF-ONLY WalkingOut.dce_iff (0 declarations replayed)
+PROOF-ONLY WalkingOut.card_moveIndex (0 declarations replayed)
+PROOF-ONLY WalkingOut.mask_mul_move (0 declarations replayed)
+PROOF-ONLY WalkingOut.moves_under_a_mask (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.transcript_of_a_real_run [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.guess_of_a_real_run [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.effective_masks_are_uniform [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.cancellation [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.half_are_systematic [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.one_answer [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.hiding_at_level_zero [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.real_is_close_to_ideal [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.bob_leads [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.Security.guess_is_hidden [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.majority_is_right [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.majority_is_secret [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.masks_hide (0 declarations replayed)
+PROOF-ONLY WalkingOut.error_execution (0 declarations replayed)
+PROOF-ONLY WalkingOut.secureWith_noGates (0 declarations replayed)
+PROOF-ONLY WalkingOut.Secure.looks_uniform (0 declarations replayed)
+PROOF-ONLY WalkingOut.Implements.error_le (0 declarations replayed)
+PROOF-ONLY WalkingOut.Implements.secure (0 declarations replayed)
+PROOF-ONLY WalkingOut.Conversation.protocol_implements [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.PConversation.runsOnMachines [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.masks_can_be_drawn [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.InSequence.parties_implement [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.InSequence.few_states [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.InSequence.parties_sized [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WalkingOut.OneMask.some_move_leaves_the_orbit (0 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.fields_exist (5 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.masks_act_on_words (3 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.moves_act_on_words (1 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.dce_without_gates (5 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.coins_do_not_help_eve (2 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.long_keys [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.long_keys_agree (2 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.no_memory_no_secret (1 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.large_circuits_break_the_walk (3 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.weights_of_the_table (3 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.nine_plans (1 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.codes_sent (1 declarations replayed)
+PROOF-ONLY WalkingOut.Sanity.one_round_and_a_relay [1 declarations outside the trusted modules] (23 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP codes 8c0b13b9ad1b7aa2 passed

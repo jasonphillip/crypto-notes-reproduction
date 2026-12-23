@@ -1,0 +1,71 @@
+# 2026-12-23T00:57:44Z  check.py broken-pke-designs  JOBS=4
+OK BrokenDesigns.Transcribe 0s
+OK BrokenDesigns.Record 0s
+OK BrokenDesigns.Data 2s
+OK BrokenDesigns.Transcribed 0s
+OK BrokenDesigns.Definitions 3s
+OK BrokenDesigns.Statements 3s
+OK BrokenDesigns.Tests 4s
+OK BrokenDesigns.Families 6s
+OK BrokenDesigns.Corrections 8s
+OK BrokenDesigns.Tables 11s
+OK BrokenDesigns.Counts 14s
+OK BrokenDesigns.Hindsight 4s
+OK BrokenDesigns.Main 2s
+built 13 of 13 modules
+OK BrokenDesigns.Record 0s
+OK BrokenDesigns.Data 1s
+OK BrokenDesigns.Definitions 3s
+OK BrokenDesigns.Statements 3s
+built 4 of 4 modules
+TRUSTED 4 files, 1185 lines
+LIBRARY 0 files, 0 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+REST 2 modules from BrokenDesigns.Transcribe, 0 theorems, passed
+CONTROL the wrong proof was rejected
+PASS BrokenDesigns.broken_submissions : BrokenDesigns.BrokenSubmissions (95 declarations replayed)
+PASS BrokenDesigns.broken_proposals : BrokenDesigns.BrokenProposals (4 declarations replayed)
+PASS BrokenDesigns.weakened_submissions : BrokenDesigns.WeakenedSubmissions (4 declarations replayed)
+PASS BrokenDesigns.opening_example : BrokenDesigns.OpeningExample (7 declarations replayed)
+PASS BrokenDesigns.graders_named_the_designs : BrokenDesigns.GradersNamedTheDesigns (13 declarations replayed)
+PASS BrokenDesigns.overruling_the_graders : BrokenDesigns.OverrulingTheGraders (8 declarations replayed)
+PASS BrokenDesigns.breaks_of_2026 : BrokenDesigns.BreaksOf2026 (5 declarations replayed)
+PASS BrokenDesigns.a_third_had_trouble : BrokenDesigns.AThirdHadTrouble (5 declarations replayed)
+PASS BrokenDesigns.most_use_lattices : BrokenDesigns.MostUseLattices (4 declarations replayed)
+PASS BrokenDesigns.samples : BrokenDesigns.Samples (4 declarations replayed)
+PASS BrokenDesigns.scale : BrokenDesigns.Scale (3 declarations replayed)
+PASS BrokenDesigns.graders_agree : BrokenDesigns.GradersAgree (4 declarations replayed)
+PASS BrokenDesigns.gap_in_each_competition : BrokenDesigns.GapInEachCompetition (3 declarations replayed)
+PASS BrokenDesigns.by_grade : BrokenDesigns.ByGrade (3 declarations replayed)
+PASS BrokenDesigns.entered_twice : BrokenDesigns.EnteredTwice (3 declarations replayed)
+PASS BrokenDesigns.half_unexamined : BrokenDesigns.HalfUnexamined (4 declarations replayed)
+PASS BrokenDesigns.breaks_come_quickly : BrokenDesigns.BreaksComeQuickly (3 declarations replayed)
+PASS BrokenDesigns.broken_generic_designs : BrokenDesigns.BrokenGenericDesigns (4 declarations replayed)
+PASS BrokenDesigns.protocol_flaws : BrokenDesigns.ProtocolFlaws (3 declarations replayed)
+PASS BrokenDesigns.unfamiliar_proposals : BrokenDesigns.UnfamiliarProposals (3 declarations replayed)
+PASS BrokenDesigns.one_in_ten : BrokenDesigns.OneInTen (75 declarations replayed)
+PASS BrokenDesigns.within_families : BrokenDesigns.WithinFamilies (6 declarations replayed)
+PASS BrokenDesigns.counting_shor : BrokenDesigns.CountingShor (3 declarations replayed)
+PASS BrokenDesigns.rings : BrokenDesigns.Rings (4 declarations replayed)
+PASS BrokenDesigns.disguises_and_hints : BrokenDesigns.DisguisesAndHints (3 declarations replayed)
+PASS BrokenDesigns.other_run : BrokenDesigns.OtherRun (5 declarations replayed)
+PASS BrokenDesigns.oddities : BrokenDesigns.Oddities (3 declarations replayed)
+PASS BrokenDesigns.bernsteins_count : BrokenDesigns.BernsteinsCount (4 declarations replayed)
+PASS BrokenDesigns.table_1 : BrokenDesigns.Table1 (14 declarations replayed)
+PASS BrokenDesigns.gap_in_every_row : BrokenDesigns.GapInEveryRow (10 declarations replayed)
+PASS BrokenDesigns.table_2 : BrokenDesigns.Table2 (9 declarations replayed)
+PASS BrokenDesigns.reduction_implies_generic : BrokenDesigns.ReductionImpliesGeneric (3 declarations replayed)
+PASS BrokenDesigns.room_for_error : BrokenDesigns.RoomForError (52 declarations replayed)
+PASS BrokenDesigns.close_calls : BrokenDesigns.CloseCalls (3 declarations replayed)
+PROOF-ONLY BrokenDesigns.grades_as_listed (3 declarations replayed)
+PROOF-ONLY BrokenDesigns.generic_eq_not_special (4 declarations replayed)
+PROOF-ONLY BrokenDesigns.outcome_follows_attack (2 declarations replayed)
+PROOF-ONLY BrokenDesigns.cells_filled (2 declarations replayed)
+PROOF-ONLY BrokenDesigns.rate_eq_uniformOn (1 declarations replayed)
+PROOF-ONLY BrokenDesigns.mantelHaenszel_eq (3 declarations replayed)
+PROOF-ONLY BrokenDesigns.mantelHaenszel_example (4 declarations replayed)
+PROOF-ONLY BrokenDesigns.no_gap_for_rings (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main deaf8cf91e1919dd passed

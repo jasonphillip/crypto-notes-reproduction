@@ -1,0 +1,80 @@
+# 2026-12-23T00:59:29Z  check.py sakoda-sipser-one-way-liveness  JOBS=4
+OK TwoWayAutomata.Definitions 3s
+OK TwoWayAutomata.Codimension 3s
+OK Shared.Algebra.Fields.Basic 3s
+OK TwoWayAutomata.Statements 2s
+OK TwoWayAutomata.BoolMatrix 3s
+OK Shared.Algebra.Fields.Existence 3s
+OK TwoWayAutomata.LinearRelation 3s
+OK TwoWayAutomata.Elementary 3s
+OK Shared.Algebra.Fields.Defs 3s
+OK TwoWayAutomata.Automata 3s
+OK TwoWayAutomata.Cover 3s
+OK TwoWayAutomata.Savitch 3s
+OK TwoWayAutomata.Labeling 3s
+OK TwoWayAutomata.CountingPaths 5s
+OK TwoWayAutomata.Regular 3s
+OK TwoWayAutomata.Doubling 4s
+OK TwoWayAutomata.BetterExponent 4s
+OK TwoWayAutomata.Equations 3s
+OK TwoWayAutomata.Binary 3s
+OK TwoWayAutomata.Main 4s
+OK TwoWayAutomata.Sanity 5s
+built 28 of 28 modules
+OK TwoWayAutomata.Definitions 3s
+OK TwoWayAutomata.Statements 2s
+built 2 of 2 modules
+TRUSTED 2 files, 246 lines
+LIBRARY 0 files, 0 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS TwoWayAutomata.liveness_lower_bound : TwoWayAutomata.LivenessLowerBound (363 declarations replayed)
+PASS TwoWayAutomata.better_exponent : TwoWayAutomata.BetterExponent (24 declarations replayed)
+PASS TwoWayAutomata.liveness_by_guessing : TwoWayAutomata.LivenessByGuessing (0 declarations replayed)
+PASS TwoWayAutomata.exponential_gap : TwoWayAutomata.ExponentialGap (8 declarations replayed)
+PASS TwoWayAutomata.exponential_gap_two_way : TwoWayAutomata.ExponentialGapTwoWay (36 declarations replayed)
+PASS TwoWayAutomata.exponential_gap_binary : TwoWayAutomata.ExponentialGapBinary (15 declarations replayed)
+PASS TwoWayAutomata.exponential_suffices : TwoWayAutomata.ExponentialSuffices (19 declarations replayed)
+PASS TwoWayAutomata.sakoda_sipser : TwoWayAutomata.SakodaSipser (3 declarations replayed)
+PASS TwoWayAutomata.sakoda_sipser_two_way : TwoWayAutomata.SakodaSipserTwoWay (2 declarations replayed)
+PASS TwoWayAutomata.determinism_gives_equations : TwoWayAutomata.DeterminismGivesEquations (5 declarations replayed)
+PASS TwoWayAutomata.equations_lower_bound : TwoWayAutomata.EquationsLowerBound (2 declarations replayed)
+PASS TwoWayAutomata.short_words_automaton : TwoWayAutomata.ShortWordsAutomaton (51 declarations replayed)
+PASS TwoWayAutomata.rational_equations : TwoWayAutomata.RationalEquations (14 declarations replayed)
+PASS TwoWayAutomata.short_words_matrices : TwoWayAutomata.ShortWordsMatrices (54 declarations replayed)
+PASS TwoWayAutomata.short_words_equations : TwoWayAutomata.ShortWordsEquations (4 declarations replayed)
+PROOF-ONLY TwoWayAutomata.TwoDFA.notMem_accepts_iff [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.TwoDFA.solvable_equations [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearSystem.Solvable.replace [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearSystem.nonempty_cover [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearSystem.two_pow_le_finrank (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearRelation.mem_fix_mul [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearRelation.mem_fix_of_between [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearRelation.fix_sandwich_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearRelation.mem_fix_sandwich_omega [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearRelation.fix_sandwich_omega_le [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearRelation.le_sandwich_of_loss_eq_zero [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearCover.MinimalLift.exists_conj [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearCover.IdempotentLift.exists_restriction [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.Hub.exists_detours [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.EdgesLose.sixteen [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.EdgesLose.double [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.edgesLose_two_pow [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.LinearCover.two_pow_le_finrank [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.EdgesLose.rows [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.edgesLose_rpow [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWayAutomata.mem_live_iff_path (1 declarations replayed)
+PROOF-ONLY TwoWayAutomata.isRegular_tfae (19 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_nfa_with_one_start (1 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_automaton_for_liveness (1 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_equations_for_liveness [9 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_live_and_not_live (1 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_automaton_without_branching (9 declarations replayed)
+PROOF-ONLY TwoWayAutomata.accepts_eq_empty_of_loop (1 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_twoDFA_of_final_states (9 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_twoDFA_of_falling_off (4 declarations replayed)
+PROOF-ONLY TwoWayAutomata.exists_twoDFA_of_start_on_first_letter (10 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main b36ec7a10288a20c passed
