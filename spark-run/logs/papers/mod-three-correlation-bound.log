@@ -1,0 +1,106 @@
+# 2026-12-23T01:20:14Z  check.py mod-three-correlation-bound  JOBS=4
+OK ModThree.Background.Means 4s
+OK ModThree.Definitions 6s
+OK Shared.LinearAlgebra.RankBlocks 7s
+OK Shared.Complexity.Definitions.ProbPolynomial 3s
+OK ModThree.Rank.Wilson 8s
+OK ModThree.Statements 4s
+OK ModThree.Rank.LeadingPart 6s
+OK ModThree.Background.Cube 7s
+OK ModThree.Rank.Pairs 6s
+OK Shared.Complexity.Boolean.Smolensky 4s
+OK ModThree.Rank.Multiplication 6s
+OK ModThree.Background.Waves 5s
+OK ModThree.Digit.Degree 7s
+OK ModThree.Blocks.Chains 7s
+OK Shared.LinearAlgebra.Stirling 7s
+OK ModThree.Blocks.OneBlock 9s
+OK ModThree.Digit.Stripes 9s
+OK ModThree.Parity.Differential 8s
+OK ModThree.Background.Middle 7s
+OK Shared.Probability.Fourier.Polynomial 4s
+OK ModThree.Blocks.Sums 9s
+OK ModThree.Digit.OneDigit 8s
+OK ModThree.Parity.Reals 8s
+OK ModThree.Blocks.Majority 8s
+OK ModThree.Parity.AnyField 13s
+OK ModThree.Frequencies.EveryFrequency 10s
+OK ModThree.Frequencies.Three 11s
+OK ModThree.Blocks.OddPrimes 6s
+OK ModThree.Circuits 8s
+OK ModThree.Frequencies.OneRemainder 9s
+OK ModThree.Sanity 6s
+OK ModThree.Main 4s
+built 90 of 90 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK ModThree.Definitions 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK ModThree.Statements 3s
+built 10 of 10 modules
+TRUSTED 2 files, 283 lines
+LIBRARY 8 files, 701 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS ModThree.counting_mod_three : ModThree.CountingModThree (403 declarations replayed)
+PASS ModThree.counting_is_nearly_optimal : ModThree.CountingIsNearlyOptimal (17 declarations replayed)
+PASS ModThree.best_correlation_climbs_in_steps : ModThree.BestCorrelationClimbsInSteps (6 declarations replayed)
+PASS ModThree.best_correlation_jumps : ModThree.BestCorrelationJumps (14 declarations replayed)
+PASS ModThree.order_of_best_correlation : ModThree.OrderOfBestCorrelation (119 declarations replayed)
+PASS ModThree.million_bits : ModThree.MillionBits (15 declarations replayed)
+PASS ModThree.nearly_useless_at_low_degree : ModThree.NearlyUselessAtLowDegree (8 declarations replayed)
+PASS ModThree.equally_often_on_each_remainder : ModThree.EquallyOftenOnEachRemainder (5 declarations replayed)
+PASS ModThree.nearly_perfect_at_high_degree : ModThree.NearlyPerfectAtHighDegree (103 declarations replayed)
+PASS ModThree.counting_in_binary : ModThree.CountingInBinary (3 declarations replayed)
+PASS ModThree.one_digit : ModThree.OneDigit (5 declarations replayed)
+PASS ModThree.counting_errs_on_blue : ModThree.CountingErrsOnBlue (0 declarations replayed)
+PASS ModThree.every_frequency : ModThree.EveryFrequency (0 declarations replayed)
+PASS ModThree.symmetric_is_nearly_optimal : ModThree.SymmetricIsNearlyOptimal (0 declarations replayed)
+PASS ModThree.one_remainder : ModThree.OneRemainder (21 declarations replayed)
+PASS ModThree.one_remainder_at_degree_one : ModThree.OneRemainderAtDegreeOne (10 declarations replayed)
+PASS ModThree.circuits_with_xor : ModThree.CircuitsWithXor (184 declarations replayed)
+PASS ModThree.constant_depth : ModThree.ConstantDepth (74 declarations replayed)
+PASS ModThree.sums_on_blocks : ModThree.SumsOnBlocks (191 declarations replayed)
+PASS ModThree.xor_of_majorities : ModThree.XorOfMajorities (35 declarations replayed)
+PASS ModThree.correlation_modulo_prime : ModThree.CorrelationModuloPrime (35 declarations replayed)
+PASS ModThree.advantage_for_parity : ModThree.AdvantageForParity (13 declarations replayed)
+PASS ModThree.equalling_parity : ModThree.EquallingParity (107 declarations replayed)
+PASS ModThree.no_real_advantage : ModThree.NoRealAdvantage (89 declarations replayed)
+PROOF-ONLY ModThree.Raises.rank_leadingPart_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ModThree.wilson [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ModThree.degree_digit [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ModThree.degree_digit_sub_sigma [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ModThree.card_blue_le_mistakes (0 declarations replayed)
+PROOF-ONLY ModThree.rank_leftMulMatrix (0 declarations replayed)
+PROOF-ONLY ModThree.Raises.sum_rank_leadingBlock_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ModThree.sum_rank_eq_card_blue [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ModThree.le_gain_majority (0 declarations replayed)
+PROOF-ONLY ModThree.le_gain_parity (0 declarations replayed)
+PROOF-ONLY ModThree.gain_eq_zero (2 declarations replayed)
+PROOF-ONLY ModThree.weight_eq_card (0 declarations replayed)
+PROOF-ONLY ModThree.e_eq_exp (0 declarations replayed)
+PROOF-ONLY ModThree.mismatch_eq (0 declarations replayed)
+PROOF-ONLY ModThree.bestCorrelation_attained (1 declarations replayed)
+PROOF-ONLY ModThree.figure_one (3 declarations replayed)
+PROOF-ONLY ModThree.figure_one_ranks [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ModThree.figure_two (2 declarations replayed)
+PROOF-ONLY ModThree.imbalance_le_correlation (0 declarations replayed)
+PROOF-ONLY ModThree.correlation_le_imbalance (9 declarations replayed)
+PROOF-ONLY ModThree.testCorrelation_eq [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ModThree.testCorrelation_le (0 declarations replayed)
+PROOF-ONLY ModThree.correlation_const (0 declarations replayed)
+PROOF-ONLY ModThree.share_of_remainder (1 declarations replayed)
+PROOF-ONLY ModThree.correlation_of_test (2 declarations replayed)
+PROOF-ONLY ModThree.parity_by_one_gate (16 declarations replayed)
+PROOF-ONLY ModThree.mod_three_notMem (1 declarations replayed)
+PROOF-ONLY ModThree.degree_parity (1 declarations replayed)
+PROOF-ONLY ModThree.real_advantage_on_two_bits (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main b717ff2d13045de7 passed

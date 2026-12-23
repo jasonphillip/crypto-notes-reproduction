@@ -1,0 +1,49 @@
+# lean exit status 0
+# theorems asked: 11
+'CollisionNP.collisions_not_NP_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.CollisionsNotNPHard : Prop :=
+(∀ L ∈ Complexity.NP, CollisionNP.BlackBoxReduces (Complexity.PromiseProblem.ofSet L) CollisionNP.IsCollisionFinder) →
+  CollisionNP.Collapse
+'CollisionNP.hashing_from_SAT_collapses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.HashingFromSATCollapses : Prop :=
+∀ (K : Type) [inst : Complexity.Coded K] (H : CollisionNP.HashFamily K),
+  CollisionNP.BlackBoxReduces (Complexity.PromiseProblem.ofSet Complexity.SAT) H.BrokenBy → CollisionNP.Collapse
+'CollisionNP.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.MainTheorem : Prop :=
+∀ (α : Type) [inst : Complexity.Coded α] (L : Complexity.PromiseProblem α)
+  (R : CollisionNP.Reduction α CollisionNP.Query CollisionNP.Answer),
+  ∀ δ < 1 / 2, CollisionNP.Decides (R.verdictFresh CollisionNP.Sam) L δ → CollisionNP.InAMAndCoAM L
+'CollisionNP.collision_finder_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.CollisionFinderBarrier : Prop :=
+CollisionNP.Barrier CollisionNP.IsCollisionFinder
+'CollisionNP.multicollision_finder_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.MulticollisionFinderBarrier : Prop :=
+CollisionNP.Barrier CollisionNP.IsMulticollisionFinder
+'CollisionNP.collision_sampler_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.CollisionSamplerBarrier : Prop :=
+CollisionNP.Barrier CollisionNP.IsCollisionSampler
+'CollisionNP.hash_family_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.HashFamilyBarrier : Prop :=
+∀ (K : Type) [inst : Complexity.Coded K] (H : CollisionNP.HashFamily K), CollisionNP.Barrier H.BrokenBy
+'CollisionNP.multicollision_family_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.MulticollisionFamilyBarrier : Prop :=
+∀ (K : Type) [inst : Complexity.Coded K] (H : CollisionNP.HashFamily K) (c : K → ℕ),
+  Complexity.PolyTime c →
+    (∀ (k : K), 2 ≤ c k ∧ c k * 2 ^ H.outputs k ≤ 2 ^ H.inputs k) →
+      CollisionNP.Barrier fun O => ∀ (k : K), CollisionNP.IsCollision (H.hash k) (c k) (O k)
+'CollisionNP.distributional_family_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.DistributionalFamilyBarrier : Prop :=
+∀ (K : Type) [inst : Complexity.Coded K] (H : CollisionNP.Family K) (t r : K → ℕ),
+  (∀ (k : K), 8 * (Complexity.codeLength k + 2 * H.inputs k + t k) + 8 ≤ r k) →
+    CollisionNP.Barrier fun O => ∀ (k : K), CollisionNP.SamplesCollisions (H.hash k) (1 / 2 ^ t k) fun ξ => O ⟨k, ξ⟩
+'CollisionNP.fresh_collisions_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.FreshCollisionsBarrier : Prop :=
+∀ (K : Type) [inst : Complexity.Coded K] (H : CollisionNP.Family K) (α : Type) [inst_1 : Complexity.Coded α]
+  (L : Complexity.PromiseProblem α) (R : CollisionNP.Reduction α K CollisionNP.Answer),
+  ∀ δ < 1 / 2,
+    CollisionNP.Decides (R.verdictFresh fun k => CollisionNP.randomCollision (H.hash k)) L δ →
+      CollisionNP.InAMAndCoAM L ∧ (L.NPHard → CollisionNP.Collapse)
+'CollisionNP.pwpp_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CollisionNP.PWPPBarrier : Prop :=
+∀ (Solution : List Bool → List Bool → Prop),
+  CollisionNP.InPWPP Solution → CollisionNP.Barrier fun O => ∀ (x : List Bool), Solution x (O x)

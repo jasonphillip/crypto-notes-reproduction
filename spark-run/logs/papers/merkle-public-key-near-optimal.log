@@ -1,0 +1,91 @@
+# 2026-12-23T01:20:34Z  check.py merkle-public-key-near-optimal  JOBS=4
+OK Shared.Probability.Divergence.Pinsker 6s
+OK MerkleKeySize.Background.Records 6s
+OK MerkleKeySize.Background.Averages 7s
+OK MerkleKeySize.Definitions 8s
+OK MerkleKeySize.Background.Surprise 5s
+OK MerkleKeySize.Background.Queries 6s
+OK MerkleKeySize.Attack.Steering 8s
+OK MerkleKeySize.Background.Encoding 9s
+OK MerkleKeySize.Background.Symmetry 7s
+OK MerkleKeySize.Attack.States 8s
+OK MerkleKeySize.Attack.Forgery 7s
+OK MerkleKeySize.Short.Construction 6s
+OK Shared.Probability.Concentration.LittlewoodOfford 6s
+OK MerkleKeySize.Attack.Potential 6s
+OK MerkleKeySize.Statements 7s
+OK MerkleKeySize.Short.Correctness 6s
+OK MerkleKeySize.Sanity 6s
+OK MerkleKeySize.Attack.Rehearsal 5s
+OK MerkleKeySize.Total.Independence 5s
+OK MerkleKeySize.Short.Graph 7s
+OK MerkleKeySize.Attack.Attacker 5s
+OK MerkleKeySize.Attack.LongKeys 3s
+OK MerkleKeySize.Total.Attacker 7s
+OK MerkleKeySize.Short.Table 7s
+OK MerkleKeySize.Short.Security 7s
+OK MerkleKeySize.Attack 12s
+OK MerkleKeySize.Total 8s
+OK MerkleKeySize.Merkle 8s
+OK MerkleKeySize.Short 13s
+OK MerkleKeySize 4s
+built 66 of 66 modules
+OK Shared.Probability.Definitions 6s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK MerkleKeySize.Definitions 4s
+OK MerkleKeySize.Statements 4s
+built 4 of 4 modules
+TRUSTED 2 files, 243 lines
+LIBRARY 2 files, 287 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS MerkleKeySize.the_attack : MerkleKeySize.TheAttack (645 declarations replayed)
+PASS MerkleKeySize.cost_of_the_attack : MerkleKeySize.CostOfTheAttack (3 declarations replayed)
+PASS MerkleKeySize.eve_decrypts : MerkleKeySize.EveDecrypts (3 declarations replayed)
+PASS MerkleKeySize.quadratic_security_needs_linear_key : MerkleKeySize.QuadraticSecurityNeedsLinearKey (2 declarations replayed)
+PASS MerkleKeySize.security_needs_key_length : MerkleKeySize.SecurityNeedsKeyLength (16 declarations replayed)
+PASS MerkleKeySize.public_key_is_long : MerkleKeySize.PublicKeyIsLong (14 declarations replayed)
+PASS MerkleKeySize.security_is_at_most_quadratic : MerkleKeySize.SecurityIsAtMostQuadratic (5 declarations replayed)
+PASS MerkleKeySize.merkle_puzzles : MerkleKeySize.MerklePuzzles (107 declarations replayed)
+PASS MerkleKeySize.key_size_at_128_bits : MerkleKeySize.KeySizeAt128Bits (136 declarations replayed)
+PASS MerkleKeySize.short_public_key : MerkleKeySize.ShortPublicKey (436 declarations replayed)
+PASS MerkleKeySize.first_term_is_needed : MerkleKeySize.FirstTermIsNeeded (8 declarations replayed)
+PASS MerkleKeySize.eve_decrypts_if_alice_is_non_adaptive : MerkleKeySize.EveDecryptsIfAliceIsNonAdaptive (56 declarations replayed)
+PASS MerkleKeySize.total_length : MerkleKeySize.TotalLength (3 declarations replayed)
+PASS MerkleKeySize.merkle_total_length_is_nearly_optimal : MerkleKeySize.MerkleTotalLengthIsNearlyOptimal (2 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.State.potential_eq_klDiv [15 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.ex_start_potential_le [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.State.noticed_add_ex_next_potential [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.oracles_bind_imagined [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.ex_lies_le [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.State.agreement_le_value [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.few_lies [26 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.ex_afterRuns_exposure_le [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.attack_on_average [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.attack_on_long_keys (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.exists_quadratic_security (4 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.walk_sum [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.scheme_queries [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.pr_guess_mask_le [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.pr_keyPoint_le [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.exists_suits [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.Suits.failure_le [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.Suits.withstands [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.Short.Suits.withstands_sqrt [62 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.State.chance_le_of_independent [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.nonAdaptive_attack [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.breakable_of_randomized (1 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.HasSecurity.randomized (1 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.Withstands.randomized (1 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.Withstands.le_of_breakable (0 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.queries_ofEncryption [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.agreement_ofEncryption [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.success_ofEncryption [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.inTheClear_is_insecure [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.leaky_hasSecurity [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.silent_always_fails [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerkleKeySize.KEM.chain_is_adaptive [1 declarations outside the trusted modules] (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 906a4a74eacd958c passed

@@ -1,0 +1,119 @@
+# 2026-12-23T01:22:19Z  check.py collisions-unlikely-np-hard  JOBS=4
+OK CollisionNP.Definitions 3s
+OK CollisionNP.Statements 2s
+OK CollisionNP.Proofs 4s
+OK CollisionNP.Attackers.Lazy 4s
+OK CollisionNP.ArthurMerlin 4s
+OK CollisionNP.Tickets 5s
+OK CollisionNP.Collapse 4s
+OK CollisionNP.Samplers 4s
+OK CollisionNP.Branching 4s
+OK CollisionNP.Counting 6s
+OK CollisionNP.Lottery 5s
+OK CollisionNP.Lists 7s
+OK CollisionNP.Bounds 10s
+OK CollisionNP.Protocol 8s
+OK CollisionNP.Levels 7s
+OK CollisionNP.Entropy 9s
+OK CollisionNP.Draws 9s
+OK CollisionNP.OneQuery 7s
+OK CollisionNP.Runs 10s
+OK CollisionNP.Main 6s
+OK CollisionNP.Attackers.Imitation 12s
+OK CollisionNP.Attackers.CollisionSamplers 7s
+OK CollisionNP.Attackers.Finders 9s
+OK CollisionNP.Corollaries 4s
+OK CollisionNP.Sanity.Machines 10s
+OK CollisionNP.Sanity.Basic 11s
+OK CollisionNP.Sanity.Lossy 5s
+OK CollisionNP 4s
+built 142 of 142 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Complexity.Definitions.Satisfiability 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Definitions.Promise 3s
+OK CollisionNP.Definitions 3s
+OK CollisionNP.Statements 4s
+built 13 of 13 modules
+TRUSTED 2 files, 213 lines
+LIBRARY 11 files, 929 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS CollisionNP.collisions_not_NP_hard : CollisionNP.CollisionsNotNPHard (2375 declarations replayed)
+PASS CollisionNP.hashing_from_SAT_collapses : CollisionNP.HashingFromSATCollapses (300 declarations replayed)
+PASS CollisionNP.main_theorem : CollisionNP.MainTheorem (6 declarations replayed)
+PASS CollisionNP.collision_finder_barrier : CollisionNP.CollisionFinderBarrier (0 declarations replayed)
+PASS CollisionNP.multicollision_finder_barrier : CollisionNP.MulticollisionFinderBarrier (6 declarations replayed)
+PASS CollisionNP.collision_sampler_barrier : CollisionNP.CollisionSamplerBarrier (48 declarations replayed)
+PASS CollisionNP.hash_family_barrier : CollisionNP.HashFamilyBarrier (0 declarations replayed)
+PASS CollisionNP.multicollision_family_barrier : CollisionNP.MulticollisionFamilyBarrier (2 declarations replayed)
+PASS CollisionNP.distributional_family_barrier : CollisionNP.DistributionalFamilyBarrier (8 declarations replayed)
+PASS CollisionNP.fresh_collisions_barrier : CollisionNP.FreshCollisionsBarrier (2 declarations replayed)
+PASS CollisionNP.pwpp_barrier : CollisionNP.PWPPBarrier (4 declarations replayed)
+PROOF-ONLY CollisionNP.goldwasser_sipser [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.AMProvable.setup [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.AMProvable.sum [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.Certifies.pr_wins_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.Certifies.le_pr_wins [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.hasSampler_level [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.provableAbove_meanLogFiber [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.drawable_sam [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.provableAbove_shareBound [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.mean_level [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.level_near [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.Drawable.exists_twoSamplers [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.amProvable_chain [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.provableBelow_process [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.Imitable.barrier [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.collapse_of_refutable [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.boppana_hastad_zachos (1 declarations replayed)
+PROOF-ONLY CollisionNP.collapse_of_npHard (0 declarations replayed)
+PROOF-ONLY CollisionNP.Reduction.provableBelow_verdictFresh [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CollisionNP.Barrier.collapse (0 declarations replayed)
+PROOF-ONLY CollisionNP.npHard_SAT (0 declarations replayed)
+PROOF-ONLY CollisionNP.sam_one_circuit (0 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.mass_sam (3 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.pr_trivial_collision_le (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_collisionFinder (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_multicollisionFinder (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_collisionSampler (2 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_brokenBy (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.not_samplesCollisions_of_equal (7 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.inAMAndCoAM_ofSet (3 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.collapse_iff (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_notMem_AM (5 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.manyAccepted_inAM [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.verdictFresh_pure (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.decides_of_inBPP (5 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.reduces_of_subset_BPP (3 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.blackBoxReduces_of_cookReduces (4 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.sat_reduces_to_solvers (3 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_not_barrier (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_attacker_of_barrier (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.sam_decides_injectiveOrLossy [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.fixed_fiber_decides_circuitSAT (9 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.injectiveOrVeryLossy_reduces [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.firstBitsAgree_reduces [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.inPWPP_collisions (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.isCollision_two (0 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.Lossy.problem_nonempty [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.Lossy.reduces [4 declarations outside the trusted modules] (21 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.Lossy.inAMAndCoAM [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.OracleMachine.exists_reduction [15 declarations outside the trusted modules] (37 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.verdict_twoQueries [14 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.OracleMachine.collapse [14 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.exists_extension (4 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.barrier_on_strings (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.OracleMachine.collapse_of_family [13 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CollisionNP.Sanity.OracleMachine.inAMAndCoAM [14 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 8e34f19af942b38a passed

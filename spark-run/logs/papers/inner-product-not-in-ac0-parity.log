@@ -1,0 +1,108 @@
+# 2026-12-23T01:22:59Z  check.py inner-product-not-in-ac0-parity  JOBS=4
+OK AC0OfParities.Definitions 6s
+OK Shared.Algebra.MvPolynomial.Quadratic 7s
+OK AC0OfParities.Statements 6s
+OK AC0OfParities.Basic 7s
+OK AC0OfParities.Approximation.MajorityVote 8s
+OK AC0OfParities.Coefficients 8s
+OK AC0OfParities.RandomWalk 10s
+OK AC0OfParities.Approximation.Trial 11s
+OK AC0OfParities.Asymptotics 7s
+OK AC0OfParities.Granularity 5s
+OK AC0OfParities.Mask 7s
+OK AC0OfParities.Approximation.OneGate 11s
+OK AC0OfParities.Matching.Switch 9s
+OK AC0OfParities.Examples 12s
+OK AC0OfParities.Limits 14s
+OK AC0OfParities.Blocks 9s
+OK AC0OfParities.Matching.OnePart 7s
+OK AC0OfParities.Matching.TwoParts 8s
+OK AC0OfParities.Approximation 7s
+OK AC0OfParities.Matching 5s
+OK AC0OfParities.Hardness 5s
+OK AC0OfParities.Weights 6s
+OK AC0OfParities.ExplicitBounds 5s
+OK AC0OfParities.Classes 5s
+OK AC0OfParities.Corollaries.Quadratics 7s
+OK AC0OfParities.Corollaries.Layers 7s
+OK AC0OfParities.SmallAdvantage 9s
+OK AC0OfParities.SizeBounds 4s
+OK AC0OfParities.Corollaries.Preprocessing 5s
+OK AC0OfParities 3s
+built 109 of 109 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Fourier.Definitions 4s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK AC0OfParities.Definitions 4s
+OK AC0OfParities.Statements 3s
+built 12 of 12 modules
+TRUSTED 2 files, 312 lines
+LIBRARY 10 files, 967 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS AC0OfParities.size_lower_bound : AC0OfParities.SizeLowerBound (901 declarations replayed)
+PASS AC0OfParities.inner_product_not_in_AC0Parity : AC0OfParities.InnerProductNotInAC0Parity (147 declarations replayed)
+PASS AC0OfParities.proper_subclass : AC0OfParities.ProperSubclass (54 declarations replayed)
+PASS AC0OfParities.exponential_size_advantage : AC0OfParities.ExponentialSizeAdvantage (4 declarations replayed)
+PASS AC0OfParities.polynomial_size_advantage : AC0OfParities.PolynomialSizeAdvantage (10 declarations replayed)
+PASS AC0OfParities.no_majority_vote : AC0OfParities.NoMajorityVote (13 declarations replayed)
+PASS AC0OfParities.linear_preprocessing : AC0OfParities.LinearPreprocessing (45 declarations replayed)
+PASS AC0OfParities.linear_preprocessing_many_outputs : AC0OfParities.LinearPreprocessingManyOutputs (21 declarations replayed)
+PASS AC0OfParities.circuits_have_polynomials : AC0OfParities.CircuitsHavePolynomials (2 declarations replayed)
+PASS AC0OfParities.polynomials_are_granular : AC0OfParities.PolynomialsAreGranular (43 declarations replayed)
+PASS AC0OfParities.granular_agreement : AC0OfParities.GranularAgreement (13 declarations replayed)
+PASS AC0OfParities.granular_xor_lemma : AC0OfParities.GranularXorLemma (2 declarations replayed)
+PASS AC0OfParities.hard_for_parities : AC0OfParities.HardForParities (0 declarations replayed)
+PASS AC0OfParities.hard_for_polynomials : AC0OfParities.HardForPolynomials (40 declarations replayed)
+PASS AC0OfParities.hard_for_split_polynomials : AC0OfParities.HardForSplitPolynomials (3 declarations replayed)
+PASS AC0OfParities.weighted_mask : AC0OfParities.WeightedMask (8 declarations replayed)
+PASS AC0OfParities.weighted_matching : AC0OfParities.WeightedMatching (3 declarations replayed)
+PASS AC0OfParities.logarithmic_degree : AC0OfParities.LogarithmicDegree (5 declarations replayed)
+PASS AC0OfParities.square_root_degree : AC0OfParities.SquareRootDegree (2 declarations replayed)
+PASS AC0OfParities.one_sided_preprocessing : AC0OfParities.OneSidedPreprocessing (24 declarations replayed)
+PASS AC0OfParities.one_sided_preprocessing_many_outputs : AC0OfParities.OneSidedPreprocessingManyOutputs (2 declarations replayed)
+PASS AC0OfParities.quadratics_are_hard : AC0OfParities.QuadraticsAreHard (41 declarations replayed)
+PASS AC0OfParities.large_fourier_coefficient : AC0OfParities.LargeFourierCoefficient (6 declarations replayed)
+PASS AC0OfParities.fourier_conjecture_for_quadratics : AC0OfParities.FourierConjectureForQuadratics (2 declarations replayed)
+PASS AC0OfParities.two_layers_suffice : AC0OfParities.TwoLayersSuffice (7 declarations replayed)
+PASS AC0OfParities.one_layer_is_weaker : AC0OfParities.OneLayerIsWeaker (135 declarations replayed)
+PASS AC0OfParities.two_sided_barrier : AC0OfParities.TwoSidedBarrier (12 declarations replayed)
+PASS AC0OfParities.granularity_is_tight : AC0OfParities.GranularityIsTight (31 declarations replayed)
+PASS AC0OfParities.sharper_size_lower_bound : AC0OfParities.SharperSizeLowerBound (4 declarations replayed)
+PROOF-ONLY AC0OfParities.granular_zero_scaled (2 declarations replayed)
+PROOF-ONLY AC0OfParities.sharper_advantage_bound (1 declarations replayed)
+PROOF-ONLY AC0OfParities.field_multiplication_is_hard (22 declarations replayed)
+PROOF-ONLY AC0OfParities.HasCircuit.exists_few_parities (0 declarations replayed)
+PROOF-ONLY AC0OfParities.advantage_zero_GIP (4 declarations replayed)
+PROOF-ONLY AC0OfParities.inSizeDepth_of_not_gates [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY AC0OfParities.mem_parities_iff (1 declarations replayed)
+PROOF-ONLY AC0OfParities.hasCircuit_depth_two (6 declarations replayed)
+PROOF-ONLY AC0OfParities.hasCircuit_IP_pow (2 declarations replayed)
+PROOF-ONLY AC0OfParities.AC0_ssubset_AC0Parity (71 declarations replayed)
+PROOF-ONLY AC0OfParities.innerProduct_mem_AC0Mod_two (0 declarations replayed)
+PROOF-ONLY AC0OfParities.granular_sign_IP_iff (0 declarations replayed)
+PROOF-ONLY AC0OfParities.rank_IP (1 declarations replayed)
+PROOF-ONLY AC0OfParities.atLength_innerProduct (0 declarations replayed)
+PROOF-ONLY AC0OfParities.not_hard_of_mem (1 declarations replayed)
+PROOF-ONLY AC0OfParities.le_of_isPolynomialIn_IP (1 declarations replayed)
+PROOF-ONLY AC0OfParities.two_mul_sign_IP_notMem (2 declarations replayed)
+PROOF-ONLY AC0OfParities.distinguishing_extremes (11 declarations replayed)
+PROOF-ONLY AC0OfParities.oneParityLayer_example [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY AC0OfParities.not_oneParityLayer_example [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AC0OfParities.oneParityLayer_twoParities [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY AC0OfParities.walk_pair (0 declarations replayed)
+PROOF-ONLY AC0OfParities.pr_step_ne_zero (0 declarations replayed)
+PROOF-ONLY AC0OfParities.pr_walk_neg (0 declarations replayed)
+PROOF-ONLY AC0OfParities.Block.span_u_eq_weightedSpan [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Close.bind (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main b9e0bf8f15ac1db3 passed

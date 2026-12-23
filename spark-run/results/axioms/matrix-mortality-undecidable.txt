@@ -1,0 +1,46 @@
+# lean exit status 0
+# theorems asked: 7
+'MatrixMortality.mortalityUndecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatrixMortality.MortalityUndecidable : Prop :=
+¬ComputablePred fun L => MatrixMortality.Mortal {A | A ∈ L}
+'MatrixMortality.fixedSetMortality' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatrixMortality.FixedSetMortality : Prop :=
+∃ S,
+  S.Finite ∧
+    (∀ A ∈ S, 0 < Matrix.det A) ∧
+      ¬Complexity.ComputablePredOn {R | Matrix.rank R = 1} fun R => MatrixMortality.Mortal (S ∪ {R})
+'MatrixMortality.rationalSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatrixMortality.RationalSemigroup : Prop :=
+∃ S,
+  S.Finite ∧
+    (¬Complexity.ComputablePredOn {T | Matrix.det T ≠ 0} fun T => ∃ W ∈ Subsemigroup.closure S, ↑W = T) ∧
+      (¬ComputablePred fun x =>
+            match x with
+            | (v, v') => ∃ W ∈ Subsemigroup.closure S, W • v = v') ∧
+        ¬ComputablePred fun x =>
+            match x with
+            | (x, y) => ∃ W ∈ Subsemigroup.closure S, W • x = y
+'MatrixMortality.specialLinearSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatrixMortality.SpecialLinearSemigroup : Prop :=
+∃ S,
+  S.Finite ∧
+    S ⊆ MatrixMortality.ASL₂ ∧
+      (¬Complexity.ComputablePredOn MatrixMortality.ASL₂ fun x => x ∈ Subsemigroup.closure S) ∧
+        ¬Complexity.ComputablePredOn {T | Matrix.det T = 1} fun x => x ∈ Subsemigroup.closure S
+'MatrixMortality.collatzMortality' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatrixMortality.CollatzMortality : Prop :=
+∀ (n : ℕ),
+  MatrixMortality.Mortal {!![1, 0; 0, 2], !![3, 1; 0, 2], !![↑n, -↑n; 1, -1]} ↔ ∃ t, MatrixMortality.collatz^[t] n = 1
+'MatrixMortality.integerProjectiveReachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatrixMortality.IntegerProjectiveReachability : Prop :=
+∃ S,
+  S.Finite ∧
+    (∀ A ∈ S, ∀ (i j : Fin 2), ∃ k, ↑A i j = ↑k) ∧
+      ¬ComputablePred fun x =>
+          match x with
+          | (x, y) => ∃ W ∈ Subsemigroup.closure S, W • x = y
+'MatrixMortality.registerReachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatrixMortality.RegisterReachability : Prop :=
+¬ComputablePred fun x =>
+    match x with
+    | (G, p, q) => Relation.TransGen G.Step (p, 0) (q, 0)

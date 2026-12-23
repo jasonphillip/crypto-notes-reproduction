@@ -1,0 +1,142 @@
+# 2026-12-23T01:19:54Z  check.py minimum-bisection-no-ptas  JOBS=4
+OK DeterminantPCP.Definitions 5s
+OK DeterminantPCP.Curve.Forms 5s
+OK MinimumBisection.Background.Characters 5s
+OK DeterminantPCP.Curve.Background 6s
+OK DeterminantPCP.Statements 4s
+OK MinimumBisection.Background.Explicit 4s
+OK DeterminantPCP.Curve.Galois 6s
+OK MinimumBisection.Definitions 3s
+OK DeterminantPCP.Directions.Degree 5s
+OK MinimumBisection.Background.BitDegree 5s
+OK DeterminantPCP.Curve.Torsion 11s
+OK MinimumBisection.Equations 5s
+OK DeterminantPCP.Directions.Mixing 7s
+OK MinimumBisection.Parity.Quadratic 7s
+OK DeterminantPCP.Tests.Interpolation 7s
+OK DeterminantPCP.Curve.Points 10s
+OK MinimumBisection.Parity.Tests 4s
+OK Shared.Algebra.Fields.Trace 5s
+OK DeterminantPCP.Tests.Plurality 4s
+OK MinimumBisection.PCP 4s
+OK DeterminantPCP.Curve.Words 6s
+OK DeterminantPCP.Tests.Vote 6s
+OK MinimumBisection.Parity.First 7s
+OK DeterminantPCP.Curve.Rate 7s
+OK DeterminantPCP.Verifier.Constraints 5s
+OK DeterminantPCP.Verifier.Identity 6s
+OK DeterminantPCP.Curve.SquareCode 6s
+OK DeterminantPCP.Minors.Determinant 8s
+OK DeterminantPCP.Curve.Eisenstein 23s
+OK DeterminantPCP.Verifier.Tests 6s
+OK MinimumBisection.Background.Numbering 6s
+OK DeterminantPCP.Tests.Line 7s
+OK DeterminantPCP.Curve.Growth 6s
+OK MinimumBisection.Graphs.Gadget 9s
+OK DeterminantPCP.Tests.Linearity 7s
+OK DeterminantPCP.Tests.LowDegree 9s
+OK DeterminantPCP.Curve.Systematic 11s
+OK MinimumBisection.Parity.FirstGap 6s
+OK DeterminantPCP.Minors.Extension 5s
+OK MinimumBisection.Parity.Scattering 6s
+OK DeterminantPCP.Curve.Truncation 9s
+OK DeterminantPCP.Verifier.Uniform 4s
+OK MinimumBisection.Graphs.Cliques 7s
+OK DeterminantPCP.Directions.Evading 4s
+OK DeterminantPCP.Verifier.Rejection 4s
+OK DeterminantPCP.Curve.Conjugates 9s
+OK MinimumBisection.Graphs.Cost 8s
+OK DeterminantPCP.Minors.Space 8s
+OK DeterminantPCP.Arithmetization.Equations 6s
+OK DeterminantPCP.Verifier.Decoding 5s
+OK DeterminantPCP.Minors.Certificate 6s
+OK DeterminantPCP.Directions.Explicit 3s
+OK DeterminantPCP.Tests.Distance 5s
+OK MinimumBisection.Parity.Cubes 7s
+OK DeterminantPCP.Arithmetization.Identity 6s
+OK MinimumBisection.Graphs.Network 9s
+OK DeterminantPCP.Verifier.Soundness 6s
+OK MinimumBisection.Statements 4s
+OK DeterminantPCP.Curve.Algorithm 13s
+OK DeterminantPCP.Verifier.Completeness 3s
+OK DeterminantPCP.Verifier.PolyTime 6s
+OK DeterminantPCP.Curve.Code 5s
+OK MinimumBisection.Parity.Time 8s
+OK DeterminantPCP.Verifier.System 7s
+OK MinimumBisection.Graphs.Cubic 10s
+OK MinimumBisection.Graphs.SparsestCut 7s
+OK MinimumBisection.Approximation 8s
+OK MinimumBisection.Parity 4s
+OK DeterminantPCP.Arithmetization.PolyTime 5s
+OK MinimumBisection.Graphs.NoIdealGadget 3s
+OK DeterminantPCP.Minors.Coordinates 5s
+OK MinimumBisection.Graphs.Bisection 4s
+OK MinimumBisection.Sanity 5s
+OK DeterminantPCP.Construction 6s
+OK MinimumBisection.Main 4s
+built 204 of 204 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Complexity.Definitions.Satisfiability 2s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 3s
+OK MinimumBisection.Definitions 3s
+OK MinimumBisection.Statements 3s
+built 12 of 12 modules
+TRUSTED 2 files, 143 lines
+LIBRARY 10 files, 657 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS MinimumBisection.bisectionIsHard : MinimumBisection.BisectionIsHard (2972 declarations replayed)
+PASS MinimumBisection.cubicBisectionIsHard : MinimumBisection.CubicBisectionIsHard (64 declarations replayed)
+PASS MinimumBisection.sparsestCutIsHard : MinimumBisection.SparsestCutIsHard (57 declarations replayed)
+PASS MinimumBisection.noCloseApproximation : MinimumBisection.NoCloseApproximation (512 declarations replayed)
+PASS MinimumBisection.noScheme : MinimumBisection.NoScheme (4 declarations replayed)
+PASS MinimumBisection.schemesIfPEqualsNP : MinimumBisection.SchemesIfPEqualsNP (18 declarations replayed)
+PROOF-ONLY MinimumBisection.hardEquations [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.hardEquations_of_pcp [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.secondSystem_encodes [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.algebraicPCP [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.hasPCP [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.HasBiasLE.variance_average_le [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.bias_lineStep [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.WeightedGraph.not_ideal [5 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY MinimumBisection.gadgetCost_eq [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.gadgetCost_ones [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.Anchored.le_cut [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.cut_place [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.WeightedGraph.Fits.cutSize_cliques [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.Encodes.totalCost_bounds [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.onProducts_ev [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.le_onProducts [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.test_uniform [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.repeats_firstSystem [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.firstSystem_complete [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.firstSystem_sound [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.sum_cube_honest [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.cube_spreads [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.violated_scatter [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.exists_violated_le_scatter [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.Spreads.pairsMix [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.edges_complete [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.sparsity_complete [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.isCubic_complete [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.complete_graphs_are_easy (3 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.least_degree_is_easy (5 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.not_approximable_below_one (5 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.constant_map_fails (3 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.figure_one [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.edge_is_ideal [6 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.independent_pairs_mix [22 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.blocks_do_not_mix [22 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.field_inequalities [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MinimumBisection.Sanity.field_size [83 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 4e57ff60bb2ac647 passed

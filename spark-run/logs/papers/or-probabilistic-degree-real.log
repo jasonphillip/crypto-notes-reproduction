@@ -1,0 +1,94 @@
+# 2026-12-23T01:24:24Z  check.py or-probabilistic-degree-real  JOBS=4
+OK OrDegree.Definitions 4s
+OK OrDegree.Background.Projection 6s
+OK OrDegree.Statements 4s
+OK OrDegree.Background.Cube 4s
+OK OrDegree.Background.ProbabilisticDegree 4s
+OK OrDegree.AnyFunction.Sensitivity 4s
+OK OrDegree.Facts 5s
+OK OrDegree.AnyFunction.Shattering 4s
+OK OrDegree.AnyFunction.Composition 5s
+OK OrDegree.Construction 6s
+OK OrDegree.Growth.Prediction 5s
+OK OrDegree.Growth.Hilbert 3s
+OK OrDegree.Rounds.Score 4s
+OK OrDegree.Growth.Value 5s
+OK OrDegree.Contrasts 6s
+OK OrDegree.Growth.Mean 5s
+OK OrDegree.Rounds.Lifetimes 5s
+OK OrDegree.Rounds.Unions 5s
+OK OrDegree.AnyFunction.FewBlocks 4s
+OK OrDegree.Growth 4s
+OK OrDegree.AnyFunction.Addressing 4s
+OK OrDegree.Rounds.Loss 4s
+OK OrDegree.Rounds.GoodRound 4s
+OK OrDegree.Rounds 4s
+OK OrDegree.LowerBound 7s
+OK OrDegree.AnyFunction.ManyBlocks 6s
+OK OrDegree.Sanity 8s
+OK OrDegree.AnyFunction 5s
+OK OrDegree.Main 5s
+built 82 of 82 modules
+OK Shared.Probability.Definitions 5s
+OK Shared.Algebra.MvPolynomial.Defs 5s
+OK OrDegree.Definitions 4s
+OK OrDegree.Statements 4s
+built 4 of 4 modules
+TRUSTED 2 files, 182 lines
+LIBRARY 2 files, 241 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS OrDegree.minimum_is_attained : OrDegree.MinimumIsAttained (73 declarations replayed)
+PASS OrDegree.lower_bound : OrDegree.LowerBound (668 declarations replayed)
+PASS OrDegree.lower_bound_for_any_distribution : OrDegree.LowerBoundForAnyDistribution (15 declarations replayed)
+PASS OrDegree.upper_bound : OrDegree.UpperBound (28 declarations replayed)
+PASS OrDegree.logarithmic : OrDegree.Logarithmic (11 declarations replayed)
+PASS OrDegree.tight_at_every_error : OrDegree.TightAtEveryError (5 declarations replayed)
+PASS OrDegree.least_degree_of_any_function : OrDegree.LeastDegreeOfAnyFunction (219 declarations replayed)
+PASS OrDegree.growth_of_supports : OrDegree.GrowthOfSupports (4 declarations replayed)
+PASS OrDegree.escape_is_unlikely : OrDegree.EscapeIsUnlikely (7 declarations replayed)
+PASS OrDegree.one_polynomial_at_many_scales : OrDegree.OnePolynomialAtManyScales (2 declarations replayed)
+PASS OrDegree.exact_degree : OrDegree.ExactDegree (5 declarations replayed)
+PASS OrDegree.classical_construction : OrDegree.ClassicalConstruction (0 declarations replayed)
+PASS OrDegree.bounded_modulo_prime : OrDegree.BoundedModuloPrime (21 declarations replayed)
+PASS OrDegree.escape_modulo_prime : OrDegree.EscapeModuloPrime (29 declarations replayed)
+PROOF-ONLY OrDegree.pdeg_le_iff_exists_pmf (2 declarations replayed)
+PROOF-ONLY OrDegree.pdeg_le_of_measure (0 declarations replayed)
+PROOF-ONLY OrDegree.dependsOnAll_iff (2 declarations replayed)
+PROOF-ONLY OrDegree.μ_eq_ncard_div (2 declarations replayed)
+PROOF-ONLY OrDegree.mass_independentSubset (4 declarations replayed)
+PROOF-ONLY OrDegree.independentSubset_const (1 declarations replayed)
+PROOF-ONLY OrDegree.eq_independentSubset (3 declarations replayed)
+PROOF-ONLY OrDegree.mass_scaleMixture (1 declarations replayed)
+PROOF-ONLY OrDegree.pdeg_half (1 declarations replayed)
+PROOF-ONLY OrDegree.pdeg_ne_zero (3 declarations replayed)
+PROOF-ONLY OrDegree.pdeg_OR_two (3 declarations replayed)
+PROOF-ONLY OrDegree.dependsOnAll_OR (1 declarations replayed)
+PROOF-ONLY OrDegree.one_bit (1 declarations replayed)
+PROOF-ONLY OrDegree.figure_of_cubes (3 declarations replayed)
+PROOF-ONLY OrDegree.growth_of_product (4 declarations replayed)
+PROOF-ONLY OrDegree.escapeProb_two (1 declarations replayed)
+PROOF-ONLY OrDegree.exists_pr_scaleMixture_lt (1 declarations replayed)
+PROOF-ONLY OrDegree.escapeProb_sum (0 declarations replayed)
+PROOF-ONLY OrDegree.tendsto_growth_sum (1 declarations replayed)
+PROOF-ONLY OrDegree.eventually_sqrt_div_le_pdeg (0 declarations replayed)
+PROOF-ONLY OrDegree.eventually_exists_pdeg_le_sqrt (0 declarations replayed)
+PROOF-ONLY OrDegree.Multilinear.degree_deriv [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.Multilinear.support_deriv_nonempty [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.Multilinear.support_deriv_union [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.schwartz_zippel (0 declarations replayed)
+PROOF-ONLY OrDegree.IsSupport.biUnion [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.isSupport_of_charZero [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.hilbert_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.ex_explained_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.pr_mem_cylinder_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.card_not_good_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.derivUnion_subset_cylinder [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.derivUnion_subset_support [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.ex_totalLoss_le [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.IsGood.le_μ_support [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OrDegree.exists_small_support [2 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 1e87fbd663a93821 passed

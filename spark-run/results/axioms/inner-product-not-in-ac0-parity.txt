@@ -1,0 +1,247 @@
+# lean exit status 0
+# theorems asked: 29
+'AC0OfParities.size_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.SizeLowerBound : Prop :=
+∀ (h : ℕ),
+  1 ≤ h →
+    ∃ c,
+      0 < c ∧
+        ∀ᶠ (m : ℕ) in Filter.atTop,
+          ∀ (s : ℕ),
+            AC0OfParities.HasCircuit (AC0OfParities.parities (Fin m ⊕ Fin m)) (AC0OfParities.IP m) s h →
+              2 ^ (c * ↑m ^ (1 / (4 * ↑h))) ≤ ↑s
+'AC0OfParities.inner_product_not_in_AC0Parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.InnerProductNotInAC0Parity : Prop :=
+AC0OfParities.innerProductLanguage ∉ AC0OfParities.AC0Parity
+'AC0OfParities.proper_subclass' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.ProperSubclass : Prop :=
+AC0OfParities.AC0Parity ⊂ Complexity.AC0Mod 2
+'AC0OfParities.exponential_size_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.ExponentialSizeAdvantage : Prop :=
+∀ (h : ℕ),
+  ∃ c,
+    0 < c ∧
+      ∀ᶠ (m : ℕ) in Filter.atTop,
+        ∃ ℓ,
+          c * ↑m ^ (1 / (4 * ↑h + 1)) ≤ ↑ℓ ∧
+            ∀ (C : (Fin m ⊕ Fin m → ZMod 2) → ZMod 2),
+              AC0OfParities.HasCircuit (AC0OfParities.parities (Fin m ⊕ Fin m)) C (2 ^ ℓ) h →
+                AC0OfParities.advantage C (AC0OfParities.IP m) ≤ 2 / 2 ^ ℓ
+'AC0OfParities.polynomial_size_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.PolynomialSizeAdvantage : Prop :=
+∀ (h k : ℕ),
+  ∀ β < 1 / 3,
+    ∀ᶠ (m : ℕ) in Filter.atTop,
+      ∀ (C : (Fin m ⊕ Fin m → ZMod 2) → ZMod 2),
+        AC0OfParities.HasCircuit (AC0OfParities.parities (Fin m ⊕ Fin m)) C (m ^ k) h →
+          AC0OfParities.advantage C (AC0OfParities.IP m) ≤ 2 ^ (-↑m ^ β)
+'AC0OfParities.no_majority_vote' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.NoMajorityVote : Prop :=
+∀ (h k : ℕ),
+  ∀ᶠ (m : ℕ) in Filter.atTop,
+    ∀ t ≤ m ^ k,
+      ∀ (C : Fin t → (Fin m ⊕ Fin m → ZMod 2) → ZMod 2),
+        (∀ (i : Fin t), AC0OfParities.HasCircuit (AC0OfParities.parities (Fin m ⊕ Fin m)) (C i) (m ^ k) h) →
+          ¬∀ (z : Fin m ⊕ Fin m → ZMod 2), AC0OfParities.IP m z = 1 ↔ t < 2 * {i | C i z = 1}.card
+'AC0OfParities.linear_preprocessing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.LinearPreprocessing : Prop :=
+∀ (h k : ℕ),
+  ∀ β < 1 / 3,
+    ∀ᶠ (m : ℕ) in Filter.atTop,
+      ∀ (n n' : ℕ) (g : (Fin m → ZMod 2) → Fin n → ZMod 2) (g' : (Fin m → ZMod 2) → Fin n' → ZMod 2),
+        (∀ (i : Fin n), (fun x => g x i) ∈ AC0OfParities.parities (Fin m)) →
+          (∀ (i : Fin n'), (fun x => g' x i) ∈ AC0OfParities.parities (Fin m)) →
+            ∀ (C : (Fin m ⊕ Fin m → ZMod 2) → ZMod 2),
+              AC0OfParities.HasCircuit (AC0OfParities.preprocessedBits g g') C (m ^ k) h →
+                AC0OfParities.distinguishingAdvantage C (AC0OfParities.IP m) ≤ 2 ^ (-↑m ^ β)
+'AC0OfParities.linear_preprocessing_many_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.LinearPreprocessingManyOutputs : Prop :=
+∀ (h k : ℕ),
+  ∀ β < 1 / 3,
+    ∀ᶠ (m : ℕ) in Filter.atTop,
+      ∀ (n n' : ℕ) (g : (Fin m → ZMod 2) → Fin n → ZMod 2) (g' : (Fin m → ZMod 2) → Fin n' → ZMod 2),
+        (∀ (i : Fin n), (fun x => g x i) ∈ AC0OfParities.parities (Fin m)) →
+          (∀ (i : Fin n'), (fun x => g' x i) ∈ AC0OfParities.parities (Fin m)) →
+            ∀ (l : ℕ),
+              ↑l ≤ ↑m ^ β →
+                ∀ (C : (Fin m ⊕ Fin m → ZMod 2) → Fin l → ZMod 2),
+                  (∀ (i : Fin l),
+                      AC0OfParities.HasCircuit (AC0OfParities.preprocessedBits g g') (fun x => C x i) (m ^ k) h) →
+                    statDist (AC0OfParities.lawGiven C (AC0OfParities.IP m) 1)
+                        (AC0OfParities.lawGiven C (AC0OfParities.IP m) 0) ≤
+                      2 ^ (-↑m ^ β)
+'AC0OfParities.circuits_have_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.CircuitsHavePolynomials : Prop :=
+∀ (V : Type) (C : (V → ZMod 2) → ZMod 2) (ℓ h : ℕ),
+  1 ≤ ℓ →
+    AC0OfParities.HasCircuit (AC0OfParities.parities V) C (2 ^ ℓ) h →
+      AC0OfParities.HasProbabilisticPolynomial (AC0OfParities.parities V) C ((10 * ℓ ^ 2) ^ h) (1 / 2 ^ ℓ)
+'AC0OfParities.polynomials_are_granular' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.PolynomialsAreGranular : Prop :=
+∀ (V : Type) [inst : Fintype V] (P : (V → ZMod 2) → ℤ) (w : ℕ),
+  AC0OfParities.IsPolynomialIn (AC0OfParities.parities V) P w → AC0OfParities.Granular w fun z => ↑(P z)
+'AC0OfParities.granular_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.GranularAgreement : Prop :=
+∀ (m w : ℕ) (F : (Fin m ⊕ Fin m → ZMod 2) → ℝ),
+  AC0OfParities.Granular w F →
+    ∑ i ∈ Finset.Ioc (m + w) (2 * m), (2 * m).choose i ≤ {z | F z ≠ bitSign (AC0OfParities.IP m z)}.ncard ∧
+      ((unif (Fin m ⊕ Fin m → ZMod 2)).pr fun z => F z = bitSign (AC0OfParities.IP m z)) ≤
+        1 / 2 + (↑w + 1 / 2) / √(2 * ↑m + 1)
+'AC0OfParities.granular_xor_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.GranularXorLemma : Prop :=
+∀ (m w : ℕ) (P : (Fin m ⊕ Fin m → ZMod 2) → ℝ),
+  AC0OfParities.Granular w P →
+    ((unif (Fin m ⊕ Fin m → ZMod 2)).pr fun z => P z = ↑(AC0OfParities.IP m z).val) ≤
+      1 / 2 + 1 / 2 ^ (1 + m / (32 * (w + 1) ^ 2))
+'AC0OfParities.hard_for_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.HardForParities : Prop :=
+∀ (m : ℕ), 1 ≤ m → AC0OfParities.Hard (AC0OfParities.parities (Fin m ⊕ Fin m)) (AC0OfParities.IP m) (2 * ↑m)
+'AC0OfParities.hard_for_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.HardForPolynomials : Prop :=
+∀ (m D : ℕ),
+  1 ≤ m →
+    1 ≤ D →
+      AC0OfParities.Hard (AC0OfParities.polynomials (Fin m × Fin (D + 1)) D) (AC0OfParities.GIP m (D + 1))
+        (↑m / (2 ^ D * ↑D ^ 2))
+'AC0OfParities.hard_for_split_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.HardForSplitPolynomials : Prop :=
+∀ (m D : ℕ),
+  1 ≤ m → 1 ≤ D → AC0OfParities.Hard (AC0OfParities.splitPolynomials m D 1) (AC0OfParities.IP m) (2 * ↑m / ↑D ^ 2)
+'AC0OfParities.weighted_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.WeightedMask : Prop :=
+∀ (m r D κ : ℕ) (ω : Fin m × Fin r → ℕ) (F : (Fin m × Fin r → ZMod 2) → ℝ),
+  1 ≤ D →
+    (∀ (i : Fin m), ∑ j, ω (i, j) = D + 1) →
+      AC0OfParities.ϖ D ^ κ • F ∈ AC0OfParities.weightedSpan D ω →
+        ((unif (Fin m × Fin r → ZMod 2)).pr fun z => F z = bitSign (AC0OfParities.GIP m r z)) ≤
+          (AC0OfParities.walk (Fin r) m).pr fun x => x ≤ ↑κ
+'AC0OfParities.weighted_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.WeightedMatching : Prop :=
+∀ (m r D κ : ℕ) (ω : Fin m × Fin r → ℕ) (P : (Fin m × Fin r → ZMod 2) → ℝ) (parts : List ℕ),
+  1 ≤ D →
+    (∀ (i : Fin m), ∑ j, ω (i, j) = D + 1) →
+      AC0OfParities.ϖ D ^ κ • P ∈ AC0OfParities.weightedSpan D ω →
+        parts.sum = m →
+          ((unif (Fin m × Fin r → ZMod 2)).pr fun z => P z = ↑(AC0OfParities.GIP m r z).val) ≤
+            1 / 2 +
+              (List.map (fun n => (AC0OfParities.walk (Fin r) n).pr fun x => |x| ≤ ↑(2 * κ + 1 - D)) parts).prod / 2
+'AC0OfParities.logarithmic_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.LogarithmicDegree : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ β,
+      0 < β ∧
+        ∀ (h k : ℕ),
+          ∀ᶠ (m : ℕ) in Filter.atTop,
+            ∀ (D : ℕ),
+              1 ≤ D →
+                2 ^ D ≤ ↑m ^ (1 - ε) →
+                  ∀ (C : (Fin m × Fin (D + 1) → ZMod 2) → ZMod 2),
+                    AC0OfParities.HasCircuit (AC0OfParities.polynomials (Fin m × Fin (D + 1)) D) C (m ^ k) h →
+                      AC0OfParities.advantage C (AC0OfParities.GIP m (D + 1)) ≤ 2 ^ (-↑m ^ β)
+'AC0OfParities.square_root_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.SquareRootDegree : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ β,
+      0 < β ∧
+        ∀ (h k : ℕ),
+          ∀ᶠ (m : ℕ) in Filter.atTop,
+            ∀ (D : ℕ),
+              1 ≤ D →
+                ↑D ≤ ↑m ^ (1 / 2 - ε) →
+                  ∀ (C : (Fin m ⊕ Fin m → ZMod 2) → ZMod 2),
+                    AC0OfParities.HasCircuit (AC0OfParities.splitPolynomials m D 1) C (m ^ k) h →
+                      AC0OfParities.advantage C (AC0OfParities.IP m) ≤ 2 ^ (-↑m ^ β)
+'AC0OfParities.one_sided_preprocessing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.OneSidedPreprocessing : Prop :=
+∀ (h : ℕ),
+  ∃ β,
+    0 < β ∧
+      ∀ (k : ℕ),
+        ∀ᶠ (m : ℕ) in Filter.atTop,
+          ∀ (n n' : ℕ) (g : (Fin m → ZMod 2) → Fin n → ZMod 2) (g' : (Fin m → ZMod 2) → Fin n' → ZMod 2),
+            Complexity.MapInSizeDepth (Complexity.GateSet.andOrMod 2)
+                (fun x i => AC0OfParities.toBool (g (AC0OfParities.ofBool ∘ x) i)) (m ^ k) h →
+              (∀ (i : Fin n'), (fun x => g' x i) ∈ AC0OfParities.parities (Fin m)) →
+                ∀ (C : (Fin m ⊕ Fin m → ZMod 2) → ZMod 2),
+                  AC0OfParities.HasCircuit (AC0OfParities.preprocessedBits g g') C (m ^ k) h →
+                    AC0OfParities.distinguishingAdvantage C (AC0OfParities.IP m) ≤ 2 ^ (-↑m ^ β)
+'AC0OfParities.one_sided_preprocessing_many_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.OneSidedPreprocessingManyOutputs : Prop :=
+∀ (h : ℕ),
+  ∃ β,
+    0 < β ∧
+      ∀ (k : ℕ),
+        ∀ᶠ (m : ℕ) in Filter.atTop,
+          ∀ (n n' : ℕ) (g : (Fin m → ZMod 2) → Fin n → ZMod 2) (g' : (Fin m → ZMod 2) → Fin n' → ZMod 2),
+            Complexity.MapInSizeDepth (Complexity.GateSet.andOrMod 2)
+                (fun x i => AC0OfParities.toBool (g (AC0OfParities.ofBool ∘ x) i)) (m ^ k) h →
+              (∀ (i : Fin n'), (fun x => g' x i) ∈ AC0OfParities.parities (Fin m)) →
+                ∀ (l : ℕ),
+                  ↑l ≤ ↑m ^ β →
+                    ∀ (C : (Fin m ⊕ Fin m → ZMod 2) → Fin l → ZMod 2),
+                      (∀ (i : Fin l),
+                          AC0OfParities.HasCircuit (AC0OfParities.preprocessedBits g g') (fun x => C x i) (m ^ k) h) →
+                        statDist (AC0OfParities.lawGiven C (AC0OfParities.IP m) 1)
+                            (AC0OfParities.lawGiven C (AC0OfParities.IP m) 0) ≤
+                          2 ^ (-↑m ^ β)
+'AC0OfParities.quadratics_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.QuadraticsAreHard : Prop :=
+∀ (N : ℕ),
+  ∀ f ∈ AC0OfParities.polynomials (Fin N) 2,
+    0 < (AC0OfParities.symplecticMatrix f).rank →
+      AC0OfParities.Hard (AC0OfParities.parities (Fin N)) f ↑(AC0OfParities.symplecticMatrix f).rank
+'AC0OfParities.large_fourier_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.LargeFourierCoefficient : Prop :=
+∀ (N ℓ h : ℕ),
+  2 ≤ ℓ →
+    ∀ f ∈ AC0OfParities.polynomials (Fin N) 2,
+      AC0OfParities.HasCircuit (AC0OfParities.parities (Fin N)) f (2 ^ ℓ) h →
+        ∃ a, 1 / 2 ^ (8 * (10 * ℓ ^ 2) ^ (2 * h)) ≤ |Cube.coeffAt (fun z => bitSign (f z)) a|
+'AC0OfParities.fourier_conjecture_for_quadratics' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.FourierConjectureForQuadratics : Prop :=
+∀ (h : ℕ),
+  ∃ c,
+    ∀ (k : ℕ),
+      ∀ᶠ (N : ℕ) in Filter.atTop,
+        ∀ f ∈ AC0OfParities.polynomials (Fin N) 2,
+          AC0OfParities.HasCircuit (AC0OfParities.parities (Fin N)) f (N ^ k) h →
+            ∃ a, 1 / 2 ^ Nat.log 2 N ^ c ≤ |Cube.coeffAt (fun z => bitSign (f z)) a|
+'AC0OfParities.two_layers_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.TwoLayersSuffice : Prop :=
+∀ (m r : ℕ), Complexity.InSizeDepth (Complexity.GateSet.andOrMod 2) (AC0OfParities.sumProductSum m r) (m * r + m + 1) 3
+'AC0OfParities.one_layer_is_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.OneLayerIsWeaker : Prop :=
+∀ (h k : ℕ),
+  ∀ᶠ (m : ℕ) in Filter.atTop,
+    ∀ (C : Complexity.Circuit (Fin m × Fin (Nat.log 2 m / 2) × Fin m) Unit),
+      C.Over (Complexity.GateSet.andOrMod 2) →
+        C.size ≤ m ^ k →
+          C.DepthAtMost h →
+            AC0OfParities.OneParityLayer C →
+              ¬∀ (x : Fin m × Fin (Nat.log 2 m / 2) × Fin m → Bool),
+                  C.eval x () = AC0OfParities.sumProductSum m (Nat.log 2 m / 2) x
+'AC0OfParities.two_sided_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.TwoSidedBarrier : Prop :=
+∀ (m : ℕ),
+  (fun z => 2 * bitSign (AC0OfParities.IP m z)) ∈
+    AddSubgroup.closure ((fun a z => bitSign (a z)) '' AC0OfParities.splitPolynomials m 2 2)
+'AC0OfParities.granularity_is_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.GranularityIsTight : Prop :=
+∃ c,
+  ∀ (m : ℕ),
+    ∃ w F,
+      ↑w ≤ c * √↑m ∧
+        (AC0OfParities.Granular w fun z => ↑(F z)) ∧
+          99 / 100 ≤ (unif (Fin m ⊕ Fin m → ZMod 2)).pr fun z => ↑(F z) = bitSign (AC0OfParities.IP m z)
+'AC0OfParities.sharper_size_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AC0OfParities.SharperSizeLowerBound : Prop :=
+∀ (h : ℕ),
+  2 ≤ h →
+    ∃ c,
+      0 < c ∧
+        ∀ᶠ (m : ℕ) in Filter.atTop,
+          ∀ (s : ℕ),
+            AC0OfParities.HasCircuit (AC0OfParities.parities (Fin m ⊕ Fin m)) (AC0OfParities.IP m) s h →
+              2 ^ (c * ↑m ^ (1 / (4 * ↑h - 4))) ≤ ↑s

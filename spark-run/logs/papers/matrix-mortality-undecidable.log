@@ -1,0 +1,94 @@
+# 2026-12-23T01:22:39Z  check.py matrix-mortality-undecidable  JOBS=4
+OK MatrixMortality.Background.Paths 4s
+OK MatrixMortality.Definitions 7s
+OK MatrixMortality.Background.Valuations 7s
+OK Shared.Algebra.Groups.ReducedWords 5s
+OK MatrixMortality.Machines 11s
+OK MatrixMortality.Background.Projective 5s
+OK MatrixMortality.SL3.Group 9s
+OK MatrixMortality.Background.Computing 7s
+OK MatrixMortality.TwoByTwo.Graph 8s
+OK MatrixMortality.Background.Semigroups 7s
+OK MatrixMortality.SL3.Carries 11s
+OK MatrixMortality.SL3.Free 11s
+OK MatrixMortality.TwoByTwo.Matrices 9s
+OK MatrixMortality.TwoByTwo.Walk 12s
+OK MatrixMortality.TwoByTwo.Denominators 8s
+OK MatrixMortality.Statements 5s
+OK MatrixMortality.TwoByTwo.Ties 8s
+OK MatrixMortality.SL3.Graph 13s
+OK MatrixMortality.SL3.Digits 8s
+OK MatrixMortality.TwoByTwo.Register 6s
+OK MatrixMortality.TwoByTwo.Order 9s
+OK MatrixMortality.Sanity 11s
+OK MatrixMortality.TwoByTwo.Reduction 6s
+OK MatrixMortality.Examples 5s
+OK MatrixMortality.SL3.Wrappers 8s
+OK MatrixMortality.Collatz 10s
+OK MatrixMortality.SL3 5s
+OK MatrixMortality.TwoByTwo 6s
+OK MatrixMortality.Main 4s
+built 101 of 101 modules
+OK Shared.Complexity.Definitions.Partrec 5s
+OK MatrixMortality.Definitions 3s
+OK MatrixMortality.Statements 4s
+built 3 of 3 modules
+TRUSTED 2 files, 99 lines
+LIBRARY 1 files, 45 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS MatrixMortality.mortalityUndecidable : MatrixMortality.MortalityUndecidable (1901 declarations replayed)
+PASS MatrixMortality.fixedSetMortality : MatrixMortality.FixedSetMortality (0 declarations replayed)
+PASS MatrixMortality.rationalSemigroup : MatrixMortality.RationalSemigroup (35 declarations replayed)
+PASS MatrixMortality.specialLinearSemigroup : MatrixMortality.SpecialLinearSemigroup (298 declarations replayed)
+PASS MatrixMortality.collatzMortality : MatrixMortality.CollatzMortality (22 declarations replayed)
+PASS MatrixMortality.integerProjectiveReachability : MatrixMortality.IntegerProjectiveReachability (8 declarations replayed)
+PASS MatrixMortality.registerReachability : MatrixMortality.RegisterReachability (16 declarations replayed)
+PROOF-ONLY MatrixMortality.mortal_iff_exists_product (0 declarations replayed)
+PROOF-ONLY MatrixMortality.minsky [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.reduction [28 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MatrixMortality.fixedSetMortality_of_machine [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.halts_iff_mem [85 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.halts_iff_vector [86 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.halts_iff_form [86 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.halts_iff_mortal [86 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.encard_S_le [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.halts_iff_balanced [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.displacement_of_balanced [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.unwrapped_path [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.few_not_good [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.fixes_zero_iff_balanced [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.ping [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.pong [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.Choices.switches_eq_three [81 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.translation_blocks [10 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.sum_eq_zero_iff_carries [3 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.translation_pattern_iff_int [30 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.halts_tfae [82 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.basis_free [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.target_mem_iff [91 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.range_toMatrix [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MatrixMortality.TwoByTwo.example_walk [68 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY MatrixMortality.SL3.example_signs [20 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MatrixMortality.rank_eq_one_iff (0 declarations replayed)
+PROOF-ONLY MatrixMortality.computable_int (1 declarations replayed)
+PROOF-ONLY MatrixMortality.computable_rat (1 declarations replayed)
+PROOF-ONLY MatrixMortality.computable_point [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MatrixMortality.computable_entry (1 declarations replayed)
+PROOF-ONLY MatrixMortality.not_mortal_of_det_ne_zero (1 declarations replayed)
+PROOF-ONLY MatrixMortality.mortal_singleton_iff (5 declarations replayed)
+PROOF-ONLY MatrixMortality.computablePredOn_mortal_empty (2 declarations replayed)
+PROOF-ONLY MatrixMortality.register_example (6 declarations replayed)
+PROOF-ONLY MatrixMortality.smul_formulas (1 declarations replayed)
+PROOF-ONLY MatrixMortality.collatz_example (1 declarations replayed)
+PROOF-ONLY MatrixMortality.rePred_mortal (12 declarations replayed)
+PROOF-ONLY MatrixMortality.rePred_mortal_union (1 declarations replayed)
+PROOF-ONLY MatrixMortality.rePred_mem_integer (2 declarations replayed)
+PROOF-ONLY MatrixMortality.rePred_mem_rational (2 declarations replayed)
+PROOF-ONLY MatrixMortality.rePred_vector (2 declarations replayed)
+PROOF-ONLY MatrixMortality.rePred_point (2 declarations replayed)
+PROOF-ONLY MatrixMortality.rePred_register (6 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 780f1579a6872d82 passed

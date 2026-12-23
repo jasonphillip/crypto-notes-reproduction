@@ -1,0 +1,34 @@
+# lean exit status 0
+# theorems asked: 6
+'MinimumBisection.bisectionIsHard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinimumBisection.BisectionIsHard : Prop :=
+MinimumBisection.BisectionGap (fun x => True) (1 / 2 ^ 89)
+'MinimumBisection.cubicBisectionIsHard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinimumBisection.CubicBisectionIsHard : Prop :=
+MinimumBisection.BisectionGap MinimumBisection.Graph.IsCubic (1 / 2 ^ 89)
+'MinimumBisection.sparsestCutIsHard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinimumBisection.SparsestCutIsHard : Prop :=
+∃ G b,
+  Complexity.PolyTime G ∧
+    (Complexity.PolyTime fun C => { val := b C }) ∧
+      ∀ (C : MinimumBisection.BooleanCircuit),
+        2 ≤ (G C).n ∧
+          0 < b C ∧
+            (C ∈ Complexity.CircuitSAT → ∃ S, S.IsProper ∧ S.sparsity ≤ b C) ∧
+              (C ∉ Complexity.CircuitSAT → ∀ (S : (G C).Cut), S.IsProper → (1 + 1 / 2 ^ 93) * b C < S.sparsity)
+'MinimumBisection.noCloseApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinimumBisection.NoCloseApproximation : Prop :=
+Complexity.P ≠ Complexity.NP →
+  ¬MinimumBisection.minimumBisection.ApproximableWithin (1 + 1 / 2 ^ 89) ∧
+    ¬MinimumBisection.cubicBisection.ApproximableWithin (1 + 1 / 2 ^ 89) ∧
+      ¬MinimumBisection.sparsestCut.ApproximableWithin (1 + 1 / 2 ^ 93)
+'MinimumBisection.noScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinimumBisection.NoScheme : Prop :=
+Complexity.P ≠ Complexity.NP →
+  ¬MinimumBisection.minimumBisection.HasScheme ∧
+    ¬MinimumBisection.cubicBisection.HasScheme ∧ ¬MinimumBisection.sparsestCut.HasScheme
+'MinimumBisection.schemesIfPEqualsNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MinimumBisection.SchemesIfPEqualsNP : Prop :=
+Complexity.P = Complexity.NP →
+  MinimumBisection.minimumBisection.HasScheme ∧
+    MinimumBisection.cubicBisection.HasScheme ∧ MinimumBisection.sparsestCut.HasScheme

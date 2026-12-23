@@ -1,0 +1,109 @@
+# lean exit status 0
+# theorems asked: 14
+'MerkleKeySize.the_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.TheAttack : Prop :=
+∀ (b κ W a : ℕ) (CT : Type) (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+  E.QueriesAtMost W →
+    E.GenQueriesAtMost a →
+      ∀ (s t : ℕ),
+        1 ≤ s →
+          1 ≤ t →
+            have G := ↑b * Real.log 2;
+            E.Breakable ((s + 2 * t - 1) * W) (E.agreement - 2 * √(2 * G * ↑a) / (Real.exp 1 * ↑s) - √(G / (2 * ↑t)))
+'MerkleKeySize.cost_of_the_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.CostOfTheAttack : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ C,
+      ∀ (b κ W a : ℕ) (CT : Type) (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+        E.QueriesAtMost W →
+          E.GenQueriesAtMost a → 1 ≤ b → ∃ T, ↑T ≤ C * (↑W * √(↑a * ↑b) + ↑W * ↑b) ∧ E.Breakable T (E.agreement - ε)
+'MerkleKeySize.eve_decrypts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.EveDecrypts : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ C,
+      ∀ (b κ W : ℕ) (CT : Type) (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+        E.QueriesAtMost W → 1 ≤ b → b ≤ W → ∃ T, ↑T ≤ C * ↑W * √(↑b * ↑W) ∧ E.Breakable T (E.agreement - ε)
+'MerkleKeySize.quadratic_security_needs_linear_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.QuadraticSecurityNeedsLinearKey : Prop :=
+∀ (c ε : ℝ),
+  0 < c →
+    0 < ε →
+      ∃ c',
+        0 < c' ∧
+          ∃ W₀,
+            ∀ (b κ W : ℕ) (CT : Type)
+              (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+              W₀ ≤ W → E.QueriesAtMost W → ¬E.Breakable ⌊c * ↑W ^ 2⌋₊ (E.agreement - ε) → c' * ↑W ≤ ↑b
+'MerkleKeySize.security_needs_key_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.SecurityNeedsKeyLength : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ C,
+      ∀ (b κ W T : ℕ) (CT : Type) (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+        1 ≤ b → 1 ≤ W → E.QueriesAtMost W → ¬E.Breakable T (E.agreement - ε) → ↑T ^ 2 / ↑W ^ 3 ≤ C * ↑b
+'MerkleKeySize.public_key_is_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.PublicKeyIsLong : Prop :=
+∀ (b κ W : ℕ) (bits : ℝ) (CT : Type) (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+  ↑W ≤ 2 ^ (bits - 7) →
+    E.QueriesAtMost W →
+      E.HasSecurity bits → E.failure ≤ 1 / 2 ^ 7 → 7 ≤ κ → min (2 ^ (2 * bits) / ↑W ^ 3) (2 ^ bits / ↑W) / 70 ≤ ↑b
+'MerkleKeySize.security_is_at_most_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.SecurityIsAtMostQuadratic : Prop :=
+∀ (b κ W : ℕ) (bits : ℝ) (CT : Type) (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+  1 ≤ W → E.QueriesAtMost W → E.HasSecurity bits → E.failure ≤ 1 / 2 ^ 7 → 7 ≤ κ → 2 ^ bits ≤ 17 * ↑W ^ 2
+'MerkleKeySize.merkle_puzzles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.MerklePuzzles : Prop :=
+∀ (bits : ℝ) (κ W : ℕ),
+  2 ^ ((bits + 1) / 2) ≤ ↑W → ∃ E, E.QueriesAtMost W ∧ E.NonAdaptiveAlice W ∧ E.HasSecurity bits ∧ E.failure ≤ 1 / 2 ^ 7
+'MerkleKeySize.key_size_at_128_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.KeySizeAt128Bits : Prop :=
+have W := ⌈2 ^ (129 / 2)⌉₊;
+have merkle := MerkleKeySize.puzzleCount 128 W * MerkleKeySize.tagLength W;
+(∀ (κ : ℕ), ∃ E, E.QueriesAtMost W ∧ E.HasSecurity 128 ∧ E.failure ≤ 1 / 2 ^ 7) ∧
+  merkle ∈ Set.Icc (8 * (235 * 10 ^ 18)) (8 * (240 * 10 ^ 18)) ∧
+    ∀ (b κ : ℕ) (CT : Type) (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) CT (MerkleKeySize.BitString κ)),
+      E.QueriesAtMost W → E.HasSecurity 128 → E.failure ≤ 1 / 2 ^ 7 → 7 ≤ κ → 8 * (11 * 10 ^ 15) ≤ b
+'MerkleKeySize.short_public_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.ShortPublicKey : Prop :=
+∀ (κ : ℕ) (ε : ℝ),
+  0 < ε →
+    ∃ C,
+      ∀ (W₀ : ℕ),
+        ∃ W ≥ W₀,
+          ∃ b l E,
+            E.QueriesAtMost W ∧
+              ↑b ≤ C * Real.logb 2 ↑W ^ 2 ∧
+                ↑l ≤ C * ↑W * Real.logb 2 ↑W ∧
+                  E.failure ≤ C * Real.logb 2 ↑W / ↑W ∧ E.Withstands (↑W ^ (9 / 8) / Real.logb 2 ↑W ^ 4) ε
+'MerkleKeySize.first_term_is_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.FirstTermIsNeeded : Prop :=
+∀ (C κ : ℕ), 2 ≤ κ → ∃ b l W E, 1 ≤ W ∧ E.QueriesAtMost W ∧ ¬E.Breakable (C * W * (b + 1)) (E.agreement - 1 / 2)
+'MerkleKeySize.eve_decrypts_if_alice_is_non_adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.EveDecryptsIfAliceIsNonAdaptive : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ C,
+      ∀ (b l κ W : ℕ)
+        (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) (MerkleKeySize.BitString l) (MerkleKeySize.BitString κ)),
+        1 ≤ W → E.QueriesAtMost W → E.NonAdaptiveAlice W → E.Breakable (C * W * (b + l + 1)) (E.agreement - ε)
+'MerkleKeySize.total_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.TotalLength : Prop :=
+∀ (b l κ W : ℕ) (bits : ℝ)
+  (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) (MerkleKeySize.BitString l) (MerkleKeySize.BitString κ)),
+  E.QueriesAtMost W →
+    E.NonAdaptiveAlice W → E.HasSecurity bits → E.failure ≤ 1 / 2 ^ 7 → 7 ≤ κ → 2 ^ bits / (13 * ↑W) - 8 ≤ ↑b + ↑l
+'MerkleKeySize.merkle_total_length_is_nearly_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleKeySize.MerkleTotalLengthIsNearlyOptimal : Prop :=
+∀ (b l κ W : ℕ) (bits : ℝ)
+  (E : MerkleKeySize.KEM (MerkleKeySize.BitString b) (MerkleKeySize.BitString l) (MerkleKeySize.BitString κ)),
+  ↑W ≤ 2 ^ (bits - 7) →
+    1 ≤ W →
+      E.QueriesAtMost W →
+        E.NonAdaptiveAlice W →
+          E.HasSecurity bits →
+            E.failure ≤ 1 / 2 ^ 7 →
+              7 ≤ κ →
+                (MerkleKeySize.puzzleCount bits W + 1) * MerkleKeySize.tagLength W ≤
+                  140 * MerkleKeySize.tagLength W * (b + l)
