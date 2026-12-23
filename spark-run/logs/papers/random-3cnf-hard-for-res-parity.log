@@ -1,0 +1,178 @@
+# 2026-12-23T01:53:04Z  check.py random-3cnf-hard-for-res-parity  JOBS=4
+OK Shared.ProofSystems.ParityResolution 0s
+OK Shared.ProofSystems.ParityResolution.Basic 0s
+OK DenseCNF.Definitions 3s
+OK DenseCNF.Spaces 4s
+OK DenseCNF.Criterion.Parameters 5s
+OK Shared.ProofSystems.Algebraic.Multilinear 3s
+OK Shared.Algebra.Graphs.Flows 8s
+OK DenseCNF.Lines 4s
+OK DenseCNF.Criterion.Closures 4s
+OK DenseCNF.Matroids.Rank 6s
+OK Shared.Algebra.Graphs.Matchings 4s
+OK DenseCNF.Criterion.Interrogation 4s
+OK DenseCNF.Criterion.Gains 3s
+OK DenseCNF.Criterion.Adversary 4s
+OK DenseCNF.Matroids.Polytope 4s
+OK DenseCNF.Matroids.Rado 4s
+OK DenseCNF.Lifting.Closure 4s
+OK DenseCNF.Lifting.Balanced 3s
+OK DenseCNF.Criterion.Batches 6s
+OK DenseCNF.WellSpread.Vertex 4s
+OK DenseCNF.Lifting.Drawing 4s
+OK DenseCNF.Lifting.Pivots 4s
+OK DenseCNF.Criterion.Excess 4s
+OK DenseCNF.WellSpread.Paths 5s
+OK DenseCNF.Matroids.SwapRounding 4s
+OK Shared.ProofSystems.Algebraic.Monomials 5s
+OK DenseCNF.Criterion.Walk 4s
+OK Shared.ProofSystems.Algebraic.Closure 4s
+OK DenseCNF.WellSpread.Pivots 4s
+OK DenseCNF.WellSpread.Ordinary 4s
+OK DenseCNF.Criterion 4s
+OK Shared.ProofSystems.Algebraic.NormalForms 4s
+OK Shared.ProofSystems.Consistency 0s
+OK DenseCNF.WellSpread.LeadingTerms 5s
+OK Shared.ProofSystems.Algebraic.DerivedRules 3s
+OK Shared.ProofSystems.Resolution.Width 0s
+OK DenseCNF.Lifting.Blocks 3s
+OK Shared.ProofSystems.Algebraic 3s
+OK DenseCNF.Lifting.Gadgets 3s
+OK DenseCNF.WellSpread.Solving 4s
+OK Shared.Complexity.Circuit.Verifier 3s
+OK DenseCNF.Differs 4s
+OK DenseCNF.Statements 3s
+OK Shared.ProofSystems.Algebraic.AlekhnovichRazborov 4s
+OK DenseCNF.ProofSearch.Selector 5s
+OK DenseCNF.WellSpread 5s
+OK Shared.Complexity.Definitions.Satisfiability 2s
+OK DenseCNF.UpperBound.Trees 3s
+OK DenseCNF.ProofSearch.Resolving 3s
+OK DenseCNF.ConstantDensity.Deletion 3s
+OK Shared.Complexity.Circuit.CookLevin 5s
+OK Shared.Algebra.Graphs.Expanders 4s
+OK DenseCNF.ConstantDensity.WideLines 4s
+OK DenseCNF.Lifting.Majority 5s
+OK Shared.ProofSystems.Resolution.WidthFromExpansion 3s
+OK DenseCNF.UpperBound.AlmostBinary 4s
+OK DenseCNF.ProofSearch.Formula 8s
+OK DenseCNF.ConstantDensity.Dispensable 6s
+OK DenseCNF.ProofSearch.Writing 4s
+OK DenseCNF.Expansion 7s
+OK DenseCNF.ProofSearch.Renaming 3s
+OK DenseCNF.Lifting.Nullstellensatz 4s
+OK Shared.ProofSystems.RandomCNF.Unsatisfiable 4s
+OK Shared.Algebra.Graphs.CubicExpanders 8s
+OK DenseCNF.ConstantDensity.Multiplier 7s
+OK DenseCNF.Lifting.Pigeons 4s
+OK Shared.ProofSystems.Tseitin.Width 5s
+OK DenseCNF.UpperBound.FirstMoment 7s
+OK DenseCNF.ProofSearch.Consequences 6s
+OK DenseCNF.ProofSearch.Unsatisfiable 11s
+OK DenseCNF.Sparsity 5s
+OK DenseCNF.ProofSearch.Satisfiable 7s
+OK DenseCNF.ProofSearch.Reduction 5s
+OK DenseCNF.ProofSearch.Converse 4s
+OK DenseCNF.UpperBound 4s
+OK DenseCNF.Lifting 3s
+OK DenseCNF.ConstantDensity 6s
+OK DenseCNF.Random 7s
+OK DenseCNF.Setting 4s
+OK DenseCNF.ProofSearch 4s
+OK DenseCNF.Main 4s
+OK DenseCNF.Sanity 5s
+built 214 of 214 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.ProofSystems.ParityResolution 0s
+OK Shared.ProofSystems.Resolution 0s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.ProofSystems.Expansion 3s
+OK Shared.ProofSystems.RandomCNF 4s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.ProofSystems.Algebraic 3s
+OK DenseCNF.Definitions 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 3s
+OK DenseCNF.Statements 2s
+built 15 of 15 modules
+TRUSTED 2 files, 239 lines
+LIBRARY 13 files, 768 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS DenseCNF.sound_and_complete : DenseCNF.SoundAndComplete (74 declarations replayed)
+PASS DenseCNF.gaussian_elimination : DenseCNF.GaussianElimination (17 declarations replayed)
+PASS DenseCNF.unsatisfiable : DenseCNF.Unsatisfiable (54 declarations replayed)
+PASS DenseCNF.random_formulas : DenseCNF.RandomFormulas (742 declarations replayed)
+PASS DenseCNF.nearly_quadratic : DenseCNF.NearlyQuadratic (35 declarations replayed)
+PASS DenseCNF.constant_density : DenseCNF.ConstantDensity (326 declarations replayed)
+PASS DenseCNF.upper_bound : DenseCNF.UpperBound (76 declarations replayed)
+PASS DenseCNF.easy_at_threshold : DenseCNF.EasyAtThreshold (3 declarations replayed)
+PASS DenseCNF.expanding_formulas : DenseCNF.ExpandingFormulas (0 declarations replayed)
+PASS DenseCNF.expanding_rank : DenseCNF.ExpandingRank (2 declarations replayed)
+PASS DenseCNF.expanding_on_linear_sets : DenseCNF.ExpandingOnLinearSets (0 declarations replayed)
+PASS DenseCNF.lifting : DenseCNF.Lifting (186 declarations replayed)
+PASS DenseCNF.small_lifts : DenseCNF.SmallLifts (36 declarations replayed)
+PASS DenseCNF.pigeonhole : DenseCNF.Pigeonhole (22 declarations replayed)
+PASS DenseCNF.nullstellensatz_separation : DenseCNF.NullstellensatzSeparation (235 declarations replayed)
+PASS DenseCNF.proof_search : DenseCNF.ProofSearch (975 declarations replayed)
+PASS DenseCNF.hard_to_approximate : DenseCNF.HardToApproximate (602 declarations replayed)
+PASS DenseCNF.not_automatable : DenseCNF.NotAutomatable (26 declarations replayed)
+PASS DenseCNF.automatable_otherwise : DenseCNF.AutomatableOtherwise (159 declarations replayed)
+PROOF-ONLY DenseCNF.Adversary.size_depth [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Adversary.needsSize [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Adversary.le_length_of_clauses [23 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY DenseCNF.Adversary.needsResolutionSize [23 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY DenseCNF.Criterion.exists_question [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Criterion.exists_unguessed_answers [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Criterion.exists_popular_batch [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Criterion.playsStretch [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.exists_forced [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Forced.contains [7 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY DenseCNF.Forced.subset [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Forced.dim_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Forced.spare [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.exists_adversary_of_expansion [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.exists_resolution_adversary [23 declarations outside the trusted modules] (33 declarations replayed)
+PROOF-ONLY DenseCNF.WellSpread.exists_spread_assignment [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.WellSpread.exists_spread_solution [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Polytope.exists_random_base [6 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY DenseCNF.WellSpread.exists_vertex [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.WellSpread.dim_leading_sup_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.WellSpread.Forest.Pointers.card_le [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.WellSpread.Forest.exists_exchanges [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.WellSpread.Exchanges.exists_random_transversal [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Blocks.stifling_majority [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Search.selected_stifling [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Blocks.canDraw_of_law [17 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY DenseCNF.Blocks.Strategy.needsSize [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Blocks.Extendible.needsSize [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ProofSystems.PolynomialCalculus.not_derives_one [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ProofSystems.PolynomialCalculus.linear_degree [7 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY DenseCNF.Sparse.exists_low_degree [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Sparse.exists_closed [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Sparse.le_card_dispensableSets [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.Sparse.Dispensable.high_degree [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DenseCNF.treeLike_example (1 declarations replayed)
+PROOF-ONLY DenseCNF.TreeLike.odd_length (1 declarations replayed)
+PROOF-ONLY DenseCNF.NeedsSize.le_two_pow (3 declarations replayed)
+PROOF-ONLY DenseCNF.sparsity_three (1 declarations replayed)
+PROOF-ONLY DenseCNF.AlmostAll.exists (2 declarations replayed)
+PROOF-ONLY DenseCNF.exists_expanding (5 declarations replayed)
+PROOF-ONLY DenseCNF.rank_toLinear (1 declarations replayed)
+PROOF-ONLY DenseCNF.rank_triangle (3 declarations replayed)
+PROOF-ONLY DenseCNF.adversary_example [21 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY DenseCNF.resolution_adversary_example [23 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY DenseCNF.no_adversary_without_entropy [23 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY DenseCNF.holds_binaryPigeonhole (4 declarations replayed)
+PROOF-ONLY DenseCNF.satisfiable_binaryPigeonhole (1 declarations replayed)
+PROOF-ONLY DenseCNF.IsLift.satisfiable_iff (3 declarations replayed)
+PROOF-ONLY DenseCNF.not_stifling_three [9 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY DenseCNF.hasRefutation_tseitin [8 declarations outside the trusted modules] (21 declarations replayed)
+PROOF-ONLY DenseCNF.lifting_needs_gadget (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main e0ecaeb0e4729518 passed

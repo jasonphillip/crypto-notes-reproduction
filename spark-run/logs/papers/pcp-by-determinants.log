@@ -1,0 +1,167 @@
+# 2026-12-23T01:47:22Z  check.py pcp-by-determinants  JOBS=4
+OK Shared.ProofSystems.CNF 0s
+OK DeterminantPCP.Curve.Forms 3s
+OK Shared.Algebra.Polynomial.Roots 3s
+OK Shared.Complexity.Definitions.Promise 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreNumbers 3s
+OK Shared.Algebra.MvPolynomial.Defs 2s
+OK Shared.Complexity.Definitions.Satisfiability 2s
+OK DeterminantPCP.Curve.Background 4s
+OK DeterminantPCP.Curve.Galois 5s
+OK DeterminantPCP.Definitions 3s
+OK Shared.LinearAlgebra.Subspaces 5s
+OK Shared.Complexity.PolyTime.Calculus.Matrix 4s
+OK DeterminantPCP.Statements 3s
+OK DeterminantPCP.Curve.Torsion 7s
+OK Shared.Algebra.MvPolynomial.Basic 3s
+OK Shared.Algebra.Polynomial.Lagrange 3s
+OK DeterminantPCP.Directions.Degree 5s
+OK Shared.Algebra.Fields.Basic 3s
+OK Shared.Complexity.PolyTime.Search.Elimination 4s
+OK DeterminantPCP.Curve.Points 8s
+OK Shared.LinearAlgebra.Rank 5s
+OK DeterminantPCP.Directions.Mixing 5s
+OK Shared.Algebra.MvPolynomial.Functions 6s
+OK DeterminantPCP.Tests.Interpolation 5s
+OK DeterminantPCP.Tests.Plurality 3s
+OK DeterminantPCP.Curve.Words 6s
+OK Shared.Complexity.PolyTime.Search.Echelon 3s
+OK DeterminantPCP.Curve.Eisenstein 13s
+OK DeterminantPCP.Tests.Vote 5s
+OK DeterminantPCP.Verifier.Constraints 3s
+OK DeterminantPCP.Curve.Rate 6s
+OK DeterminantPCP.Verifier.Identity 3s
+OK DeterminantPCP.Minors.Determinant 5s
+OK DeterminantPCP.Curve.SquareCode 4s
+OK Shared.Complexity.PolyTime.Binary.Int 6s
+OK DeterminantPCP.Verifier.Tests 6s
+OK DeterminantPCP.Tests.Line 5s
+OK DeterminantPCP.Curve.Growth 5s
+OK Shared.Complexity.PolyTime.Circuit.GateAdvice 3s
+OK DeterminantPCP.Tests.Linearity 5s
+OK DeterminantPCP.Curve.Systematic 11s
+OK DeterminantPCP.Minors.Extension 3s
+OK DeterminantPCP.Tests.LowDegree 7s
+OK DeterminantPCP.Curve.Truncation 6s
+OK DeterminantPCP.Verifier.Uniform 3s
+OK DeterminantPCP.Verifier.Rejection 4s
+OK DeterminantPCP.Directions.Evading 6s
+OK DeterminantPCP.Curve.Conjugates 9s
+OK Shared.Complexity.PolyTime.Circuit.Netlist 5s
+OK Shared.Complexity.PolyTime.Binary.ZMod 5s
+OK Shared.Complexity.PolyTime.Machine.Turing 7s
+OK DeterminantPCP.Verifier.Decoding 6s
+OK DeterminantPCP.Arithmetization.Equations 6s
+OK DeterminantPCP.Minors.Space 9s
+OK DeterminantPCP.Minors.Certificate 8s
+OK DeterminantPCP.Tests.Distance 4s
+OK Shared.Complexity.Circuit.Verifier 5s
+OK DeterminantPCP.Directions.Explicit 7s
+OK Shared.Complexity.PolyTime.Search.Determinant 6s
+OK DeterminantPCP.Curve.Algorithm 11s
+OK DeterminantPCP.Arithmetization.Identity 5s
+OK DeterminantPCP.Verifier.Soundness 7s
+OK DeterminantPCP.Verifier.PolyTime 8s
+OK Shared.Complexity.Circuit.CookLevin 7s
+OK DeterminantPCP.Verifier.Completeness 6s
+OK Shared.Algebra.Fields.Defs 7s
+OK Shared.Complexity.PolyTime.Calculus.Blocks 5s
+OK Shared.Algebra.MvPolynomial.SchwartzZippel 7s
+OK DeterminantPCP.Verifier.System 7s
+OK DeterminantPCP.Class.Gap 6s
+OK DeterminantPCP.Curve.Code 7s
+OK DeterminantPCP.Class.Repetition 5s
+OK DeterminantPCP.Minors.Coordinates 7s
+OK DeterminantPCP.Minors.RankOne 6s
+OK DeterminantPCP.Arithmetization.PolyTime 9s
+OK DeterminantPCP.Class.Converse 6s
+OK DeterminantPCP.Sanity 8s
+OK DeterminantPCP.Construction 7s
+OK DeterminantPCP.Main 4s
+built 181 of 181 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Complexity.Definitions.Satisfiability 2s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Definitions.Promise 3s
+OK DeterminantPCP.Definitions 3s
+OK DeterminantPCP.Statements 3s
+built 14 of 14 modules
+TRUSTED 2 files, 250 lines
+LIBRARY 12 files, 968 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS DeterminantPCP.pcpTheorem : DeterminantPCP.PCPTheorem (2806 declarations replayed)
+PASS DeterminantPCP.gapTheorem : DeterminantPCP.GapTheorem (0 declarations replayed)
+PASS DeterminantPCP.algebraicPCP : DeterminantPCP.AlgebraicPCP (0 declarations replayed)
+PASS DeterminantPCP.minorsHaveDegreeOne : DeterminantPCP.MinorsHaveDegreeOne (2 declarations replayed)
+PASS DeterminantPCP.extensionByMinors : DeterminantPCP.ExtensionByMinors (4 declarations replayed)
+PASS DeterminantPCP.rankOneEvades : DeterminantPCP.RankOneEvades (5 declarations replayed)
+PASS DeterminantPCP.symmetricRankOneEvades : DeterminantPCP.SymmetricRankOneEvades (28 declarations replayed)
+PASS DeterminantPCP.curveCode : DeterminantPCP.CurveCode (3 declarations replayed)
+PASS DeterminantPCP.smallSpace : DeterminantPCP.SmallSpace (3 declarations replayed)
+PASS DeterminantPCP.evadingDirectionsMix : DeterminantPCP.EvadingDirectionsMix (0 declarations replayed)
+PASS DeterminantPCP.errorsSpread : DeterminantPCP.ErrorsSpread (0 declarations replayed)
+PASS DeterminantPCP.lowDegreeTest : DeterminantPCP.LowDegreeTest (0 declarations replayed)
+PASS DeterminantPCP.localRecovery : DeterminantPCP.LocalRecovery (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Evading.prod (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Evading.iid (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.evading_unif (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.BiasAtMost.variance_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.BiasAtMost.ex_mul_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Evading.cond (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.EvadingLinear.bias_multiple [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.EvadingLinear.bias_nonzero_multiple [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.BiasAtMost.cond [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.IsSquareCode.tensor [3 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY DeterminantPCP.exists_space [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.degreeAlong_det (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.degreeAlong_minor_blockDiagonal [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.CubeEquations.certificate [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.cubeEquations [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.linearityTest (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.equations_solvedBy [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.satisfiable_of_solvedBy [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Verifier.uniformQueries [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.identity_hasLowDegreeSolution [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Verifier.completeness [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Verifier.soundness [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.solvedBy_of_identity [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.card_fiber [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.constantCoeff_injOn_fiber [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.isUnit_of_mem_fiber [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.sum_inverse_fiber [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.IsCoordinate.index_le [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.IsCoordinate.stabilizer_level_one [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.IsCoordinate.isPGroup [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.card_point_succ_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.IsCoordinate.pow_le_card_stabilizer [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.AreBranches.hasWeight_of_invariant [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.AreBranches.zeros_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.areBranches [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.card_point_le [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.isSquareCode_of_rows [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.exists_word_eq_pow [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.constantCoeff_pow_eq [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.represents_torsionMatrix [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Curve.conjugate_iff [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.both_cases_occur [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.offsets_uniform (1 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.test_accepts_low_degree (1 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.test_rejects_high_degree (2 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.test_parameters (1 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.product_has_high_degree (4 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.axes_do_not_evade (1 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.constraint_can_fail (1 declarations replayed)
+PROOF-ONLY DeterminantPCP.Sanity.indicator_not_quadratic (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 6f67ef538edeb799 passed

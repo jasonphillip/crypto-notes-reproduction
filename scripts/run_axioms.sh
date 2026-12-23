@@ -11,7 +11,8 @@ base = Path(sys.argv[1])
 names = {}
 for line in (base / 'results' / 'papers.jsonl').read_text().splitlines():
     rec = json.loads(line)
-    names[rec['name']] = rec['exit']
+    if 'machine' not in rec:   # a note that another machine checked has its compiled modules there
+        names[rec['name']] = rec['exit']
 known = json.loads((base / 'repo/notes/000017-index-of-encryption-and-complexity-notes/lean/projects.json').read_text())
 print(' '.join(n for n, code in names.items() if code == 0 and n in known and not (base / 'results' / 'axioms' / (n + '.txt')).exists()))
 PY

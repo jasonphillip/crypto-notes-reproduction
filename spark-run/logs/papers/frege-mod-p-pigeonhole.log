@@ -1,0 +1,154 @@
+# 2026-12-23T01:54:12Z  check.py frege-mod-p-pigeonhole  JOBS=4
+OK FregeModP.Definitions.Principles 4s
+OK Shared.Algebra.Representations.Young.Defs 4s
+OK FregeModP.Counting.Overlap.Estimates 5s
+OK FregeModP.Background.Clauses 3s
+OK FregeModP.Definitions.Ranks 4s
+OK Shared.Algebra.Representations.Young.Diagrams 4s
+OK FregeModP.Definitions.ProofSystem 9s
+OK FregeModP.Background.Indicators 4s
+OK FregeModP.Definitions.SequentCalculus 6s
+OK FregeModP.Background.Formulas 6s
+OK Shared.Algebra.Representations.Young.Tableaux 7s
+OK FregeModP.Background.Degrees 4s
+OK FregeModP.Matchings.Expansion 4s
+OK FregeModP.UpperBounds.SmallFormulas 4s
+OK Shared.Algebra.Representations.Young.SumOfSquares 5s
+OK FregeModP.Counting.RobinsonSchensted.Words 6s
+OK FregeModP.Matchings.Order 3s
+OK FregeModP.Matchings.Board 4s
+OK FregeModP.Functionals.Designs 6s
+OK FregeModP.SmallRank.Ranks 8s
+OK FregeModP.UpperBounds.Game 7s
+OK FregeModP.Counting.RobinsonSchensted.GrowthDiagrams 7s
+OK FregeModP.Functionals.Survivors 4s
+OK FregeModP.Counting.Vectors 4s
+OK FregeModP.SmallRank.OneGate 6s
+OK FregeModP.Counting.Overlap.TopRow 4s
+OK FregeModP.Background.Subformulas 8s
+OK FregeModP.Matchings.Good 6s
+OK FregeModP.Functionals.PlacedDesigns 5s
+OK FregeModP.Matchings.Rewriting 6s
+OK FregeModP.UpperBounds.DoubleCounting 7s
+OK FregeModP.SmallRank.Approximation 6s
+OK FregeModP.UpperBounds.Rules 6s
+OK FregeModP.Counting.Overlap.Plancherel 5s
+OK FregeModP.SmallRank.Errors 6s
+OK FregeModP.Functionals.SquareBlocks 5s
+OK FregeModP.Counting.RobinsonSchensted.MarkedCells 6s
+OK FregeModP.Matchings.Chains 4s
+OK FregeModP.Definitions.Tseitin 5s
+OK Shared.ProofSystems.Tseitin 4s
+OK FregeModP.Functionals.Division 7s
+OK FregeModP.UpperBounds.Translation 7s
+OK FregeModP.SmallRank.Lines 6s
+OK FregeModP.UpperBounds.TreeCounter 7s
+OK FregeModP.Counting.Overlap 10s
+OK FregeModP.Statements 3s
+OK FregeModP.Counting.RobinsonSchensted 3s
+OK FregeModP.LowerBounds.Locality 6s
+OK FregeModP.SequentCalculus.Semantics 10s
+OK FregeModP.UpperBounds.ModCounter 4s
+OK FregeModP.Functionals 6s
+OK FregeModP.Matchings 4s
+OK FregeModP.UpperBounds 7s
+OK FregeModP.SequentCalculus.Translation 7s
+OK FregeModP.LowerBounds.Pigeons 7s
+OK FregeModP.Counting 6s
+OK FregeModP.SmallRank 4s
+OK FregeModP.LowerBounds.Asymptotics 5s
+OK Shared.ProofSystems.Tseitin.Basic 5s
+OK FregeModP.OtherModuli.Flows 5s
+OK FregeModP.LowerBounds 6s
+OK FregeModP.SequentCalculus.Simulation 5s
+OK FregeModP.OtherModuli.Tseitin 5s
+OK FregeModP.Sanity.Reckhow 8s
+OK FregeModP.Sanity.Definitions 5s
+OK FregeModP.OtherModuli.Partitions 6s
+OK FregeModP.OtherModuli 4s
+OK FregeModP.Background.OrdinaryFrege 6s
+OK FregeModP.Sanity.Formulas 25s
+OK FregeModP.Surplus 6s
+OK FregeModP.Incomparable 6s
+OK FregeModP.Sanity 5s
+OK FregeModP.SequentCalculus.Completeness 15s
+OK FregeModP.SequentCalculus 3s
+OK FregeModP 3s
+built 97 of 97 modules
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.CNF 0s
+OK FregeModP.Definitions.Principles 4s
+OK Shared.Algebra.Graphs.Defs 4s
+OK FregeModP.Definitions.ProofSystem 9s
+OK FregeModP.Definitions.Ranks 5s
+OK Shared.Algebra.Graphs.MultigraphDefs 4s
+OK FregeModP.Definitions.SequentCalculus 5s
+OK Shared.ProofSystems.Tseitin 4s
+OK FregeModP.Definitions.Tseitin 4s
+OK FregeModP.Statements 3s
+built 11 of 11 modules
+TRUSTED 6 files, 522 lines
+LIBRARY 5 files, 203 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS FregeModP.pigeonhole_lower_bound : FregeModP.PigeonholeLowerBound (1305 declarations replayed)
+PASS FregeModP.pigeonhole_upper_bound : FregeModP.PigeonholeUpperBound (458 declarations replayed)
+PASS FregeModP.onto_upper_bound : FregeModP.OntoUpperBound (112 declarations replayed)
+PASS FregeModP.count_lower_bound : FregeModP.CountLowerBound (29 declarations replayed)
+PASS FregeModP.count_upper_bound : FregeModP.CountUpperBound (16 declarations replayed)
+PASS FregeModP.incomparable : FregeModP.Incomparable (18 declarations replayed)
+PASS FregeModP.tseitin_lower_bound : FregeModP.TseitinLowerBound (40 declarations replayed)
+PASS FregeModP.parity_tseitin_lower_bound : FregeModP.ParityTseitinLowerBound (18 declarations replayed)
+PASS FregeModP.small_rank : FregeModP.SmallRank (0 declarations replayed)
+PASS FregeModP.large_rank : FregeModP.LargeRank (0 declarations replayed)
+PASS FregeModP.explicit_bound : FregeModP.ExplicitBound (0 declarations replayed)
+PASS FregeModP.asymptotic_bound : FregeModP.AsymptoticBound (0 declarations replayed)
+PASS FregeModP.surplus_matters : FregeModP.SurplusMatters (19 declarations replayed)
+PASS FregeModP.onto_lower_bound : FregeModP.OntoLowerBound (4 declarations replayed)
+PASS FregeModP.growing_depth : FregeModP.GrowingDepth (7 declarations replayed)
+PASS FregeModP.many_pigeons : FregeModP.ManyPigeons (40 declarations replayed)
+PASS FregeModP.sequent_lower_bound : FregeModP.SequentLowerBound (466 declarations replayed)
+PROOF-ONLY FregeModP.Equations.disjoint_events [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.Equations.union_bound [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.one_gate [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.identity_of_refutation [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.good_matchings_span [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.exists_design [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FregeModP.card_good_le_rank [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.card_goodMatchings [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.overlap_ge [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.sound_and_complete [37 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY FregeModP.not_complete_nil (1 declarations replayed)
+PROOF-ONLY FregeModP.pigeonhole_refutable (25 declarations replayed)
+PROOF-ONLY FregeModP.System.Refutation.unsatisfiable (0 declarations replayed)
+PROOF-ONLY FregeModP.System.Complete.derives (14 declarations replayed)
+PROOF-ONLY FregeModP.simulates_of_complete (20 declarations replayed)
+PROOF-ONLY FregeModP.refutes_ofFrege [35 declarations outside the trusted modules] (38 declarations replayed)
+PROOF-ONLY FregeModP.complete_ofFrege [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.PHP_satisfiable_iff (0 declarations replayed)
+PROOF-ONLY FregeModP.FPHP_satisfiable_iff (5 declarations replayed)
+PROOF-ONLY FregeModP.ontoFPHP_satisfiable_iff (3 declarations replayed)
+PROOF-ONLY FregeModP.count_satisfiable_iff (10 declarations replayed)
+PROOF-ONLY FregeModP.IsTseitin.unsatisfiable (1 declarations replayed)
+PROOF-ONLY ProofSystems.Tseitin.not_satisfiable (4 declarations replayed)
+PROOF-ONLY FregeModP.tseitin_on_grid (21 declarations replayed)
+PROOF-ONLY FregeModP.IsMinor.card_le (1 declarations replayed)
+PROOF-ONLY FregeModP.ε_two (4 declarations replayed)
+PROOF-ONLY FregeModP.formula_example (1 declarations replayed)
+PROOF-ONLY FregeModP.refutation_example [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY FregeModP.depth_le_succ_iff [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY FregeModP.Equations.rank_eq (2 declarations replayed)
+PROOF-ONLY FregeModP.Equations.rank_eq_survivors [1 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY FregeModP.Equations.Interprets.satisfiable (1 declarations replayed)
+PROOF-ONLY FregeModP.board_filtered (0 declarations replayed)
+PROOF-ONLY FregeModP.LocallyTrue.interprets [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FregeModP.board_interprets (1 declarations replayed)
+PROOF-ONLY FregeModP.not_interprets_empty (2 declarations replayed)
+PROOF-ONLY FregeModP.further_variables (7 declarations replayed)
+PROOF-ONLY FregeModP.SequentCalculus.sound [1 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY FregeModP.SequentCalculus.complete [1 declarations outside the trusted modules] (49 declarations replayed)
+PROOF-ONLY FregeModP.SequentCalculus.pigeonhole_provable (7 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all c3ba234824fcca06 passed

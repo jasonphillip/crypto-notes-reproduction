@@ -1,0 +1,124 @@
+# lean exit status 0
+# theorems asked: 10
+'FeistelBeyondBirthday.balanced_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.BalancedSecurity : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∀ᶠ (b : ℕ) in Filter.atTop,
+        ∀ (r : ℕ),
+          10 ^ 6 / ε ≤ ↑r →
+            have B := 2 ^ b;
+            FeistelBeyondBirthday.Resists (FeistelBeyondBirthday.balanced b r) (B ^ (1 - ε)) (1 / B)
+'FeistelBeyondBirthday.balanced_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.BalancedIndependence : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∀ᶠ (b : ℕ) in Filter.atTop,
+        ∀ (r : ℕ),
+          10 ^ 6 / ε ≤ ↑r →
+            have B := 2 ^ b;
+            FeistelBeyondBirthday.NearlyIndependent
+              (unif (Fin r → FeistelBeyondBirthday.Word b → FeistelBeyondBirthday.Word b))
+              (FeistelBeyondBirthday.network Cryptography.feistelRound) ⌊B ^ (1 - ε)⌋₊ (1 / B) (1 / B)
+'FeistelBeyondBirthday.rounds_for_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.RoundsForIndependence : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∀ᶠ (b : ℕ) in Filter.atTop,
+        ∀ (r : ℕ),
+          have B := 2 ^ b;
+          (10 ^ 6 / ε ≤ ↑r →
+              ∃ ν,
+                FeistelBeyondBirthday.WiseIndependent ⌊B ^ (1 - ε)⌋₊ ν ∧
+                  statDist (FeistelBeyondBirthday.balanced b r) ν ≤ 1 / B) ∧
+            (↑r ≤ 1 / ε →
+              ∀ (ν : Law (Equiv.Perm (FeistelBeyondBirthday.Word b × FeistelBeyondBirthday.Word b))),
+                FeistelBeyondBirthday.WiseIndependent ⌊B ^ (1 - ε)⌋₊ ν →
+                  1 - 1 / B ≤ statDist (FeistelBeyondBirthday.balanced b r) ν)
+'FeistelBeyondBirthday.security_by_peeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.SecurityByPeeling : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∀ᶠ (b : ℕ) in Filter.atTop,
+        ∀ (r : ℕ),
+          have B := 2 ^ b;
+          have D := ⌊B ^ (1 - ε)⌋₊;
+          (8000 / ε ^ 2 ≤ ↑r → FeistelBeyondBirthday.Resists (FeistelBeyondBirthday.balanced b r) (↑D / 2) (1 / B)) ∧
+            (16000 / ε ^ 2 ≤ ↑r →
+              FeistelBeyondBirthday.NearlyIndependent
+                (unif (Fin r → FeistelBeyondBirthday.Word b → FeistelBeyondBirthday.Word b))
+                (FeistelBeyondBirthday.network Cryptography.feistelRound) D (1 / B) (1 / B))
+'FeistelBeyondBirthday.most_keys_are_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.MostKeysAreGood : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∀ᶠ (b : ℕ) in Filter.atTop,
+        ∀ (r : ℕ),
+          10 * ⌈48 / ε⌉₊ + 2 ≤ r →
+            have B := 2 ^ b;
+            1 - 1 / B ≤
+              (unif (Fin r → FeistelBeyondBirthday.Word b → FeistelBeyondBirthday.Word b)).pr
+                (FeistelBeyondBirthday.IsGoodKey (B ^ (1 - ε)))
+'FeistelBeyondBirthday.key_search_succeeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.KeySearchSucceeds : Prop :=
+∀ (b r : ℕ),
+  have B := 2 ^ b;
+  2 * r ≤ B →
+    ∃ A,
+      A.queries ≤ r * B ∧
+        1 - (2 / ↑B) ^ (r * B) ≤ FeistelBeyondBirthday.advantage A (FeistelBeyondBirthday.balanced b r)
+'FeistelBeyondBirthday.contracting_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.ContractingSecurity : Prop :=
+∀ (n : ℕ) (g c : ℝ),
+  2 < g →
+    g < ↑n →
+      0 < c →
+        ∃ C,
+          ∀ᶠ (b : ℕ) in Filter.atTop,
+            have q := 2 ^ b;
+            have D := ⌊q ^ (↑n - g)⌋₊;
+            ∀ (r : ℕ) (tables : Fin r → Law ((Fin n → FeistelBeyondBirthday.Word b) → FeistelBeyondBirthday.Word b)),
+              (∀ (h : Fin r), (tables h).KWiseUniform D) →
+                (FeistelBeyondBirthday.contractingRounds (n + 1) g c ≤ r →
+                    FeistelBeyondBirthday.Resists
+                      ((Law.pi tables).map (FeistelBeyondBirthday.network FeistelBeyondBirthday.contractingRound))
+                      (↑D / 2) (C * q ^ (-c))) ∧
+                  (2 * FeistelBeyondBirthday.contractingRounds (n + 1) g c ≤ r →
+                    FeistelBeyondBirthday.NearlyIndependent (Law.pi tables)
+                      (FeistelBeyondBirthday.network FeistelBeyondBirthday.contractingRound) D (C * q ^ (-c))
+                      (C * q ^ (-2 * c)))
+'FeistelBeyondBirthday.almost_the_whole_codebook' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.AlmostTheWholeCodebook : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ n,
+        ↑n ≤ 6 / ε ∧
+          ∀ᶠ (b : ℕ) in Filter.atTop,
+            ∀ (r : ℕ),
+              1000 / ε ^ 3 ≤ ↑r →
+                have q := 2 ^ b;
+                have N := q ^ (n + 1);
+                FeistelBeyondBirthday.Resists (FeistelBeyondBirthday.contracting b n r) (N ^ (1 - ε)) (1 / q)
+'FeistelBeyondBirthday.three_networks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.ThreeNetworks : Prop :=
+FeistelBeyondBirthday.Resists (FeistelBeyondBirthday.contracting 48 8 1022) (2 ^ 167) (1 / 2 ^ 300) ∧
+  FeistelBeyondBirthday.Resists (FeistelBeyondBirthday.contracting 80 10 1547) (2 ^ 439) (1 / 2 ^ 300) ∧
+    FeistelBeyondBirthday.Resists (FeistelBeyondBirthday.contracting 230 21 8170) (2 ^ 3794) (1 / 2 ^ 300)
+'FeistelBeyondBirthday.limit_on_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FeistelBeyondBirthday.LimitOnIndependence : Prop :=
+∀ (b n r D : ℕ),
+  1 ≤ n →
+    2 ≤ r →
+      have q := 2 ^ b;
+      have B := q ^ n;
+      have N := q ^ (n + 1);
+      4 * ↑r * B * (4 * ↑r / q) ^ (1 / (↑r - 1)) ≤ ↑D →
+        ↑D ≤ N / 2 →
+          ∀ (ν : Law (Equiv.Perm (Fin (n + 1) → FeistelBeyondBirthday.Word b))),
+            FeistelBeyondBirthday.WiseIndependent D ν → 1 - 4 / N ≤ statDist (FeistelBeyondBirthday.contracting b n r) ν

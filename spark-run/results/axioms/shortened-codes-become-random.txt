@@ -1,0 +1,261 @@
+# lean exit status 0
+# theorems asked: 21
+'RandomShortening.balancedCodesBecomeRandom' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.BalancedCodesBecomeRandom : Prop :=
+∀ (n : ℕ),
+  RandomShortening.Large n →
+    ∀ k ≤ n,
+      ∀ (k₀ : ℕ),
+        2 ^ (120 * Real.logb 2 ↑n) ^ 16 ≤ ↑k₀ →
+          ∀ (ι : Type) [inst : Fintype ι] [inst_1 : Nonempty ι] (A : Matrix ι (Fin k₀) Complexity.F2),
+            RandomShortening.Balanced A →
+              ∀ (J : Fin n → ι),
+                (LinearIndependent Complexity.F2 fun j => A (J j)) →
+                  ∀ (forbidden : Finset ι),
+                    64 * forbidden.card ≤ Fintype.card ι →
+                      statDist (RandomShortening.randomMinor (RandomShortening.code A) J forbidden (k₀ - k))
+                          (RandomShortening.randomCode Complexity.F2 n k) ≤
+                        3 / ↑n ^ 2 + 1 / 2 ^ k
+'RandomShortening.smallerDimensionSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.SmallerDimensionSuffices : Prop :=
+∀ (n : ℕ),
+  RandomShortening.Large n →
+    ∀ k ≤ n,
+      ∀ (k₀ : ℕ),
+        (400 * ↑⌈Real.logb 2 ↑n⌉₊) ^ 14 ≤ Real.logb 2 ↑k₀ →
+          ∀ (ι : Type) [inst : Fintype ι] [inst_1 : Nonempty ι] (A : Matrix ι (Fin k₀) Complexity.F2),
+            RandomShortening.Balanced A →
+              ∀ (J : Fin n → ι),
+                (LinearIndependent Complexity.F2 fun j => A (J j)) →
+                  ∀ (forbidden : Finset ι),
+                    64 * forbidden.card ≤ Fintype.card ι →
+                      statDist (RandomShortening.randomMinor (RandomShortening.code A) J forbidden (k₀ - k))
+                          (RandomShortening.randomCode Complexity.F2 n k) ≤
+                        3 / ↑n ^ 2 + 1 / 2 ^ k
+'RandomShortening.downToAnyDimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.DownToAnyDimension : Prop :=
+∀ (n : ℕ),
+  RandomShortening.Large n →
+    ∀ k ≤ n,
+      ∀ (k₀ : ℕ),
+        2 ^ (120 * Real.logb 2 ↑n) ^ 16 ≤ ↑k₀ →
+          ∀ (ι : Type) [inst : Fintype ι] [inst_1 : Nonempty ι] (A : Matrix ι (Fin k₀) Complexity.F2),
+            RandomShortening.Balanced A →
+              ∀ (J : Fin n → ι),
+                (LinearIndependent Complexity.F2 fun j => A (J j)) →
+                  ∀ (forbidden : Finset ι),
+                    64 * forbidden.card ≤ Fintype.card ι →
+                      have shortened := RandomShortening.shortenBy (RandomShortening.code A) forbidden (k₀ - k);
+                      (∀ C ∈ shortened.support, C.dim = k) ∧
+                        statDist (shortened.map fun x => x.restrict J) (RandomShortening.randomCode Complexity.F2 n k) ≤
+                          1 / ↑n ^ 2
+'RandomShortening.anyField' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.AnyField : Prop :=
+∀ (n : ℕ),
+  RandomShortening.Large n →
+    ∀ (F : Type) [inst : Field F] [inst_1 : Finite F] (q : ℕ),
+      Nat.card F = q →
+        q ≤ 2 ^ n →
+          ∀ (k₀ : ℕ) (g : ℝ),
+            (120 * Real.logb 2 ↑n) ^ 9 ≤ Real.logb 2 ↑k₀ →
+              (Real.logb 2 ↑k₀ + Real.logb 2 ↑q) * (120 * Real.logb 2 ↑n) ^ 7 ≤ g →
+                ∀ (P P₀ : Law (Fin k₀ → F)),
+                  (∀ (χ : AddChar (Fin k₀ → F) ℂ), χ ≠ 1 → ‖P.charFun χ‖ ≤ 2 ^ (-g)) →
+                    (∀ (v : Fin k₀ → F), P₀.mass v ≤ P.mass v / (1 - 1 / 64)) →
+                      ∀ k ≤ n,
+                        ∀ n' ≤ n,
+                          ∀ (J : Fin n' → Fin k₀ → F),
+                            LinearIndependent F J →
+                              statDist ((P₀.iid (Fin (k₀ - k))).map (RandomShortening.minorOfRows J))
+                                  (RandomShortening.randomCode F n' k) ≤
+                                2 / ↑n ^ 2 + 2 / ↑q ^ (k + 1)
+'RandomShortening.codesOverAnyField' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.CodesOverAnyField : Prop :=
+∀ (n : ℕ),
+  RandomShortening.Large n →
+    ∀ (F : Type) [inst : Field F] [inst_1 : Finite F] (q : ℕ),
+      Nat.card F = q →
+        q ≤ 2 ^ n →
+          ∀ (k₀ : ℕ),
+            (120 * Real.logb 2 ↑n) ^ 9 ≤ Real.logb 2 ↑k₀ →
+              ∀ (ι : Type) [inst_2 : Fintype ι] [inst_3 : Nonempty ι] (A : Matrix ι (Fin k₀) F),
+                (∀ (x : Fin k₀ → F),
+                    x ≠ 0 →
+                      |((unif ι).pr fun i => A.mulVec x i = 0) - 1 / ↑q| ≤ (↑k₀ * ↑q) ^ (-(120 * Real.logb 2 ↑n) ^ 7)) →
+                  ∀ k ≤ n,
+                    ∀ n' ≤ n,
+                      ∀ (J : Fin n' → ι),
+                        (LinearIndependent F fun j => A (J j)) →
+                          ∀ (forbidden : Finset ι),
+                            64 * forbidden.card ≤ Fintype.card ι →
+                              statDist (RandomShortening.randomMinor (RandomShortening.code A) J forbidden (k₀ - k))
+                                  (RandomShortening.randomCode F n' k) ≤
+                                2 / ↑n ^ 2 + 2 / ↑q ^ (k + 1)
+'RandomShortening.randomKeptRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.RandomKeptRows : Prop :=
+∀ (n : ℕ),
+  RandomShortening.Large n →
+    ∀ (F : Type) [inst : Field F] [inst_1 : Finite F] (q : ℕ),
+      Nat.card F = q →
+        q ≤ 2 ^ n →
+          ∀ (k₀ : ℕ) (g : ℝ),
+            (120 * Real.logb 2 ↑n) ^ 9 ≤ Real.logb 2 ↑k₀ →
+              (Real.logb 2 ↑k₀ + Real.logb 2 ↑q) * (120 * Real.logb 2 ↑n) ^ 7 ≤ g →
+                ∀ (P P₀ : Law (Fin k₀ → F)),
+                  (∀ (χ : AddChar (Fin k₀ → F) ℂ), χ ≠ 1 → ‖P.charFun χ‖ ≤ 2 ^ (-g)) →
+                    (∀ (v : Fin k₀ → F), P₀.mass v ≤ P.mass v / (1 - 1 / 64)) →
+                      ∀ k ≤ n,
+                        ∀ n' ≤ n,
+                          statDist
+                              ((P₀.iid (Fin n')).bind fun J =>
+                                (P₀.iid (Fin (k₀ - k))).map (RandomShortening.minorOfRows J))
+                              (RandomShortening.randomCode F n' k) ≤
+                            2 / ↑n ^ 2 + 2 / ↑q ^ (k + 1)
+'RandomShortening.randomnessWithoutNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.RandomnessWithoutNoise : Prop :=
+∀ (n : ℕ),
+  RandomShortening.Large n →
+    ∀ k ≤ n,
+      ∀ (k₀ : ℕ),
+        2 ^ (120 * Real.logb 2 ↑n) ^ 16 ≤ ↑k₀ →
+          ∀ (ι : Type) [inst : Fintype ι] [inst_1 : Nonempty ι] (A : Matrix ι (Fin k₀) Complexity.F2),
+            RandomShortening.Balanced A →
+              ∀ (e : ι → Complexity.F2),
+                ((unif (Fin (k₀ - k) → ι)).pr fun revealed =>
+                      ¬LinearIndependent Complexity.F2 fun j => A (revealed j)) ≤
+                    2 / ↑n ^ 2 + 2 / 2 ^ k ∧
+                  statDist (RandomShortening.reducedSample A e k n)
+                      ((unif (Matrix (Fin n) (Fin k) Complexity.F2)).prod
+                        (bernoulliBits (Fin n) (↑(hammingNorm e) / ↑(Fintype.card ι)))) ≤
+                    8 / ↑n ^ 2 + 4 / 2 ^ k
+'RandomShortening.hintsFromLPN' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.HintsFromLPN : Prop :=
+∃ c,
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ μ ∈ Set.Icc (1 / ↑k) (1 / 64),
+      ∀ M ≥ 2 * k,
+        ∀ T ≥ 1,
+          ∀ ε > 0,
+            RandomShortening.SolvesLPN k M μ T ε →
+              ∀ (k₀ : ℕ),
+                2 ^ (120 * Real.logb 2 (↑M * ↑⌈7 / ε⌉₊)) ^ 16 ≤ ↑k₀ →
+                  ∀ (L : ℕ) [inst : NeZero L],
+                    ∃ r, RandomShortening.DecodesWithHints (unif (Cryptography.Str r)) k k₀ L μ ((L + k₀) ^ c * T)
+'RandomShortening.lpnFromHints' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.LPNFromHints : Prop :=
+∃ c,
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ μ ∈ Set.Icc (1 / ↑k) (1 / 64),
+      ∀ k₀ ≥ k,
+        ∀ (L : ℕ) [inst : NeZero L],
+          2 * k₀ ^ 5 ≤ L →
+            ∀ (T r : ℕ) (coins : Law (Cryptography.Str r)),
+              RandomShortening.DecodesWithHints coins k k₀ L μ T → RandomShortening.SolvesLPN k L μ (T + L ^ c) (1 / 10)
+'RandomShortening.quasiPolynomialEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.QuasiPolynomialEquivalence : Prop :=
+∀ (μ : ℕ → ℝ),
+  (∀ᶠ (k : ℕ) in Filter.atTop, μ k ∈ Set.Icc (1 / ↑k) (1 / 64)) →
+    ((∃ Q,
+        Shared.QuasiPolyBounded Q ∧
+          ∀ᶠ (k : ℕ) in Filter.atTop, 0 < Q k ∧ ∃ M ≤ Q k, RandomShortening.SolvesLPN k M (μ k) (Q k) (1 / ↑(Q k))) ↔
+      ∃ Q,
+        Shared.QuasiPolyBounded Q ∧
+          ∀ᶠ (k : ℕ) in Filter.atTop,
+            ∃ k₀ L r,
+              ∃ (x : NeZero L),
+                k ≤ k₀ ∧
+                  2 * k₀ ^ 5 ≤ L ∧
+                    L ≤ Q k ∧ RandomShortening.DecodesWithHints (unif (Cryptography.Str r)) k k₀ L (μ k) (Q k))
+'RandomShortening.lowNoiseIsEasy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.LowNoiseIsEasy : Prop :=
+∀ (μ : ℕ → ℝ) (c : ℕ),
+  (∀ᶠ (k : ℕ) in Filter.atTop, μ k ∈ Set.Icc 0 (Real.logb 2 ↑k ^ c / ↑k)) →
+    ∃ Q,
+      Shared.QuasiPolyBounded Q ∧
+        ∀ᶠ (k : ℕ) in Filter.atTop, 0 < Q k ∧ ∃ M ≤ Q k, RandomShortening.SolvesLPN k M (μ k) (Q k) (1 / ↑(Q k))
+'RandomShortening.mostCodesAreBalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.MostCodesAreBalanced : Prop :=
+Filter.Tendsto (fun k₀ => (unif (Matrix (Fin (2 * k₀ ^ 5)) (Fin k₀) Complexity.F2)).pr RandomShortening.Balanced)
+  Filter.atTop (nhds 1)
+'RandomShortening.dualBCHIsBalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.DualBCHIsBalanced : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : DecidableEq K] [inst_3 : Algebra Complexity.F2 K]
+  (δ k₀ : ℕ) (A : Matrix Kˣ (Fin k₀) Complexity.F2),
+  (RandomShortening.code A).dim = k₀ →
+    (∀ (c : Kˣ → Complexity.F2), c ∈ (RandomShortening.code A).dual ↔ ∀ j ∈ Finset.Ico 1 δ, ∑ α, c α • ↑α ^ j = 0) →
+      k₀ ^ 6 ≤ Fintype.card Kˣ → RandomShortening.Balanced A
+'RandomShortening.twoOnesForever' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.TwoOnesForever : Prop :=
+∀ (ι : Type) (k₀ n b : ℕ) (A : Matrix ι (Fin k₀) Complexity.F2),
+  (∀ (i : ι), hammingNorm (A i) ≤ 2) →
+    ∀ (J : Fin n → ι) (pool : Fin b → ι),
+      ∃ B,
+        (∀ (j : Fin n), hammingNorm (B j) ≤ 2) ∧
+          RandomShortening.minor (RandomShortening.code A) J pool = RandomShortening.code B
+'RandomShortening.twoOnesNeverRandom' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.TwoOnesNeverRandom : Prop :=
+∀ (ι : Type) [inst : Fintype ι] [inst_1 : Nonempty ι] (k₀ n k b : ℕ) (A : Matrix ι (Fin k₀) Complexity.F2),
+  (∀ (i : ι), hammingNorm (A i) ≤ 2) →
+    ∀ (J : Fin n → ι) (forbidden : Finset ι),
+      1 - (2 * ↑n + 1) ^ (2 * n) / 2 ^ (k * (n - k)) ≤
+        statDist (RandomShortening.randomMinor (RandomShortening.code A) J forbidden b)
+          (RandomShortening.randomCode Complexity.F2 n k)
+'RandomShortening.countingBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.CountingBound : Prop :=
+∀ (ι : Type) [inst : Fintype ι] [inst_1 : Nonempty ι] (C : LinearCode Complexity.F2 ι) (n k b : ℕ) (J : Fin n → ι)
+  (forbidden : Finset ι),
+  1 - ↑(Fintype.card ι) ^ b / 2 ^ (k * (n - k)) ≤
+    statDist (RandomShortening.randomMinor C J forbidden b) (RandomShortening.randomCode Complexity.F2 n k)
+'RandomShortening.nearlyQuadraticIsNeeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.NearlyQuadraticIsNeeded : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ∀ k₀ ≥ n,
+    ↑k₀ ≤ ↑n ^ 2 / (50 * Real.logb 2 ↑n) →
+      ∃ L,
+        ∃ (x : NeZero L),
+          ∃ A J,
+            RandomShortening.Balanced A ∧
+              (LinearIndependent Complexity.F2 fun j => A (J j)) ∧
+                1 / 2 ≤
+                  statDist (RandomShortening.randomMinor (RandomShortening.code A) J ∅ (k₀ - n / 2))
+                    (RandomShortening.randomCode Complexity.F2 n (n / 2))
+'RandomShortening.reedSolomonForever' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.ReedSolomonForever : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (k₀ : ℕ),
+  (∀ c ∈ LinearCode.reedSolomon id k₀,
+      c ≠ 0 → |((unif F).pr fun x => c x = 0) - 1 / ↑(Fintype.card F)| ≤ ↑k₀ / ↑(Fintype.card F)) ∧
+    ∀ (n b : ℕ) (J : Fin n → F) (pool : Fin b → F),
+      ∃ v,
+        (∀ (j : Fin n), v j = 0 ↔ J j ∈ Set.range pool) ∧
+          RandomShortening.minor (LinearCode.reedSolomon id k₀) J pool =
+            RandomShortening.code (Matrix.of fun j r => v j * J j ^ ↑r)
+'RandomShortening.reedSolomonNeverRandom' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.ReedSolomonNeverRandom : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (k₀ n k b : ℕ) (J : Fin n → F) (forbidden : Finset F),
+  have q := ↑(Fintype.card F);
+  1 - (↑n + 1) * q ^ n / q ^ (k * (n - k)) ≤
+    statDist (RandomShortening.randomMinor (LinearCode.reedSolomon id k₀) J forbidden b)
+      (RandomShortening.randomCode F n k)
+'RandomShortening.lastTermIsNeeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.LastTermIsNeeded : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Finite F] (k₀ n k : ℕ) (J : Fin n → Fin k₀ → F),
+  LinearIndependent F J →
+    k < n →
+      1 / (4 * ↑(Nat.card F) ^ (k + 1)) ≤
+        statDist (((unif (Fin k₀ → F)).iid (Fin (k₀ - k))).map (RandomShortening.minorOfRows J))
+          (RandomShortening.randomCode F n k)
+'RandomShortening.crowdedMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomShortening.CrowdedMaps : Prop :=
+∀ (ι : Type) [inst : Fintype ι] [Nonempty ι] (K d s : ℕ) (A : Matrix ι (Fin K) Complexity.F2) (β : ℝ),
+  1 ≤ K →
+    1 ≤ s →
+      0 < β →
+        β ≤ 1 / 8 →
+          RandomShortening.BiasAtMost A β →
+            ∀ (maps : Finset (Cryptography.Str K →ₗ[Complexity.F2] Cryptography.Str d))
+              (list : Finset (Cryptography.Str d)),
+              maps.card = (2 ^ s) ^ K →
+                (∀ φ ∈ maps, ∀ (i : ι), φ (A i) ∈ list) →
+                  (∀ φ ∈ maps,
+                      ∀ φ' ∈ maps, φ ≠ φ' → Real.logb 2 (1 / β) ≤ ↑(Module.finrank Complexity.F2 ↥(φ - φ').range)) →
+                    2 ^ s / (16 * β) < ↑list.card

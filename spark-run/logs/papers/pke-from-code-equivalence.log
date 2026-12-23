@@ -1,0 +1,200 @@
+# 2026-12-23T01:53:52Z  check.py pke-from-code-equivalence  JOBS=4
+OK Shared.Complexity.Circuit.OnBits 2s
+OK EquivalenceEncryption.Rigidity.Modules.Polynomials 3s
+OK EquivalenceEncryption.Definitions.Problem 3s
+OK EquivalenceEncryption.Rigidity.Modules.Basic 4s
+OK Shared.Quantum.Circuits.Attackers 4s
+OK Shared.Quantum.Circuits.Control 5s
+OK EquivalenceEncryption.Background.Codes 5s
+OK EquivalenceEncryption.Rigidity.Modules.Decomposition 5s
+OK Shared.Quantum.Circuits.GateSets 6s
+OK EquivalenceEncryption.Background.CountingCodes 4s
+OK Shared.Algebra.QuadraticSpaces.Basic 7s
+OK EquivalenceEncryption.Rigidity.Modules.Weyr 6s
+OK EquivalenceEncryption.Computers.Circuits 4s
+OK Shared.Quantum.Circuits.Conditions 5s
+OK EquivalenceEncryption.Background.MonomialMatrices 4s
+OK EquivalenceEncryption.Rigidity.Modules.CyclicQuotients 6s
+OK EquivalenceEncryption.Computers.Ancillas 5s
+OK EquivalenceEncryption.Definitions.Scheme 5s
+OK EquivalenceEncryption.Rigidity.Modules.Invariants 5s
+OK EquivalenceEncryption.Background.ComputingWithCodes 7s
+OK EquivalenceEncryption.Computers.Phases 8s
+OK EquivalenceEncryption.Definitions.Security 4s
+OK EquivalenceEncryption.Implementation.Rejection 5s
+OK EquivalenceEncryption.Rigidity.InvariantCodes.Subquotient 8s
+OK EquivalenceEncryption.Computers.UniversalCircuit 4s
+OK Shared.Algebra.Fields.Squares 4s
+OK EquivalenceEncryption.Scheme.Noise 6s
+OK EquivalenceEncryption.Rigidity.SmallMatrices.AddingARow 8s
+OK EquivalenceEncryption.Computers.Measurement 6s
+OK EquivalenceEncryption.Implementation.SquareRoots 7s
+OK EquivalenceEncryption.Rigidity.Modules.SpecialVectors 5s
+OK Shared.Algebra.QuadraticSpaces.Isometries 6s
+OK EquivalenceEncryption.Computers.QuantumAttackers 6s
+OK Shared.LinearAlgebra.Taylor 6s
+OK EquivalenceEncryption.Rigidity.InvariantCodes.Vectors 7s
+OK EquivalenceEncryption.Scheme.Fourier 8s
+OK EquivalenceEncryption.Implementation.IsotropicVectors 10s
+OK EquivalenceEncryption.Implementation.Reals 19s
+OK EquivalenceEncryption.Rigidity.SmallMatrices.OneClass 8s
+OK Shared.Algebra.QuadraticSpaces.Witt 8s
+OK EquivalenceEncryption.Definitions.Reductions 5s
+OK EquivalenceEncryption.Security.FindingTheEntries 7s
+OK Shared.Cryptography.Approximate.Loops 4s
+OK EquivalenceEncryption.Implementation.Cosine 7s
+OK EquivalenceEncryption.Statements 4s
+OK EquivalenceEncryption.Computers 6s
+OK EquivalenceEncryption.Implementation.Parameters 7s
+OK EquivalenceEncryption.Scheme.Decryption 5s
+OK EquivalenceEncryption.Security.Experiment 4s
+OK Shared.Cryptography.Writing 5s
+OK EquivalenceEncryption.Implementation.SelfDualCodes 5s
+OK EquivalenceEncryption.Security.Overwriting 6s
+OK EquivalenceEncryption.Rigidity.InvariantCodes.Count 11s
+OK EquivalenceEncryption.Rigidity.SmallMatrices.Classes 4s
+OK EquivalenceEncryption.Implementation.Noise 5s
+OK EquivalenceEncryption.Rigidity.Symmetrizing 4s
+OK EquivalenceEncryption.Security.SamplingErrors 3s
+OK EquivalenceEncryption.Rigidity.Estimates 7s
+OK EquivalenceEncryption.Rigidity.Pigeonhole 5s
+OK Shared.Cryptography.Strings 5s
+OK Shared.Cryptography.UniformAdvice 6s
+OK EquivalenceEncryption.MonomialMaps.Rescaling 7s
+OK EquivalenceEncryption.Implementation.Keys 4s
+OK EquivalenceEncryption.Rigidity 5s
+OK EquivalenceEncryption.Security.FindingTheCells 8s
+OK EquivalenceEncryption.Checks.Attackers 7s
+OK EquivalenceEncryption.Implementation.Encryption 7s
+OK Shared.Cryptography.Basic 3s
+OK EquivalenceEncryption.MonomialMaps.Reduction 7s
+OK EquivalenceEncryption.Checks.Strings 3s
+OK EquivalenceEncryption.Implementation.Decryption 6s
+OK EquivalenceEncryption.Security.RunningTheTests 5s
+OK EquivalenceEncryption.Security 5s
+OK EquivalenceEncryption.MonomialMaps 3s
+OK EquivalenceEncryption.Implementation 5s
+OK EquivalenceEncryption.Security.DecryptingWithASolver 5s
+OK EquivalenceEncryption.Scheme 3s
+OK EquivalenceEncryption.Checks.Circuits 5s
+OK EquivalenceEncryption.Checks.HardFunction 4s
+OK EquivalenceEncryption.Equivalence 6s
+OK EquivalenceEncryption.Checks.Primes 5s
+OK EquivalenceEncryption.Checks.Problem 7s
+OK EquivalenceEncryption.Main 5s
+OK EquivalenceEncryption.Checks 4s
+built 270 of 270 modules
+OK Shared.Complexity.PolyTime.Calculus.Attr 0s
+OK Shared.Complexity.Math.ListSum 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Math.Sizes 4s
+OK Shared.Complexity.PolyTime.Machine.Poly 4s
+OK Shared.Complexity.Math.Roots 3s
+OK Shared.Complexity.Math.Counting 4s
+OK Shared.Complexity.Machines.Basic 4s
+OK Shared.Complexity.PolyTime.Calculus.Term 4s
+OK Shared.Complexity.PolyTime.Machine.TM2 3s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Complexity.PolyTime.Calculus.Order 4s
+OK Shared.Complexity.Machines.StackMachine 5s
+OK Shared.Complexity.PolyTime.Machine.Stacks 6s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.PolyTime.Calculus.Coded 4s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Complexity.PolyTime.Calculus.Basic 4s
+OK Shared.Complexity.PolyTime.Machine.Compile 5s
+OK Shared.Complexity.Machines.Commands 7s
+OK Shared.Complexity.Math.F2 5s
+OK Shared.Complexity.PolyTime.Attr 0s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.LinearAlgebra.Definitions.Matrices 2s
+OK Shared.Complexity.PolyTime.Calculus.Tactic 6s
+OK Shared.Complexity.Machines.Terms 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.LinearAlgebra.Subspaces 4s
+OK Shared.Complexity.PolyTime.Calculus.Loop 4s
+OK Shared.Complexity.PolyTime.Calculus.Pull 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.PolyTime.Calculus.Nat 4s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Quantum.Definitions.Circuits 2s
+OK Shared.Complexity.PolyTime.Calculus.List 4s
+OK Shared.Complexity.PolyTime.Calculus.Tagged 4s
+OK Shared.Complexity.Definitions.Promise 2s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Complexity.PolyTime.Calculus.Table 3s
+OK Shared.Algebra.Codes.Defs 2s
+OK Shared.Complexity.PolyTime.Calculus.Parse 3s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Cryptography.Definitions.Encryption 2s
+OK Shared.LinearAlgebra.Definitions.Growth 2s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK Shared.Complexity.PolyTime.Calculus.Types 5s
+OK EquivalenceEncryption.Definitions.Security 3s
+OK Shared.Complexity.Machines.Simulation 4s
+OK Shared.Complexity.PolyTime.Calculus.Algebra 4s
+OK Shared.Complexity.PolyTime.Calculus.Finset 4s
+OK Shared.Complexity.PolyTime.Bridge 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreLists 3s
+OK Shared.Complexity.PolyTime.Facts 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreNumbers 3s
+OK Shared.Complexity.PolyTime.Tactic 4s
+OK Shared.Complexity.PolyTime.Calculus.Matrix 7s
+OK Shared.Complexity.PolyTime.Search.Elimination 6s
+OK Shared.Complexity.PolyTime.Search.Echelon 5s
+OK EquivalenceEncryption.Definitions.Problem 4s
+OK EquivalenceEncryption.Definitions.Scheme 3s
+OK EquivalenceEncryption.Definitions.Reductions 2s
+OK EquivalenceEncryption.Statements 3s
+built 66 of 66 modules
+TRUSTED 5 files, 591 lines
+LIBRARY 61 files, 8440 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS EquivalenceEncryption.security_equals_hardness : EquivalenceEncryption.SecurityEqualsHardness (3774 declarations replayed)
+PASS EquivalenceEncryption.every_implementation_works : EquivalenceEncryption.EveryImplementationWorks (0 declarations replayed)
+PASS EquivalenceEncryption.noise_is_band_limited : EquivalenceEncryption.NoiseIsBandLimited (11 declarations replayed)
+PASS EquivalenceEncryption.any_solution_decrypts : EquivalenceEncryption.AnySolutionDecrypts (3 declarations replayed)
+PASS EquivalenceEncryption.noise_and_codes_can_be_sampled : EquivalenceEncryption.NoiseAndCodesCanBeSampled (18 declarations replayed)
+PASS EquivalenceEncryption.most_codes_are_rigid : EquivalenceEncryption.MostCodesAreRigid (0 declarations replayed)
+PASS EquivalenceEncryption.small_relations_are_multiples : EquivalenceEncryption.SmallRelationsAreMultiples (2 declarations replayed)
+PASS EquivalenceEncryption.only_the_secret_sum_survives : EquivalenceEncryption.OnlyTheSecretSumSurvives (29 declarations replayed)
+PASS EquivalenceEncryption.overwriting_cells : EquivalenceEncryption.OverwritingCells (2 declarations replayed)
+PASS EquivalenceEncryption.diagonal_symmetries_are_scalar : EquivalenceEncryption.DiagonalSymmetriesAreScalar (2 declarations replayed)
+PASS EquivalenceEncryption.attacker_gives_solver : EquivalenceEncryption.AttackerGivesSolver (5 declarations replayed)
+PASS EquivalenceEncryption.challenges_can_be_sampled : EquivalenceEncryption.ChallengesCanBeSampled (6 declarations replayed)
+PASS EquivalenceEncryption.size_of_a_ciphertext : EquivalenceEncryption.SizeOfACiphertext (22 declarations replayed)
+PASS EquivalenceEncryption.small_primes_have_no_rigid_codes : EquivalenceEncryption.SmallPrimesHaveNoRigidCodes (11 declarations replayed)
+PASS EquivalenceEncryption.reductions_among_the_problems : EquivalenceEncryption.ReductionsAmongTheProblems (53 declarations replayed)
+PASS EquivalenceEncryption.any_hard_problem_suffices : EquivalenceEncryption.AnyHardProblemSuffices (11 declarations replayed)
+PASS EquivalenceEncryption.large_primes_exist : EquivalenceEncryption.LargePrimesExist (22 declarations replayed)
+PASS EquivalenceEncryption.parameters_are_allowed : EquivalenceEncryption.ParametersAreAllowed (2 declarations replayed)
+PASS EquivalenceEncryption.instances_are_solvable : EquivalenceEncryption.InstancesAreSolvable (2 declarations replayed)
+PASS EquivalenceEncryption.guessing_fails : EquivalenceEncryption.GuessingFails (6 declarations replayed)
+PASS EquivalenceEncryption.rigid_keys_exist : EquivalenceEncryption.RigidKeysExist (8 declarations replayed)
+PASS EquivalenceEncryption.models_have_their_algorithms : EquivalenceEncryption.ModelsHaveTheirAlgorithms (7 declarations replayed)
+PASS EquivalenceEncryption.some_function_is_hard : EquivalenceEncryption.SomeFunctionIsHard (39 declarations replayed)
+PASS EquivalenceEncryption.every_quantum_attacker_counts : EquivalenceEncryption.EveryQuantumAttackerCounts (17 declarations replayed)
+PASS EquivalenceEncryption.attackers_choose_their_messages : EquivalenceEncryption.AttackersChooseTheirMessages (6 declarations replayed)
+PASS EquivalenceEncryption.superpositions_are_kept : EquivalenceEncryption.SuperpositionsAreKept (3 declarations replayed)
+PASS EquivalenceEncryption.plaintext_is_insecure : EquivalenceEncryption.PlaintextIsInsecure (4 declarations replayed)
+PASS EquivalenceEncryption.erasing_is_secure_but_incorrect : EquivalenceEncryption.ErasingIsSecureButIncorrect (3 declarations replayed)
+PASS EquivalenceEncryption.secure_schemes_hide_a_bit : EquivalenceEncryption.SecureSchemesHideABit (8 declarations replayed)
+PASS EquivalenceEncryption.hardness_gives_encryption : EquivalenceEncryption.HardnessGivesEncryption (110 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.IsQuotient.weyr_eq [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.card_weyrDrop [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.sum_weyrDrop [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.exists_subspace_of_disjoint [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.card_class_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.card_classes_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.IsComplement.exists_drops [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.IsComplement.homDim_le [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EquivalenceEncryption.Rigidity.pr_preserves_le [9 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main d8b26b9a25b6049f passed

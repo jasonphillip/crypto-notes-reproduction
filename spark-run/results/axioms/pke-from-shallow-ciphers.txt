@@ -1,0 +1,226 @@
+# lean exit status 0
+# theorems asked: 37
+'ShallowCiphers.any_shallow_cipher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.AnyShallowCipher : Prop :=
+∀ (E : ShallowCiphers.CipherFamily) (s : ℝ),
+  E.Shallow → E.KeyExponent 1 → 1 / 2 < s → E.HardToPredict s → ∀ β < 2 * s, ShallowCiphers.PKE β
+'ShallowCiphers.stronger_than_polynomial_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.StrongerThanPolynomialSecurity : Prop :=
+∀ (β : ℝ), 1 < β → ShallowCiphers.PKE β → ShallowCiphers.PublicKeyEncryptionExists
+'ShallowCiphers.one_secure_cipher_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.OneSecureCipherSuffices : Prop :=
+∀ (s : ℝ), 1 / 2 < s → (∃ E, E.Shallow ∧ E.KeyExponent 1 ∧ E.Pseudorandom s) → ShallowCiphers.PublicKeyEncryptionExists
+'ShallowCiphers.every_cipher_is_broken_in_minicrypt' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.EveryCipherIsBrokenInMinicrypt : Prop :=
+¬ShallowCiphers.PublicKeyEncryptionExists →
+  ∀ (E : ShallowCiphers.CipherFamily),
+    E.Shallow →
+      E.KeyExponent 1 →
+        ∃ᶠ (n : ℕ) in Filter.atTop,
+          n ∈ E.lengths ∧ ShallowCiphers.PredictedInSize (E.encrypt n) (ShallowCiphers.expSize (51 / 100) n)
+'ShallowCiphers.networks_are_shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.NetworksAreShallow : Prop :=
+∀ (E : ShallowCiphers.CipherFamily) (a w : ℕ), E.IsNetwork a w → E.Shallow ∧ E.KeyExponent 1
+'ShallowCiphers.any_key_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.AnyKeyLength : Prop :=
+∀ (E : ShallowCiphers.CipherFamily) (α s : ℝ),
+  E.Shallow → 1 ≤ α → E.KeyExponent α → α / 2 < s → E.HardToPredict s → ∀ β < 2 * s / α, ShallowCiphers.PKE β
+'ShallowCiphers.pseudorandom_ciphers_are_hard_to_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.PseudorandomCiphersAreHardToPredict : Prop :=
+∀ (E : ShallowCiphers.CipherFamily),
+  ∀ s < 1,
+    (∀ᶠ (n : ℕ) in Filter.atTop,
+        n ∈ E.lengths →
+          ∃ keys,
+            Cryptography.Indist (ShallowCiphers.expSize s n + 2 * n) (9 / 10) (keys.map (E.encrypt n))
+              (ShallowCiphers.randomPermutation n)) →
+      E.HardToPredict s
+'ShallowCiphers.any_function_that_is_hard_to_learn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.AnyFunctionThatIsHardToLearn : Prop :=
+∀ (σ : ℝ), 1 / 2 < σ → ShallowCiphers.LearningIsHard σ → ∀ β < 2 * σ, ShallowCiphers.PKE β
+'ShallowCiphers.any_pseudorandom_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.AnyPseudorandomFunction : Prop :=
+∀ (F : (n : ℕ) → Cryptography.Str n × Cryptography.Str n → Complexity.F2) (c : ℕ) (s : ℝ),
+  1 / 2 < s →
+    (∀ᶠ (n : ℕ) in Filter.atTop,
+        ShallowCiphers.HasDepth (F n) (c * n.log2) ∧
+          ∃ keys, Cryptography.Pseudorandom (keys.map fun k x => F n (k, x)) (ShallowCiphers.expSize s n) (1 / 3)) →
+      ∀ β < 2 * s, ShallowCiphers.PKE β
+'ShallowCiphers.shallow_functions_have_low_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.ShallowFunctionsHaveLowRank : Prop :=
+∀ (d : ℕ),
+  ∃ α < 1,
+    ∀ᶠ (μ : ℕ) in Filter.atTop,
+      ∀ (f : ShallowCiphers.Table μ),
+        ShallowCiphers.HasDepth f (d * μ.log2) → ShallowCiphers.IsSumOfProducts (ShallowCiphers.groups μ) ⌊↑μ ^ α⌋₊ f
+'ShallowCiphers.few_groups_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.FewGroupsSuffice : Prop :=
+∀ (d : ℕ),
+  ∃ p,
+    ∃ α < 1,
+      ∀ᶠ (μ : ℕ) in Filter.atTop,
+        ∀ (f : ShallowCiphers.Table μ),
+          ShallowCiphers.HasDepth f (d * μ.log2) → ∀ T ≥ μ.log2 ^ p, ShallowCiphers.IsSumOfProducts T ⌊↑μ ^ α⌋₊ f
+'ShallowCiphers.random_tables_have_high_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.RandomTablesHaveHighRank : Prop :=
+∀ α < 1,
+  ∀ᶠ (μ : ℕ) in Filter.atTop,
+    (unif (ShallowCiphers.Table μ)).pr (ShallowCiphers.IsSumOfProducts (ShallowCiphers.groups μ) ⌊↑μ ^ α⌋₊) ≤
+      1 / 2 ^ 2 ^ (μ - 1)
+'ShallowCiphers.cipher_tables_have_hidden_low_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.CipherTablesHaveHiddenLowRank : Prop :=
+∀ (E : ShallowCiphers.CipherFamily) (s δ : ℝ),
+  E.ShallowForFixedKeys →
+    E.Pseudorandom s →
+      0 < δ →
+        δ < 1 →
+          ∃ α < 1,
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              n ∈ E.lengths →
+                ∀ (j : Fin n),
+                  let μ := ⌊↑n ^ δ⌋₊;
+                  have table := fun k x => E.encrypt n k (fun i => if h : ↑i < μ then x ⟨↑i, h⟩ else 0) j;
+                  (∀ (k : Cryptography.Str (E.keyLength n)),
+                      ShallowCiphers.IsSumOfProducts (ShallowCiphers.groups μ) ⌊↑μ ^ α⌋₊ (table k)) ∧
+                    ∃ keys, Cryptography.Pseudorandom (keys.map table) (ShallowCiphers.expSize s n) (2 / 5)
+'ShallowCiphers.secure_ciphers_give_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SecureCiphersGiveFormulas : Prop :=
+∀ (E : ShallowCiphers.CipherFamily) (s : ℝ),
+  E.ShallowForFixedKeys → 0 < s → E.Pseudorandom s → ShallowCiphers.PseudorandomFormulasExist
+'ShallowCiphers.secure_functions_give_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SecureFunctionsGiveFormulas : Prop :=
+∀ (c : ℕ) (s : ℝ),
+  0 < s →
+    (∀ᶠ (n : ℕ) in Filter.atTop,
+        ShallowCiphers.CanLookRandom n (fun x => ShallowCiphers.HasDepth x (c * n.log2)) (ShallowCiphers.expSize s n)
+          (1 / 3)) →
+      ShallowCiphers.PseudorandomFormulasExist
+'ShallowCiphers.formulas_iff_no_natural_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.FormulasIffNoNaturalProperties : Prop :=
+ShallowCiphers.PseudorandomFormulasExist ↔ ¬ShallowCiphers.NaturalPropertiesExist
+'ShallowCiphers.formulas_have_short_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.FormulasHaveShortKeys : Prop :=
+ShallowCiphers.PseudorandomFormulasExist →
+  ∀ (c : ℕ),
+    ∃ d,
+      ∀ᶠ (μ : ℕ) in Filter.atTop,
+        ∃ l ≤ μ ^ d,
+          ∃ Φ,
+            ShallowCiphers.HasDepth Φ (d * μ.log2) ∧
+              ∃ keys, Cryptography.Pseudorandom (keys.map fun z x => Φ (z, x)) (2 ^ μ ^ c) (1 / 2 ^ μ ^ c)
+'ShallowCiphers.hidden_low_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.HiddenLowRank : Prop :=
+ShallowCiphers.PseudorandomFormulasExist → ShallowCiphers.LowRankCanLookRandom
+'ShallowCiphers.encryption_from_low_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.EncryptionFromLowRank : Prop :=
+ShallowCiphers.LowRankCanLookRandom →
+  ∀ (γ : ℝ), 1 < γ → ShallowCiphers.HintProblemIsHard γ → ∀ β < γ, ShallowCiphers.PKE β
+'ShallowCiphers.circular_security_from_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.CircularSecurityFromHardness : Prop :=
+ShallowCiphers.PseudorandomFormulasExist →
+  ∀ (σ : ℝ), 1 / 2 < σ → ShallowCiphers.ShortWitnessesAreHard σ → ∀ γ < 2 * σ, ShallowCiphers.HintProblemIsHard γ
+'ShallowCiphers.scheme_from_hint_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SchemeFromHintProblem : Prop :=
+ShallowCiphers.PseudorandomFormulasExist →
+  (∀ (γ : ℝ), ShallowCiphers.HintProblemIsHard γ) → ∀ (β : ℝ), ShallowCiphers.PKE β
+'ShallowCiphers.scheme_from_key_dependent_messages' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SchemeFromKeyDependentMessages : Prop :=
+ShallowCiphers.PseudorandomFormulasExist →
+  ∀ (γ : ℝ),
+    1 < γ →
+      (∀ᶠ (m : ℕ) in Filter.atTop, ∃ S, S.AffineKDM (ShallowCiphers.expSize γ m.log2)) → ∀ β < γ, ShallowCiphers.PKE β
+'ShallowCiphers.scheme_from_short_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SchemeFromShortWitnesses : Prop :=
+ShallowCiphers.PseudorandomFormulasExist →
+  ∀ (σ : ℝ), 1 / 2 < σ → ShallowCiphers.ShortWitnessesAreHard σ → ∀ β < 2 * σ, ShallowCiphers.PKE β
+'ShallowCiphers.cipher_meets_both_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.CipherMeetsBothHypotheses : Prop :=
+∀ (E : ShallowCiphers.CipherFamily) (s : ℝ),
+  E.Shallow →
+    E.KeyExponent 1 →
+      0 < s →
+        E.HardToPredict s →
+          ShallowCiphers.PseudorandomFormulasExist ∧ ∀ (σ : ℝ), 0 < σ → σ < s → ShallowCiphers.ShortWitnessesAreHard σ
+'ShallowCiphers.encryption_from_complexity_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.EncryptionFromComplexityTheory : Prop :=
+¬ShallowCiphers.NaturalPropertiesExist →
+  ShallowCiphers.ThreeSatIsHard (51 / 100) → ShallowCiphers.PublicKeyEncryptionExists
+'ShallowCiphers.shallow_verifiers_are_programs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.ShallowVerifiersArePrograms : Prop :=
+∀ (σ : ℝ), ShallowCiphers.ShortWitnessesAreHard σ → ShallowCiphers.ProgramWitnessesAreHard σ
+'ShallowCiphers.sums_from_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SumsFromWitnesses : Prop :=
+∀ (σ σ' : ℝ), 0 < σ' → σ' < σ → ShallowCiphers.ProgramWitnessesAreHard σ → ShallowCiphers.SumsAreHard σ'
+'ShallowCiphers.hints_from_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.HintsFromSums : Prop :=
+ShallowCiphers.PseudorandomFormulasExist →
+  ∀ (σ : ℝ), 1 / 2 < σ → ShallowCiphers.SumsAreHard σ → ∀ γ < 2 * σ, ShallowCiphers.HintProblemIsHard γ
+'ShallowCiphers.scheme_from_program_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SchemeFromProgramWitnesses : Prop :=
+¬ShallowCiphers.NaturalPropertiesExist →
+  ∀ (σ : ℝ), 1 / 2 < σ → ShallowCiphers.ProgramWitnessesAreHard σ → ∀ β < 2 * σ, ShallowCiphers.PKE β
+'ShallowCiphers.fails_relative_to_an_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.FailsRelativeToAnOracle : Prop :=
+∃ O,
+  (∃ E,
+      (∀ (n : ℕ), E.keyLength n = n) ∧
+        (∀ (n : ℕ) (k : Cryptography.Str (E.keyLength n)), Function.Bijective (E.encrypt n k)) ∧
+          O.Shallow E ∧ ∀ s < 1, O.HardToPredict E s) ∧
+    (∀ β > 1, ¬O.PKE β) ∧
+      ¬O.EncryptionExists ∧
+        O.BreaksAllProtocols ∧
+          ∀ α < 1,
+            ∀ᶠ (μ : ℕ) in Filter.atTop,
+              ∃ f, O.HasDepth f (2 * μ.log2) ∧ ¬ShallowCiphers.IsSumOfProducts (ShallowCiphers.groups μ) ⌊↑μ ^ α⌋₊ f
+'ShallowCiphers.solvers_compute_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SolversComputeSums : Prop :=
+∃ C,
+  ∀ (u L Δ v l p : ℕ) (M : Cryptography.Str p × Cryptography.Str v → Complexity.F2),
+    1 ≤ u →
+      u ≤ L →
+        1 ≤ Δ →
+          C * (u + v) * Δ ^ 3 ≤ u ^ 2 →
+            Nonempty (ShallowCiphers.Generator l (2 ^ (C * L)) (2 ^ Δ) (2 ^ Δ) (C * L)) →
+              2 * C * L ≤ l →
+                l ≤ 2 ^ Δ →
+                  p ≤ 2 ^ Δ →
+                    ShallowCiphers.HasProgram M (2 ^ Δ) →
+                      ¬Complexity.HasCirc (fun y => ∑ x, M (y, x)) (2 ^ (C * L)) →
+                        ShallowCiphers.HintProblemIsHardAt u L
+'ShallowCiphers.universal_hints_from_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.UniversalHintsFromSums : Prop :=
+ShallowCiphers.GeneratorsExist →
+  ∀ (σ : ℝ), 1 / 2 < σ → ShallowCiphers.SumsAreHard σ → ∀ γ < 2 * σ, ShallowCiphers.UniversalHintProblemIsHard γ
+'ShallowCiphers.formulas_give_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.FormulasGiveGenerators : Prop :=
+ShallowCiphers.PseudorandomFormulasExist → ShallowCiphers.GeneratorsExist
+'ShallowCiphers.scheme_from_universal_hints' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.SchemeFromUniversalHints : Prop :=
+ShallowCiphers.PseudorandomFormulasExist →
+  ∀ (γ : ℝ), 1 < γ → ShallowCiphers.UniversalHintProblemIsHard γ → ∀ β < γ, ShallowCiphers.PKE β
+'ShallowCiphers.encryption_from_circular_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.EncryptionFromCircularSecurity : Prop :=
+¬ShallowCiphers.NaturalPropertiesExist →
+  ∀ (γ : ℝ),
+    1 < γ →
+      ShallowCiphers.UniversalHintProblemIsHard γ ∨
+          ShallowCiphers.HintingGeneratorExists γ ∨ ShallowCiphers.ProjectionKDMExists γ →
+        ∀ β < γ, ShallowCiphers.PKE β
+'ShallowCiphers.encryption_from_worst_case_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.EncryptionFromWorstCaseHardness : Prop :=
+¬ShallowCiphers.NaturalPropertiesExist →
+  ∀ (σ : ℝ),
+    1 / 2 < σ →
+      ShallowCiphers.ThreeSatIsHard σ ∨ ShallowCiphers.ParitySatIsHard σ ∨ ShallowCiphers.ProgramWitnessesAreHard σ →
+        ∀ β < 2 * σ, ShallowCiphers.PKE β
+'ShallowCiphers.encryption_from_functions_in_nc1' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShallowCiphers.Statements.EncryptionFromFunctionsInNC1 : Prop :=
+∀ (F : (n : ℕ) → Cryptography.Str n × Cryptography.Str n → Complexity.F2) (c : ℕ) (s : ℝ),
+  0 < s →
+    (∀ᶠ (n : ℕ) in Filter.atTop,
+        ShallowCiphers.HasDepth (F n) (c * n.log2) ∧
+          Cryptography.Pseudorandom (law fun k x => F n (k, x)) (ShallowCiphers.expSize s n)
+            (1 / ↑(ShallowCiphers.expSize s n))) →
+      (1 / 2 < s → ∀ β < 2 * s, ShallowCiphers.PKE β) ∧
+        (∀ (γ : ℝ), 1 < γ → ShallowCiphers.UniversalHintProblemIsHard γ → ∀ β < γ, ShallowCiphers.PKE β) ∧
+          ∀ (σ : ℝ), 1 / 2 < σ → ShallowCiphers.ParitySatIsHard σ → ∀ β < 2 * σ, ShallowCiphers.PKE β

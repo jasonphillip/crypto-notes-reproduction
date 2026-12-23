@@ -1,0 +1,54 @@
+# lean exit status 0
+# theorems asked: 8
+'OTCombiners.no_combiner_without_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.NoCombinerWithoutMajority : Prop :=
+∀ (k m : ℕ), 0 < k → 2 * k ≤ m → ¬OTCombiners.CombinerExists (OTCombiners.allBut k m) (OTCombiners.allBut k m)
+'OTCombiners.no_combiner_if_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.NoCombinerIfCovered : Prop :=
+∀ (m : ℕ) (𝒜 ℬ : Set (Finset (Fin m))),
+  OTCombiners.IsAdversaryStructure 𝒜 →
+    OTCombiners.IsAdversaryStructure ℬ →
+      OTCombiners.Cover 𝒜 ℬ → ¬∃ C, OTCombiners.IsCombiner 𝒜 ℬ OTCombiners.twoMessages C
+'OTCombiners.no_combiner_with_random_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.NoCombinerWithRandomOracle : Prop :=
+∀ (m : ℕ) (𝒜 ℬ : Set (Finset (Fin m))),
+  OTCombiners.IsAdversaryStructure 𝒜 →
+    OTCombiners.IsAdversaryStructure ℬ →
+      OTCombiners.Cover 𝒜 ℬ → ¬∃ C, OTCombiners.IsHashCombiner 𝒜 ℬ OTCombiners.twoMessages C
+'OTCombiners.which_combiners_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.WhichCombinersExist : Prop :=
+∀ (m : ℕ) (𝒜 ℬ : Set (Finset (Fin m))),
+  OTCombiners.IsAdversaryStructure 𝒜 →
+    OTCombiners.IsAdversaryStructure ℬ → (OTCombiners.CombinerExists 𝒜 ℬ ↔ ¬OTCombiners.Cover 𝒜 ℬ)
+'OTCombiners.majority_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.MajoritySuffices : Prop :=
+∀ (k m : ℕ), k ≤ m → m < 2 * k → OTCombiners.CombinerExists (OTCombiners.allBut k m) (OTCombiners.allBut k m)
+'OTCombiners.uniform_reductions_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.UniformReductionsSuffice : Prop :=
+∀ (m : ℕ) (𝒜 ℬ : Set (Finset (Fin m))),
+  OTCombiners.IsAdversaryStructure 𝒜 →
+    OTCombiners.IsAdversaryStructure ℬ →
+      ¬OTCombiners.Cover 𝒜 ℬ → ∀ (s : OTCombiners.Shape), s.IsPolyTime → ∃ C ℛ, OTCombiners.IsUniformCombiner 𝒜 ℬ s C ℛ
+'OTCombiners.one_unconditional_guarantee_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.OneUnconditionalGuaranteeSuffices : Prop :=
+∀ (s : OTCombiners.Shape),
+  s.IsPolyTime →
+    ∃ C ℛ,
+      C.IsPolyTime ∧
+        ℛ.Finite ∧
+          ∀ (candidates : Fin 2 → OTCombiners.OT s),
+            (∀ (j : Fin 2), (candidates j).IsCorrect) →
+              ∀ (q : OTCombiners.Party) (Z : OTCombiners.RandomAdversary),
+                (C.run (OTCombiners.call candidates)).BrokenOnAverage q Z →
+                  0 ∈ OTCombiners.brokenBy ℛ candidates Z ∧
+                    ((∃ p, ∀ (Z' : OTCombiners.View → Bool), ¬(candidates 0).BrokenBy p Z') →
+                      1 ∈ OTCombiners.brokenBy ℛ candidates Z)
+'OTCombiners.no_unconditional_guarantee_can_be_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTCombiners.NoUnconditionalGuaranteeCanBeAdded : Prop :=
+∀ (p : OTCombiners.Party),
+  ¬∃ C,
+      C.IsPolyTime ∧
+        ∀ (old : Fin 1 → OTCombiners.OT OTCombiners.twoMessages),
+          (∀ (j : Fin 1), (old j).IsCorrect) →
+            ∀ (q : OTCombiners.Party) (Z : OTCombiners.View → Bool),
+              (C.run (OTCombiners.call old)).BrokenBy q Z → q ≠ p ∧ OTCombiners.broken old Z = Finset.univ

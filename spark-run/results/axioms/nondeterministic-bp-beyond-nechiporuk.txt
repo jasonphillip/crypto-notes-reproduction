@@ -1,0 +1,222 @@
+# lean exit status 0
+# theorems asked: 27
+'Nechiporuk.two_equal_words_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.TwoEqualWordsAreHard : Prop :=
+∃ c > 0,
+  ∀ᶠ (b : ℕ) in Filter.atTop,
+    have f := Nechiporuk.twoEqualWords b;
+    ∀ (G : Nechiporuk.Network (Fin (2 ^ b) × Fin (2 * b))),
+      G.Acyclic →
+        ((∀ (x : Fin (2 ^ b) × Fin (2 * b) → Bool), G.Accepts x ↔ f x) ∨
+            ∀ (x : Fin (2 ^ b) × Fin (2 * b) → Bool), Odd (G.pathCount x) ↔ f x) →
+          c * Nechiporuk.improvedRate ↑(Nechiporuk.numVariables f) ≤ ↑G.size
+'Nechiporuk.determinant_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.DeterminantIsHard : Prop :=
+∃ c > 0,
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (K : Type) [inst : Field K] (P : Nechiporuk.AlgebraicProgram K (Fin k × Fin k)),
+      P.polynomial = (Nechiporuk.genericMatrix K k).det → c * ↑k ^ (5 / 2) ≤ ↑P.occurrences
+'Nechiporuk.least_sizes_are_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.LeastSizesAreAttained : Prop :=
+∀ (K ι : Type) [inst : Field K] [Fintype ι],
+  (∀ (f : Nechiporuk.BooleanFunction ι),
+      (∃ G, (∀ (x : ι → Bool), G.Accepts x ↔ f x) ∧ G.size = Nechiporuk.RS f) ∧
+        (∃ G, G.Acyclic ∧ (∀ (x : ι → Bool), G.Accepts x ↔ f x) ∧ G.size = Nechiporuk.NBP f) ∧
+          (∃ G, G.Acyclic ∧ (∀ (x : ι → Bool), Odd (G.pathCount x) ↔ f x) ∧ G.size = Nechiporuk.ParityBP f) ∧
+            (∃ P, (∀ (x : ι → Bool), P.value x ≠ 0 ↔ f x) ∧ P.size = Nechiporuk.AP K f) ∧
+              ∃ P, (∀ (x : ι → Bool), P.Accepts x ↔ f x) ∧ P.size = Nechiporuk.SP K f) ∧
+    (∀ (f : (ι → Bool) → K), ∃ P, P.value = f) ∧ ∀ (f : MvPolynomial ι K), ∃ P, P.polynomial = f
+'Nechiporuk.relations_between_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.RelationsBetweenModels : Prop :=
+∀ (ι : Type) [Fintype ι] (f : Nechiporuk.BooleanFunction ι),
+  Nechiporuk.RS f ≤ Nechiporuk.NBP f ∧
+    Nechiporuk.AP ℚ f ≤ Nechiporuk.NBP f ∧
+      Nechiporuk.AP (ZMod 2) f = Nechiporuk.ParityBP f ∧
+        Nechiporuk.ParityBP fᶜ = Nechiporuk.ParityBP f ∧
+          ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F],
+            Nechiporuk.AP F fᶜ ≤ (Fintype.card F - 1) * Nechiporuk.AP F f
+'Nechiporuk.nechiporuks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.NechiporuksBound : Prop :=
+∀ (ι : Type) [Fintype ι] (f : Nechiporuk.BooleanFunction ι) (l : ℕ) (Y : Fin l → Set ι),
+  Nechiporuk.DisjointBlocks Y →
+    ∀ size ∈ [Nechiporuk.RS f, Nechiporuk.NBP f, Nechiporuk.ParityBP f, Nechiporuk.SP (ZMod 2) f],
+      Nechiporuk.nechiporukSum f Y ≤ ↑size
+'Nechiporuk.nechiporuks_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.NechiporuksCeiling : Prop :=
+∃ C,
+  ∀ (ι : Type) [inst : Fintype ι] (f : Nechiporuk.BooleanFunction ι) (l : ℕ) (Y : Fin l → Set ι),
+    2 ≤ Nechiporuk.numVariables f →
+      Nechiporuk.DisjointBlocks Y →
+        Nechiporuk.nechiporukSum fᶜ Y = Nechiporuk.nechiporukSum f Y ∧
+          Nechiporuk.nechiporukSum f Y ≤ C * Nechiporuk.nechiporukRate ↑(Nechiporuk.numVariables f)
+'Nechiporuk.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.RankBound : Prop :=
+∀ (K ι : Type) [inst : Field K] [inst_1 : Fintype ι] [inst_2 : DecidableEq ι] (P : Nechiporuk.ArithmeticProgram K ι)
+  (Y : Set ι) (r : ℕ),
+  1 ≤ r → ↑(Nechiporuk.productMatrix P.value Y r).rank ≤ Real.exp (Real.pi * (↑(P.reads Y) + 1) * √(2 * ↑r / 3))
+'Nechiporuk.two_equal_words_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.TwoEqualWordsExactly : Prop :=
+∀ (K : Type) [inst : Field K] (b : ℕ),
+  have m := 2 ^ b;
+  m * (0.27 * ↑b * √(m - 1) - 1) ≤ ↑(Nechiporuk.AP K (Nechiporuk.twoEqualWords b))
+'Nechiporuk.storage_access_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.StorageAccessExactly : Prop :=
+∀ (K : Type) [inst : Field K] (b : ℕ),
+  have m := 2 ^ b;
+  m * (0.27 * ↑b * √m - 1) ≤ ↑(Nechiporuk.AP K (Nechiporuk.storageAccess b))
+'Nechiporuk.storage_access_without_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.StorageAccessWithoutCycles : Prop :=
+∃ c > 0,
+  ∃ C,
+    ∀ᶠ (b : ℕ) in Filter.atTop,
+      ∀ (K : Type) [inst : Field K],
+        have f := Nechiporuk.storageAccess b;
+        have rate := Nechiporuk.improvedRate ↑(Nechiporuk.numVariables f);
+        ∀ size ∈ [Nechiporuk.NBP f, Nechiporuk.ParityBP f, Nechiporuk.AP K f], c * rate ≤ ↑size ∧ ↑size ≤ C * rate
+'Nechiporuk.storage_access_with_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.StorageAccessWithCycles : Prop :=
+∃ c > 0,
+  ∃ C,
+    ∀ᶠ (b : ℕ) in Filter.atTop,
+      have f := Nechiporuk.storageAccess b;
+      have rate := Nechiporuk.nechiporukRate ↑(Nechiporuk.numVariables f);
+      (∀ size ∈ [Nechiporuk.RS f, Nechiporuk.NBP fᶜ, Nechiporuk.SP (ZMod 2) f], c * rate ≤ ↑size ∧ ↑size ≤ C * rate) ∧
+        ∀ (K : Type) [inst : Field K], ↑(Nechiporuk.SP K f) ≤ C * rate
+'Nechiporuk.storage_access_unambiguously' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.StorageAccessUnambiguously : Prop :=
+∃ C,
+  ∀ᶠ (b : ℕ) in Filter.atTop,
+    have f := Nechiporuk.storageAccess b;
+    ∃ G,
+      ↑G.size ≤ C * Nechiporuk.nechiporukRate ↑(Nechiporuk.numVariables f) ∧
+        ∀ (x : Nechiporuk.StorageWord b × Fin b → Bool), (G.subgraph x).Acyclic ∧ G.pathCount x = if f x then 1 else 0
+'Nechiporuk.determinant_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.DeterminantExactly : Prop :=
+∀ (K : Type) [inst : Field K] (k : ℕ) (P : Nechiporuk.ArithmeticProgram K (Fin k × Fin k)),
+  2 ≤ k →
+    ((∀ (x : Fin k × Fin k → Bool), P.value x = (Nechiporuk.bitMatrix K x).det) ∨
+        ∀ (x : Fin k × Fin k → Bool), P.value x = (Nechiporuk.bitMatrix K x).permanent) →
+      have κ := ↑(k / 2);
+      ↑k * (0.27 * κ ^ 2 / √(2 * κ - 1) - 1) ≤ ↑P.size
+'Nechiporuk.systems_paths_and_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.SystemsPathsAndTriangles : Prop :=
+∀ (K : Type) [inst : Field K] (k : ℕ),
+  2 ≤ k →
+    (∀
+        size ∈
+          [Nechiporuk.AP K (Nechiporuk.feasibleSystem k), Nechiporuk.AP K (Nechiporuk.somePath k)ᶜ,
+            Nechiporuk.AP K (Nechiporuk.triangle (3 * k))ᶜ],
+        ↑k * (0.27 * ↑k ^ (3 / 2) - 1) ≤ ↑size) ∧
+      ↑k * (0.27 * (↑k ^ 2 - ↑k - 1) / √↑k - 1) ≤ ↑(Nechiporuk.NBP (Nechiporuk.oddPaths k))
+'Nechiporuk.connectivity_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.ConnectivityIsHard : Prop :=
+∃ C,
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (K L : Type) [inst : Field K] [inst_1 : Field L],
+      ∀
+        size ∈
+          [Nechiporuk.AP K (Nechiporuk.connectivity k), Nechiporuk.AP K (Nechiporuk.perfectMatching k),
+            Nechiporuk.AP K (Nechiporuk.singular L k)ᶜ],
+        ↑k ^ (5 / 2) / 2 ^ (C * √(Real.logb 2 ↑k)) ≤ ↑size
+'Nechiporuk.non_connectivity_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.NonConnectivityIsHard : Prop :=
+∃ c > 0,
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (K : Type) [inst : Field K],
+      ∀
+        size ∈
+          [Nechiporuk.AP K (Nechiporuk.connectivity k)ᶜ, Nechiporuk.AP K (Nechiporuk.perfectMatching k)ᶜ,
+            Nechiporuk.AP K (Nechiporuk.singular ℚ k), Nechiporuk.NBP (Nechiporuk.singular (ZMod 2) k)ᶜ,
+            Nechiporuk.ParityBP (Nechiporuk.connectivity k), Nechiporuk.ParityBP (Nechiporuk.perfectMatching k),
+            Nechiporuk.ParityBP (Nechiporuk.singular (ZMod 2) k)],
+        c * ↑k ^ (5 / 2) ≤ ↑size
+'Nechiporuk.gaps_between_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.GapsBetweenModels : Prop :=
+(Nechiporuk.Separates Nechiporuk.somePath (fun {κ} => Nechiporuk.NBP) fun {κ} f => Nechiporuk.NBP fᶜ) ∧
+  (Nechiporuk.Separates Nechiporuk.somePath (fun {κ} => Nechiporuk.NBP) fun {κ} => Nechiporuk.ParityBP) ∧
+    Nechiporuk.Separates Nechiporuk.oddPaths (fun {κ} => Nechiporuk.ParityBP) fun {κ} => Nechiporuk.NBP
+'Nechiporuk.cycles_help_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.CyclesHelpConnectivity : Prop :=
+∀ ε > 0,
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (K : Type) [inst : Field K],
+      have f := Nechiporuk.connectivity k;
+      have n := ↑(Nechiporuk.numVariables f);
+      ↑(Nechiporuk.RS f) ≤ n ∧ n ^ (5 / 4 - ε) ≤ ↑(Nechiporuk.NBP f) ∧ n ^ (5 / 4 - ε) ≤ ↑(Nechiporuk.AP K f)
+'Nechiporuk.dimension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.DimensionBound : Prop :=
+∀ (K ι : Type) [inst : Field K] (P : Nechiporuk.AlgebraicProgram K ι) (Y : Set ι) (r : ℕ),
+  1 ≤ r →
+    let V := Nechiporuk.productSpace P.polynomial Y r;
+    FiniteDimensional K ↥V ∧ 0.27 * Real.logb 2 ↑(Module.finrank K ↥V) / √↑r ≤ ↑(P.occurrencesIn Y) + 1
+'Nechiporuk.multilinear_polynomial_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.MultilinearPolynomialIsHard : Prop :=
+∃ formula,
+  Complexity.PolyTime formula ∧
+    ∃ c > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (K : Type) [inst : Field K] (P : Nechiporuk.AlgebraicProgram K (Fin n)),
+          P.polynomial = Nechiporuk.sumOfProducts K (formula n) → c * ↑n ^ (3 / 2) ≤ ↑P.occurrences
+'Nechiporuk.permanent_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.PermanentIsHard : Prop :=
+∃ c > 0,
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (K : Type) [inst : Field K] (P : Nechiporuk.AlgebraicProgram K (Fin k × Fin k)),
+      2 ≠ 0 → P.polynomial = (Nechiporuk.genericMatrix K k).permanent → c * ↑k ^ 3 ≤ ↑P.occurrences
+'Nechiporuk.ceiling_for_boolean_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.CeilingForBooleanInputs : Prop :=
+∃ C,
+  ∀ (K ι : Type) [inst : Field K] [inst_1 : Fintype ι] [inst_2 : DecidableEq ι] (P : (ι → Bool) → K) (l : ℕ)
+    (Y : Fin l → Set ι) (r : Fin l → ℕ),
+    have n := ↑(Fintype.card ι);
+    2 ≤ n →
+      Nechiporuk.DisjointBlocks Y →
+        (∀ (i : Fin l), 1 ≤ r i) →
+          Nechiporuk.rankSum P Y r ≤ C * Nechiporuk.improvedRate n ∧
+            Nechiporuk.rankSum P Y r ≤
+              n ^ (1 / 4) / 2 * (n + ∑ i, √(Real.logb 2 ↑(Nechiporuk.subfunctionCount P (Y i))))
+'Nechiporuk.ceiling_for_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.CeilingForPolynomials : Prop :=
+∃ C,
+  ∀ (K : Type) [inst : Field K] (l : ℕ) (r : Fin l → ℕ),
+    (∀ (i : Fin l), 1 ≤ r i) →
+      (∀ (ι : Type) [inst_1 : Fintype ι] (f : MvPolynomial ι K) (Y : Fin l → Set ι),
+          f.IsMultilinear →
+            Nechiporuk.DisjointBlocks Y → Nechiporuk.dimensionSum f Y r ≤ C * ↑(Fintype.card ι) ^ (3 / 2)) ∧
+        ∀ (k : ℕ) (Y : Fin l → Set (Fin k × Fin k)),
+          Nechiporuk.DisjointBlocks Y →
+            Nechiporuk.dimensionSum (Nechiporuk.genericMatrix K k).det Y r ≤ C * ↑k ^ (5 / 2)
+'Nechiporuk.span_programs_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.SpanProgramsHelp : Prop :=
+∃ c > 0,
+  ∃ C,
+    ∀ᶠ (k : ℕ) in Filter.atTop,
+      ∀ (K : Type) [inst : Field K],
+        have f := Nechiporuk.feasibleSystem k;
+        have n := ↑(Nechiporuk.numVariables f);
+        ↑(Nechiporuk.SP (ZMod 2) f) ≤ C * n ∧ c * n ^ (5 / 4) ≤ ↑(Nechiporuk.AP K f)
+'Nechiporuk.cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.CoverBound : Prop :=
+∀ (ι : Type) (G : Nechiporuk.Network ι) (Y : Set ι) (r : ℕ),
+  G.Acyclic →
+    1 ≤ r → ∃ N, ↑N ≤ Real.exp (Real.pi * (↑(G.reads Y) + 1) * √(2 * ↑r / 3)) ∧ Nechiporuk.HasCover G.Accepts Y r N
+'Nechiporuk.the_method' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.TheMethod : Prop :=
+∀ (K ι : Type) [inst : Field K] [inst_1 : Fintype ι] [inst_2 : DecidableEq ι] (l : ℕ) (Y : Fin l → Set ι)
+  (r : Fin l → ℕ),
+  Nechiporuk.DisjointBlocks Y →
+    (∀ (i : Fin l), 1 ≤ r i) →
+      (∀ (P : Nechiporuk.ArithmeticProgram K ι), 0.27 * Nechiporuk.rankSum P.value Y r - ↑l ≤ ↑P.size) ∧
+        (∀ (G : Nechiporuk.Network ι), G.Acyclic → 0.27 * Nechiporuk.coverSum G.Accepts Y r - ↑l ≤ ↑G.size) ∧
+          ∀ (P : Nechiporuk.AlgebraicProgram K ι), 0.27 * Nechiporuk.dimensionSum P.polynomial Y r - ↑l ≤ ↑P.occurrences
+'Nechiporuk.ceiling_for_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Nechiporuk.CeilingForCovers : Prop :=
+∃ C,
+  ∀ (ι : Type) [inst : Fintype ι] (f : Nechiporuk.BooleanFunction ι) (l : ℕ) (Y : Fin l → Set ι) (r : Fin l → ℕ),
+    have n := ↑(Nechiporuk.numVariables f);
+    2 ≤ n →
+      Nechiporuk.DisjointBlocks Y →
+        (∀ (i : Fin l), 1 ≤ r i) →
+          Nechiporuk.coverSum f Y r ≤ C * Nechiporuk.improvedRate n ∧
+            Nechiporuk.coverSum f Y r ≤
+              n ^ (1 / 4) / 2 * (n + ∑ i, √(Real.logb 2 ↑(Nechiporuk.subfunctionCount f (Y i))))

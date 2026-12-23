@@ -1,0 +1,357 @@
+# 2026-12-23T01:49:30Z  check.py pke-from-shallow-ciphers  JOBS=4
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.MergingParameters 3s
+OK BlockCiphers.SumsOfProducts.NormalForm.ScalesOfNormalForm 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.ProductsOfPrograms 6s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.PlayersAndMergingStates 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.NormalFormStatement 3s
+OK BlockCiphers.SumsOfProducts.NormalForm.ProgramsFromQuestions 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.NextMergingState 9s
+OK BlockCiphers.SumsOfProducts.NormalForm.LayeredWires 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.OneLayerOfGates 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.WindowsAsLinearMaps 4s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.RoundWithNewPlayer 4s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.GeometricDecayOfDegrees 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.WiresInLevels 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.AbsorbingOneUnit 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.BitsAndFieldElements 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.InductionOverLayers 9s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.NumberOfLevels 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.OneLevelOfMerging 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.FewQuestionsOnWindows 3s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.ChoiceOfMergingParameters 7s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.SelectionByHiddenBits 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.NormalFormTheorem 4s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.MasksUnderLabelPairs 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.AllLevelsOfMerging 8s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.RepeatedSquaringCircuit 6s
+OK BlockCiphers.ShortWitnesses.Summation.SizeOfNode 6s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.TableEncryptionStatements 4s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.NumberOnTheForehead 4s
+OK BlockCiphers.ShortWitnesses.Summation.MaskedPositionsAndLabels 5s
+OK BlockCiphers.ShortWitnesses.Summation.SplittingPolynomialClaims 4s
+OK BlockCiphers.SumsOfProducts.Pads.SplittingOverSetSystems 3s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.GatesForBranchingPrograms 5s
+OK BlockCiphers.SumsOfProducts.Pads.SizesOfSegments 5s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.DecryptionInFewLayers 8s
+OK BlockCiphers.SumsOfProducts.Pads.SplittingAtAnyCut 9s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.ForeheadFormOfFormulas 4s
+OK BlockCiphers.SumsOfProducts.Pads.PadsFromSplitting 4s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.DecryptionByBranchingPrograms 4s
+OK BlockCiphers.ShortWitnesses.Summation.EncapsulationAtHiddenPoint 6s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.RowsWithColumnsShown 6s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.PadsFromPseudorandomFunction 5s
+OK BlockCiphers.SumsOfProducts.Pads.TreeSplitsForeheadForms 6s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.TableEncryptionFromFormulas 5s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.LiftingConditionalCiphertexts 17s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.StatementOnRows 3s
+OK BlockCiphers.ShortWitnesses.Summation.HiddenPointSimulator 7s
+OK BlockCiphers.SchemeSecurity.Encryption.ComputingTreeSetSystems 5s
+OK BlockCiphers.ShortWitnesses.Summation.EncapsulationAtPublicPoint 5s
+OK BlockCiphers.ShortWitnesses.Summation.FunctionSpacesOfGrid 5s
+OK BlockCiphers.SchemeSecurity.Encryption.ExistenceOfSetSystems 5s
+OK BlockCiphers.SchemeSecurity.Encryption.ExponentialTimeBounds 4s
+OK BlockCiphers.ShortWitnesses.Summation.MultilinearGrid 5s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.PseudorandomnessOfRows 6s
+OK BlockCiphers.SchemeSecurity.Encryption.DrawingTreeSetSystems 4s
+OK BlockCiphers.ShortWitnesses.Summation.HiddenPointSizeBounds 6s
+OK BlockCiphers.ShortWitnesses.Summation.PublicPointSimulator 7s
+OK BlockCiphers.SchemeSecurity.HintProblem.DealerHidesKeys 18s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.RowsOnSmallTrees 9s
+OK BlockCiphers.ShortWitnesses.Summation.FieldSizesAlongStages 4s
+OK BlockCiphers.ShortWitnesses.Summation.PartialSumsOfPolynomials 7s
+OK BlockCiphers.SchemeSecurity.HintProblem.BlocksFromDealer 6s
+OK BlockCiphers.ShortWitnesses.Summation.SizeOfLastStage 9s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.AddingSummationStage 8s
+OK BlockCiphers.SchemeSecurity.WeakPseudorandomFunction.MaskingBlindFactors 4s
+OK BlockCiphers.SchemeSecurity.Encryption.GeneratorFromRandomWindows 6s
+OK BlockCiphers.ShortWitnesses.Summation.TwoOutcomesFromEncapsulation 8s
+OK BlockCiphers.ShortWitnesses.Summation.SizeOfLiftedCiphertexts 13s
+OK BlockCiphers.ShortWitnesses.Summation.PublicPointSizeBounds 9s
+OK BlockCiphers.ShortWitnesses.Summation.IteratingSummationStep 4s
+OK BlockCiphers.ShortWitnesses.Summation.EncodingsOfDegreeThree 4s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.TablesWithForeheadForms 4s
+OK BlockCiphers.ShortWitnesses.Summation.AdditiveSharingOnCells 4s
+OK BlockCiphers.ShortWitnesses.Summation.SharesHideKeys 18s
+OK BlockCiphers.ShortWitnesses.Summation.CircuitFromSolver 12s
+OK BlockCiphers.ShortWitnesses.Summation.InductionOverStages 18s
+OK BlockCiphers.SchemeSecurity.WeakPseudorandomFunction.ShallowFunctionByRecursion 17s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.SecureHiddenPointLocks 11s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.GeneratorAtPrescribedCut 6s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.KeyAndLabelStatements 5s
+OK BlockCiphers.SchemeSecurity.Background.Translation.SumsOfArithmeticCircuits 5s
+OK BlockCiphers.SchemeSecurity.Encryption.EncryptionFromDrawnTables 12s
+OK BlockCiphers.SchemeSecurity.HintProblem.PolynomialSizeHintProblem 5s
+OK BlockCiphers.ShortWitnesses.Summation.AssemblingSharesAndKeys 6s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.PublicLocksWithHeaders 11s
+OK BlockCiphers.ShortWitnesses.Summation.ParametersOfSummation 9s
+OK BlockCiphers.ShortWitnesses.Summation.HiddenPointBaseCase 5s
+OK BlockCiphers.SchemeSecurity.HintProblem.ShallowLabelsByGarbling 10s
+OK BlockCiphers.SchemeSecurity.PadsAndRows.PadsRowsAndGenerator 8s
+OK BlockCiphers.ShortWitnesses.Summation.FindingAllHiddenBits 3s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.UnplantedPadsLookUniform 5s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.SumsFromSolverWithHeaders 10s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.ShiftWithSmallOverlap 7s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.FindingPlantedBits 12s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.LocksFromPads 13s
+OK BlockCiphers.ShortWitnesses.Summation.StretchingAnEncodedGenerator 6s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.AvoidingCircuits 4s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.SmallBiasTables 5s
+OK BlockCiphers.SchemeSecurity.Background.Translation.RationalExponents 7s
+OK BlockCiphers.SchemeSecurity.Encryption.FromTablesAndHints 26s
+OK BlockCiphers.ShortWitnesses.Summation.CiphertextsUnderPolynomialValues 15s
+OK BlockCiphers.SchemeSecurity.HintProblem.UniversalFormula 5s
+OK BlockCiphers.SchemeSecurity.Background.Translation.PropertiesAgainstClasses 2s
+OK BlockCiphers.Definitions.Encryption 1s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.AmplifyingLargeness 10s
+OK BlockCiphers.Background.FormulaDepth 2s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.MinimaxByMultiplicativeWeights 12s
+OK BlockCiphers.Definitions.AnyShallowCipher 2s
+OK BlockCiphers.SchemeSecurity.Background.Circuits.CircuitsWithOracleGates 2s
+OK BlockCiphers.SchemeSecurity.Background.Translation.NaturalPropertiesAsAvoiders 8s
+OK BlockCiphers.ShortWitnesses.Summation.StepFromEncodedGenerator 14s
+OK BlockCiphers.SchemeSecurity.Background.Circuits.ComposingPlainCircuits 1s
+OK BlockCiphers.Background.PowersOfTwo 12s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.LastSummationStage 14s
+OK BlockCiphers.Scheme.Requirements 8s
+OK BlockCiphers.SchemeSecurity.Background.Translation.SimulatingBinaryGates 1s
+OK BlockCiphers.ShortWitnesses.Summation.SumsFromHintSolver 14s
+OK BlockCiphers.ShortWitnesses.Summation.HardnessOfSummingPolynomials 4s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.StepOnPlantedInstances 20s
+OK BlockCiphers.SchemeSecurity.WeakPseudorandomFunction.RestrictionToRandomPoints 8s
+OK BlockCiphers.ShortWitnesses.Assumptions.PredicatesAsFormulas 1s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.SizeOfLastStageWithHeaders 12s
+OK BlockCiphers.SchemeSecurity.Background.Translation.HardSumsAndProducts 4s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.TablesWithShortKeys 3s
+OK ShallowCiphers.Definitions 7s
+OK BlockCiphers.SchemeSecurity.HintProblem.HintingAndKeyDependence 7s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.NoPropertyAgainstForms 9s
+OK BlockCiphers.PseudorandomFunctions.RulingOutNaturalProperties 4s
+OK BlockCiphers.Scheme.FromThreeXors 3s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.ExistenceOfShortKeys 7s
+OK BlockCiphers.AnyShallowCipher.Formulas 5s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.IteratingSummationStages 18s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.HintsFromSumsAndTables 8s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.GarblingWithHiddenConstants 6s
+OK BlockCiphers.AnyShallowCipher.FromWitnesses.OccamsRazor 6s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.EliminatingOneSum 6s
+OK BlockCiphers.ShortWitnesses.Assumptions.IsolationByAffineEquations 5s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.SumsFromIteratedSteps 8s
+OK BlockCiphers.SchemeSecurity.PseudorandomTables.SizeOfProperties 5s
+OK BlockCiphers.SchemeSecurity.Background.Arithmetic.LogarithmicSlack 4s
+OK BlockCiphers.AnyShallowCipher.FromNaturalProperty.BoostingCircuit 6s
+OK BlockCiphers.SumsOfProducts.Outline 5s
+OK BlockCiphers.SchemeSecurity.Encryption.Ingredients 4s
+OK BlockCiphers.Statements.SchemeSecurity 1s
+OK ShallowCiphers.Background.Basic 3s
+OK ShallowCiphers.Definitions.Networks 4s
+OK BlockCiphers.AnyShallowCipher.FromNaturalProperty.Boosting 10s
+OK BlockCiphers.ShortWitnesses.Assumptions.FromSatisfiabilityToParity 12s
+OK ShallowCiphers.Statements 3s
+OK BlockCiphers.SchemeSecurity 5s
+OK ShallowCiphers.Definitions.BranchingPrograms 3s
+OK ShallowCiphers.Background.Depth 3s
+OK BlockCiphers.Statements.ShortWitnesses 1s
+OK ShallowCiphers.CircularSecurity.Solvers 4s
+OK BlockCiphers.AnyShallowCipher.FromNaturalProperty.WeakLearner 8s
+OK ShallowCiphers.Imported.Programs 5s
+OK ShallowCiphers.Definitions.Oracle 4s
+OK BlockCiphers.Scheme.Amplification 6s
+OK ShallowCiphers.Definitions.UniversalHints 4s
+OK ShallowCiphers.Statements.BranchingPrograms 4s
+OK BlockCiphers.ShortWitnesses 4s
+OK ShallowCiphers.Imported.Isolation 4s
+OK BlockCiphers.AnyShallowCipher.FromWitnesses.Learner 7s
+OK BlockCiphers.Background.PolynomialBounds 4s
+OK ShallowCiphers.Definitions.Generators 4s
+OK ShallowCiphers.Formulas.Universal 3s
+OK BlockCiphers.Statements.Scheme 0s
+OK ShallowCiphers.CircularSecurity.GeneralizedHints 4s
+OK ShallowCiphers.Statements.Generators 4s
+OK ShallowCiphers.CircularSecurity.Verifiers 5s
+OK ShallowCiphers.Formulas.Properties 5s
+OK ShallowCiphers.Formulas.SmallBias 4s
+OK ShallowCiphers.Oracle.Circuits 3s
+OK ShallowCiphers.Imported.Hints 5s
+OK BlockCiphers.Scheme 5s
+OK BlockCiphers.AnyShallowCipher.FromNaturalProperty.Learner 8s
+OK ShallowCiphers.CircularSecurity.Generators 5s
+OK BlockCiphers.Statements.AnyShallowCipher 1s
+OK ShallowCiphers.CircularSecurity.LongerLabels 4s
+OK ShallowCiphers.Oracle.Join 5s
+OK ShallowCiphers.Imported.Formulas 5s
+OK ShallowCiphers.Definitions.OtherHypotheses 5s
+OK ShallowCiphers.Formulas.Minimax 6s
+OK ShallowCiphers.Formulas.Density 5s
+OK ShallowCiphers.Formulas.FromSecurity 5s
+OK ShallowCiphers.LowRank.SumsOfProducts 5s
+OK ShallowCiphers.CircularSecurity.ExtraBit 4s
+OK ShallowCiphers.Imported.Sums 6s
+OK ShallowCiphers.Oracle.Programs 5s
+OK BlockCiphers.AnyShallowCipher 10s
+OK ShallowCiphers.CircularSecurity.UniversalHints 8s
+OK ShallowCiphers.Imported.SumsOfProducts 3s
+OK ShallowCiphers.Oracle.Protocols 3s
+OK ShallowCiphers.CircularSecurity.PlainHints 9s
+OK ShallowCiphers.LowRank.Counting 4s
+OK ShallowCiphers.CircularSecurity.KeyDependentMessages 8s
+OK ShallowCiphers.Formulas 7s
+OK ShallowCiphers.Prediction.ChosenPlaintexts 3s
+OK ShallowCiphers.Oracle.BitFixing 6s
+OK ShallowCiphers.CircularSecurity.Isolation 6s
+OK ShallowCiphers.Oracle.Machines 6s
+OK ShallowCiphers.CircularSecurity.Sums 5s
+OK ShallowCiphers.Prediction.OneBit 8s
+OK ShallowCiphers.Imported.Scheme 4s
+OK ShallowCiphers.Imported.Learners 5s
+OK ShallowCiphers.LowRank 4s
+OK ShallowCiphers.Imported.Eavesdropper 7s
+OK ShallowCiphers.Oracle.Cipher.Unpredictable 5s
+OK ShallowCiphers.Oracle.Helper 10s
+OK ShallowCiphers.Prediction.Pseudorandomness 7s
+OK ShallowCiphers.Oracle.Cipher.Construction 4s
+OK ShallowCiphers.CircularSecurity 3s
+OK ShallowCiphers.PseudorandomFunctions 5s
+OK ShallowCiphers.Prediction 4s
+OK ShallowCiphers.Oracle.SmallProtocols 4s
+OK ShallowCiphers.Networks 6s
+OK ShallowCiphers.PublicKeys 4s
+OK ShallowCiphers.LowRank.CipherTables 5s
+OK ShallowCiphers.Oracle.RandomOracles 6s
+OK ShallowCiphers.CircularSecurity.HintingGenerators 3s
+OK ShallowCiphers.Learning 5s
+OK ShallowCiphers.Oracle.Schemes 6s
+OK ShallowCiphers.Main 5s
+OK ShallowCiphers.Oracle.Eavesdroppers 7s
+OK ShallowCiphers.Oracle.Cipher 7s
+OK ShallowCiphers.Examples.Hypotheses 7s
+OK ShallowCiphers.Oracle.NoEncryption 4s
+OK ShallowCiphers.Statements.Oracle 5s
+OK ShallowCiphers.Oracle.WithoutOracle 5s
+OK ShallowCiphers.Examples.RandomChoices 8s
+OK ShallowCiphers.Oracle 4s
+OK ShallowCiphers.Examples.Rank 8s
+OK ShallowCiphers.Examples.StandardNotions 6s
+OK ShallowCiphers.CircularSecurity.ParitySat 6s
+OK ShallowCiphers.Statements.OtherHypotheses 5s
+OK ShallowCiphers.Examples 5s
+OK ShallowCiphers.OtherHypotheses 5s
+built 1304 of 1304 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Cryptography.Definitions.LocalFunctions 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Cryptography.ExtraGates.Definitions 4s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.Obfuscation 4s
+OK ThreeXors.Paper.Definitions 2s
+OK ShallowCiphers.Definitions 3s
+OK ShallowCiphers.Definitions.BranchingPrograms 3s
+OK ShallowCiphers.Definitions.Networks 3s
+OK ThreeXors.Paper.StatementsInFull 4s
+OK ShallowCiphers.Definitions.Oracle 4s
+OK ShallowCiphers.Definitions.UniversalHints 3s
+OK ShallowCiphers.Statements 4s
+OK ShallowCiphers.Definitions.Generators 3s
+OK ShallowCiphers.Definitions.OtherHypotheses 4s
+OK ShallowCiphers.Statements.BranchingPrograms 2s
+OK ShallowCiphers.Statements.Oracle 3s
+OK ShallowCiphers.Statements.Generators 3s
+OK ShallowCiphers.Statements.OtherHypotheses 4s
+built 31 of 31 modules
+TRUSTED 14 files, 996 lines
+LIBRARY 17 files, 1310 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS ShallowCiphers.any_shallow_cipher : ShallowCiphers.Statements.AnyShallowCipher (24324 declarations replayed)
+PASS ShallowCiphers.stronger_than_polynomial_security : ShallowCiphers.Statements.StrongerThanPolynomialSecurity (6 declarations replayed)
+PASS ShallowCiphers.one_secure_cipher_suffices : ShallowCiphers.Statements.OneSecureCipherSuffices (35 declarations replayed)
+PASS ShallowCiphers.every_cipher_is_broken_in_minicrypt : ShallowCiphers.Statements.EveryCipherIsBrokenInMinicrypt (4 declarations replayed)
+PASS ShallowCiphers.networks_are_shallow : ShallowCiphers.Statements.NetworksAreShallow (20 declarations replayed)
+PASS ShallowCiphers.any_key_length : ShallowCiphers.Statements.AnyKeyLength (8 declarations replayed)
+PASS ShallowCiphers.pseudorandom_ciphers_are_hard_to_predict : ShallowCiphers.Statements.PseudorandomCiphersAreHardToPredict (0 declarations replayed)
+PASS ShallowCiphers.any_function_that_is_hard_to_learn : ShallowCiphers.Statements.AnyFunctionThatIsHardToLearn (0 declarations replayed)
+PASS ShallowCiphers.any_pseudorandom_function : ShallowCiphers.Statements.AnyPseudorandomFunction (32 declarations replayed)
+PASS ShallowCiphers.shallow_functions_have_low_rank : ShallowCiphers.Statements.ShallowFunctionsHaveLowRank (15 declarations replayed)
+PASS ShallowCiphers.few_groups_suffice : ShallowCiphers.Statements.FewGroupsSuffice (0 declarations replayed)
+PASS ShallowCiphers.random_tables_have_high_rank : ShallowCiphers.Statements.RandomTablesHaveHighRank (13 declarations replayed)
+PASS ShallowCiphers.cipher_tables_have_hidden_low_rank : ShallowCiphers.Statements.CipherTablesHaveHiddenLowRank (54 declarations replayed)
+PASS ShallowCiphers.secure_ciphers_give_formulas : ShallowCiphers.Statements.SecureCiphersGiveFormulas (5 declarations replayed)
+PASS ShallowCiphers.secure_functions_give_formulas : ShallowCiphers.Statements.SecureFunctionsGiveFormulas (0 declarations replayed)
+PASS ShallowCiphers.formulas_iff_no_natural_properties : ShallowCiphers.Statements.FormulasIffNoNaturalProperties (0 declarations replayed)
+PASS ShallowCiphers.formulas_have_short_keys : ShallowCiphers.Statements.FormulasHaveShortKeys (0 declarations replayed)
+PASS ShallowCiphers.hidden_low_rank : ShallowCiphers.Statements.HiddenLowRank (0 declarations replayed)
+PASS ShallowCiphers.encryption_from_low_rank : ShallowCiphers.Statements.EncryptionFromLowRank (0 declarations replayed)
+PASS ShallowCiphers.circular_security_from_hardness : ShallowCiphers.Statements.CircularSecurityFromHardness (0 declarations replayed)
+PASS ShallowCiphers.scheme_from_hint_problem : ShallowCiphers.Statements.SchemeFromHintProblem (2 declarations replayed)
+PASS ShallowCiphers.scheme_from_key_dependent_messages : ShallowCiphers.Statements.SchemeFromKeyDependentMessages (37 declarations replayed)
+PASS ShallowCiphers.scheme_from_short_witnesses : ShallowCiphers.Statements.SchemeFromShortWitnesses (0 declarations replayed)
+PASS ShallowCiphers.cipher_meets_both_hypotheses : ShallowCiphers.Statements.CipherMeetsBothHypotheses (0 declarations replayed)
+PASS ShallowCiphers.encryption_from_complexity_theory : ShallowCiphers.Statements.EncryptionFromComplexityTheory (21 declarations replayed)
+PASS ShallowCiphers.shallow_verifiers_are_programs : ShallowCiphers.Statements.ShallowVerifiersArePrograms (0 declarations replayed)
+PASS ShallowCiphers.sums_from_witnesses : ShallowCiphers.Statements.SumsFromWitnesses (0 declarations replayed)
+PASS ShallowCiphers.hints_from_sums : ShallowCiphers.Statements.HintsFromSums (0 declarations replayed)
+PASS ShallowCiphers.scheme_from_program_witnesses : ShallowCiphers.Statements.SchemeFromProgramWitnesses (2 declarations replayed)
+PASS ShallowCiphers.fails_relative_to_an_oracle : ShallowCiphers.Statements.FailsRelativeToAnOracle (1790 declarations replayed)
+PASS ShallowCiphers.solvers_compute_sums : ShallowCiphers.Statements.SolversComputeSums (0 declarations replayed)
+PASS ShallowCiphers.universal_hints_from_sums : ShallowCiphers.Statements.UniversalHintsFromSums (0 declarations replayed)
+PASS ShallowCiphers.formulas_give_generators : ShallowCiphers.Statements.FormulasGiveGenerators (0 declarations replayed)
+PASS ShallowCiphers.scheme_from_universal_hints : ShallowCiphers.Statements.SchemeFromUniversalHints (2 declarations replayed)
+PASS ShallowCiphers.encryption_from_circular_security : ShallowCiphers.Statements.EncryptionFromCircularSecurity (50 declarations replayed)
+PASS ShallowCiphers.encryption_from_worst_case_hardness : ShallowCiphers.Statements.EncryptionFromWorstCaseHardness (37 declarations replayed)
+PASS ShallowCiphers.encryption_from_functions_in_nc1 : ShallowCiphers.Statements.EncryptionFromFunctionsInNC1 (8 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_family_of_networks (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_hard_cipher (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.keys_can_be_tried (4 declarations replayed)
+PROOF-ONLY ShallowCiphers.witnesses_can_be_tried (0 declarations replayed)
+PROOF-ONLY ShallowCiphers.one_time_pad_is_predicted (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.constant_map_has_solver (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.assignments_can_be_tried (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_pseudorandom_cipher (3 declarations replayed)
+PROOF-ONLY ShallowCiphers.depth_zero_does_not_look_random (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_generator_without_stretch (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.no_generator_without_key (4 declarations replayed)
+PROOF-ONLY ShallowCiphers.satisfiable_without_clauses (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.not_satisfiable_with_all_clauses (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.deMorgan_gates (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.no_solver_without_labels (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.hidden_bits_can_be_tried (3 declarations replayed)
+PROOF-ONLY ShallowCiphers.one_time_pad_hides_one_bit [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY ShallowCiphers.one_time_pad_is_not_kdm_secure [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.label_that_shows_its_place_is_not_hinting (6 declarations replayed)
+PROOF-ONLY ShallowCiphers.masking_with_a_key_bit_is_not_kdm_secure (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_map_without_solver (34 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_hinting_map (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_projection_kdm_scheme (8 declarations replayed)
+PROOF-ONLY ShallowCiphers.exists_affine_kdm_scheme (5 declarations replayed)
+PROOF-ONLY ShallowCiphers.HintProblemIsHard.universal (41 declarations replayed)
+PROOF-ONLY ShallowCiphers.HintProblemIsHardAt.on_strings [22 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY ShallowCiphers.every_table_has_rank (4 declarations replayed)
+PROOF-ONLY ShallowCiphers.equality_has_full_rank [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY ShallowCiphers.equality_has_rank_one [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.hasDepth_iff_inDepth [27 declarations outside the trusted modules] (108 declarations replayed)
+PROOF-ONLY ShallowCiphers.pseudorandom_of_prp (28 declarations replayed)
+PROOF-ONLY ShallowCiphers.CipherFamily.Shallow.forFixedKeys (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.zero_hasCirc_iff [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.zero_hasDepth_iff [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.zero_shallow_iff [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.zero_hardToPredict_iff [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.efficient_ask (8 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.zero_schemeExists [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.zero_any_shallow_cipher [1 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.zero_encryptionExists [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.SchemeExists.encryptionExists (0 declarations replayed)
+PROOF-ONLY ShallowCiphers.Oracle.BreaksAllProtocols.no_encryption (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main da44529d86bcee8b passed

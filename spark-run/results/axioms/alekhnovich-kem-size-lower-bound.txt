@@ -1,0 +1,115 @@
+# lean exit status 0
+# theorems asked: 12
+'AlekhnovichSize.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.SizeBound : Prop :=
+AlekhnovichSize.LowNoiseLPN →
+  ∀ (c : ℕ),
+    ∀ᶠ (lam : ℕ) in Filter.atTop,
+      ∀ (k ℓA ℓB t : ℕ) (K : AlekhnovichSize.AlekhnovichKEM (AlekhnovichSize.Exchange.square k ℓA ℓB t)),
+        K.Achieves lam c →
+          (K.failure ≤ 1 / 2 → 6.32 * ↑lam ^ (5 / 2) ≤ ↑K.pkLength + ↑K.ctLength) ∧
+            (K.failure ≤ 1 / 2 ^ lam → 12.44 * ↑lam ^ (5 / 2) ≤ ↑K.pkLength + ↑K.ctLength)
+'AlekhnovichSize.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.ProductBound : Prop :=
+∀ (φ ε : ℝ) (c : ℕ),
+  0 ≤ φ →
+    0 < ε →
+      ∀ᶠ (lam : ℕ) in Filter.atTop,
+        ∀ (P : AlekhnovichSize.Exchange) (K : AlekhnovichSize.AlekhnovichKEM P),
+          K.Achieves lam c →
+            K.failure ≤ min (1 / 2) (2 ^ (-φ * ↑lam)) →
+              ↑P.ℓA ≤ ↑lam / Real.logb 2 ↑lam ^ 2 →
+                (AlekhnovichSize.sizeConstant φ ^ 2 / 4 - ε) * ↑lam ^ 5 ≤ ↑K.pkLength * ↑K.ctLength
+'AlekhnovichSize.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.SumBound : Prop :=
+∀ (φ ε : ℝ) (c : ℕ),
+  0 ≤ φ →
+    0 < ε →
+      ∀ᶠ (lam : ℕ) in Filter.atTop,
+        ∀ (P : AlekhnovichSize.Exchange) (K : AlekhnovichSize.AlekhnovichKEM P),
+          K.Achieves lam c →
+            K.failure ≤ min (1 / 2) (2 ^ (-φ * ↑lam)) →
+              ↑P.ℓA ≤ ↑lam / Real.logb 2 ↑lam ^ 2 ∨ AlekhnovichSize.LowNoiseLPN →
+                (AlekhnovichSize.sizeConstant φ - ε) * ↑lam ^ (5 / 2) ≤ ↑K.pkLength + ↑K.ctLength
+'AlekhnovichSize.matches_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.MatchesCount : Prop :=
+IsGLB (AlekhnovichSize.count '' Set.Ioi 0) (AlekhnovichSize.sizeConstant 0)
+'AlekhnovichSize.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.Constants : Prop :=
+AlekhnovichSize.sizeConstant 0 ∈ Set.Ioo 6.32 6.33 ∧
+  AlekhnovichSize.sizeConstant (1 / 2) ∈ Set.Ioo 10.64 10.65 ∧ AlekhnovichSize.sizeConstant 1 ∈ Set.Ioo 12.44 12.45
+'AlekhnovichSize.tightness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.Tightness : Prop :=
+AlekhnovichSize.PrangeOptimal →
+  ∃ c,
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (lam : ℕ) in Filter.atTop,
+          ∃ k ℓ t encode decode,
+            have K := AlekhnovichSize.usualKEM (AlekhnovichSize.Exchange.square k ℓ ℓ t) encode decode;
+            Complexity.HasCirc encode (lam ^ c) ∧
+              K.Achieves lam c ∧
+                K.failure ≤ ε ∧ ↑K.pkLength + ↑K.ctLength ≤ (AlekhnovichSize.sizeConstant 0 + ε) * ↑lam ^ (5 / 2)
+'AlekhnovichSize.length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.LengthBound : Prop :=
+∀ (c : ℕ),
+  ∃ κ,
+    0 < κ ∧
+      ∀ᶠ (lam : ℕ) in Filter.atTop,
+        ∀ (k : ℕ) (E : AlekhnovichSize.OneBitScheme k),
+          E.IsEfficient lam c → AlekhnovichSize.BitSecure (↑lam) E.Hides → κ * ↑lam ^ 2 / Real.logb 2 ↑lam ≤ 2 * ↑k
+'AlekhnovichSize.decoding_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.DecodingNecessary : Prop :=
+(∃ E, AlekhnovichSize.SecureFamily E) ↔ ∃ c₀ > 0, AlekhnovichSize.DecodingHard c₀
+'AlekhnovichSize.usual_key_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.UsualKeySuffices : Prop :=
+∀ c₀ > 0,
+  AlekhnovichSize.DecodingHard c₀ →
+    AlekhnovichSize.SecureFamily fun k => AlekhnovichSize.usualScheme k (AlekhnovichSize.criticalWeight c₀ (2 * k))
+'AlekhnovichSize.key_hides_sparse_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.KeyHidesSparseVector : Prop :=
+∃ C,
+  ∀ (k W : ℕ) (E : AlekhnovichSize.OneBitScheme k) (α lam : ℝ),
+    E.HasSize W →
+      0 < α →
+        α ≤ E.correlation →
+          AlekhnovichSize.BitSecure lam E.Hides →
+            have a := Real.log (2 ^ E.ℓ * ↑E.h / α) + 1;
+            ↑C * (Real.logb 2 ↑W + a) ≤ lam →
+              ∃ v,
+                v ⬝ᵥ E.c = 1 ∧
+                  Real.exp (-a) ≤
+                    E.recipient.ex fun x =>
+                      match x with
+                      | (keygen, snd) =>
+                        (unif (AlekhnovichSize.Words k k)).pr fun B =>
+                          ∃ z ξ,
+                            Matrix.vecMul v (keygen B) = Matrix.vecMul z B + ξ ∧
+                              lam * ↑(hammingNorm ξ) ≤ a * (2 * ↑k) ∧ Real.exp (-a) ≤ (1 - 2 * E.p) ^ hammingNorm ξ
+'AlekhnovichSize.any_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.AnyKey : Prop :=
+∃ C C₁ C₂,
+  ∀ (k W : ℕ) (E : AlekhnovichSize.OneBitScheme k) (α lam : ℝ),
+    E.HasSize W →
+      0 < α →
+        α ≤ E.correlation →
+          AlekhnovichSize.BitSecure lam E.Hides →
+            have a := Real.log (2 ^ E.ℓ * ↑E.h / α) + 1;
+            have t := ⌈2 * √(a * (2 * ↑k))⌉₊;
+            ↑C * (Real.logb 2 ↑W + a) ≤ lam →
+              ∃ k',
+                k' + C₁ * t = k ∧
+                  t ≤ k' ∧
+                    AlekhnovichSize.BitSecure (lam - ↑C₂ * (a + Real.logb 2 (2 * ↑k)))
+                      (Cryptography.Unpredictable (AlekhnovichSize.SD (2 * k') k' t))
+'AlekhnovichSize.linear_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AlekhnovichSize.LinearTests : Prop :=
+∀ (n r : ℕ) (C : Submodule Complexity.F2 (Cryptography.Str n)) (P Q : Law (Cryptography.Str n)) (σ τ : ℝ),
+  Module.finrank Complexity.F2 ↥C + r = n →
+    0 < r →
+      0 ≤ σ →
+        0 < τ →
+          (2 ^ (-2 * σ) ≤ P.ex fun e => Q.bias e ^ 2) →
+            (∀ a ∈ C.perp, a ≠ 0 → |P.bias a| ≤ 2 ^ (-τ)) →
+              ((unif (Cryptography.Str n)).ex fun u => ⨆ x, Q.bias (u + ↑x) ^ 2) ≤ 2 ^ (-2 * τ) →
+                τ * (2 * τ - 6 * σ - 1) ≤ σ * ↑r

@@ -1,0 +1,90 @@
+# lean exit status 0
+# theorems asked: 6
+'DepthHierarchy.depth_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthHierarchy.DepthSeparation : Prop :=
+∃ c δ,
+  0 < δ ∧
+    ∀ (d N : ℕ),
+      1 ≤ d →
+        2 ^ (c * d) ≤ N →
+          ∃ τ,
+            τ.WidthAtMost 3 ∧
+              τ.size ≤ N ∧
+                (∃ lines,
+                    DepthHierarchy.LK.Refutation (DepthHierarchy.LK.Depth d) τ lines ∧
+                      DepthHierarchy.LK.size lines ≤ N ^ c) ∧
+                  ∀ (lines : List (DepthHierarchy.LK.Line ℕ)),
+                    DepthHierarchy.LK.Refutation (DepthHierarchy.LK.Depth (d - 1)) τ lines →
+                      2 ^ ↑N ^ (δ / ↑d) ≤ ↑(DepthHierarchy.LK.size lines)
+'DepthHierarchy.fanIn_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthHierarchy.FanInSeparation : Prop :=
+∃ c τ,
+  (Complexity.PolyTimeIn
+      (fun x =>
+        match x with
+        | (d, k, n) => (τ d k n).size)
+      fun x =>
+      match x with
+      | (d, k, n) => τ d k n) ∧
+    ∀ (d k n : ℕ),
+      2 ≤ n →
+        1 ≤ k →
+          k ≤ n →
+            (τ d k n).WidthAtMost 3 ∧
+              n ^ (d + 1) ≤ (τ d k n).size ∧
+                (τ d k n).size ≤ n ^ (c * (d + 1)) ∧
+                  (∃ lines,
+                      DepthHierarchy.LK.Refutation (DepthHierarchy.LK.DepthFanIn d (k + 1)) (τ d k n) lines ∧
+                        DepthHierarchy.LK.size lines ≤ (τ d k n).size ^ c) ∧
+                    ∀ (lines : List (DepthHierarchy.LK.Line ℕ)),
+                      DepthHierarchy.LK.Refutation (DepthHierarchy.LK.DepthFanIn d k) (τ d k n) lines →
+                        2 ^ n ≤ DepthHierarchy.LK.size lines
+'DepthHierarchy.res_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthHierarchy.ResSeparation : Prop :=
+∃ c,
+  ∀ (k n : ℕ),
+    2 ≤ n →
+      1 ≤ k →
+        k ≤ n →
+          ∃ τ,
+            τ.WidthAtMost 3 ∧
+              τ.size ≤ n ^ c ∧
+                (∃ lines, DepthHierarchy.Res.Refutation (k + 1) τ lines ∧ DepthHierarchy.Res.size lines ≤ n ^ c) ∧
+                  ∀ (lines : List (Complexity.DNF ℕ)), DepthHierarchy.Res.Refutation k τ lines → 2 ^ n ≤ lines.length
+'DepthHierarchy.frege_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthHierarchy.FregeSeparation : Prop :=
+∃ τ,
+  ∀ (F : ProofSystems.Frege.System),
+    F.Complete DepthHierarchy.fregeBasis →
+      ∃ c,
+        ∀ (d n : ℕ),
+          1 ≤ d →
+            c ≤ n →
+              (τ d n).WidthAtMost 3 ∧
+                (τ d n).size ≤ n ^ (c * d) ∧
+                  (∃ lines,
+                      DepthHierarchy.FregeRefutation F (d + c) (τ d n) lines ∧
+                        ProofSystems.Frege.proofSize lines ≤ (τ d n).size ^ c) ∧
+                    ∀ (lines : List (ProofSystems.Frege.Formula ℕ)),
+                      DepthHierarchy.FregeRefutation F d (τ d n) lines → 2 ^ n ≤ ProofSystems.Frege.proofSize lines
+'DepthHierarchy.theory_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthHierarchy.TheorySeparation : Prop :=
+∀ (i : ℕ),
+  1 ≤ i →
+    ∃ φ,
+      DepthHierarchy.Arithmetic.IsSigma 1 φ ∧
+        DepthHierarchy.Arithmetic.T₂ (i + 1) ⊨ᵇ FirstOrder.Language.BoundedFormula.all φ ∧
+          ¬DepthHierarchy.Arithmetic.T₂ i ⊨ᵇ FirstOrder.Language.BoundedFormula.all φ
+'DepthHierarchy.search_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DepthHierarchy.SearchSeparation : Prop :=
+∀ (i : ℕ),
+  1 ≤ i →
+    ∃ P,
+      DepthHierarchy.Arithmetic.IsSigma 1 P ∧
+        DepthHierarchy.Arithmetic.EasyToCheck P ∧
+          DepthHierarchy.Arithmetic.ProvesTotal (i + 1) P ∧
+            ∀ (Q : DepthHierarchy.Arithmetic.Formula 2),
+              DepthHierarchy.Arithmetic.IsSigma 1 Q →
+                DepthHierarchy.Arithmetic.ProvesTotal i Q →
+                  ∃ ε a₀,
+                    0 < ε ∧ ∀ (a k : ℕ), a₀ ≤ a → ∀ (a_2 : DepthHierarchy.Arithmetic.Reduction P a Q k), ↑a ^ ε ≤ ↑k

@@ -1,0 +1,53 @@
+# lean exit status 0
+# theorems asked: 10
+'FiveNGates.decompositions_do_not_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.DecompositionsDoNotPredict : Prop :=
+∀ n > 0,
+  ∀ (f g : FiveNGates.BitString n → Complexity.F2) (ε δ : ℝ),
+    FiveNGates.HasSumsetDecomposition f ε →
+      FiveNGates.IsSumsetExtractor g (ε * ↑n) δ → FiveNGates.agreement f g ≤ 1 / 2 + δ + 2 ^ (-√↑n)
+'FiveNGates.plain_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.PlainCut : Prop :=
+∀ (r : ℕ) (rule : Bisection.Rule) (ν θ c : ℝ),
+  Bisection.IsLocalRule r rule →
+    Bisection.cutProbability rule ≤ ν →
+      Bisection.bias rule ≤ θ → 0 < ν → ν ≤ 1 → 1 < c → c < 1 + (1 - 2 * θ) / (3 * ν) → FiveNGates.Reaches c
+'FiveNGates.by_hand' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.ByHand : Prop :=
+FiveNGates.Reaches 4.56
+'FiveNGates.extractors_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.ExtractorsExist : Prop :=
+∀ (n : ℕ),
+  2 ≤ n →
+    ∃ g,
+      FiveNGates.IsSumsetExtractor g (30 * Real.logb 2 ↑n) (1 / ↑n) ∧
+        (2 ^ 524900 ≤ n → FiveNGates.IsSumsetExtractor g (↑n / 10 ^ 9) (1 / ↑n))
+'FiveNGates.from_the_best_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.FromTheBestRule : Prop :=
+Bisection.StarsAndPairs →
+  FiveNGates.ExtractorsNeedManyGates ∧
+    FiveNGates.SmallCircuitsDecompose ∧
+      FiveNGates.ByComputer ∧ FiveNGates.ExtractorLanguagesAreHard ∧ FiveNGates.HardLanguageInP
+'FiveNGates.extractors_need_many_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.ExtractorsNeedManyGates : Prop :=
+∀ (n : ℕ),
+  2 ^ 524900 ≤ n →
+    ∀ (g : FiveNGates.BitString n → Complexity.F2) (δ : ℝ),
+      FiveNGates.IsSumsetExtractor g (↑n / 10 ^ 9) δ →
+        ∀ (f : FiveNGates.BitString n → Complexity.F2),
+          Complexity.HasCirc f ⌊5.23 * ↑n⌋₊ → FiveNGates.agreement f g ≤ 1 / 2 + δ + 2 ^ (-√↑n)
+'FiveNGates.small_circuits_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.SmallCircuitsDecompose : Prop :=
+∀ (n : ℕ),
+  2 ^ 524900 ≤ n →
+    ∀ (f : FiveNGates.BitString n → Complexity.F2),
+      Complexity.HasCirc f ⌊5.23 * ↑n⌋₊ → FiveNGates.HasSumsetDecomposition f (1 / 10 ^ 9)
+'FiveNGates.by_computer' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.ByComputer : Prop :=
+FiveNGates.Reaches 5.16
+'FiveNGates.extractor_languages_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.ExtractorLanguagesAreHard : Prop :=
+∀ (L : Complexity.Lang), FiveNGates.IsExtractorLanguage L → FiveNGates.IsHard L 5.23
+'FiveNGates.hard_language_in_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiveNGates.HardLanguageInP : Prop :=
+FiveNGates.ChattopadhyayLiao → ∃ L ∈ Complexity.P, FiveNGates.IsHard L 5.23

@@ -1,0 +1,104 @@
+# lean exit status 0
+# theorems asked: 10
+'Mod2Mod3.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.MainTheorem : Prop :=
+∀ (m : ℕ → ℕ) (C : ℕ) (ε : ℝ),
+  0 < ε →
+    (∀ᶠ (n : ℕ) in Filter.atTop, m n ≤ C * n) →
+      (∀ᶠ (n : ℕ) in Filter.atTop,
+          Cryptography.WeakPRF (Mod2Mod3.darkMatter (m n) n) ⌊2 ^ (ε * ↑n)⌋₊ ⌊2 ^ (ε * ↑n)⌋₊ (1 / 2)) →
+        ∃ β > 1, BlockCiphers.Standard.PKE β
+'Mod2Mod3.beyond_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.BeyondPolynomial : Prop :=
+∀ β > 1, BlockCiphers.Standard.PKE β → Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'Mod2Mod3.from_the_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.FromTheConjecture : Prop :=
+∃ β > 1,
+  ∀ (c : ℕ) (L : Set ℕ) (m n : ℕ → ℕ),
+    Mod2Mod3.HasNoLongGaps L →
+      (∀ᶠ (l : ℕ) in Filter.atTop, l ∈ L → l ≤ c * n l ∧ n l ≤ c * l ∧ m l ≤ c * l) →
+        (∀ᶠ (l : ℕ) in Filter.atTop,
+            l ∈ L → Cryptography.WeakPRF (Mod2Mod3.darkMatter (m l) (n l)) (2 ^ (l / c)) (2 ^ (l / c)) (1 / 2)) →
+          BlockCiphers.Standard.PKE β
+'Mod2Mod3.from_unpredictability' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.FromUnpredictability : Prop :=
+∃ s₀,
+  11 / 12 ≤ s₀ ∧
+    s₀ < 1 ∧
+      ∀ (s : ℝ) (m : ℕ → ℕ),
+        s₀ < s →
+          s < 1 →
+            (∀ᶠ (n : ℕ) in Filter.atTop, ↑(m n) ≤ ↑n ^ (11 / 6)) →
+              Mod2Mod3.HardToPredict (fun n => Mod2Mod3.darkMatter (m n) n) (fun n => {unif (Cryptography.Str n)}) s →
+                ∀ β < s / s₀, BlockCiphers.Standard.PKE β
+'Mod2Mod3.gap_for_a_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.GapForASquare : Prop :=
+round (1000 * Mod2Mod3.entropyAtOurCorner (unif (Fin 4 → Mod2Mod3.F3))) = 697 ∧
+  round (1000 * Mod2Mod3.entropyAtOurCorner ((unif (Fin 4 → Mod2Mod3.F3)).cond fun φ => φ 0 - φ 1 + φ 2 - φ 3 = 0)) =
+    685
+'Mod2Mod3.hint_problem_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.HintProblemIsHard : Prop :=
+∃ C,
+  ∀ (s : ℝ) (m : ℕ → ℕ),
+    s < 1 →
+      (∀ᶠ (n : ℕ) in Filter.atTop, n ≤ m n) →
+        Mod2Mod3.HardToPredict (fun n => Mod2Mod3.darkMatter (m n) n) (fun n => {unif (Cryptography.Str n)}) s →
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∀ (y L : ℕ), ↑C * √↑(m n) ≤ ↑y → y ≤ L → ↑C * ↑L ≤ ↑n ^ s → Mod2Mod3.HintIsHard y L
+'Mod2Mod3.from_shallow_weak_prf' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.FromShallowWeakPRF : Prop :=
+∀ (d : ℕ),
+  ∃ s₀ < 1,
+    ∀ s > s₀,
+      ∀ (F : (n : ℕ) → Cryptography.Str n → Cryptography.Str n → Complexity.F2),
+        (∀ᶠ (n : ℕ) in Filter.atTop, Mod2Mod3.HasDepth (Function.uncurry (F n)) (d * Nat.log 2 n)) →
+          (∀ᶠ (n : ℕ) in Filter.atTop,
+              Cryptography.WeakPRF (F n) (Mod2Mod3.sizeBound s n) (Mod2Mod3.sizeBound s n) (1 / 4)) →
+            ∃ β > 1, BlockCiphers.Standard.PKE β
+'Mod2Mod3.from_short_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.FromShortKeys : Prop :=
+∀ (r c : ℕ),
+  ∃ s₀,
+    11 / 12 ≤ s₀ ∧
+      s₀ < 1 ∧
+        ∀ (s : ℝ),
+          s₀ < s →
+            s < 1 →
+              ∀ (p : ℕ → ℕ) (F : (n : ℕ) → Cryptography.Str n → Cryptography.Str (p n) → Complexity.F2),
+                (∀ᶠ (n : ℕ) in Filter.atTop,
+                    p n ≤ n ^ c ∧ Mod2Mod3.Layered (Function.uncurry (F n)) r (n ^ c) ⌈↑n ^ (1 / 12)⌉₊) →
+                  Mod2Mod3.HardToPredict F (fun x => Set.univ) s → ∀ β < s / s₀, BlockCiphers.Standard.PKE β
+'Mod2Mod3.from_block_cipher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.FromBlockCipher : Prop :=
+∀ (d : ℕ),
+  ∃ s₀,
+    11 / 12 ≤ s₀ ∧
+      s₀ < 1 ∧
+        ∀ (s : ℝ),
+          s₀ < s →
+            s < 1 →
+              ∀ (L : Set ℕ) (ℓ : ℕ → ℕ)
+                (E : (n : ℕ) → Cryptography.Str (ℓ n) → Cryptography.Str n → Cryptography.Str n),
+                Mod2Mod3.HasNoLongGaps L →
+                  (∀ δ > 0, ∀ᶠ (n : ℕ) in Filter.atTop, n ∈ L → ↑(ℓ n) ≤ ↑n ^ (1 + δ)) →
+                    (∀ᶠ (n : ℕ) in Filter.atTop,
+                        n ∈ L →
+                          ∀ (i : Fin n), Mod2Mod3.HasDepth (fun kx => Function.uncurry (E n) kx i) (d * Nat.log 2 n)) →
+                      (∀ᶠ (n : ℕ) in Filter.atTop,
+                          n ∈ L →
+                            ¬Mod2Mod3.Predictable (E n) {unif (Cryptography.Str n)} (Mod2Mod3.sizeBound s n)
+                                (1 / 100)) →
+                        ∀ β < s / s₀, BlockCiphers.Standard.PKE β
+'Mod2Mod3.from_secret_key_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Mod2Mod3.FromSecretKeyEncryption : Prop :=
+∀ (d : ℕ),
+  ∃ s₀,
+    11 / 12 ≤ s₀ ∧
+      s₀ < 1 ∧
+        ∀ (s : ℝ),
+          s₀ < s →
+            s < 1 →
+              (∀ᶠ (n : ℕ) in Filter.atTop,
+                  ∃ c S,
+                    Mod2Mod3.HasDepth (Function.uncurry S.dec) (d * Nat.log 2 n) ∧ S.Secure (Mod2Mod3.sizeBound s n)) →
+                ∀ β < s / s₀, BlockCiphers.Standard.PKE β

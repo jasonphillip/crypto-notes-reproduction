@@ -1,0 +1,153 @@
+# 2026-12-23T01:51:52Z  check.py ram-time-in-less-space  JOBS=4
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK RamSpace.Background.Attribute 4s
+OK Shared.Complexity.Definitions.WordMachine 3s
+OK RamSpace.Background.Compile.Stacks 5s
+OK RamSpace.Background.Terms 5s
+OK RamSpace.Definitions 5s
+OK Shared.Complexity.WordRAM.Language 6s
+OK RamSpace.LogarithmicCost.Trie 5s
+OK RamSpace.Background.Numbering 6s
+OK RamSpace.AnyOperations.Statement 5s
+OK RamSpace.Polynomials 6s
+OK RamSpace.Background.Calculus 5s
+OK RamSpace.Background.Compile.Counters 9s
+OK RamSpace.Background.Procedures 3s
+OK RamSpace.Background.Tactic 4s
+OK RamSpace.Algorithm 3s
+OK RamSpace.Estimates 7s
+OK RamSpace.Background.Compile 5s
+OK RamSpace.Correctness 4s
+OK RamSpace.Background.Arithmetic 5s
+OK RamSpace.IndexTapes.Statement 4s
+OK RamSpace.Statements 3s
+OK RamSpace.GridTapes.Statement 3s
+OK RamSpace.Background.Data 3s
+OK Shared.Complexity.WordRAM.Basic 3s
+OK RamSpace.LogarithmicCost.Statement 3s
+OK RamSpace.Background.Recursion.Unions 3s
+OK RamSpace.LogarithmicCost.Primitives 7s
+OK RamSpace.Background.Strings 5s
+OK Shared.Complexity.WordRAM.CompileExpr 6s
+OK RamSpace.LogarithmicCost.Arithmetic 5s
+OK RamSpace.Oracle 5s
+OK RamSpace.Background.Machines 3s
+OK RamSpace.Background.Recursion.Flowcharts 10s
+OK RamSpace.Background.Universal.Step 4s
+OK RamSpace.Programs.Scripts 4s
+OK RamSpace.Programs.Operations 3s
+OK RamSpace.Background.Recursion.Stack 3s
+OK RamSpace.Programs.Processor 3s
+OK Shared.Algebra.Primes.Factorization 3s
+OK RamSpace.Background.Universal.Description 7s
+OK RamSpace.Background.Recursion 5s
+OK RamSpace.Programs.Packing 5s
+OK Shared.Algebra.Primes.Bertrand 6s
+OK RamSpace.Background.Universal 5s
+OK RamSpace.Programs 3s
+OK RamSpace.Background.Numerals 2s
+OK RamSpace.Background.Printing 3s
+OK RamSpace.Space 8s
+OK RamSpace.Trials 3s
+OK RamSpace.AnyOperations.Operations 3s
+OK RamSpace.LogarithmicCost.Interpreter 7s
+OK RamSpace.IndexTapes.FreeHeads 4s
+OK RamSpace.Languages 4s
+OK RamSpace.Programs.Output 3s
+OK RamSpace.Table 4s
+OK RamSpace.IndexTapes.Residues 6s
+OK RamSpace.LowerBound 5s
+OK RamSpace.GridTapes 5s
+OK RamSpace.Time 4s
+OK RamSpace.Hierarchy 3s
+OK RamSpace.AnyOperations 3s
+OK RamSpace.Corollaries 3s
+OK RamSpace.IndexTapes.HighFirst 8s
+OK RamSpace.LogarithmicCost 5s
+OK RamSpace.IndexTapes.Primes 3s
+OK RamSpace.IndexTapes 4s
+OK RamSpace.Examples 24s
+OK RamSpace.AnyOperations.Example 4s
+OK RamSpace 2s
+built 116 of 116 modules
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.LinearAlgebra.Definitions.Growth 2s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 6s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.WordMachine 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK RamSpace.Definitions 4s
+OK RamSpace.AnyOperations.Statement 4s
+OK RamSpace.Statements 4s
+OK RamSpace.IndexTapes.Statement 4s
+OK RamSpace.LogarithmicCost.Statement 4s
+OK RamSpace.GridTapes.Statement 4s
+built 15 of 15 modules
+TRUSTED 6 files, 597 lines
+LIBRARY 9 files, 864 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS RamSpace.simulation : RamSpace.Simulation (1229 declarations replayed)
+PASS RamSpace.logarithmic_words : RamSpace.LogarithmicWords (14 declarations replayed)
+PASS RamSpace.lower_bound : RamSpace.LowerBound (68 declarations replayed)
+PASS RamSpace.oracle_simulation : RamSpace.OracleSimulation (26 declarations replayed)
+PASS RamSpace.programs_are_rams : RamSpace.ProgramsAreRAMs (221 declarations replayed)
+PASS RamSpace.program_simulation : RamSpace.ProgramSimulation (11 declarations replayed)
+PASS RamSpace.program_logarithmic_words : RamSpace.ProgramLogarithmicWords (14 declarations replayed)
+PASS RamSpace.program_lower_bound : RamSpace.ProgramLowerBound (2 declarations replayed)
+PASS RamSpace.random_access_simulation : RamSpace.RandomAccessSimulation (567 declarations replayed)
+PASS RamSpace.random_access_lower_bound : RamSpace.RandomAccessLowerBound (9 declarations replayed)
+PASS RamSpace.LogarithmicCost.simulation : RamSpace.LogarithmicCost.Simulation (647 declarations replayed)
+PASS RamSpace.LogarithmicCost.lower_bound : RamSpace.LogarithmicCost.LowerBound (2 declarations replayed)
+PASS RamSpace.grid_simulation : RamSpace.GridSimulation (74 declarations replayed)
+PASS RamSpace.costly_operations : RamSpace.CostlyOperations (0 declarations replayed)
+PASS RamSpace.polynomial_operations : RamSpace.PolynomialOperations (6 declarations replayed)
+PASS RamSpace.exponential_time : RamSpace.ExponentialTime (35 declarations replayed)
+PASS RamSpace.AnyOperations.is_ram : RamSpace.AnyOperations.IsRAM (49 declarations replayed)
+PASS RamSpace.AnyOperations.simulation : RamSpace.AnyOperations.Simulation (2 declarations replayed)
+PASS RamSpace.AnyOperations.lower_bound : RamSpace.AnyOperations.LowerBound (4 declarations replayed)
+PASS RamSpace.AnyOperations.function_simulation : RamSpace.AnyOperations.FunctionSimulation (36 declarations replayed)
+PROOF-ONLY RamSpace.memoryTest_history [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.degree_memoryTest [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.weight_history [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.extend_history [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.degree_extend [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.sum_over_pads [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.cell_returns [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.evaluate_adds [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.call_adds [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.state_returns [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.bookmarks_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.Context.Oracle.state_in_cube [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.Universal.eq_of_universal [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.Universal.exists_budget [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.diagonal_hard [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.diagonal_notMem_DSPACE [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.RandomAccessTM.most_primes_separate (2 declarations replayed)
+PROOF-ONLY RamSpace.RandomAccessTM.nth_prime_le (2 declarations replayed)
+PROOF-ONLY RamSpace.RandomAccessTM.most_faithful [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamSpace.parityProgram_decides [2 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY RamSpace.exists_ram_decides_parity [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RamSpace.exists_fast_ram [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RamSpace.exists_ram_one_step (1 declarations replayed)
+PROOF-ONLY RamSpace.exists_ram_undecidable (6 declarations replayed)
+PROOF-ONLY RamSpace.RAM.Decides.unique (1 declarations replayed)
+PROOF-ONLY RamSpace.spaceConstructible_log (0 declarations replayed)
+PROOF-ONLY RamSpace.RandomAccessTM.index_blank (8 declarations replayed)
+PROOF-ONLY RamSpace.jumper_decides [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY RamSpace.jumper_needs_four_steps [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RamSpace.orderedJumper_decides [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RamSpace.indexer_reads [1 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY RamSpace.exists_randomAccessTM_of_mem_DTIME (31 declarations replayed)
+PROOF-ONLY RamSpace.cornerer_decides [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY RamSpace.LogarithmicCost.parityProgram_decides [2 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY RamSpace.LogarithmicCost.lookupProgram_decides [1 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY RamSpace.LogarithmicCost.time_double (1 declarations replayed)
+PROOF-ONLY RamSpace.AnyOperations.parityComputer_decides [40 declarations outside the trusted modules] (23 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 5a2feef28714a64f passed

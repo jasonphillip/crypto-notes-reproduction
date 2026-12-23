@@ -1,0 +1,148 @@
+# 2026-12-23T01:50:12Z  check.py tanner-codes-constant-rate  JOBS=4
+OK Shared.Algebra.Graphs.Defs 2s
+OK Tanner.Series.Excess 3s
+OK Tanner.Definitions 3s
+OK Shared.Algebra.Graphs.Basic 3s
+OK Shared.Algebra.MvPolynomial.Multiplicity 6s
+OK Shared.Algebra.Graphs.MultigraphDefs 3s
+OK Tanner.Hypergraph 3s
+OK Shared.Algebra.Graphs.Walks 3s
+OK Tanner.Line.FixedPoints 4s
+OK Tanner.Series.Jets 3s
+OK Tanner.Distance.Volume 4s
+OK Tanner.Series.Taylor 3s
+OK Tanner.Distance.Coverings 3s
+OK Shared.Algebra.Graphs.Multigraph 5s
+OK Tanner.SquareZero 7s
+OK Shared.Algebra.Polynomial.Taylor 3s
+OK Shared.Algebra.Graphs.Forests 3s
+OK Tanner.Series.Products 3s
+OK Tanner.Line.SmallOrbit 4s
+OK Tanner.Distance.ManyExpansions 5s
+OK Tanner.Distance.Columns 4s
+OK Tanner.Series.Telescope 4s
+OK Tanner.Line.Action 5s
+OK Tanner.Statements 3s
+OK Shared.Algebra.Graphs.Cycles 4s
+OK Tanner.Truncated 4s
+OK Tanner.Distance.OneMoreOrder 3s
+OK Tanner.Line.Translations 6s
+OK Tanner.Series 5s
+OK Tanner.Twists.Periodic 4s
+OK Tanner.Twists.Classes 4s
+OK Tanner.Twists.Digits 3s
+OK Tanner.Rate.Root 4s
+OK Tanner.Distance.AllOrders 3s
+OK Tanner.Girth.Words 3s
+OK Tanner.Line.Dickson 3s
+OK Tanner.Rate.Fixed 3s
+OK Tanner.Rate.Offsets 3s
+OK Tanner.Rate.Box 3s
+OK Tanner.Distance.ExpanderCodes 3s
+OK Shared.Algebra.MvPolynomial.Homogeneous 3s
+OK Tanner.Twists.LocalCodes 4s
+OK Tanner.Twists.Link 4s
+OK Tanner.Twists.Group 4s
+OK Tanner.Rate 3s
+OK Tanner.Line.Graphs 5s
+OK Tanner.Distance 4s
+OK Shared.Algebra.MvPolynomial.Determinant 3s
+OK Tanner.Girth.Group 6s
+OK Tanner.Girth.Hereditary 3s
+OK Tanner.Twists.LeadingMonomial 4s
+OK Tanner.Twists.Minors 5s
+OK Tanner.Line 3s
+OK Tanner.Twists.Cosets 3s
+OK Tanner.LowDensity 3s
+OK Tanner.Twists.Garland 5s
+OK Tanner.Girth 3s
+OK Tanner.Products 3s
+OK Tanner.Twists.Filtration 4s
+OK Tanner.Twists.Covering 4s
+OK Tanner.Examples 5s
+OK Tanner.Twists.NonzeroSum 6s
+OK Tanner.Twists.Translates 7s
+OK Tanner.Twists.Order 4s
+OK Tanner.CosetComplex 3s
+OK Tanner.Twists.Expansion 5s
+OK Tanner.Twists.Code 3s
+OK Tanner.Twists 3s
+OK Tanner.Main 2s
+built 86 of 86 modules
+OK Shared.Algebra.Hamming 3s
+OK Shared.Algebra.Codes.Defs 3s
+OK Tanner.Definitions 5s
+OK Tanner.Statements 3s
+built 4 of 4 modules
+TRUSTED 2 files, 398 lines
+LIBRARY 2 files, 182 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS Tanner.code_on_projective_line : Tanner.CodeOnProjectiveLine (501 declarations replayed)
+PASS Tanner.code_on_regular_graph : Tanner.CodeOnRegularGraph (7 declarations replayed)
+PASS Tanner.arbitrarily_large : Tanner.ArbitrarilyLarge (4 declarations replayed)
+PASS Tanner.codewords_multiply : Tanner.CodewordsMultiply (5 declarations replayed)
+PASS Tanner.short_parity_checks : Tanner.ShortParityChecks (30 declarations replayed)
+PASS Tanner.products_on_projective_line : Tanner.ProductsOnProjectiveLine (6 declarations replayed)
+PASS Tanner.good_products : Tanner.GoodProducts (5 declarations replayed)
+PASS Tanner.offset_bounds : Tanner.OffsetBounds (7 declarations replayed)
+PASS Tanner.rate_bound : Tanner.RateBound (0 declarations replayed)
+PASS Tanner.rate_bound_equal_factors : Tanner.RateBoundEqualFactors (3 declarations replayed)
+PASS Tanner.codewords_on_cover : Tanner.CodewordsOnCover (0 declarations replayed)
+PASS Tanner.graphs_expand : Tanner.GraphsExpand (0 declarations replayed)
+PASS Tanner.distance_bound : Tanner.DistanceBound (0 declarations replayed)
+PASS Tanner.hereditary_rate : Tanner.HereditaryRate (48 declarations replayed)
+PASS Tanner.logarithmic_girth : Tanner.LogarithmicGirth (79 declarations replayed)
+PASS Tanner.rate_upper_bound : Tanner.RateUpperBound (5 declarations replayed)
+PASS Tanner.rate_on_coset_complex : Tanner.RateOnCosetComplex (24 declarations replayed)
+PASS Tanner.products_of_twists : Tanner.ProductsOfTwists (474 declarations replayed)
+PROOF-ONLY Tanner.mem_code_iff_polynomial (4 declarations replayed)
+PROOF-ONLY Tanner.prod_eq_span (0 declarations replayed)
+PROOF-ONLY Tanner.isSquareZero_of_matrices (1 declarations replayed)
+PROOF-ONLY Tanner.vertex_twisted (1 declarations replayed)
+PROOF-ONLY Tanner.twist_shares_the_price (1 declarations replayed)
+PROOF-ONLY Tanner.hasHereditaryRate_iff (2 declarations replayed)
+PROOF-ONLY Tanner.mem_frobeniusTwist_iff (1 declarations replayed)
+PROOF-ONLY Tanner.example_of_figure (2 declarations replayed)
+PROOF-ONLY Tanner.exists_good_products (2 declarations replayed)
+PROOF-ONLY Tanner.example_with_three_parts (4 declarations replayed)
+PROOF-ONLY Tanner.adjoin_cube_eq_top (1 declarations replayed)
+PROOF-ONLY Tanner.untwisted_le_one (7 declarations replayed)
+PROOF-ONLY Tanner.twist_carries_the_rate (2 declarations replayed)
+PROOF-ONLY Tanner.card_le_of_isLowDensity (2 declarations replayed)
+PROOF-ONLY Tanner.reedSolomon_mul_twist (1 declarations replayed)
+PROOF-ONLY Tanner.rows_isRegular [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Tanner.not_connected_rows [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Tanner.egirth_rows_le [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Tanner.le_of_expands_rows [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Tanner.le_of_relDistance_rows [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Tanner.projectiveLineCode_eq [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Series.jet_W [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Series.translate_W [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Series.excess_W [4 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Tanner.Series.coeff_translate_W [4 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY Tanner.IsSquareZero.hasTaylor [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.SL₂.eq_top_of_steps_mem (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.mem_group_iff [13 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Tanner.Twists.mem_centralTerm_iff [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.card_group [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.occurs_of_traceless [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.hasLeadingPart_zero_iff [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.HasLeadingPart.mul [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.HasLeadingPart.commutator [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.HasLeadingPart.traceless [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.Saturated.joinedIn_coset [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.Covering.large_of_nearlyFills [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.Saturated.connected [15 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Tanner.Twists.mixing [12 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Tanner.Twists.Saturated.large [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.exists_sharesRuns [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.SharesRuns.of_le [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Tanner.Twists.product_localCode_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.relDistance_product_localCode [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.exists_independent_translates [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Tanner.Twists.le_rate_code [16 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3641bbf994f44166 passed

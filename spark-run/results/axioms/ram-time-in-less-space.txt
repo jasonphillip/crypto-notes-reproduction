@@ -1,0 +1,132 @@
+# lean exit status 0
+# theorems asked: 20
+'RamSpace.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.Simulation : Prop :=
+∀ (R : RamSpace.RAM) (K : Complexity.Lang) (t : ℕ → ℕ),
+  RamSpace.SpaceConstructible R.w → R.Decides K t → K ∈ Complexity.DSPACE fun n => RamSpace.spaceBound (t n) (R.w n)
+'RamSpace.logarithmic_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.LogarithmicWords : Prop :=
+∀ (R : RamSpace.RAM) (K : Complexity.Lang) (t : ℕ → ℕ),
+  RamSpace.SpaceConstructible R.w →
+    R.Decides K t →
+      (∃ c, ∀ (n : ℕ), R.w n ≤ c * (t n).log2 + c) →
+        K ∈ Complexity.DSPACE fun n => ⌈↑(t n) ^ (2 / 3) * Real.logb 2 ↑(t n) ^ 2⌉₊
+'RamSpace.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.LowerBound : Prop :=
+∃ K ∈ Complexity.DSPACE fun n => n,
+  ∀ (R : RamSpace.RAM) (t : ℕ → ℕ) (ε : ℝ),
+    0 < ε →
+      Shared.ExponentAtMost R.w 0 → ((fun n => ↑(t n)) =O[Filter.atTop] fun n => ↑n ^ (3 / 2 - ε)) → ¬R.Decides K t
+'RamSpace.oracle_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.OracleSimulation : Prop :=
+∃ T c,
+  ∀ (t w : ℕ) (M : RamSpace.Machine w),
+    1 ≤ t →
+      2 ≤ w →
+        RamSpace.OutputsInSpace T (RamSpace.binary t ++ RamSpace.binary w ++ M.table) (RamSpace.wordBits (M.state t))
+          (c * RamSpace.spaceBound t w)
+'RamSpace.programs_are_rams' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.ProgramsAreRAMs : Prop :=
+∀ (p : Complexity.WordRAM.Program) (format : RamSpace.InputFormat),
+  ∃ c,
+    ∀ (w : ℕ → ℕ) (K : Complexity.Lang) (t : ℕ → ℕ),
+      RamSpace.ProgramDecides p format w K t → ∃ R, (∀ (n : ℕ), R.w n = c * w n) ∧ R.Decides K t
+'RamSpace.program_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.ProgramSimulation : Prop :=
+∀ (p : Complexity.WordRAM.Program) (format : RamSpace.InputFormat) (w : ℕ → ℕ) (K : Complexity.Lang) (t : ℕ → ℕ),
+  RamSpace.SpaceConstructible w →
+    RamSpace.ProgramDecides p format w K t → K ∈ Complexity.DSPACE fun n => RamSpace.spaceBound (t n) (w n)
+'RamSpace.program_logarithmic_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.ProgramLogarithmicWords : Prop :=
+∀ (M : Complexity.WordRAM.Machine) (K : Complexity.Lang) (t : ℕ → ℕ),
+  (∀ (n : ℕ), n ≤ t n) →
+    (∀ (x : List Bool), M.Outputs (List.map Bool.toNat x) [(decide (x ∈ K)).toNat] (t x.length)) →
+      K ∈ Complexity.DSPACE fun n => ⌈↑(t n) ^ (2 / 3) * Real.logb 2 ↑(t n) ^ 2⌉₊
+'RamSpace.program_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.ProgramLowerBound : Prop :=
+∃ K ∈ Complexity.DSPACE fun n => n,
+  ∀ (p : Complexity.WordRAM.Program) (format : RamSpace.InputFormat) (w t : ℕ → ℕ) (ε : ℝ),
+    0 < ε →
+      Shared.ExponentAtMost w 0 →
+        ((fun n => ↑(t n)) =O[Filter.atTop] fun n => ↑n ^ (3 / 2 - ε)) → ¬RamSpace.ProgramDecides p format w K t
+'RamSpace.random_access_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.RandomAccessSimulation : Prop :=
+∀ (T : RamSpace.RandomAccessTM) (K : Complexity.Lang) (t : ℕ → ℕ),
+  (∀ (n : ℕ), n ≤ t n) → T.Decides K t → K ∈ Complexity.DSPACE fun n => ⌈↑(t n) ^ (2 / 3) * Real.logb 2 ↑(t n) ^ 2⌉₊
+'RamSpace.random_access_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.RandomAccessLowerBound : Prop :=
+∃ K ∈ Complexity.DSPACE fun n => n,
+  ∀ (T : RamSpace.RandomAccessTM) (t : ℕ → ℕ) (ε : ℝ),
+    0 < ε → ((fun n => ↑(t n)) =O[Filter.atTop] fun n => ↑n ^ (3 / 2 - ε)) → ¬T.Decides K t
+'RamSpace.LogarithmicCost.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.LogarithmicCost.Simulation : Prop :=
+∀ (p : List RamSpace.LogarithmicCost.Instruction) (K : Complexity.Lang) (t : ℕ → ℕ),
+  (∀ (n : ℕ), n ≤ t n) →
+    RamSpace.LogarithmicCost.Decides p K t → K ∈ Complexity.DSPACE fun n => ⌈↑(t n) ^ (2 / 3) * Real.logb 2 ↑(t n) ^ 2⌉₊
+'RamSpace.LogarithmicCost.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.LogarithmicCost.LowerBound : Prop :=
+∃ K ∈ Complexity.DSPACE fun n => n,
+  ∀ (p : List RamSpace.LogarithmicCost.Instruction) (t : ℕ → ℕ) (ε : ℝ),
+    0 < ε → ((fun n => ↑(t n)) =O[Filter.atTop] fun n => ↑n ^ (3 / 2 - ε)) → ¬RamSpace.LogarithmicCost.Decides p K t
+'RamSpace.grid_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.GridSimulation : Prop :=
+∀ (T : RamSpace.GridTM) (K : Complexity.Lang) (t : ℕ → ℕ),
+  (∀ (n : ℕ), n ≤ t n) → T.Decides K t → K ∈ Complexity.DSPACE fun n => ⌈↑(t n) ^ (2 / 3) * Real.logb 2 ↑(t n) ^ 2⌉₊
+'RamSpace.costly_operations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.CostlyOperations : Prop :=
+∀ (w σ : ℕ → ℕ) (M : (x : List Bool) → RamSpace.Machine (w x.length)) (T : Complexity.TuringMachine)
+  (K : Complexity.Lang) (t : ℕ → ℕ),
+  (∀ (n : ℕ), 2 ≤ w n) →
+    (∀ (n : ℕ), n ≤ 2 ^ w n) →
+      RamSpace.SpaceConstructible w →
+        (∀ (x : List Bool) (k : Fin 6) (u v : RamSpace.Word (w x.length)),
+            RamSpace.OutputsInSpace T (RamSpace.query k u v ++ x) (RamSpace.wordBits ((M x).answer k u v))
+              (σ x.length)) →
+          (∀ (x : List Bool), (M x).HaltsWith (decide (x ∈ K)) (t x.length)) →
+            K ∈ Complexity.DSPACE fun n => RamSpace.spaceBound (t n) (w n) + σ n
+'RamSpace.polynomial_operations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.PolynomialOperations : Prop :=
+∀ (w : ℕ → ℕ) (M : (x : List Bool) → RamSpace.Machine (w x.length)) (T : Complexity.TuringMachine) (K : Complexity.Lang)
+  (t : ℕ → ℕ) (k : ℕ),
+  (∀ (n : ℕ), 2 ≤ w n) →
+    (∀ (n : ℕ), n ≤ 2 ^ w n) →
+      RamSpace.SpaceConstructible w →
+        (∃ c, ∀ (n : ℕ), w n ≤ c * (t n).log2 + c) →
+          (∀ (x : List Bool) (j : Fin 6) (u v : RamSpace.Word (w x.length)),
+              RamSpace.OutputsInSpace T (RamSpace.query j u v ++ x) (RamSpace.wordBits ((M x).answer j u v))
+                (w x.length ^ k)) →
+            (∀ (x : List Bool), (M x).HaltsWith (decide (x ∈ K)) (t x.length)) →
+              K ∈ Complexity.DSPACE fun n => ⌈↑(t n) ^ (2 / 3) * Real.logb 2 ↑(t n) ^ 2⌉₊
+'RamSpace.exponential_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.ExponentialTime : Prop :=
+∀ (R : RamSpace.RAM) (K : Complexity.Lang) (t : ℕ → ℕ),
+  RamSpace.SpaceConstructible R.w →
+    R.Decides K t →
+      ∃ T c,
+        ∀ (x : List Bool),
+          have S := c * RamSpace.spaceBound (t x.length) (R.w x.length);
+          T.UsesSpace x S ∧ T.Outputs x [decide (x ∈ K)] (2 ^ S)
+'RamSpace.AnyOperations.is_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.AnyOperations.IsRAM : Prop :=
+∀ (C : RamSpace.AnyOperations.Computer),
+  ∃ R c, (∀ (n : ℕ), R.w n = c * C.w n) ∧ ∀ (K : Complexity.Lang) (t : ℕ → ℕ), C.Decides K t → R.Decides K t
+'RamSpace.AnyOperations.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.AnyOperations.Simulation : Prop :=
+∀ (C : RamSpace.AnyOperations.Computer) (K : Complexity.Lang) (t : ℕ → ℕ),
+  RamSpace.SpaceConstructible C.w → C.Decides K t → K ∈ Complexity.DSPACE fun n => RamSpace.spaceBound (t n) (C.w n)
+'RamSpace.AnyOperations.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.AnyOperations.LowerBound : Prop :=
+∃ K ∈ Complexity.DSPACE fun n => n,
+  ∀ (C : RamSpace.AnyOperations.Computer) (t : ℕ → ℕ) (ε : ℝ),
+    0 < ε →
+      Shared.ExponentAtMost C.w 0 → ((fun n => ↑(t n)) =O[Filter.atTop] fun n => ↑n ^ (3 / 2 - ε)) → ¬C.Decides K t
+'RamSpace.AnyOperations.function_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamSpace.AnyOperations.FunctionSimulation : Prop :=
+∀ (C : RamSpace.AnyOperations.Computer),
+  RamSpace.SpaceConstructible C.w →
+    ∃ T c,
+      ∀ (x : List Bool) (y : List (RamSpace.Word (C.w x.length))) (t : ℕ),
+        1 ≤ t →
+          C.Outputs x y t →
+            RamSpace.OutputsInSpace T x (List.flatMap RamSpace.wordBits y)
+              (c * RamSpace.spaceBound t (C.w x.length) + c)

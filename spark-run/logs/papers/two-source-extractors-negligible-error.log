@@ -1,0 +1,131 @@
+# 2026-12-23T01:50:52Z  check.py two-source-extractors-negligible-error  JOBS=4
+OK Shared.Probability.Extractors.Definitions 3s
+OK Shared.Algebra.Fields.Subfields 4s
+OK TwoSource.FoldedCodes.Symbols 4s
+OK Shared.Probability.Extractors.WeakDesign 5s
+OK Shared.Probability.Extractors.UniformGiven 3s
+OK TwoSource.Definitions 2s
+OK Shared.Algebra.Fields.Cyclotomic 3s
+OK TwoSource.FoldedCodes.Field 3s
+OK Shared.Probability.Extractors.Basic 3s
+OK TwoSource.FoldedCodes.Time 3s
+OK TwoSource.FoldedCodes.Equations 5s
+OK TwoSource.Basic 3s
+OK Shared.Probability.Extractors.PolynomialHash 5s
+OK TwoSource.FoldedCodes 3s
+OK Shared.Probability.Extractors.NisanWigderson 3s
+OK TwoSource.CorrelationBreaker.Transcripts 3s
+OK TwoSource.CorrelationBreaker.Construction 4s
+OK TwoSource.Approximation 3s
+OK TwoSource.GoodSeeds.Definition 3s
+OK TwoSource.CorrelationBreaker.Extraction 4s
+OK Shared.Probability.Extractors.Trevisan 3s
+OK TwoSource.NorCircuits.Circuit 4s
+OK TwoSource.Condenser.Elections 5s
+OK TwoSource.CorrelationBreaker.LookAhead 4s
+OK TwoSource.Condenser.Counting 5s
+OK TwoSource.NorCircuits.Conjunctions 5s
+OK TwoSource.NorCircuits.Estimates 6s
+OK TwoSource.CorrelationBreaker 5s
+OK TwoSource.Seeded 5s
+OK TwoSource.Condenser.Guarantees 3s
+OK TwoSource.GoodSeeds.FixedSeeds 3s
+OK TwoSource.NorCircuits.InclusionExclusion 4s
+OK TwoSource.Condenser.BadLabels 3s
+OK TwoSource.NorCircuits.Means 6s
+OK TwoSource.GoodSeeds.Hashing 4s
+OK TwoSource.NorCircuits.Products 4s
+OK TwoSource.Condenser.Threshold 5s
+OK TwoSource.NorCircuits.FanIn 5s
+OK TwoSource.GoodSeeds 4s
+OK TwoSource.Condenser.Circuit 3s
+OK TwoSource.Condenser.Parameters 3s
+OK TwoSource.BiasedChoice 6s
+OK TwoSource.Condenser.Voters 5s
+OK TwoSource.Condenser.Strings 3s
+OK TwoSource.NorCircuits 4s
+OK TwoSource.Condenser.Admissible 4s
+OK TwoSource.Condenser.Family 3s
+OK TwoSource.NonMalleable.Partition 5s
+OK TwoSource.Condenser.Definition 5s
+OK TwoSource.Condenser.Components 4s
+OK TwoSource.NonMalleable.Copies 3s
+OK Shared.Probability.Extractors.Time 4s
+OK TwoSource.NonMalleable.JointResults 3s
+OK TwoSource.Condenser.Analysis 4s
+OK TwoSource.Threshold 5s
+OK TwoSource.Reduction 6s
+OK TwoSource.Condenser.Evaluation 6s
+OK TwoSource.NonMalleable 5s
+OK TwoSource.Seeded.Time 5s
+OK TwoSource.Condenser 4s
+OK TwoSource.NorCircuits.Time 5s
+OK Shared.Probability.Entropy.MinEntropy 5s
+OK TwoSource.GoodSeeds.Time 4s
+OK TwoSource.Statements 3s
+OK TwoSource.Extractors 8s
+OK TwoSource.OutputLength 6s
+OK TwoSource.Condenser.Time 16s
+OK TwoSource.Time 4s
+OK TwoSource.Main 4s
+OK TwoSource.MostStrings 5s
+OK TwoSource.Sanity 7s
+built 153 of 153 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Entropy.Definitions 4s
+OK Shared.Probability.Extractors.Definitions 3s
+OK TwoSource.Definitions 4s
+OK TwoSource.Statements 2s
+built 9 of 9 modules
+TRUSTED 2 files, 123 lines
+LIBRARY 7 files, 665 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS TwoSource.extractor : TwoSource.Extractor (2265 declarations replayed)
+PASS TwoSource.negligible_error : TwoSource.NegligibleError (8 declarations replayed)
+PASS TwoSource.non_malleable_extractor : TwoSource.NonMalleableExtractor (65 declarations replayed)
+PASS TwoSource.unbalanced_extractor : TwoSource.UnbalancedExtractor (4 declarations replayed)
+PASS TwoSource.extractor_for_most_strings : TwoSource.ExtractorForMostStrings (16 declarations replayed)
+PASS TwoSource.non_malleable_for_most_strings : TwoSource.NonMalleableForMostStrings (11 declarations replayed)
+PASS TwoSource.output_must_shrink : TwoSource.OutputMustShrink (30 declarations replayed)
+PROOF-ONLY TwoSource.rare_stays_rare (0 declarations replayed)
+PROOF-ONLY TwoSource.most_menus_work (0 declarations replayed)
+PROOF-ONLY TwoSource.uniformGiven_chosen [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY IsStrongExtractor.sampler (0 declarations replayed)
+PROOF-ONLY TwoSource.isStrongExtractor_seededExt [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.Approximated.correlation_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.reduction [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.isSimpleCondenser_condenser [97 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.twoExt_fixed [91 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.nmExt_fixed [94 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.NorCircuit.Admissible.fair [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.NorCircuit.Admissible.simple [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.pr_hash_eq_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.FlipFlop.Valid.isCorrelationBreaker [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.isCorrelationBreaker_advCB [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.mostSeedsGood_hCB [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.folded_distance [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.folded_list_recovery [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.Elections.Guarantees.few_badLabels [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.Elections.Guarantees.admissible [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.exists_partition [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoSource.threshold_le_rpow (0 declarations replayed)
+PROOF-ONLY TwoSource.IsExtractor.rectangles (1 declarations replayed)
+PROOF-ONLY TwoSource.one_source_fails (2 declarations replayed)
+PROOF-ONLY TwoSource.second_source_fails (3 declarations replayed)
+PROOF-ONLY TwoSource.low_entropy_fails (2 declarations replayed)
+PROOF-ONLY TwoSource.IsNonMalleable.isExtractor (1 declarations replayed)
+PROOF-ONLY TwoSource.isExtractor_innerProduct [1 declarations outside the trusted modules] (22 declarations replayed)
+PROOF-ONLY TwoSource.innerProduct_malleable [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TwoSource.extractor_at_every_power (2 declarations replayed)
+PROOF-ONLY TwoSource.non_malleable_at_every_power (2 declarations replayed)
+PROOF-ONLY TwoSource.exists_size (2 declarations replayed)
+PROOF-ONLY TwoSource.extractor_in_elementary_terms [1 declarations outside the trusted modules] (123 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 09a951e077be227f passed

@@ -1,0 +1,171 @@
+# 2026-12-23T01:55:52Z  check.py tight-krw-conjecture-false  JOBS=4
+OK Shared.Complexity.Definitions.BranchingProgram 0s
+OK Shared.Complexity.Definitions.Formula 0s
+OK KRW.Chains.RandomChoices 5s
+OK Shared.Complexity.Boolean.Counting 6s
+OK KRW.Definitions 6s
+OK Shared.Complexity.Definitions.BooleanMeasures 5s
+OK KRW.Formulas.Logarithms 4s
+OK Shared.Algebra.Graphs.Expanders 6s
+OK Shared.Probability.Duality.LinearProgram 12s
+OK Shared.Complexity.Boolean.Formula 5s
+OK KRW.Steps 5s
+OK KRW.Towers.Programs 3s
+OK Shared.Algebra.Codes.GilbertVarshamov 4s
+OK Shared.Complexity.LinearSize.FewEdges 3s
+OK KRW.Formulas.Cost 4s
+OK KRW.Chains.Sharing 3s
+OK Shared.ProofSystems.Communication 0s
+OK Shared.Probability.Duality.Minimax 3s
+OK Shared.Complexity.LinearSize.Expanders 5s
+OK Shared.Complexity.LinearSize.Tanner 4s
+OK Shared.Complexity.Boolean.Spira 4s
+OK KRW.Formulas.Calculus 5s
+OK KRW.Elementary.Depth 3s
+OK KRW.Elementary.Design 3s
+OK KRW.Formulas.Functions 4s
+OK Shared.Complexity.LinearSize.InnerCode 5s
+OK KRW.Formulas.Strings 4s
+OK KRW.Formulas.Counting 4s
+OK KRW.Formulas.Arithmetic 7s
+OK KRW.Formulas.Amplification 10s
+OK KRW.Towers.Basic 4s
+OK KRW.Formulas.Indistinguishable 5s
+OK KRW.Inversion.Basic 5s
+OK KRW.Certificates.Certifiable 3s
+OK KRW.Certificates.Quadratic 5s
+OK KRW.Towers.Growth 5s
+OK KRW.Inversion.AverageCase 5s
+OK KRW.Encryption.Scheme 3s
+OK KRW.Certificates.GrothSahai 4s
+OK KRW.Inversion.Systems 3s
+OK KRW.Certificates.Circuits 3s
+OK KRW.Encryption.Security 5s
+OK KRW.Encryption.Nesting 4s
+OK KRW.Certificates.ProofCost 3s
+OK KRW.Towers.CookMertz 4s
+OK KRW.Encryption.Opening 3s
+OK KRW.Inversion.Paths 3s
+OK KRW.Towers.Secure 3s
+OK KRW.Certificates.Fitting 4s
+OK KRW.Encryption.Evaluation 4s
+OK KRW.Outer.Lift 4s
+OK KRW.Certificates.Completeness 4s
+OK KRW.Certificates.TwoProofs 4s
+OK KRW.Certificates.RandomizedMaps 2s
+OK KRW.Towers.OneInversion 3s
+OK KRW.Chains.SparseParity 4s
+OK KRW.Logarithmic.Implications 5s
+OK KRW.Inversion.Step 3s
+OK KRW.Towers.Deep 3s
+OK KRW.Chains.Polynomial 5s
+OK KRW.Outer.Encrypted 5s
+OK KRW.Outer.Tower 3s
+OK KRW.Certificates.Tests 3s
+OK KRW.Certificates.Either 3s
+OK KRW.Chains.Khrapchenko 3s
+OK Shared.ProofSystems.Communication.KarchmerWigderson 0s
+OK Shared.ProofSystems.Communication.Rectangles 1s
+OK KRW.Chains.Basic 4s
+OK KRW.Certificates.Attacker 3s
+OK KRW.Outer.Balanced 5s
+OK KRW.Elementary.Function 3s
+OK KRW.Elementary.ExpanderCodes 4s
+OK KRW.Encryption.Validity 3s
+OK KRW.Formulas.HardInputs 3s
+OK KRW.Chains.LowerBound 4s
+OK KRW.Statements 5s
+OK KRW.Chains.UpperBound 5s
+OK KRW.Elementary.HardTable 6s
+OK KRW.Logarithmic.EveryInner 6s
+OK KRW.Logarithmic.SelfComposition 5s
+OK KRW.Sanity 6s
+OK KRW.Chains.Parameters 3s
+OK KRW.Elementary.Strong 3s
+OK KRW.Elementary.Explicit 7s
+OK KRW.Certificates.Classes 4s
+OK KRW.Inversion.Language 3s
+OK KRW.Tight 3s
+OK KRW.Logarithmic 3s
+OK KRW.Separation 4s
+OK KRW.Elementary.Monotone 6s
+OK KRW 3s
+built 226 of 226 modules
+OK Shared.Complexity.Definitions.Formula 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.ProofSystems.Communication 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK KRW.Definitions 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK KRW.Steps 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK KRW.Statements 4s
+built 13 of 13 modules
+TRUSTED 3 files, 426 lines
+LIBRARY 10 files, 963 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS KRW.every_outer_function_is_almost_free : KRW.EveryOuterFunctionIsAlmostFree (967 declarations replayed)
+PASS KRW.random_function_is_deep : KRW.RandomFunctionIsDeep (157 declarations replayed)
+PASS KRW.random_outer_function_falls_short : KRW.RandomOuterFunctionFallsShort (9 declarations replayed)
+PASS KRW.tight_forms_are_false : KRW.TightFormsAreFalse (3 declarations replayed)
+PASS KRW.any_logarithmic_loss : KRW.AnyLogarithmicLoss (1851 declarations replayed)
+PASS KRW.composed_with_itself : KRW.ComposedWithItself (5 declarations replayed)
+PASS KRW.weaker_hypotheses : KRW.WeakerHypotheses (28 declarations replayed)
+PASS KRW.larger_losses : KRW.LargerLosses (10 declarations replayed)
+PASS KRW.explicit_under_weak_conjecture : KRW.ExplicitUnderWeakConjecture (6 declarations replayed)
+PASS KRW.open_forms_separate : KRW.OpenFormsSeparate (104 declarations replayed)
+PASS KRW.weaker_hypotheses_separate : KRW.WeakerHypothesesSeparate (7 declarations replayed)
+PASS KRW.elementary_example : KRW.ElementaryExample (433 declarations replayed)
+PASS KRW.explicit_example : KRW.ExplicitExample (40 declarations replayed)
+PASS KRW.maximum_instead_of_sum : KRW.MaximumInsteadOfSum (90 declarations replayed)
+PASS KRW.inversion_is_at_most_quadratic : KRW.InversionIsAtMostQuadratic (3 declarations replayed)
+PASS KRW.opening_is_one_inversion : KRW.OpeningIsOneInversion (0 declarations replayed)
+PASS KRW.every_attack_inverts : KRW.EveryAttackInverts (0 declarations replayed)
+PASS KRW.tower_is_one_inversion : KRW.TowerIsOneInversion (3 declarations replayed)
+PASS KRW.conjecture_makes_inversion_deep : KRW.ConjectureMakesInversionDeep (6 declarations replayed)
+PASS KRW.chain_is_quick_to_check : KRW.ChainIsQuickToCheck (2 declarations replayed)
+PASS KRW.chain_is_slow_to_open : KRW.ChainIsSlowToOpen (0 declarations replayed)
+PASS KRW.maximum_on_chains : KRW.MaximumOnChains (0 declarations replayed)
+PROOF-ONLY KRW.conjecture_total_iff (1 declarations replayed)
+PROOF-ONLY KRW.between_max_and_sum (5 declarations replayed)
+PROOF-ONLY KRW.between_outer_and_sum (1 declarations replayed)
+PROOF-ONLY KRW.conjecture_with_linear_loss (2 declarations replayed)
+PROOF-ONLY KRW.Measure.exists_cost_eq [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.Measure.exists_extension (0 declarations replayed)
+PROOF-ONLY KRW.Puzzle.mem_recover [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.khrapchenko (1 declarations replayed)
+PROOF-ONLY KRW.nest [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.loss_le_min (1 declarations replayed)
+PROOF-ONLY KRW.conjecture_of_large (3 declarations replayed)
+PROOF-ONLY KRW.weak_conjecture_for_shallow_outer (4 declarations replayed)
+PROOF-ONLY KRW.weaker_hypotheses_follow (1 declarations replayed)
+PROOF-ONLY KRW.of_parity (1 declarations replayed)
+PROOF-ONLY KRW.exists_binaryFormula (1 declarations replayed)
+PROOF-ONLY KRW.binaryFormula_parity (2 declarations replayed)
+PROOF-ONLY KRW.two_mul_le_Δ (1 declarations replayed)
+PROOF-ONLY KRW.recover_is_partial (4 declarations replayed)
+PROOF-ONLY KRW.D_le_of_solves_strong (1 declarations replayed)
+PROOF-ONLY KRW.elementary_example_refutes (3 declarations replayed)
+PROOF-ONLY KRW.Fractions.minimum (0 declarations replayed)
+PROOF-ONLY KRW.everyInner_of_deep_outer (0 declarations replayed)
+PROOF-ONLY KRW.of_program_le_Δ [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.of_stack (0 declarations replayed)
+PROOF-ONLY KRW.IsTower.arity (0 declarations replayed)
+PROOF-ONLY KRW.IsTower.exists_program [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.nonempty_nesting [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.exists_remove_block (0 declarations replayed)
+PROOF-ONLY KRW.Chain.bounds_meet (0 declarations replayed)
+PROOF-ONLY KRW.GrothSahai.complete [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.GrothSahai.sound [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.GrothSahai.law_prove [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.complementable_of_shallow [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KRW.SelfComposition.balanced [26 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 312f7ada369efccc passed

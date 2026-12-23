@@ -1,0 +1,62 @@
+# lean exit status 0
+# theorems asked: 12
+'RelationGap.d2_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.D2Counterexample : Prop :=
+∃ X,
+  X.IsFinite ∧
+    X.DimLE 3 ∧
+      RelationGap.HasFundamentalGroup X.space RelationGap.G ∧
+        RelationGap.SatisfiesD2 X.space ∧
+          (∀ (Y : RelationGap.CWSpace), Y.DimLE 2 → IsEmpty (ContinuousMap.HomotopyEquiv X.space Y.space)) ∧
+            Nat.card ((n : ℕ) × X.Cell n) = 12 ∧ RelationGap.HasHomologyOfCircle X.space
+'RelationGap.gap_of_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.GapOfOne : Prop :=
+IsLeast {n | ∃ s, Submodule.span (MonoidAlgebra ℤ RelationGap.G) (Set.range s) = ⊤} 4 ∧
+  IsLeast {n | ∃ r, Subgroup.normalClosure (Set.range r) = RelationGap.R} 5
+'RelationGap.deficiency_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.DeficiencyZero : Prop :=
+IsGreatest {d | ∃ n m, RelationGap.HasPresentation RelationGap.G n m ∧ d = ↑n - ↑m} 0
+'RelationGap.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.Obstruction : Prop :=
+∀ (Y : RelationGap.CWSpace),
+  Y.DimLE 2 → RelationGap.AlmostAcyclic Y.space → ¬RelationGap.HasFundamentalGroup Y.space RelationGap.G
+'RelationGap.three_wishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.ThreeWishes : Prop :=
+(∃ K, K.IsFinite ∧ RelationGap.HasFundamentalGroup K.space RelationGap.G ∧ K.DimLE 2) ∧
+  (∃ L,
+      L.IsFinite ∧
+        RelationGap.HasFundamentalGroup L.space (RelationGap.F ⧸ RelationGap.N) ∧
+          RelationGap.HasHomologyOfCircle L.space ∧ L.DimLE 2) ∧
+    (∃ X,
+        X.IsFinite ∧ RelationGap.HasFundamentalGroup X.space RelationGap.G ∧ RelationGap.HasHomologyOfCircle X.space) ∧
+      ¬∃ Y, RelationGap.HasFundamentalGroup Y.space RelationGap.G ∧ RelationGap.HasHomologyOfCircle Y.space ∧ Y.DimLE 2
+'RelationGap.circular_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.CircularProof : Prop :=
+RelationGap.N ⊔ ⁅RelationGap.R, RelationGap.R⁆ = RelationGap.R ∧ RelationGap.relator 4 ∉ RelationGap.N
+'RelationGap.howies_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.HowiesTower : Prop :=
+∀ (Y : RelationGap.CWSpace),
+  Y.DimLE 2 →
+    RelationGap.AlmostAcyclic Y.space →
+      ∀ (y : Y.space) (g : FundamentalGroup Y.space y), orderOf g = 2 → ∃ P, P.FG ∧ Group.IsPerfect ↥P ∧ g ∈ P
+'RelationGap.perfect_subgroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.PerfectSubgroups : Prop :=
+(∀ (P : Subgroup RelationGap.G), P.FG → Group.IsPerfect ↥P → P = ⊥) ∧
+  Group.IsPerfect ↥(commutator RelationGap.G) ∧ ↑RelationGap.F.a ∈ commutator RelationGap.G
+'RelationGap.shape_of_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.ShapeOfG : Prop :=
+Infinite RelationGap.G ∧ RelationGap.IsVirtuallyFree RelationGap.G ∧ orderOf ↑RelationGap.F.a = 2
+'RelationGap.vertex_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.VertexGroups : Prop :=
+Nonempty (↥(Subgroup.closure {↑RelationGap.F.a, ↑RelationGap.F.b}) ≃* Equiv.Perm (Fin 3)) ∧
+  Nonempty (↥(Subgroup.closure {↑RelationGap.F.u, ↑RelationGap.F.v}) ≃* Matrix.SpecialLinearGroup (Fin 2) (ZMod 3))
+'RelationGap.abelianization_of_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.AbelianizationOfG : Prop :=
+Nonempty (Abelianization RelationGap.G ≃* Multiplicative ℤ)
+'RelationGap.gap_with_three_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RelationGap.GapWithThreeGenerators : Prop :=
+∃ R₃,
+  ∃ (x : R₃.Normal),
+    Nonempty (FreeGroup (Fin 3) ⧸ R₃ ≃* RelationGap.G) ∧
+      IsLeast {n | ∃ s, Submodule.span (MonoidAlgebra ℤ (FreeGroup (Fin 3) ⧸ R₃)) (Set.range s) = ⊤} 2 ∧
+        IsLeast {n | ∃ r, Subgroup.normalClosure (Set.range r) = R₃} 3

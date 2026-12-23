@@ -1,0 +1,117 @@
+# lean exit status 0
+# theorems asked: 13
+'DeterminantPCP.pcpTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.PCPTheorem : Prop :=
+Complexity.NP = DeterminantPCP.PCP
+'DeterminantPCP.gapTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.GapTheorem : Prop :=
+∃ S,
+  Complexity.PolyTime S ∧
+    ∀ (C : (n : ℕ) × Complexity.Netlist (Fin n) Unit),
+      (C ∈ Complexity.CircuitSAT → ∃ π, ∀ (i : Fin ((S C).constraints.last + 1)), ((S C).constraints.item i).Holds π) ∧
+        (C ∉ Complexity.CircuitSAT →
+          ∀ (π : Fin (S C).length → Fin 184 → Bool), 1 / 2 ^ 52 ≤ (S C).constraints.random.pr fun c => ¬c.Holds π)
+'DeterminantPCP.algebraicPCP' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.AlgebraicPCP : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] (j : ℕ),
+  23 ≤ j →
+    Fintype.card F = 4 ^ j →
+      ∃ S e,
+        Complexity.PolyTime S ∧
+          ∀ (C : DeterminantPCP.BooleanCircuit),
+            (Fintype.card F ^ (S C).dim ≤ Complexity.poly e (Complexity.codeLength C) ∧
+                (S C).dim ≤ 9 * (2 ^ j) ^ 5 * ((C.fst + C.snd.fst + 2).log2 + 1)) ∧
+              DeterminantPCP.Evading F (S C).directions.random (5 / 2 ^ j) ∧
+                (∀ (i : Fin 11), ((S C).constraints.random.map fun x => x.point i) = unif (Fin (S C).dim → F)) ∧
+                  (C ∈ Complexity.CircuitSAT →
+                      ∃ f,
+                        (∀ (i : Fin ((S C).directions.last + 1)),
+                            DeterminantPCP.DegreeAlong F f 10 ((S C).directions.item i)) ∧
+                          ∀ (i : Fin ((S C).constraints.last + 1)), ((S C).constraints.item i).Holds f) ∧
+                    (C ∉ Complexity.CircuitSAT →
+                      ∀ (f : (Fin (S C).dim → F) → Fin 4 → F),
+                        1 / 2 ^ 52 ≤ (S C).constraints.random.pr fun c => ¬c.Holds f)
+'DeterminantPCP.minorsHaveDegreeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.MinorsHaveDegreeOne : Prop :=
+∀ (F : Type) [inst : Field F] (s k : ℕ) (rows columns : Fin k → Fin s) (h : Matrix (Fin s) (Fin s) F),
+  h.rank ≤ 1 → DeterminantPCP.DegreeAlong F (fun M => (M.submatrix rows columns).det) 1 h
+'DeterminantPCP.extensionByMinors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.ExtensionByMinors : Prop :=
+∀ (F : Type) [inst : Field F] (s : ℕ),
+  have A := fun c M => ∑ I, c I * (M.submatrix (fun i => ↑i) fun i => ↑i).det;
+  (∀ (witness : Finset (Fin s) → F),
+      ∃! c, ∀ (S : Finset (Fin s)), A c (Matrix.diagonal fun i => if i ∈ S then 1 else 0) = witness S) ∧
+    ∀ (c : Finset (Fin s) → F) (h : Matrix (Fin s) (Fin s) F), h.rank ≤ 1 → DeterminantPCP.DegreeAlong F (A c) 1 h
+'DeterminantPCP.rankOneEvades' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.RankOneEvades : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (s : ℕ),
+  DeterminantPCP.Evading F
+    (law fun x =>
+      match x with
+      | (u, v) => Matrix.vecMulVec u v)
+    (2 / ↑(Fintype.card F))
+'DeterminantPCP.symmetricRankOneEvades' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.SymmetricRankOneEvades : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (s : ℕ),
+  ∃ V h,
+    (∀ (M : Matrix (Fin s) (Fin s) F), M ∈ V ↔ M.IsSymm) ∧
+      (∀ (u : Fin s → F), ↑(h u) = Matrix.vecMulVec u u) ∧ DeterminantPCP.Evading F (law h) (2 / ↑(Fintype.card F))
+'DeterminantPCP.curveCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.CurveCode : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] (j : ℕ),
+  3 ≤ j →
+    Fintype.card F = 4 ^ j →
+      ∃ u,
+        Complexity.PolyTime u ∧
+          ∀ (s : ℕ),
+            1 ≤ s →
+              s ≤ (u s).last + 1 ∧
+                (u s).last + 1 ≤ (2 ^ j) ^ 5 * s ∧
+                  (∀ (i : Fin s), ∃ a, (u s).item a = Pi.single i 1) ∧
+                    ∀ (Λ : Matrix (Fin s) (Fin s) F),
+                      (∀ (a : Fin ((u s).last + 1)), (u s).item a ⬝ᵥ Λ.mulVec ((u s).item a) = 0) ∨
+                        ((u s).random.pr fun v => v ⬝ᵥ Λ.mulVec v = 0) ≤ 4 / (2 ^ j - 1)
+'DeterminantPCP.smallSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.SmallSpace : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (j : ℕ),
+  3 ≤ j →
+    Fintype.card F = 4 ^ j →
+      ∀ (s : ℕ),
+        1 ≤ s →
+          ∃ V H,
+            Module.finrank F ↥V ≤ (2 ^ j) ^ 5 * s ∧
+              (∀ (x : Fin s → F), Matrix.diagonal x ∈ V) ∧
+                DeterminantPCP.Evading F H (5 / 2 ^ j) ∧ ∀ h ∈ H.support, (↑h).rank ≤ 1
+'DeterminantPCP.evadingDirectionsMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.EvadingDirectionsMix : Prop :=
+∀ (F X : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : AddCommGroup X] [inst_3 : Module F X]
+  [inst_4 : Fintype X] (H : Law X) (η : ℝ),
+  0 ≤ η →
+    (∀ (β : X →ₗ[F] F), β ≠ 0 → (H.pr fun h => β h = 0) ≤ η) →
+      ∀ (S : Set X),
+        have σ := (unif X).pr fun x => x ∈ S;
+        (((unif X).prod ((unif F).prod H)).pr fun x =>
+            match x with
+            | (x, t, h) => x ∈ S ∧ x + t • h ∈ S) ≤
+          σ ^ 2 + η * (σ * (1 - σ))
+'DeterminantPCP.errorsSpread' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.ErrorsSpread : Prop :=
+∀ (F X Y : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : AddCommGroup X] [inst_3 : Module F X]
+  [inst_4 : Fintype X] [inst_5 : AddCommGroup Y] [inst_6 : Module F Y] (H : Law X) (d : ℕ) (f : X → Y),
+  DeterminantPCP.Evading F H (1 / 4) →
+    1 / 2 ≤ H.pr (DeterminantPCP.DegreeAlong F f d) →
+      f ≠ 0 → ((unif X).pr fun x => f x = 0) ≤ 2 * ↑d / ↑(Fintype.card F)
+'DeterminantPCP.lowDegreeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.LowDegreeTest : Prop :=
+∀ (F X Y : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : AddCommGroup X] [inst_3 : Module F X]
+  [inst_4 : Fintype X] [inst_5 : AddCommGroup Y] [inst_6 : Module F Y] (H : Law X) (d : ℕ) (r : ℝ) (f : X → Y),
+  1 / (↑(Fintype.card F) - 1) ≤ r →
+    r ≤ 1 / (2 ^ 9 * (↑d + 2) ^ 3) →
+      DeterminantPCP.Evading F H r →
+        DeterminantPCP.rejection F H d f ≤ r ^ 2 →
+          ∃ g, ((unif X).pr fun x => f x ≠ g x) ≤ 4 * r ∧ 1 - 4 * (↑d + 2) * r ≤ H.pr (DeterminantPCP.DegreeAlong F g d)
+'DeterminantPCP.localRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DeterminantPCP.LocalRecovery : Prop :=
+∀ (F X Y : Type) [inst : Field F] [inst_1 : AddCommGroup X] [inst_2 : Module F X] [inst_3 : AddCommGroup Y]
+  [inst_4 : Module F Y] (d : ℕ) (f : X → Y) (h : X) (t : Fin (d + 1) → F),
+  DeterminantPCP.DegreeAlong F f d h → Function.Injective t → DeterminantPCP.predict h t f = f

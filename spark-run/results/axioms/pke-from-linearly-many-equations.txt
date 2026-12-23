@@ -1,0 +1,154 @@
+# lean exit status 0
+# theorems asked: 18
+'LinearLength.linearly_many_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.LinearlyManyEquations : Prop :=
+∀ (η : ℝ) (θ : LinearLength.Directions η),
+  ∀ H ∈ LinearLength.schemeLists θ,
+    ∀ (m : ℕ),
+      have q := 2 ^ LinearLength.logq η;
+      (∀ v ∈ LinearLength.Hypergraph.unknownsOf (H m) Finset.univ,
+          (LinearLength.Hypergraph.edgesAt (H m) v).card ∈ Finset.Icc q (3 * q)) ∧
+        LinearLength.Hypergraph.M (H m) ≤ q * LinearLength.Hypergraph.N (H m)
+'LinearLength.encryption_from_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.EncryptionFromAssumption : Prop :=
+∀ (η : ℚ), 0 ≤ η → η < 1 → LinearLength.Assumption ↑η → Cryptography.EncryptionExists Cryptography.Polynomially
+'LinearLength.false_at_low_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.FalseAtLowNoise : Prop :=
+∀ (η : ℝ),
+  0 ≤ η →
+    η ≤ 1 / 27 - 1 / 10 ^ 6 →
+      (∀ (θ : LinearLength.Directions η),
+          ∀ n ≥ LinearLength.n₀ η,
+            LinearLength.Easy (fun m => LinearLength.Hct (LinearLength.blocks (⇑θ) m))
+              (LinearLength.nonzero (LinearLength.GF n)) η) ∧
+        ¬LinearLength.Assumption η
+'LinearLength.constants_at_one_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.ConstantsAtOneHalf : Prop :=
+LinearLength.logq (1 / 2) = 330 ∧ 2 ^ 356 < LinearLength.n₀ (1 / 2) ∧ LinearLength.n₀ (1 / 2) < 2 ^ 357
+'LinearLength.few_equations_are_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.FewEquationsAreIndependent : Prop :=
+∀ (K : Type) [inst : Field K] (H : LinearLength.Triples) (D : ℕ) (R : ℝ),
+  LinearLength.IsExpander H D R →
+    ∀ (c : H.Edge → Fin 3 → Kˣ) (S : Finset H.Edge),
+      ↑S.card ≤ R → LinearIndependent K fun e x => ∑ i, ↑(c (↑e) i) * x (H.unknown (↑e) i)
+'LinearLength.lists_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.ListsExpand : Prop :=
+∀ (η : ℝ) (θ : LinearLength.Directions η),
+  ∃ δ > 0, ∀ H ∈ LinearLength.schemeLists θ, LinearLength.AreExpanders H (3 * 2 ^ LinearLength.logq η) fun x => x ^ δ
+'LinearLength.easy_with_all_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.EasyWithAllOnes : Prop :=
+∀ (η : ℝ),
+  0 ≤ η →
+    η < 1 →
+      ∀ (θ : LinearLength.Directions η),
+        ∀ H ∈ LinearLength.schemeLists θ, ∀ n ≥ LinearLength.n₀ η, LinearLength.Easy H (Law.pure 1) η
+'LinearLength.encryption_from_expanders' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.EncryptionFromExpanders : Prop :=
+∀ (η : ℚ),
+  0 ≤ η →
+    η < 1 → (LinearLength.HardOnExpanders ↑η fun δ N => N ^ δ) → Cryptography.EncryptionExists Cryptography.Polynomially
+'LinearLength.corank_of_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.CorankOfSums : Prop :=
+∀ (F : Type) [inst : Field F] [CharP F 2] (n k : ℕ) (H : LinearLength.Hypergraph k) (T : LinearCode F H.Edge) (γ σ : ℝ),
+  H.HasMultipliers T γ σ →
+    ∀ (C : Finset H.Edge) (z : H.Edge → LinearLength.GF n) (x : H.Unknown → LinearLength.GF n),
+      ∀ S ⊆ C, (∀ e ∈ S, z e = ∑ i, x (H.unknown e i)) → ↑S.card - σ * ↑H.M ≤ ↑(LinearLength.corank T C z)
+'LinearLength.corank_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.CorankOfUniform : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n k : ℕ) (H : LinearLength.Hypergraph k) (T : LinearCode F H.Edge)
+  (γ σ : ℝ),
+  H.HasMultipliers T γ σ →
+    ∀ (C : Finset H.Edge),
+      ∀ τ > 0,
+        2 * Real.logb 2 ↑(Fintype.card F) ≤ ↑n * γ * τ →
+          ((unif (H.Edge → LinearLength.GF n)).pr fun z => τ * ↑H.M ≤ ↑(LinearLength.corank T C z)) ≤
+            1 / ↑(Fintype.card F) ^ H.M
+'LinearLength.blocks_with_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.BlocksWithMultipliers : Prop :=
+∀ j ≥ 2,
+  ∀ (θ : Fin 15 ↪ LinearLength.GF (15 * j)),
+    have h := 2 ^ j;
+    have q := h ^ 15;
+    have H := LinearLength.blocks ⇑θ;
+    (∀ (m : ℕ), (H m).IsPartite ∧ ∀ (v : (H m).Unknown), ((H m).edgesAt v).card = q) ∧
+      (∀ m ≥ 2, 2 ^ m ≤ (H m).M ∧ (H m).M ≤ q ^ (3 * m + 15)) ∧
+        (∃ δ > 0, ∀ᶠ (m : ℕ) in Filter.atTop, (H m).IsSparse (↑(H m).M ^ δ)) ∧
+          ∃ T, (∀ (m : ℕ), (H m).HasMultipliers (T m) (1 / ↑q) (60 / ↑h)) ∧ LinearLength.AreExplicit H T
+'LinearLength.triples_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.TriplesExpand : Prop :=
+∀ (H : LinearLength.Hypergraph 15) (D : ℕ) (R : ℝ),
+  H.IsSparse R →
+    H.DegreeAtMost D →
+      LinearLength.IsExpander (LinearLength.Hkey H) (3 * D) R ∧ LinearLength.IsExpander (LinearLength.Hct H) (3 * D) R
+'LinearLength.decryption_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.DecryptionWorks : Prop :=
+∀ (η : ℝ) (D : ℕ),
+  0 ≤ η →
+    η < 1 →
+      ∃ a > 0,
+        ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [CharP F 2] (H : LinearLength.Hypergraph 15)
+          (T : LinearCode F H.Edge),
+          ∀ γ > 0,
+            H.IsPartite →
+              H.DegreeAtMost D →
+                H.HasMultipliers T γ (LinearLength.ψ η / 2) →
+                  ∀ (n : ℕ),
+                    8 * Real.logb 2 ↑(Fintype.card F) / (γ * LinearLength.ψ η) ≤ ↑n →
+                      (LinearLength.scheme (LinearLength.GF n) η H T).Correct (Real.exp (-(a * ↑H.M)))
+'LinearLength.weak_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.WeakSecurity : Prop :=
+∀ (n : ℕ),
+  ∃ c,
+    ∀ (F : Type) [inst : Field F] (H : LinearLength.Hypergraph 15) (T : LinearCode F H.Edge) (η : ℝ) (S : ℕ) (ε : ℝ),
+      LinearLength.LooksRandom (LinearLength.Hkey H) (LinearLength.nonzero (LinearLength.GF n)) η (S + c * H.M) ε →
+        LinearLength.LooksRandom (LinearLength.Hct H) (LinearLength.nonzero (LinearLength.GF n)) η (S + c * H.M) ε →
+          (LinearLength.scheme (LinearLength.GF n) η H T).Hides S (3 * ε)
+'LinearLength.low_noise_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.LowNoiseTest : Prop :=
+∀ (f : ℕ) (ρ η γ : ℝ),
+  ρ < 1 / 3 →
+    0 ≤ η →
+      η < γ →
+        ∃ a > 0,
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∃ accepted,
+              Complexity.PolyDecidable accepted ∧
+                ∀ (M N : ℕ) (triple : Fin M → Fin 3 → Fin N) (distinct : ∀ (e : Fin M), Function.Injective (triple e))
+                  (T : Matrix (Fin M) (Fin M) (LinearLength.GF f))
+                  (L : Fin N → Matrix (Fin M) (Fin M) (LinearLength.GF f)),
+                  let H :=
+                    { Edge := Fin M, Unknown := Fin N, finiteEdges := Fin.fintype M, finiteUnknowns := Fin.fintype N,
+                      unknown := triple, distinct := distinct };
+                  have accepts := fun equations => ⟨M, ⟨N, (triple, T, L, equations)⟩⟩ ∈ accepted;
+                  LinearLength.Hypergraph.HasLocalCodes H (LinearCode.ofGenerator T)
+                      (fun v => LinearCode.ofGenerator (L v)) γ ρ →
+                    1 - Real.exp (-(a * ↑M)) ≤
+                        (LinearLength.noisyEquations H (LinearLength.nonzero (LinearLength.GF n)) η).pr accepts ∧
+                      (LinearLength.randomEquations H (LinearLength.nonzero (LinearLength.GF n))).pr accepts ≤
+                        Real.exp (-(a * ↑M))
+'LinearLength.scheme_broken_at_low_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.SchemeBrokenAtLowNoise : Prop :=
+∀ (η : ℝ),
+  0 ≤ η →
+    η ≤ 1 / 27 - 1 / 10 ^ 6 →
+      ∀ (θ : LinearLength.Directions η),
+        ∀ n ≥ LinearLength.n₀ η,
+          ∃ c,
+            ∃ a > 0,
+              ∀ᶠ (m : ℕ) in Filter.atTop,
+                let H := LinearLength.blocks (⇑θ) m;
+                ∀ (T : LinearCode (LinearLength.GF (LinearLength.logq η)) H.Edge),
+                  ¬(LinearLength.scheme (LinearLength.GF n) η H T).Hides (H.M ^ c) (1 - Real.exp (-(a * ↑H.M)))
+'LinearLength.easy_expanders_at_low_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.EasyExpandersAtLowNoise : Prop :=
+∀ (η : ℝ),
+  0 ≤ η →
+    η < 1 / 12 →
+      (∃ H D,
+          ∃ δ > 0,
+            (LinearLength.AreExpanders H D fun x => x ^ δ) ∧
+              ∀ᶠ (n : ℕ) in Filter.atTop, LinearLength.Easy H (LinearLength.nonzero (LinearLength.GF n)) η) ∧
+        ¬LinearLength.HardOnExpanders η fun δ N => N ^ δ
+'LinearLength.encryption_from_linear_expanders' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LinearLength.EncryptionFromLinearExpanders : Prop :=
+∀ (η : ℚ), 0 ≤ η → η < 1 → (LinearLength.HardOnExpanders ↑η fun δ N => δ * N) → LinearLength.NonUniformEncryptionExists

@@ -1,0 +1,165 @@
+# 2026-12-23T01:51:29Z  check.py lovasz-schrijver-exponential-length  JOBS=4
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.Derivation.Basic 0s
+OK LovaszSchrijver.Definitions.Formula 3s
+OK LovaszSchrijver.Induction.Products 4s
+OK LovaszSchrijver.Juntas 5s
+OK Shared.Probability.Fourier.Noise 5s
+OK LovaszSchrijver.Nodes 4s
+OK Shared.Probability.Fourier.TwoPoint 4s
+OK LovaszSchrijver.Cells.System 3s
+OK LovaszSchrijver.Safe.PseudoDensity 6s
+OK LovaszSchrijver.Induction.Sequences 4s
+OK LovaszSchrijver.Induction.Squares 5s
+OK LovaszSchrijver.Safe.Selectors 3s
+OK LovaszSchrijver.Cells.Scaling 5s
+OK LovaszSchrijver.Safe.Correction 6s
+OK LovaszSchrijver.Cells.RelativeError 6s
+OK LovaszSchrijver.Safe.DimensionCount 6s
+OK LovaszSchrijver.Induction.LocallyTrue 9s
+OK LovaszSchrijver.Induction.TestFunctions 6s
+OK LovaszSchrijver.Cells.Reweighting 5s
+OK LovaszSchrijver.Cells.Arrays 4s
+OK Shared.Probability.Fourier.Tensorization 6s
+OK LovaszSchrijver.Safe.FakeAverage 11s
+OK LovaszSchrijver.Cells.Tame 5s
+OK LovaszSchrijver.Cells.Quantiles 6s
+OK LovaszSchrijver.Cells.Removal 8s
+OK LovaszSchrijver.Induction.GoodFrames 8s
+OK Shared.Probability.Fourier.Hypercontractivity 8s
+OK Shared.Probability.Concentration.Moments 6s
+OK LovaszSchrijver.Cells.Expansion 6s
+OK LovaszSchrijver.Cells.ThreeLines 9s
+OK LovaszSchrijver.Induction.GoodCells 6s
+OK Shared.ProofSystems.Resolution 0s
+OK LovaszSchrijver.Cells.SecondMoments 5s
+OK LovaszSchrijver.Cells.Frames 4s
+OK Shared.ProofSystems.LovaszSchrijver 4s
+OK LovaszSchrijver.Definitions.BranchAndCut 3s
+OK Shared.Probability.Duality.Farkas 8s
+OK LovaszSchrijver.Induction.RandomFrames 5s
+OK Shared.ProofSystems.Derivation.Cost 0s
+OK Shared.ProofSystems.Resolution.Basic 0s
+OK Shared.ProofSystems.Resolution.Simulation 0s
+OK LovaszSchrijver.Cells.Gadget 6s
+OK LovaszSchrijver.Definitions.Circuits 3s
+OK Shared.ProofSystems.CuttingPlanes 3s
+OK LovaszSchrijver.Proofs.Lines 3s
+OK LovaszSchrijver.Induction.Submatrix 4s
+OK LovaszSchrijver.Proofs.Rectangles 3s
+OK Shared.ProofSystems.CuttingPlanes.Basic 5s
+OK LovaszSchrijver.Circuits.Values 4s
+OK LovaszSchrijver.Circuits.Duality 9s
+OK LovaszSchrijver.Safe.Tseitin 4s
+OK Shared.ProofSystems.LovaszSchrijver.Basic 6s
+OK Shared.ProofSystems.Tseitin.Basic 3s
+OK LovaszSchrijver.Induction.Parameters 3s
+OK LovaszSchrijver.Proofs.ToNodes 3s
+OK LovaszSchrijver.Proofs.Simulations 5s
+OK LovaszSchrijver.Circuits.ToNodes 4s
+OK LovaszSchrijver.Statements 3s
+OK LovaszSchrijver.Proofs.Formula 5s
+OK LovaszSchrijver.NodeTheorem 6s
+OK LovaszSchrijver.StrongerRules.Derives 4s
+OK LovaszSchrijver.Explicit.Expander 3s
+OK Shared.Algebra.MvPolynomial.Cube 4s
+OK LovaszSchrijver.Circuits.LowerBound 4s
+OK LovaszSchrijver.Proofs.LowerBound 6s
+OK LovaszSchrijver.Circuits.Model 5s
+OK LovaszSchrijver.StrongerRules.Integers 5s
+OK LovaszSchrijver.StrongerRules.FalseClauses 4s
+OK LovaszSchrijver.Explicit.Function 5s
+OK LovaszSchrijver.Explicit.Formulas 4s
+OK Shared.Complexity.PolyTime.Machine.Turing 4s
+OK LovaszSchrijver.StrongerRules.ShortProofs 5s
+OK LovaszSchrijver.Circuits.Wires 4s
+OK LovaszSchrijver.Proofs.LinearLines 5s
+OK LovaszSchrijver.Circuits.Small 6s
+OK LovaszSchrijver.Proofs.Model 3s
+OK Shared.Complexity.Machines.StackEquivalence 3s
+OK LovaszSchrijver.Proofs.SplitCuts 5s
+OK LovaszSchrijver.Main 3s
+built 183 of 183 modules
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Algebra.Graphs.MultigraphDefs 3s
+OK Shared.ProofSystems.LovaszSchrijver 2s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.ProofSystems.Tseitin 2s
+OK LovaszSchrijver.Definitions.BranchAndCut 3s
+OK LovaszSchrijver.Definitions.Formula 3s
+OK LovaszSchrijver.Definitions.Circuits 3s
+OK LovaszSchrijver.Statements 4s
+built 14 of 14 modules
+TRUSTED 4 files, 349 lines
+LIBRARY 10 files, 615 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS LSLowerBound.exponential_length : LSLowerBound.ExponentialLength (2032 declarations replayed)
+PASS LSLowerBound.lifted_tseitin_is_hard : LSLowerBound.LiftedTseitinIsHard (34 declarations replayed)
+PASS LSLowerBound.many_linear_lines : LSLowerBound.ManyLinearLines (67 declarations replayed)
+PASS LSLowerBound.exponential_length_suffices : LSLowerBound.ExponentialLengthSuffices (69 declarations replayed)
+PASS LSLowerBound.stronger_rules_give_short_proofs : LSLowerBound.StrongerRulesGiveShortProofs (150 declarations replayed)
+PASS LSLowerBound.exponential_circuit_size : LSLowerBound.ExponentialCircuitSize (213 declarations replayed)
+PASS LSLowerBound.unsolvability_is_hard : LSLowerBound.UnsolvabilityIsHard (4 declarations replayed)
+PROOF-ONLY LSLowerBound.node_holds_somewhere [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.Summand.value_ofNode [15 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_setting_margulis [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.holds_liftedTseitin [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.widthAtMost_liftedTseitin (0 declarations replayed)
+PROOF-ONLY LSLowerBound.length_liftedTseitin_le (0 declarations replayed)
+PROOF-ONLY LSLowerBound.BranchAndCut.Refutation.sound (12 declarations replayed)
+PROOF-ONLY LSLowerBound.BranchAndCut.RefutationWith.sound (0 declarations replayed)
+PROOF-ONLY LSLowerBound.BranchAndCut.Refutation.ofPlus [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.BranchAndCut.Refutation.ofCuttingPlanes [17 declarations outside the trusted modules] (29 declarations replayed)
+PROOF-ONLY LSLowerBound.refutable_tfae (14 declarations replayed)
+PROOF-ONLY LSLowerBound.hard_and_easy [6 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_real_gate (2 declarations replayed)
+PROOF-ONLY LSLowerBound.Circuit.separates_of_computes (1 declarations replayed)
+PROOF-ONLY LSLowerBound.Program.maximum_finite (2 declarations replayed)
+PROOF-ONLY LSLowerBound.Program.minimum_finite (2 declarations replayed)
+PROOF-ONLY LSLowerBound.Program.maximum_product [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_circuit_iff_monotone (13 declarations replayed)
+PROOF-ONLY LSLowerBound.monotone_unsolvable (2 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_circuit_unsolvable (1 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_circuit_of_inSize [25 declarations outside the trusted modules] (46 declarations replayed)
+PROOF-ONLY LSLowerBound.exponential_boolean_size [25 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_circuit_matching (5 declarations replayed)
+PROOF-ONLY LSLowerBound.Setting.of_blocks (1 declarations replayed)
+PROOF-ONLY LSLowerBound.BranchAndCut.split_cut [2 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY LSLowerBound.branch_example (6 declarations replayed)
+PROOF-ONLY LSLowerBound.BranchAndCut.LinearLines.Refutation.ofPlus (8 declarations replayed)
+PROOF-ONLY LSLowerBound.Circuit.exists_few_wires [2 declarations outside the trusted modules] (22 declarations replayed)
+PROOF-ONLY LSLowerBound.SplitsVariables.refutation [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.Circuit.toNodes [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.smallSetsStaySmall_columns [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.HidesBit.expandsInJuntas [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.Arrays.moment_marked [13 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY LSLowerBound.Arrays.tame_marked [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_balancing_weight [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.FewSpikes.flat [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.ExpandsInJuntas.relative_error [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.IsCellSystem.remove_once [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_pseudoDensity [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.exists_correction [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.most_selectors_generic [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.PseudoDensity.corrected_eq_zero [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.PseudoDensity.IsCorrection.pE_le [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.PseudoDensity.IsCorrection.abs_pE_le [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.ConicalJunta.exists_geometricMean [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.most_frames_good [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.most_frames_goodRows [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.GoodFrame.square_nonneg [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.goodFrame_of_goodCells [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.GoodFrame.goodColumns [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.locallyTrue_of_not_hasWitness [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LSLowerBound.not_hasWitness [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Complexity.polyTime_iff_tm2 (121 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 9d1fec646fbb11b9 passed

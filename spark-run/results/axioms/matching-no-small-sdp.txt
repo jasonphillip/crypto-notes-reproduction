@@ -1,0 +1,123 @@
+# lean exit status 0
+# theorems asked: 16
+'MatchingSDP.perfectMatching_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.PerfectMatchingBound : Prop :=
+∃ c > 0,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    Even n →
+      MatchingSDP.NeedsSize (MatchingSDP.perfectMatchingPolytope (SimpleGraph.completeGraph (Fin n))) (2 ^ (c * ↑n))
+'MatchingSDP.degreeThree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.DegreeThreeBound : Prop :=
+∃ Γ,
+  MatchingSDP.ComputableInLogSpace Γ ∧
+    (∀ (n : ℕ) (v : Fin n), (Γ n).degree v ≤ 3) ∧
+      ∃ c > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          Even n → MatchingSDP.NeedsSize (MatchingSDP.perfectMatchingPolytope (Γ n)) (2 ^ (c * ↑n))
+'MatchingSDP.oddSet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.OddSetBound : Prop :=
+∃ Γ,
+  MatchingSDP.ComputableInLogSpace Γ ∧
+    (∀ (n : ℕ) (v : Fin n), (Γ n).degree v ≤ 3) ∧
+      ∃ c > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          Even n →
+            ∀ (ε : ℝ),
+              0 ≤ ε →
+                ε < 1 →
+                  MatchingSDP.PsdRankAtLeast (MatchingSDP.slackMatrix (Γ n) ε) ((1 - ε) * 2 ^ (c * ↑n)) ∧
+                    ∀ (K : Set (Sym2 (Fin n) → ℝ)),
+                      (∀ (M : Set (Sym2 (Fin n))), (Γ n).IsPerfectMatching M → MatchingSDP.incidence M ∈ K) →
+                        (∀ x ∈ K, ∀ (U : Finset (Fin n)), Odd U.card → 1 - ε ≤ ∑ e ∈ MatchingSDP.cut U, x e) →
+                          MatchingSDP.NeedsSize K ((1 - ε) * 2 ^ (c * ↑n) - 1)
+'MatchingSDP.gadgetGraph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.GadgetGraphBound : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E) (d : ℕ) (h : ℝ) (L : ℕ),
+  MatchingSDP.Admissible G d h L →
+    ∀ (ε : ℝ),
+      0 ≤ ε →
+        ε < 1 →
+          MatchingSDP.PsdRankAtLeast (MatchingSDP.slackMatrix (MatchingSDP.gadgetGraph G (d + 2 * L)) ε)
+            ((1 - ε) * 4 ^ Fintype.card V / (↑(Fintype.card V) * (↑d + 2 * ↑L)))
+'MatchingSDP.perturbed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.PerturbedBound : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E) (d : ℕ) (h : ℝ) (L : ℕ),
+  MatchingSDP.Admissible G d h L →
+    ∀ (S : Matrix { U // Odd U.card } { M // (MatchingSDP.gadgetGraph G (d + 2 * L)).IsPerfectMatching M } ℝ),
+      (∀ (U : { U // Odd U.card }) (M : { M // (MatchingSDP.gadgetGraph G (d + 2 * L)).IsPerfectMatching M }),
+          |S U M - MatchingSDP.slackMatrix (MatchingSDP.gadgetGraph G (d + 2 * L)) 0 U M| ≤
+            2 ^ (-↑(Fintype.card V) / 2 - 1)) →
+        MatchingSDP.PsdRankAtLeast S (4 ^ Fintype.card V / (2 * (↑(Fintype.card V) * (↑d + 2 * ↑L))))
+'MatchingSDP.travelingSalesman_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.TravelingSalesmanBound : Prop :=
+∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, MatchingSDP.NeedsSize (MatchingSDP.travelingSalesmanPolytope n) (2 ^ (c * ↑n))
+'MatchingSDP.stableSet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.StableSetBound : Prop :=
+∃ G Δ,
+  (∀ (n : ℕ) (v : Fin n), (G n).degree v ≤ Δ) ∧
+    ∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, MatchingSDP.NeedsSize (MatchingSDP.stableSetPolytope (G n)) (2 ^ (c * ↑n))
+'MatchingSDP.correlation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.CorrelationBound : Prop :=
+∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, MatchingSDP.NeedsSize (MatchingSDP.correlationPolytope n) (2 ^ (c * ↑n))
+'MatchingSDP.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.CutBound : Prop :=
+∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, MatchingSDP.NeedsSize (MatchingSDP.cutPolytope n) (2 ^ (c * ↑n))
+'MatchingSDP.approximateMatching_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.ApproximateMatchingBound : Prop :=
+∃ c > 0,
+  ∃ t₀,
+    ∀ (n : ℕ) (ε : ℝ),
+      0 < ε →
+        t₀ ≤ min (↑n) (1 / ε) →
+          ∀ (K : Set (Sym2 (Fin n) → ℝ)),
+            MatchingSDP.matchingPolytope (SimpleGraph.completeGraph (Fin n)) ⊆ K →
+              K ⊆ (1 + ε) • MatchingSDP.matchingPolytope (SimpleGraph.completeGraph (Fin n)) →
+                MatchingSDP.NeedsSize K (2 ^ (c * min (↑n) (1 / ε)))
+'MatchingSDP.linear_is_semidefinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.LinearIsSemidefinite : Prop :=
+∀ (ι : Type) (K : Set (ι → ℝ)) (r : ℕ), MatchingSDP.HasLinearFormulation K r → MatchingSDP.HasFormulation K r
+'MatchingSDP.upper_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.UpperBounds : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  (∀ (Γ : SimpleGraph (Fin n)), MatchingSDP.HasLinearFormulation (MatchingSDP.perfectMatchingPolytope Γ) (3 ^ n)) ∧
+    MatchingSDP.HasLinearFormulation (MatchingSDP.travelingSalesmanPolytope n) (3 ^ n) ∧
+      (∀ (G : SimpleGraph (Fin n)), MatchingSDP.HasLinearFormulation (MatchingSDP.stableSetPolytope G) (3 ^ n)) ∧
+        MatchingSDP.HasLinearFormulation (MatchingSDP.correlationPolytope n) (3 ^ n) ∧
+          MatchingSDP.HasLinearFormulation (MatchingSDP.cutPolytope n) (3 ^ n)
+'MatchingSDP.patternMatrix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.PatternMatrixBound : Prop :=
+∀ (v k : ℕ) (f : (Fin v → Bool) → ℝ),
+  (∀ (z : Fin v → Bool), 0 ≤ f z ∧ f z ≤ 1) →
+    Cube.DegreeLE f (2 * k) →
+      ∀ (pE : ((Fin v → Bool) → ℝ) →ₗ[ℝ] ℝ) (η : ℝ),
+        MatchingSDP.IsPseudoExpectation pE k →
+          0 < η →
+            pE f = -η →
+              ∀ (Λ : ℝ) (L : ℕ),
+                1 ≤ Λ →
+                  16 * Λ ^ 4 ≤ ↑L → MatchingSDP.PsdRankAtLeast (MatchingSDP.patternMatrix f L) (η * Λ ^ (k + 1) / 8 ^ v)
+'MatchingSDP.max3Xor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.Max3XorBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε ≤ 1 / 16 →
+      ∃ c > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (r : ℕ) (R : MatchingSDP.Relaxation MatchingSDP.xor3 n r),
+            R.Achieves (MatchingSDP.simpleInstances n) (1 - ε) (1 / 2 + ε) → 2 ^ (c * ↑n) ≤ ↑r
+'MatchingSDP.max3Sat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.Max3SatBound : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε ≤ 1 / 16 →
+      ∃ c > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (r : ℕ) (R : MatchingSDP.Relaxation MatchingSDP.or3 n r),
+            R.Achieves (MatchingSDP.simpleInstances n) (1 - ε) (7 / 8 + ε) → 2 ^ (c * ↑n) ≤ ↑r
+'MatchingSDP.max3SatRatio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MatchingSDP.Max3SatRatioBound : Prop :=
+∀ δ > 0,
+  ∃ c > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (r : ℕ) (R : MatchingSDP.Relaxation MatchingSDP.or3 n r),
+        R.HasRatio (MatchingSDP.simpleInstances n) (7 / 8 + δ) → 2 ^ (c * ↑n) ≤ ↑r

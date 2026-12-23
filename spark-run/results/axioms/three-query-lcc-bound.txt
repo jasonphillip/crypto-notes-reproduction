@@ -1,0 +1,107 @@
+# lean exit status 0
+# theorems asked: 12
+'ThreeQueryLCC.threeQueryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.ThreeQueryBound : Prop :=
+∃ K,
+  ∀ (A : Type) [inst : Fintype A] [inst_1 : DecidableEq A] [Nontrivial A] (n : ℕ) (ρ : ℝ) (C : Set (Fin n → A)),
+    2 ≤ n →
+      0 < ρ →
+        ρ ≤ 1 →
+          ThreeQueryLCC.IsLCC 3 ρ (1 / 4) C →
+            ThreeQueryLCC.bits C ≤ Real.exp (K * ↑(Fintype.card A) ^ 3 / ρ) * Real.logb 2 ↑n ^ 2
+'ThreeQueryLCC.threeQueryLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.ThreeQueryLength : Prop :=
+∀ (A : Type) [Fintype A] [inst : DecidableEq A] [Nontrivial A] (ρ : ℝ),
+  0 < ρ →
+    ρ ≤ 1 →
+      ∃ c > 0,
+        ∀ (k n : ℕ) (encode : (Fin k → Bool) ↪ Fin n → A),
+          2 ≤ n → ThreeQueryLCC.IsLCC 3 ρ (1 / 4) (Set.range ⇑encode) → 2 ^ (c * √↑k) ≤ ↑n
+'ThreeQueryLCC.finiteFieldBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.FiniteFieldBound : Prop :=
+∃ K,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n : ℕ) (ρ ε : ℝ)
+    (C : LinearCode F (Fin n)),
+    2 ≤ n →
+      0 < ρ →
+        ρ ≤ 1 →
+          ThreeQueryLCC.BeatsGuessing F ε →
+            ThreeQueryLCC.IsLCC 3 ρ ε ↑C → ↑C.dim ≤ K * ↑(Fintype.card F) / ρ * Real.logb 2 ↑n ^ 2
+'ThreeQueryLCC.anyFieldBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.AnyFieldBound : Prop :=
+∃ K,
+  ∀ (F : Type) [inst : Field F] [inst_1 : DecidableEq F] (n : ℕ) (ρ ε : ℝ) (C : LinearCode F (Fin n)),
+    4 ≤ n →
+      0 < ρ →
+        ρ ≤ 1 →
+          ThreeQueryLCC.BeatsGuessing F ε →
+            ThreeQueryLCC.IsLCCWithAnyCoins 3 ρ ε ↑C →
+              ↑C.dim ≤ K / ρ * Real.logb 2 ↑n ^ 3 * Real.logb 2 (Real.logb 2 ↑n)
+'ThreeQueryLCC.codesOverEveryField' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.CodesOverEveryField : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : DecidableEq F],
+  ∀ k ≥ 1, ∃ C, C.dim = k ∧ ∀ (ρ : ℝ), ThreeQueryLCC.IsLCC 3 ρ (6 * ρ) ↑C
+'ThreeQueryLCC.reedMullerIsCorrectable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.ReedMullerIsCorrectable : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (r d : ℕ),
+  d + 2 ≤ Fintype.card F →
+    have C := LinearCode.reedMuller (Fin r) F d;
+    C.dim = (r + d).choose d ∧ ∀ (ρ : ℝ), ThreeQueryLCC.IsLCC (d + 1) ρ ((↑d + 1) * ρ) ↑C
+'ThreeQueryLCC.reedMullerIsOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.ReedMullerIsOptimal : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (ρ : ℝ),
+  4 ≤ Fintype.card F →
+    0 < ρ →
+      ρ ≤ 1 / 12 →
+        ∃ K,
+          ∀ r ≥ 1,
+            have quadratic := ↑(LinearCode.reedMuller (Fin r) F 2);
+            ThreeQueryLCC.IsLCC 3 ρ (1 / 4) quadratic ∧
+              (∀ (C : Set ((Fin r → F) → F)),
+                  ThreeQueryLCC.IsLCC 3 ρ (1 / 4) C → ThreeQueryLCC.bits C ≤ K * ThreeQueryLCC.bits quadratic) ∧
+                ∀ (ε : ℝ) (C : LinearCode F (Fin r → F)),
+                  ThreeQueryLCC.BeatsGuessing F ε →
+                    ThreeQueryLCC.IsLCC 3 ρ ε ↑C → ThreeQueryLCC.bits ↑C ≤ K * ThreeQueryLCC.bits quadratic
+'ThreeQueryLCC.finiteFieldBoundIsTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.FiniteFieldBoundIsTight : Prop :=
+∀ (F : Type) [inst : Field F] [Fintype F] [inst_2 : DecidableEq F],
+  ∃ c > 0,
+    ∀ (n : ℕ) (ρ ε : ℝ),
+      ρ ≤ 1 / 16 ∧ ε = 1 / 4 ∨ ρ ≤ 1 / 10 ∧ ε = 1 / 3 →
+        1 / c ≤ ρ * ↑n → ∃ C, ThreeQueryLCC.IsLCC 3 ρ ε ↑C ∧ c / ρ * Real.logb 2 (ρ * ↑n) ^ 2 ≤ ↑C.dim
+'ThreeQueryLCC.threeQueryBoundIsTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.ThreeQueryBoundIsTight : Prop :=
+∀ (A : Type) [Fintype A] [inst : DecidableEq A] [Nontrivial A] (ρ : ℝ),
+  0 < ρ →
+    ρ ≤ 1 / 16 →
+      ∃ c > 0, ∃ n₀, ∀ n ≥ n₀, ∃ C, ThreeQueryLCC.IsLCC 3 ρ (1 / 4) C ∧ c * Real.logb 2 ↑n ^ 2 ≤ ThreeQueryLCC.bits C
+'ThreeQueryLCC.manyQueryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.ManyQueryBound : Prop :=
+∀ q ≥ 3,
+  ∃ K,
+    ∀ (A : Type) [inst : Fintype A] [inst_1 : DecidableEq A] [Nontrivial A] (n : ℕ) (ρ ε : ℝ) (C : Set (Fin n → A)),
+      2 ≤ n →
+        0 < ρ →
+          ρ ≤ 1 →
+            (ε ≤ if Odd q then 1 / 4 else 1 / 8) →
+              ThreeQueryLCC.IsLCC q ρ ε C →
+                ThreeQueryLCC.bits C ≤
+                  Real.exp (K * ↑(Fintype.card A) ^ q / ρ) * ↑n ^ (1 - 2 / (↑q - 1)) * Real.logb 2 ↑n ^ 2
+'ThreeQueryLCC.manyQueryLinearBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.ManyQueryLinearBound : Prop :=
+∀ q ≥ 3,
+  ∃ K,
+    ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n : ℕ) (ρ ε : ℝ)
+      (C : LinearCode F (Fin n)),
+      2 ≤ n →
+        0 < ρ →
+          ρ ≤ 1 →
+            ThreeQueryLCC.BeatsGuessing F ε →
+              ThreeQueryLCC.IsLCC q ρ ε ↑C →
+                ThreeQueryLCC.bits ↑C ≤ (↑(Fintype.card F) / ρ) ^ K * ↑n ^ (1 - 2 / (↑q - 1)) * Real.logb 2 ↑n ^ 2
+'ThreeQueryLCC.anyCoinsWillDo' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeQueryLCC.AnyCoinsWillDo : Prop :=
+∀ (ι A : Type) [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : DecidableEq A] [Nonempty A] (q : ℕ) (ρ ε : ℝ)
+  (C : Set (ι → A)),
+  (ThreeQueryLCC.IsLCC q ρ ε C → ThreeQueryLCC.IsLCCWithAnyCoins q ρ ε C) ∧
+    (Finite A → ThreeQueryLCC.IsLCCWithAnyCoins q ρ ε C → ThreeQueryLCC.IsLCC q ρ ε C)

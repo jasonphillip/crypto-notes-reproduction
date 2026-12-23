@@ -1,0 +1,163 @@
+# 2026-12-23T01:53:15Z  check.py ot-or-bob-estimates-alice  JOBS=4
+OK OTThreshold.Interaction.Draws 4s
+OK OTThreshold.Definitions.Sources 4s
+OK OTThreshold.Background.Coupling 5s
+OK Shared.Probability.Divergence.Hellinger 7s
+OK OTThreshold.Definitions.Protocols 4s
+OK OTThreshold.Background.Advantage 5s
+OK OTThreshold.Background.Rates 6s
+OK OTThreshold.Definitions.OT 4s
+OK OTThreshold.Background.Sources 4s
+OK OTThreshold.Background.Executions 5s
+OK OTThreshold.WeakOT.Regions 11s
+OK OTThreshold.Threshold.Protocol 4s
+OK OTThreshold.Definitions.Predictors 5s
+OK OTThreshold.Definitions.Tasks 4s
+OK OTThreshold.Interaction.Covers 5s
+OK OTThreshold.Threshold.Pairs 4s
+OK OTThreshold.Threshold.Clues 5s
+OK OTThreshold.Background.Limits 5s
+OK OTThreshold.Definitions.Advice 5s
+OK OTThreshold.Threshold.Leakage 4s
+OK OTThreshold.Threshold.Reductions 6s
+OK OTThreshold.Background.Predictors 6s
+OK OTThreshold.Statements 3s
+OK OTThreshold.Threshold.Ratios 5s
+OK OTThreshold.Threshold.Distillation 6s
+OK OTThreshold.Interaction.Knowledge 4s
+OK OTThreshold.Background.Tapes 4s
+OK OTThreshold.Background.Hidden 5s
+OK OTThreshold.Interaction.Talks 5s
+OK OTThreshold.Threshold.CrepeauKilian 6s
+OK OTThreshold.Criterion.Loops 4s
+OK OTThreshold.Interaction.Coins 5s
+OK OTThreshold.Background.Advice 4s
+OK OTThreshold.Criterion.Descent 5s
+OK OTThreshold.Criterion.RandomSigns 3s
+OK OTThreshold.Threshold.Parameters 8s
+OK OTThreshold.Interaction.Compile 6s
+OK OTThreshold.Criterion.Hybrid 3s
+OK OTThreshold.Criterion.Boosting 6s
+OK OTThreshold.Interaction.Generated 5s
+OK OTThreshold.Criterion.Transfer 4s
+OK OTThreshold.Headline.Rabin 9s
+OK OTThreshold.Interaction.Makes 8s
+OK OTThreshold.Headline.BestEstimate 4s
+OK OTThreshold.Criterion.Amplifiers 4s
+OK OTThreshold.Interaction.Loop 4s
+OK OTThreshold.CoinTossing.Martingale 5s
+OK OTThreshold.Dichotomy.Rounding 5s
+OK OTThreshold.CoinTossing.Gain 3s
+OK OTThreshold.Dichotomy.Calibration 6s
+OK OTThreshold.Privacy.Embedding 3s
+OK OTThreshold.Threshold.Efficiency 9s
+OK OTThreshold.CoinTossing.Views 5s
+OK OTThreshold.Sanity.ChosenInputs 7s
+OK OTThreshold.PlainCommunication.Plain 5s
+OK OTThreshold.Threshold 3s
+OK OTThreshold.PlainCommunication.Independent 4s
+OK OTThreshold.PlainCommunication.LessNoisy 4s
+OK OTThreshold.Criterion 4s
+OK OTThreshold.Channels.Examples 5s
+OK OTThreshold.PlainCommunication 4s
+OK OTThreshold.Headline.NewOutput 4s
+OK OTThreshold.Privacy.OneBit 5s
+OK OTThreshold.Dichotomy.Explains 8s
+OK OTThreshold.Headline 4s
+OK OTThreshold.WeakOT.FromOutputs 9s
+OK OTThreshold.Privacy.Xor 7s
+OK OTThreshold.Privacy.And 8s
+OK OTThreshold.Dichotomy.CommonValue 6s
+OK OTThreshold.Channels.Unfair 6s
+OK OTThreshold.Privacy.AnyAccuracy 13s
+OK OTThreshold.Dichotomy.Forecast 4s
+OK OTThreshold.WeakOT.Mixture 5s
+OK OTThreshold.CoinTossing.Forecasts 5s
+OK OTThreshold.Dichotomy.Trivial 3s
+OK OTThreshold.Privacy 8s
+OK OTThreshold.CoinTossing.Adversaries 4s
+OK OTThreshold.Sanity.CoinTossing 22s
+OK OTThreshold.Sanity.FromLPN 7s
+OK OTThreshold.Dichotomy.Transcript 7s
+OK OTThreshold.WeakOT.Useless 6s
+OK OTThreshold.Sanity.Examples 11s
+OK OTThreshold.Sanity.PrivateFromOT 18s
+OK OTThreshold.WeakOT.ForFree 7s
+OK OTThreshold.Privacy.ForFree 7s
+OK OTThreshold.Sanity.NotForFree 4s
+OK OTThreshold.Channels 4s
+OK OTThreshold.Dichotomy 5s
+OK OTThreshold.CoinTossing 4s
+OK OTThreshold.Main 3s
+built 267 of 267 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Fourier.Definitions 3s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK OTThreshold.Definitions.Sources 4s
+OK OTThreshold.Definitions.Protocols 5s
+OK OTThreshold.Definitions.OT 3s
+OK OTThreshold.Definitions.Tasks 4s
+OK OTThreshold.Definitions.Predictors 4s
+OK OTThreshold.Definitions.Advice 4s
+OK OTThreshold.Statements 3s
+built 16 of 16 modules
+TRUSTED 7 files, 676 lines
+LIBRARY 9 files, 820 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS OTThreshold.bob_knows_or_past_threshold : OTThreshold.BobKnowsOrPastThreshold (2451 declarations replayed)
+PASS OTThreshold.without_ot_bob_knows : OTThreshold.WithoutOTBobKnows (63 declarations replayed)
+PASS OTThreshold.plain_communication : OTThreshold.PlainCommunication (26 declarations replayed)
+PASS OTThreshold.threshold_for_sources : OTThreshold.ThresholdForSources (0 declarations replayed)
+PASS OTThreshold.threshold_is_exact : OTThreshold.ThresholdIsExact (42 declarations replayed)
+PASS OTThreshold.eighty_two_percent : OTThreshold.EightyTwoPercent (13 declarations replayed)
+PASS OTThreshold.rabins_channel : OTThreshold.RabinsChannel (7 declarations replayed)
+PASS OTThreshold.unfair_channels : OTThreshold.UnfairChannels (20 declarations replayed)
+PASS OTThreshold.threshold_for_protocols : OTThreshold.ThresholdForProtocols (3 declarations replayed)
+PASS OTThreshold.amplifiers_work_on_protocols : OTThreshold.AmplifiersWorkOnProtocols (2 declarations replayed)
+PASS OTThreshold.common_forecast : OTThreshold.CommonForecast (52 declarations replayed)
+PASS OTThreshold.dichotomy : OTThreshold.Dichotomy (54 declarations replayed)
+PASS OTThreshold.weak_ot_needs_ot : OTThreshold.WeakOTNeedsOT (3 declarations replayed)
+PASS OTThreshold.weak_ot_for_free : OTThreshold.WeakOTForFree (26 declarations replayed)
+PASS OTThreshold.fair_coin_toss_needs_ot : OTThreshold.FairCoinTossNeedsOT (120 declarations replayed)
+PASS OTThreshold.weak_ot_from_outputs : OTThreshold.WeakOTFromOutputs (43 declarations replayed)
+PASS OTThreshold.useless_outputs : OTThreshold.UselessOutputs (42 declarations replayed)
+PASS OTThreshold.privacy_needs_ot : OTThreshold.PrivacyNeedsOT (125 declarations replayed)
+PASS OTThreshold.privacy_for_free : OTThreshold.PrivacyForFree (10 declarations replayed)
+PASS OTThreshold.threshold_against_advice : OTThreshold.ThresholdAgainstAdvice (2 declarations replayed)
+PASS OTThreshold.weak_ot_against_advice : OTThreshold.WeakOTAgainstAdvice (4 declarations replayed)
+PASS OTThreshold.privacy_against_advice : OTThreshold.PrivacyAgainstAdvice (0 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.P_ne_PSPACE_of_ioOTExists [5 declarations outside the trusted modules] (172 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.otExists_of_lpn [10 declarations outside the trusted modules] (582 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.otExistsOn_iff_inputs [3 declarations outside the trusted modules] (22 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.otExistsOn_iff (3 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.sometimesSent_parameters [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.isTrivialOn_of_agree (1 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.bobKnows_of_computes (1 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.bobKnows_every_estimate [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY OTThreshold.IsOTOn.not_bobKnows [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.le_of_privatelyComputable (1 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.privatelyComputable_of_otExists (35 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.privatelyComputable_xor_iff (1 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.privatelyComputable_and_iff (1 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.outcome_neverQuits [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.fairCoinTossExists_one_iff (10 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.fairCoinTossExists_sqrt (47 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.accuracies_at_nine (1 declarations replayed)
+PROOF-ONLY OTThreshold.exists_unfairChannel (2 declarations replayed)
+PROOF-ONLY OTThreshold.hidden_iff (0 declarations replayed)
+PROOF-ONLY OTThreshold.Sanity.exists_eightyThree (1 declarations replayed)
+PROOF-ONLY OTThreshold.Source.AtMostSure.exists_amplifier (0 declarations replayed)
+PROOF-ONLY OTThreshold.Regions.amplifiable_of_sum_lt (2 declarations replayed)
+PROOF-ONLY OTThreshold.Regions.amplifiable_of_earlier (1 declarations replayed)
+PROOF-ONLY OTThreshold.Regions.one_third_each [1 declarations outside the trusted modules] (31 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main dcccd1d4c25dd9b9 passed

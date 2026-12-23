@@ -1,0 +1,119 @@
+# lean exit status 0
+# theorems asked: 13
+'DualDistance.rank_at_most_flips' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.RankAtMostFlips : Prop :=
+∀ (S : DualDistance.System) (F : Type) [inst : Field F] [CharP F 2] (a b : ℕ) (u : Fin S.M → Fin a → F)
+  (v : Fin S.M → Fin b → F),
+  (∀ (x : Fin S.N), ∑ e ∈ S.star x, Matrix.vecMulVec (u e) (v e) = 0) →
+    ∀ (s : Fin S.N → Complexity.F2) (flips : Fin S.M → Complexity.F2),
+      (DualDistance.syndrome u v (S.A.mulVec s + flips)).rank ≤ hammingNorm flips
+'DualDistance.easy_with_large_dual_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.EasyWithLargeDualDistance : Prop :=
+∀ η < 3 / 16,
+  ∃ S,
+    Complexity.PolyTime S ∧
+      DualDistance.Sparse S 3 ∧
+        DualDistance.PolynomialDualDistance S ∧
+          DualDistance.Easy S η ∧
+            DualDistance.EasyByRank S η ∧
+              DualDistance.UniformlyEasy S η ∧
+                (∀ (n : ℕ), (S n).N < (S n).M) ∧ ∀ α < 2, DualDistance.PolynomiallyExpanding S α
+'DualDistance.easy_on_expanders' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.EasyOnExpanders : Prop :=
+∀ (k C : ℕ) (α : ℝ),
+  3 ≤ k →
+    α < ↑k - 1 →
+      ∃ S,
+        DualDistance.Sparse S k ∧
+          DualDistance.LinearlyExpanding S α ∧
+            (∀ (n : ℕ), C * (S n).N ≤ (S n).M) ∧ ∃ η > 0, DualDistance.Easy S η ∧ DualDistance.EasyByRank S η
+'DualDistance.easy_implies_broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.EasyImpliesBroken : Prop :=
+∀ (S : ℕ → DualDistance.System) (η η' : ℝ),
+  DualDistance.Easy S η →
+    0 ≤ η' →
+      η' < η →
+        ∃ size,
+          Shared.PolyBounded size ∧
+            ∃ δ > 0,
+              ∃ M₀, ∀ (n : ℕ), M₀ ≤ (S n).M → ¬((S n).noisy η').DecisionHard (size (S n).M) (1 - 2 ^ (-δ * ↑(S n).M))
+'DualDistance.dual_distance_is_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.DualDistanceIsNotEnough : Prop :=
+∀ (η : ℝ),
+  0 ≤ η →
+    η < 3 / 16 →
+      ¬∀ (S : ℕ → DualDistance.System),
+          DualDistance.Sparse S 3 → DualDistance.PolynomialDualDistance S → DualDistance.WeaklyHard S η
+'DualDistance.polynomial_expansion_is_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.PolynomialExpansionIsNotEnough : Prop :=
+∀ (η α : ℝ),
+  0 ≤ η →
+    η < 3 / 16 →
+      α < 2 →
+        ¬∀ (S : ℕ → DualDistance.System),
+            DualDistance.Sparse S 3 →
+              DualDistance.PolynomiallyExpanding S α → (∀ (n : ℕ), (S n).N < (S n).M) → DualDistance.WeaklyHard S η
+'DualDistance.not_exponential_in_dual_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.NotExponentialInDualDistance : Prop :=
+∀ (η : ℝ),
+  0 ≤ η →
+    η < 3 / 16 →
+      ¬∀ (S : ℕ → DualDistance.System) (D : ℕ → ℝ),
+          DualDistance.Sparse S 3 →
+            Filter.Tendsto D Filter.atTop Filter.atTop →
+              (∀ (n : ℕ), (S n).DualDistanceAtLeast (D n)) → DualDistance.ExponentiallyHard S η D
+'DualDistance.expansion_is_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.ExpansionIsNotEnough : Prop :=
+∀ (k C : ℕ) (α : ℝ),
+  3 ≤ k →
+    α < ↑k - 1 →
+      ∃ η₀ > 0,
+        ∀ (η : ℝ),
+          0 ≤ η →
+            η < η₀ →
+              ¬∀ (S : ℕ → DualDistance.System),
+                  DualDistance.Sparse S k →
+                    DualDistance.LinearlyExpanding S α →
+                      (∀ (n : ℕ), C * (S n).N ≤ (S n).M) → DualDistance.WeaklyHard S η
+'DualDistance.expansion_does_not_hide_the_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.ExpansionDoesNotHideTheRate : Prop :=
+∀ (k C : ℕ) (α : ℝ),
+  3 ≤ k →
+    α < ↑k - 1 →
+      ∃ η₀ > 0,
+        ∀ (η : ℝ),
+          0 ≤ η →
+            η < η₀ →
+              ¬∀ (S : ℕ → DualDistance.System),
+                  DualDistance.Sparse S k →
+                    DualDistance.LinearlyExpanding S α →
+                      (∀ (n : ℕ), C * (S n).N ≤ (S n).M) → DualDistance.NearbyRatesHard S η
+'DualDistance.linear_dual_distance_is_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.LinearDualDistanceIsNotEnough : Prop :=
+∃ η₀ > 0,
+  ∀ (η : ℝ),
+    0 ≤ η →
+      η < η₀ →
+        ¬∀ (S : ℕ → DualDistance.System),
+            DualDistance.Sparse S 3 → DualDistance.LinearDualDistance S → DualDistance.WeaklyHard S η
+'DualDistance.expansion_gives_dual_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.ExpansionGivesDualDistance : Prop :=
+∀ (S : DualDistance.System) (k : ℕ) (D α : ℝ), S.HasArity k → ↑k / 2 < α → S.Expanding D α → S.DualDistanceAtLeast D
+'DualDistance.expansion_is_nearly_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.ExpansionIsNearlyOptimal : Prop :=
+∀ (S : DualDistance.System) (k D : ℕ) (α : ℝ),
+  S.HasArity k → 2 ≤ k → 0 < S.N → S.N ≤ S.M → 0 < D → S.Expanding (↑D) α → α ≤ ↑k - 1 + 1 / ↑D
+'DualDistance.expanders_with_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DualDistance.ExpandersWithMultipliers : Prop :=
+∀ (k : ℕ) (α ρ : ℝ),
+  3 ≤ k →
+    α < ↑k - 1 →
+      0 < ρ →
+        ∃ F x x_1,
+          ∃ (_ : CharP F 2),
+            ∃ S B,
+              DualDistance.Sparse S k ∧
+                DualDistance.LinearlyExpanding S α ∧
+                  (∀ (n : ℕ), ↑(S n).N ≤ ρ * ↑(S n).M) ∧
+                    (∀ (n : ℕ), ∑ x_3, ↑(DualDistance.dimOn (B n) ((S n).star x_3)) ≤ ρ * ↑(S n).M) ∧
+                      ∃ γ > 0, ∀ (n : ℕ) (T : Finset (Fin (S n).M)), γ * ↑T.card ≤ ↑(DualDistance.dimOn (B n) T)

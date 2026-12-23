@@ -1,0 +1,53 @@
+# lean exit status 0
+# theorems asked: 8
+'ApproximateObfuscation.robustlyUnobfuscatableFunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.RobustlyUnobfuscatableFunctions : Prop :=
+∀ (𝒜 : ApproximateObfuscation.Attackers),
+  ApproximateObfuscation.OneWayFunctionsExist 𝒜 →
+    ∀ (p : ℕ → ℕ),
+      (∀ (n : ℕ), 2 ≤ p n) →
+        (∃ c, ∀ (n : ℕ), p n ≤ Complexity.poly c n) →
+          ∃ F, F.IsEfficient ∧ F.Hides 𝒜 ∧ F.Extractable fun n => 1 / 2 - 1 / ↑(p n)
+'ApproximateObfuscation.singleQueryFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.SingleQueryFamily : Prop :=
+∀ (𝒜 : ApproximateObfuscation.Attackers),
+  ApproximateObfuscation.OneWayFunctionsExist 𝒜 →
+    ∃ f c, 0 < c ∧ f.IsEfficient ∧ f.MeasuresErrors ∧ f.Hides 𝒜 ∧ f.Extractable fun n => 1 / (↑c * (↑n + 1))
+'ApproximateObfuscation.noApproximateObfuscator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.NoApproximateObfuscator : Prop :=
+∀ (𝒜 : ApproximateObfuscation.Attackers),
+  ApproximateObfuscation.OneWayFunctionsExist 𝒜 → ∀ ε < 1 / 2, ¬∃ O, ApproximateObfuscation.IsObfuscator 𝒜 Set.univ ε O
+'ApproximateObfuscation.noRandomOracleObfuscator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.NoRandomOracleObfuscator : Prop :=
+ApproximateObfuscation.OneWayFunctionsExist ApproximateObfuscation.Attackers.nonuniform →
+  ∀ ε < 1 / 2,
+    ∃ F circuit,
+      F.IsEfficient ∧
+        Cryptography.Efficient circuit ∧
+          (∀ (n : ℕ) (κ : F.Key n), (circuit n κ).run = F.eval n κ) ∧
+            ¬∃ O,
+                ApproximateObfuscation.IsOracleObfuscator {C | ∃ n κ, C = ⟨F.inputs n, ⟨F.outputs n, circuit n κ⟩⟩} ε O
+'ApproximateObfuscation.noOneBitObfuscator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.NoOneBitObfuscator : Prop :=
+∀ (𝒜 : ApproximateObfuscation.Attackers),
+  ApproximateObfuscation.OneWayFunctionsExist 𝒜 →
+    ∀ ε < 1 / 8, ¬∃ O, ApproximateObfuscation.IsObfuscator 𝒜 {C | C.outputs = 1} ε O
+'ApproximateObfuscation.oneWayFunctionsAreNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.OneWayFunctionsAreNecessary : Prop :=
+∀ (𝒜 : ApproximateObfuscation.Attackers) (F : ApproximateObfuscation.Family),
+  F.IsEfficient → F.Hides 𝒜 → (F.Extractable fun x => 1 / 3) → ApproximateObfuscation.OneWayFunctionsExist 𝒜
+'ApproximateObfuscation.obfuscatorsIfPEqualsNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.ObfuscatorsIfPEqualsNP : Prop :=
+Complexity.P = Complexity.NP →
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∃ O,
+        ApproximateObfuscation.IsObfuscator ApproximateObfuscation.Attackers.uniform Set.univ ε O ∧
+          Cryptography.Samplable O
+'ApproximateObfuscation.noExtractionAtOneHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ApproximateObfuscation.NoExtractionAtOneHalf : Prop :=
+∀ (F : ApproximateObfuscation.Family) (n : ℕ),
+  0 < n →
+    0 < F.inputs n →
+      ∀ (Ext : Complexity.Netlist (Fin (F.inputs n)) (Fin (F.outputs n)) → Law (Cryptography.Str n)),
+        ∃ κ C, ApproximateObfuscation.distance C.run (F.eval n κ) ≤ 1 / 2 ∧ ((Ext C).pr fun x => x = κ.1) ≤ 1 / 2

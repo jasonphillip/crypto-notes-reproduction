@@ -1,0 +1,160 @@
+# lean exit status 0
+# theorems asked: 16
+'FourierGrowth.polynomial_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.PolynomialGrowth : Prop :=
+∀ (K : Type) [inst : Field K] (n d : ℕ) (f : (Fin n → Bool) → Bool),
+  2 ≤ d →
+    FourierGrowth.HasDegree K f d →
+      FourierGrowth.noisyNorm (FourierGrowth.rho d) (FourierGrowth.plusMinus f) ≤ 1 ∧
+        ∀ (k : ℕ), Cube.levelL1 (FourierGrowth.plusMinus f) k ≤ (11 * ↑d ^ 2) ^ k
+'FourierGrowth.matrix_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.MatrixGrowth : Prop :=
+∀ (K : Type) [inst : Field K] (n d R : ℕ) (P : Matrix (Fin R) (Fin R) (MvPolynomial (Fin n) K)),
+  2 ≤ d →
+    (∀ (i j : Fin R), (P i j).totalDegree ≤ d) →
+      (∀ (x : Fin n → Bool), FourierGrowth.valueAt P x * FourierGrowth.valueAt P x = FourierGrowth.valueAt P x) →
+        have mean := (unif (Fin n → Bool)).ex (FourierGrowth.normalizedRank P);
+        ∑ k ∈ Finset.Icc 1 n, FourierGrowth.rho d ^ k * Cube.levelL1 (FourierGrowth.normalizedRank P) k ≤
+          min mean (1 - mean)
+'FourierGrowth.noisy_polynomial_is_random_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.NoisyPolynomialIsRandomParity : Prop :=
+∀ (K : Type) [inst : Field K] (n d : ℕ) (f : (Fin n → Bool) → Bool),
+  2 ≤ d →
+    FourierGrowth.HasDegree K f d →
+      ∃ choice,
+        ∀ (x : Fin n → Bool),
+          (FourierGrowth.addNoise (FourierGrowth.rho d) x).map f =
+            choice.map fun x_1 =>
+              match x_1 with
+              | (S, negate) => FourierGrowth.parity S x ^^ negate
+'FourierGrowth.radius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.RadiusBounds : Prop :=
+∀ (d : ℕ),
+  2 ≤ d → FourierGrowth.rho d ≤ FourierGrowth.booleanRadius d ∧ FourierGrowth.booleanRadius d ≤ 2 ^ (1 / ↑d) - 1
+'FourierGrowth.conjectures_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.ConjecturesEquivalent : Prop :=
+(∃ c > 0, ∀ (d : ℕ), 2 ≤ d → c / ↑d ≤ FourierGrowth.booleanRadius d) ↔
+  ∃ C > 0,
+    ∀ (n d : ℕ) (f : (Fin n → Bool) → Bool),
+      2 ≤ d →
+        FourierGrowth.HasDegree (ZMod 2) f d → ∀ (k : ℕ), Cube.levelL1 (FourierGrowth.plusMinus f) k ≤ (C * ↑d) ^ k
+'FourierGrowth.circuit_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.CircuitGrowth : Prop :=
+∀ (p n s h : ℕ) (f : (Fin n → Bool) → Bool),
+  Nat.Prime p →
+    1 ≤ h →
+      max n 4 ≤ s →
+        Complexity.InSizeDepth (Complexity.GateSet.andOrMod p) f s h →
+          ∀ (k : ℕ), 1 ≤ k → Cube.levelL1 (FourierGrowth.zeroOne f) k ≤ (25 * ↑p ^ 2 * Real.logb 2 ↑s) ^ (2 * h * k)
+'FourierGrowth.small_bias_plus_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.SmallBiasPlusNoise : Prop :=
+∀ (K : Type) [inst : Field K] (n d : ℕ) (f : (Fin n → Bool) → Bool),
+  2 ≤ d →
+    FourierGrowth.HasDegree K f d →
+      ∀ (ε : ℝ) (X : Law (Fin n → Bool)),
+        0 ≤ ε →
+          FourierGrowth.IsBiased ε X →
+            FourierGrowth.Fools (X.bind (FourierGrowth.addNoise (FourierGrowth.rho d))) f
+              (ε * (unif (Fin n → Bool)).ex (FourierGrowth.zeroOne f))
+'FourierGrowth.generator_for_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.GeneratorForPolynomials : Prop :=
+∃ G C,
+  ∀ (n d m : ℕ),
+    2 ≤ n →
+      2 ≤ d →
+        1 ≤ m →
+          ↑(G.seedLength n d m) ≤
+              C * ↑d ^ 4 * (Real.logb 2 ↑n + ↑m) * (Real.logb 2 (Real.logb 2 ↑n) + Real.logb 2 ↑d + ↑m) ∧
+            ∀ (K : Type) [inst : Field K] (f : (Fin n → Bool) → Bool),
+              FourierGrowth.HasDegree K f d → FourierGrowth.Fools (G.outputLaw n d m) f (1 / 2 ^ m)
+'FourierGrowth.generator_for_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.GeneratorForCircuits : Prop :=
+∃ G C,
+  ∀ (n b m : ℕ),
+    2 ≤ n →
+      1 ≤ b →
+        1 ≤ m →
+          ↑(G.seedLength n b m) ≤
+              C * ↑b ^ 2 * (Real.logb 2 ↑n + ↑m) * (Real.logb 2 (Real.logb 2 ↑n) + Real.logb 2 ↑b + ↑m) ∧
+            ∀ (p s h : ℕ) (f : (Fin n → Bool) → Bool),
+              Nat.Prime p →
+                1 ≤ h →
+                  max n 4 ≤ s →
+                    Complexity.InSizeDepth (Complexity.GateSet.andOrMod p) f s h →
+                      (25 * ↑p ^ 2 * Real.logb 2 ↑s) ^ (2 * h) ≤ ↑b →
+                        FourierGrowth.Fools (G.outputLaw n b m) f (1 / 2 ^ m)
+'FourierGrowth.polylogarithmic_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.PolylogarithmicSeed : Prop :=
+∀ (p h : ℕ),
+  Nat.Prime p →
+    1 ≤ h →
+      ∃ G C e,
+        ∀ (n t m : ℕ),
+          2 ≤ n →
+            max n 4 ≤ 2 ^ t →
+              1 ≤ m →
+                ↑(G.seedLength n t m) ≤ C * (↑t + ↑m) ^ e ∧
+                  ∀ (f : (Fin n → Bool) → Bool),
+                    Complexity.InSizeDepth (Complexity.GateSet.andOrMod p) f (2 ^ t) h →
+                      FourierGrowth.Fools (G.outputLaw n t m) f (1 / 2 ^ m)
+'FourierGrowth.forrelation_hard_for_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.ForrelationHardForCircuits : Prop :=
+∀ (p h : ℕ),
+  Nat.Prime p →
+    1 ≤ h →
+      ∃ c > 0,
+        ∀ᶠ (m : ℕ) in Filter.atTop,
+          ∀ (f : (FourierGrowth.Position 2 m → Bool) → Bool) (s : ℕ),
+            FourierGrowth.SolvesForrelation (3 / 5) (1 / 100) f →
+              Complexity.InSizeDepth (Complexity.GateSet.andOrMod p) f s h →
+                Real.exp (c * (2 * 2 ^ m) ^ (1 / (8 * ↑h))) ≤ ↑s
+'FourierGrowth.forrelation_easy_for_quantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.ForrelationEasyForQuantum : Prop :=
+∃ A q,
+  Shared.Quantum.QProgram.IsPolyTime A ∧
+    (∀ (m : ℕ), FourierGrowth.queries A m ≤ q) ∧ FourierGrowth.QuantumSolvesForrelation (3 / 5) (1 / 100) A
+'FourierGrowth.multifold_hard_for_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.MultifoldHardForCircuits : Prop :=
+∀ (p h ℓ : ℕ),
+  Nat.Prime p →
+    1 ≤ h →
+      2 ≤ ℓ →
+        ∃ c > 0,
+          ∀ᶠ (m : ℕ) in Filter.atTop,
+            ∀ (f : (FourierGrowth.Position ℓ m → Bool) → Bool) (s : ℕ),
+              FourierGrowth.SolvesForrelation (1 / 2 ^ (5 * ℓ)) (1 / 2 ^ (5 * ℓ) / 2) f →
+                Complexity.InSizeDepth (Complexity.GateSet.andOrMod p) f s h →
+                  Real.exp (c * (↑ℓ * 2 ^ m) ^ ((1 - 1 / ↑ℓ) / (4 * ↑h))) ≤ ↑s
+'FourierGrowth.multifold_easy_for_quantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.MultifoldEasyForQuantum : Prop :=
+∀ (ℓ : ℕ),
+  2 ≤ ℓ →
+    ∃ A q,
+      Shared.Quantum.QProgram.IsPolyTime A ∧
+        (∀ (m : ℕ), FourierGrowth.queries A m ≤ q) ∧
+          FourierGrowth.QuantumSolvesForrelation (1 / 2 ^ (5 * ℓ)) (1 / 2 ^ (5 * ℓ) / 2) A
+'FourierGrowth.generator_from_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.GeneratorFromGrowth : Prop :=
+∃ G C,
+  ∀ (n b m : ℕ),
+    2 ≤ n →
+      1 ≤ b →
+        1 ≤ m →
+          ↑(G.seedLength n b m) ≤
+              C * ↑b ^ 2 * (Real.logb 2 ↑n + ↑m) * (Real.logb 2 (Real.logb 2 ↑n) + Real.logb 2 ↑b + ↑m) ∧
+            ∀ (f : (Fin n → Bool) → Bool),
+              (∀ (fixed : Complexity.Restriction (Fin n)) (k : ℕ),
+                  Cube.levelL1 (FourierGrowth.plusMinus (FourierGrowth.restrict f fixed)) k ≤ ↑b ^ k) →
+                FourierGrowth.Fools (G.outputLaw n b m) f (1 / 2 ^ m)
+'FourierGrowth.forrelation_needs_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FourierGrowth.ForrelationNeedsGrowth : Prop :=
+∀ (ℓ : ℕ),
+  2 ≤ ℓ →
+    ∃ c > 0,
+      ∀ᶠ (m : ℕ) in Filter.atTop,
+        ∀ (f : (FourierGrowth.Position ℓ m → Bool) → Bool) (b : ℝ),
+          0 ≤ b →
+            FourierGrowth.SolvesForrelation (1 / 2 ^ (5 * ℓ)) (1 / 2 ^ (5 * ℓ) / 2) f →
+              (∀ (fixed : Complexity.Restriction (FourierGrowth.Position ℓ m)),
+                  Cube.levelL1 (FourierGrowth.plusMinus (FourierGrowth.restrict f fixed)) ℓ ≤ b ^ ℓ) →
+                c * (↑ℓ * 2 ^ m) ^ ((1 - 1 / ↑ℓ) / 2) ≤ b

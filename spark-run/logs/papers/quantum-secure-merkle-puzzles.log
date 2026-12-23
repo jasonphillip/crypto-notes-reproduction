@@ -1,0 +1,227 @@
+# 2026-12-23T01:51:49Z  check.py quantum-secure-merkle-puzzles  JOBS=4
+OK MerkleOptimal.Definitions 5s
+OK MerkleOptimal.Background.Sums 5s
+OK Shared.Complexity.WordRAM.Fast.Attr 5s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Complexity.WordRAM.Language 10s
+OK MerkleOptimal.Views.Entries 5s
+OK QuantumMerkle.Definitions.Protocols 6s
+OK Shared.Complexity.WordRAM.Basic 7s
+OK MerkleOptimal.Views.Executions 6s
+OK QuantumMerkle.Definitions.Construction 5s
+OK Shared.Complexity.WordRAM.Fast.Term 8s
+OK Shared.Complexity.WordRAM.CompileExpr 7s
+OK MerkleOptimal.Views.Cells 5s
+OK Shared.Complexity.WordRAM.Fast.Runs 4s
+OK Shared.Probability.Divergence.ChangeOfMeasure 6s
+OK Shared.Complexity.WordRAM.Compile 5s
+OK MerkleOptimal.Views.Idealized 5s
+OK QuantumMerkle.Parameters 6s
+OK Shared.Complexity.WordRAM.Fast.Basic 6s
+OK Shared.Cryptography.Ideal.Protocols 5s
+OK MerkleOptimal.Views.Failure 6s
+OK Shared.Complexity.WordRAM.Fast.Rules 5s
+OK Shared.Probability.Divergence.KullbackLeibler 5s
+OK QuantumMerkle.Budget 3s
+OK Shared.Complexity.WordRAM.Fast.Tactic 4s
+OK Shared.Complexity.WordRAM.Fast.Heap 10s
+OK MerkleOptimal.Views.Estimates 5s
+OK Shared.Cryptography.PublicKey.Transcripts 3s
+OK Shared.Complexity.WordRAM.Fast.Loops 3s
+OK Shared.Quantum.Compressed.Stateful 4s
+OK Shared.Complexity.Definitions.WordMachine 3s
+OK MerkleOptimal.Batches.Families 5s
+OK Shared.Complexity.WordRAM.Fast.Numbers 3s
+OK MerkleOptimal.Background.Protocols 4s
+OK Shared.Complexity.WordRAM.Fast.Machine 4s
+OK Shared.Quantum.Mixed.Density 5s
+OK Shared.Complexity.WordRAM.Fast.Lists 5s
+OK QuantumMerkle.Definitions.Programs 3s
+OK Shared.Probability.Divergence.Hellinger 5s
+OK Shared.Complexity.Math.Log2 3s
+OK QuantumMerkle.Time.Quick 3s
+OK MerkleOptimal.Batches.Progress 4s
+OK MerkleOptimal.Background.Relabeling 3s
+OK QuantumMerkle.Time.Join 3s
+OK Shared.Probability.Divergence.ChiSquared 5s
+OK Shared.Quantum.Compressed.Purified 3s
+OK QuantumMerkle.Time.Access 5s
+OK QuantumMerkle.Time.Sieve 3s
+OK MerkleOptimal.Batches.Rules 4s
+OK QuantumMerkle.Quantum.AdversaryMatrix 4s
+OK QuantumMerkle.Time.Sizes 4s
+OK Shared.Quantum.Algorithms.Gram 4s
+OK MerkleOptimal.Oracles.OnePermutation 6s
+OK QuantumMerkle.Tree.Halves 3s
+OK QuantumMerkle.Time.Local 3s
+OK QuantumMerkle.Time.Field 5s
+OK MerkleOptimal.Oracles.RandomOracle 3s
+OK QuantumMerkle.Time.Stages 4s
+OK QuantumMerkle.Quantum.Means 3s
+OK QuantumMerkle.Time.Targets 4s
+OK MerkleOptimal.Sequential.FeasibleSequences 8s
+OK QuantumMerkle.Statements 3s
+OK Shared.Quantum.Algorithms.Conversion 3s
+OK MerkleOptimal.Forward.Planting 5s
+OK MerkleOptimal.Batches.Cost 4s
+OK QuantumMerkle.Time.Formats 4s
+OK QuantumMerkle.Tree.Entries 4s
+OK MerkleOptimal.Sequential.Attack 5s
+OK QuantumMerkle.Quantum.JointState 4s
+OK QuantumMerkle.Time.Batches 4s
+OK MerkleOptimal.Oracles.Permutations 6s
+OK QuantumMerkle.Quantum.Commutators 4s
+OK Shared.LinearAlgebra.Projections 15s
+OK QuantumMerkle.Tree.RandomLabels 4s
+OK MerkleOptimal.Batches.Gain 5s
+OK Shared.Quantum.Algorithms.Implementation 3s
+OK MerkleOptimal.Forward.Domination 4s
+OK QuantumMerkle.Tree.ListSizes 4s
+OK QuantumMerkle.Quantum.Multiplicative 3s
+OK MerkleOptimal.Sequential.Moves 6s
+OK MerkleOptimal.Views.Phases 4s
+OK MerkleOptimal.Oracles.Finishing 3s
+OK QuantumMerkle.Time.Wagner 5s
+OK QuantumMerkle.Time.Efficient 3s
+OK MerkleOptimal.LowerBound.Protocol 4s
+OK MerkleOptimal.Forward.Weights 3s
+OK QuantumMerkle.Tree.KnownLists 4s
+OK QuantumMerkle.Quantum.OneRegister 3s
+OK MerkleOptimal.Batches.Iteration 4s
+OK QuantumMerkle.Quantum.Povm 3s
+OK Shared.Quantum.Algorithms.Realization 3s
+OK QuantumMerkle.Quantum.Exponential 5s
+OK MerkleOptimal.Forward.Oracle 5s
+OK MerkleOptimal.LowerBound.Analysis 5s
+OK QuantumMerkle.Tree.Planted 6s
+OK MerkleOptimal.Statements 3s
+OK Shared.Quantum.Definitions.QueryCost 4s
+OK MerkleOptimal.Views.OneQueryAtATime 4s
+OK MerkleOptimal.Oracles.Cipher 7s
+OK MerkleOptimal.Batches.Attack 4s
+OK QuantumMerkle.Tree.Potential 5s
+OK QuantumMerkle.Quantum.PotentialOperator 5s
+OK MerkleOptimal.Sequential.Potential 4s
+OK QuantumMerkle.Quantum.Dephasing 4s
+OK Shared.Quantum.Algorithms.Oracles 5s
+OK QuantumMerkle.Time.Puzzles 4s
+OK QuantumMerkle.Security.Executions 3s
+OK QuantumMerkle.Quantum.Adversary 4s
+OK Shared.Quantum.Algorithms.Composition 4s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK QuantumMerkle.Security.Frames 3s
+OK Shared.Quantum.Algorithms.Examples 3s
+OK QuantumMerkle.Quantum.Composition 4s
+OK MerkleOptimal.Main 6s
+OK Shared.Quantum.Algorithms.Amplification 6s
+OK QuantumMerkle.Security.Runs 5s
+OK QuantumMerkle.Security.Repetition 6s
+OK Shared.Quantum.Algorithms.Classical 5s
+OK QuantumMerkle.Time.Protocol 5s
+OK QuantumMerkle.Security.PuzzleOperator 5s
+OK MerkleOptimal.LowerBound.HashChain 4s
+OK MerkleOptimal.LowerBound.Cipher 4s
+OK Shared.Quantum.Algorithms.Grover 4s
+OK Shared.Complexity.WordRAM.Fast.Step 4s
+OK QuantumMerkle.Security.ProtocolMatrix 5s
+OK QuantumMerkle.Time.Parties 4s
+OK QuantumMerkle.Security.Correctness 4s
+OK QuantumMerkle.Quantum.Search 4s
+OK QuantumMerkle.Security.Formats 4s
+OK QuantumMerkle.Quantum.Guessing 4s
+OK QuantumMerkle.Security.Resampling 4s
+OK QuantumMerkle.DecisionTrees 3s
+OK MerkleOptimal.Corollaries 10s
+OK QuantumMerkle.Asymptotics 6s
+OK QuantumMerkle.Sanity 5s
+OK QuantumMerkle.Security.Bounds 6s
+OK QuantumMerkle.Time.AllSolutions 3s
+OK QuantumMerkle.Security.OnePuzzle 8s
+OK QuantumMerkle.Optimality 4s
+OK QuantumMerkle.Main 5s
+OK QuantumMerkle 2s
+built 248 of 248 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.WordMachine 3s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Cryptography.Definitions.KEM 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK QuantumMerkle.Definitions.Protocols 3s
+OK QuantumMerkle.Definitions.Programs 3s
+OK QuantumMerkle.Definitions.Construction 4s
+OK QuantumMerkle.Statements 3s
+built 20 of 20 modules
+TRUSTED 4 files, 427 lines
+LIBRARY 16 files, 1466 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS QuantumMerkle.exponent_is_optimal : QuantumMerkle.ExponentIsOptimal (1152 declarations replayed)
+PROOF-ONLY QuantumMerkle.Programs.Run.nonempty_trees [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Trees.exists_eavesdropper [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Trees.le_of_secure [2 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP optimality 1a79712bde301a32 passed
+CONTROL the ill-typed definition was rejected
+PASS QuantumMerkle.quadratic_gap : QuantumMerkle.QuadraticGap (3054 declarations replayed)
+PASS QuantumMerkle.repeated_gap : QuantumMerkle.RepeatedGap (4 declarations replayed)
+PASS QuantumMerkle.negligible_advantage : QuantumMerkle.NegligibleAdvantage (29 declarations replayed)
+PASS QuantumMerkle.construction_cost : QuantumMerkle.ConstructionCost (7 declarations replayed)
+PASS QuantumMerkle.construction_bounds : QuantumMerkle.ConstructionBounds (3 declarations replayed)
+PASS QuantumMerkle.copies_cost : QuantumMerkle.CopiesCost (2 declarations replayed)
+PASS QuantumMerkle.copies_bounds : QuantumMerkle.CopiesBounds (0 declarations replayed)
+PASS QuantumMerkle.concrete_size : QuantumMerkle.ConcreteSize (3 declarations replayed)
+PASS QuantumMerkle.many_solutions : QuantumMerkle.ManySolutions (4 declarations replayed)
+PASS QuantumMerkle.sorting_lists_all : QuantumMerkle.SortingListsAll (33 declarations replayed)
+PASS QuantumMerkle.overflow_is_rare : QuantumMerkle.OverflowIsRare (5 declarations replayed)
+PASS QuantumMerkle.one_solution_is_hard : QuantumMerkle.OneSolutionIsHard (88 declarations replayed)
+PASS QuantumMerkle.one_puzzle_is_hard : QuantumMerkle.OnePuzzleIsHard (10 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.mem_list_node [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.pr_targetsOf_eq (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.ex_planted [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.exists_reverse_sampling [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.ex_card_list_le (1 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.pr_long_list_le (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.pr_abort_le [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.ex_potential_drop_sq_le [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.le_meanIn_puzzleOperator [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.movesAtMost_puzzleOperator [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.opNorm_puzzleOperator_mul_proj_le [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.ex_prob_solution_le [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY QuantumMerkle.IsAdversaryMatrix.correlation_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.execution_eq [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.runs_eq [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.Frame.exists_adversaryMatrix [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.xorCorrelation_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Protocol.Resampling.secure_copies [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Setup.secure_copies (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Protocol.error_written (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.Protocol.Secure.written (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.le_leaves (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.leaves_sq_le (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.leaves_le_rpow (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.inTheClear_insecure [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY QuantumMerkle.merklePuzzle_insecure [1 declarations outside the trusted modules] (81 declarations replayed)
+PROOF-ONLY QuantumMerkle.noAgreement_secure [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY QuantumMerkle.noAgreement_error [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY QuantumMerkle.Computes.length_input_le (3 declarations replayed)
+PROOF-ONLY QuantumMerkle.Computes.pays_for_bits (5 declarations replayed)
+PROOF-ONLY QuantumMerkle.Computes.depends_on_few (2 declarations replayed)
+PROOF-ONLY QuantumMerkle.Computes.output_unique (48 declarations replayed)
+PROOF-ONLY QuantumMerkle.Programs.Run.unique (6 declarations replayed)
+PROOF-ONLY QuantumMerkle.Protocol.Secure.ex_prob_key_le (0 declarations replayed)
+PROOF-ONLY QuantumMerkle.hasQueries_of_computes [1 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 820338dbe38c0e5f passed

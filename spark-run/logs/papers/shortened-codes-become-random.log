@@ -1,0 +1,149 @@
+# 2026-12-23T01:47:55Z  check.py shortened-codes-become-random  JOBS=4
+OK RandomShortening.Basic.Naming 4s
+OK RandomShortening.Bias.Sign 5s
+OK RandomShortening.Basic.Subspaces 6s
+OK RandomShortening.Basic.Parameters 6s
+OK RandomShortening.Definitions 3s
+OK RandomShortening.Tower.Copies 4s
+OK RandomShortening.Kernel.Sparse 5s
+OK RandomShortening.Bias.Flat 5s
+OK RandomShortening.Tower.Sizes 5s
+OK RandomShortening.Kernel.Counting 5s
+OK RandomShortening.Round.Few 4s
+OK RandomShortening.Predictors 5s
+OK RandomShortening.Bias.Characters 8s
+OK RandomShortening.Hashing.Spans 6s
+OK RandomShortening.Hashing.Estimates 7s
+OK RandomShortening.Tower.TopRow 5s
+OK RandomShortening.Bias.Relations 5s
+OK RandomShortening.Kernel.Experts 4s
+OK RandomShortening.Tower.Probes 8s
+OK RandomShortening.Bias.LongSums 3s
+OK RandomShortening.Tower.Stable 5s
+OK RandomShortening.Round.Value 4s
+OK RandomShortening.Hashing.Bets 3s
+OK RandomShortening.Runs 4s
+OK RandomShortening.Kernel.GoodRuns 7s
+OK RandomShortening.Tower.Definitions 5s
+OK RandomShortening.Tower.Difference 9s
+OK RandomShortening.Hashing.Collisions 8s
+OK RandomShortening.Tower.Frozen 6s
+OK RandomShortening.Kernel.Remembers 9s
+OK RandomShortening.Tower.Coherent 7s
+OK RandomShortening.Round.Tables 7s
+OK RandomShortening.Tower.Ladder 5s
+OK RandomShortening.Round.SpreadOrCovered 6s
+OK RandomShortening.Tower.Cost 6s
+OK RandomShortening.Round.Ascent 7s
+OK RandomShortening.Round.Stages 5s
+OK RandomShortening.Tower.Stabilize 5s
+OK RandomShortening.Hashing.Blocks 8s
+OK RandomShortening.Round.Link 4s
+OK RandomShortening.Hashing.Advantage 6s
+OK RandomShortening.Tower.Impossible 5s
+OK RandomShortening.Round.Types 5s
+OK RandomShortening.Hashing.Shrinking 8s
+OK RandomShortening.Fixed.Uniform 5s
+OK RandomShortening.Statements 3s
+OK RandomShortening.LPN.Kernels 3s
+OK RandomShortening.Round.Round 4s
+OK RandomShortening.Hashing.Halving 6s
+OK RandomShortening.Bias.Balanced 5s
+OK RandomShortening.Growth 4s
+OK RandomShortening.LPN.Attempts 3s
+OK RandomShortening.Remarks.BCH.Stepanov 5s
+OK RandomShortening.LPN.Binomial 7s
+OK RandomShortening.Remarks.Limits 5s
+OK RandomShortening.NextRow 7s
+OK RandomShortening.LPN.LPNFromHints 6s
+OK RandomShortening.Remarks.BCH.Balanced 7s
+OK RandomShortening.Remarks.CrowdedMaps 6s
+OK RandomShortening.Remarks.FarFromRandom 5s
+OK RandomShortening.Remarks.LastTerm 4s
+OK RandomShortening.Fixed.Hybrid 8s
+OK RandomShortening.Remarks.ReedSolomon 3s
+OK RandomShortening.Fixed.Descent 7s
+OK RandomShortening.Fixed.General 5s
+OK RandomShortening.Fixed.Codes 5s
+OK RandomShortening.Theorem 6s
+OK RandomShortening.LPN.Reduction 4s
+OK RandomShortening.LPN.Decoder 4s
+OK RandomShortening.LPN.HintsFromLPN 8s
+OK RandomShortening.LPN.Equivalence 4s
+OK RandomShortening.LPN.LowNoise 5s
+OK RandomShortening.Sanity 5s
+OK RandomShortening.Main 4s
+built 166 of 166 modules
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Probability.Fourier.Characters 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK RandomShortening.Definitions 3s
+OK RandomShortening.Statements 3s
+built 11 of 11 modules
+TRUSTED 2 files, 296 lines
+LIBRARY 9 files, 684 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS RandomShortening.balancedCodesBecomeRandom : RandomShortening.BalancedCodesBecomeRandom (1657 declarations replayed)
+PASS RandomShortening.smallerDimensionSuffices : RandomShortening.SmallerDimensionSuffices (0 declarations replayed)
+PASS RandomShortening.downToAnyDimension : RandomShortening.DownToAnyDimension (82 declarations replayed)
+PASS RandomShortening.anyField : RandomShortening.AnyField (14 declarations replayed)
+PASS RandomShortening.codesOverAnyField : RandomShortening.CodesOverAnyField (2 declarations replayed)
+PASS RandomShortening.randomKeptRows : RandomShortening.RandomKeptRows (5 declarations replayed)
+PASS RandomShortening.randomnessWithoutNoise : RandomShortening.RandomnessWithoutNoise (93 declarations replayed)
+PASS RandomShortening.hintsFromLPN : RandomShortening.HintsFromLPN (377 declarations replayed)
+PASS RandomShortening.lpnFromHints : RandomShortening.LPNFromHints (106 declarations replayed)
+PASS RandomShortening.quasiPolynomialEquivalence : RandomShortening.QuasiPolynomialEquivalence (57 declarations replayed)
+PASS RandomShortening.lowNoiseIsEasy : RandomShortening.LowNoiseIsEasy (13 declarations replayed)
+PASS RandomShortening.mostCodesAreBalanced : RandomShortening.MostCodesAreBalanced (4 declarations replayed)
+PASS RandomShortening.dualBCHIsBalanced : RandomShortening.DualBCHIsBalanced (75 declarations replayed)
+PASS RandomShortening.twoOnesForever : RandomShortening.TwoOnesForever (7 declarations replayed)
+PASS RandomShortening.twoOnesNeverRandom : RandomShortening.TwoOnesNeverRandom (9 declarations replayed)
+PASS RandomShortening.countingBound : RandomShortening.CountingBound (2 declarations replayed)
+PASS RandomShortening.nearlyQuadraticIsNeeded : RandomShortening.NearlyQuadraticIsNeeded (13 declarations replayed)
+PASS RandomShortening.reedSolomonForever : RandomShortening.ReedSolomonForever (31 declarations replayed)
+PASS RandomShortening.reedSolomonNeverRandom : RandomShortening.ReedSolomonNeverRandom (4 declarations replayed)
+PASS RandomShortening.lastTermIsNeeded : RandomShortening.LastTermIsNeeded (13 declarations replayed)
+PASS RandomShortening.crowdedMaps : RandomShortening.CrowdedMaps (30 declarations replayed)
+PROOF-ONLY RandomShortening.Admissible.minorIsRandom [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.Admissible.freshMinorIsRandom [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.Suitable.minor [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.SmallBias.flat [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.SmallBias.pr_long_sum_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.next_row_looks_uniform [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.structured_persistent [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.structured_listed [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.list_grows [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.kernel_remembers [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.State.exists_link [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.Tower.not_crowded [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.State.round [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.exists_balanced_independent (3 declarations replayed)
+PROOF-ONLY RandomShortening.eventually_pr_balanced (0 declarations replayed)
+PROOF-ONLY RandomShortening.minor_code (0 declarations replayed)
+PROOF-ONLY RandomShortening.Balanced.pr_dependent_rows_le (0 declarations replayed)
+PROOF-ONLY RandomShortening.LPN.close_reduction [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomShortening.eventually_large (0 declarations replayed)
+PROOF-ONLY RandomShortening.exists_dualBCH (3 declarations replayed)
+PROOF-ONLY RandomShortening.exists_short_dualBCH (6 declarations replayed)
+PROOF-ONLY RandomShortening.Balanced.dim_code (1 declarations replayed)
+PROOF-ONLY RandomShortening.not_balanced_of_two_ones (2 declarations replayed)
+PROOF-ONLY RandomShortening.charFun_unif_le (7 declarations replayed)
+PROOF-ONLY RandomShortening.exists_code_of_small_bias (4 declarations replayed)
+PROOF-ONLY RandomShortening.solvesLPN_by_elimination (0 declarations replayed)
+PROOF-ONLY RandomShortening.solvesLPN_by_guessing (3 declarations replayed)
+PROOF-ONLY RandomShortening.SolvesLPN.le_of_no_samples (2 declarations replayed)
+PROOF-ONLY RandomShortening.exists_decodesWithHints (1 declarations replayed)
+PROOF-ONLY RandomShortening.not_decodesWithHints (2 declarations replayed)
+PROOF-ONLY RandomShortening.nonempty_params [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RandomShortening.exists_tower [18 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 0bb0bf7e8c28f6ca passed

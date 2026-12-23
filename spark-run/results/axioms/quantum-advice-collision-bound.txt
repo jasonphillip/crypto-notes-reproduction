@@ -1,0 +1,115 @@
+# lean exit status 0
+# theorems asked: 17
+'AdviceCollisions.gains_only_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.GainsOnlyAdd : Prop :=
+∀ δ > 0,
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ [inst : NeZero N] (M S T : ℕ) (A : AdviceCollisions.Adversary (ZMod N) (Fin M) S T),
+      A.success T ≤ (↑S + ↑T) * ↑T ^ 2 / ↑N ^ (1 - δ)
+'AdviceCollisions.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.ExplicitBound : Prop :=
+∀ (V Block : Type) [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : AddCommGroup V] [inst_3 : Fintype Block]
+  [inst_4 : DecidableEq Block] (S T B h : ℕ),
+  16 ≤ Fintype.card V →
+    1 ≤ S →
+      1 ≤ T →
+        B ≤ T →
+          1 ≤ h →
+            ∀ (A : AdviceCollisions.Adversary V Block S T), A.success B ≤ AdviceCollisions.bound (Fintype.card V) S T h
+'AdviceCollisions.subpolynomial_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.SubpolynomialLoss : Prop :=
+∃ c,
+  ∀ (N M S T B : ℕ) [inst : NeZero N],
+    16 ≤ N →
+      B ≤ T →
+        ∀ (A : AdviceCollisions.Adversary (ZMod N) (Fin M) S T),
+          A.success B ≤ 2 ^ (c * √(Real.logb 2 ↑N * Real.logb 2 (Real.logb 2 ↑N))) * ((↑S * ↑T ^ 2 + ↑T ^ 3) / ↑N)
+'AdviceCollisions.quantum_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.QuantumAttack : Prop :=
+∃ c > 0,
+  ∀ (N M S T : ℕ) [inst : NeZero N],
+    16 ≤ N → N ≤ M → ∃ A, A.HasClassicalAdvice ∧ c * min 1 ((↑T + ↑S / Real.logb 2 ↑N) * ↑T ^ 2 / ↑N) ≤ A.success 2
+'AdviceCollisions.classical_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.ClassicalAttack : Prop :=
+∃ c > 0,
+  ∀ (N M S T : ℕ) [inst : NeZero N],
+    16 ≤ N → N ≤ M → 2 ≤ T → ∃ A, c * min 1 ((1 + ↑S / Real.logb 2 ↑N) * ↑T ^ 2 / ↑N) ≤ A.success T
+'AdviceCollisions.classical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.ClassicalBound : Prop :=
+∃ C,
+  ∀ (N M S T : ℕ) [inst : NeZero N] (A : AdviceCollisions.ClassicalAdversary (ZMod N) (Fin M) S T),
+    A.success T ≤ C * ((1 + ↑S) * ↑T ^ 2 / ↑N)
+'AdviceCollisions.classical_two_block_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.ClassicalTwoBlockAttack : Prop :=
+∃ c > 0,
+  ∀ (N M S T : ℕ) [inst : NeZero N],
+    16 ≤ N → N ≤ M → 2 ≤ T → ∃ A, c * min 1 ((↑T + ↑S / Real.logb 2 ↑N) * ↑T / ↑N) ≤ A.success 2
+'AdviceCollisions.classical_two_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.ClassicalTwoBlockBound : Prop :=
+∃ C,
+  ∀ (N M S T : ℕ) [inst : NeZero N],
+    16 ≤ N →
+      1 ≤ T →
+        ∀ (A : AdviceCollisions.ClassicalAdversary (ZMod N) (Fin M) S T),
+          A.success 2 ≤ C * Real.logb 2 ↑N * ((↑S + ↑T) * ↑T / ↑N)
+'AdviceCollisions.one_resource_is_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.OneResourceIsEnough : Prop :=
+∀ δ > 0,
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ [inst : NeZero N] (M S T : ℕ),
+      N ≤ M →
+        2 ≤ T →
+          ∃ quantum classical,
+            ∀ (A : AdviceCollisions.Adversary (ZMod N) (Fin M) S T),
+              A.success T ≤ ↑N ^ δ * max (quantum.success T) (classical.success T)
+'AdviceCollisions.two_blocks_and_classical_advice_are_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.TwoBlocksAndClassicalAdviceAreEnough : Prop :=
+∀ δ > 0,
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ [inst : NeZero N] (M S T : ℕ),
+      N ≤ M →
+        ∃ simple,
+          simple.HasClassicalAdvice ∧
+            ∀ (A : AdviceCollisions.Adversary (ZMod N) (Fin M) S T), A.success T ≤ ↑N ^ δ * simple.success 2
+'AdviceCollisions.long_messages_have_a_higher_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.LongMessagesHaveAHigherThreshold : Prop :=
+∀ γ > 0,
+  ∀ δ > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ [inst : NeZero N] (M S T B : ℕ),
+        B ≤ T →
+          ↑N ^ γ ≤ ↑B →
+            ↑T ^ 3 ≤ ↑N ^ (1 - γ) →
+              ↑S * ↑T ^ 2 * ↑B ≤ ↑N ^ (1 + δ) →
+                ∀ (A : AdviceCollisions.Adversary (ZMod N) (Fin M) S T), A.success B ≤ ↑N ^ (2 * δ - γ)
+'AdviceCollisions.cube_root_is_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.CubeRootIsNeeded : Prop :=
+∀ p > 0,
+  ∀ δ > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ [inst : NeZero N] (M T : ℕ) (A : AdviceCollisions.Adversary (ZMod N) (Fin M) T T),
+        p ≤ A.success T → ↑N ^ (1 / 3 - δ) ≤ ↑T
+'AdviceCollisions.cube_root_is_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.CubeRootIsEnough : Prop :=
+∃ p > 0,
+  ∀ δ > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ [inst : NeZero N] (M T : ℕ),
+        N ≤ M → ↑N ^ (1 / 3 + δ) ≤ ↑T → (∃ quantum, p ≤ quantum.success T) ∧ ∃ classical, p ≤ classical.success T
+'AdviceCollisions.long_messages_collide' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.LongMessagesCollide : Prop :=
+∀ (N M : ℕ) [NeZero N] (H : ZMod N × Fin M → ZMod N) (salt : ZMod N) (m : Fin M),
+  AdviceCollisions.IsCollision (N + N.factorial) H salt (List.replicate N m, List.replicate (N + N.factorial) m)
+'AdviceCollisions.nothing_new_at_real_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.NothingNewAtRealSizes : Prop :=
+∀ (N S T h : ℕ), 16 ≤ N → Real.logb 2 ↑N ≤ 4000 → 1 ≤ h → min 1 (↑S * ↑T ^ 3 / ↑N) ≤ AdviceCollisions.bound N S T h
+'AdviceCollisions.success_is_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.SuccessIsProbability : Prop :=
+∀ (N M S T : ℕ) [inst : NeZero N] (A : AdviceCollisions.Adversary (ZMod N) (Fin M) S T),
+  Monotone A.success ∧ ∀ (B : ℕ), 0 ≤ A.success B ∧ A.success B ≤ 1
+'AdviceCollisions.quantum_covers_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AdviceCollisions.QuantumCoversClassical : Prop :=
+∀ (N M S T : ℕ) [inst : NeZero N],
+  1 ≤ M →
+    ∀ (A : AdviceCollisions.ClassicalAdversary (ZMod N) (Fin M) S T),
+      ∃ A', A'.HasClassicalAdvice ∧ A'.success = A.success

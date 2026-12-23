@@ -1,0 +1,180 @@
+# lean exit status 0
+# theorems asked: 15
+'TweakableRounds.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.Main : Prop :=
+∀ (X Tw : Type) [inst : Finite X] [inst_1 : Finite Tw] (w r q p : ℕ) (δ : ℝ)
+  (layer : Fin (r + 1) → Law (TweakableRounds.Layer Tw X w)),
+  1 ≤ w →
+    1 ≤ r →
+      0 ≤ δ →
+        (∀ (i : Fin (r + 1)), TweakableRounds.SuperUniversal δ (layer i)) →
+          have ε := ↑w * (↑p + ↑w * ↑q) * δ;
+          (↑r + 1) ^ 2 * ↑w * ε ≤ 1 / 4 →
+            TweakableRounds.Secure (Law.pi layer) TweakableRounds.network q p (64 * ↑r * ↑q * (4 * ε) ^ r)
+'TweakableRounds.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.Conjecture : Prop :=
+∀ (w r : ℕ) (c : ℝ),
+  1 ≤ w →
+    1 ≤ r →
+      ∃ C,
+        ∀ (X Tw : Type) [inst : Finite X] [Nonempty X] [inst_2 : Finite Tw]
+          (layer : Fin (r + 1) → Law (TweakableRounds.Layer Tw X w)) (q : ℕ),
+          (∀ (i : Fin (r + 1)), TweakableRounds.SuperUniversal (c / ↑(Nat.card X)) (layer i)) →
+            TweakableRounds.Secure (Law.pi layer) TweakableRounds.network q q (C * ↑q ^ (r + 1) / ↑(Nat.card X) ^ r)
+'TweakableRounds.four_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.FourRounds : Prop :=
+∀ (X Tw : Type) [inst : Finite X] [inst_1 : Finite Tw] (layer : Fin (4 + 1) → Law (TweakableRounds.Layer Tw X 256)),
+  Nat.card X = 2 ^ 128 →
+    (∀ (i : Fin (4 + 1)), TweakableRounds.SuperUniversal ((256 + 1) / (2 ^ 128 - 256)) (layer i)) →
+      TweakableRounds.Secure (Law.pi layer) TweakableRounds.network (2 ^ 79) (2 ^ 79) (1 / 2)
+'TweakableRounds.further_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.FurtherRound : Prop :=
+∀ (X Tw : Type) [inst : Finite X] [inst_1 : Finite Tw] (w r q p : ℕ) (bound : ℝ)
+  (layer : Fin (r + 2) → Law (TweakableRounds.Layer Tw X w)),
+  TweakableRounds.Secure (Law.pi (Fin.init layer)) TweakableRounds.network q p bound →
+    TweakableRounds.Secure (Law.pi layer) TweakableRounds.network q p bound
+'TweakableRounds.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.Table : Prop :=
+(∀ entry ∈ [(2, 76.9), (3, 87.3), (4, 93.6), (5, 97.9), (6, 100.9), (8, 104.9), (10, 107.5)],
+    TweakableRounds.Reaches 4 entry.1 entry.2) ∧
+  ∀ entry ∈ [(2, 65.3), (3, 74.3), (4, 79.7), (5, 83.4), (6, 86.0), (8, 87.9), (10, 87.9)],
+    TweakableRounds.Reaches 256 entry.1 entry.2
+'TweakableRounds.secret_sboxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.SecretSBoxes : Prop :=
+∀ (X Tw : Type) [inst : Finite X] [inst_1 : Finite Tw] (w r q : ℕ) (δ : ℝ)
+  (layer : Fin (r + 1) → Law (TweakableRounds.Layer Tw X w)) (E : Law (Equiv.Perm X))
+  (D : Law (Cryptography.QueryAlg (Tw × Bool × (Fin w → X)) (Fin w → X) Bool)),
+  1 ≤ w →
+    1 ≤ r →
+      0 ≤ δ →
+        (∀ (i : Fin (r + 1)), TweakableRounds.SuperUniversal δ (layer i)) →
+          (∀ A ∈ D.support, A.AtMost q) →
+            have ε := ↑w * (↑w * ↑q) * δ;
+            have B := TweakableRounds.reduction (Law.pi layer) TweakableRounds.networkProgram E D;
+            (↑r + 1) ^ 2 * ↑w * ε ≤ 1 / 4 →
+              (∀ (i : Fin r), ∀ A ∈ (B i).support, A.AtMost (w * q)) ∧
+                TweakableRounds.randomizedAdvantage D
+                    (TweakableRounds.withBlockCipher (Law.pi layer) TweakableRounds.network E)
+                    (Cryptography.idealCipher Tw (Fin w → X)) ≤
+                  ∑ i, TweakableRounds.sprpAdvantage E (B i) + 64 * ↑r * ↑q * (4 * ε) ^ r
+'TweakableRounds.secret_sboxes_timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.SecretSBoxesTimed : Prop :=
+∀ (Tw : Type) [inst : Finite Tw] [inst_1 : Complexity.Bits Tw] (n w r q t ℓ e : ℕ) (δ η : ℝ)
+  (layer : Fin (r + 1) → Law (TweakableRounds.Layer Tw (Cryptography.Str n) w))
+  (E : Law (Equiv.Perm (Cryptography.Str n))),
+  1 ≤ w →
+    1 ≤ r →
+      0 ≤ δ →
+        (∀ (i : Fin (r + 1)), TweakableRounds.SuperUniversal δ (layer i)) →
+          (∀ (i : Fin (r + 1)), ∀ T ∈ (layer i).support, Complexity.HasCirc (TweakableRounds.access T) ℓ) →
+            (∀ π ∈ E.support, Complexity.HasCirc (Cryptography.bothWays π) e) →
+              TweakableRounds.TimedIndist (w * q) (t + TweakableRounds.overhead n w r q ℓ e) η
+                  (E.map Cryptography.bothWays) (Cryptography.idealPermutation (Cryptography.Str n)) →
+                have ε := ↑w * (↑w * ↑q) * δ;
+                (↑r + 1) ^ 2 * ↑w * ε ≤ 1 / 4 →
+                  TweakableRounds.TimedIndist q t (↑r * η + 64 * ↑r * ↑q * (4 * ε) ^ r)
+                    (TweakableRounds.withBlockCipher (Law.pi layer) TweakableRounds.network E)
+                    (Cryptography.idealCipher Tw (Fin w → Cryptography.Str n))
+'TweakableRounds.secret_sboxes_many_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.SecretSBoxesManyKeys : Prop :=
+∀ (Tw : Type) [inst : Finite Tw] [inst_1 : Complexity.Bits Tw] (n w r q t ℓ : ℕ) (δ η : ℝ)
+  (layer : Fin (r + 1) → Law (TweakableRounds.Layer Tw (Cryptography.Str n) w))
+  (E : Law (Equiv.Perm (Cryptography.Str n))),
+  1 ≤ w →
+    1 ≤ r →
+      0 ≤ δ →
+        (∀ (i : Fin (r + 1)), TweakableRounds.SuperUniversal δ (layer i)) →
+          (∀ (i : Fin (r + 1)), ∀ T ∈ (layer i).support, Complexity.HasCirc (TweakableRounds.access T) ℓ) →
+            TweakableRounds.TimedIndist (2 * r * w * q) (t + 2 * q * ((r + 1) * ℓ + 3 * w * n)) η
+                ((E.iid (Fin r)).map TweakableRounds.access) (Cryptography.idealCipher (Fin r) (Cryptography.Str n)) →
+              have ε := ↑w * (↑w * ↑q) * δ;
+              (↑r + 1) ^ 2 * ↑w * ε ≤ 1 / 4 →
+                TweakableRounds.TimedIndist q t (η + 64 * ↑r * ↑q * (4 * ε) ^ r)
+                  (TweakableRounds.withBlockCipher (Law.pi layer) TweakableRounds.network E)
+                  (Cryptography.idealCipher Tw (Fin w → Cryptography.Str n))
+'TweakableRounds.every_transcript' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.EveryTranscript : Prop :=
+∀ (X Tw : Type) [inst : Finite X] [inst_1 : Finite Tw] (w r q p : ℕ) (δ : ℝ)
+  (layers : Law (Fin (r + 1) → TweakableRounds.Layer Tw X w)),
+  1 ≤ w →
+    1 ≤ r →
+      0 ≤ δ →
+        TweakableRounds.Forward δ layers →
+          TweakableRounds.Backward δ layers →
+            have ε := ↑w * (↑p + ↑w * ↑q) * δ;
+            (↑r + 1) ^ 2 * ↑w * ε ≤ 1 / 4 →
+              TweakableRounds.PointwiseClose layers TweakableRounds.network q p (64 * ↑r * ↑q * (4 * ε) ^ r)
+'TweakableRounds.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.General : Prop :=
+∀ (X Tw : Type) [inst : Finite X] [inst_1 : Finite Tw] (w r q p : ℕ) (δ : ℝ)
+  (layers : Law (Fin (r + 1) → TweakableRounds.Layer Tw X w)),
+  1 ≤ w →
+    1 ≤ r →
+      0 ≤ δ →
+        TweakableRounds.Forward δ layers →
+          TweakableRounds.Backward δ layers →
+            have ε := ↑w * (↑p + ↑w * ↑q) * δ;
+            (↑r + 1) ^ 2 * ↑w * ε ≤ 1 / 4 →
+              TweakableRounds.Secure layers TweakableRounds.network q p (64 * ↑r * ↑q * (4 * ε) ^ r)
+'TweakableRounds.even_mansour' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.EvenMansour : Prop :=
+∀ (Tw : Type) [inst : Finite Tw] (n r q p : ℕ) (δ : ℝ) (H : Law (Tw → Cryptography.Str n)),
+  1 ≤ r →
+    0 ≤ δ →
+      TweakableRounds.XorUniversal δ H →
+        TweakableRounds.AlmostUniform δ H →
+          (↑r + 1) ^ 2 * (↑p + ↑q) * δ ≤ 1 / 4 →
+            TweakableRounds.Secure (H.iid (Fin r)) TweakableRounds.cascade q p (64 * ↑r * ↑q * (4 * (↑p + ↑q) * δ) ^ r)
+'TweakableRounds.lrw2' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.LRW2 : Prop :=
+∀ (Tw : Type) [inst : Finite Tw] (n r q : ℕ) (δ : ℝ) (H : Law (Tw → Cryptography.Str n))
+  (E : Law (Equiv.Perm (Cryptography.Str n)))
+  (D : Law (Cryptography.QueryAlg (Tw × Bool × Cryptography.Str n) (Cryptography.Str n) Bool)),
+  1 ≤ r →
+    TweakableRounds.XorUniversal δ H →
+      1 / 2 ^ n ≤ δ →
+        (↑r + 1) ^ 2 * ↑q * δ ≤ 1 / 4 →
+          (∀ A ∈ D.support, A.AtMost q) →
+            have B := TweakableRounds.reduction (H.iid (Fin r)) TweakableRounds.cascadeProgram E D;
+            (∀ (i : Fin r), ∀ A ∈ (B i).support, A.AtMost q) ∧
+              TweakableRounds.randomizedAdvantage D
+                  (TweakableRounds.withBlockCipher (H.iid (Fin r)) TweakableRounds.cascade E)
+                  (Cryptography.idealCipher Tw (Cryptography.Str n)) ≤
+                ∑ i, TweakableRounds.sprpAdvantage E (B i) + 64 * ↑r * ↑q * (4 * ↑q * δ) ^ r
+'TweakableRounds.lrw2_timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.LRW2Timed : Prop :=
+∀ (Tw : Type) [inst : Finite Tw] [inst_1 : Complexity.Bits Tw] (n r q t ℓ e : ℕ) (δ η : ℝ)
+  (H : Law (Tw → Cryptography.Str n)) (E : Law (Equiv.Perm (Cryptography.Str n))),
+  1 ≤ r →
+    TweakableRounds.XorUniversal δ H →
+      1 / 2 ^ n ≤ δ →
+        (↑r + 1) ^ 2 * ↑q * δ ≤ 1 / 4 →
+          (∀ h ∈ H.support, Complexity.HasCirc h ℓ) →
+            (∀ π ∈ E.support, Complexity.HasCirc (Cryptography.bothWays π) e) →
+              TweakableRounds.TimedIndist q (t + TweakableRounds.overhead n 1 r q (2 * (ℓ + n)) e) η
+                  (E.map Cryptography.bothWays) (Cryptography.idealPermutation (Cryptography.Str n)) →
+                TweakableRounds.TimedIndist q t (↑r * η + 64 * ↑r * ↑q * (4 * ↑q * δ) ^ r)
+                  (TweakableRounds.withBlockCipher (H.iid (Fin r)) TweakableRounds.cascade E)
+                  (Cryptography.idealCipher Tw (Cryptography.Str n))
+'TweakableRounds.lrw2_many_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.LRW2ManyKeys : Prop :=
+∀ (Tw : Type) [inst : Finite Tw] [inst_1 : Complexity.Bits Tw] (n r q t ℓ : ℕ) (δ η : ℝ)
+  (H : Law (Tw → Cryptography.Str n)) (E : Law (Equiv.Perm (Cryptography.Str n))),
+  1 ≤ r →
+    TweakableRounds.XorUniversal δ H →
+      1 / 2 ^ n ≤ δ →
+        (↑r + 1) ^ 2 * ↑q * δ ≤ 1 / 4 →
+          (∀ h ∈ H.support, Complexity.HasCirc h ℓ) →
+            TweakableRounds.TimedIndist (2 * r * q) (t + 2 * q * ((r + 1) * (2 * (ℓ + n)) + 3 * n)) η
+                ((E.iid (Fin r)).map TweakableRounds.access) (Cryptography.idealCipher (Fin r) (Cryptography.Str n)) →
+              TweakableRounds.TimedIndist q t (η + 64 * ↑r * ↑q * (4 * ↑q * δ) ^ r)
+                (TweakableRounds.withBlockCipher (H.iid (Fin r)) TweakableRounds.cascade E)
+                (Cryptography.idealCipher Tw (Cryptography.Str n))
+'TweakableRounds.lrw1' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TweakableRounds.Statements.LRW1 : Prop :=
+∀ (n r q : ℕ),
+  1 ≤ r →
+    (↑r + 1) ^ 2 * ↑q ≤ (2 ^ n - 1) / 4 →
+      Cryptography.QueryIndist q (64 * ↑r * ↑q * (4 * ↑q / (2 ^ n - 1)) ^ r)
+        (law fun P => TweakableRounds.access (TweakableRounds.cascadedLRW1 P))
+        (Cryptography.idealCipher (Cryptography.Str n) (Cryptography.Str n))

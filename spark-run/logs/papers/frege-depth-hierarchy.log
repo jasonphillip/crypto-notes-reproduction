@@ -1,0 +1,154 @@
+# 2026-12-23T01:52:12Z  check.py frege-depth-hierarchy  JOBS=4
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.Consistency 0s
+OK Shared.ProofSystems.Frege 0s
+OK Shared.ProofSystems.FregeComplete 0s
+OK Shared.ProofSystems.Frege.Basic 1s
+OK Shared.ProofSystems.FregeDepth 0s
+OK DepthHierarchy.Definitions.BoundedArithmetic 4s
+OK Shared.Complexity.Boolean.DecisionTree 4s
+OK Shared.ProofSystems.Frege.Depth 1s
+OK Shared.ProofSystems.Derivation.Basic 0s
+OK Shared.ProofSystems.Frege.DerivedRules 0s
+OK Shared.ProofSystems.Frege.Shoenfield 0s
+OK Shared.ProofSystems.Resolution 0s
+OK DepthHierarchy.Definitions.SequentCalculus 6s
+OK Shared.ProofSystems.Frege.Disjunctions 0s
+OK Shared.ProofSystems.Resolution.Basic 0s
+OK Shared.ProofSystems.Derivation.Cost 0s
+OK Shared.ProofSystems.Frege.SimulatesResolution 0s
+OK DepthHierarchy.Arithmetic.Semantics 4s
+OK DepthHierarchy.Formulas.ThreeCNF 4s
+OK DepthHierarchy.UpperBound.Derivations 4s
+OK DepthHierarchy.Definitions.OtherSystems 3s
+OK DepthHierarchy.Sequents 3s
+OK DepthHierarchy.Trees 4s
+OK DepthHierarchy.Arithmetic.Numbers 6s
+OK DepthHierarchy.Formulas.Ordering 5s
+OK DepthHierarchy.UpperBound.Outlines 4s
+OK DepthHierarchy.Arithmetic.Provable.Codes 4s
+OK DepthHierarchy.Switching.CanonicalTree 4s
+OK DepthHierarchy.Formulas.Lift 6s
+OK DepthHierarchy.Arithmetic.Unprovable.Bounded 4s
+OK DepthHierarchy.Arithmetic.Provable.Definable 4s
+OK DepthHierarchy.Switching.Decoding 4s
+OK DepthHierarchy.Arithmetic.Provable.Clauses 3s
+OK DepthHierarchy.Switching.RandomProjection 6s
+OK DepthHierarchy.Switching.Guessing 3s
+OK DepthHierarchy.Arithmetic.Unprovable.Forcing 5s
+OK DepthHierarchy.Numbering.Listing 5s
+OK DepthHierarchy.Evaluation 4s
+OK DepthHierarchy.Adversary 5s
+OK DepthHierarchy.Switching.MissingShare 6s
+OK DepthHierarchy.Arithmetic.Unprovable.Requests 5s
+OK DepthHierarchy.Arithmetic.Provable.Induction 4s
+OK DepthHierarchy.UpperBound.ShortArguments 4s
+OK DepthHierarchy.Arithmetic.Unprovable.Limit 3s
+OK DepthHierarchy.LowerBound.Defender 5s
+OK DepthHierarchy.Arithmetic.Unprovable.Answers 5s
+OK DepthHierarchy.Arithmetic.Provable.Uniform 12s
+OK DepthHierarchy.Arithmetic.Standard 3s
+OK DepthHierarchy.Numbering.Program 4s
+OK DepthHierarchy.Arithmetic.Provable.Ordering 4s
+OK DepthHierarchy.Switching 5s
+OK DepthHierarchy.Arithmetic.Unprovable.Truth 5s
+OK DepthHierarchy.Arithmetic.Provable.Decoding 6s
+OK DepthHierarchy.UpperBound.HiddenValues 5s
+OK DepthHierarchy.Numbering.Correct 6s
+OK DepthHierarchy.LowerBound.Sequent 5s
+OK DepthHierarchy.UpperBound.Substitution 4s
+OK DepthHierarchy.Arithmetic.Provable.Lift 8s
+OK DepthHierarchy.Arithmetic.Provable.DecodingLift 3s
+OK DepthHierarchy.UpperBound.Expansion 6s
+OK DepthHierarchy.Arithmetic.Unprovable.Collapse 3s
+OK DepthHierarchy.Adversary.Ordering 5s
+OK DepthHierarchy.Arithmetic.Unprovable.Witnessing 4s
+OK DepthHierarchy.UpperBound.Ordering 5s
+OK DepthHierarchy.Arithmetic.FalseClause 4s
+OK DepthHierarchy.LowerBound.Frege 4s
+OK DepthHierarchy.Simulation.Res 4s
+OK DepthHierarchy.Simulation.Frege 7s
+OK DepthHierarchy.Arithmetic.Unprovable 4s
+OK DepthHierarchy.UpperBound 4s
+OK DepthHierarchy.Numbering 7s
+OK DepthHierarchy.Arithmetic.Provable 3s
+OK DepthHierarchy.Statements 3s
+OK DepthHierarchy.LowerBound.Res 3s
+OK DepthHierarchy.LowerBound 3s
+OK DepthHierarchy.Arithmetic 3s
+OK DepthHierarchy.Main 3s
+OK DepthHierarchy.Variants 4s
+OK DepthHierarchy.Sanity 5s
+built 139 of 139 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.ProofSystems.Frege 0s
+OK Shared.ProofSystems.FregeDepth 0s
+OK Shared.ProofSystems.FregeComplete 0s
+OK DepthHierarchy.Definitions.BoundedArithmetic 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK DepthHierarchy.Definitions.SequentCalculus 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK DepthHierarchy.Definitions.OtherSystems 3s
+OK DepthHierarchy.Statements 2s
+built 13 of 13 modules
+TRUSTED 4 files, 361 lines
+LIBRARY 9 files, 612 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS DepthHierarchy.depth_separation : DepthHierarchy.DepthSeparation (2093 declarations replayed)
+PASS DepthHierarchy.fanIn_separation : DepthHierarchy.FanInSeparation (4 declarations replayed)
+PASS DepthHierarchy.res_separation : DepthHierarchy.ResSeparation (68 declarations replayed)
+PASS DepthHierarchy.frege_separation : DepthHierarchy.FregeSeparation (443 declarations replayed)
+PASS DepthHierarchy.theory_separation : DepthHierarchy.TheorySeparation (828 declarations replayed)
+PASS DepthHierarchy.search_separation : DepthHierarchy.SearchSeparation (8 declarations replayed)
+PROOF-ONLY DepthHierarchy.upper_bound [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Switching.switching_lemma_few_shares [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Switching.switching_lemma_many_shares [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.separating_defensible [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.refutes_eta [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.no_short_reduction [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.LK.refutable_iff (57 declarations replayed)
+PROOF-ONLY DepthHierarchy.LK.inclusions (1 declarations replayed)
+PROOF-ONLY DepthHierarchy.Res.Refutation.sound (1 declarations replayed)
+PROOF-ONLY DepthHierarchy.exists_frege_system (78 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.inclusions (2 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.realize_allLE (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.realize_inductionAxiom (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.sigma_closed (1 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.not_sigma_all (1 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.standard_model (1 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.ProvesTotal.sound (1 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.reduction_self (1 declarations replayed)
+PROOF-ONLY DepthHierarchy.exists_separates [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Separates.frege [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Switching.projection_preserves [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Switching.exists_missing_share [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Switching.hides_of_misses [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Switching.pr_deep_of_misses [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Evaluation.extend [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.OP.consistent [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Defensible.lk_lines [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.exists_numbering [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.res_simulates (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.frege_simulates (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.Provable.Refutes.lift [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.Provable.reading_eta [114 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.exists_falseClauseProblem [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.Unprovable.witnessing [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.LK.limits_exclude (3 declarations replayed)
+PROOF-ONLY DepthHierarchy.Res.refutable_iff (2 declarations replayed)
+PROOF-ONLY DepthHierarchy.frege_refutable_iff (17 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.provesTotal_walk [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.oracle_member_fails (2 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.exists_reduction (3 declarations replayed)
+PROOF-ONLY DepthHierarchy.Arithmetic.exists_searchReduction [61 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY DepthHierarchy.LK.Formula.eval_neg [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DepthHierarchy.LK.DepthFanIn.collapse [3 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY DepthHierarchy.Separates.merging [74 declarations outside the trusted modules] (25 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 55a7d9375da9e8c7 passed

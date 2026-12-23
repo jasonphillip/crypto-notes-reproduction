@@ -1,0 +1,178 @@
+# lean exit status 0
+# theorems asked: 17
+'FregeModP.pigeonhole_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.PigeonholeLowerBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p) (d : ℕ),
+      ∃ c > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          F.NeedsSize (FregeModP.PHP (n + 1) n) d (2 ^ (c * ↑n ^ (FregeModP.ε p / (↑d + 1)))) ∧
+            F.NeedsSize (FregeModP.FPHP (n + 1) n) d (2 ^ (c * ↑n ^ (FregeModP.ε p / (↑d + 1))))
+'FregeModP.pigeonhole_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.PigeonholeUpperBound : Prop :=
+∀ (p : ℕ) (F : FregeModP.System p),
+  F.Complete →
+    ∃ c,
+      ∀ᶠ (d : ℕ) (n : ℕ) in Filter.atTop,
+        ∃ lines,
+          F.Refutation (FregeModP.PHP (n + 1) n) d lines ∧
+            (∀ A ∈ lines, A.ModFree) ∧ ↑(FregeModP.proofSize lines) ≤ 2 ^ ↑n ^ (c / ↑d)
+'FregeModP.onto_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.OntoUpperBound : Prop :=
+∀ p ≥ 2,
+  ∀ (F : FregeModP.System p),
+    F.Complete → ∃ d c, ∀ (m n : ℕ), m % p ≠ n % p → F.RefutesInSize (FregeModP.ontoFPHP m n) d ((m + n) ^ c + c)
+'FregeModP.count_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.CountLowerBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p) (d q : ℕ),
+      q ≥ 2 →
+        ¬p ∣ q →
+          ∃ c > 0,
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              ¬q ∣ N → F.NeedsSize (FregeModP.Count q N) d (2 ^ (c * ↑N ^ (FregeModP.ε p / (↑d + 1))))
+'FregeModP.count_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.CountUpperBound : Prop :=
+∀ q ≥ 2,
+  ∀ (F : FregeModP.System q),
+    F.Complete → ∃ d c, ∀ (N : ℕ), ¬q ∣ N → F.RefutesInSize (FregeModP.Count q N) d (N ^ c + c)
+'FregeModP.incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.Incomparable : Prop :=
+∀ (p q : ℕ),
+  Nat.Prime p →
+    Nat.Prime q →
+      p ≠ q →
+        ∀ (F : FregeModP.System p) (G : FregeModP.System q), F.Complete → G.Complete → ¬F.Simulates G ∧ ¬G.Simulates F
+'FregeModP.tseitin_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.TseitinLowerBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p) (d q : ℕ),
+      q ≥ 2 →
+        ¬p ∣ q →
+          ∃ c > 0,
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E),
+                G.toSimpleGraph.Connected →
+                  FregeModP.IsMinor (FregeModP.grid N) G.toSimpleGraph →
+                    ∀ (w : ℕ) (Φ : ProofSystems.CNF (E × Fin w)),
+                      FregeModP.IsTseitin q G Φ → F.NeedsSize Φ d (2 ^ (c * ↑N ^ (FregeModP.ε p / (↑d + 1))))
+'FregeModP.parity_tseitin_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.ParityTseitinLowerBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    p ≠ 2 →
+      ∀ (F : FregeModP.System p) (d : ℕ),
+        ∃ c > 0,
+          ∀ᶠ (N : ℕ) in Filter.atTop,
+            ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [inst_2 : DecidableEq E] (G : Multigraph V E),
+              G.toSimpleGraph.Connected →
+                FregeModP.IsMinor (FregeModP.grid N) G.toSimpleGraph →
+                  ∀ (charge : V → ZMod 2),
+                    ∑ z, charge z ≠ 0 →
+                      F.NeedsSize (ProofSystems.Tseitin.formula G charge) d (2 ^ (c * ↑N ^ (FregeModP.ε p / (↑d + 1))))
+'FregeModP.small_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.SmallRank : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p),
+      ∃ C > 0,
+        ∀ (Ω : Type) [Fintype Ω] (E : FregeModP.Equations p Ω) [E.Filtered] (V : Type) (Φ : ProofSystems.CNF V),
+          ∀ c ≥ 1,
+            E.Interprets c Φ →
+              ∀ (d : ℕ) (lines : List (FregeModP.Formula p V)),
+                F.Refutation Φ d lines →
+                  ∀ (k t : ℕ),
+                    t ≥ 1 →
+                      ∀ D ≥ C * c * ((p - 1) * t) ^ (d + 1),
+                        ∀ (M : ℕ),
+                          (∀ j ∈ Finset.Icc k (k + D), E.dim j ≤ M) →
+                            p ^ t * E.rank k (k + D) ≤ 2 * FregeModP.proofSize lines ^ 2 * M
+'FregeModP.large_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.LargeRank : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ a ≥ 1,
+      ∀ s ≥ 1,
+        ∀ n ≥ (7 * a * (p + 2) ^ s) ^ 6,
+          ∀ (m : ℕ),
+            m = n + a * p ^ s →
+              (∀ (k : ℕ), ↑((FregeModP.board p m n).dim k) ≤ √(↑m.factorial * ↑n.factorial)) ∧
+                ∃ k, √(↑m.factorial * ↑n.factorial) / (2 * ↑n) ≤ ↑((FregeModP.board p m n).rank k (k + (2 ^ s - 1)))
+'FregeModP.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.ExplicitBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p),
+      ∃ C > 0,
+        ∀ a ≥ 1,
+          ∀ s ≥ 1,
+            ∀ t ≥ 1,
+              ∀ n ≥ (7 * a * (p + 2) ^ s) ^ 6,
+                ∀ (V : Type) (Φ : ProofSystems.CNF V),
+                  ∀ c ≥ 1,
+                    (FregeModP.board p (n + a * p ^ s) n).Interprets c Φ →
+                      ∀ (d : ℕ), C * c * ((p - 1) * t) ^ (d + 1) < 2 ^ s → F.NeedsSize Φ d √(↑p ^ t / (4 * ↑n))
+'FregeModP.asymptotic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.AsymptoticBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p) (d K : ℕ),
+      K ≥ 1 →
+        ∀ c ≥ 1,
+          ∃ γ > 0,
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ a ∈ Set.Icc 1 K,
+                ∀ (V : Type) (Φ : ProofSystems.CNF V),
+                  (FregeModP.board p (n + a * p ^ FregeModP.doublings p K n) n).Interprets c Φ →
+                    F.NeedsSize Φ d (2 ^ (γ * ↑n ^ (FregeModP.ε p / (↑d + 1))))
+'FregeModP.surplus_matters' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.SurplusMatters : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (m n k : ℕ),
+      n < m →
+        (∀ (s : ℕ), p ^ s ∣ m - n → ¬p ^ (s + 1) ∣ m - n → (FregeModP.board p m n).rank k (k + p ^ s) = 0) ∧
+          ∀ (D : ℕ),
+            ↑((FregeModP.board p m n).rank k (k + 2 * D)) ≤ (↑n / ↑m) ^ D * ↑((FregeModP.board p m n).dim (k + D))
+'FregeModP.onto_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.OntoLowerBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p) (d : ℕ),
+      ∃ c > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∃ s,
+            IsGreatest {s | (7 * (p + 2) ^ s) ^ 6 ≤ n} s ∧
+              F.NeedsSize (FregeModP.ontoFPHP (n + p ^ s) n) d (2 ^ (c * ↑n ^ (FregeModP.ε p / (↑d + 1))))
+'FregeModP.growing_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.GrowingDepth : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p),
+      ∀ γ < FregeModP.ε p,
+        ∀ (k : ℕ),
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∀ (d : ℕ),
+              ↑d ≤ γ * Real.logb 2 ↑n / Real.logb 2 (Real.logb 2 ↑n) → F.NeedsSize (FregeModP.FPHP (n + 1) n) d (↑n ^ k)
+'FregeModP.many_pigeons' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.ManyPigeons : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ (F : FregeModP.System p) (d : ℕ),
+      ∃ c > 0,
+        ∀ (m n : ℕ),
+          n < m →
+            m ≤ 2 * n → F.NeedsSize (FregeModP.FPHP m n) d (2 ^ (c * (↑n / (↑m - ↑n)) ^ (FregeModP.ε p / (↑d + 1))))
+'FregeModP.sequent_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FregeModP.SequentLowerBound : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∃ δ > 0,
+      ∀ (d : ℕ),
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (sequents : List (FregeModP.SequentCalculus.Sequent p (FregeModP.Cell (n + 1) n))),
+            FregeModP.SequentCalculus.Proof (FregeModP.SequentCalculus.pigeonholeTautology p n) d sequents →
+              2 ^ ↑n ^ (δ / (↑d + 1)) ≤ ↑(FregeModP.SequentCalculus.sequentsSize sequents)

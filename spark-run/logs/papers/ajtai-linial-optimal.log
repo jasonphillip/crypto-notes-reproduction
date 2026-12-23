@@ -1,0 +1,137 @@
+# 2026-12-23T01:48:22Z  check.py ajtai-linial-optimal  JOBS=4
+OK Shared.Probability.Fourier.Tensorization 5s
+OK Shared.Probability.Fourier.Noise 6s
+OK CoinFlipping.Definitions 8s
+OK Shared.Probability.Fourier.TwoPoint 9s
+OK Shared.Probability.Measure.Measurable 5s
+OK Shared.Probability.Fourier.Hypercontractivity 5s
+OK Shared.Algebra.Graphs.Flows 10s
+OK CoinFlipping.Fibers 9s
+OK CoinFlipping.Statements 5s
+OK Shared.Probability.Sampling 6s
+OK Shared.Probability.Fourier.EfronStein 7s
+OK CoinFlipping.Teams.Basic 5s
+OK CoinFlipping.Teams.Couplings 8s
+OK Shared.Probability.Measure.Integral 6s
+OK CoinFlipping.ManyValues.ForcingTime 4s
+OK CoinFlipping.Teams.SpectralSample.Weights 5s
+OK CoinFlipping.Teams.Hypercontractivity 4s
+OK CoinFlipping.Teams.SpectralSample.FixedVariables 4s
+OK CoinFlipping.Teams.Increments 7s
+OK CoinFlipping.Teams.Moves 8s
+OK CoinFlipping.Teams.SpectralSample.FreeVariables 7s
+OK CoinFlipping.Teams.Flow 7s
+OK CoinFlipping.Teams.Truncation 8s
+OK CoinFlipping.LongMessages.Sampling 5s
+OK CoinFlipping.Background.Countable 5s
+OK CoinFlipping.Teams.SpectralSample 7s
+OK CoinFlipping.ManyValues.LowDegree 6s
+OK CoinFlipping.Teams.Step 9s
+OK CoinFlipping.ManyValues.SmallSets 6s
+OK CoinFlipping.LongMessages.Grid 5s
+OK CoinFlipping.Teams.Prediction 8s
+OK CoinFlipping.Rounds.Game 5s
+OK CoinFlipping.LongMessages.Sorting 4s
+OK CoinFlipping.ManyValues 5s
+OK CoinFlipping.Rounds.Power 4s
+OK CoinFlipping.Teams 5s
+OK CoinFlipping.Background.Averaging 5s
+OK CoinFlipping.Constructions.Nation 4s
+OK CoinFlipping.Agreement.Deterministic 4s
+OK CoinFlipping.LongMessages.Binary 4s
+OK CoinFlipping.Background.IteratedLog 3s
+OK CoinFlipping.Constructions.Nations 6s
+OK CoinFlipping.Background.Blocks 4s
+OK CoinFlipping.Agreement.Tables 4s
+OK CoinFlipping.LongMessages.Potential 5s
+OK CoinFlipping.Constructions.Risk 5s
+OK CoinFlipping.Constructions.AjtaiLinial 5s
+OK CoinFlipping.Constructions.LightestBin 4s
+OK CoinFlipping.LongMessages.RandomCoalition 4s
+OK CoinFlipping.LongMessages 5s
+OK CoinFlipping.Graphs 8s
+OK CoinFlipping.Constructions.NationsOfTribes 9s
+OK CoinFlipping.Constructions.Committees 8s
+OK CoinFlipping.Rounds.FirstRound 3s
+OK CoinFlipping.Sanity.PhaseKing 3s
+OK CoinFlipping.OneRound 4s
+OK CoinFlipping.Constructions.Tribes 6s
+OK CoinFlipping.Rounds.Induction 6s
+OK CoinFlipping.Sanity.Randomized 3s
+OK CoinFlipping.Sanity.Examples 4s
+OK CoinFlipping.Rounds 4s
+OK CoinFlipping.Agreement 5s
+OK CoinFlipping.Optimality 3s
+OK CoinFlipping.Sanity.PrivateCoins 8s
+OK CoinFlipping 2s
+built 105 of 105 modules
+OK Shared.Probability.Definitions 3s
+OK CoinFlipping.Definitions 4s
+OK CoinFlipping.Statements 3s
+built 3 of 3 modules
+TRUSTED 2 files, 326 lines
+LIBRARY 1 files, 202 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS CoinFlipping.oneRound : CoinFlipping.OneRound (756 declarations replayed)
+PASS CoinFlipping.influentialTeam : CoinFlipping.InfluentialTeam (5 declarations replayed)
+PASS CoinFlipping.twoSets : CoinFlipping.TwoSets (2 declarations replayed)
+PASS CoinFlipping.graphProperties : CoinFlipping.GraphProperties (47 declarations replayed)
+PASS CoinFlipping.longMessages : CoinFlipping.LongMessages (164 declarations replayed)
+PASS CoinFlipping.randomCoalition : CoinFlipping.RandomCoalition (0 declarations replayed)
+PASS CoinFlipping.manyValues : CoinFlipping.ManyValues (115 declarations replayed)
+PASS CoinFlipping.manyRounds : CoinFlipping.ManyRounds (207 declarations replayed)
+PASS CoinFlipping.coinNeedsLogStar : CoinFlipping.CoinNeedsLogStar (17 declarations replayed)
+PASS CoinFlipping.electionNeedsLogStar : CoinFlipping.ElectionNeedsLogStar (9 declarations replayed)
+PASS CoinFlipping.agreementNeedsLogStar : CoinFlipping.AgreementNeedsLogStar (127 declarations replayed)
+PASS CoinFlipping.ajtaiLinial : CoinFlipping.AjtaiLinial (77 declarations replayed)
+PASS CoinFlipping.oneRoundIsOptimal : CoinFlipping.OneRoundIsOptimal (6 declarations replayed)
+PASS CoinFlipping.committees : CoinFlipping.Committees (53 declarations replayed)
+PASS CoinFlipping.optimalTolerance : CoinFlipping.OptimalTolerance (2 declarations replayed)
+PASS CoinFlipping.logStarSuffices : CoinFlipping.LogStarSuffices (3 declarations replayed)
+PASS CoinFlipping.valueCannotBePrescribed : CoinFlipping.ValueCannotBePrescribed (8 declarations replayed)
+PASS CoinFlipping.squareRootIsOptimal : CoinFlipping.SquareRootIsOptimal (4 declarations replayed)
+PASS CoinFlipping.nationsOfTribes : CoinFlipping.NationsOfTribes (38 declarations replayed)
+PROOF-ONLY CoinFlipping.PrivateCoins.broadcast [1 declarations outside the trusted modules] (19 declarations replayed)
+PROOF-ONLY CoinFlipping.PrivateCoins.agreement [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CoinFlipping.PrivateCoins.agreement_lower_bound [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CoinFlipping.RandomizedStrategy.prob_le [2 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY CoinFlipping.PhaseKing.agrees [9 declarations outside the trusted modules] (24 declarations replayed)
+PROOF-ONLY CoinFlipping.logStar_le_iff (0 declarations replayed)
+PROOF-ONLY CoinFlipping.tendsto_iterLog (0 declarations replayed)
+PROOF-ONLY CoinFlipping.tendsto_logStar (0 declarations replayed)
+PROOF-ONLY CoinFlipping.logStar_65536 (1 declarations replayed)
+PROOF-ONLY CoinFlipping.forceProb_empty (1 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_measurableSet_forceProb (1 declarations replayed)
+PROOF-ONLY CoinFlipping.longMessages_unit_interval (1 declarations replayed)
+PROOF-ONLY CoinFlipping.NationsOfTribes.exists_fair [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_tuple_weights [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_predictable_list [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.Predictable.hypercontractivity [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.Coupling.exists_team [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.Coupling.exists_comp [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_step [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_grid (0 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_monotone (0 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_team_of_isUpperSet (0 declarations replayed)
+PROOF-ONLY CoinFlipping.exists_rarely_stuck [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.low_degree_weight_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.Joining.sharp_threshold [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.Force.add [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.force_of_le_iterLog [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.Protocol.isLUB_power [11 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CoinFlipping.Network.exists_defeating_pattern [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.Network.exists_attack [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.NationsOfTribes.influence_rule [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.NationsOfTribes.canForce_true [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.NationsOfTribes.canForce_false [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.influence_singleton [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CoinFlipping.influence_eq_add (0 declarations replayed)
+PROOF-ONLY CoinFlipping.canForce_ofFunction_iff [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CoinFlipping.nomination_fair [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY CoinFlipping.edge_parity_invariant (1 declarations replayed)
+PROOF-ONLY CoinFlipping.one_edge_not_invariant (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3c1165e56d3f05bc passed

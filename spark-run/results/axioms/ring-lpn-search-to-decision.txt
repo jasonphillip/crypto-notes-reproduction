@@ -1,0 +1,112 @@
+# lean exit status 0
+# theorems asked: 13
+'RingLPN.logarithmic_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.LogarithmicLoss : Prop :=
+∀ (c : ℕ), ∃ k, RingLPN.SearchToDecision c (fun n => RingLPN.lg n ^ 2) (fun n => ↑c * √↑n) RingLPN.lg fun n x => n ^ k
+'RingLPN.constant_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.ConstantLoss : Prop :=
+∀ (c : ℕ) (η : ℝ),
+  0 < η →
+    ∃ k,
+      RingLPN.SearchToDecision c (fun n => RingLPN.lg n ^ 2) (fun n => ↑n ^ (1 / 2 - η)) (fun x => 2 + ↑⌈(↑c + 2) / η⌉₊)
+        fun n x => n ^ k
+'RingLPN.wider_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.WiderRange : Prop :=
+∀ (c : ℕ),
+  ∃ k,
+    RingLPN.SearchToDecision c (fun n => RingLPN.lg n ^ 2) (fun n => ↑c * √↑n * RingLPN.lg n ^ (3 / 2)) RingLPN.lg
+      fun n x => n ^ k
+'RingLPN.few_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.FewSamples : Prop :=
+∀ (c : ℕ),
+  ∃ C,
+    0 < C ∧
+      RingLPN.SearchToDecision c (fun n => RingLPN.lg n ^ 3) (fun n => ↑c * √↑n) (fun n => ↑C * RingLPN.lg n) fun x ℓ =>
+        (4 * c + 11) * ℓ + 8
+'RingLPN.decision_from_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.DecisionFromSearch : Prop :=
+∀ (N : Set Nat.Primes) (w : ℕ → ℝ),
+  (∀ᶠ (n : ℕ) in Filter.atTop, RingLPN.lg n ^ 2 ≤ w n) →
+    (w =O[Filter.atTop] fun n => √↑n) → (RingLPN.SearchHard N fun n => w n / RingLPN.lg n) → RingLPN.DecisionHard N w
+'RingLPN.slow_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.SlowLoss : Prop :=
+∀ (N : Set Nat.Primes) (w g : ℕ → ℝ) (η : ℝ),
+  0 < η →
+    (∀ᶠ (n : ℕ) in Filter.atTop, RingLPN.lg n ^ 2 ≤ w n ∧ w n ≤ ↑n ^ (1 / 2 - η)) →
+      Filter.Tendsto g Filter.atTop Filter.atTop → (RingLPN.SearchHard N fun n => w n / g n) → RingLPN.DecisionHard N w
+'RingLPN.search_iff_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.SearchIffDecision : Prop :=
+∀ (N : Set Nat.Primes) (κ : ℝ) (𝒲 : Set (ℕ → ℝ)),
+  0 < κ →
+    κ < 1 / 2 →
+      (∀ w ∈ 𝒲, RingLPN.HasOrder w κ) →
+        (∀ w ∈ 𝒲, ∀ (K : ℕ), 0 < K → ∃ v ∈ 𝒲, ∀ᶠ (n : ℕ) in Filter.atTop, v n ≤ w n / ↑K) →
+          ((∀ w ∈ 𝒲, RingLPN.SearchHard N w) ↔ ∀ w ∈ 𝒲, RingLPN.DecisionHard N w)
+'RingLPN.exact_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.ExactWeight : Prop :=
+∀ (c ℓ : ℕ),
+  ∃ C M,
+    0 < C ∧
+      ∃ W,
+        RingLPN.OracleProgram.IsEfficient W ∧
+          ∀ᶠ (n : Nat.Primes) in Filter.cofinite,
+            ∀ (w v : ℕ) (D : RingLPN.Distinguisher (↑n) ℓ),
+              RingLPN.lg ↑n ^ 4 ≤ ↑w →
+                ↑w ≤ ↑c * √↑↑n →
+                  ↑v ≤ ↑w / (↑C * RingLPN.lg ↑n) →
+                    1 / ↑↑n ^ c ≤ RingLPN.advantageModΦ D (RingLPN.exactWeight (↑n) w) →
+                      RingLPN.RecoversModΦ ((W (n, w, v)).run D) (RingLPN.exactWeight (↑n) v) (2 / 3)
+'RingLPN.sparse_secrets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.SparseSecrets : Prop :=
+∃ W,
+  RingLPN.OracleProgram.IsEfficient W ∧
+    ∀ (n : Nat.Primes) (ℓ : ℕ) (ψ : Law (RingLPN.R ↑n)) (D : RingLPN.Distinguisher (↑n) ℓ),
+      2 < ↑n → RingLPN.normalAdvantage D ψ / 4 ≤ RingLPN.decisionAdvantage ((W (n, ℓ)).run D) ψ
+'RingLPN.normal_form_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.NormalFormReductions : Prop :=
+∀ (c : ℕ),
+  (∃ k, RingLPN.SearchToNormalForm c (fun n => RingLPN.lg n ^ 2) (fun n => ↑c * √↑n) RingLPN.lg fun n x => n ^ k) ∧
+    (∀ (η : ℝ),
+        0 < η →
+          ∃ k,
+            RingLPN.SearchToNormalForm c (fun n => RingLPN.lg n ^ 2) (fun n => ↑n ^ (1 / 2 - η))
+              (fun x => 2 + ↑⌈(↑c + 3) / η⌉₊) fun n x => n ^ k) ∧
+      ∃ C,
+        0 < C ∧
+          RingLPN.SearchToNormalForm c (fun n => RingLPN.lg n ^ 3) (fun n => ↑c * √↑n) (fun n => ↑C * RingLPN.lg n)
+            fun x ℓ => (4 * (c + 1) + 11) * (ℓ + 1) + 8
+'RingLPN.hqc_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.HQCForm : Prop :=
+∀ (c ℓ : ℕ),
+  ∃ C M,
+    0 < C ∧
+      ∃ W,
+        RingLPN.OracleProgram.IsEfficient W ∧
+          ∀ᶠ (n : Nat.Primes) in Filter.cofinite,
+            ∀ (w v : ℕ) (β : Fin ℓ → Complexity.F2) (D : RingLPN.Distinguisher (↑n) ℓ),
+              RingLPN.lg ↑n ^ 4 ≤ ↑w →
+                ↑w ≤ ↑c * √↑↑n →
+                  ↑v ≤ ↑w / (↑C * RingLPN.lg ↑n) →
+                    1 / ↑↑n ^ c ≤ Cryptography.advantage D (RingLPN.hqcSamples (↑n) w β) (RingLPN.hqcPairs (↑n) w β) →
+                      RingLPN.RecoversModΦ ((W (n, w, v, β)).run D) (RingLPN.exactWeight (↑n) v) (2 / 3)
+'RingLPN.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.Truncation : Prop :=
+∀ (n : Nat.Primes) (t w : ℕ) (β : Fin 2 → Complexity.F2)
+  (D : (RingLPN.R ↑n × RingLPN.R ↑n) × RingLPN.R ↑n × Cryptography.Str t → Law Complexity.F2),
+  t < ↑n →
+    Cryptography.advantage D ((RingLPN.hqcSamples (↑n) w β).map (RingLPN.truncate t))
+        (RingLPN.hqcTruncatedPairs (↑n) w t β) =
+      Cryptography.advantage (fun S => D (RingLPN.truncate t S)) (RingLPN.hqcSamples (↑n) w β)
+        (RingLPN.hqcPairs (↑n) w β)
+'RingLPN.hqc_from_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RingLPN.HQCFromSearch : Prop :=
+∀ (N : Set Nat.Primes) (w : ℕ → ℕ),
+  Complexity.PolyTime w →
+    (∀ᶠ (n : ℕ) in Filter.atTop, RingLPN.lg n ^ 4 ≤ ↑(w n)) →
+      ((fun n => ↑(w n)) =O[Filter.atTop] fun n => √↑n) →
+        (∀ (C M : ℕ),
+            0 < C →
+              ∃ v,
+                Complexity.PolyTime v ∧
+                  (∀ᶠ (n : ℕ) in Filter.atTop, ↑(v n) ≤ ↑(w n) / (↑C * RingLPN.lg n)) ∧ RingLPN.ExactSearchHard N M v) →
+          ∀ (ℓ : ℕ) (β : ℕ → Fin ℓ → Complexity.F2), RingLPN.HQCHard N w β

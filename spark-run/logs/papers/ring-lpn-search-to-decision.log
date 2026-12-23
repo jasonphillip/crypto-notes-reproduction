@@ -1,0 +1,184 @@
+# 2026-12-23T01:47:02Z  check.py ring-lpn-search-to-decision  JOBS=4
+OK Shared.Complexity.Definitions.Netlist 2s
+OK Shared.Probability.Fourier.Definitions 2s
+OK Shared.Complexity.Circuit.Gates 2s
+OK Shared.LinearAlgebra.Growth 3s
+OK Shared.Probability.Fourier.Cube 3s
+OK Shared.Complexity.Circuit.GateGraph 3s
+OK Shared.Complexity.PolyTime.Search.Numbering 3s
+OK Shared.Cryptography.Levels 3s
+OK Shared.LinearAlgebra.Limits 2s
+OK Shared.Cryptography.Indist 3s
+OK Shared.Probability.Fourier.Binary 3s
+OK Shared.LinearAlgebra.Growth.LeadingTerm 4s
+OK RingLPN.Definitions 3s
+OK Shared.Complexity.PolyTime.Machine.Symbols 2s
+OK Shared.Probability.Measure.Definitions 2s
+OK Shared.Cryptography.Asymptotics 3s
+OK Shared.Complexity.PolyTime.Machine.StacksIn 2s
+OK Shared.Probability.Gaussian.Definitions 3s
+OK Shared.Complexity.PolyTime.Machine.PolyBd 2s
+OK Shared.LinearAlgebra.Growth.Exponential 4s
+OK Shared.Probability.Measure.Series 3s
+OK Shared.Probability.Coupling 3s
+OK Shared.Probability.Fourier.Bias 3s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK RingLPN.Ring.Basic 4s
+OK Shared.Cryptography.Ensembles 3s
+OK Shared.Probability.Gaussian.Poisson 4s
+OK Shared.LinearAlgebra.Growth.Rules 3s
+OK Shared.Complexity.PolyTime.Machine.Gates 4s
+OK Shared.Cryptography.Sampling 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Complexity.PolyTime.Machine.Circuit 3s
+OK Shared.Cryptography.Definitions.Indifferentiability 3s
+OK Shared.Cryptography.Definitions.OracleProtocols 3s
+OK Shared.LinearAlgebra.GrowthTactic 7s
+OK Shared.Cryptography.Definitions.KEM 3s
+OK RingLPN.Noise.Basic 7s
+OK Shared.Cryptography.Definitions.Obfuscation 3s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK Shared.Cryptography.Definitions.LocalFunctions 3s
+OK RingLPN.Programs.Play 3s
+OK Shared.Cryptography.Efficient 5s
+OK Shared.Cryptography.Noise.UniformMatrices 3s
+OK Shared.Cryptography.Definitions 4s
+OK RingLPN.Detector.Symmetry 4s
+OK Shared.Algebra.Codes.Volume 4s
+OK RingLPN.Programs.Exact 5s
+OK Shared.Cryptography.Monotonic 5s
+OK Shared.Cryptography.Approximate 4s
+OK Shared.LinearAlgebra.Sums 5s
+OK RingLPN.Detector.Fingerprints 6s
+OK Shared.Cryptography.Noise.Basic 6s
+OK RingLPN.Ring.Windows 7s
+OK RingLPN.Noise.Mixing 4s
+OK RingLPN.Programs.Approximate 6s
+OK Shared.Cryptography.Noise.FixedWeight 4s
+OK RingLPN.Programs.Compile 3s
+OK RingLPN.Ring.Ideals 7s
+OK RingLPN.Programs.Arithmetic 4s
+OK Shared.Cryptography.Approximate.Permutations 6s
+OK RingLPN.Detector.Symmetrize 9s
+OK RingLPN.Ring.Parity 4s
+OK RingLPN.Noise.Poincare 3s
+OK RingLPN.Statements 5s
+OK RingLPN.Ring.Distance 5s
+OK RingLPN.Programs.Samplers 8s
+OK RingLPN.Detector.Scores 6s
+OK RingLPN.Solver.Grid 5s
+OK RingLPN.Many.Elimination 6s
+OK RingLPN.Detector.Estimate 8s
+OK RingLPN.Solver.Verify 6s
+OK RingLPN.Exact.Weight 7s
+OK RingLPN.Few.Shifts 7s
+OK RingLPN.Many.Squaring 7s
+OK RingLPN.Solver.Attempt 8s
+OK RingLPN.Ring.Erasures 3s
+OK RingLPN.Detector.Efficient 7s
+OK RingLPN.Exact.Lift 5s
+OK RingLPN.Exact.Signed 8s
+OK RingLPN.Few.Decode 4s
+OK RingLPN.Ring.Dual 6s
+OK RingLPN.Few.Positions 10s
+OK RingLPN.Exact.Gap 5s
+OK RingLPN.Exact.TopUp 6s
+OK RingLPN.Many.Attempt 15s
+OK RingLPN.Exact.RealInstance 6s
+OK RingLPN.Exact.RandomInstance 8s
+OK RingLPN.Few.Attempt 11s
+OK RingLPN.Ring.Units 5s
+OK RingLPN.Many.Theorem 10s
+OK RingLPN.Exact.Convert 6s
+OK RingLPN.Exact.Distinguisher 8s
+OK RingLPN.Few.Theorem 5s
+OK RingLPN.Hardness 6s
+OK RingLPN.Sparse.NormalForm 7s
+OK RingLPN.Exact.Theorem 7s
+OK RingLPN.Sanity 7s
+OK RingLPN.Sparse.HQC 5s
+OK RingLPN.Sparse.Consequences 4s
+OK RingLPN 2s
+built 204 of 204 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK RingLPN.Definitions 3s
+OK RingLPN.Statements 3s
+built 10 of 10 modules
+TRUSTED 2 files, 306 lines
+LIBRARY 8 files, 756 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS RingLPN.logarithmic_loss : RingLPN.LogarithmicLoss (2187 declarations replayed)
+PASS RingLPN.constant_loss : RingLPN.ConstantLoss (5 declarations replayed)
+PASS RingLPN.wider_range : RingLPN.WiderRange (0 declarations replayed)
+PASS RingLPN.few_samples : RingLPN.FewSamples (142 declarations replayed)
+PASS RingLPN.decision_from_search : RingLPN.DecisionFromSearch (39 declarations replayed)
+PASS RingLPN.slow_loss : RingLPN.SlowLoss (3 declarations replayed)
+PASS RingLPN.search_iff_decision : RingLPN.SearchIffDecision (16 declarations replayed)
+PASS RingLPN.exact_weight : RingLPN.ExactWeight (245 declarations replayed)
+PASS RingLPN.sparse_secrets : RingLPN.SparseSecrets (35 declarations replayed)
+PASS RingLPN.normal_form_reductions : RingLPN.NormalFormReductions (7 declarations replayed)
+PASS RingLPN.hqc_form : RingLPN.HQCForm (16 declarations replayed)
+PASS RingLPN.truncation : RingLPN.Truncation (13 declarations replayed)
+PASS RingLPN.hqc_from_search : RingLPN.HQCFromSearch (5 declarations replayed)
+PROOF-ONLY RingLPN.search_iff_decision_of_order (2 declarations replayed)
+PROOF-ONLY RingLPN.search_iff_decision_of_polyTime (3 declarations replayed)
+PROOF-ONLY RingLPN.Many.squares_error_rate [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Detector.Valid.gram [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Detector.Valid.mean_score [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Detector.Valid.false_alarms [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Detector.Valid.variance_score [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.exists_fingerprints [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.normalAdvantage_reduce (1 declarations replayed)
+PROOF-ONLY RingLPN.HQCHard.truncated (1 declarations replayed)
+PROOF-ONLY RingLPN.close_unif_of_monomials [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.poincare [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.acceptance_symmetrized [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.detector_valid [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.exists_slope [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Detector.Valid.V_mono [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Detector.Valid.V_le_one [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Detector.Valid.slope_sq_le [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.abs_estimateScore_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.ex_estimateScore [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.exists_law_estimateScore [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Many.searchToDecision (0 declarations replayed)
+PROOF-ONLY RingLPN.Cyclic.window_bijective [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Cyclic.card_evenIdeals_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Cyclic.leastDim_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Few.Suitable.pr_positions_le [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Few.Suitable.pr_notMem_sure_le [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.pr_erasures_le (0 declarations replayed)
+PROOF-ONLY RingLPN.pr_unbalanced_dual_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Exact.abs_ex_exactWeight_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Exact.advantage_squared [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.ring_is_quotient [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.modΦ_eq_iff (2 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.mass_expectedWeight (1 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.mass_exactWeight (1 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.run_ppt (1 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.exists_distinguisher (144 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.exists_distinguisher_modΦ (3 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.exists_distinguisher_normal (1 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.exists_distinguisher_hqc (13 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.exists_hasOrder (3 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.decisionHard_half (2 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.searchHard_half (4 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.not_recoversModΦ_unif (1 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.advantage_parities (4 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.not_searchHard_zero (5 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.not_decisionHard_zero (1 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.not_exactSearchHard_zero (1 declarations replayed)
+PROOF-ONLY RingLPN.Sanity.not_hqcHard_zero (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 882444a87872343c passed

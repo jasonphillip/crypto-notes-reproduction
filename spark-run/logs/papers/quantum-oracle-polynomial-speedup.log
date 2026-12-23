@@ -1,0 +1,208 @@
+# 2026-12-23T01:49:50Z  check.py quantum-oracle-polynomial-speedup  JOBS=4
+OK QuantumOracleQueries.Background.QuantumSampling.Parallel 3s
+OK QuantumOracleQueries.Definitions.Games 3s
+OK QuantumOracleQueries.Background.Approximating.Errors 4s
+OK QuantumOracleQueries.Background.Compiling.Defs 4s
+OK QuantumOracleQueries.Definitions.Classes 3s
+OK QuantumOracleQueries.Definitions.ClassicalQueries 3s
+OK QuantumOracleQueries.Background.AlgebraicGates.Blocks 4s
+OK QuantumOracleQueries.Background.Compiling.Lists 5s
+OK QuantumOracleQueries.Definitions.QuantumQueries 3s
+OK QuantumOracleQueries.Background.AlgebraicGates.Numbers 5s
+OK QuantumOracleQueries.Definitions.Circuits 3s
+OK QuantumOracleQueries.Fakes.Conditioning 4s
+OK QuantumOracleQueries.Background.Compiling.Rules 6s
+OK Shared.Quantum.Circuits.Conditions 5s
+OK QuantumOracleQueries.Background.AlgebraicGates.Phases 5s
+OK QuantumOracleQueries.Fakes.OneQuery 4s
+OK QuantumOracleQueries.Background.Compiling.Gates 3s
+OK QuantumOracleQueries.Fakes.Attacks 5s
+OK QuantumOracleQueries.Background.AlgebraicGates.Roots 5s
+OK QuantumOracleQueries.Background.Compiling.Programs 3s
+OK QuantumOracleQueries.Statements.PartII 5s
+OK QuantumOracleQueries.Background.Compiling.Boolean 5s
+OK QuantumOracleQueries.Fakes.GateByGate 4s
+OK QuantumOracleQueries.Rare.Eve 3s
+OK Shared.Complexity.PermGroups.LocalSearch 3s
+OK QuantumOracleQueries.Background.Compiling.Reversible 4s
+OK QuantumOracleQueries.Rare.Stopping 3s
+OK QuantumOracleQueries.Quoted 3s
+OK QuantumOracleQueries.Definitions.Security 3s
+OK QuantumOracleQueries.Background.Compiling 4s
+OK QuantumOracleQueries.Rare.HeavyPositions 4s
+OK QuantumOracleQueries.Statements.Introduction 3s
+OK QuantumOracleQueries.Background.AlgebraicGates.Encoding 3s
+OK QuantumOracleQueries.Background.AlmostAllOracles 6s
+OK QuantumOracleQueries.Background.QuantumSampling.Exact 5s
+OK QuantumOracleQueries.Rare 3s
+OK QuantumOracleQueries.Simulation.Trees 4s
+OK QuantumOracleQueries.Simulation.AllInputs 4s
+OK QuantumOracleQueries.Background.QuantumSampling 3s
+OK QuantumOracleQueries.MainTheorem.Descriptions 4s
+OK QuantumOracleQueries.MainTheorem.Parameters 4s
+OK QuantumOracleQueries.Background.Approximating 6s
+OK QuantumOracleQueries.RandomOracle.BoundedError 6s
+OK QuantumOracleQueries.Fakes.Fakeable 3s
+OK QuantumOracleQueries.Simulation.Estimation 7s
+OK QuantumOracleQueries.Statements.Remarks 4s
+OK QuantumOracleQueries.Background.AlgebraicGates 6s
+OK QuantumOracleQueries.Simulation.PrefixSearch 4s
+OK QuantumOracleQueries.Fakes.Preparing 5s
+OK QuantumOracleQueries.Simulation.QuantumEve 5s
+OK QuantumOracleQueries.Sanity.ClassicalQueries 5s
+OK QuantumOracleQueries.Simulation.ClassicalEve 4s
+OK QuantumOracleQueries.RandomOracle.Machines 4s
+OK QuantumOracleQueries.Presampling.Pieces 5s
+OK QuantumOracleQueries.Fakes.Circuits 9s
+OK QuantumOracleQueries.Remarks.Grover 6s
+OK QuantumOracleQueries.Background.Compiling.Asking 5s
+OK QuantumOracleQueries.Simulation 3s
+OK QuantumOracleQueries.Sanity.Circuits 4s
+OK QuantumOracleQueries.Fakes.Machines 5s
+OK QuantumOracleQueries.MainTheorem 3s
+OK QuantumOracleQueries.RandomOracle.SampledOracle 4s
+OK QuantumOracleQueries.Background.ClassicalInQuantum 5s
+OK QuantumOracleQueries.RandomOracle.Replay 4s
+OK QuantumOracleQueries.Security 6s
+OK QuantumOracleQueries.Background.PolynomialSpace.RootsOfUnity 6s
+OK QuantumOracleQueries.Sanity.Presampling 3s
+OK QuantumOracleQueries.Presampling.OnePiece 5s
+OK QuantumOracleQueries.Sanity.Security 4s
+OK QuantumOracleQueries.ClassicalGames.Thrifty 6s
+OK QuantumOracleQueries.ClassicalGames.Rounding 5s
+OK QuantumOracleQueries.Background.PolynomialSpace.Paths 9s
+OK QuantumOracleQueries.RandomOracle 6s
+OK QuantumOracleQueries.Sanity.Gates 6s
+OK QuantumOracleQueries.Sanity.Advice 6s
+OK QuantumOracleQueries.Presampling.Mixture 4s
+OK QuantumOracleQueries.ClassicalGames 5s
+OK QuantumOracleQueries.Sanity.Deutsch 4s
+OK QuantumOracleQueries.Background.PolynomialSpace 3s
+OK QuantumOracleQueries.Remarks.Deterministic 7s
+OK QuantumOracleQueries.Sanity.Classes 4s
+OK QuantumOracleQueries.Presampling 7s
+OK QuantumOracleQueries.Remarks.HeavyPosition 4s
+OK QuantumOracleQueries.Remarks.PolynomialSpace 4s
+OK QuantumOracleQueries.Main 3s
+built 350 of 350 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 7s
+OK Shared.Probability.Definitions 8s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 6s
+OK Shared.Quantum.Definitions.States 5s
+OK Shared.Cryptography.Definitions.Queries 6s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Quantum.Definitions.Mixed 4s
+OK Shared.Quantum.Definitions.Circuits 5s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Quantum.Vectors 8s
+OK Shared.Complexity.Definitions.Promise 4s
+OK Shared.Cryptography.Definitions.Algorithms 5s
+OK Shared.Quantum.Definitions.Queries 6s
+OK Shared.Quantum.Operators 5s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK QuantumOracleQueries.Definitions.Games 4s
+OK Shared.Quantum.Definitions.Adversaries 6s
+OK Shared.Quantum.Queries.Basic 5s
+OK Shared.Quantum.Definitions.Efficient 4s
+OK QuantumOracleQueries.Definitions.Classes 5s
+OK QuantumOracleQueries.Definitions.ClassicalQueries 5s
+OK QuantumOracleQueries.Definitions.Circuits 4s
+OK QuantumOracleQueries.Definitions.QuantumQueries 4s
+OK QuantumOracleQueries.Statements.PartII 3s
+OK QuantumOracleQueries.Statements.Remarks 4s
+OK QuantumOracleQueries.Definitions.Security 4s
+OK QuantumOracleQueries.Statements.Introduction 4s
+built 32 of 32 modules
+TRUSTED 9 files, 610 lines
+LIBRARY 23 files, 2631 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS QuantumOracleQueries.main_theorem : QuantumOracleQueries.MainTheorem (2757 declarations replayed)
+PASS QuantumOracleQueries.short_descriptions : QuantumOracleQueries.ShortDescriptions (27 declarations replayed)
+PASS QuantumOracleQueries.security_in_polynomial_time : QuantumOracleQueries.SecurityInPolynomialTime (27 declarations replayed)
+PASS QuantumOracleQueries.security_against_circuits : QuantumOracleQueries.SecurityAgainstCircuits (69 declarations replayed)
+PASS QuantumOracleQueries.security_with_advice : QuantumOracleQueries.SecurityWithAdvice (9 declarations replayed)
+PASS QuantumOracleQueries.security_in_unlimited_time : QuantumOracleQueries.SecurityInUnlimitedTime (411 declarations replayed)
+PASS QuantumOracleQueries.quadratic_bound : QuantumOracleQueries.QuadraticBound (98 declarations replayed)
+PASS QuantumOracleQueries.tree_on_unread : QuantumOracleQueries.TreeOnUnread (16 declarations replayed)
+PASS QuantumOracleQueries.thin_tails_on_fakes : QuantumOracleQueries.ThinTailsOnFakes (0 declarations replayed)
+PASS QuantumOracleQueries.simulation_in_unlimited_time : QuantumOracleQueries.SimulationInUnlimitedTime (0 declarations replayed)
+PASS QuantumOracleQueries.simulation_in_quantum_time : QuantumOracleQueries.SimulationInQuantumTime (0 declarations replayed)
+PASS QuantumOracleQueries.simulation_in_probabilistic_time : QuantumOracleQueries.SimulationInProbabilisticTime (250 declarations replayed)
+PASS QuantumOracleQueries.simulation_matches_success : QuantumOracleQueries.SimulationMatchesSuccess (0 declarations replayed)
+PASS QuantumOracleQueries.classical_game_bound : QuantumOracleQueries.ClassicalGameBound (24 declarations replayed)
+PASS QuantumOracleQueries.random_oracle_collapse : QuantumOracleQueries.RandomOracleCollapse (253 declarations replayed)
+PASS QuantumOracleQueries.random_oracle_separation : QuantumOracleQueries.RandomOracleSeparation (97 declarations replayed)
+PASS QuantumOracleQueries.random_oracle_equality : QuantumOracleQueries.RandomOracleEquality (24 declarations replayed)
+PASS QuantumOracleQueries.presampling : QuantumOracleQueries.Presampling (77 declarations replayed)
+PASS QuantumOracleQueries.presampling_conjecture : QuantumOracleQueries.PresamplingConjecture (4 declarations replayed)
+PASS QuantumOracleQueries.loss_is_unavoidable : QuantumOracleQueries.LossIsUnavoidable (154 declarations replayed)
+PASS QuantumOracleQueries.heavy_position : QuantumOracleQueries.HeavyPosition (7 declarations replayed)
+PASS QuantumOracleQueries.random_oracle_collapse_to_p : QuantumOracleQueries.RandomOracleCollapseToP (30 declarations replayed)
+PASS QuantumOracleQueries.random_oracle_collapse_from_pspace : QuantumOracleQueries.RandomOracleCollapseFromPSPACE (216 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Steps.norm_state_sub_le [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Steps.bind_measure_of_kWiseUniform [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Description.fakeable [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Attack.heavy_positions_run_out [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Attack.nearly_constant_of_light [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.IsEve.rarely_fails [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Fakeable.exists_quantum_eve [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Fakeable.exists_classical_eve [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.pr_exists_input_le (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Attack.close_thriftyEve [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.almostSurely_simulated [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.almostSurely_bpp_eq_p (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.exists_decomposition [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.IsPiece.fools [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.ClassicalQueryAlgorithm.exists_trees (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.exists_algorithm_of_tree (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.unif_cond_extends [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.QuantumCircuit.mass_run (2 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.QuantumCircuit.lengths_le_qubits (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.QuantumCircuit.exists_queryAlgorithm (8 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.ClassicalQueryAlgorithm.exists_quantum (4 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.QuantumQueryAlgorithm.exists_standard (16 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.lookupGame_isClassical [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.lookupCircuit_wins [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.lookupGame_needs_a_query [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Deutsch.one_quantum_query_wins [2 declarations outside the trusted modules] (35 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Deutsch.one_classical_query_fails [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Deutsch.one_classical_query_does_not_simulate (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Sanity.standardGates_algebraic (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.Sanity.inBQPWith_algebraic_iff [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generatorGame_isClassical (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_classical_queries [1 declarations outside the trusted modules] (56 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_classical_queries_in_polyTime [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_classical_queries_of_circuits [1 declarations outside the trusted modules] (24 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_classical_queries_with_advice [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_quantum_queries [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_quantum_circuits [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_nonuniform_circuits [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.generator_resists_quantum_queries_with_advice [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.GameFamily.SecureInUnlimitedTime.classical (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.GameFamily.SecureInUnlimitedTime.againstCircuits (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.GameFamily.SecureWithAdvice.againstCircuits (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.GameFamily.SecureAgainstCircuits.inPolyTime (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.lookupGame_is_insecure [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.independent_secret_resists_advice (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.advice_reveals_secret (2 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.parity_separates_advice [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.exists_quantum_of_tree (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.parity_cannot_be_presampled (3 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.randomLanguage_table (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.ofSet_mem_promiseBPPWith (2 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.promiseBPPWith_empty (2 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.promiseBQPWith_empty (2 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.InQuantumPolyTime.mem_promiseBQP (1 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.promiseBPPWith_subset_promiseBQPWith (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.exists_mem_PSPACE_of_mem_promiseBQP (0 declarations replayed)
+PROOF-ONLY QuantumOracleQueries.promiseBQP_subset_promiseBPP_of_P_eq_PSPACE (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all 3765163ffa6f500d passed

@@ -1,0 +1,148 @@
+# 2026-12-23T01:50:34Z  check.py permuted-codes-conjecture-false  JOBS=4
+OK PermutedCodes.Definitions 3s
+OK Shared.Algebra.Polynomial.Taylor 4s
+OK Shared.Algebra.MvPolynomial.Lines 5s
+OK PermutedCodes.AGCodes 6s
+OK PermutedCodes.Interpolation.HoldBack 4s
+OK Shared.LinearAlgebra.Binomial 6s
+OK PermutedCodes.Interpolation.Columns 4s
+OK Shared.Algebra.MvPolynomial.Multiplicity 7s
+OK Shared.Algebra.Codes.Basic 5s
+OK PermutedCodes.Algorithm 2s
+OK PermutedCodes.FunctionField.Order 10s
+OK Shared.Probability.Entropy.Shannon 4s
+OK PermutedCodes.Statements 3s
+OK PermutedCodes.Interpolation.Hasse 5s
+OK Shared.Algebra.Codes.Dual 4s
+OK PermutedCodes.FunctionField.Places 4s
+OK PermutedCodes.Interpolation.Errors 3s
+OK PermutedCodes.Interpolation.Computing 5s
+OK PermutedCodes.FunctionField.Zeros 5s
+OK PermutedCodes.HeavyNoise.Flats 3s
+OK PermutedCodes.Interpolation.CommonZeros 7s
+OK PermutedCodes.Explicit 3s
+OK PermutedCodes.HeavyNoise.Test 4s
+OK PermutedCodes.Puzzles.Rows 4s
+OK PermutedCodes.FunctionField.Divisors 6s
+OK Shared.Probability.Entropy.Binary 5s
+OK Shared.Algebra.Codes.ReedSolomon 4s
+OK PermutedCodes.Puzzles.Classes 3s
+OK PermutedCodes.FewEntries 4s
+OK Shared.Complexity.Machines.Time 3s
+OK PermutedCodes.FunctionField.Degree 6s
+OK Shared.Probability.Entropy.BinaryCalculus 4s
+OK PermutedCodes.Tower.PoleBounds 3s
+OK PermutedCodes.Interpolation.Curve 4s
+OK PermutedCodes.FunctionField.Genus 4s
+OK PermutedCodes.Tower.Level 4s
+OK PermutedCodes.HeavyNoise.OneBlock 6s
+OK PermutedCodes.Tower.Constants 3s
+OK PermutedCodes.Binary.TupleTest 9s
+OK PermutedCodes.ListTest 9s
+OK PermutedCodes.FunctionField.Extension 5s
+OK PermutedCodes.Tower.Points 6s
+OK PermutedCodes.FunctionField.Rational 6s
+OK PermutedCodes.Tower.Equation 8s
+OK PermutedCodes.FunctionField.DualDistance 8s
+OK PermutedCodes.Tower.Series 7s
+OK PermutedCodes.HeavyNoise.ManyBlocks 5s
+OK PermutedCodes.Tower.ArtinSchreier 7s
+OK PermutedCodes.Puzzles.Words 4s
+OK PermutedCodes.Tower.Powers 6s
+OK PermutedCodes.Tower.Ramification 7s
+OK PermutedCodes.Tower.Genus 7s
+OK PermutedCodes.AllCodes 7s
+OK PermutedCodes.Tower.Generator 7s
+OK PermutedCodes.Algorithm.AsListTest 3s
+OK PermutedCodes.ReedSolomon.Advantage 11s
+OK PermutedCodes.Tower.Construction 8s
+OK PermutedCodes.Binary.Images 5s
+OK PermutedCodes.ReedSolomon 8s
+OK PermutedCodes.Sanity 12s
+OK PermutedCodes.Tower.Codes 8s
+OK PermutedCodes.Counterexample 8s
+OK PermutedCodes.HeavyNoise 8s
+OK PermutedCodes.Binary.Counterexample 4s
+OK PermutedCodes.Algorithm.Size 5s
+OK PermutedCodes.Puzzles.Distinguisher 6s
+OK PermutedCodes.Puzzles 6s
+OK PermutedCodes.Main 3s
+built 200 of 200 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Algebra.MvPolynomial.Basic 4s
+OK Shared.Algebra.Polynomial.Roots 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Algebra.MvPolynomial.Functions 3s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Algebra.MvPolynomial.Homogeneous 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Algebra.MvPolynomial.Lines 4s
+OK PermutedCodes.AGCodes 5s
+OK PermutedCodes.Definitions 4s
+OK Shared.Probability.Entropy.Definitions 4s
+OK Shared.Algebra.MvPolynomial.Dimension 8s
+OK Shared.Algebra.MvPolynomial.Multiplicity 9s
+OK PermutedCodes.Algorithm 2s
+OK PermutedCodes.Statements 3s
+built 23 of 23 modules
+TRUSTED 4 files, 455 lines
+LIBRARY 19 files, 1790 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS PermutedCodes.counterexample : PermutedCodes.Counterexample (2180 declarations replayed)
+PASS PermutedCodes.size_of_the_system : PermutedCodes.SizeOfTheSystem (50 declarations replayed)
+PASS PermutedCodes.binary_counterexample : PermutedCodes.BinaryCounterexample (170 declarations replayed)
+PASS PermutedCodes.conjecture_is_false : PermutedCodes.ConjectureIsFalse (187 declarations replayed)
+PASS PermutedCodes.tower_codes : PermutedCodes.TowerCodes (9 declarations replayed)
+PASS PermutedCodes.all_AG_codes : PermutedCodes.AllAGCodes (5 declarations replayed)
+PASS PermutedCodes.all_binary_images : PermutedCodes.AllBinaryImages (0 declarations replayed)
+PASS PermutedCodes.noisy_McEliece_keys : PermutedCodes.NoisyMcElieceKeys (5 declarations replayed)
+PASS PermutedCodes.every_noise_rate : PermutedCodes.EveryNoiseRate (16 declarations replayed)
+PASS PermutedCodes.heavy_noise_all_codes : PermutedCodes.HeavyNoiseAllCodes (2 declarations replayed)
+PASS PermutedCodes.puzzle_distinguisher : PermutedCodes.PuzzleDistinguisher (245 declarations replayed)
+PASS PermutedCodes.puzzles_conjecture_is_false : PermutedCodes.PuzzlesConjectureIsFalse (11 declarations replayed)
+PASS PermutedCodes.reedSolomon_in_bits : PermutedCodes.ReedSolomonInBits (257 declarations replayed)
+PASS PermutedCodes.few_entries_are_uniform : PermutedCodes.FewEntriesAreUniform (10 declarations replayed)
+PROOF-ONLY PermutedCodes.exists_coded_field (2 declarations replayed)
+PROOF-ONLY PermutedCodes.mass_disguise (3 declarations replayed)
+PROOF-ONLY PermutedCodes.permutedCode_rekey (1 declarations replayed)
+PROOF-ONLY PermutedCodes.permutedCode_top (1 declarations replayed)
+PROOF-ONLY PermutedCodes.conjecture_at_full_noise (4 declarations replayed)
+PROOF-ONLY PermutedCodes.CodeFamily.Explicit.length_le (1 declarations replayed)
+PROOF-ONLY PermutedCodes.lt_dualDistance_iff (0 declarations replayed)
+PROOF-ONLY PermutedCodes.mass_reveal (2 declarations replayed)
+PROOF-ONLY PermutedCodes.puzzle_rekey (2 declarations replayed)
+PROOF-ONLY PermutedCodes.hintedPuzzle_rekey (1 declarations replayed)
+PROOF-ONLY PermutedCodes.puzzle_eq_top (5 declarations replayed)
+PROOF-ONLY PermutedCodes.hintedPuzzle_eq_top (1 declarations replayed)
+PROOF-ONLY PermutedCodes.hintedPuzzle_eq_structured (3 declarations replayed)
+PROOF-ONLY PermutedCodes.hintedPuzzle_top (1 declarations replayed)
+PROOF-ONLY PermutedCodes.reedSolomon_isAGCode (5 declarations replayed)
+PROOF-ONLY PermutedCodes.IsAGCode.designed_distance (2 declarations replayed)
+PROOF-ONLY PermutedCodes.dim_binaryImage (2 declarations replayed)
+PROOF-ONLY PermutedCodes.Place.degree_pos (0 declarations replayed)
+PROOF-ONLY PermutedCodes.deg_principal [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.eq_zero_of_vanishes_everywhere (0 declarations replayed)
+PROOF-ONLY PermutedCodes.few_common_zeros [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.few_common_zeros_forms [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.Curve.vanishes_along [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.Tower.exists_level [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.HeavyNoise.card_flatExponents_mul_le [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.HeavyNoise.vanishes_on_flat [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.HeavyNoise.pr_accepts_unif_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.HeavyNoise.accepts_of_admissible [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.HeavyNoise.le_pr_admissible [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.HeavyNoise.pr_repeatedTest_unif_le [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.HeavyNoise.IsNoisyWord.le_pr_repeatedTest [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PermutedCodes.heavy_noise_square_fields (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 71f12201b6504b73 passed

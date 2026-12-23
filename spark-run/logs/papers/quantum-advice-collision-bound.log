@@ -1,0 +1,175 @@
+# 2026-12-23T01:49:47Z  check.py quantum-advice-collision-bound  JOBS=4
+OK CollisionMemory.Analysis.Exponential 4s
+OK CollisionMemory.Definitions 4s
+OK Shared.LinearAlgebra.VectorNorm 6s
+OK Shared.LinearAlgebra.Orthonormal 7s
+OK CollisionMemory.Moments.Fourier 4s
+OK CollisionMemory.Analysis.Gram 4s
+OK CollisionMemory.Model.QueryStates 3s
+OK CollisionMemory.Analysis.Taylor 4s
+OK Shared.LinearAlgebra.OperatorNorm 9s
+OK Shared.LinearAlgebra.SpectralTheorem 9s
+OK CollisionMemory.Moments.Energy 4s
+OK CollisionMemory.Moments.Logarithm 5s
+OK CollisionMemory.Analysis.GramOrder 3s
+OK CollisionMemory.Clusters.Exponents 3s
+OK CollisionMemory.Dial.Basic 3s
+OK CollisionMemory.Moments.Interpolation 3s
+OK CollisionMemory.Clusters.Identities 4s
+OK Shared.LinearAlgebra.Spectral 9s
+OK CollisionMemory.Clusters.Characters 4s
+OK CollisionMemory.Surroundings.Exponent 5s
+OK CollisionMemory.Analysis.TwoVariables 4s
+OK Shared.LinearAlgebra.OperatorNormBounds 5s
+OK CollisionMemory.Moments.Blocks 4s
+OK CollisionMemory.Surroundings.Multipliers 3s
+OK CollisionMemory.Moments.OneQuery 4s
+OK CollisionMemory.Clusters.Dial 3s
+OK Shared.LinearAlgebra.Frobenius 5s
+OK CollisionMemory.Dial.Coefficients 5s
+OK CollisionMemory.Surroundings.TinySettings 6s
+OK CollisionMemory.Clusters.Sensitivity 2s
+OK CollisionMemory.Moments.Run 3s
+OK AdviceCollisions.Mean.MixedMean 2s
+OK Shared.LinearAlgebra.MatrixFunctions 19s
+OK CollisionMemory.Statements 3s
+OK CollisionMemory.Surroundings.Contraction 3s
+OK AdviceCollisions.Mean.Dial 5s
+OK Shared.Quantum.Mixed.Density 5s
+OK CollisionMemory.Moments.Resampling 4s
+OK AdviceCollisions.Mean.ExpSeries 2s
+OK CollisionMemory.Surroundings.AtZero 5s
+OK Shared.Quantum.Mixed.PartialTrace 5s
+OK CollisionMemory.Moments.Repeats 3s
+OK Shared.LinearAlgebra.SingularValues 12s
+OK CollisionMemory.Analysis.Bernstein 5s
+OK Shared.Quantum.Mixed.Channels 4s
+OK AdviceCollisions.Mean.LargeClusters 4s
+OK AdviceCollisions.Mean.Product 3s
+OK AdviceCollisions.Mean.Moments 3s
+OK Shared.Quantum.Mixed.Dilation 3s
+OK CollisionMemory.Model.Cutting 4s
+OK CollisionMemory.Dial.RealAxis 5s
+OK CollisionMemory.Model.Outputs 4s
+OK AdviceCollisions.Mean.Expansion 4s
+OK Shared.LinearAlgebra.TraceNorm 9s
+OK CollisionMemory.Dial.Segment 4s
+OK AdviceCollisions.Mean.Surroundings 4s
+OK Shared.Quantum.Definitions.Information 2s
+OK CollisionMemory.Levels.Bounds 3s
+OK AdviceCollisions.Definitions 3s
+OK Shared.Quantum.Switching.Reciprocals 4s
+OK AdviceCollisions.Memory.Branches 3s
+OK Shared.Quantum.Switching.Kernels 3s
+OK AdviceCollisions.Mean.Analysis 3s
+OK Shared.Cryptography.Ideal.Adaptive 3s
+OK CollisionMemory.Clusters.Tiers 3s
+OK Shared.Quantum.Mixed.TraceDistance 5s
+OK AdviceCollisions.Mean.Segment 4s
+OK AdviceCollisions.Amplitudes 3s
+OK AdviceCollisions.Reduction.Runs 4s
+OK AdviceCollisions.Mean.Keeping 3s
+OK AdviceCollisions.Mean.Extrapolation 4s
+OK AdviceCollisions.Mean.Short 3s
+OK AdviceCollisions.Reduction.Independent 3s
+OK Shared.Quantum.Definitions.Mixtures 3s
+OK Shared.Quantum.Switching 5s
+OK AdviceCollisions.Reduction.Blanks 5s
+OK Shared.Quantum.Algorithms.Amplification 4s
+OK AdviceCollisions.Memory.Reading 4s
+OK Shared.LinearAlgebra.Loewner 12s
+OK AdviceCollisions.Mean.Symbols 3s
+OK Shared.Quantum.Mixed.Laws 3s
+OK AdviceCollisions.Mean.Levels 4s
+OK AdviceCollisions.Mean.Circle 4s
+OK Shared.Cryptography.Ideal.RandomOracle 4s
+OK AdviceCollisions.Statements 3s
+OK AdviceCollisions.Mean.Zero 3s
+OK Shared.Quantum.Algorithms.Grover 4s
+OK AdviceCollisions.Memory.Environment 5s
+OK AdviceCollisions.Reduction.SmallRange 5s
+OK Shared.Quantum.Algorithms.QueryChannels 4s
+OK AdviceCollisions.Reduction.Trace 4s
+OK AdviceCollisions.Memory.Compression 4s
+OK AdviceCollisions.ClassicalBounds.Finding 5s
+OK AdviceCollisions.Reduction.CollisionNumber 3s
+OK AdviceCollisions.Mean 9s
+OK AdviceCollisions.Reduction.ShortBlocks 6s
+OK AdviceCollisions.Reduction.LittleMemory 3s
+OK AdviceCollisions.Reduction.Input 3s
+OK AdviceCollisions.Reduction.Parameters 8s
+OK AdviceCollisions.Attacks.Search 4s
+OK AdviceCollisions.Success 3s
+OK AdviceCollisions.Attacks.Chains 8s
+OK AdviceCollisions.Attacks.StoredPairs 5s
+OK AdviceCollisions.Attacks.Advice 6s
+OK AdviceCollisions.Attacks.Sizes 5s
+OK AdviceCollisions.Reduction 5s
+OK AdviceCollisions.ClassicalBounds.Presampling 6s
+OK AdviceCollisions.Attacks.Quantum 6s
+OK AdviceCollisions.Limits 7s
+OK AdviceCollisions.Attacks.Classical 7s
+OK AdviceCollisions.Mean.Marks 3s
+OK AdviceCollisions.ClassicalBounds.OneRun 6s
+OK AdviceCollisions.Loss 8s
+OK AdviceCollisions.Attacks.TwoBlocks 7s
+OK AdviceCollisions.ClassicalBounds.OldEdges 5s
+OK AdviceCollisions.Conclusions 5s
+OK AdviceCollisions.ClassicalBounds.LongMessages 6s
+OK AdviceCollisions.Sanity 4s
+OK AdviceCollisions.ClassicalBounds.TwoBlocks 6s
+OK AdviceCollisions.Main 3s
+built 192 of 192 modules
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 7s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Queries 4s
+OK AdviceCollisions.Definitions 2s
+OK AdviceCollisions.Statements 2s
+built 8 of 8 modules
+TRUSTED 2 files, 219 lines
+LIBRARY 6 files, 707 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS AdviceCollisions.gains_only_add : AdviceCollisions.GainsOnlyAdd (1946 declarations replayed)
+PASS AdviceCollisions.explicit_bound : AdviceCollisions.ExplicitBound (2 declarations replayed)
+PASS AdviceCollisions.subpolynomial_loss : AdviceCollisions.SubpolynomialLoss (0 declarations replayed)
+PASS AdviceCollisions.quantum_attack : AdviceCollisions.QuantumAttack (330 declarations replayed)
+PASS AdviceCollisions.classical_attack : AdviceCollisions.ClassicalAttack (62 declarations replayed)
+PASS AdviceCollisions.classical_bound : AdviceCollisions.ClassicalBound (151 declarations replayed)
+PASS AdviceCollisions.classical_two_block_attack : AdviceCollisions.ClassicalTwoBlockAttack (10 declarations replayed)
+PASS AdviceCollisions.classical_two_block_bound : AdviceCollisions.ClassicalTwoBlockBound (50 declarations replayed)
+PASS AdviceCollisions.one_resource_is_enough : AdviceCollisions.OneResourceIsEnough (7 declarations replayed)
+PASS AdviceCollisions.two_blocks_and_classical_advice_are_enough : AdviceCollisions.TwoBlocksAndClassicalAdviceAreEnough (2 declarations replayed)
+PASS AdviceCollisions.long_messages_have_a_higher_threshold : AdviceCollisions.LongMessagesHaveAHigherThreshold (2 declarations replayed)
+PASS AdviceCollisions.cube_root_is_needed : AdviceCollisions.CubeRootIsNeeded (3 declarations replayed)
+PASS AdviceCollisions.cube_root_is_enough : AdviceCollisions.CubeRootIsEnough (3 declarations replayed)
+PASS AdviceCollisions.long_messages_collide : AdviceCollisions.LongMessagesCollide (7 declarations replayed)
+PASS AdviceCollisions.nothing_new_at_real_sizes : AdviceCollisions.NothingNewAtRealSizes (11 declarations replayed)
+PASS AdviceCollisions.success_is_probability : AdviceCollisions.SuccessIsProbability (4 declarations replayed)
+PASS AdviceCollisions.quantum_covers_classical : AdviceCollisions.QuantumCoversClassical (3 declarations replayed)
+PROOF-ONLY AdviceCollisions.norm_mean_le_as_printed [25 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY AdviceCollisions.norm_mean_le [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.Adversary.success_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.Adversary.shownSuccess_pow_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.Adversary.ex_moment_eq [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.Memory.IsBranch.fits [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.card_le_collisionNumber [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.Adversary.isAmplitude_runs [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.isBigO_dialMean [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.exists_circle [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.MD_two_blocks (1 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.stored_pair_collides (1 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.same_message_fails (1 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.advice_in_any_basis (1 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.advice_in_phases (7 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.length_must_be_limited (1 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.bound_improves (1 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.conjectured_threshold (1 declarations replayed)
+PROOF-ONLY AdviceCollisions.Sanity.mean_bound_has_content [23 declarations outside the trusted modules] (7 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 1c733d0032200d9a passed

@@ -1,0 +1,61 @@
+# lean exit status 0
+# theorems asked: 8
+'MALowerBound.lowerBoundForMA' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.LowerBoundForMA : Prop :=
+∀ (k : ℝ), ¬Complexity.MA ⊆ Complexity.SIZE (MALowerBound.power k)
+'MALowerBound.lowerBoundWrittenOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.LowerBoundWrittenOut : Prop :=
+∀ (k : ℕ),
+  ∃ L V c,
+    Nonempty (Turing.TM2ComputableInPolyTime Complexity.encode Complexity.encode V) ∧
+      (∀ (x : List Bool),
+          let l := x.length ^ c + c;
+          have accepted := fun w => {r | V (x, w, List.ofFn r) = true}.card;
+          (x ∈ L → ∃ w, w.length ≤ l ∧ 2 * 2 ^ l ≤ 3 * accepted w) ∧
+            (x ∉ L → ∀ (w : List Bool), 3 * accepted w ≤ 2 ^ l)) ∧
+        ∃ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (gates : List ((Bool → Bool → Bool) × ℕ × ℕ)) (out : ℕ),
+            gates.length ≤ n ^ k → ∃ x, x.length = n ∧ ¬((MALowerBound.wires x gates).getD out false = true ↔ x ∈ L)
+'MALowerBound.circuitsForPSPACE' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.CircuitsForPSPACE : Prop :=
+∀ (k : ℝ),
+  1 ≤ k →
+    Complexity.NP ⊆ Complexity.SIZE (MALowerBound.power k) →
+      Complexity.PSPACE ⊆ Complexity.PPoly ∧
+        ∀ (ε : ℝ), 0 < ε → (Complexity.DSPACE fun n => n) ⊆ Complexity.SIZE (MALowerBound.power (2 * k + ε))
+'MALowerBound.collapseToMA' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.CollapseToMA : Prop :=
+∀ (k : ℝ), Complexity.NP ⊆ Complexity.SIZE (MALowerBound.power k) → Complexity.PSPACE = Complexity.MA
+'MALowerBound.oneLanguageSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.OneLanguageSuffices : Prop :=
+∀ H ∈ Complexity.DSPACE fun n => n,
+  ∃ c,
+    ∀ (k : ℝ),
+      1 ≤ k →
+        ∃ L ∈ Complexity.NTIME fun n => n ^ (c * ⌈k⌉₊),
+          ∀ (ε : ℝ),
+            0 < ε →
+              (L ∈ Complexity.SIZE (MALowerBound.power k) → H ∈ Complexity.SIZE (MALowerBound.power (2 * k + ε))) ∧
+                ∀ (η : ℝ),
+                  0 < η →
+                    η * k < ε →
+                      ∀ᶠ (m : ℕ) in Filter.atTop,
+                        have n := MALowerBound.power (2 + η) m;
+                        Complexity.InSize Complexity.GateSet.binary (Complexity.atLength L n) (MALowerBound.power k n) →
+                          Complexity.InSize Complexity.GateSet.binary (Complexity.atLength H m)
+                            (MALowerBound.power (2 * k + ε) m)
+'MALowerBound.lowerBoundForMATIME' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.LowerBoundForMATIME : Prop :=
+∃ c, ∀ (k : ℕ), 1 ≤ k → ¬(MALowerBound.MATIME fun n => n ^ (c * k)) ⊆ Complexity.SIZE fun n => n ^ k
+'MALowerBound.lowerBoundForLargerClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.LowerBoundForLargerClasses : Prop :=
+∀ (k : ℝ),
+  ¬Complexity.AM ⊆ Complexity.SIZE (MALowerBound.power k) ∧
+    ¬MALowerBound.QMA ⊆ Complexity.SIZE (MALowerBound.power k) ∧
+      ¬MALowerBound.ZPPParallelNP ⊆ Complexity.SIZE (MALowerBound.power k)
+'MALowerBound.algebrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MALowerBound.Algebrization : Prop :=
+∀ (k : ℝ) (𝔽 : MALowerBound.BinaryFields) (A : Complexity.Lang) (Ã : MALowerBound.LowDegreeExtension 𝔽 A),
+  (MALowerBound.NPWith Ã.oracle ⊆ MALowerBound.SIZEWith A (MALowerBound.power k) →
+      MALowerBound.PSPACEWith A ⊆ MALowerBound.PPolyWith A ∧ MALowerBound.PSPACEWith A ⊆ MALowerBound.MAWith Ã.oracle) ∧
+    ¬MALowerBound.MAWith Ã.oracle ⊆ MALowerBound.SIZEWith A (MALowerBound.power k)

@@ -1,0 +1,156 @@
+# 2026-12-23T01:53:12Z  check.py matching-monotone-exponential  JOBS=4
+OK MonotoneMatching.Lifting.Averaging 4s
+OK MonotoneMatching.Definitions 4s
+OK Shared.Probability.Divergence.ChainRule 5s
+OK MonotoneMatching.Lifting.Tables 3s
+OK MonotoneMatching.Removal.Joint 3s
+OK Shared.Algebra.Graphs.Mixing 8s
+OK MonotoneMatching.LogSpace.Programs 5s
+OK MonotoneMatching.Lifting.Density 3s
+OK MonotoneMatching.Circuits.Basic 3s
+OK MonotoneMatching.Graph.Bipartite 4s
+OK MonotoneMatching.Circuits.Projection 3s
+OK MonotoneMatching.Lifting.LongTables 4s
+OK Shared.Algebra.Graphs.Families 8s
+OK MonotoneMatching.Removal.Contraction 3s
+OK MonotoneMatching.Removal.Covers 3s
+OK MonotoneMatching.LogSpace.BinaryCounter 4s
+OK MonotoneMatching.LogSpace.Reingold.Eigenvalues 5s
+OK MonotoneMatching.Removal.Property 3s
+OK MonotoneMatching.Graph.Hardness 5s
+OK Shared.Algebra.Graphs.Margulis 9s
+OK MonotoneMatching.LogSpace.Functions 3s
+OK MonotoneMatching.Graph.Pigeons 4s
+OK MonotoneMatching.Removal.Halfway 3s
+OK MonotoneMatching.Lifting.Liar 3s
+OK Shared.Algebra.Graphs.Matchings 4s
+OK MonotoneMatching.Graph.Inputs 4s
+OK MonotoneMatching.Graph.Expander 5s
+OK MonotoneMatching.LogSpace.Attribute 3s
+OK MonotoneMatching.Lifting.Walk 3s
+OK MonotoneMatching.LogSpace.Reingold.Labels 4s
+OK MonotoneMatching.LogSpace.Registers 5s
+OK MonotoneMatching.Removal.OneBit 5s
+OK MonotoneMatching.LogSpace.Calculus 4s
+OK Shared.ProofSystems.RandomCNF 3s
+OK MonotoneMatching.Lifting.Approximation 4s
+OK MonotoneMatching.Removal.Decoys 5s
+OK MonotoneMatching.Graph.Hall 5s
+OK MonotoneMatching.Graph.Encoding 4s
+OK Shared.ProofSystems.RandomCNF.Basic 4s
+OK MonotoneMatching.Removal.AllowedValues 4s
+OK MonotoneMatching.LogSpace.Compile 5s
+OK MonotoneMatching.LogSpace.Torus 5s
+OK MonotoneMatching.Graph.DegreeThree 6s
+OK MonotoneMatching.LogSpace.Reingold.Squaring 7s
+OK MonotoneMatching.Graph.Strategy 4s
+OK MonotoneMatching.Graph.Numbering 5s
+OK MonotoneMatching.Lifting.Labeling 5s
+OK MonotoneMatching.Graph.Conditions 6s
+OK Shared.ProofSystems.Expansion 4s
+OK Shared.ProofSystems.RandomCNF.OneClause 5s
+OK MonotoneMatching.LogSpace.Reingold 6s
+OK Shared.ProofSystems.Expansion.Basic 5s
+OK MonotoneMatching.Graph.Explicit 6s
+OK MonotoneMatching.Consequences.Components 6s
+OK MonotoneMatching.LogSpace.Machines 5s
+OK MonotoneMatching.Circuits.Building 7s
+OK MonotoneMatching.Graph.BlowUp 3s
+OK Shared.ProofSystems.RandomCNF.Expansion 6s
+OK MonotoneMatching.Statements 4s
+OK MonotoneMatching.Graph.InLogSpace 3s
+OK Shared.ProofSystems.Resolution.Width 0s
+OK MonotoneMatching.Consequences.SpanInLogSpace 4s
+OK MonotoneMatching.Consequences.MatchingToClique 5s
+OK Shared.ProofSystems.Resolution.WidthFromExpansion 6s
+OK Shared.ProofSystems.RandomCNF.Unsatisfiable 4s
+OK MonotoneMatching.LowerBound 4s
+OK MonotoneMatching.Consequences.RectangleDags 3s
+OK MonotoneMatching.Consequences.SpanPrograms 5s
+OK MonotoneMatching.Removal.Counting 5s
+OK MonotoneMatching.Sanity.Lifting 8s
+OK MonotoneMatching.Consequences.ExplicitFunction 6s
+OK MonotoneMatching.Consequences.Clique 9s
+OK MonotoneMatching.Consequences.LiftingTheorem 4s
+OK MonotoneMatching.Sanity.Circuits 6s
+OK MonotoneMatching.Consequences.Negations 9s
+OK MonotoneMatching.Sanity.Existence 5s
+OK MonotoneMatching.Consequences.UpperBounds 8s
+OK MonotoneMatching.Consequences.SimplerQuestions 5s
+OK MonotoneMatching.Sanity.Surplus 4s
+OK MonotoneMatching.Sanity.SpanPrograms 6s
+OK MonotoneMatching.Main 4s
+built 203 of 203 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.Resolution 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 5s
+OK MonotoneMatching.Definitions 4s
+OK MonotoneMatching.Statements 3s
+built 11 of 11 modules
+TRUSTED 2 files, 269 lines
+LIBRARY 9 files, 693 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS MonotoneMatching.matching_lower_bound : MonotoneMatching.MatchingLowerBound (1497 declarations replayed)
+PASS MonotoneMatching.degree_three_lower_bound : MonotoneMatching.DegreeThreeLowerBound (0 declarations replayed)
+PASS MonotoneMatching.separation_lower_bound : MonotoneMatching.SeparationLowerBound (0 declarations replayed)
+PASS MonotoneMatching.matching_upper_bound : MonotoneMatching.MatchingUpperBound (28 declarations replayed)
+PASS MonotoneMatching.matching_with_negations : MonotoneMatching.MatchingWithNegations (1094 declarations replayed)
+PASS MonotoneMatching.explicit_function : MonotoneMatching.ExplicitFunction (226 declarations replayed)
+PASS MonotoneMatching.every_monotone_function : MonotoneMatching.EveryMonotoneFunction (6 declarations replayed)
+PASS MonotoneMatching.clique_complexity : MonotoneMatching.CliqueComplexity (52 declarations replayed)
+PASS MonotoneMatching.simpler_questions_are_easy : MonotoneMatching.SimplerQuestionsAreEasy (16 declarations replayed)
+PASS MonotoneMatching.simpler_questions_lower_bound : MonotoneMatching.SimplerQuestionsLowerBound (2 declarations replayed)
+PASS MonotoneMatching.lifting_theorem : MonotoneMatching.LiftingTheorem (100 declarations replayed)
+PROOF-ONLY MonotoneMatching.removal_by_counting [8 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY MonotoneMatching.averaging [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Law.shearer_klDiv [12 declarations outside the trusted modules] (70 declarations replayed)
+PROOF-ONLY MonotoneMatching.Removal.Contracts.pi [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.Removal.IsHalfway.hasRemoval [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.hasRemoval_tableWith [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.hasRemoval_tableIn [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.approximable_of_conditions [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.expands_walk [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.LogPoint.walk [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.Expands.exists_liar [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.Liar.no_labeling [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.Design.violates_of_leaves [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.Design.approximable_encodePos [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.Design.approximable_encodeNeg [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.Hiding.size_gt [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.design_hard [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.blowUp_hard [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.HardToSeparate.split [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.MonotoneCircuit.DecidesWithin.separates (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.LogPred.reachable [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.connectivity_mem_logSpace (6 declarations replayed)
+PROOF-ONLY MonotoneMatching.matching_polyDecidable (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.exists_decides_iff (3 declarations replayed)
+PROOF-ONLY MonotoneMatching.tasks_are_possible (1 declarations replayed)
+PROOF-ONLY MonotoneMatching.not_needsExponentialSize_diagonal (5 declarations replayed)
+PROOF-ONLY MonotoneMatching.hasPerfectMatching_iff (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.hasSurplus_iff (4 declarations replayed)
+PROOF-ONLY MonotoneMatching.spansOnes_iff (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.spansOnes_zmod_two (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.not_exists_spanProgram_path (5 declarations replayed)
+PROOF-ONLY MonotoneMatching.DegreeAtMost.ncard_le (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.exists_circuit_of_inSize (15 declarations replayed)
+PROOF-ONLY MonotoneMatching.MonotoneCircuit.inSize (62 declarations replayed)
+PROOF-ONLY MonotoneMatching.matching_lower_bound_inSize (1 declarations replayed)
+PROOF-ONLY MonotoneMatching.readGraph_adjacencyBits [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MonotoneMatching.exists_labeling [4 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MonotoneMatching.RectangleDag.exists_solution (1 declarations replayed)
+PROOF-ONLY MonotoneMatching.MonotoneCircuit.exists_rectangleDag (3 declarations replayed)
+PROOF-ONLY MonotoneMatching.nonempty_rectangleDag_falsifiedClause (12 declarations replayed)
+PROOF-ONLY MonotoneMatching.exists_small_rectangleDag (1 declarations replayed)
+PROOF-ONLY MonotoneMatching.exists_cnf_of_linear_width (107 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 1d190d5af9f0893f passed

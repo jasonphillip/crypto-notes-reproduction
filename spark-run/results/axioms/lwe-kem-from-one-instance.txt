@@ -1,0 +1,98 @@
+# lean exit status 0
+# theorems asked: 14
+'OneInstance.eavesdropper_solves_lwe' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.EavesdropperSolvesLWE : Prop :=
+∀ (p : ℝ),
+  1 / 2 ^ 240 ≤ p →
+    p ≤ 1 →
+      ∃ solver runs,
+        ↑runs ≤ 2 ^ 35 / p ∧
+          (∀ (i : Fin 32), OneInstance.BlackBox (solver i) runs (runs * 2 ^ 48)) ∧
+            ∀ (E : OneInstance.set₁.Eavesdropper 1),
+              p ≤ OneInstance.set₁.finds E → ∃ i, 1 / 2 ≤ OneInstance.set₁.solves (solver i E)
+'OneInstance.no_better_than_key_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.NoBetterThanKeySearch : Prop :=
+OneInstance.set₁.Hard OneInstance.programs (2 ^ 178) →
+  ∀ (E : OneInstance.set₁.Eavesdropper 1) (T : ℕ),
+    OneInstance.programs.Computes E T → OneInstance.set₁.finds E ≤ (↑T + 2 ^ 48) / 2 ^ 143
+'OneInstance.search_to_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.SearchToDecision : Prop :=
+OneInstance.SearchToDecisionFor OneInstance.programs
+'OneInstance.finding_the_message' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.FindingTheMessage : Prop :=
+OneInstance.FindingTheMessageFor OneInstance.programs
+'OneInstance.hybrid_argument' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.HybridArgument : Prop :=
+OneInstance.HybridArgumentFor OneInstance.programs
+'OneInstance.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.Loss : Prop :=
+have loss := fun P => P.ρ ^ P.ℓ * ↑P.ℓ ^ 2 * P.Λ;
+loss OneInstance.set₁ ≤ 2 ^ 34.86 ∧ loss OneInstance.set₂ ≤ 2 ^ 32.27 ∧ loss OneInstance.set₃ ≤ 2 ^ 34.26
+'OneInstance.decryption_succeeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.DecryptionSucceeds : Prop :=
+∀ P ∈ OneInstance.sets, ∀ keys ∈ P.scheme.gen.support, ∀ (μ : P.Message), P.scheme.error keys μ < 1 / 2 ^ 202
+'OneInstance.test_solves_lwe' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.TestSolvesLWE : Prop :=
+∀ P ∈ OneInstance.sets,
+  ∀ (δ : ℝ),
+    0 < δ →
+      δ ≤ 1 →
+        P.Λ / δ ^ 2 ≤ ↑P.Wmax / ↑P.G →
+          ∃ solver runs,
+            ↑runs + 2 ≤ P.Λ / δ ^ 2 ∧
+              OneInstance.BlackBox solver runs ((runs + 2) * P.G) ∧
+                ∀ (D : P.Test), √(P.p₀ D) + δ ≤ √(P.p₁ D) → 1 / 2 ≤ P.solves (solver D)
+'OneInstance.any_algorithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.AnyAlgorithms : Prop :=
+∀ (𝒜 : OneInstance.Algorithms),
+  𝒜.CostsAdd → OneInstance.SearchToDecisionFor 𝒜 ∧ OneInstance.FindingTheMessageFor 𝒜 ∧ OneInstance.HybridArgumentFor 𝒜
+'OneInstance.quantum_attackers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.QuantumAttackers : Prop :=
+∀ (gates : Set Shared.Quantum.QGate) (price : ℕ),
+  have 𝒜 := OneInstance.quantumPrograms gates price;
+  OneInstance.SearchToDecisionFor 𝒜 ∧ OneInstance.FindingTheMessageFor 𝒜 ∧ OneInstance.HybridArgumentFor 𝒜
+'OneInstance.larger_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.LargerCosts : Prop :=
+∀ (𝒜 : OneInstance.Algorithms),
+  𝒜.CostsAdd →
+    ∀ P ∈ OneInstance.sets,
+      ∀ (W : ℕ),
+        0 < W →
+          P.Hard 𝒜 W →
+            (∀ (D : P.Test) (T : ℕ),
+                𝒜.Computes D T → W * P.G ≤ P.Wmax * (T + P.G) → √(P.p₁ D) ≤ √(P.p₀ D) + √(P.Λ * (↑T + ↑P.G) / ↑W)) ∧
+              (∀ (N : ℕ) (E : P.Eavesdropper N) (T : ℕ),
+                  𝒜.Computes E T →
+                    W * P.G ≤ P.Wmax * (T + 2 * P.m * N + 2 * P.G) →
+                      √(P.finds E) ≤
+                        √P.ρ ^ P.ℓ * (√(↑N / 2 ^ P.m) + ↑P.ℓ * √(P.Λ * (↑T + 2 * ↑P.m * ↑N + 2 * ↑P.G) / ↑W))) ∧
+                ∀ (J : ℕ) (O : Type) (X : P.Experiment J O) (F : Fin J → O → Prop) (p : ℝ) (T : ℕ),
+                  (∀ (c : Fin J), (P.uniformAt X c).pr (F c) ≤ p) →
+                    (∀ (i : Fin P.ℓA), 𝒜.Computes (P.keyTest X (fun o => ∃ c, F c o) i) T) →
+                      (∀ (c : Fin J) (j : Fin OneInstance.ℓB), 𝒜.Computes (P.challengeTest X (F c) c j) T) →
+                        W * P.G ≤ P.Wmax * (T + P.G) →
+                          √((P.real X).pr fun o => ∃ c, F c o) ≤
+                            √P.ρ ^ P.ℓ * (√(↑J * p) + (↑P.ℓA + ↑OneInstance.ℓB * √↑J) * √(P.Λ * (↑T + ↑P.G) / ↑W))
+'OneInstance.spare_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.SpareRows : Prop :=
+∀ (F rows spare columns : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Fintype rows] [inst_3 : Fintype spare]
+  [inst_4 : Fintype columns] (ψ : Matrix rows columns F → ℝ),
+  ((unif (Matrix rows columns F)).ex fun H₁ =>
+      (unif (Matrix spare columns F)).ex fun H₂ =>
+        (((unif (Matrix rows spare F)).ex fun B => ψ (H₁ + B * H₂)) - (unif (Matrix rows columns F)).ex ψ) ^ 2) ≤
+    (unif (Matrix rows columns F)).variance ψ / ↑(Fintype.card F) ^ Fintype.card spare
+'OneInstance.comparing_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.ComparingCounts : Prop :=
+∀ (R : ℕ) (a₁ a₀ : ℝ),
+  0 ≤ a₀ →
+    a₀ < a₁ →
+      a₁ ≤ 1 →
+        (((binomial R a₁).prod (binomial R a₀)).pr fun x =>
+            match x with
+            | (N₁, N₀) => N₁ ≤ N₀) ≤
+          Real.exp (-↑R * (√a₁ - √a₀) ^ 2)
+'OneInstance.sampler' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneInstance.Sampler : Prop :=
+(∀ P ∈ OneInstance.sets, ∀ e ∈ P.sample.support, e ∈ P.Ω ∧ P.sample.mass e ≤ P.ρ / ↑(Nat.card ↑P.Ω)) ∧
+  OneInstance.set₁.ρ ^ OneInstance.set₁.ℓ ≤ 2 ^ 0.82 ∧
+    OneInstance.set₂.ρ ^ OneInstance.set₂.ℓ ≤ 2 ^ 1.63 ∧ OneInstance.set₃.ρ ^ OneInstance.set₃.ℓ ≤ 2 ^ 2.89

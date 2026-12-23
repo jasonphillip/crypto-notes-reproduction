@@ -1,0 +1,290 @@
+# lean exit status 0
+# theorems asked: 31
+'RankBarrier.ninety_nine_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.NinetyNinePercent : Prop :=
+∃ C,
+  ∀ (F : Type) [inst : Field F] [Infinite F] (n d rows cols : ℕ),
+    1 ≤ n →
+      2 ≤ d →
+        ∀ (Ψ : MvPolynomial (Fin n) F →ₗ[F] Matrix (Fin rows) (Fin cols) F) (target : MvPolynomial (Fin n) F),
+          target.totalDegree ≤ d →
+            ∃ f,
+              f.totalDegree ≤ d ∧
+                RankBarrier.HasCircuit (↑C * ↑n ^ 3 * ↑d ^ 5) f ∧ 99 * (Ψ target).rank ≤ 100 * (Ψ f).rank
+'RankBarrier.all_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.AllPolynomials : Prop :=
+∃ C,
+  ∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ : ℝ),
+    RankBarrier.Statements.Standing n d a δ →
+      RankBarrier.Barrier a δ {f | f.totalDegree ≤ d}
+        (RankBarrier.HasCircuit (↑C * RankBarrier.kappa F a δ * ↑n ^ 3 * ↑d ^ 5))
+'RankBarrier.all_polynomials_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.AllPolynomialsDeterminant : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ : ℝ),
+  RankBarrier.Statements.Standing n d a δ →
+    have w := 192 * RankBarrier.kappa F a δ * ↑n * ↑d ^ 6;
+    RankBarrier.Barrier a δ {f | f.totalDegree ≤ d} fun f =>
+      RankBarrier.HasCircuit (12 * ↑n * ↑d * w ^ 2) f ∧
+        ∀ (k : ℕ), ↑d * w ≤ ↑k → ∃ L, (∀ (i j : Fin k), (L i j).totalDegree ≤ 1) ∧ L.det = f
+'RankBarrier.forty_nine_percent_modulo_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.FortyNinePercentModuloTwo : Prop :=
+∃ C,
+  ∀ (n d rows cols : ℕ),
+    1 ≤ n →
+      2 ≤ d →
+        ∀ (Ψ : MvPolynomial (Fin n) (ZMod 2) →ₗ[ZMod 2] Matrix (Fin rows) (Fin cols) (ZMod 2))
+          (target : MvPolynomial (Fin n) (ZMod 2)),
+          target.totalDegree ≤ d →
+            ∃ f,
+              f.totalDegree ≤ d ∧
+                RankBarrier.HasCircuit (↑C * ↑n ^ 3 * ↑d ^ 6) f ∧ 49 * (Ψ target).rank ≤ 100 * (Ψ f).rank
+'RankBarrier.half_modulo_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.HalfModuloTwo : Prop :=
+∀ (n d s : ℕ),
+  2 * (n + s + 2) ^ 2 < (n + d - 1).choose d →
+    ∃ rows cols Ψ,
+      ∃ target ∈ RankBarrier.forms n d (ZMod 2),
+        0 < (Ψ target).rank ∧
+          ∀ (f : MvPolynomial (Fin n) (ZMod 2)), RankBarrier.HasCircuit (↑s) f → 2 * (Ψ f).rank ≤ (Ψ target).rank
+'RankBarrier.column_times_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.ColumnTimesRow : Prop :=
+∀ (F : Type) [inst : Field F] (n l rows cols : ℕ) (Ψ : MvPolynomial (Fin n) F →ₗ[F] Matrix (Fin rows) (Fin cols) F)
+  (column : MvPolynomial (Fin n) F → Fin rows → F) (row : MvPolynomial (Fin n) F → Fin cols → F),
+  (∀ g ∈ RankBarrier.forms n l F, ∀ h ∈ RankBarrier.forms n l F, Ψ (g * h) = Matrix.vecMulVec (column g) (row h)) →
+    ∀ f ∈ RankBarrier.forms n (l + l) F, (Ψ f).rank ≤ 1
+'RankBarrier.one_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.OneProduct : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d rows cols : ℕ),
+  2 ≤ d →
+    ∀ (Ψ : MvPolynomial (Fin n) F →ₗ[F] Matrix (Fin rows) (Fin cols) F),
+      ∀ target ∈ RankBarrier.forms n d F,
+        ∃ g ∈ RankBarrier.forms n (d / 2) F,
+          ∃ h ∈ RankBarrier.forms n (d - d / 2) F, (Ψ target).rank ≤ (2 * n + 6) * (Ψ (g * h)).rank
+'RankBarrier.one_product_any_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.OneProductAnyTarget : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d rows cols : ℕ),
+  2 ≤ d →
+    ∀ (Ψ : MvPolynomial (Fin n) F →ₗ[F] Matrix (Fin rows) (Fin cols) F) (target : MvPolynomial (Fin n) F),
+      target.totalDegree ≤ d →
+        ∃ g h, g.totalDegree ≤ d / 2 ∧ h.totalDegree ≤ d - d / 2 ∧ (Ψ target).rank ≤ (2 * n + 8) * (Ψ (g * h)).rank
+'RankBarrier.programs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.Programs : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ : ℝ),
+  RankBarrier.Statements.Standing n d a δ →
+    RankBarrier.Barrier a δ (RankBarrier.forms n d F)
+      (RankBarrier.HasProgram d (96 * RankBarrier.kappa F a δ * ↑n * ↑d ^ 6))
+'RankBarrier.circuit_and_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.CircuitAndDeterminant : Prop :=
+∀ (F : Type) [inst : Field F] (n d : ℕ) (w : ℝ) (f : MvPolynomial (Fin n) F),
+  1 ≤ n →
+    1 ≤ d →
+      RankBarrier.HasProgram d w f →
+        RankBarrier.HasCircuit (6 * ↑n * ↑d * w ^ 2) f ∧
+          ∀ (k : ℕ), ↑d * w ≤ ↑k → ∃ L, (∀ (i j : Fin k), (L i j).totalDegree ≤ 1) ∧ L.det = f
+'RankBarrier.adding_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.AddingRanks : Prop :=
+∀ (F : Type) [inst : Field F] (n d rows cols r : ℕ) (s k : ℝ)
+  (Ψ : MvPolynomial (Fin n) F →ₗ[F] Matrix (Fin rows) (Fin cols) F) (pieces : Set (MvPolynomial (Fin n) F)),
+  0 < r →
+    (∀ g ∈ pieces, (Ψ g).rank ≤ r) →
+      ∀ target ∈ RankBarrier.forms n d F,
+        s * ↑r ≤ ↑(Ψ target).rank →
+          0 ≤ k →
+            k < s / 2 →
+              (∀ f ∈ RankBarrier.sums k pieces, 2 * (Ψ f).rank < (Ψ target).rank) ∧
+                RankBarrier.Excludes 1 (1 / 2) (RankBarrier.forms n d F) fun x => x ∈ RankBarrier.sums k pieces
+'RankBarrier.permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.Permanent : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (m k a : ℕ) (δ : ℝ),
+  2 ≤ m →
+    1 ≤ a →
+      0 < δ →
+        δ < 1 →
+          96 * RankBarrier.kappa F a δ * ↑m ^ 9 ≤ ↑k →
+            ∀ (σ : Type) (x : Matrix (Fin m) (Fin m) σ) (ℓ : σ) (N : RankBarrier.PolyMatrix F (σ →₀ ℕ) a),
+              ∃ L,
+                RankBarrier.IsLinear L ∧
+                  (1 - δ) * ↑(N.rank ⇑(MvPolynomial.X ℓ ^ (k - m) * (x.map MvPolynomial.X).permanent).coeff) ≤
+                    ↑(N.rank ⇑L.det.coeff)
+'RankBarrier.no_superpolynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.NoSuperpolynomialBound : Prop :=
+∀ (c : ℕ),
+  ∃ c',
+    ∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ s : ℝ),
+      RankBarrier.Statements.Standing n d a δ →
+        d ≤ n ^ c →
+          ↑a / δ ≤ ↑n ^ c →
+            ↑n ^ c' ≤ s →
+              ¬RankBarrier.Excludes a δ (RankBarrier.forms n d F) (RankBarrier.HasProgram d s) ∧
+                ¬RankBarrier.Excludes a δ (RankBarrier.forms n d F) (RankBarrier.HasCircuit s) ∧
+                  ¬RankBarrier.Excludes a δ (RankBarrier.ncForms n d F) (RankBarrier.HasNCCircuit s) ∧
+                    ¬RankBarrier.Excludes a δ (RankBarrier.setMultilinearForms n d F)
+                          (RankBarrier.HasSetMultilinearCircuit s) ∧
+                      ¬RankBarrier.Excludes a δ (RankBarrier.multilinearPolynomials n F)
+                          (RankBarrier.HasMultilinearCircuit s)
+'RankBarrier.no_superpolynomial_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.NoSuperpolynomialDeterminant : Prop :=
+∀ (c : ℕ),
+  ∃ c',
+    ∀ (F : Type) [inst : Field F] [Infinite F] (m k a : ℕ) (δ : ℝ),
+      2 ≤ m →
+        1 ≤ a →
+          0 < δ →
+            δ < 1 →
+              ↑a / δ ≤ ↑m ^ c →
+                m ^ c' ≤ k →
+                  ∀ (σ : Type) (x : Matrix (Fin m) (Fin m) σ) (ℓ : σ) (N : RankBarrier.PolyMatrix F (σ →₀ ℕ) a),
+                    ∃ L,
+                      RankBarrier.IsLinear L ∧
+                        (1 - δ) * ↑(N.rank ⇑(MvPolynomial.X ℓ ^ (k - m) * (x.map MvPolynomial.X).permanent).coeff) ≤
+                          ↑(N.rank ⇑L.det.coeff)
+'RankBarrier.no_bound_that_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.NoBoundThatLifts : Prop :=
+∀ (c : ℕ),
+  ∃ c',
+    ∀ (d b : ℕ),
+      1 ≤ b →
+        b ≤ d →
+          ∃ k,
+            k * b < 2 * d ∧
+              ∀ (F : Type) [inst : Field F] [Infinite F] (n a : ℕ) (δ : ℝ),
+                RankBarrier.Statements.Standing n d a δ →
+                  ↑a / δ ≤ ↑n ^ c →
+                    ¬RankBarrier.Excludes a δ (RankBarrier.forms n d F)
+                        (RankBarrier.HasDepthFour k b (↑n ^ (c' * (d / b))))
+'RankBarrier.one_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.OneThird : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d : ℕ),
+  1 ≤ n →
+    2 ≤ d → RankBarrier.RankRatioLE F {f | RankBarrier.HasProgram d (32 * ↑n * ↑d ^ 6) f} (RankBarrier.forms n d F) 3
+'RankBarrier.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.Amplification : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (h a : ℕ) (δ v : ℝ),
+  1 ≤ a →
+    0 < δ →
+      δ < 1 →
+        1 ≤ v →
+          ∀ (cone : Set (Fin h → F)),
+            (∀ (c : F), ∀ x ∈ cone, c • x ∈ cone) →
+              RankBarrier.RankRatioLE F cone Set.univ v →
+                ∀ (N : RankBarrier.PolyMatrix F (Fin h) a),
+                  ∃ f ∈ RankBarrier.sums (RankBarrier.kappa F a δ * v) cone,
+                    ∀ (g : Fin h → F), (1 - δ) * ↑(N.rank g) ≤ ↑(N.rank f)
+'RankBarrier.circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.Circuits : Prop :=
+∃ C,
+  ∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ : ℝ),
+    RankBarrier.Statements.Standing n d a δ →
+      RankBarrier.Barrier a δ (RankBarrier.forms n d F)
+        (RankBarrier.HasHomogeneousCircuit (↑C * RankBarrier.kappa F a δ * ↑n ^ 3 * ↑d ^ 5))
+'RankBarrier.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.Formulas : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ : ℝ),
+  RankBarrier.Statements.Standing n d a δ →
+    RankBarrier.Barrier a δ (RankBarrier.forms n d F)
+      (RankBarrier.HasFormula d (3 * RankBarrier.kappa F a δ * ↑n * (20 * ↑n + 60) ^ Nat.clog 2 d))
+'RankBarrier.depth_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.DepthFour : Prop :=
+∀ (d b : ℕ),
+  1 ≤ b →
+    b ≤ d →
+      ∃ k,
+        k * b < 2 * d ∧
+          ∀ (F : Type) [inst : Field F] [Infinite F] (n a : ℕ) (δ : ℝ),
+            RankBarrier.Statements.Standing n d a δ →
+              RankBarrier.Barrier a δ (RankBarrier.forms n d F)
+                (RankBarrier.HasDepthFour k b (RankBarrier.kappa F a δ * (2 * ↑n + 6) ^ (k - 1)))
+'RankBarrier.restricted_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.RestrictedCircuits : Prop :=
+∃ C,
+  ∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ : ℝ),
+    RankBarrier.Statements.Standing n d a δ →
+      have κ := RankBarrier.kappa F a δ;
+      RankBarrier.Barrier a δ (RankBarrier.ncForms n d F) (RankBarrier.HasNCCircuit (κ * (↑n * ↑d) ^ C)) ∧
+        RankBarrier.Barrier a δ (RankBarrier.setMultilinearForms n d F)
+            (RankBarrier.HasSetMultilinearCircuit (κ * (↑n * ↑d) ^ C)) ∧
+          RankBarrier.Barrier a δ (RankBarrier.multilinearPolynomials d F)
+            (RankBarrier.HasMultilinearCircuit (κ * (2 * ↑d) ^ C))
+'RankBarrier.high_degree_or_tiny_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.HighDegreeOrTinyGap : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (k h e D : ℕ) (Φ : (Fin k → F) → Fin h → F),
+  (∀ (i : Fin h), HasDegreeLE (fun x => Φ x i) e) →
+    D < h →
+      ↑D ≠ 0 →
+        (e * D + 1) ^ k < 2 ^ D →
+          (∃ Γ ∈ RankBarrier.forms h D F, Γ ≠ 0 ∧ ∀ (ξ : Fin k → F), (MvPolynomial.eval (Φ ξ)) Γ = 0) ∧
+            ∃ r Z, 0 < r ∧ (∃ g, (Z g).rank = r) ∧ ∀ (ξ : Fin k → F), ↑(Z (Φ ξ)).rank ≤ (1 - 1 / ↑D) * ↑r
+'RankBarrier.width_must_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.WidthMustGrow : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d w a : ℕ) (δ : ℝ),
+  RankBarrier.Statements.Standing n d a δ →
+    1 ≤ w →
+      have D := 16 * n * d * w ^ 2 * Nat.log 2 (n * d * w);
+      D < (n + d - 1).choose d →
+        D < a ∨ ↑D < 1 / δ → RankBarrier.Excludes a δ (RankBarrier.forms n d F) (RankBarrier.HasProgram d ↑w)
+'RankBarrier.size_must_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.SizeMustGrow : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d s a : ℕ) (δ : ℝ),
+  RankBarrier.Statements.Standing n d a δ →
+    have D := 16 * (n + s + 2) ^ 3;
+    D < (n + d - 1).choose d →
+      D < a ∨ ↑D < 1 / δ → RankBarrier.Excludes a δ (RankBarrier.forms n d F) (RankBarrier.HasCircuit ↑s)
+'RankBarrier.lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.Lists : Prop :=
+RankBarrier.Statements.InEveryModel fun {F ι} [Field F] x => RankBarrier.ListBarrier
+'RankBarrier.vanishing_at_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.VanishingAtPoint : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d a : ℕ) (δ : ℝ),
+  RankBarrier.Statements.Standing n d a δ →
+    ∀ (u : Fin n → F),
+      u ≠ 0 →
+        RankBarrier.Barrier a δ {f | f ∈ RankBarrier.forms n d F ∧ (MvPolynomial.eval u) f = 0}
+          (RankBarrier.HasProgram d (96 * RankBarrier.kappa F a δ * ↑n * ↑d ^ 6 + 1))
+'RankBarrier.random_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.RandomProgram : Prop :=
+∀ (F : Type) [inst : Field F] [Infinite F] (n d a w : ℕ) [inst_2 : NeZero w] (δ : ℝ),
+  RankBarrier.Statements.Standing n d a δ →
+    ⌊96 * RankBarrier.kappa F a δ * ↑n * ↑d ^ 6⌋₊ ≤ w →
+      ∀ (N : RankBarrier.PolyMatrix F (Fin n →₀ ℕ) a) (A : Finset F),
+        A.Nonempty →
+          ∀ target ∈ RankBarrier.forms n d F,
+            (1 - δ) * (1 - ↑a * ↑d / ↑A.card) * ↑(N.rank ⇑target.coeff) ≤ N.expectedRank RankBarrier.programOutput A
+'RankBarrier.random_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.RandomParameters : Prop :=
+RankBarrier.Statements.InEveryModel fun {F ι} [Field F] d => RankBarrier.RandomBarrier (d + 1)
+'RankBarrier.finite_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.FiniteFields : Prop :=
+∃ C,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n d a : ℕ) (δ : ℝ),
+    RankBarrier.Statements.Standing n d a δ →
+      a < Fintype.card F →
+        have κ := RankBarrier.kappa F a δ;
+        have L := ↑C * Real.logb 2 (↑a * ↑d / δ);
+        RankBarrier.FiniteBarrier F a δ (RankBarrier.forms n d) (RankBarrier.HasProgram d (L * κ * ↑n * ↑d ^ 6)) ∧
+          RankBarrier.FiniteBarrier F a δ (RankBarrier.forms n d)
+              (RankBarrier.HasHomogeneousCircuit (L ^ 2 * κ * ↑n ^ 3 * ↑d ^ 5)) ∧
+            RankBarrier.FiniteBarrier F a δ (RankBarrier.ncForms n d)
+                (RankBarrier.HasNCCircuit (L ^ 2 * κ * (↑n * ↑d) ^ C)) ∧
+              RankBarrier.FiniteBarrier F a δ (RankBarrier.setMultilinearForms n d)
+                  (RankBarrier.HasSetMultilinearCircuit (L ^ 2 * κ * (↑n * ↑d) ^ C)) ∧
+                RankBarrier.FiniteBarrier F a δ (RankBarrier.multilinearPolynomials d)
+                  (RankBarrier.HasMultilinearCircuit (L ^ 2 * κ * (2 * ↑d) ^ C))
+'RankBarrier.finite_fields_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.FiniteFieldsSharp : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (h a : ℕ) (target : Fin h → F),
+  1 ≤ a →
+    a < Fintype.card F →
+      target ≠ 0 →
+        ∃ N,
+          0 < N.rows ∧
+            N.rank target = N.rows ∧
+              N.rank 0 = 0 ∧
+                ∀ (f : Fin h → F), (∀ (c : F), f ≠ c • target) → ↑(N.rank f) ≤ (1 - ↑a / ↑(Fintype.card F)) * ↑N.rows
+'RankBarrier.finite_fields_sharp_for_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RankBarrier.Statements.FiniteFieldsSharpForCircuits : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (n d s a : ℕ) (δ : ℝ),
+  1 ≤ a →
+    a < Fintype.card F →
+      δ < ↑a / ↑(Fintype.card F) →
+        2 * (n + s + 2) ^ 2 < (n + d - 1).choose d →
+          RankBarrier.Excludes a δ (RankBarrier.forms n d F) (RankBarrier.HasCircuit ↑s)

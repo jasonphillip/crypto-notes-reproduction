@@ -1,0 +1,168 @@
+# 2026-12-23T01:53:32Z  check.py polynomial-fourier-growth  JOBS=4
+OK FourierGrowth.Triangulated.Triangles 5s
+OK FourierGrowth.Modules.Basic 5s
+OK FourierGrowth.Triangulated.ExactFunctors 5s
+OK FourierGrowth.Triangulated.Plane 6s
+OK FourierGrowth.Triangulated.Classes 3s
+OK FourierGrowth.Existence.Setting 3s
+OK FourierGrowth.Definitions 3s
+OK FourierGrowth.Triangulated.Filtrations 6s
+OK FourierGrowth.Triangulated.TStructures 7s
+OK FourierGrowth.NoisyNorm 6s
+OK FourierGrowth.Statements 3s
+OK FourierGrowth.Modules.Functors 14s
+OK FourierGrowth.Triangulated.Images 3s
+OK FourierGrowth.Triangulated.Slicings 4s
+OK FourierGrowth.Generators.Multilinear 3s
+OK FourierGrowth.Triangulated.Stability 4s
+OK FourierGrowth.Modules.Bars 6s
+OK FourierGrowth.Modules.Fibres 8s
+OK FourierGrowth.Modules.Derived 7s
+OK FourierGrowth.Existence.ExactCuts 4s
+OK FourierGrowth.Existence.Adjunction 5s
+OK FourierGrowth.Modules.Barcodes 7s
+OK FourierGrowth.Existence.Tilting 6s
+OK FourierGrowth.Modules.Halves 8s
+OK FourierGrowth.Modules.Euler 6s
+OK FourierGrowth.Modules.Splitting 6s
+OK FourierGrowth.Modules.Charge 5s
+OK FourierGrowth.Existence.Induced 8s
+OK FourierGrowth.Modules.Cube 9s
+OK FourierGrowth.Modules.Function 4s
+OK FourierGrowth.Existence.Step 5s
+OK FourierGrowth.Forrelation.Rounding 4s
+OK FourierGrowth.Existence.BaseCase 8s
+OK FourierGrowth.Mass.Roof 6s
+OK FourierGrowth.Polynomials.BooleanFunctions 4s
+OK FourierGrowth.Modules.Projections 9s
+OK FourierGrowth.Forrelation.Grid 6s
+OK FourierGrowth.Modules.Adjunction 21s
+OK FourierGrowth.Polynomials.Products 4s
+OK FourierGrowth.Generators.Walk 8s
+OK Shared.Probability.Concentration.Moments 4s
+OK Shared.Complexity.Definitions.ProbPolynomial 4s
+OK FourierGrowth.Existence 6s
+OK FourierGrowth.Forrelation.Hadamard 5s
+OK FourierGrowth.Forrelation.Chain 7s
+OK FourierGrowth.Mass.Projections 4s
+OK Shared.Complexity.Boolean.Smolensky 6s
+OK Shared.LinearAlgebra.Vandermonde 3s
+OK FourierGrowth.Mass.Norm 5s
+OK FourierGrowth.Circuits.SignSeries 7s
+OK FourierGrowth.Forrelation.Advantage 5s
+OK FourierGrowth.Generators.ShortParities 7s
+OK FourierGrowth.Forrelation.Gap 6s
+OK FourierGrowth.Forrelation.Blocks 6s
+OK FourierGrowth.Generators.Algorithm 7s
+OK FourierGrowth.Forrelation.BansalSinha 5s
+OK FourierGrowth.Forrelation.Quantum 6s
+OK FourierGrowth.Mass.Conclusion 15s
+OK FourierGrowth.Modules.Points 5s
+OK FourierGrowth.Generators.Parameters 7s
+OK FourierGrowth.Polynomials 5s
+OK FourierGrowth.Triangulated.ShortestPath 7s
+OK FourierGrowth.Mass.Limit 7s
+OK FourierGrowth.Polynomials.Radius 6s
+OK FourierGrowth.Circuits.Phases 6s
+OK FourierGrowth.Polynomials.Noise 5s
+OK FourierGrowth.Circuits.ProbabilisticPolynomials 6s
+OK FourierGrowth.Circuits 5s
+OK FourierGrowth.Generators 4s
+OK FourierGrowth.Forrelation 6s
+OK FourierGrowth.Examples 7s
+OK FourierGrowth.Main 2s
+built 218 of 218 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 6s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Complexity.Definitions.Bits 6s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.PolyTime 6s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Probability.Fourier.Definitions 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Quantum.Definitions.Adversaries 4s
+OK Shared.Complexity.Definitions.Promise 2s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Quantum.Definitions.Efficient 4s
+OK FourierGrowth.Definitions 3s
+OK FourierGrowth.Statements 3s
+built 22 of 22 modules
+TRUSTED 2 files, 271 lines
+LIBRARY 20 files, 1750 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS FourierGrowth.polynomial_growth : FourierGrowth.PolynomialGrowth (1545 declarations replayed)
+PASS FourierGrowth.matrix_growth : FourierGrowth.MatrixGrowth (0 declarations replayed)
+PASS FourierGrowth.noisy_polynomial_is_random_parity : FourierGrowth.NoisyPolynomialIsRandomParity (73 declarations replayed)
+PASS FourierGrowth.radius_bounds : FourierGrowth.RadiusBounds (19 declarations replayed)
+PASS FourierGrowth.conjectures_equivalent : FourierGrowth.ConjecturesEquivalent (26 declarations replayed)
+PASS FourierGrowth.circuit_growth : FourierGrowth.CircuitGrowth (188 declarations replayed)
+PASS FourierGrowth.small_bias_plus_noise : FourierGrowth.SmallBiasPlusNoise (7 declarations replayed)
+PASS FourierGrowth.generator_for_polynomials : FourierGrowth.GeneratorForPolynomials (1146 declarations replayed)
+PASS FourierGrowth.generator_for_circuits : FourierGrowth.GeneratorForCircuits (42 declarations replayed)
+PASS FourierGrowth.polylogarithmic_seed : FourierGrowth.PolylogarithmicSeed (9 declarations replayed)
+PASS FourierGrowth.forrelation_hard_for_circuits : FourierGrowth.ForrelationHardForCircuits (254 declarations replayed)
+PASS FourierGrowth.forrelation_easy_for_quantum : FourierGrowth.ForrelationEasyForQuantum (319 declarations replayed)
+PASS FourierGrowth.multifold_hard_for_circuits : FourierGrowth.MultifoldHardForCircuits (4 declarations replayed)
+PASS FourierGrowth.multifold_easy_for_quantum : FourierGrowth.MultifoldEasyForQuantum (3 declarations replayed)
+PASS FourierGrowth.generator_from_growth : FourierGrowth.GeneratorFromGrowth (2 declarations replayed)
+PASS FourierGrowth.forrelation_needs_growth : FourierGrowth.ForrelationNeedsGrowth (2 declarations replayed)
+PROOF-ONLY FourierGrowth.stability_conditions_exist [112 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.mass_bounds_norm [115 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.exists_light_object [114 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.noisyNorm_le_one_iff (0 declarations replayed)
+PROOF-ONLY FourierGrowth.booleanRadius_works (0 declarations replayed)
+PROOF-ONLY FourierGrowth.noisyNorm_andOfAll [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.levelL1_xorOfAnds_le [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY FourierGrowth.noisyNorm_parity (1 declarations replayed)
+PROOF-ONLY FourierGrowth.and_is_not_random_parity [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FourierGrowth.forrelation_two (1 declarations replayed)
+PROOF-ONLY FourierGrowth.Forrelation.isUnitary_queryGate (0 declarations replayed)
+PROOF-ONLY FourierGrowth.Forrelation.runOp_amplitude [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.Forrelation.Admissible.nontrivial [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY FourierGrowth.Stability.mass_eq_of_hasTurningPath [27 declarations outside the trusted modules] (25 declarations replayed)
+PROOF-ONLY FourierGrowth.Stability.exists_turningPath [23 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FourierGrowth.exists_object [29 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY FourierGrowth.exists_mass_lt_norm [114 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY FourierGrowth.xorOfAnds_is_random_parity [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FourierGrowth.one_lt_noisyNorm_andOfAll [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FourierGrowth.fools_parity_iff (1 declarations replayed)
+PROOF-ONLY FourierGrowth.isBiased_unif (1 declarations replayed)
+PROOF-ONLY FourierGrowth.not_fools_of_constant (3 declarations replayed)
+PROOF-ONLY FourierGrowth.Forrelation.admissible_two [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.Forrelation.admissible_multifold [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.Forrelation.Admissible.exists_circuit [2 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY FourierGrowth.Forrelation.Admissible.queries_pos [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY FourierGrowth.image_of_projection [131 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.Slicing.shift_iff [10 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FourierGrowth.Slicing.within_iff [15 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FourierGrowth.exists_stability_cube [44 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY FourierGrowth.polynomial_growth_unfolded (1 declarations replayed)
+PROOF-ONLY FourierGrowth.exists_lt_levelL1 (1 declarations replayed)
+PROOF-ONLY FourierGrowth.andOrMod_gates (9 declarations replayed)
+PROOF-ONLY FourierGrowth.StabilityConditions.twist_iff [113 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FourierGrowth.StabilityConditions.negate_iff [113 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FourierGrowth.razborov_smolensky [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.exists_probPolynomial [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.complexNorm_phase_le_one [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.levelL1_le_of_probPolynomial [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.𝒟.induction_on_modules [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.Cuts.exists_image [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.NewVariable.subtract [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.r_Res [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.r_Ind [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.GradedModule.IsFinite.induction_on_bars [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.RoughCuts.tilt [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FourierGrowth.NewVariable.RoughlyCompatible.compatible [41 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main af79d446ec113a8e passed

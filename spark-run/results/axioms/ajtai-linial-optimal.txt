@@ -1,0 +1,210 @@
+# lean exit status 0
+# theorems asked: 19
+'CoinFlipping.oneRound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.OneRound : Prop :=
+∀ (n : ℕ) (η : ℝ),
+  2 ≤ n →
+    0 < η →
+      η < 1 / 2 →
+        ∀ (f : (Fin n → Bool) → Bool),
+          ∃ b Q,
+            ↑Q.card ≤ 10 ^ 6 / η ^ 4 * (↑n / Real.logb 2 ↑n ^ 2) ∧
+              1 - η ≤ (unif (Fin n → Bool)).pr (CoinFlipping.CanForce Q f b)
+'CoinFlipping.influentialTeam' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.InfluentialTeam : Prop :=
+∀ (n : ℕ) (K θ : ℝ),
+  1 ≤ K →
+    0 < θ →
+      θ ≤ 1 →
+        ∀ (f : (Fin n → Bool) → Bool),
+          have μ := unif (Fin n → Bool);
+          CoinFlipping.totalInfluence μ f ≤ K →
+            ∃ Q,
+              ↑Q.card ≤ Real.exp (112 * √K / θ) ∧
+                (μ.variance fun x => if f x = true then 1 else 0) - θ ≤ CoinFlipping.influence μ f Q
+'CoinFlipping.twoSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.TwoSets : Prop :=
+∀ (n : ℕ) (K θ : ℝ),
+  1 ≤ K →
+    0 < θ →
+      θ ≤ 1 →
+        ∀ (A B : Set (Fin n → Bool)),
+          Disjoint A B →
+            have μ := unif (Fin n → Bool);
+            (CoinFlipping.totalInfluence μ fun x => x ∈ A) ≤ K →
+              ∃ Q,
+                ↑Q.card ≤ Real.exp (112 * √K / θ) ∧
+                  ((μ.pr fun x => x ∈ A) * μ.pr fun x => x ∈ B) - θ ≤
+                    μ.pr (CoinFlipping.CanLeave Q A) + μ.pr (CoinFlipping.CanLeave Q B)
+'CoinFlipping.graphProperties' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.GraphProperties : Prop :=
+∃ C,
+  ∀ v ≥ 2,
+    ∀ (f : (CoinFlipping.Edge v → Bool) → Bool),
+      (∀ (ρ : Equiv.Perm (Fin v)) (x : CoinFlipping.Edge v → Bool), f (x ∘ CoinFlipping.Edge.map ρ) = f x) →
+        have μ := unif (CoinFlipping.Edge v → Bool);
+        (μ.variance fun x => if f x = true then 1 else 0) ≤ C * CoinFlipping.totalInfluence μ f / Real.logb 2 ↑v ^ 2
+'CoinFlipping.longMessages' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.LongMessages : Prop :=
+∀ (n : ℕ) (η : ℝ),
+  2 ≤ n →
+    0 < η →
+      η < 1 / 2 →
+        ∀ (X : Fin n → Type) [inst : (i : Fin n) → MeasurableSpace (X i)]
+          (μ : (i : Fin n) → MeasureTheory.Measure (X i)) [∀ (i : Fin n), MeasureTheory.IsProbabilityMeasure (μ i)]
+          (f : ((i : Fin n) → X i) → Bool),
+          Measurable f →
+            ∃ b Q, ↑Q.card ≤ 10 ^ 8 / η ^ 4 * (↑n / Real.logb 2 ↑n ^ 2) ∧ 1 - η ≤ CoinFlipping.forceProb μ Q f b
+'CoinFlipping.randomCoalition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.RandomCoalition : Prop :=
+∀ (n : ℕ) (β η : ℝ),
+  0 < β →
+    β < 1 →
+      0 < η →
+        η < 1 →
+          ∀ (X : Fin n → Type) [inst : (i : Fin n) → MeasurableSpace (X i)]
+            (μ : (i : Fin n) → MeasureTheory.Measure (X i)) [∀ (i : Fin n), MeasureTheory.IsProbabilityMeasure (μ i)]
+            (f : ((i : Fin n) → X i) → Bool),
+            Measurable f →
+              ∃ b H,
+                ↑H.card ≤ Real.exp (600 / (η ^ 2 * √β)) ∧
+                  1 - η ≤ (randomSubset (Fin n) β).ex fun R => CoinFlipping.forceProb μ (H ∪ R) f b
+'CoinFlipping.manyValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.ManyValues : Prop :=
+∀ (n M : ℕ) (β η : ℝ),
+  0 < β →
+    β ≤ 1 →
+      0 < η →
+        η ≤ 1 →
+          ∀ (X : Fin n → Type) [inst : (i : Fin n) → MeasurableSpace (X i)]
+            (μ : (i : Fin n) → MeasureTheory.Measure (X i)) [∀ (i : Fin n), MeasureTheory.IsProbabilityMeasure (μ i)]
+            (f : ((i : Fin n) → X i) → Fin M),
+            Measurable f →
+              ∃ b H,
+                ↑H.card ≤ (40 / β) ^ ⌈24 * Real.log (2 * ↑M) / (β * η)⌉₊ ∧
+                  1 - η ≤ (randomSubset (Fin n) β).ex fun R => CoinFlipping.forceProb μ (H ∪ R) f b
+'CoinFlipping.manyRounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.ManyRounds : Prop :=
+∀ η > 0,
+  ∃ C,
+    ∀ (n r : ℕ),
+      1 ≤ r →
+        1 ≤ CoinFlipping.iterLog r ↑n →
+          ∀ (Msg : Type) (P : CoinFlipping.Protocol n r Msg Bool),
+            ∃ b Q, ↑Q.card ≤ C * ↑n / CoinFlipping.iterLog r ↑n ^ 2 ∧ P.CanForce Q (fun x => x = b) (1 - η)
+'CoinFlipping.coinNeedsLogStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.CoinNeedsLogStar : Prop :=
+∀ ε > 0,
+  ∃ c,
+    ∀ (n r : ℕ),
+      1 ≤ r →
+        r + c ≤ CoinFlipping.logStar n →
+          ∀ (Msg : Type) (P : CoinFlipping.Protocol n r Msg Bool),
+            ∃ b Q, ↑Q.card ≤ ε * ↑n ∧ P.CanForce Q (fun x => x = b) (1 - ε)
+'CoinFlipping.electionNeedsLogStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.ElectionNeedsLogStar : Prop :=
+∀ ε > 0,
+  ∃ c,
+    ∀ (n r : ℕ),
+      1 ≤ r →
+        r + c ≤ CoinFlipping.logStar n →
+          ∀ (Msg : Type) (P : CoinFlipping.Protocol n r Msg (Fin n)),
+            ∃ Q, ↑Q.card ≤ ε * ↑n ∧ P.CanForce Q (fun x => x ∈ Q) (1 - ε)
+'CoinFlipping.agreementNeedsLogStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.AgreementNeedsLogStar : Prop :=
+∀ ε > 0,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (r : ℕ),
+      1 ≤ r →
+        ↑r ≤ (1 - ε) * ↑(CoinFlipping.logStar n) →
+          ∀ (Msg : Type) (P : CoinFlipping.AgreementProtocol n Msg),
+            ∃ input Q σ,
+              ↑Q.card ≤ ε * ↑n ∧
+                1 - ε ≤ CoinFlipping.prob (P.outputs input σ r) fun output => ¬CoinFlipping.Agreed Q input output
+'CoinFlipping.ajtaiLinial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.AjtaiLinial : Prop :=
+∃ C,
+  ∀ δ > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ f,
+        have μ := unif (Fin n → Bool);
+        |(μ.pr fun x => f x = true) - 1 / 2| ≤ δ ∧
+          ∀ (Q : Finset (Fin n)), CoinFlipping.influence μ f Q ≤ C * ↑Q.card * Real.logb 2 ↑n ^ 2 / ↑n
+'CoinFlipping.oneRoundIsOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.OneRoundIsOptimal : Prop :=
+∀ η < 1 / 2,
+  ∃ c > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ f,
+        ∀ (b : Bool) (Q : Finset (Fin n)),
+          ↑Q.card ≤ c * (↑n / Real.logb 2 ↑n ^ 2) → (unif (Fin n → Bool)).pr (CoinFlipping.CanForce Q f b) < 1 - η
+'CoinFlipping.committees' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.Committees : Prop :=
+∃ C,
+  ∀ δ > 0,
+    ∃ L,
+      ∀ (n r : ℕ),
+        1 ≤ r →
+          L ≤ CoinFlipping.iterLog r ↑n →
+            ∃ P,
+              (∀ (t : CoinFlipping.Transcript n ℕ) (i : Fin n), ∀ m ∈ (P.message t i).support, m ≤ n) ∧
+                ∀ (Q : Finset (Fin n)) (σ : CoinFlipping.Strategy Q ℕ) (b : Bool),
+                  (CoinFlipping.prob (P.outcome σ) fun x => x = b) ≤
+                    1 / 2 + δ + C * ↑Q.card * CoinFlipping.iterLog r ↑n ^ 2 / ↑n
+'CoinFlipping.optimalTolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.OptimalTolerance : Prop :=
+∀ (η : ℝ),
+  0 < η →
+    η < 1 / 2 →
+      ∃ c > 0,
+        ∃ C,
+          ∀ r ≥ 1,
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              (∃ P,
+                  ∀ (Q : Finset (Fin n)) (σ : CoinFlipping.Strategy Q ℕ) (b : Bool),
+                    ↑Q.card ≤ c * ↑n / CoinFlipping.iterLog r ↑n ^ 2 →
+                      (CoinFlipping.prob (P.outcome σ) fun x => x = b) < 1 - η) ∧
+                ∀ (Msg : Type) (P : CoinFlipping.Protocol n r Msg Bool),
+                  ∃ b Q, ↑Q.card ≤ C * ↑n / CoinFlipping.iterLog r ↑n ^ 2 ∧ P.CanForce Q (fun x => x = b) (1 - η)
+'CoinFlipping.logStarSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.LogStarSuffices : Prop :=
+∀ δ > 0,
+  ∃ ε > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ r ≤ CoinFlipping.logStar n,
+        ∃ P,
+          ∀ (Q : Finset (Fin n)) (σ : CoinFlipping.Strategy Q ℕ) (b : Bool),
+            ↑Q.card ≤ ε * ↑n → (CoinFlipping.prob (P.outcome σ) fun x => x = b) ≤ 1 / 2 + δ
+'CoinFlipping.valueCannotBePrescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.ValueCannotBePrescribed : Prop :=
+∀ δ > 0,
+  ∃ c > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ f,
+        have μ := unif (Fin n → Bool);
+        (1 / 2 - δ ≤ μ.pr fun x => f x = false) ∧
+          ∀ (Q : Finset (Fin n)), ↑Q.card ≤ c * ↑n / Real.logb 2 ↑n → μ.pr (CoinFlipping.CanForce Q f false) ≤ 1 / 2 + δ
+'CoinFlipping.squareRootIsOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.SquareRootIsOptimal : Prop :=
+∃ c > 0,
+  ∀ δ > 0,
+    ∀ᶠ (K : ℝ) in Filter.atTop,
+      ∃ n f,
+        have μ := unif (Fin n → Bool);
+        CoinFlipping.totalInfluence μ f ≤ K ∧
+          |(μ.pr fun x => f x = true) - 1 / 2| ≤ δ ∧
+            ∀ (Q : Finset (Fin n)), ↑Q.card ≤ Real.exp (c * √K) → CoinFlipping.influence μ f Q ≤ δ
+'CoinFlipping.nationsOfTribes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CoinFlipping.NationsOfTribes : Prop :=
+∃ C > 0,
+  ∀ (h m t : ℕ),
+    1 ≤ h →
+      1 ≤ t →
+        have f := fun x =>
+          decide (∀ (nation : Fin (2 ^ h)), ∃ tribe, ∀ (member : Fin t), x (nation, tribe, member) = true);
+        have K := CoinFlipping.totalInfluence (unif (Fin (2 ^ h) × Fin m × Fin t → Bool)) f;
+        |((unif (Fin (2 ^ h) × Fin m × Fin t → Bool)).pr fun x => f x = true) - 1 / 2| ≤ 1 / 4 →
+          (↑h * 2 ^ t / C ≤ ↑m ∧ ↑m ≤ C * (↑h * 2 ^ t)) ∧
+            (↑h * ↑t / C ≤ K ∧ K ≤ C * (↑h * ↑t)) ∧
+              ∃ b Q,
+                ↑Q.card ≤ Real.exp (C * √K) ∧ ∀ (x : Fin (2 ^ h) × Fin m × Fin t → Bool), CoinFlipping.CanForce Q f b x

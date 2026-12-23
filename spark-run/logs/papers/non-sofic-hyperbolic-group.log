@@ -1,0 +1,141 @@
+# 2026-12-23T01:47:05Z  check.py non-sofic-hyperbolic-group  JOBS=4
+OK HyperbolicNonsofic.Definitions 3s
+OK HyperbolicNonsofic.Hyperbolicity.Geodesics 4s
+OK HyperbolicNonsofic.VertexCount.Independence 4s
+OK Shared.Algebra.Codes.ReedSolomon 6s
+OK HyperbolicNonsofic.Hyperbolicity.SlimTriangles 4s
+OK HyperbolicNonsofic.Construction 5s
+OK HyperbolicNonsofic.Metric.Plane 4s
+OK HyperbolicNonsofic.Curvature.TriangleComplex 3s
+OK HyperbolicNonsofic.Curvature.Newman 4s
+OK HyperbolicNonsofic.Complex.Group 5s
+OK HyperbolicNonsofic.Hyperbolicity.GuessingGeodesics 6s
+OK HyperbolicNonsofic.Metric.Polar 4s
+OK HyperbolicNonsofic.Metric.Link 8s
+OK HyperbolicNonsofic.Complex.Subgroups 5s
+OK HyperbolicNonsofic.VertexCount.Exponents 6s
+OK HyperbolicNonsofic.VertexCount.LocalCode 4s
+OK HyperbolicNonsofic.Curvature.Rewriting 5s
+OK HyperbolicNonsofic.NoFiniteQuotients.LinearArea 4s
+OK HyperbolicNonsofic.Hyperbolicity.Contraction 3s
+OK HyperbolicNonsofic.VertexCount.Monomials 5s
+OK HyperbolicNonsofic.Hyperbolicity.CayleyGraphs 3s
+OK Shared.Algebra.Codes.BCH 5s
+OK HyperbolicNonsofic.Hyperbolicity.QuasiIsometry 6s
+OK HyperbolicNonsofic.Statements 5s
+OK HyperbolicNonsofic.Metric.Stewart 4s
+OK HyperbolicNonsofic.Metric.Triangle 10s
+OK HyperbolicNonsofic.VertexCount 4s
+OK HyperbolicNonsofic.Curvature.Combing 4s
+OK HyperbolicNonsofic.NoFiniteQuotients.Divergence 7s
+OK HyperbolicNonsofic.Metric.Angle 8s
+OK HyperbolicNonsofic.Topology.Simplices 5s
+OK HyperbolicNonsofic.Metric.Gluing 4s
+OK HyperbolicNonsofic.Hyperbolicity 5s
+OK HyperbolicNonsofic.NoFiniteQuotients.SmallCancellation 7s
+OK HyperbolicNonsofic.Complex.ShortRelations 5s
+OK HyperbolicNonsofic.Complex.Links 6s
+OK HyperbolicNonsofic.CoverCount.Lines 3s
+OK HyperbolicNonsofic.CoverCount.LinearAlgebra 3s
+OK HyperbolicNonsofic.Curvature.UniversalCover 5s
+OK HyperbolicNonsofic.Metric.Cone 3s
+OK HyperbolicNonsofic.Metric.Realization 8s
+OK HyperbolicNonsofic.Curvature.Contraction 4s
+OK HyperbolicNonsofic.Curvature.NoTorsion 5s
+OK HyperbolicNonsofic.Complex 7s
+OK HyperbolicNonsofic.Topology.Covers 3s
+OK HyperbolicNonsofic.SoficApproximations.Distance 3s
+OK HyperbolicNonsofic.CoverCount.UpperBound 4s
+OK HyperbolicNonsofic.Topology.Dismantling 4s
+OK HyperbolicNonsofic.CoverCount.LowerBound 6s
+OK HyperbolicNonsofic.SoficApproximations.Pairs 5s
+OK HyperbolicNonsofic.Metric.Star 5s
+OK HyperbolicNonsofic.Curvature.SimplicialCover 6s
+OK HyperbolicNonsofic.NoFiniteQuotients.Amalgam 9s
+OK HyperbolicNonsofic.TrueCovers.Sheets 5s
+OK HyperbolicNonsofic.Curvature 4s
+OK HyperbolicNonsofic.CentralExtension.FundamentalGroup 5s
+OK HyperbolicNonsofic.CoverCount 5s
+OK HyperbolicNonsofic.CentralExtension.Relations 4s
+OK HyperbolicNonsofic.Topology 5s
+OK HyperbolicNonsofic.Metric 4s
+OK HyperbolicNonsofic.SoficApproximations 5s
+OK HyperbolicNonsofic.TrueCovers 4s
+OK HyperbolicNonsofic.Tests.Sofic 7s
+OK HyperbolicNonsofic.CentralExtension 6s
+OK HyperbolicNonsofic.NoFiniteQuotients 4s
+OK HyperbolicNonsofic.Tests.Covers 5s
+OK HyperbolicNonsofic.Tests.Hyperbolic 6s
+OK HyperbolicNonsofic.Main 4s
+OK HyperbolicNonsofic.Tests.Sphere 6s
+OK HyperbolicNonsofic.Tests.CAT 5s
+OK HyperbolicNonsofic.Tests.Girths 13s
+built 86 of 86 modules
+OK HyperbolicNonsofic.Definitions 3s
+OK Shared.Algebra.Polynomial.Roots 4s
+OK Shared.Algebra.Fields.Basic 3s
+OK Shared.Algebra.Fields.Existence 3s
+OK Shared.Algebra.Fields.Defs 3s
+OK HyperbolicNonsofic.Construction 5s
+OK HyperbolicNonsofic.Statements 3s
+built 7 of 7 modules
+TRUSTED 3 files, 447 lines
+LIBRARY 4 files, 253 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS HyperbolicNonsofic.hyperbolic_iff_slim_triangles : HyperbolicNonsofic.HyperbolicIffSlimTriangles (33 declarations replayed)
+PASS HyperbolicNonsofic.hyperbolic_for_all_generators : HyperbolicNonsofic.HyperbolicForAllGenerators (67 declarations replayed)
+PASS HyperbolicNonsofic.hyperbolic_examples : HyperbolicNonsofic.HyperbolicExamples (73 declarations replayed)
+PASS HyperbolicNonsofic.sofic_amplification : HyperbolicNonsofic.SoficAmplification (7 declarations replayed)
+PASS HyperbolicNonsofic.sofic_iff_ultraproduct : HyperbolicNonsofic.SoficIffUltraproduct (10 declarations replayed)
+PASS HyperbolicNonsofic.residually_finite_groups_are_sofic : HyperbolicNonsofic.ResiduallyFiniteGroupsAreSofic (2 declarations replayed)
+PASS HyperbolicNonsofic.amenable_groups_are_sofic : HyperbolicNonsofic.AmenableGroupsAreSofic (9 declarations replayed)
+PASS HyperbolicNonsofic.comparison_triangles_exist : HyperbolicNonsofic.ComparisonTrianglesExist (56 declarations replayed)
+PASS HyperbolicNonsofic.cat_minus_one_examples : HyperbolicNonsofic.CATMinusOneExamples (35 declarations replayed)
+PASS HyperbolicNonsofic.finite_covers_are_simplicial : HyperbolicNonsofic.FiniteCoversAreSimplicial (89 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.sofic_not_residuallyFinite (3 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.dist_rightTriangle [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.coboundary_not_far (7 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.sphere_example [2 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.sphere_keeps_its_light [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.egirth_link (265 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP tests 14c6cab765f97da3 passed
+PASS HyperbolicNonsofic.main_theorem : HyperbolicNonsofic.MainTheorem (882 declarations replayed)
+PASS HyperbolicNonsofic.neither_residually_finite_nor_sofic : HyperbolicNonsofic.NeitherResiduallyFiniteNorSofic (15 declarations replayed)
+PASS HyperbolicNonsofic.no_finite_quotients : HyperbolicNonsofic.NoFiniteQuotients (168 declarations replayed)
+PASS HyperbolicNonsofic.covers_theorem : HyperbolicNonsofic.CoversTheorem (487 declarations replayed)
+PASS HyperbolicNonsofic.choices_exist : HyperbolicNonsofic.ChoicesExist (0 declarations replayed)
+PASS HyperbolicNonsofic.the_group : HyperbolicNonsofic.TheGroup (0 declarations replayed)
+PASS HyperbolicNonsofic.the_group_is_not_residually_finite : HyperbolicNonsofic.TheGroupIsNotResiduallyFinite (0 declarations replayed)
+PASS HyperbolicNonsofic.the_complex : HyperbolicNonsofic.TheComplex (0 declarations replayed)
+PASS HyperbolicNonsofic.nearly_sharp : HyperbolicNonsofic.NearlySharp (4 declarations replayed)
+PASS HyperbolicNonsofic.link_girths : HyperbolicNonsofic.LinkGirths (9 declarations replayed)
+PASS HyperbolicNonsofic.aspherical : HyperbolicNonsofic.Aspherical (86 declarations replayed)
+PASS HyperbolicNonsofic.fundamental_group : HyperbolicNonsofic.TheFundamentalGroup (21 declarations replayed)
+PASS HyperbolicNonsofic.extension : HyperbolicNonsofic.Extension (0 declarations replayed)
+PASS HyperbolicNonsofic.lamps_go_out_at_infinity : HyperbolicNonsofic.LampsGoOutAtInfinity (6 declarations replayed)
+PASS HyperbolicNonsofic.dimension_count : HyperbolicNonsofic.DimensionCount (4 declarations replayed)
+PASS HyperbolicNonsofic.approximate_actions : HyperbolicNonsofic.ApproximateActions (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.mem_vertexGroup [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.edgeGroups_generate (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.edge_eq_edge_iff_ends (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.triangle_injective (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.glued_metric_X [48 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.E.orderOf_ζ (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.E.wordHyperbolic (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.dual_RS [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.finrank_localCode [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.dim_pairs [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.euler_inequality [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.code_is_large [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.eq_zero_of_vanishes_on_lit [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.code_is_small [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.TriangleComplex.NegativelyCurved.locallyCATMinusOne [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.wordHyperbolic_of_action (0 declarations replayed)
+PROOF-ONLY HyperbolicNonsofic.exists_no_finite_quotients (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP paper 8246987da443d411 passed

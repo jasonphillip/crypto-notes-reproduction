@@ -1,0 +1,137 @@
+# 2026-12-23T01:48:24Z  check.py tweakable-spn-half-rounds  JOBS=4
+OK TweakableRounds.Background.Probability 3s
+OK Shared.Algebra.Polynomial.Roots 3s
+OK TweakableRounds.Definitions 4s
+OK Shared.Cryptography.Pseudorandom.OracleCircuits 3s
+OK Shared.Cryptography.Ideal.Distinguishing 4s
+OK Shared.Cryptography.Ideal.RandomOracle 5s
+OK TweakableRounds.Model.LazySampling 4s
+OK Shared.Cryptography.Ideal.Transcripts 3s
+OK Shared.Complexity.Circuit.Bool 4s
+OK TweakableRounds.Statements 5s
+OK TweakableRounds.Sampling.Setting 5s
+OK TweakableRounds.Model.Universal 4s
+OK Shared.Cryptography.Ideal.Permutations 5s
+OK TweakableRounds.Sampling.Forward 3s
+OK TweakableRounds.SecretKeys.Programs 4s
+OK TweakableRounds.Time.Circuits 5s
+OK TweakableRounds.Model.Given 3s
+OK TweakableRounds.Sampling.Backward 3s
+OK TweakableRounds.Model.HCoefficients 3s
+OK TweakableRounds.Patterns.Definitions 3s
+OK TweakableRounds.Entries.Constraints 3s
+OK TweakableRounds.Sampling.Path 5s
+OK TweakableRounds.Time.Shuffle 5s
+OK TweakableRounds.Patterns.OneRound 5s
+OK TweakableRounds.Entries.Gain 4s
+OK TweakableRounds.Extraction.Occurrence 5s
+OK TweakableRounds.Sampling.Bias 5s
+OK TweakableRounds.Patterns.AllRounds 4s
+OK TweakableRounds.Extraction.Trail 5s
+OK TweakableRounds.Entries.Cases 5s
+OK TweakableRounds.OneBlock.Networks 6s
+OK TweakableRounds.Sampling.Procedure 5s
+OK TweakableRounds.Extraction.Cut 6s
+OK TweakableRounds.Patterns.Counting 6s
+OK TweakableRounds.Time.Routines 6s
+OK TweakableRounds.Entries 7s
+OK TweakableRounds.Extraction.Link 6s
+OK TweakableRounds.Sampling 5s
+OK TweakableRounds.Patterns 6s
+OK TweakableRounds.SecretKeys.OneUser 4s
+OK TweakableRounds.AddingUp.Transfer 7s
+OK TweakableRounds.Extraction.Solution 5s
+OK TweakableRounds.OneBlock.Cascade 5s
+OK TweakableRounds.OneBlock.BareTweak 4s
+OK TweakableRounds.Time.Simulation 6s
+OK TweakableRounds.Extraction 5s
+OK TweakableRounds.Time.Network 4s
+OK TweakableRounds.FurtherRound 4s
+OK TweakableRounds.AddingUp 5s
+OK TweakableRounds.Examples.FieldLayer 7s
+OK TweakableRounds.Model.Renumbering 4s
+OK TweakableRounds.Model 4s
+OK TweakableRounds.SecretKeys 3s
+OK TweakableRounds.Introduction 5s
+OK TweakableRounds.OneBlock 4s
+OK TweakableRounds.Table 4s
+OK TweakableRounds.Time 5s
+OK TweakableRounds.Examples.StrongPRP 3s
+OK TweakableRounds.Examples 8s
+OK TweakableRounds 4s
+built 94 of 94 modules
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Cryptography.Definitions.Transcripts 2s
+OK Shared.Cryptography.Ideal.Basic 4s
+OK Shared.Cryptography.Ideal.Simulation 4s
+OK TweakableRounds.Definitions 3s
+OK TweakableRounds.Statements 3s
+built 10 of 10 modules
+TRUSTED 2 files, 355 lines
+LIBRARY 8 files, 885 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS TweakableRounds.main : TweakableRounds.Statements.Main (1211 declarations replayed)
+PASS TweakableRounds.conjecture : TweakableRounds.Statements.Conjecture (7 declarations replayed)
+PASS TweakableRounds.four_rounds : TweakableRounds.Statements.FourRounds (6 declarations replayed)
+PASS TweakableRounds.further_round : TweakableRounds.Statements.FurtherRound (39 declarations replayed)
+PASS TweakableRounds.table : TweakableRounds.Statements.Table (28 declarations replayed)
+PASS TweakableRounds.secret_sboxes : TweakableRounds.Statements.SecretSBoxes (63 declarations replayed)
+PASS TweakableRounds.secret_sboxes_timed : TweakableRounds.Statements.SecretSBoxesTimed (221 declarations replayed)
+PASS TweakableRounds.secret_sboxes_many_keys : TweakableRounds.Statements.SecretSBoxesManyKeys (8 declarations replayed)
+PASS TweakableRounds.every_transcript : TweakableRounds.Statements.EveryTranscript (0 declarations replayed)
+PASS TweakableRounds.general : TweakableRounds.Statements.General (0 declarations replayed)
+PASS TweakableRounds.even_mansour : TweakableRounds.Statements.EvenMansour (28 declarations replayed)
+PASS TweakableRounds.lrw2 : TweakableRounds.Statements.LRW2 (17 declarations replayed)
+PASS TweakableRounds.lrw2_timed : TweakableRounds.Statements.LRW2Timed (10 declarations replayed)
+PASS TweakableRounds.lrw2_many_keys : TweakableRounds.Statements.LRW2ManyKeys (2 declarations replayed)
+PASS TweakableRounds.lrw1 : TweakableRounds.Statements.LRW1 (44 declarations replayed)
+PROOF-ONLY TweakableRounds.forward_backward_of_all_but_one (10 declarations replayed)
+PROOF-ONLY TweakableRounds.fieldLayer_superUniversal [5 declarations outside the trusted modules] (30 declarations replayed)
+PROOF-ONLY TweakableRounds.four_rounds_instance [5 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TweakableRounds.exists_cheap_layer (39 declarations replayed)
+PROOF-ONLY TweakableRounds.keyAddition_superUniversal (1 declarations replayed)
+PROOF-ONLY TweakableRounds.fixedLayer_not_universal (1 declarations replayed)
+PROOF-ONLY TweakableRounds.sharedKey_not_forward (2 declarations replayed)
+PROOF-ONLY TweakableRounds.sharedKey_not_backward (2 declarations replayed)
+PROOF-ONLY TweakableRounds.fixedLayers_insecure (2 declarations replayed)
+PROOF-ONLY TweakableRounds.keySearch_insecure (6 declarations replayed)
+PROOF-ONLY TweakableRounds.linearHash_universal [2 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY TweakableRounds.hasCirc_linearHash [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY TweakableRounds.fixedHash_not_xorUniversal (1 declarations replayed)
+PROOF-ONLY TweakableRounds.uniform_blockCipher (8 declarations replayed)
+PROOF-ONLY TweakableRounds.fixedCipher_not_timedIndist (1 declarations replayed)
+PROOF-ONLY TweakableRounds.networkProgram_computes [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.cascadeProgram_computes [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Within.exists_queryAlg (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Within.hasOracleCirc (29 declarations replayed)
+PROOF-ONLY TweakableRounds.Within.of_hasOracleCirc [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TweakableRounds.oracleIndist_of_strongPRP [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY TweakableRounds.pr_extension_agreeOn [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Fresh.freshCount_mul_ex_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.secure_of_pointwiseClose (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Setting.Admits.pr_active_le [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.History.Next.known_eq [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.History.Next.fresh_input [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.History.Next.one_sub_error_le [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Outcome.le_success [79 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Constraint.drift [90 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Constraint.Small.mean_fortune_le [91 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Setting.Admits.chance_le [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Setting.Admits.sum_chance_le [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.History.CollidingWalk.exists_pattern [104 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.History.Bad.exists_pattern [95 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Outcome.meanError_le [111 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.Outcome.badChance_le [111 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.hybrid [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.timed_hybrid [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.simulable_unif [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TweakableRounds.timed_many_keys [6 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 0e5d5dbb1da2f2c0 passed

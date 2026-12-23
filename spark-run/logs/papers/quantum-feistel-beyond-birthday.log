@@ -1,0 +1,146 @@
+# 2026-12-23T01:48:02Z  check.py quantum-feistel-beyond-birthday  JOBS=4
+OK Shared.Probability.Independence 3s
+OK FeistelBeyondBirthday.ListRecovery.Formulas 5s
+OK Shared.Cryptography.Definitions.Feistel 5s
+OK FeistelBeyondBirthday.ListRecovery.Pieces 5s
+OK Shared.Quantum.Definitions.Degree 4s
+OK FeistelBeyondBirthday.Definitions 3s
+OK Shared.Probability.Fourier.Degree 5s
+OK FeistelBeyondBirthday.Contracting.Forest 5s
+OK FeistelBeyondBirthday.Degree.Bias 4s
+OK Shared.Quantum.Queries.Degree 5s
+OK FeistelBeyondBirthday.ListRecovery.Deletion 5s
+OK FeistelBeyondBirthday.Networks 4s
+OK FeistelBeyondBirthday.Outer.Peeling 6s
+OK Shared.Quantum.Queries.PolynomialMethod 4s
+OK Shared.Algebra.Groups.Defs 3s
+OK FeistelBeyondBirthday.Outer.FreshEntry 5s
+OK FeistelBeyondBirthday.Contracting.States 6s
+OK FeistelBeyondBirthday.ListRecovery.Multicollision 7s
+OK Shared.Algebra.Groups.Actions 6s
+OK FeistelBeyondBirthday.Contracting.Collisions 6s
+OK FeistelBeyondBirthday.Outer.Coincidences 8s
+OK FeistelBeyondBirthday.ListRecovery.Decoupling 7s
+OK FeistelBeyondBirthday.ListRecovery.Thinning 7s
+OK FeistelBeyondBirthday.Outer.Loners 5s
+OK Shared.Quantum.Algorithms.Gram 7s
+OK FeistelBeyondBirthday.Degree.Polynomials 7s
+OK FeistelBeyondBirthday.ListRecovery.Containers 9s
+OK Shared.Quantum.Algorithms.Conversion 6s
+OK FeistelBeyondBirthday.Contracting.Pieces 8s
+OK Shared.Algebra.Groups.PermCounting 6s
+OK FeistelBeyondBirthday.ListRecovery.Tree 8s
+OK FeistelBeyondBirthday.Outer.GoodKeys 6s
+OK FeistelBeyondBirthday.Middle.Centring 6s
+OK FeistelBeyondBirthday.Contracting.Coincidences 8s
+OK FeistelBeyondBirthday.Outer.Spreading 5s
+OK FeistelBeyondBirthday.Statements 5s
+OK FeistelBeyondBirthday.Degree.ConditionalMeans 5s
+OK FeistelBeyondBirthday.ListRecovery.Blocks 9s
+OK FeistelBeyondBirthday.Contracting.Sequences 6s
+OK FeistelBeyondBirthday.Middle.Patterns 3s
+OK FeistelBeyondBirthday.Contracting.Cancellation 7s
+OK Shared.Quantum.Algorithms.Implementation 8s
+OK FeistelBeyondBirthday.ListRecovery 11s
+OK FeistelBeyondBirthday.Degree.Exact 6s
+OK FeistelBeyondBirthday.Contracting.Peeling 7s
+OK FeistelBeyondBirthday.Degree.Tuples 8s
+OK FeistelBeyondBirthday.Middle.Walks 6s
+OK Shared.Quantum.Algorithms.Realization 4s
+OK FeistelBeyondBirthday.Contracting.Subnetwork 6s
+OK FeistelBeyondBirthday.Degree.Independence 4s
+OK FeistelBeyondBirthday.Outer 9s
+OK Shared.Quantum.Definitions.QueryCost 2s
+OK FeistelBeyondBirthday.Middle.FewCollisions 7s
+OK FeistelBeyondBirthday.Contracting.Composition 3s
+OK FeistelBeyondBirthday.Degree 3s
+OK Shared.Quantum.Algorithms.Composition 3s
+OK Shared.Quantum.Algorithms.Oracles 5s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK FeistelBeyondBirthday.Middle.ManyCollisions 6s
+OK FeistelBeyondBirthday.Contracting.Explicit 4s
+OK Shared.Quantum.Algorithms.Examples 3s
+OK FeistelBeyondBirthday.Middle.SmallBias 5s
+OK FeistelBeyondBirthday.Repetition 5s
+OK FeistelBeyondBirthday.Contracting 7s
+OK Shared.Quantum.Algorithms.Classical 4s
+OK FeistelBeyondBirthday.TwoWords 5s
+OK FeistelBeyondBirthday.Sanity 4s
+OK FeistelBeyondBirthday.Middle 8s
+OK FeistelBeyondBirthday.Limit 7s
+OK FeistelBeyondBirthday.Balanced 4s
+OK FeistelBeyondBirthday.Contracting.ThreeNetworks 6s
+OK FeistelBeyondBirthday.Grid 3s
+OK FeistelBeyondBirthday.Overview 7s
+OK FeistelBeyondBirthday.KeySearch 4s
+OK FeistelBeyondBirthday.Main 2s
+built 124 of 124 modules
+OK Shared.Probability.Definitions 3s
+OK Shared.Cryptography.Definitions.Feistel 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 5s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK FeistelBeyondBirthday.Definitions 3s
+OK FeistelBeyondBirthday.Statements 2s
+built 8 of 8 modules
+TRUSTED 2 files, 200 lines
+LIBRARY 6 files, 645 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS FeistelBeyondBirthday.balanced_security : FeistelBeyondBirthday.BalancedSecurity (1147 declarations replayed)
+PASS FeistelBeyondBirthday.balanced_independence : FeistelBeyondBirthday.BalancedIndependence (8 declarations replayed)
+PASS FeistelBeyondBirthday.rounds_for_independence : FeistelBeyondBirthday.RoundsForIndependence (55 declarations replayed)
+PASS FeistelBeyondBirthday.security_by_peeling : FeistelBeyondBirthday.SecurityByPeeling (266 declarations replayed)
+PASS FeistelBeyondBirthday.most_keys_are_good : FeistelBeyondBirthday.MostKeysAreGood (3 declarations replayed)
+PASS FeistelBeyondBirthday.key_search_succeeds : FeistelBeyondBirthday.KeySearchSucceeds (99 declarations replayed)
+PASS FeistelBeyondBirthday.contracting_security : FeistelBeyondBirthday.ContractingSecurity (143 declarations replayed)
+PASS FeistelBeyondBirthday.almost_the_whole_codebook : FeistelBeyondBirthday.AlmostTheWholeCodebook (5 declarations replayed)
+PASS FeistelBeyondBirthday.three_networks : FeistelBeyondBirthday.ThreeNetworks (19 declarations replayed)
+PASS FeistelBeyondBirthday.limit_on_independence : FeistelBeyondBirthday.LimitOnIndependence (3 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.BiasSumAtMost.resists [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.BiasSumAtMost.exists_wiseIndependent [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.BiasAtMost.andThen [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.VanishesOn.not_isGoodKey [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.pr_vanishesOn [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.grid_makes_sum_large [5 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Contracting.pr_allCollide_le_pow [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.good_keys_have_small_biases [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.bias_sum_small [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.contractingRounds_le (2 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Equations.forest_bound [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Contracting.subnetwork_bias_simple [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Contracting.subnetwork_bias [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Contracting.subnetwork_bias_one [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Contracting.Admissible.several_subnetworks [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Contracting.pr_not_peels_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.most_keys_listRecoverable [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.ListRecovery.pr_not_fewShareTwo_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.ListRecovery.pr_not_decoupledEverywhere_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.outer_part [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Middle.rarelyHits_walk [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.middle_part [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.subnetwork_hasSmallBiases [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.balanced_recurrence (3 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.entry_reads (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.network_eq_feistel (6 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.contracting_recurrence (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.contracting_two_words (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.uniform_tables (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.wiseIndependent_unif (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.WiseIndependent.eq_unif (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.exists_attacker (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.exists_key_test (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.exists_key_search (0 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.contracting_key_search (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.exists_attacker_of_classical [10 declarations outside the trusted modules] (63 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.Resists.queryIndist [12 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.NearlyIndependent.exists_close (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.NearlyIndependent.resists (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.one_round_broken (6 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.one_round_not_nearlyIndependent (1 declarations replayed)
+PROOF-ONLY FeistelBeyondBirthday.fixed_table_not_independent (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 57908f73c583229c passed

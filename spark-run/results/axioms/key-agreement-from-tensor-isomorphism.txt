@@ -1,0 +1,223 @@
+# lean exit status 0
+# theorems asked: 17
+'TensorIsomorphism.keys_from_tensors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.KeysFromTensors : Prop :=
+∀ (𝒜 : TensorIsomorphism.Adversaries) (F : TensorIsomorphism.GF),
+  TensorIsomorphism.TensorAssumption 𝒜 F → TensorIsomorphism.KeyAgreement 𝒜 fun n => 3 * n ^ 3 + 3
+'TensorIsomorphism.keys_from_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.KeysFromCodes : Prop :=
+∀ (𝒜 : TensorIsomorphism.Adversaries) (F : ℕ → TensorIsomorphism.GF) (k : ℕ → ℕ),
+  Complexity.PolyTime F →
+    Complexity.PolyTime k →
+      (∀ᶠ (n : ℕ) in Filter.atTop, 1 ≤ k n) →
+        (Cryptography.Negligible fun n => 1 / ↑(F n).q ^ (n - k n)) →
+          (Cryptography.Polynomially fun n => TensorIsomorphism.DCE 𝒜 (F n) (k n) n) →
+            TensorIsomorphism.KeyAgreement 𝒜 fun n => 2 * (n - k n) + 3
+'TensorIsomorphism.keys_from_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.KeysFromForms : Prop :=
+∀ (𝒜 : TensorIsomorphism.Adversaries) (F : TensorIsomorphism.GF) (τ : TensorIsomorphism.FormType),
+  (∀ (k v : ℕ → ℕ),
+      (∀ (n : ℕ), (k n, v n) ∈ TensorIsomorphism.formFormats n) →
+        Cryptography.Polynomially fun n => TensorIsomorphism.DFI 𝒜 F τ (k n) (v n)) →
+    ∃ c, TensorIsomorphism.KeyAgreement 𝒜 fun n => c * n ^ 3 + c
+'TensorIsomorphism.ladder_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.LadderTheorem : Prop :=
+∀ (𝓛 : TensorIsomorphism.Ladder) (ζ δ : ℝ) (sampler answers lam : ℕ),
+  𝓛.Valid ζ δ sampler →
+    𝓛.AnswersIn answers →
+      1 ≤ lam →
+        let P := 𝓛.walk lam;
+        P.messages = 2 * 𝓛.L + 1 ∧
+          (∀ (bob : Complexity.F2 × (Fin (𝓛.N lam) → TensorIsomorphism.Strategy × 𝓛.Bob))
+              (alice : Fin (𝓛.N lam) → Complexity.F2 × 𝓛.Alice),
+              TensorIsomorphism.Ladder.total TensorIsomorphism.Ladder.Message.objects (P.transcript bob alice) =
+                𝓛.N lam * (𝓛.L + 𝓛.D)) ∧
+            P.error ≤ Real.exp (-↑lam) ∧
+              ∀ (𝒜 : TensorIsomorphism.Adversaries) (S : ℕ) (ε : ℝ),
+                have W :=
+                  𝒜.cost (sampler + answers)
+                    (Complexity.len ((Fin P.messages → Fin (𝓛.N lam) → 𝓛.Message) × Complexity.F2));
+                (∀ j ∈ Set.Icc 1 𝓛.L, TensorIsomorphism.MasksHide 𝒜 (𝓛.μ j) (𝓛.mask j) (S + W) ε) →
+                  TensorIsomorphism.Secure 𝒜 P S (4 * ↑lam * ↑𝓛.Λ * (↑𝓛.D * (ε + 2 * ζ) + 2 * (↑𝓛.L - 1) * ε + δ))
+'TensorIsomorphism.walk_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.WalkIsEfficient : Prop :=
+∀ (α : Type) [inst : Complexity.Coded α] (𝓛 : α → TensorIsomorphism.Ladder),
+  TensorIsomorphism.Ladder.IsEfficient 𝓛 →
+    TensorIsomorphism.Ladder.WalkRunsInPolyTime 𝓛 ∧ ∃ c, ∀ (a : α), (𝓛 a).AnswersIn ((Complexity.codeLength a + 1) ^ c)
+'TensorIsomorphism.keys_from_ladders' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.KeysFromLadders : Prop :=
+∀ (𝒜 : TensorIsomorphism.Adversaries) (𝓛 : ℕ → TensorIsomorphism.Ladder) (ζ δ : ℕ → ℝ) (c : ℕ),
+  TensorIsomorphism.Ladder.IsEfficient 𝓛 →
+    (∀ᶠ (n : ℕ) in Filter.atTop, (𝓛 n).Valid (ζ n) (δ n) (n ^ c)) →
+      Cryptography.Negligible ζ →
+        Cryptography.Negligible δ →
+          (Cryptography.Polynomially fun n S ε =>
+              ∀ j ∈ Set.Icc 1 (𝓛 n).L, TensorIsomorphism.MasksHide 𝒜 ((𝓛 n).μ j) ((𝓛 n).mask j) S ε) →
+            TensorIsomorphism.KeyAgreement 𝒜 fun n => 2 * (𝓛 n).L + 1
+'TensorIsomorphism.codes_form_a_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.CodesFormALadder : Prop :=
+(TensorIsomorphism.Ladder.IsEfficient fun x =>
+    match x with
+    | (F, k, n) => TensorIsomorphism.codeLadder F k n) ∧
+  ∃ c,
+    ∀ (F : TensorIsomorphism.GF) (k n : ℕ),
+      1 ≤ k → k < n → (TensorIsomorphism.codeLadder F k n).Valid 0 (1 / ↑F.q ^ (n - k)) ((n + F.q) ^ c)
+'TensorIsomorphism.code_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.CodeTheorem : Prop :=
+(TensorIsomorphism.Ladder.WalkRunsInPolyTime fun x =>
+    match x with
+    | (F, k, n) => TensorIsomorphism.codeLadder F k n) ∧
+  ∃ c,
+    ∀ (F : TensorIsomorphism.GF) (k n lam : ℕ),
+      1 ≤ k →
+        k < n →
+          1 ≤ lam →
+            have P := (TensorIsomorphism.codeLadder F k n).walk lam;
+            P.messages = 2 * (n - k) + 3 ∧
+              (∀
+                  (bob :
+                    Complexity.F2 ×
+                      (Fin ((TensorIsomorphism.codeLadder F k n).N lam) →
+                        TensorIsomorphism.Strategy × (TensorIsomorphism.codeLadder F k n).Bob))
+                  (alice :
+                    Fin ((TensorIsomorphism.codeLadder F k n).N lam) →
+                      Complexity.F2 × (TensorIsomorphism.codeLadder F k n).Alice),
+                  TensorIsomorphism.Ladder.total TensorIsomorphism.Ladder.Message.objects (P.transcript bob alice) ≤
+                    c * lam * F.q * n ^ 4) ∧
+                P.error ≤ Real.exp (-↑lam) ∧
+                  ∀ (𝒜 : TensorIsomorphism.Adversaries) (S : ℕ) (ε : ℝ),
+                    TensorIsomorphism.MasksHide 𝒜 (unif (TensorIsomorphism.Mat F k n)) TensorIsomorphism.maskMatrix
+                        (S + (n + F.q + lam) ^ c) ε →
+                      TensorIsomorphism.Secure 𝒜 P S (↑c * (↑lam * ↑F.q * ↑n ^ 3 * ε + ↑lam * ↑n / ↑F.q ^ (n - k)))
+'TensorIsomorphism.matrices_and_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.MatricesAndCodes : Prop :=
+∃ c,
+  ∀ (𝒜 : TensorIsomorphism.Adversaries) (F : TensorIsomorphism.GF) (k n S : ℕ) (ε : ℝ),
+    k < n →
+      have OnMatrices :=
+        TensorIsomorphism.MasksHide 𝒜 (unif (TensorIsomorphism.Mat F k n)) TensorIsomorphism.maskMatrix;
+      (TensorIsomorphism.DCE 𝒜 F k n (S + (n + F.q) ^ c) ε → OnMatrices S (ε + 3 / ↑F.q ^ (n - k))) ∧
+        (OnMatrices (S + (n + F.q) ^ c) ε → TensorIsomorphism.DCE 𝒜 F k n S (ε + 3 / ↑F.q ^ (n - k)))
+'TensorIsomorphism.tensors_form_a_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.TensorsFormALadder : Prop :=
+(TensorIsomorphism.Ladder.IsEfficient fun x =>
+    match x with
+    | (F, n) => TensorIsomorphism.tensorLadder F n) ∧
+  ∃ c,
+    ∀ (F : TensorIsomorphism.GF) (n : ℕ),
+      3 ≤ n →
+        have 𝓛 := TensorIsomorphism.tensorLadder F n;
+        𝓛.Valid (1 / ↑F.q ^ n) (1 / ↑F.q ^ n) ((n + F.q) ^ c) ∧
+          𝓛.D = (F.q + 1) * (𝓛.L - n + n ^ 2) ∧
+            TensorIsomorphism.tensorFormat F n '' Set.Icc 1 𝓛.L = TensorIsomorphism.formats n
+'TensorIsomorphism.tensor_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.TensorTheorem : Prop :=
+(TensorIsomorphism.Ladder.WalkRunsInPolyTime fun x =>
+    match x with
+    | (F, n) => TensorIsomorphism.tensorLadder F n) ∧
+  ∃ c,
+    ∀ (F : TensorIsomorphism.GF) (n lam : ℕ),
+      3 ≤ n →
+        1 ≤ lam →
+          have P := (TensorIsomorphism.tensorLadder F n).walk lam;
+          P.messages ≤ c * n ^ 3 ∧
+            (∀
+                (bob :
+                  Complexity.F2 ×
+                    (Fin ((TensorIsomorphism.tensorLadder F n).N lam) →
+                      TensorIsomorphism.Strategy × (TensorIsomorphism.tensorLadder F n).Bob))
+                (alice :
+                  Fin ((TensorIsomorphism.tensorLadder F n).N lam) →
+                    Complexity.F2 × (TensorIsomorphism.tensorLadder F n).Alice),
+                TensorIsomorphism.Ladder.total TensorIsomorphism.Ladder.Message.objects (P.transcript bob alice) ≤
+                  c * lam * F.q * n ^ 9) ∧
+              P.error ≤ Real.exp (-↑lam) ∧
+                ∀ (𝒜 : TensorIsomorphism.Adversaries) (S : ℕ) (ε : ℝ),
+                  (∀ f ∈ TensorIsomorphism.formats n, TensorIsomorphism.DTI 𝒜 F f (S + (n + F.q + lam) ^ c) ε) →
+                    TensorIsomorphism.Secure 𝒜 P S (↑c * ↑lam * ↑F.q * ↑n ^ 6 * (ε + 1 / ↑F.q ^ n))
+'TensorIsomorphism.figures' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.Figures : Prop :=
+∀ (F : TensorIsomorphism.GF),
+  F.q = 2 →
+    have 𝓛 := TensorIsomorphism.tensorLadder F 256;
+    have P := 𝓛.walk 28;
+    P.error ≤ 1 / 2 ^ 40 ∧
+      P.messages = 33684995 ∧
+        (∀ (bob : Complexity.F2 × (Fin (𝓛.N 28) → TensorIsomorphism.Strategy × 𝓛.Bob))
+            (alice : Fin (𝓛.N 28) → Complexity.F2 × 𝓛.Alice),
+            |↑(TensorIsomorphism.Ladder.total TensorIsomorphism.Ladder.Message.bits (P.transcript bob alice)) / 8 /
+                    2 ^ 108 -
+                  1| ≤
+              1 / 100) ∧
+          |4 * 28 * ↑𝓛.Λ * (↑𝓛.D + 2 * (↑𝓛.L - 1)) / 2 ^ 59 - 1| ≤ 11 / 100
+'TensorIsomorphism.forms_form_a_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.FormsFormALadder : Prop :=
+∀ (τ : TensorIsomorphism.FormType),
+  (TensorIsomorphism.Ladder.IsEfficient fun x =>
+      match x with
+      | (F, n) => TensorIsomorphism.formLadder F τ n) ∧
+    ∃ c,
+      ∀ (F : TensorIsomorphism.GF) (n : ℕ),
+        5 ≤ n →
+          (TensorIsomorphism.formLadder F τ n).Valid (1 / ↑F.q ^ n) (1 / ↑F.q ^ n) ((n + F.q) ^ c) ∧
+            ∀ (j : ℕ), TensorIsomorphism.formFormat F τ n j ∈ TensorIsomorphism.formFormats n
+'TensorIsomorphism.form_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.FormTheorem : Prop :=
+∀ (τ : TensorIsomorphism.FormType),
+  (TensorIsomorphism.Ladder.WalkRunsInPolyTime fun x =>
+      match x with
+      | (F, n) => TensorIsomorphism.formLadder F τ n) ∧
+    ∃ c,
+      ∀ (F : TensorIsomorphism.GF) (n lam : ℕ),
+        5 ≤ n →
+          1 ≤ lam →
+            have P := (TensorIsomorphism.formLadder F τ n).walk lam;
+            P.messages ≤ c * n ^ 3 ∧
+              (∀
+                  (bob :
+                    Complexity.F2 ×
+                      (Fin ((TensorIsomorphism.formLadder F τ n).N lam) →
+                        TensorIsomorphism.Strategy × (TensorIsomorphism.formLadder F τ n).Bob))
+                  (alice :
+                    Fin ((TensorIsomorphism.formLadder F τ n).N lam) →
+                      Complexity.F2 × (TensorIsomorphism.formLadder F τ n).Alice),
+                  TensorIsomorphism.Ladder.total TensorIsomorphism.Ladder.Message.objects (P.transcript bob alice) ≤
+                    c * lam * F.q * n ^ 9) ∧
+                P.error ≤ Real.exp (-↑lam) ∧
+                  ∀ (𝒜 : TensorIsomorphism.Adversaries) (S : ℕ) (ε : ℝ),
+                    (∀ (k v : ℕ),
+                        (k, v) ∈ TensorIsomorphism.formFormats n →
+                          TensorIsomorphism.DFI 𝒜 F τ k v (S + (n + F.q + lam) ^ c) ε) →
+                      TensorIsomorphism.Secure 𝒜 P S (↑c * ↑lam * ↑F.q * ↑n ^ 6 * (ε + 1 / ↑F.q ^ n))
+'TensorIsomorphism.every_format_is_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.EveryFormatIsNeeded : Prop :=
+∀ (F : TensorIsomorphism.GF) (n lam : ℕ),
+  3 ≤ n →
+    let 𝓛 := TensorIsomorphism.tensorLadder F n;
+    ∀ (i : 𝓛.Round) (u : 𝓛.Child ↑i),
+      let T := TensorIsomorphism.Tensor F (TensorIsomorphism.tensorFormat F n (↑i + 1));
+      ∀ (distinguisher : T × T → Law Complexity.F2) (η : ℝ),
+        0 < η →
+          (η + 3 / ↑F.q ^ n ≤
+              (((TensorIsomorphism.maskedPair (unif T) TensorIsomorphism.maskTensor).bind distinguisher).pr fun x =>
+                  x = 1) -
+                (((unif T).prod (unif T)).bind distinguisher).pr fun x => x = 1) →
+            (∀ (r : Fin (𝓛.N lam)),
+                1 / 2 + η / (2 * ↑𝓛.Λ) ≤
+                  TensorIsomorphism.success (𝓛.walk lam) (TensorIsomorphism.Ladder.oneCall i u distinguisher r)) ∧
+              1 - Real.exp (-(4 * ↑lam * η ^ 2)) ≤
+                TensorIsomorphism.success (𝓛.walk lam) (TensorIsomorphism.Ladder.manyCalls i u distinguisher)
+'TensorIsomorphism.security_implies_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.SecurityImpliesAssumption : Prop :=
+∃ c,
+  ∀ (𝒜 : TensorIsomorphism.Adversaries) (F : TensorIsomorphism.GF) (n lam S : ℕ) (ε : ℝ),
+    3 ≤ n →
+      1 ≤ lam →
+        TensorIsomorphism.Secure 𝒜 ((TensorIsomorphism.tensorLadder F n).walk lam) (S + (n + F.q + lam) ^ c) ε →
+          ∀ f ∈ TensorIsomorphism.formats n,
+            TensorIsomorphism.DTI 𝒜 F f S (2 * ↑(TensorIsomorphism.tensorLadder F n).Λ * ε + 3 / ↑F.q ^ n)
+'TensorIsomorphism.secure_iff_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TensorIsomorphism.SecureIffAssumption : Prop :=
+∀ (𝒜 : TensorIsomorphism.Adversaries) (F : TensorIsomorphism.GF),
+  (Cryptography.Polynomially fun n => TensorIsomorphism.Secure 𝒜 ((TensorIsomorphism.tensorLadder F n).walk n)) ↔
+    TensorIsomorphism.TensorAssumption 𝒜 F

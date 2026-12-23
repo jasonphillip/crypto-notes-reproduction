@@ -1,0 +1,156 @@
+# 2026-12-23T01:54:32Z  check.py three-query-lcc-bound  JOBS=4
+OK ThreeQueryLCC.Quadratic.Tensor 3s
+OK ThreeQueryLCC.Quadratic.Basic 4s
+OK ThreeQueryLCC.Guess.Scales 5s
+OK ThreeQueryLCC.Quadratic.Noise 4s
+OK Shared.LinearAlgebra.CharPoly 5s
+OK ThreeQueryLCC.Guess.Mirror 5s
+OK ThreeQueryLCC.Quadratic.Product 5s
+OK Shared.LinearAlgebra.SchurForm 5s
+OK ThreeQueryLCC.FixedVectors.PowerSums 6s
+OK ThreeQueryLCC.Quadratic.Average 5s
+OK ThreeQueryLCC.Quadratic.Transpose 4s
+OK ThreeQueryLCC.FixedVectors.Perturbation 6s
+OK ThreeQueryLCC.FixedVectors.ClosedLoops 5s
+OK ThreeQueryLCC.Quadratic.Powers 7s
+OK Shared.LinearAlgebra.Projections 30s
+OK ThreeQueryLCC.Correctors.Readers 9s
+OK ThreeQueryLCC.FixedVectors.Compression 5s
+OK ThreeQueryLCC.Correctors.Multilinear 6s
+OK Shared.Algebra.Codes.ReedMullerDefs 3s
+OK ThreeQueryLCC.FixedVectors.Subspaces 5s
+OK ThreeQueryLCC.Guess.Spectrum 7s
+OK ThreeQueryLCC.Correctors.PolynomialEntries 5s
+OK ThreeQueryLCC.Definitions 6s
+OK ThreeQueryLCC.Correctors.Tame 8s
+OK ThreeQueryLCC.Guess.Registers 8s
+OK Shared.Probability.Duality.Farkas 8s
+OK ThreeQueryLCC.Correctors.Smooth 7s
+OK ThreeQueryLCC.AnyField.Unavoidable 5s
+OK ThreeQueryLCC.Guess.Entropy 7s
+OK ThreeQueryLCC.Linear.RecoverySets 5s
+OK ThreeQueryLCC.Correctors.TreeWeights 4s
+OK ThreeQueryLCC.AnyField.RainbowWalks 3s
+OK ThreeQueryLCC.Correctors.Degrees 9s
+OK ThreeQueryLCC.Guess.Stall 5s
+OK ThreeQueryLCC.AnyField.RandomColors 5s
+OK ThreeQueryLCC.Basic 3s
+OK Shared.Probability.MarkovChain 5s
+OK ThreeQueryLCC.Guess.Balance 7s
+OK ThreeQueryLCC.Guess.Measurement 6s
+OK ThreeQueryLCC.Linear.Potential 6s
+OK Shared.Probability.Measure.Calculus 3s
+OK ThreeQueryLCC.Guess.TraceTest 6s
+OK ThreeQueryLCC.Correctors.HeavyTuples 11s
+OK ThreeQueryLCC.Guess.Count 7s
+OK Shared.Probability.Measure.Product 3s
+OK ThreeQueryLCC.Linear.NormalForm 7s
+OK ThreeQueryLCC.Guess.Guess 4s
+OK ThreeQueryLCC.Correctors.Majorant 4s
+OK ThreeQueryLCC.AnyField.RainbowCycles 8s
+OK Shared.Probability.Measure.Distance 5s
+OK ThreeQueryLCC.Linear.Trades 6s
+OK ThreeQueryLCC.Statements 4s
+OK ThreeQueryLCC.Constructions.Checks 4s
+OK ThreeQueryLCC.Guess.CommonDirection 12s
+OK ThreeQueryLCC.Linear.Process 7s
+OK ThreeQueryLCC.Correctors.TwoTrees 8s
+OK ThreeQueryLCC.FixedVectors.Directions 5s
+OK ThreeQueryLCC.AnyField.Reducible 6s
+OK ThreeQueryLCC.AnyField.Lopsided 6s
+OK ThreeQueryLCC.AnyField.CountingMonomials 5s
+OK ThreeQueryLCC.Constructions.Repeat 3s
+OK ThreeQueryLCC.Coins 4s
+OK ThreeQueryLCC.FixedVectors.Rounds 7s
+OK ThreeQueryLCC.Constructions.Grid 4s
+OK ThreeQueryLCC.Constructions.Quadratic 3s
+OK ThreeQueryLCC.Linear.FiniteField 7s
+OK ThreeQueryLCC.FixedVectors.Theorem 4s
+OK ThreeQueryLCC.Constructions.ReedMuller 5s
+OK ThreeQueryLCC.AnyField.Monomials 6s
+OK ThreeQueryLCC.Sanity 6s
+OK ThreeQueryLCC.Correctors.CodeBound 9s
+OK ThreeQueryLCC.AnyField.Theorem 6s
+OK ThreeQueryLCC.Constructions.Tight 12s
+OK ThreeQueryLCC.Correctors.SmoothBound 7s
+OK ThreeQueryLCC.Correctors.Odd 4s
+OK ThreeQueryLCC.Correctors.ThreeQueries 3s
+OK ThreeQueryLCC.Correctors.Even 5s
+OK ThreeQueryLCC.Corollaries 4s
+OK ThreeQueryLCC.Correctors.ManyQueries 3s
+OK ThreeQueryLCC.Main 2s
+built 142 of 142 modules
+OK Shared.Algebra.Hamming 3s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.Algebra.Codes.Defs 2s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Algebra.Codes.ReedMullerDefs 2s
+OK ThreeQueryLCC.Definitions 2s
+OK ThreeQueryLCC.Statements 2s
+built 8 of 8 modules
+TRUSTED 2 files, 158 lines
+LIBRARY 6 files, 518 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS ThreeQueryLCC.threeQueryBound : ThreeQueryLCC.ThreeQueryBound (893 declarations replayed)
+PASS ThreeQueryLCC.threeQueryLength : ThreeQueryLCC.ThreeQueryLength (4 declarations replayed)
+PASS ThreeQueryLCC.finiteFieldBound : ThreeQueryLCC.FiniteFieldBound (323 declarations replayed)
+PASS ThreeQueryLCC.anyFieldBound : ThreeQueryLCC.AnyFieldBound (169 declarations replayed)
+PASS ThreeQueryLCC.codesOverEveryField : ThreeQueryLCC.CodesOverEveryField (47 declarations replayed)
+PASS ThreeQueryLCC.reedMullerIsCorrectable : ThreeQueryLCC.ReedMullerIsCorrectable (45 declarations replayed)
+PASS ThreeQueryLCC.reedMullerIsOptimal : ThreeQueryLCC.ReedMullerIsOptimal (16 declarations replayed)
+PASS ThreeQueryLCC.finiteFieldBoundIsTight : ThreeQueryLCC.FiniteFieldBoundIsTight (44 declarations replayed)
+PASS ThreeQueryLCC.threeQueryBoundIsTight : ThreeQueryLCC.ThreeQueryBoundIsTight (3 declarations replayed)
+PASS ThreeQueryLCC.manyQueryBound : ThreeQueryLCC.ManyQueryBound (54 declarations replayed)
+PASS ThreeQueryLCC.manyQueryLinearBound : ThreeQueryLCC.ManyQueryLinearBound (8 declarations replayed)
+PASS ThreeQueryLCC.anyCoinsWillDo : ThreeQueryLCC.AnyCoinsWillDo (12 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsLCC.exists_recovery_sets (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsLCC.exists_normal_form [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Linear.le_potential_addColumn [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Linear.confusion_le_blur [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Linear.exists_summand [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.HasTriples.finrank_le_of_binary [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.HasTriples.finrank_le_of_finite [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Realization.noise_eq [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsQuadratic.average [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsQuadratic.const_mul [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsQuadratic.mul_const [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsQuadratic.transpose [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsQuadratic.mul [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsQuadratic.pow [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Correctors.Readable.isQuadratic [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Correctors.isSmooth_of_isLCC [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Correctors.HasFixedVectors.bits_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Correctors.smoothBound_odd [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Correctors.smoothBound_even [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Guess.path_sub_le_gain [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Guess.exists_guess [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.exists_common_direction [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.FixedVectors.exists_large_trace [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.FixedVectors.compression [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.few_fixed_vectors [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.AnyField.dim_le_of_hasTriples [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.AnyField.dim_le_of_reducible [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.AnyField.rainbow_cycles [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.AnyField.Unavoidable.linkedPair [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.AnyField.exists_reducible [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.AnyField.Cyclic.not_isAcyclic [10 declarations outside the trusted modules] (62 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.Constructions.exists_quadraticCodes [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsLCC.rename (0 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsLCC.eq_of_close (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.isLCC_guessing (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.not_isLCC_univ (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsLCC.subsingleton (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.bits_univ (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.beatsGuessing_real (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.four_queries_store_more (2 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.exists_real_code (3 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.hasTriples_plane [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.not_hasTriples_basis [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.isQuadratic_of_card [7 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ThreeQueryLCC.IsQuadratic.eq_of_zero [7 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 88ba07243244c0f6 passed

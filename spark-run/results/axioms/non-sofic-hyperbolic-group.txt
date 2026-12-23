@@ -1,0 +1,179 @@
+# lean exit status 0
+# theorems asked: 26
+'HyperbolicNonsofic.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.MainTheorem : Prop :=
+∃ Γ x ζ, HyperbolicNonsofic.IsCounterexample Γ ζ
+'HyperbolicNonsofic.neither_residually_finite_nor_sofic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.NeitherResiduallyFiniteNorSofic : Prop :=
+∃ Γ x,
+  HyperbolicNonsofic.WordHyperbolic Γ ∧
+    ¬Group.ResiduallyFinite Γ ∧
+      ¬HyperbolicNonsofic.Sofic Γ ∧
+        Group.IsFinitelyPresented Γ ∧ ∀ (H : Subgroup Γ), H.FiniteIndex → ¬HyperbolicNonsofic.TorsionFree ↥H
+'HyperbolicNonsofic.no_finite_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.NoFiniteQuotients : Prop :=
+∃ Γ x, HyperbolicNonsofic.WordHyperbolic Γ ∧ Infinite Γ ∧ ∀ (F : Type) [inst : Group F] [Finite F] (f : Γ →* F), f = 1
+'HyperbolicNonsofic.covers_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.CoversTheorem : Prop :=
+∃ V x x X φ,
+  X.skeleton.Connected ∧ X.HasDimension 2 ∧ X.HasLocallyCATMinusOneMetric ∧ X.FarFromCoboundariesOnCovers φ (1 / 9)
+'HyperbolicNonsofic.choices_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.ChoicesExist : Prop :=
+(∃ I, HyperbolicNonsofic.IsHalf I) ∧ ∃ T, HyperbolicNonsofic.IsSpanningTree T
+'HyperbolicNonsofic.the_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.TheGroup : Prop :=
+∀ (I : Finset HyperbolicNonsofic.K) (T : SimpleGraph HyperbolicNonsofic.Vertex),
+  HyperbolicNonsofic.IsHalf I →
+    HyperbolicNonsofic.IsSpanningTree T →
+      HyperbolicNonsofic.IsCounterexample (HyperbolicNonsofic.E I T) (HyperbolicNonsofic.ζ I T)
+'HyperbolicNonsofic.the_group_is_not_residually_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.TheGroupIsNotResiduallyFinite : Prop :=
+∀ (I : Finset HyperbolicNonsofic.K) (T : SimpleGraph HyperbolicNonsofic.Vertex),
+  HyperbolicNonsofic.IsHalf I →
+    HyperbolicNonsofic.IsSpanningTree T →
+      ¬Group.ResiduallyFinite (HyperbolicNonsofic.E I T) ∧
+        Group.IsFinitelyPresented (HyperbolicNonsofic.E I T) ∧
+          ∀ (H : Subgroup (HyperbolicNonsofic.E I T)), H.FiniteIndex → ¬HyperbolicNonsofic.TorsionFree ↥H
+'HyperbolicNonsofic.the_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.TheComplex : Prop :=
+HyperbolicNonsofic.X.triangles.ncard = 2 ^ 112 ∧
+  HyperbolicNonsofic.X.skeleton.Connected ∧
+    HyperbolicNonsofic.X.HasDimension 2 ∧
+      HyperbolicNonsofic.X.HasLocallyCATMinusOneMetric ∧
+        ∀ (I : Finset HyperbolicNonsofic.K),
+          HyperbolicNonsofic.IsHalf I →
+            HyperbolicNonsofic.X.FarFromCoboundariesOnCovers (HyperbolicNonsofic.cochain I) (1 / 9)
+'HyperbolicNonsofic.nearly_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.NearlySharp : Prop :=
+∀ (I : Finset HyperbolicNonsofic.K),
+  HyperbolicNonsofic.IsHalf I → ¬HyperbolicNonsofic.X.FarFromCoboundariesOnCovers (HyperbolicNonsofic.cochain I) (1 / 8)
+'HyperbolicNonsofic.link_girths' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.LinkGirths : Prop :=
+∀ (v : HyperbolicNonsofic.Vertex),
+  6 ≤ (HyperbolicNonsofic.X.link v).egirth ∧ (v.type = 0 → 8 ≤ (HyperbolicNonsofic.X.link v).egirth)
+'HyperbolicNonsofic.aspherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.Aspherical : Prop :=
+∃ M x p, IsCoveringMap p ∧ Function.Surjective p ∧ ContractibleSpace M
+'HyperbolicNonsofic.fundamental_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.TheFundamentalGroup : Prop :=
+∀ (T : SimpleGraph HyperbolicNonsofic.Vertex),
+  HyperbolicNonsofic.IsSpanningTree T →
+    (∀ (x : ↑HyperbolicNonsofic.X.realization),
+        Nonempty (HyperbolicNonsofic.Λ T ≃* FundamentalGroup (↑HyperbolicNonsofic.X.realization) x)) ∧
+      HyperbolicNonsofic.TorsionFree (HyperbolicNonsofic.Λ T) ∧
+        HyperbolicNonsofic.WordHyperbolic (HyperbolicNonsofic.Λ T)
+'HyperbolicNonsofic.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.Extension : Prop :=
+∀ (I : Finset HyperbolicNonsofic.K) (T : SimpleGraph HyperbolicNonsofic.Vertex),
+  ∃ f,
+    (∀ (e : HyperbolicNonsofic.Edge),
+        f (PresentedGroup.of (HyperbolicNonsofic.E.Generator.γ e)) = PresentedGroup.of e) ∧
+      Function.Surjective ⇑f ∧ ∀ (g : HyperbolicNonsofic.E I T), f g = 1 ↔ g = 1 ∨ g = HyperbolicNonsofic.ζ I T
+'HyperbolicNonsofic.lamps_go_out_at_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.LampsGoOutAtInfinity : Prop :=
+∃ W x Y p f,
+  Infinite W ∧
+    Y.IsCover HyperbolicNonsofic.X p ∧
+      (∀ (y : ↑Y.realization) (v : HyperbolicNonsofic.Vertex), ↑(f y) v = ∑ᶠ (w : W), if p w = v then ↑y w else 0) ∧
+        IsCoveringMap f ∧
+          ContractibleSpace ↑Y.realization ∧
+            HyperbolicNonsofic.IsHyperbolic Y.skeleton ∧
+              (∀ (ψ : Finset W → ZMod 2), ∃ β, Y.mismatches id ψ β = ∅) ∧
+                ∀ (I : Finset HyperbolicNonsofic.K), ∃ β, Y.mismatches p (HyperbolicNonsofic.cochain I) β = ∅
+'HyperbolicNonsofic.dimension_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.DimensionCount : Prop :=
+∀ (I : Finset HyperbolicNonsofic.K),
+  HyperbolicNonsofic.IsHalf I →
+    ∀ (J : Type) [inst : Fintype J] [inst_1 : DecidableEq J] (p : HyperbolicNonsofic.Edge → Equiv.Perm J)
+      (β : HyperbolicNonsofic.Edge → J → ZMod 2),
+      have N := Fintype.card HyperbolicNonsofic.G * Fintype.card J;
+      have M :=
+        ∑ g,
+          {j |
+              (p (HyperbolicNonsofic.edge g 2))
+                  ((p (HyperbolicNonsofic.edge g 1)) ((p (HyperbolicNonsofic.edge g 0)) j)) ≠
+                j}.card;
+      have D :=
+        ∑ g,
+          {j |
+              β (HyperbolicNonsofic.edge g 0) j +
+                    β (HyperbolicNonsofic.edge g 1) ((p (HyperbolicNonsofic.edge g 0)) j) +
+                  β (HyperbolicNonsofic.edge g 2)
+                    ((p (HyperbolicNonsofic.edge g 1)) ((p (HyperbolicNonsofic.edge g 0)) j)) ≠
+                HyperbolicNonsofic.φ I g}.card;
+      119 * N ≤ 1024 * (M + D)
+'HyperbolicNonsofic.approximate_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.ApproximateActions : Prop :=
+∀ (I : Finset HyperbolicNonsofic.K),
+  HyperbolicNonsofic.IsHalf I →
+    ∀ (W : Type) [inst : Fintype W] [inst_1 : DecidableEq W] [Nonempty W] (τ : Equiv.Perm W)
+      (σ : HyperbolicNonsofic.Edge → Equiv.Perm W),
+      have Close := fun a b => 200 * hammingDist ⇑a ⇑b ≤ Fintype.card W;
+      Close (τ ^ 2) 1 →
+        (∀ (e : HyperbolicNonsofic.Edge), Close (τ * σ e) (σ e * τ)) →
+          (∀ (g : HyperbolicNonsofic.G),
+              Close
+                (σ (HyperbolicNonsofic.edge g 0) * σ (HyperbolicNonsofic.edge g 1) * σ (HyperbolicNonsofic.edge g 2))
+                (τ ^ (HyperbolicNonsofic.φ I g).val)) →
+            Fintype.card W < 200 * {w | τ w = w}.card
+'HyperbolicNonsofic.hyperbolic_iff_slim_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.HyperbolicIffSlimTriangles : Prop :=
+∀ (V : Type) (H : SimpleGraph V),
+  H.Connected →
+    (HyperbolicNonsofic.IsHyperbolic H ↔
+      ∃ δ,
+        ∀ (x y z : V) (a : H.Walk x y) (b : H.Walk y z) (c : H.Walk z x),
+          a.length = H.dist x y →
+            b.length = H.dist y z →
+              c.length = H.dist z x → ∀ v ∈ a.support, ∃ w ∈ b.support ++ c.support, H.dist v w ≤ δ)
+'HyperbolicNonsofic.hyperbolic_for_all_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.HyperbolicForAllGenerators : Prop :=
+∀ (Γ : Type) [inst : Group Γ],
+  HyperbolicNonsofic.WordHyperbolic Γ →
+    ∀ (S : Finset Γ), Subgroup.closure ↑S = ⊤ → HyperbolicNonsofic.IsHyperbolic (SimpleGraph.mulCayley ↑S)
+'HyperbolicNonsofic.hyperbolic_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.HyperbolicExamples : Prop :=
+(∀ (n : ℕ), HyperbolicNonsofic.WordHyperbolic (FreeGroup (Fin n))) ∧
+  ¬HyperbolicNonsofic.WordHyperbolic (Multiplicative (ℤ × ℤ))
+'HyperbolicNonsofic.sofic_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.SoficAmplification : Prop :=
+∀ (Γ : Type) [inst : Group Γ],
+  (∀ (F : Finset Γ),
+      ∃ c,
+        0 < c ∧
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ n σ,
+                0 < n ∧
+                  (∀ g ∈ F, ∀ h ∈ F, ↑(hammingDist ⇑(σ g * σ h) ⇑(σ (g * h))) ≤ ε * ↑n) ∧
+                    ∀ g ∈ F, g ≠ 1 → c * ↑n ≤ ↑{w | (σ g) w ≠ w}.card) →
+    HyperbolicNonsofic.Sofic Γ
+'HyperbolicNonsofic.sofic_iff_ultraproduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.SoficIffUltraproduct : Prop :=
+∀ (Γ : Type) [inst : Group Γ],
+  HyperbolicNonsofic.Sofic Γ ↔
+    ∃ ι U n N,
+      ∃ (x : N.Normal),
+        (∀ (σ : (i : ι) → Equiv.Perm (Fin (n i))),
+            σ ∈ N ↔ Filter.Tendsto (fun i => ↑(hammingDist (⇑(σ i)) id) / ↑(n i)) (↑U) (nhds 0)) ∧
+          ∃ f, Function.Injective ⇑f
+'HyperbolicNonsofic.residually_finite_groups_are_sofic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.ResiduallyFiniteGroupsAreSofic : Prop :=
+∀ (Γ : Type) [inst : Group Γ], Group.ResiduallyFinite Γ → HyperbolicNonsofic.Sofic Γ
+'HyperbolicNonsofic.amenable_groups_are_sofic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.AmenableGroupsAreSofic : Prop :=
+∀ (Γ : Type) [inst : Group Γ] [inst_1 : MeasurableSpace Γ] [DiscreteMeasurableSpace Γ],
+  (maxFoelner Γ MeasureTheory.Measure.count).NeBot → HyperbolicNonsofic.Sofic Γ
+'HyperbolicNonsofic.comparison_triangles_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.ComparisonTrianglesExist : Prop :=
+∀ (M : Type) [inst : MetricSpace M] (Δ : HyperbolicNonsofic.MarkedTriangle M), ∃ Δ', Δ.IsComparison Δ'
+'HyperbolicNonsofic.cat_minus_one_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.CATMinusOneExamples : Prop :=
+HyperbolicNonsofic.CATMinusOne UpperHalfPlane ∧ ¬HyperbolicNonsofic.LocallyCATMinusOne ℂ
+'HyperbolicNonsofic.finite_covers_are_simplicial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HyperbolicNonsofic.FiniteCoversAreSimplicial : Prop :=
+∀ (V M : Type) [Fintype V] [inst : DecidableEq V] [inst_1 : TopologicalSpace M] (B : AbstractSimplicialComplex V)
+  (f : M → ↑B.realization),
+  IsCoveringMap f →
+    (∀ (x : ↑B.realization), (f ⁻¹' {x}).Finite) →
+      ∃ W x x_1 Y p e, Y.IsCover B p ∧ ∀ (y : ↑Y.realization) (v : V), ↑(f (e y)) v = ∑ w with p w = v, ↑y w

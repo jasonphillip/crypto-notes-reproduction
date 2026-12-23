@@ -1,0 +1,143 @@
+# 2026-12-23T01:51:32Z  check.py alekhnovich-kem-size-lower-bound  JOBS=4
+OK Shared.Cryptography.OneWay.Sampling 4s
+OK Shared.Cryptography.OneWay.Counting 5s
+OK Shared.Probability.Concentration.HammingBall 5s
+OK Shared.Cryptography.Noise.Elimination 6s
+OK AlekhnovichSize.Definitions 5s
+OK Shared.Cryptography.Noise.Reductions 4s
+OK Shared.Cryptography.OneWay.ListDecoding 6s
+OK AlekhnovichSize.Background.Circuits 6s
+OK AlekhnovichSize.Background.Sparse 4s
+OK Shared.Probability.Concentration.WithoutReplacement 6s
+OK Shared.Cryptography.Noise.Blocks 3s
+OK Shared.Cryptography.OneWay.GoldreichLevin 8s
+OK AlekhnovichSize.Keys.HiddenWord.OneWord 5s
+OK AlekhnovichSize.Size.FewVectors.Near 6s
+OK Shared.Cryptography.Noise.SearchToDecision 6s
+OK AlekhnovichSize.Size.FewVectors.Overlap 6s
+OK AlekhnovichSize.Keys.HiddenWord.Check 5s
+OK Shared.Cryptography.Noise.NormalForm 12s
+OK AlekhnovichSize.Keys.HiddenWord.HardToFind 7s
+OK AlekhnovichSize.Size.FewVectors.FixedWeight 9s
+OK Shared.Algebra.Codes.Krawtchouk 7s
+OK AlekhnovichSize.Tightness.Codes 7s
+OK Shared.Cryptography.Noise.LPN 11s
+OK AlekhnovichSize.Background.Systematic 5s
+OK AlekhnovichSize.Size.FewVectors.NearlyDisjoint 6s
+OK Shared.Probability.Divergence.Pinsker 3s
+OK AlekhnovichSize.Background.Columns 4s
+OK AlekhnovichSize.Keys.EverySparse.Hitting 6s
+OK AlekhnovichSize.Keys.HiddenWord.UsualRule 8s
+OK AlekhnovichSize.Size.FewVectors.Bias 4s
+OK AlekhnovichSize.Statements 4s
+OK AlekhnovichSize.Size.FewVectors.IndependentBits 7s
+OK AlekhnovichSize.Background.Prange 4s
+OK Shared.Probability.Divergence.Binary 4s
+OK AlekhnovichSize.Size.Noise 3s
+OK AlekhnovichSize.Keys.EverySparse.Variance 5s
+OK AlekhnovichSize.Size.Weights 6s
+OK AlekhnovichSize.Tightness.Security 11s
+OK AlekhnovichSize.Tightness.Table 7s
+OK AlekhnovichSize.Keys.HiddenWord 5s
+OK AlekhnovichSize.Size.Recipient.Independence 4s
+OK AlekhnovichSize.Keys.Dual 5s
+OK AlekhnovichSize.Size.FewVectors.Collision 7s
+OK AlekhnovichSize.Keys.EverySparse.Shortening 5s
+OK AlekhnovichSize.Keys.EverySparse.RowSums 5s
+OK AlekhnovichSize.Keys.Weight 4s
+OK AlekhnovichSize.Size.Recipient.Experiment 5s
+OK AlekhnovichSize.Count 16s
+OK AlekhnovichSize.Tightness.Scheme 6s
+OK AlekhnovichSize.Keys.AnyKey.Lighter 4s
+OK AlekhnovichSize.Size.ManyVectors.ParityCheck 5s
+OK AlekhnovichSize.Keys.EverySparse 5s
+OK AlekhnovichSize.Keys.UsualKey.Secrets 7s
+OK AlekhnovichSize.Size.ManyVectors.Planting 5s
+OK AlekhnovichSize.Size.FewVectors.Channel 7s
+OK AlekhnovichSize.Size.Recipient.UniformNoise 4s
+OK AlekhnovichSize.Size.FewVectors.Orders 12s
+OK AlekhnovichSize.Size.FewVectors.SpherePacking 8s
+OK AlekhnovichSize.Tightness 8s
+OK AlekhnovichSize.Keys.AnyKey 6s
+OK AlekhnovichSize.Keys.UsualKey 10s
+OK AlekhnovichSize.Size.FewVectors.Limits 5s
+OK AlekhnovichSize.Size.Recipient.Syndromes 4s
+OK AlekhnovichSize.Size.ManyVectors.Decoder 9s
+OK AlekhnovichSize.Size.FewVectors.Region 5s
+OK AlekhnovichSize.Size.FewVectors.Rate 4s
+OK AlekhnovichSize.Tightness.Example 8s
+OK AlekhnovichSize.Keys 5s
+OK Shared.Cryptography.Noise.Alekhnovich 4s
+OK AlekhnovichSize.LinearTests 4s
+OK AlekhnovichSize.Size.ManyVectors 4s
+OK AlekhnovichSize.Size.FewVectors 3s
+OK AlekhnovichSize.Size.Recipient 4s
+OK AlekhnovichSize.Sanity 5s
+OK AlekhnovichSize.Keys.Example 5s
+OK AlekhnovichSize.LinearTests.Example 5s
+OK AlekhnovichSize.Size 5s
+OK AlekhnovichSize 2s
+built 181 of 181 modules
+OK Shared.Probability.Definitions 3s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Probability.Fourier.Definitions 2s
+OK Shared.Probability.Entropy.Definitions 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.LinearAlgebra.Definitions.Matrices 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK AlekhnovichSize.Definitions 3s
+OK AlekhnovichSize.Statements 3s
+built 11 of 11 modules
+TRUSTED 2 files, 357 lines
+LIBRARY 9 files, 665 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS AlekhnovichSize.size_bound : AlekhnovichSize.SizeBound (2029 declarations replayed)
+PASS AlekhnovichSize.product_bound : AlekhnovichSize.ProductBound (0 declarations replayed)
+PASS AlekhnovichSize.sum_bound : AlekhnovichSize.SumBound (0 declarations replayed)
+PASS AlekhnovichSize.matches_count : AlekhnovichSize.MatchesCount (9 declarations replayed)
+PASS AlekhnovichSize.constants : AlekhnovichSize.Constants (0 declarations replayed)
+PASS AlekhnovichSize.tightness : AlekhnovichSize.Tightness (168 declarations replayed)
+PASS AlekhnovichSize.length_bound : AlekhnovichSize.LengthBound (472 declarations replayed)
+PASS AlekhnovichSize.decoding_necessary : AlekhnovichSize.DecodingNecessary (81 declarations replayed)
+PASS AlekhnovichSize.usual_key_suffices : AlekhnovichSize.UsualKeySuffices (0 declarations replayed)
+PASS AlekhnovichSize.key_hides_sparse_vector : AlekhnovichSize.KeyHidesSparseVector (6 declarations replayed)
+PASS AlekhnovichSize.any_key : AlekhnovichSize.AnyKey (2 declarations replayed)
+PASS AlekhnovichSize.linear_tests : AlekhnovichSize.LinearTests (34 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Exchange.sharedBits_eq [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.resistsPrange [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.ResistsPrange.le_spread [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.eventually_spread [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.pr_fixedWeight_mem_le (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.FewVectors.abs_bias_fixedWeight_le (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.eventually_uniform_noise [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Cryptography.syndrome_pseudorandom_of_search [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.AlekhnovichKEM.Fits.realAgreement_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.FewVectors.Family.exists_scales [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.FewVectors.Regime.likeChannel [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.eventually_decodes [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.every_sparse_vector (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.OneBitScheme.Secure.many_errors [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.OneBitScheme.Secure.error_hard [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.OneBitScheme.Secure.word_hard [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Tightness.exists_few_vectors (2 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Tightness.exists_almost_never_fails (16 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Tightness.exists_many_vectors (14 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Tightness.unlimited_time_beats_count (6 declarations replayed)
+PROOF-ONLY AlekhnovichSize.UsualKey.quadratic_length_suffices (23 declarations replayed)
+PROOF-ONLY AlekhnovichSize.LinearTests.quadratic_length_suffices (9 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.unlimited_time_decodes (2 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.blind_guess_fails (1 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.infinitelyOften_iff [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.monotonic_hides [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.monotonic_decoding [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.clearKEM_insecure [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.silentKEM_fails [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.zeroKey_insecure [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY AlekhnovichSize.Sanity.lt_sizeConstant (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 7e00ea4eaa49ed56 passed

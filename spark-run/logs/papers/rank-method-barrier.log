@@ -1,0 +1,155 @@
+# 2026-12-23T01:51:12Z  check.py rank-method-barrier  JOBS=4
+OK Shared.LinearAlgebra.Blocks 3s
+OK RankBarrier.Background.RationalFunctions 4s
+OK Shared.Complexity.Definitions.ArithCircuit 5s
+OK Shared.Algebra.MvPolynomial.Dimension 7s
+OK Shared.LinearAlgebra.RankBlocks 4s
+OK Shared.LinearAlgebra.Determinant 4s
+OK RankBarrier.Definitions 3s
+OK Shared.Algebra.Primes.Lucas 4s
+OK RankBarrier.Background.Generic 4s
+OK RankBarrier.Background.Subspaces 5s
+OK RankBarrier.Statements 3s
+OK RankBarrier.Background.HasseDerivatives 9s
+OK RankBarrier.Tools.Flanders 4s
+OK RankBarrier.Background.Monomials 4s
+OK RankBarrier.Tools.Compression 4s
+OK RankBarrier.Amplification.Exponents 8s
+OK RankBarrier.Amplification.DerivativeSpans 6s
+OK RankBarrier.Background.PolynomialMaps 4s
+OK RankBarrier.Amplification.LimitGraph 7s
+OK RankBarrier.Amplification.MixedDerivatives 6s
+OK RankBarrier.Tools.TwoOrders 7s
+OK RankBarrier.Tools.RankRatio 13s
+OK RankBarrier.Restricted.Words 5s
+OK RankBarrier.Tools.LinearMaps 4s
+OK RankBarrier.Limits.Parameters 4s
+OK RankBarrier.Circuits.Tuples 9s
+OK RankBarrier.Amplification.GenericLine 11s
+OK RankBarrier.Limits.Grid 4s
+OK RankBarrier.Amplification.Extension 6s
+OK RankBarrier.Circuits.Building 6s
+OK RankBarrier.Restricted.Products 9s
+OK RankBarrier.Programs.Algebra 6s
+OK RankBarrier.Amplification.Derivatives 10s
+OK RankBarrier.Programs.ColumnRow 11s
+OK RankBarrier.Circuits.OneProduct 7s
+OK RankBarrier.Limits.MatrixRoot 5s
+OK RankBarrier.Circuits.Halving 4s
+OK RankBarrier.Tools.PolyMatrix 4s
+OK RankBarrier.Amplification.Progress 8s
+OK RankBarrier.Limits.TinyGap 4s
+OK RankBarrier.Amplification 5s
+OK Shared.LinearAlgebra.BlockDeterminant 7s
+OK RankBarrier.Circuits.Formulas 4s
+OK RankBarrier.Circuits.Sharing 11s
+OK RankBarrier.Limits.Lists 4s
+OK RankBarrier.Programs 5s
+OK RankBarrier.Circuits.DepthFour 5s
+OK RankBarrier.Limits.FiniteFields 6s
+OK RankBarrier.Limits.Descent 5s
+OK RankBarrier.Restricted.Recursion 12s
+OK RankBarrier.Limits.Sharp 4s
+OK RankBarrier.Limits.Programs 4s
+OK RankBarrier.Circuits 3s
+OK RankBarrier.Permanent 6s
+OK RankBarrier.Restricted.Size 6s
+OK RankBarrier.Limits.Width 4s
+OK RankBarrier.Circuits.Simulation 4s
+OK RankBarrier.Restricted.Models 4s
+OK Shared.Algebra.MvPolynomial.Derivative 6s
+OK RankBarrier.Limits.Size 6s
+OK RankBarrier.Restricted 5s
+OK RankBarrier.Circuits.Inhomogeneous 5s
+OK RankBarrier.Limits.Circuits 8s
+OK RankBarrier.Introduction 6s
+OK RankBarrier.Limits.Restricted 8s
+OK RankBarrier.Limits 6s
+OK RankBarrier.Sanity 9s
+OK RankBarrier.FrontPage 6s
+OK RankBarrier 2s
+built 93 of 93 modules
+OK Shared.Algebra.MvPolynomial.Defs 2s
+OK Shared.Complexity.Definitions.ArithCircuit 4s
+OK RankBarrier.Definitions 4s
+OK RankBarrier.Statements 4s
+built 4 of 4 modules
+TRUSTED 2 files, 474 lines
+LIBRARY 2 files, 88 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS RankBarrier.ninety_nine_percent : RankBarrier.Statements.NinetyNinePercent (827 declarations replayed)
+PASS RankBarrier.all_polynomials : RankBarrier.Statements.AllPolynomials (0 declarations replayed)
+PASS RankBarrier.all_polynomials_determinant : RankBarrier.Statements.AllPolynomialsDeterminant (144 declarations replayed)
+PASS RankBarrier.forty_nine_percent_modulo_two : RankBarrier.Statements.FortyNinePercentModuloTwo (484 declarations replayed)
+PASS RankBarrier.half_modulo_two : RankBarrier.Statements.HalfModuloTwo (26 declarations replayed)
+PASS RankBarrier.column_times_row : RankBarrier.Statements.ColumnTimesRow (12 declarations replayed)
+PASS RankBarrier.one_product : RankBarrier.Statements.OneProduct (3 declarations replayed)
+PASS RankBarrier.one_product_any_target : RankBarrier.Statements.OneProductAnyTarget (2 declarations replayed)
+PASS RankBarrier.programs : RankBarrier.Statements.Programs (3 declarations replayed)
+PASS RankBarrier.circuit_and_determinant : RankBarrier.Statements.CircuitAndDeterminant (0 declarations replayed)
+PASS RankBarrier.adding_ranks : RankBarrier.Statements.AddingRanks (3 declarations replayed)
+PASS RankBarrier.permanent : RankBarrier.Statements.Permanent (6 declarations replayed)
+PASS RankBarrier.no_superpolynomial_bound : RankBarrier.Statements.NoSuperpolynomialBound (23 declarations replayed)
+PASS RankBarrier.no_superpolynomial_determinant : RankBarrier.Statements.NoSuperpolynomialDeterminant (2 declarations replayed)
+PASS RankBarrier.no_bound_that_lifts : RankBarrier.Statements.NoBoundThatLifts (35 declarations replayed)
+PASS RankBarrier.one_third : RankBarrier.Statements.OneThird (0 declarations replayed)
+PASS RankBarrier.amplification : RankBarrier.Statements.Amplification (0 declarations replayed)
+PASS RankBarrier.circuits : RankBarrier.Statements.Circuits (0 declarations replayed)
+PASS RankBarrier.formulas : RankBarrier.Statements.Formulas (43 declarations replayed)
+PASS RankBarrier.depth_four : RankBarrier.Statements.DepthFour (0 declarations replayed)
+PASS RankBarrier.restricted_circuits : RankBarrier.Statements.RestrictedCircuits (0 declarations replayed)
+PASS RankBarrier.high_degree_or_tiny_gap : RankBarrier.Statements.HighDegreeOrTinyGap (41 declarations replayed)
+PASS RankBarrier.width_must_grow : RankBarrier.Statements.WidthMustGrow (18 declarations replayed)
+PASS RankBarrier.size_must_grow : RankBarrier.Statements.SizeMustGrow (17 declarations replayed)
+PASS RankBarrier.lists : RankBarrier.Statements.Lists (26 declarations replayed)
+PASS RankBarrier.vanishing_at_point : RankBarrier.Statements.VanishingAtPoint (3 declarations replayed)
+PASS RankBarrier.random_program : RankBarrier.Statements.RandomProgram (2 declarations replayed)
+PASS RankBarrier.random_parameters : RankBarrier.Statements.RandomParameters (2 declarations replayed)
+PASS RankBarrier.finite_fields : RankBarrier.Statements.FiniteFields (0 declarations replayed)
+PASS RankBarrier.finite_fields_sharp : RankBarrier.Statements.FiniteFieldsSharp (0 declarations replayed)
+PASS RankBarrier.finite_fields_sharp_for_circuits : RankBarrier.Statements.FiniteFieldsSharpForCircuits (2 declarations replayed)
+PROOF-ONLY RankBarrier.mem_sums_iff (2 declarations replayed)
+PROOF-ONLY RankBarrier.exists_algEquiv_freeAlgebra (1 declarations replayed)
+PROOF-ONLY RankBarrier.exists_polyMatrix_of_linear (0 declarations replayed)
+PROOF-ONLY RankBarrier.HasProgram.isHomogeneous (0 declarations replayed)
+PROOF-ONLY RankBarrier.HasProgram.exists_det (0 declarations replayed)
+PROOF-ONLY RankBarrier.HasCircuit.totalDegree_le (10 declarations replayed)
+PROOF-ONLY RankBarrier.HasMultilinearCircuit.isMultilinear (10 declarations replayed)
+PROOF-ONLY RankBarrier.HasFormula.computes_form (1 declarations replayed)
+PROOF-ONLY RankBarrier.HasFormula.hasHomogeneousCircuit (4 declarations replayed)
+PROOF-ONLY RankBarrier.hasDepthFour_iff (3 declarations replayed)
+PROOF-ONLY RankBarrier.HasDepthFour.more_factors (1 declarations replayed)
+PROOF-ONLY RankBarrier.exists_hard (10 declarations replayed)
+PROOF-ONLY RankBarrier.exists_hard_form (3 declarations replayed)
+PROOF-ONLY RankBarrier.exists_hard_depthFour (14 declarations replayed)
+PROOF-ONLY RankBarrier.barrier_iff_not_excludes (1 declarations replayed)
+PROOF-ONLY RankBarrier.nisan (4 declarations replayed)
+PROOF-ONLY RankBarrier.nisan_excludes_programs (3 declarations replayed)
+PROOF-ONLY RankBarrier.hessian (1 declarations replayed)
+PROOF-ONLY RankBarrier.excludes_example (4 declarations replayed)
+PROOF-ONLY RankBarrier.exists_rank_add_rank_le (0 declarations replayed)
+PROOF-ONLY RankBarrier.flanders (0 declarations replayed)
+PROOF-ONLY RankBarrier.exists_splitting [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.two_orders [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.Splitting.exchange [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.Splitting.move [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.RankRatioLE.image (0 declarations replayed)
+PROOF-ONLY RankBarrier.RankRatioLE.image2 (0 declarations replayed)
+PROOF-ONLY RankBarrier.RankRatioLE.sums [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.rankRatio_column_row [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.small_exponents_le_of_large_char [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.small_exponents_le_of_pos_char [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.RankRatioLE.extension [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.rankRatio_tuple_products [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.Slots.rankRatioLE_outputs [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.Slots.derives_output [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.RecursionDesign.isEasyCone [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.rankRatioLE_wordProducts [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.IsPolyMap.le_average_rank [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.eventually_equations_sweep [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RankBarrier.VariesSlowly.exists_contains_derivatives [11 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 4b88bfde1e0331e0 passed

@@ -1,0 +1,141 @@
+# 2026-12-23T01:50:32Z  check.py dual-distance-not-sufficient  JOBS=4
+OK DualDistance.Background.SquareField 3s
+OK DualDistance.Definitions 3s
+OK Shared.Algebra.MvPolynomial.Nullstellensatz 3s
+OK DualDistance.Background.Filtration 4s
+OK DualDistance.Background.InformationSets 3s
+OK DualDistance.Interpolation.Curve 3s
+OK DualDistance.Expander.Draw.Excess 4s
+OK Shared.Algebra.MvPolynomial.FiniteField 4s
+OK DualDistance.Background.ParityChecks 3s
+OK DualDistance.Interpolation.Weights 3s
+OK DualDistance.Expander.SitesAndHubs 3s
+OK DualDistance.Expander.Graph.Series 5s
+OK DualDistance.Interpolation.Zeros 3s
+OK DualDistance.Expander.Graph.Skew 3s
+OK DualDistance.Expander.Graph.Flow 3s
+OK Shared.LinearAlgebra.RankNormalForm 5s
+OK DualDistance.Explicit.Cosets 3s
+OK DualDistance.Expander.Draw.Model 3s
+OK DualDistance.Interpolation.Sums 5s
+OK DualDistance.Interpolation.Steps 3s
+OK Shared.Algebra.Graphs.Moore 3s
+OK DualDistance.Explicit.Moore 3s
+OK DualDistance.Expander.Graph.Generators 6s
+OK DualDistance.Explicit.Group 7s
+OK DualDistance.Interpolation.Product 8s
+OK DualDistance.Expander.Draw.Moment 7s
+OK Shared.LinearAlgebra.Forms 5s
+OK DualDistance.Explicit.IncidenceGraph 4s
+OK DualDistance.RankTests.Form 4s
+OK DualDistance.Interpolation.Root 4s
+OK DualDistance.Interpolation.Truncation 5s
+OK DualDistance.Expander.Graph.Product 5s
+OK Shared.Algebra.Graphs.ConnectedSets 3s
+OK DualDistance.Expander.Graph.Sites 4s
+OK DualDistance.Explicit.Girth 5s
+OK DualDistance.RankTests.FullRank 4s
+OK Shared.Algebra.MvPolynomial.Leading 6s
+OK DualDistance.Interpolation 6s
+OK DualDistance.Expander.Draw.UnionBound 6s
+OK DualDistance.RankTests.HalfRank 5s
+OK DualDistance.Expander.Graph.Auxiliary 8s
+OK DualDistance.Expander.Draw.Deletion 4s
+OK DualDistance.Statements 3s
+OK DualDistance.Expander.Graph.Size 4s
+OK DualDistance.Explicit.Family 3s
+OK DualDistance.RankTests.Circuits 3s
+OK DualDistance.Explicit.Plane 6s
+OK DualDistance.Expander.Graph.Multipliers 6s
+OK DualDistance.RankTests 3s
+OK DualDistance.Expander.Draw 5s
+OK DualDistance.Expander.Graph.Contraction 5s
+OK DualDistance.Explicit.Algorithm.Listing 5s
+OK DualDistance.Explicit.Algorithm.Numbering 5s
+OK DualDistance.Explicit.Multipliers 5s
+OK DualDistance.Expander.Wiring 3s
+OK DualDistance.Expander.Graph 3s
+OK DualDistance.Expander.Partner 4s
+OK DualDistance.Explicit.Algorithm 4s
+OK DualDistance.Explicit.ShortCheck 5s
+OK DualDistance.Explicit.Test 4s
+OK DualDistance.Consequences.Advantage 4s
+OK DualDistance.Consequences.NearbyRates 8s
+OK DualDistance.Consequences.ExpansionFactor 6s
+OK DualDistance.Explicit 4s
+OK DualDistance.Expander 5s
+OK DualDistance.Sanity 7s
+OK DualDistance.Main 7s
+built 211 of 211 modules
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Algebra.Codes.Defs 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK Shared.Algebra.Graphs.MultigraphDefs 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK DualDistance.Definitions 3s
+OK DualDistance.Statements 3s
+built 16 of 16 modules
+TRUSTED 2 files, 238 lines
+LIBRARY 14 files, 1160 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS DualDistance.rank_at_most_flips : DualDistance.RankAtMostFlips (58 declarations replayed)
+PASS DualDistance.easy_with_large_dual_distance : DualDistance.EasyWithLargeDualDistance (2062 declarations replayed)
+PASS DualDistance.easy_on_expanders : DualDistance.EasyOnExpanders (988 declarations replayed)
+PASS DualDistance.easy_implies_broken : DualDistance.EasyImpliesBroken (52 declarations replayed)
+PASS DualDistance.dual_distance_is_not_enough : DualDistance.DualDistanceIsNotEnough (6 declarations replayed)
+PASS DualDistance.polynomial_expansion_is_not_enough : DualDistance.PolynomialExpansionIsNotEnough (2 declarations replayed)
+PASS DualDistance.not_exponential_in_dual_distance : DualDistance.NotExponentialInDualDistance (26 declarations replayed)
+PASS DualDistance.expansion_is_not_enough : DualDistance.ExpansionIsNotEnough (2 declarations replayed)
+PASS DualDistance.expansion_does_not_hide_the_rate : DualDistance.ExpansionDoesNotHideTheRate (77 declarations replayed)
+PASS DualDistance.linear_dual_distance_is_not_enough : DualDistance.LinearDualDistanceIsNotEnough (22 declarations replayed)
+PASS DualDistance.expansion_gives_dual_distance : DualDistance.ExpansionGivesDualDistance (0 declarations replayed)
+PASS DualDistance.expansion_is_nearly_optimal : DualDistance.ExpansionIsNearlyOptimal (12 declarations replayed)
+PASS DualDistance.expanders_with_multipliers : DualDistance.ExpandersWithMultipliers (0 declarations replayed)
+PROOF-ONLY DualDistance.System.IsRankTest.syndromeRank_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.ex_syndromeRank_le_ex_binomial [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.hasCirc_rank_syndrome (0 declarations replayed)
+PROOF-ONLY DualDistance.HeavyOnBlocks.kernelMoment_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Curve.card [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Curve.card_zeros_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Curve.sum_eq_zero [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Curve.exists_polynomial [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Steps.interpolate [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.noShortCycle [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.dualDistanceAtLeast [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.size_bounds [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.le_dim_planeMultipliers [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.le_dim_lowWeight [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.System.exists_expanding [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.polynomiallyExpanding [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.exists_short_check [33 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.not_linearDualDistance [34 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY DualDistance.exists_siteGraph [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Skew.exists_series [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.SiteGraph.ContractsSmallSets.nonempty_wiring [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.NearbyRatesHard.weaklyHard (0 declarations replayed)
+PROOF-ONLY DualDistance.System.dualDistanceAtLeast_iff_dual (10 declarations replayed)
+PROOF-ONLY DualDistance.System.not_dualDistanceAtLeast_two (1 declarations replayed)
+PROOF-ONLY DualDistance.weaklyHard_half (2 declarations replayed)
+PROOF-ONLY DualDistance.exponentiallyHard_half (1 declarations replayed)
+PROOF-ONLY DualDistance.not_easy_of_half_lt (1 declarations replayed)
+PROOF-ONLY DualDistance.weaklyHard_of_independent (17 declarations replayed)
+PROOF-ONLY DualDistance.not_easy_of_independent (1 declarations replayed)
+PROOF-ONLY DualDistance.exists_weaklyHard (43 declarations replayed)
+PROOF-ONLY DualDistance.not_polynomiallyExpanding (3 declarations replayed)
+PROOF-ONLY DualDistance.not_linearlyExpanding (2 declarations replayed)
+PROOF-ONLY DualDistance.exists_squareField [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DualDistance.Explicit.nonempty_unrolled [32 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main afc3375b64f8b9e6 passed

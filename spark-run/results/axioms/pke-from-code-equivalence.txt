@@ -1,0 +1,284 @@
+# lean exit status 0
+# theorems asked: 30
+'EquivalenceEncryption.security_equals_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.SecurityEqualsHardness : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : ℕ → EquivalenceEncryption.OddPrime),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    EquivalenceEncryption.LargePrimes p →
+      ∃ E,
+        EquivalenceEncryption.IsImplementation G E ∧
+          EquivalenceEncryption.Correct E ∧
+            ∀ (𝓜 : EquivalenceEncryption.Model), EquivalenceEncryption.Secure 𝓜 E ↔ EquivalenceEncryption.Hard 𝓜 G p
+'EquivalenceEncryption.every_implementation_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.EveryImplementationWorks : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : ℕ → EquivalenceEncryption.OddPrime),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    EquivalenceEncryption.LargePrimes p →
+      ∀ (E : EquivalenceEncryption.Schemes p),
+        EquivalenceEncryption.IsImplementation G E →
+          EquivalenceEncryption.Correct E ∧
+            ∀ (𝓜 : EquivalenceEncryption.Model), EquivalenceEncryption.Secure 𝓜 E ↔ EquivalenceEncryption.Hard 𝓜 G p
+'EquivalenceEncryption.noise_is_band_limited' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.NoiseIsBandLimited : Prop :=
+∀ (p : EquivalenceEncryption.OddPrime) (B : ℕ),
+  4 ≤ B →
+    2 * B < p.val →
+      have transform := fun a => ∑ y, ↑(EquivalenceEncryption.χ B y) * ZMod.stdAddChar (↑a * y);
+      (∀ (y : EquivalenceEncryption.𝔽 p),
+          (EquivalenceEncryption.noise p B).mass y = EquivalenceEncryption.χ B y ∧
+            EquivalenceEncryption.χ B (-y) = EquivalenceEncryption.χ B y ∧ EquivalenceEncryption.χ B y ≤ ↑B / ↑p.val) ∧
+        (∀ (a : ℤ), transform a ≠ 0 → ∃ b, |b| < ↑B ∧ ↑a = ↑b) ∧
+          transform 1 = ↑(Real.cos (Real.pi / (↑B + 1))) ∧ ∀ (a : ℤ), 1 - 5 * ↑a ^ 2 / ↑B ^ 2 ≤ (transform a).re
+'EquivalenceEncryption.any_solution_decrypts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.AnySolutionDecrypts : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n B : ℕ)
+  (I : EquivalenceEncryption.Instance p n) (M : EquivalenceEncryption.Table p n),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    4 ≤ B →
+      2 * B < p.val →
+        EquivalenceEncryption.SelfDual I.1 →
+          EquivalenceEncryption.Solves G I M →
+            ∀ (bit : Bool),
+              (((EquivalenceEncryption.tableFor B I bit).iid (Fin (EquivalenceEncryption.tableCount n B))).pr fun U =>
+                  EquivalenceEncryption.MayDecryptTo B M U !bit) ≤
+                Real.exp (-↑n)
+'EquivalenceEncryption.noise_and_codes_can_be_sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.NoiseAndCodesCanBeSampled : Prop :=
+(EquivalenceEncryption.NearlySamplable fun s => EquivalenceEncryption.noise s.p s.B) ∧
+  EquivalenceEncryption.NearlySamplable fun a => EquivalenceEncryption.uniformSelfDual a.1 (4 * a.2)
+'EquivalenceEncryption.most_codes_are_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.MostCodesAreRigid : Prop :=
+∀ (p : EquivalenceEncryption.OddPrime) (n B : ℕ),
+  4 ∣ n →
+    24 ≤ n →
+      1 ≤ B →
+        (16 * B + 4) ^ 4 ≤ p.val →
+          ((EquivalenceEncryption.uniformSelfDual p n).pr fun x => ¬EquivalenceEncryption.Rigid B x) ≤
+              8 * ↑n ^ 7 * (16 * ↑B + 4) ^ 22 * (√3 / 4) ^ n ∧
+            (2 ^ 11 ≤ n →
+              B ≤ n →
+                ((EquivalenceEncryption.uniformSelfDual p n).pr fun x => ¬EquivalenceEncryption.Rigid B x) ≤ 1 / 2 ^ n)
+'EquivalenceEncryption.small_relations_are_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.SmallRelationsAreMultiples : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n B : ℕ)
+  (I : EquivalenceEncryption.Instance p n) (M : EquivalenceEncryption.Table p n),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    EquivalenceEncryption.Rigid B I.1 →
+      EquivalenceEncryption.Solves G I M →
+        ∀ (X : Matrix (Fin n) (Fin n) ℤ),
+          (∀ (i j : Fin n), |X i j| ≤ ↑B) →
+            EquivalenceEncryption.imageCode I.1 (X.map Int.cast) ≤ I.2 → ∃ a, X.map Int.cast = a • M
+'EquivalenceEncryption.only_the_secret_sum_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.OnlyTheSecretSumSurvives : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n B : ℕ)
+  (I : EquivalenceEncryption.Instance p n) (M : EquivalenceEncryption.Table p n),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    4 ≤ B →
+      2 * B < p.val →
+        EquivalenceEncryption.SelfDual I.1 →
+          EquivalenceEncryption.Rigid B I.1 →
+            EquivalenceEncryption.Solves G I M →
+              EquivalenceEncryption.noisyTable B I =
+                ((EquivalenceEncryption.noise p B).iid (Fin n)).bind fun e =>
+                  (unif (EquivalenceEncryption.Table p n)).cond fun U =>
+                    EquivalenceEncryption.weightedSum M U = ∑ i, e i
+'EquivalenceEncryption.overwriting_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.OverwritingCells : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n B : ℕ)
+  (I : EquivalenceEncryption.Instance p n) (M : EquivalenceEncryption.Table p n),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    4 ≤ B →
+      2 * B < p.val →
+        EquivalenceEncryption.SelfDual I.1 →
+          EquivalenceEncryption.Rigid B I.1 →
+            EquivalenceEncryption.Solves G I M →
+              ∀ (Z : Finset (Fin n × Fin n)),
+                (EquivalenceEncryption.noisyTable B I).bind (EquivalenceEncryption.overwrite Z) =
+                  if ∀ z ∈ Z, M z.1 z.2 = 0 then EquivalenceEncryption.noisyTable B I
+                  else unif (EquivalenceEncryption.Table p n)
+'EquivalenceEncryption.diagonal_symmetries_are_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.DiagonalSymmetriesAreScalar : Prop :=
+∀ (p : EquivalenceEncryption.OddPrime) (n B : ℕ) (C : EquivalenceEncryption.Code p n),
+  1 ≤ B →
+    EquivalenceEncryption.Rigid B C →
+      ∀ (d : Fin n → EquivalenceEncryption.𝔽 p),
+        EquivalenceEncryption.imageCode C (Matrix.diagonal d) ≤ C → ∀ (i j : Fin n), d i = d j
+'EquivalenceEncryption.attacker_gives_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.AttackerGivesSolver : Prop :=
+∃ solve,
+  (Cryptography.Efficient fun a => solve a.1 a.2) ∧
+    ∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n B t : ℕ),
+      G ≠ EquivalenceEncryption.Symmetry.monomial →
+        4 ∣ n →
+          2 ^ 11 ≤ n →
+            4 ≤ B →
+              B ≤ n →
+                (16 * B + 4) ^ 4 ≤ p.val →
+                  ∀
+                    (A :
+                      EquivalenceEncryption.Instance p n →
+                        EquivalenceEncryption.Strategy (EquivalenceEncryption.Ciphertext p n t))
+                    (ε : ℚ) (q : ℕ),
+                    0 < ε →
+                      ↑ε ≤
+                          EquivalenceEncryption.cpaAdvantage (EquivalenceEncryption.randomInstance G p n)
+                            (EquivalenceEncryption.encrypt B t) A →
+                        32 * Real.log (4 * ↑n ^ 2) / ↑ε ^ 2 ≤ ↑q →
+                          ↑ε / 4 - 1 / 2 ^ n ≤
+                            EquivalenceEncryption.success G fun I =>
+                              (EquivalenceEncryption.testResults B q I (A I)).map fun results =>
+                                solve p n ({ val := ε }, I, results)
+'EquivalenceEncryption.challenges_can_be_sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.ChallengesCanBeSampled : Prop :=
+EquivalenceEncryption.NearlyPPT fun s x =>
+  match x with
+  | (I, Z, m) => EquivalenceEncryption.encryptOverwritten s.B s.t I Z m
+'EquivalenceEncryption.size_of_a_ciphertext' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.SizeOfACiphertext : Prop :=
+(∀ (n B : ℕ), 1 ≤ B → 128 * n ≤ EquivalenceEncryption.tableCount n B) ∧
+  (∀ (p : EquivalenceEncryption.OddPrime) (n : ℕ),
+      2 ^ 11 ≤ n →
+        2 ^ 23 * n ^ 2 ≤ p.val → EquivalenceEncryption.tableCount n (EquivalenceEncryption.entryBound p n) = 128 * n) ∧
+    (∀ (p : EquivalenceEncryption.OddPrime) (n B : ℕ),
+        1 ≤ B → (16 * B + 4) ^ 4 ≤ p.val → p.val ≤ n ^ 2 → 2 ^ 5000 * n ≤ EquivalenceEncryption.tableCount n B) ∧
+      ∀ (p : EquivalenceEncryption.OddPrime) (n : ℕ),
+        10 ≤ n →
+          4 ≤ EquivalenceEncryption.entryBound p n →
+            2560 * ↑n / √↑p.val ≤ ↑(EquivalenceEncryption.biasExponent n (EquivalenceEncryption.entryBound p n)) ∧
+              ↑(EquivalenceEncryption.biasExponent n (EquivalenceEncryption.entryBound p n)) ≤ 1 + 4410 * ↑n / √↑p.val
+'EquivalenceEncryption.small_primes_have_no_rigid_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.SmallPrimesHaveNoRigidCodes : Prop :=
+∀ (p : EquivalenceEncryption.OddPrime) (n B : ℕ) (C : EquivalenceEncryption.Code p n),
+  0 < n → ↑p.val < ↑B ^ (4 * (1 - 1 / ↑n ^ 2)) → EquivalenceEncryption.SelfDual C → ¬EquivalenceEncryption.Rigid B C
+'EquivalenceEncryption.reductions_among_the_problems' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.ReductionsAmongTheProblems : Prop :=
+EquivalenceEncryption.ReducesTo EquivalenceEncryption.Symmetry.permutation EquivalenceEncryption.Symmetry.signed ∧
+  EquivalenceEncryption.ReducesTo EquivalenceEncryption.Symmetry.monomial EquivalenceEncryption.Symmetry.signed ∧
+    EquivalenceEncryption.ReducesTo EquivalenceEncryption.Symmetry.signed EquivalenceEncryption.Symmetry.monomial
+'EquivalenceEncryption.any_hard_problem_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.AnyHardProblemSuffices : Prop :=
+∀ (p : ℕ → EquivalenceEncryption.OddPrime),
+  EquivalenceEncryption.LargePrimes p →
+    ∀ (E : EquivalenceEncryption.Schemes p),
+      EquivalenceEncryption.IsImplementation EquivalenceEncryption.Symmetry.signed E →
+        ∀ (𝓜 : EquivalenceEncryption.Model) (G : EquivalenceEncryption.Symmetry),
+          EquivalenceEncryption.Hard 𝓜 G p → EquivalenceEncryption.Secure 𝓜 E
+'EquivalenceEncryption.large_primes_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.LargePrimesExist : Prop :=
+∀ (c : ℕ),
+  0 < c →
+    ∃ p,
+      EquivalenceEncryption.LargePrimes p ∧
+        ∀ (k : ℕ), 0 < k → c * (4 * k) ^ 2 < (p k).val ∧ (p k).val ≤ 2 * (c * (4 * k) ^ 2)
+'EquivalenceEncryption.parameters_are_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.ParametersAreAllowed : Prop :=
+(∀ (p : EquivalenceEncryption.OddPrime) (n : ℕ),
+    4 ^ 4 ≤ p.val → IsGreatest {B | B ≤ n ∧ (16 * B + 4) ^ 4 ≤ p.val} (EquivalenceEncryption.entryBound p n)) ∧
+  ∀ (p : ℕ → EquivalenceEncryption.OddPrime),
+    EquivalenceEncryption.LargePrimes p →
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ s,
+          s.p = p k ∧
+            s.n = 4 * k ∧
+              s.B = EquivalenceEncryption.entryBound s.p s.n ∧ s.t = EquivalenceEncryption.tableCount s.n s.B
+'EquivalenceEncryption.instances_are_solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.InstancesAreSolvable : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n : ℕ),
+  4 ∣ n →
+    ((EquivalenceEncryption.randomInstance G p n).pr fun x =>
+          EquivalenceEncryption.SelfDual x.1.1 ∧ EquivalenceEncryption.Solves G x.1 x.2) =
+        1 ∧
+      ∃ A, EquivalenceEncryption.success G A = 1
+'EquivalenceEncryption.guessing_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.GuessingFails : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n : ℕ),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    4 ∣ n →
+      2 ^ 11 ≤ n →
+        20 ^ 4 ≤ p.val →
+          ∀ (A : EquivalenceEncryption.Code p n → Law (EquivalenceEncryption.Table p n)),
+            (EquivalenceEncryption.success G fun I => A I.1) ≤ 2 / ↑n.factorial + 1 / 2 ^ n
+'EquivalenceEncryption.rigid_keys_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.RigidKeysExist : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : EquivalenceEncryption.OddPrime) (n B : ℕ),
+  G ≠ EquivalenceEncryption.Symmetry.monomial →
+    4 ∣ n →
+      2 ^ 11 ≤ n →
+        4 ≤ B →
+          B ≤ n →
+            (16 * B + 4) ^ 4 ≤ p.val →
+              ∃ I M,
+                EquivalenceEncryption.SelfDual I.1 ∧
+                  EquivalenceEncryption.Rigid B I.1 ∧
+                    EquivalenceEncryption.Solves G I M ∧
+                      EquivalenceEncryption.noisyTable B I ≠ unif (EquivalenceEncryption.Table p n)
+'EquivalenceEncryption.models_have_their_algorithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.ModelsHaveTheirAlgorithms : Prop :=
+∀ (𝓜 : EquivalenceEncryption.Model),
+  (∀ (X Y : ℕ → Type) [inst : (k : ℕ) → Complexity.Coded (X k)] [inst_1 : (k : ℕ) → Complexity.Coded (Y k)]
+      (A : (k : ℕ) → X k → Law (Y k)),
+      (Cryptography.PPT A → 𝓜.HasAlgorithm A) ∧
+        (𝓜.HasAlgorithm A → { computer := EquivalenceEncryption.Computer.quantum, advised := true }.HasAlgorithm A)) ∧
+    ¬𝓜.HasAlgorithm fun k x => Law.pure (2 ^ k)
+'EquivalenceEncryption.some_function_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.SomeFunctionIsHard : Prop :=
+∃ f,
+  ∀ (𝓜 : EquivalenceEncryption.Model) (A : (k : ℕ) → Cryptography.Str k → Law Bool),
+    𝓜.HasAlgorithm A → ∃ᶠ (k : ℕ) in Filter.atTop, ∃ x, ((A k x).pr fun x_1 => x_1 = f k x) ≤ 1 / 2
+'EquivalenceEncryption.every_quantum_attacker_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.EveryQuantumAttackerCounts : Prop :=
+∀ (α : Type) (C : α → Type) (P : EquivalenceEncryption.QuantumAttacker α C), ∃ S, P.Plays S
+'EquivalenceEncryption.attackers_choose_their_messages' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.AttackersChooseTheirMessages : Prop :=
+∀ (𝓜 : EquivalenceEncryption.Model) (PK C : ℕ → Type) [inst : (k : ℕ) → Complexity.Coded (PK k)]
+  [inst_1 : (k : ℕ) → Complexity.Coded (C k)]
+  (choose : (k : ℕ) → PK k → Law (EquivalenceEncryption.Messages × List Bool))
+  (guess : (k : ℕ) → List Bool × C k → Bool),
+  𝓜.HasAlgorithm choose →
+    Cryptography.Efficient guess →
+      𝓜.HasAttacker fun k pk =>
+        (choose k pk).map fun x =>
+          match x with
+          | (m, state) => (m, fun c => Law.pure (guess k (state, c)))
+'EquivalenceEncryption.superpositions_are_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.SuperpositionsAreKept : Prop :=
+∀ (α : Type) (C : α → Type) (P : EquivalenceEncryption.QuantumAttacker α C) (a : α) (c : C a)
+  (E : EquivalenceEncryption.Messages × Bool → Prop),
+  P.measured a = 0 →
+    P.prob a c E =
+      Shared.Quantum.outcomeProb
+        (Matrix.mulVec (Shared.Quantum.codeOp Shared.Quantum.numberedGate (P.kept a) (P.first a ++ P.second a ([], c)))
+          Shared.Quantum.zeros)
+        fun z => E (P.messages a [], P.guess a (([], c), List.ofFn z))
+'EquivalenceEncryption.plaintext_is_insecure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.PlaintextIsInsecure : Prop :=
+∀ (𝓜 : EquivalenceEncryption.Model),
+  ¬EquivalenceEncryption.Secure 𝓜 fun x =>
+      { gen := Law.pure ((), ()), enc := fun x m => Law.pure m, dec := fun x c => some c }
+'EquivalenceEncryption.erasing_is_secure_but_incorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.ErasingIsSecureButIncorrect : Prop :=
+have E := fun x =>
+  { gen := Law.pure ((), ()), enc := fun x m => Law.pure m.length, dec := fun x ℓ => some (List.replicate ℓ false) };
+(∀ (𝓜 : EquivalenceEncryption.Model), EquivalenceEncryption.Secure 𝓜 E) ∧ ¬EquivalenceEncryption.Correct E
+'EquivalenceEncryption.secure_schemes_hide_a_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.SecureSchemesHideABit : Prop :=
+∀ (p : ℕ → EquivalenceEncryption.OddPrime) (E : EquivalenceEncryption.Schemes p) (𝓜 : EquivalenceEncryption.Model),
+  Cryptography.Encryption.IsEfficient E →
+    EquivalenceEncryption.Secure 𝓜 E →
+      ∀
+        (D :
+          (k : ℕ) →
+            EquivalenceEncryption.Instance (p k) (4 * k) ×
+                EquivalenceEncryption.Ciphertext (p k) (4 * k)
+                  (EquivalenceEncryption.tableCount (4 * k) (EquivalenceEncryption.entryBound (p k) (4 * k))) →
+              Law Complexity.F2),
+        𝓜.HasAlgorithm D →
+          Cryptography.Negligible fun k =>
+            Cryptography.advantage (D k) (Cryptography.Encryption.view (E k) fun x => [false])
+              (Cryptography.Encryption.view (E k) fun x => [true])
+'EquivalenceEncryption.hardness_gives_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EquivalenceEncryption.HardnessGivesEncryption : Prop :=
+∀ (G : EquivalenceEncryption.Symmetry) (p : ℕ → EquivalenceEncryption.OddPrime),
+  EquivalenceEncryption.LargePrimes p →
+    EquivalenceEncryption.Hard { computer := EquivalenceEncryption.Computer.classical, advised := true } G p →
+      Cryptography.EncryptionExists Cryptography.Polynomially

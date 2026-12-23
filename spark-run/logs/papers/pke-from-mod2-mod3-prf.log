@@ -1,0 +1,326 @@
+# 2026-12-23T01:47:35Z  check.py pke-from-mod2-mod3-prf  JOBS=4
+OK BlockCiphers.SumsOfProducts.BilinearMasks.MonomialMasksAndReferee 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.DecoderIdentity 5s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.VectorsSharedByPlayers 7s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.GroupedPairsOfBlocks 7s
+OK BlockCiphers.ShortWitnesses.Summation.CiphertextsSharesAndSummation 6s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.MissedByFewPlayers 6s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.DescentOnDerivatives 6s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.ParametersOfBilinearMask 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.RefereeLemma 13s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.ExplicitBilinearMask 5s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.DeterminedFunctions 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputableSubspaces 9s
+OK BlockCiphers.ShortWitnesses.Summation.ReplacingUnselectedKeys 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.RefereeLemmaAtScale 6s
+OK BlockCiphers.SumsOfProducts.BilinearMasks.SplittingAmongPlayers 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputableSetsOfFunctions 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputingRefereeMasks 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.RefereeGameAtNode 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputableCircuitsOnWindows 10s
+OK BlockCiphers.SchemeSecurity.Background.Circuits.PointAndPermuteGarbling 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputingDealingsAndHalvings 6s
+OK BlockCiphers.ShortWitnesses.Summation.MixturesOfPlantedMatrices 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputableCaseDistinctions 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.RunningTimeBudget 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputingRefereeNode 4s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.SimulatingPointAndPermute 6s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.SpansAndSubalgebras 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputableQuestionsAndSplittings 10s
+OK BlockCiphers.SumsOfProducts.NormalForm.TreeOfRefereeGames 7s
+OK BlockCiphers.ShortWitnesses.Summation.GarbledCiphertexts 5s
+OK BlockCiphers.ShortWitnesses.Summation.PseudorandomOneTimePads 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.DeepForeheadStatement 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.TeamsAndHashValues 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.SeenByMostPlayers 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.SpansOfCoefficients 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.RowLemmaAlgebra 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.ForeheadLemma 6s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.AdmissibleDegrees 3s
+OK BlockCiphers.SumsOfProducts.NormalForm.CodedCaching 8s
+OK BlockCiphers.ShortWitnesses.Summation.AnswersAsHiddenBits 13s
+OK BlockCiphers.SumsOfProducts.NormalForm.SplitAndExchange 9s
+OK BlockCiphers.SumsOfProducts.NormalForm.WindowsOfProductShape 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.RowLemmaCircuits 4s
+OK BlockCiphers.ShortWitnesses.Summation.BlindGarblingOfCircuits 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.ForeheadLemmaForGates 5s
+OK BlockCiphers.ShortWitnesses.Summation.ConditionalEncapsulation 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.ColumnsSharedAmongRows 3s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.ChainsOfMaskedVectors 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.SectionsFromCaching 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.GreedyCodes 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.ShiftIdentity 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.RowLemmaWithParameters 6s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.LinearSplittingAndInterpolation 4s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.PadsWithHeaders 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.DeepForeheadInductionStep 6s
+OK BlockCiphers.ShortWitnesses.Summation.NodeOfStage 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.ComputingWindowFamilies 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.LoweringManyDegrees 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.SharingWindowsAmongRows 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.RowLemmaSizes 4s
+OK CircuitMinimization.Basic 4s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.AddingIdempotentVectors 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.ConstantsForSections 5s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.RewritingAsShortSums 4s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.FunctionsIntoFiniteFields 4s
+OK CircuitMinimization.Sums.Cipher 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.AdditiveBits 4s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.HidingUnselectedEntries 7s
+OK BlockCiphers.SumsOfProducts.NormalForm.RowLemmaAtScale 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.ListsAndFiberWindows 5s
+OK BlockCiphers.SumsOfProducts.NormalForm.LayerSizeEstimates 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.WindowsFromSeveralFamilies 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.ReducingTablesToPieces 3s
+OK BlockCiphers.SumsOfProducts.NumberOnTheForehead.OperationsOnSizedFamilies 4s
+OK BlockCiphers.SumsOfProducts.NormalForm.DeepForeheadLemma 4s
+OK CircuitMinimization.Sums.Defs 4s
+OK LearningDnf.Background.Basic 3s
+OK BlockCiphers.SumsOfProducts.NormalForm.GatesAmongPlayers 6s
+OK BlockCiphers.SumsOfProducts.NormalForm.GuessingAnswers 4s
+OK BlockCiphers.ShortWitnesses.Summation.CellsSharingsAndGrids 3s
+OK BlockCiphers.SumsOfProducts.NormalForm.IteratedRowLemma 8s
+OK CircuitMinimization.Sums.Locks.Envelope 5s
+OK LearningDnf.Background.Cylinders 5s
+OK BlockCiphers.ShortWitnesses.Summation.DataOfLastStage 6s
+OK CircuitMinimization.Sums.Locks.Splitting 4s
+OK Foundations.Prob.Isolation 7s
+OK Foundations.Prob.Density 4s
+OK CircuitMinimization.Sums.Garbling.Tools 4s
+OK LearningDnf.ManyKeys.Levels 4s
+OK LearningDnf.LookupGenerator 3s
+OK Foundations.Prob.Tilt 6s
+OK LearningDnf.Identity.Defs 4s
+OK BlockCiphers.ShortWitnesses.Summation.DataOfAddedStage 5s
+OK Foundations.Math.Adjoin 5s
+OK BlockCiphers.ShortWitnesses.Summation.DistributionOfShares 8s
+OK Foundations.Prob.Bias 4s
+OK LearningDnf.ManyKeys.Spaces 4s
+OK CircuitMinimization.Sums.LocalSums.Planted 3s
+OK CircuitMinimization.Sums.Locks.PublicPoint 6s
+OK Foundations.Prob.Given 4s
+OK Foundations.Prob.Bernoulli 5s
+OK Foundations.Prob.ParityGap 3s
+OK LearningDnf.ManyKeys.SplitGenerator 5s
+OK Foundations.PolyTime.Search.Field 3s
+OK LearningDnf.ManyKeys.Instances 4s
+OK BlockCiphers.SchemeSecurity.Background.Arithmetic.FiniteSpacesOfTables 5s
+OK Mod2Mod3.Polarization.TwoWeights 6s
+OK CircuitMinimization.Sums.Garbling.Boxes 4s
+OK LearningDnf.ManyKeys.GarbledCircuit 6s
+OK BlockCiphers.SchemeSecurity.Background.Circuits.ShamirSecretSharing 4s
+OK CircuitMinimization.Sums.LocalSums.Shares 5s
+OK BlockCiphers.SchemeSecurity.HintProblem.DealerWithHelpers 9s
+OK LearningDnf.ManyKeys.Blur 5s
+OK CircuitMinimization.Sums.Plantings.Basic 4s
+OK BlockCiphers.ShortWitnesses.Summation.WalksOnMultilinearExtensions 5s
+OK Mod2Mod3.Polarization.Source 4s
+OK BlockCiphers.Standard.Encryption 3s
+OK BlockCiphers.Standard.Learning 4s
+OK CircuitMinimization.Sums.LocalSums.ShortWords 7s
+OK CircuitMinimization.Sums.Garbling.Delivery 4s
+OK CircuitMinimization.Sums.Locks.HiddenIndex 5s
+OK Mod2Mod3.Definitions 4s
+OK CircuitMinimization.Basic.Averages 4s
+OK BlockCiphers.SchemeSecurity.HintProblem.QuasipolynomialHintHardness 3s
+OK Mod2Mod3.Polarization.Step 6s
+OK LearningDnf.ManyKeys.GarblingHides 6s
+OK BlockCiphers.ShortWitnesses.Summation.RemovingOneSidedCoordinates 9s
+OK CircuitMinimization.Sums.Solver.LongerLabels 4s
+OK BlockCiphers.Definitions.Scheme 0s
+OK CircuitMinimization.Sums.LocalSums.Stage 5s
+OK BlockCiphers.ShortWitnesses.Summation.RepetitionsOfSolver 6s
+OK BlockCiphers.ShortWitnesses.Summation.CombiningSolvers 4s
+OK BlockCiphers.SchemeSecurity.Encryption.SufficientSaving 3s
+OK CircuitMinimization.Sums.Garbling.Wires 5s
+OK CircuitMinimization.Basic.Reads 4s
+OK Mod2Mod3.Entropy.Basic 4s
+OK LearningDnf.Identity.Tools 4s
+OK BlockCiphers.SchemeSecurity.Background.Arithmetic.ComparingSecurityLevels 4s
+OK CircuitMinimization.Sums.Locks.BothSummands 5s
+OK BlockCiphers.SchemeSecurity.Encryption.ExponentialTimePrimitives 4s
+OK LearningDnf.ManyKeys.Shares 4s
+OK BlockCiphers.Definitions.PseudorandomFunctions 1s
+OK Mod2Mod3.Polarization.Transform 4s
+OK CircuitMinimization.Sums.Plantings.OneSum 6s
+OK CircuitMinimization.Sums.Solver.OneSided 6s
+OK CircuitMinimization.Sums.Solver.TwoSided 7s
+OK CircuitMinimization.Sums.Plantings.Composition 6s
+OK Mod2Mod3.Cubes.Basic 5s
+OK Mod2Mod3.Entropy.Differences 8s
+OK Shared.Cryptography.Noise.Residues 5s
+OK BlockCiphers.SchemeSecurity.Encryption.CompressionInExponentialTime 6s
+OK Mod2Mod3.Entropy.OneConstraint 4s
+OK BlockCiphers.Definitions.SchemeSecurity 0s
+OK BlockCiphers.Definitions.LargeSBoxes 1s
+OK Mod2Mod3.Polarization.Code 4s
+OK CircuitMinimization.Sums.LocalSums.ReadAll 4s
+OK Mod2Mod3.Cubes.Sparse 6s
+OK Shared.Probability.Duality.Separation 5s
+OK CircuitMinimization.Sums.Locks 6s
+OK CircuitMinimization.Sums.Solver 9s
+OK Mod2Mod3.Polarization.Decoder 4s
+OK BlockCiphers.LargeSBoxes.Notions 4s
+OK Mod2Mod3.Prediction.Basic 3s
+OK Mod2Mod3.Entropy.Gap 4s
+OK Mod2Mod3.Scheme.Pads.Referee 4s
+OK Mod2Mod3.Polarization.Path 6s
+OK CircuitMinimization.Sums.Plantings 6s
+OK Shared.Probability.Duality.LinearProgram 10s
+OK Mod2Mod3.Cubes.Questions 6s
+OK Mod2Mod3.Labels.FromExamples 8s
+OK Mod2Mod3.Labels.Sample 9s
+OK CircuitMinimization.Sums.Descent 8s
+OK Mod2Mod3.Polarization.Main 7s
+OK Mod2Mod3.Cubes.Arithmetic 6s
+OK Mod2Mod3.Cubes.Repetition 5s
+OK CircuitMinimization.Sums.Generator 4s
+OK Shared.Probability.Duality.Minimax 4s
+OK Mod2Mod3.Labels.Disclosure 6s
+OK CircuitMinimization.Sums.LocalSums.Schedule 3s
+OK Mod2Mod3.Labels.SampleSize 5s
+OK Mod2Mod3.Cubes.Probes 8s
+OK BlockCiphers.LargeSBoxes.PseudorandomTable.XorLemma 7s
+OK BlockCiphers.Statements.SumsOfProducts 0s
+OK Mod2Mod3.Hints.Planted 5s
+OK CircuitMinimization.Sums.FromGenerator 9s
+OK Mod2Mod3.Scheme.Pads.Decomposition 6s
+OK Mod2Mod3.Cubes.Interpolation 5s
+OK BlockCiphers.Standard.Translation.Foundations 5s
+OK Mod2Mod3.Prediction.OneBit 6s
+OK BlockCiphers.Standard.Translation.Learning 5s
+OK CircuitMinimization.Sums.LocalSums 5s
+OK Mod2Mod3.Labels.OneCorner 9s
+OK BlockCiphers.SumsOfProducts.NormalForm.OneTerm 6s
+OK Mod2Mod3.Scheme.Lookups 4s
+OK CircuitMinimization.Sums.Parameters 8s
+OK Mod2Mod3.ShortKeys.Occam 4s
+OK Mod2Mod3.Labels.Instance 6s
+OK Shared.Cryptography.Pseudorandom.NextBit 5s
+OK BlockCiphers.SumsOfProducts.Translation 4s
+OK BlockCiphers.Standard.Translation.Encryption 5s
+OK Mod2Mod3.ShortKeys.Depth 5s
+OK Mod2Mod3.Cubes.Reconstruction 5s
+OK Mod2Mod3.Prediction.HardKey 6s
+OK Mod2Mod3.Scheme.Layered 7s
+OK BlockCiphers.Statements.NormalForm 5s
+OK BlockCiphers.LargeSBoxes.CircularSecurity.StretchLemmas 21s
+OK Mod2Mod3.Hints.Basic 7s
+OK Mod2Mod3.Scheme.XorOfCopies 15s
+OK Mod2Mod3.ShortKeys.CountingKeys 18s
+OK CircuitMinimization.Sums 21s
+OK Mod2Mod3.Scheme.Shallow 16s
+OK BlockCiphers.SumsOfProducts 5s
+OK Mod2Mod3.ShortKeys.LowDepth 8s
+OK Mod2Mod3.ShortKeys.Values 10s
+OK Mod2Mod3.Scheme.GeneralConstruction 7s
+OK Mod2Mod3.Scheme.Pads.FromLookups 7s
+OK BlockCiphers.LargeSBoxes.CircularSecurity.Stretch 6s
+OK Mod2Mod3.ShortKeys.Basic 6s
+OK Mod2Mod3.Hints.Amplification 6s
+OK Mod2Mod3.Hints.Generator 5s
+OK Mod2Mod3.Statements 5s
+OK Mod2Mod3.Scheme.SumOfProducts 6s
+OK Mod2Mod3.Labels.MildlyHard 8s
+OK Mod2Mod3.Scheme.MatrixAndFunction 4s
+OK Mod2Mod3.Prediction.FromPseudorandom 5s
+OK Mod2Mod3.ShortKeys.CircularSecurity 4s
+OK Mod2Mod3.Scheme.Pads 3s
+OK Mod2Mod3.ShortKeys.Primitives 4s
+OK Mod2Mod3.Hints.SparseFunctions 6s
+OK Mod2Mod3.Hints.OnStrings 5s
+OK Mod2Mod3.Scheme.LongKeys 7s
+OK Mod2Mod3.Scheme.DarkMatterIsLayered 6s
+OK Mod2Mod3.CircularSecurity 7s
+OK Mod2Mod3.Prediction.FromConjecture 6s
+OK Mod2Mod3.Sanity 6s
+OK Mod2Mod3.ShortKeys.AnyInputs 11s
+OK Mod2Mod3.ShortKeys.UniformInputs 4s
+OK Mod2Mod3.LowDepth 7s
+OK Mod2Mod3.Hints.Search 5s
+OK Mod2Mod3.ShortKeys 5s
+OK Mod2Mod3.Entropy.Square 9s
+OK Mod2Mod3.Main 6s
+built 1356 of 1356 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Probability.Entropy.Definitions 3s
+OK BlockCiphers.Standard.Learning 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.LocalFunctions 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK Shared.Cryptography.Definitions.Obfuscation 5s
+OK BlockCiphers.Standard.Encryption 4s
+OK ThreeXors.Paper.Definitions 4s
+OK Mod2Mod3.Definitions 4s
+OK ThreeXors.Paper.StatementsInFull 4s
+OK Mod2Mod3.Statements 3s
+built 21 of 21 modules
+TRUSTED 6 files, 496 lines
+LIBRARY 15 files, 1238 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS Mod2Mod3.from_shallow_weak_prf : Mod2Mod3.FromShallowWeakPRF (23715 declarations replayed)
+PASS Mod2Mod3.from_short_keys : Mod2Mod3.FromShortKeys (1186 declarations replayed)
+PASS Mod2Mod3.from_block_cipher : Mod2Mod3.FromBlockCipher (22 declarations replayed)
+PASS Mod2Mod3.from_secret_key_encryption : Mod2Mod3.FromSecretKeyEncryption (37 declarations replayed)
+PROOF-ONLY Mod2Mod3.sums_are_hard [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.hints_of_short_keys [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.encryption_of_generators [115 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP short-keys a82eb1ac6f036181 passed
+PASS Mod2Mod3.main_theorem : Mod2Mod3.MainTheorem (23508 declarations replayed)
+PASS Mod2Mod3.beyond_polynomial : Mod2Mod3.BeyondPolynomial (4 declarations replayed)
+PASS Mod2Mod3.from_the_conjecture : Mod2Mod3.FromTheConjecture (8 declarations replayed)
+PASS Mod2Mod3.from_unpredictability : Mod2Mod3.FromUnpredictability (0 declarations replayed)
+PASS Mod2Mod3.gap_for_a_square : Mod2Mod3.GapForASquare (192 declarations replayed)
+PASS Mod2Mod3.hint_problem_is_hard : Mod2Mod3.HintProblemIsHard (43 declarations replayed)
+PROOF-ONLY Mod2Mod3.hardToPredict_of_weakPRF (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.exists_hard_key [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.rows_cancel [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.uncertainty_principle [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.reconstruction [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.entropy_gap [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.tally_of_square [5 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY Mod2Mod3.rowAverage_eq [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.uncertainty_of_square [6 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY Mod2Mod3.polarization [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.one_corner_is_enough [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.mildly_hard_instances [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.HardInstances.amplify [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.hintIsHard_of_sparse [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.general_construction [158 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.long_keys [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.darkMatter_identity (2 declarations replayed)
+PROOF-ONLY Mod2Mod3.hasCirc_darkMatter (0 declarations replayed)
+PROOF-ONLY Mod2Mod3.weakPRF_random (2 declarations replayed)
+PROOF-ONLY Mod2Mod3.not_predictable_random [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Mod2Mod3.predictable_without_rows (2 declarations replayed)
+PROOF-ONLY Mod2Mod3.not_hardToPredict_without_rows (6 declarations replayed)
+PROOF-ONLY Mod2Mod3.not_weakPRF_without_rows (1 declarations replayed)
+PROOF-ONLY Mod2Mod3.hardToPredict_random (1 declarations replayed)
+PROOF-ONLY Mod2Mod3.hasNoLongGaps_powers (2 declarations replayed)
+PROOF-ONLY Mod2Mod3.not_hasNoLongGaps_powers_of_four (4 declarations replayed)
+PROOF-ONLY Mod2Mod3.hasDepth_product (6 declarations replayed)
+PROOF-ONLY Mod2Mod3.not_hasDepth_parity (4 declarations replayed)
+PROOF-ONLY Mod2Mod3.not_layered_product (6 declarations replayed)
+PROOF-ONLY Mod2Mod3.hint_problem_is_solvable (5 declarations replayed)
+PROOF-ONLY Mod2Mod3.uncertainty_eq_condEntropy [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Mod2Mod3.bits_of_residue (1 declarations replayed)
+PROOF-ONLY Mod2Mod3.not_predictable_of_pairs (2 declarations replayed)
+PROOF-ONLY Mod2Mod3.oneTimePad_secure [1 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY Mod2Mod3.oneTimePad_not_secure [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Mod2Mod3.layered_of_hasDepth (16 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main d9bf4ef9823ceb1c passed

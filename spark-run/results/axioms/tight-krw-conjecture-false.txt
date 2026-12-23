@@ -1,0 +1,141 @@
+# lean exit status 0
+# theorems asked: 22
+'KRW.every_outer_function_is_almost_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.EveryOuterFunctionIsAlmostFree : Prop :=
+∀ (M : KRW.Measure),
+  ∀ ε > 0,
+    ∃ᶠ (m : ℕ) in Filter.atTop, ∃ g, g.NonConstant ∧ ∀ (f : KRW.BoolFn (Fin m)), M.of (f.comp g) ≤ M.of g + ε * ↑m
+'KRW.random_function_is_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.RandomFunctionIsDeep : Prop :=
+∀ (M : KRW.Measure), ∀ ε > 0, ∀ᶠ (m : ℕ) in Filter.atTop, KRW.ForRandom m fun f => |M.of f - ↑m| ≤ ε * ↑m
+'KRW.random_outer_function_falls_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.RandomOuterFunctionFallsShort : Prop :=
+∀ (M : KRW.Measure) (α c c' : ℝ),
+  0 ≤ c →
+    c < α →
+      ∃ᶠ (m : ℕ) in Filter.atTop,
+        ∃ g,
+          g.NonConstant ∧
+            have fallsShort := fun f => M.of (f.comp g) < α * M.of f + M.of g - c * KRW.lg (2 ^ m) - c' * KRW.lg m;
+            KRW.ForRandom m fallsShort ∧
+              ∀ (f : KRW.BoolFn (Fin m)), (∀ (f' : KRW.BoolFn (Fin m)), M.of f' ≤ M.of f) → fallsShort f
+'KRW.tight_forms_are_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.TightFormsAreFalse : Prop :=
+∀ (M : KRW.Measure) (c C : ℝ), c < 1 → ¬KRW.Conjecture M (fun mn => c * KRW.lg mn + C) KRW.Version.total
+'KRW.any_logarithmic_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.AnyLogarithmicLoss : Prop :=
+∀ (M : KRW.Measure) (c : ℝ), KRW.FalseUnlessCollapse (KRW.Conjecture M fun mn => c * KRW.lg mn)
+'KRW.composed_with_itself' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.ComposedWithItself : Prop :=
+∀ (M : KRW.Measure), KRW.FalseUnlessCollapse (KRW.SelfComposition M)
+'KRW.weaker_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.WeakerHypotheses : Prop :=
+∀ (M : KRW.Measure),
+  KRW.FalseUnlessCollapse (KRW.Minimum M) ∧
+    KRW.FalseUnlessCollapse (KRW.EveryInner M) ∧
+      KRW.FalseUnlessCollapse (KRW.Fractions M) ∧ KRW.FalseUnlessCollapse (KRW.RandomOuter M)
+'KRW.larger_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.LargerLosses : Prop :=
+∀ (M : KRW.Measure) (a c : ℝ),
+  1 ≤ a →
+    a < 2 →
+      ¬KRW.Conjecture M (fun mn => c * KRW.lg mn ^ a) KRW.Version.mayBePartial ∧
+        (KRW.Conjecture M (fun mn => c * KRW.lg mn ^ a) KRW.Version.total →
+          ∀ A ∈ Complexity.coNP,
+            ∃ C,
+              ∀ᶠ (N : ℕ) in Filter.atTop,
+                ∃ w s V,
+                  Complexity.InSize Complexity.GateSet.binary V s ∧
+                    KRW.lg s ≤ C * KRW.lg N ^ a ∧ ∀ (x : Fin N → Bool), List.ofFn x ∈ A ↔ ∃ y, V (Sum.elim x y) = true)
+'KRW.explicit_under_weak_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.ExplicitUnderWeakConjecture : Prop :=
+KRW.WeakConjecture →
+  ∀ (M : KRW.Measure),
+    ∀ ε > 0,
+      ∀ᶠ (m : ℕ) in Filter.atTop,
+        have l := 2 ^ ⌈↑m ^ (3 / 4)⌉₊;
+        have t := m * l;
+        have N := 2 ^ m / (3 * t ^ 2);
+        Fintype.card (KRW.ChainBit N l t) ≤ 2 ^ m ∧
+          (KRW.chain N l t).NonConstant ∧
+            ∀ (f : KRW.BoolFn (Fin m)), M.of (f.comp (KRW.chain N l t)) ≤ M.of (KRW.chain N l t) + ε * ↑m
+'KRW.open_forms_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.OpenFormsSeparate : Prop :=
+(KRW.WeakConjecture → ¬Complexity.P ⊆ Complexity.NC 1) ∧
+  ∀ (M : KRW.Measure) (a : ℕ) (c : ℝ),
+    KRW.Conjecture M (fun mn => c * KRW.lg mn ^ a) KRW.Version.total → ¬Complexity.P ⊆ Complexity.NC 1
+'KRW.weaker_hypotheses_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.WeakerHypothesesSeparate : Prop :=
+∀ (M : KRW.Measure),
+  ∀ H ∈ [KRW.SelfComposition, KRW.Minimum, KRW.EveryInner, KRW.Fractions, KRW.RandomOuter],
+    H M KRW.Version.total → ¬Complexity.P ⊆ Complexity.NC 1
+'KRW.elementary_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.ElementaryExample : Prop :=
+∃ c > 0,
+  ∃ C,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ g,
+        Monotone g ∧
+          (∀ (F : KRW.BinaryFormula (Fin n)), F.eval = g → c * ↑n ^ 2 / KRW.lg n ≤ ↑F.size) ∧
+            (∃ F, F.IsMonotone ∧ F.eval = g.comp g ∧ ↑F.depth ≤ 3 * KRW.lg n + C) ∧
+              ∃ π, π.Solves (KRW.StrongComposition g g) ∧ ↑π.cost ≤ 3 * KRW.lg n + C
+'KRW.explicit_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.ExplicitExample : Prop :=
+∃ G,
+  (Complexity.PolyTime fun x => G x.fst x.snd) ∧
+    ∃ c > 0,
+      ∃ C,
+        ∀ᶠ (k : ℕ) in Filter.atTop,
+          c * ↑k ^ 3 / KRW.lg k ≤ ↑(KRW.L (G k)) ∧ ↑(KRW.D ((G k).comp (G k))) ≤ 5 * KRW.lg k + C
+'KRW.maximum_instead_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.MaximumInsteadOfSum : Prop :=
+∃ C,
+  ∀ (M : KRW.Measure) (m u t : ℕ) (f : KRW.BoolFn (Fin m)),
+    2 ≤ m →
+      m * 2 ^ u ≤ t →
+        M.ofPartial (f.toPartial.comp (KRW.recover (2 ^ u) t)) ≤
+          max (M.ofPartial (KRW.recover (2 ^ u) t)) (2 * ↑m) + ↑C * (KRW.lg m * KRW.lg t)
+'KRW.inversion_is_at_most_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.InversionIsAtMostQuadratic : Prop :=
+∀ (M : KRW.Measure) (u : ℕ), KRW.Δ M u ≤ 2 * ↑u ^ 2 + 4 * ↑u + 1
+'KRW.opening_is_one_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.OpeningIsOneInversion : Prop :=
+∃ C,
+  ∀ (M : KRW.Measure) (u t : ℕ),
+    1 ≤ t →
+      KRW.Δ M u - ↑C * KRW.lg (2 * 2 ^ u * t) ≤ M.ofPartial (KRW.recover (2 ^ u) t) ∧
+        M.ofPartial (KRW.recover (2 ^ u) t) ≤ KRW.Δ M u + 2
+'KRW.every_attack_inverts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.EveryAttackInverts : Prop :=
+∃ C,
+  ∀ (M : KRW.Measure) (u t s : ℕ) (attack : KRW.BoolFn (KRW.PuzzleBit (2 ^ u) t)),
+    1 ≤ t →
+      2 ≤ s →
+        have g := KRW.recover (2 ^ u) t;
+        (1 / 2 + 1 / ↑s ≤
+            ((unif (KRW.PuzzleBit (2 ^ u) t → Bool)).cond fun x => x ∈ PFun.Dom g).pr fun x => attack x ∈ g x) →
+          KRW.Δ M u - ↑C * KRW.lg (s * 2 ^ u * t) ≤ M.of attack
+'KRW.tower_is_one_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.TowerIsOneInversion : Prop :=
+∀ (M : KRW.Measure) (k h n u : ℕ) (f : KRW.BoolFn (Fin n)),
+  KRW.IsTower k h f → 2 ≤ k → h ≤ k → 10 * ↑k * KRW.lg k ≤ ↑u → M.of f ≤ KRW.Δ M u
+'KRW.conjecture_makes_inversion_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.ConjectureMakesInversionDeep : Prop :=
+(∀ (M : KRW.Measure),
+    KRW.Minimum M KRW.Version.total ∨ KRW.EveryInner M KRW.Version.total ∨ KRW.SelfComposition M KRW.Version.total →
+      KRW.InversionIsDeep M) ∧
+  (KRW.WeakConjecture → KRW.InversionIsDeep KRW.Measure.depth)
+'KRW.chain_is_quick_to_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.ChainIsQuickToCheck : Prop :=
+∃ C, ∀ (N l t : ℕ), 2 ≤ t → l ≤ t → ↑(KRW.D fun x => decide (KRW.Chain.Consistent x)) ≤ KRW.lg N + ↑C * KRW.lg t
+'KRW.chain_is_slow_to_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.ChainIsSlowToOpen : Prop :=
+∃ K,
+  ∀ (u t N : ℕ),
+    2 * 2 ^ u ≤ t → 1 ≤ N → ↑K * KRW.lg (N * t) ≤ KRW.Δ KRW.Measure.depth u → N ^ 2 < 4 * KRW.L (KRW.chain N (2 ^ u) t)
+'KRW.maximum_on_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KRW.MaximumOnChains : Prop :=
+∃ C,
+  ∀ (m N l : ℕ) (f : KRW.BoolFn (Fin m)),
+    2 ≤ m →
+      1 ≤ l → ↑(KRW.D (f.comp (KRW.chain N l (m * l)))) ≤ 2 * max (↑m) (KRW.lg N) + ↑C * (KRW.lg m * KRW.lg (m * l))

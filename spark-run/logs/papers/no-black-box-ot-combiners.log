@@ -1,0 +1,142 @@
+# 2026-12-23T01:47:44Z  check.py no-black-box-ot-combiners  JOBS=4
+OK Shared.Cryptography.Definitions.Queries 2s
+OK Shared.Complexity.PolyTime.Calculus.Parse 2s
+OK Shared.Complexity.Machines.Simulation 3s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Cryptography.Definitions.Transcripts 2s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Complexity.Classes.Recognized 3s
+OK Shared.Cryptography.Ideal.Basic 3s
+OK Shared.Complexity.PolyTime.Bridge 2s
+OK OTCombiners.Definitions.Protocols 2s
+OK Shared.Cryptography.Ideal.Simulation 3s
+OK Shared.Complexity.Classes.Membership 3s
+OK Shared.Probability.Birthday 3s
+OK OTCombiners.Background.Protocols 2s
+OK OTCombiners.Background.Queries 2s
+OK Shared.Probability.Part 3s
+OK OTCombiners.Conversation.Execution 3s
+OK Shared.Complexity.Classes.OracleCalculus 4s
+OK OTCombiners.Candidates.Oracle 2s
+OK Shared.Complexity.Classes.Witness 3s
+OK OTCombiners.Conversation.Pasting 3s
+OK OTCombiners.Background.Fibers 3s
+OK OTCombiners.Attack.Cells 3s
+OK Shared.Complexity.Machines.Universal 4s
+OK OTCombiners.Conversation.Product 4s
+OK Shared.Complexity.Classes.Oracle 4s
+OK OTCombiners.Definitions.Combiners 3s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK OTCombiners.Converse.Strings 3s
+OK OTCombiners.Converse.Scheme 3s
+OK OTCombiners.Attack.Announcements 5s
+OK OTCombiners.Conversation.Regular 3s
+OK OTCombiners.Converse.Protocol 3s
+OK OTCombiners.Background.PolyTime 3s
+OK Shared.Complexity.PolyTime.Calculus.Matrix 4s
+OK OTCombiners.Attack.Faithful 4s
+OK OTCombiners.Conversation.Accidents 4s
+OK OTCombiners.Converse.Execution 5s
+OK Shared.Complexity.Boolean.Basic 3s
+OK OTCombiners.Conversation.Success 4s
+OK OTCombiners.Converse.Nonadaptive 3s
+OK Shared.Cryptography.Ideal.Adaptive 3s
+OK Shared.Complexity.Boolean.Network 3s
+OK OTCombiners.Conversation.Guessing 3s
+OK OTCombiners.Attack.Replay 5s
+OK OTCombiners.Background.Negligible 4s
+OK OTCombiners.Converse.Efficiency 6s
+OK Shared.Complexity.Boolean.Compose 3s
+OK Shared.Cryptography.Ideal.Presampling 3s
+OK OTCombiners.Conversation 5s
+OK OTCombiners.Converse.Simulation 4s
+OK OTCombiners.Candidates.Exchange 4s
+OK OTCombiners.Background.LocallyConstant 3s
+OK OTCombiners.Attack.LargeLengths 4s
+OK OTCombiners.Background.ProductMeasure 4s
+OK OTCombiners.Definitions.RandomOracle 3s
+OK OTCombiners.Converse.Hybrid 4s
+OK OTCombiners.Candidates.Hiding 4s
+OK OTCombiners.Attack.SmallLengths 4s
+OK OTCombiners.Converse.Sharing 5s
+OK Shared.Complexity.Boolean.GateSets 8s
+OK OTCombiners.Statements 4s
+OK Shared.Complexity.PolyTime.Circuit.GateAdvice 4s
+OK OTCombiners.Sanity.Interpreter 5s
+OK OTCombiners.Attack 5s
+OK Shared.Complexity.PolyTime.Circuit.Netlist 4s
+OK OTCombiners.Candidates 9s
+OK OTCombiners.Converse 4s
+OK Shared.Complexity.Circuit.Bridge 5s
+OK OTCombiners.ChoosingTheOracle 6s
+OK OTCombiners.RandomOracle.Mean 4s
+OK OTCombiners.Sanity.InTheClear 6s
+OK OTCombiners.Impossibility 5s
+OK OTCombiners.Sanity.Compiler 6s
+OK OTCombiners.RandomOracle.Adversary 5s
+OK OTCombiners.Sanity.Integrable 5s
+OK OTCombiners.Sanity.Circuits 6s
+OK OTCombiners.RandomOracle 5s
+OK OTCombiners.Sanity.WithHash 22s
+OK OTCombiners.Main 4s
+built 166 of 166 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK OTCombiners.Definitions.Protocols 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK OTCombiners.Definitions.Combiners 3s
+OK OTCombiners.Definitions.RandomOracle 3s
+OK OTCombiners.Statements 4s
+built 11 of 11 modules
+TRUSTED 4 files, 336 lines
+LIBRARY 7 files, 661 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS OTCombiners.no_combiner_without_majority : OTCombiners.NoCombinerWithoutMajority (1982 declarations replayed)
+PASS OTCombiners.no_combiner_if_covered : OTCombiners.NoCombinerIfCovered (0 declarations replayed)
+PASS OTCombiners.no_combiner_with_random_oracle : OTCombiners.NoCombinerWithRandomOracle (101 declarations replayed)
+PASS OTCombiners.which_combiners_exist : OTCombiners.WhichCombinersExist (494 declarations replayed)
+PASS OTCombiners.majority_suffices : OTCombiners.MajoritySuffices (3 declarations replayed)
+PASS OTCombiners.uniform_reductions_suffice : OTCombiners.UniformReductionsSuffice (0 declarations replayed)
+PASS OTCombiners.one_unconditional_guarantee_suffices : OTCombiners.OneUnconditionalGuaranteeSuffices (14 declarations replayed)
+PASS OTCombiners.no_unconditional_guarantee_can_be_added : OTCombiners.NoUnconditionalGuaranteeCanBeAdded (3 declarations replayed)
+PROOF-ONLY OTCombiners.attack [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.candidate_hides [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.candidate_isCorrect [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.twoMessages_isPolyTime (0 declarations replayed)
+PROOF-ONLY OTCombiners.exists_correct_combiner (0 declarations replayed)
+PROOF-ONLY OTCombiners.exists_hashCombiner (44 declarations replayed)
+PROOF-ONLY OTCombiners.exists_useless_attack_overH [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.exists_reduction_of_circuits [31 declarations outside the trusted modules] (83 declarations replayed)
+PROOF-ONLY OTCombiners.nonNegligible_iff (0 declarations replayed)
+PROOF-ONLY OTCombiners.mem_broken_iff_circuits [31 declarations outside the trusted modules] (479 declarations replayed)
+PROOF-ONLY OTCombiners.integrable_attack (7 declarations replayed)
+PROOF-ONLY OTCombiners.integrable_reduction (1 declarations replayed)
+PROOF-ONLY OTCombiners.isProbabilityMeasure_randomH (0 declarations replayed)
+PROOF-ONLY OTCombiners.exists_unconditional_guarantee (13 declarations replayed)
+PROOF-ONLY OTCombiners.no_reduction_breaks [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.exists_broken_eq (9 declarations replayed)
+PROOF-ONLY OTCombiners.not_isCombiner_runCandidate [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY OTCombiners.IsUniformCombiner.isCombiner (0 declarations replayed)
+PROOF-ONLY OTCombiners.IsUniformCombiner.isHashCombiner [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.brokenBy_subset_broken (0 declarations replayed)
+PROOF-ONLY OTCombiners.law_couple [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.stable_allOrdinary [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.Conversation.Admissible.product [74 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.Conversation.Admissible.regular [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.Conversation.Admissible.success [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.Sound.opened_or_owner [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.Sound.run_simulate [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.Setup.computes_history [135 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.independent_not_ot (0 declarations replayed)
+PROOF-ONLY OTCombiners.Conversation.not_ot [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OTCombiners.attack_often_succeeds [33 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 238ed99d46209237 passed

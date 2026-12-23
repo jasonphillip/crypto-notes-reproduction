@@ -1,0 +1,141 @@
+# 2026-12-23T01:49:04Z  check.py multiplicative-complexity-lower-bound  JOBS=4
+OK Shared.Algebra.Fields.Basic 5s
+OK Shared.Algebra.MvPolynomial.Defs 5s
+OK AndGates.Definitions 6s
+OK Shared.Algebra.MvPolynomial.Basic 4s
+OK Shared.Algebra.Fields.Existence 5s
+OK AndGates.Definitions.Construction 4s
+OK Shared.LinearAlgebra.Rank 11s
+OK Shared.Algebra.MvPolynomial.Homogeneous 5s
+OK Shared.Algebra.MvPolynomial.Functions 5s
+OK AndGates.Background.Fields 4s
+OK AndGates.Background.Subspaces 5s
+OK Shared.Complexity.PolyTime.Search.Field 11s
+OK AndGates.Circuits.Wires 6s
+OK Shared.Algebra.MvPolynomial.SchwartzZippel 5s
+OK Shared.Algebra.Fields.Defs 5s
+OK Shared.Algebra.MvPolynomial.Dimension 5s
+OK AndGates.Average.Linear 6s
+OK Shared.LinearAlgebra.Enclosures 7s
+OK AndGates.Explicit.Polynomials 5s
+OK AndGates.Average.Cells 4s
+OK Shared.Algebra.Fields.Subfields 4s
+OK AndGates.Circuits.Counting 5s
+OK AndGates.Average.ListRecovery 5s
+OK Shared.LinearAlgebra.RankNormalForm 7s
+OK AndGates.Explicit.Algebras 6s
+OK AndGates.Average.Tables 3s
+OK Shared.Algebra.MvPolynomial.Nullstellensatz 5s
+OK Shared.Algebra.Fields.Trace 4s
+OK AndGates.Explicit.Orders 4s
+OK AndGates.Circuits 5s
+OK AndGates.Statements 3s
+OK Shared.Algebra.MvPolynomial.FiniteField 4s
+OK AndGates.Average.GoodPositions 4s
+OK AndGates.Background.Signs 3s
+OK AndGates.Background.RandomLinearMaps 5s
+OK Shared.Probability.Fourier.Binary 3s
+OK AndGates.Explicit.Berlekamp 4s
+OK AndGates.Average.SquareRoot 4s
+OK AndGates.Explicit.Subfield 4s
+OK AndGates.Average.Gates 4s
+OK AndGates.Monomial.Windows 7s
+OK AndGates.Average.Cut 5s
+OK AndGates.Tight.Key 7s
+OK Shared.Algebra.MvPolynomial.Differences 3s
+OK AndGates.TwoInputs 6s
+OK Shared.LinearAlgebra.Determinant 3s
+OK Shared.LinearAlgebra.Numerical 7s
+OK Shared.Algebra.Polynomial.Lagrange 3s
+OK AndGates.Explicit.Shoup 3s
+OK AndGates.Average.Block 5s
+OK AndGates.Average.Record 5s
+OK AndGates.Background.Ryser 4s
+OK AndGates.Monomial.Conjugates 4s
+OK AndGates.Average.Hash 3s
+OK Shared.Probability.Concentration.HammingBall 4s
+OK AndGates.Tight.Tests 5s
+OK AndGates.Monomial.Moore 4s
+OK Shared.LinearAlgebra.CauchyBinet 3s
+OK AndGates.Tight.Arithmetic 4s
+OK Shared.LinearAlgebra.Vandermonde 3s
+OK AndGates.Explicit.Arithmetic 4s
+OK AndGates.Monomial.PrimeLength 5s
+OK AndGates.Monomial.OddLength 4s
+OK AndGates.Monomial.Outputs 3s
+OK AndGates.Monomial.Isolation 3s
+OK AndGates.Average.Correlation 5s
+OK AndGates.Monomial.CubeRoot 4s
+OK AndGates.Average.Parameters 5s
+OK AndGates.Tight.Digest 8s
+OK AndGates.Checks.RandomFunction 5s
+OK AndGates.Explicit 6s
+OK AndGates.Checks.Explicit 4s
+OK AndGates.Tight.Parameters 6s
+OK AndGates.Monomial 7s
+OK AndGates.Average 4s
+OK AndGates.Checks 5s
+OK AndGates.NonMalleable 3s
+OK AndGates.Tight.Polynomial 3s
+OK AndGates.Tight 3s
+OK AndGates.Checks.Examples 4s
+OK AndGates 3s
+built 188 of 188 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Probability.Fourier.Definitions 4s
+OK AndGates.Definitions 3s
+OK AndGates.Definitions.Construction 3s
+OK AndGates.Statements 4s
+built 9 of 9 modules
+TRUSTED 3 files, 317 lines
+LIBRARY 6 files, 733 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS AndGates.two_inputs : AndGates.TwoInputs (161 declarations replayed)
+PASS AndGates.dispersers_need_gates : AndGates.DispersersNeedGates (15 declarations replayed)
+PASS AndGates.explicit_lower_bound : AndGates.ExplicitLowerBound (196 declarations replayed)
+PASS AndGates.degree_four : AndGates.DegreeFour (204 declarations replayed)
+PASS AndGates.degree_five : AndGates.DegreeFive (24 declarations replayed)
+PASS AndGates.growing_degree : AndGates.GrowingDegree (78 declarations replayed)
+PASS AndGates.moore_form_nonzero : AndGates.MooreFormNonzero (7 declarations replayed)
+PASS AndGates.monomial_count : AndGates.MonomialCount (3 declarations replayed)
+PASS AndGates.monomial_examples : AndGates.MonomialExamples (4 declarations replayed)
+PASS AndGates.explicit_at_primes : AndGates.ExplicitAtPrimes (923 declarations replayed)
+PASS AndGates.explicit_map_at_primes : AndGates.ExplicitMapAtPrimes (6 declarations replayed)
+PASS AndGates.cheap_disperser : AndGates.CheapDisperser (270 declarations replayed)
+PASS AndGates.hard_on_average : AndGates.HardOnAverage (564 declarations replayed)
+PASS AndGates.correlation_bound : AndGates.CorrelationBound (0 declarations replayed)
+PASS AndGates.correlation_example : AndGates.CorrelationExample (18 declarations replayed)
+PASS AndGates.minimum_attained : AndGates.MinimumAttained (2 declarations replayed)
+PASS AndGates.free_iff_affine : AndGates.FreeIffAffine (3 declarations replayed)
+PASS AndGates.product_of_all_bits : AndGates.ProductOfAllBits (4 declarations replayed)
+PASS AndGates.explicit_is_cheap : AndGates.ExplicitIsCheap (346 declarations replayed)
+PASS AndGates.hard_functions_exist : AndGates.HardFunctionsExist (12 declarations replayed)
+PASS AndGates.fields_exist : AndGates.FieldsExist (2 declarations replayed)
+PASS AndGates.constructions_exist : AndGates.ConstructionsExist (7 declarations replayed)
+PASS AndGates.extractors_exist : AndGates.ExtractorsExist (73 declarations replayed)
+PROOF-ONLY AndGates.MC_le_iff [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AndGates.MCMap_le_iff [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AndGates.exists_explicit_construction (0 declarations replayed)
+PROOF-ONLY AndGates.construction_hard_on_average (0 declarations replayed)
+PROOF-ONLY AndGates.Shoup.exists_irreducible [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AndGates.MC_le_of_hasCirc [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AndGates.Examples.exists_not_explicit (4 declarations replayed)
+PROOF-ONLY AndGates.Examples.product_disperser [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY AndGates.Examples.product_not_disperser [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY AndGates.Examples.monomial_disperser (1 declarations replayed)
+PROOF-ONLY AndGates.Examples.not_extractor (2 declarations replayed)
+PROOF-ONLY AndGates.Examples.extractor_half (4 declarations replayed)
+PROOF-ONLY AndGates.Examples.largeEnough_examples (1 declarations replayed)
+PROOF-ONLY AndGates.Examples.not_powerNeeds_one (2 declarations replayed)
+PROOF-ONLY AndGates.Examples.correlation_self (2 declarations replayed)
+PROOF-ONLY AndGates.Examples.correlation_product [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY AndGates.Examples.construction_example (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main c748261e7e2573f2 passed

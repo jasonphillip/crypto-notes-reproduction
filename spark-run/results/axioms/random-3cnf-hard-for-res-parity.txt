@@ -1,0 +1,136 @@
+# lean exit status 0
+# theorems asked: 19
+'DenseCNF.sound_and_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.SoundAndComplete : Prop :=
+∀ (n : ℕ) (Φ : ProofSystems.CNF (Fin n)),
+  (∀ (S : ℝ), DenseCNF.HasRefutation Φ.toLinear S → ¬Φ.Satisfiable) ∧
+    (∀ (S : ℝ), DenseCNF.HasResolutionRefutation Φ S → DenseCNF.HasRefutation Φ.toLinear S) ∧
+      (¬Φ.Satisfiable → DenseCNF.HasResolutionRefutation Φ (2 ^ (n + 1)))
+'DenseCNF.gaussian_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.GaussianElimination : Prop :=
+∀ (V : Type) (system : List (ProofSystems.LinearEquation V)),
+  (¬∃ x, ∀ e ∈ system, ProofSystems.parity x e.1 = e.2) →
+    DenseCNF.HasRefutation (List.map (fun e => [e]) system) (2 * ↑system.length + 1)
+'DenseCNF.unsatisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.Unsatisfiable : Prop :=
+∀ (m : ℕ → ℕ), (∀ᶠ (n : ℕ) in Filter.atTop, 5.2 * ↑n ≤ ↑(m n)) → DenseCNF.AlmostAll 3 m fun x Φ => ¬Φ.Satisfiable
+'DenseCNF.random_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.RandomFormulas : Prop :=
+∀ k ≥ 3,
+  ∃ c > 0,
+    ∀ (m : ℕ → ℕ),
+      (∀ᶠ (n : ℕ) in Filter.atTop, n ≤ m n) →
+        ((fun n => ↑(m n)) =o[Filter.atTop] fun n => ↑n ^ (k - 1)) →
+          DenseCNF.AlmostAll k m fun n Φ =>
+            have S := 2 ^ (c * (DenseCNF.sparsity k n (m n) / Real.logb 2 ↑n ^ 3) ^ (1 / 10));
+            DenseCNF.NeedsSize Φ.toLinear S ∧ DenseCNF.NeedsResolutionSize Φ S
+'DenseCNF.nearly_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.NearlyQuadratic : Prop :=
+∀ (ε δ : ℝ),
+  0 < ε →
+    ε < 1 →
+      0 < δ →
+        DenseCNF.AlmostAll 3 (fun n => ⌊↑n ^ (2 - ε)⌋₊) fun n Φ =>
+          ¬Φ.Satisfiable ∧ DenseCNF.NeedsSize Φ.toLinear (2 ^ ↑n ^ (ε / 10 - δ))
+'DenseCNF.constant_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.ConstantDensity : Prop :=
+∀ Δ > 0, ∃ c > 0, DenseCNF.AlmostAll 3 (fun n => ⌊Δ * ↑n⌋₊) fun n Φ => DenseCNF.NeedsSize Φ.toLinear (2 ^ (c * ↑n))
+'DenseCNF.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.UpperBound : Prop :=
+∀ k ≥ 3,
+  ∃ C,
+    ∀ (m : ℕ → ℕ),
+      (∀ᶠ (n : ℕ) in Filter.atTop, 2 ^ k * n ≤ m n) →
+        DenseCNF.AlmostAll k m fun n Φ =>
+          DenseCNF.HasTreeLikeRefutation Φ (2 ^ (C * (DenseCNF.sparsity k n (m n) + 1)) * ↑n)
+'DenseCNF.easy_at_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.EasyAtThreshold : Prop :=
+∀ k ≥ 3, ∃ C, DenseCNF.AlmostAll k (fun n => n ^ (k - 1)) fun n Φ => DenseCNF.HasTreeLikeRefutation Φ (C * ↑n)
+'DenseCNF.expanding_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.ExpandingFormulas : Prop :=
+∃ c > 0,
+  ∀ (n : ℕ) (Φ : ProofSystems.CNF (Fin n)) (θ γ : ℝ),
+    2 ≤ θ →
+      0 < γ →
+        γ ≤ 1 →
+          Φ.Expands θ (1 + γ) →
+            have S := 2 ^ (c * (θ * γ ^ 3) ^ (1 / 10));
+            DenseCNF.NeedsSize Φ.toLinear S ∧ DenseCNF.NeedsResolutionSize Φ S
+'DenseCNF.expanding_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.ExpandingRank : Prop :=
+∃ c > 0,
+  ∀ (n : ℕ) (Φ : List (ProofSystems.LinearClause (Fin n))) (θ γ : ℝ),
+    2 ≤ θ →
+      0 < γ →
+        γ ≤ 1 →
+          (∀ (R : List (ProofSystems.LinearClause (Fin n))),
+              R.Sublist Φ → ↑R.length ≤ θ → (1 + γ) * ↑R.length ≤ ↑(DenseCNF.rank R)) →
+            DenseCNF.NeedsSize Φ (2 ^ (c * (θ * γ ^ 3) ^ (1 / 10)))
+'DenseCNF.expanding_on_linear_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.ExpandingOnLinearSets : Prop :=
+∀ α > 0,
+  ∃ c > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (Φ : ProofSystems.CNF (Fin n)),
+        Φ.WidthAtMost 3 → Φ.Expands (α * ↑n) (7 / 4) → DenseCNF.NeedsSize Φ.toLinear (2 ^ (c * ↑n))
+'DenseCNF.lifting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.Lifting : Prop :=
+∃ c > 0,
+  ∀ (n L : ℕ) (F : ProofSystems.CNF (Fin n)) (Φ : ProofSystems.CNF (Fin n × Fin 5)),
+    DenseCNF.IsLift F Φ →
+      (¬∃ lines, ProofSystems.Resolution.Refutation F lines ∧ lines.WidthAtMost L) →
+        DenseCNF.NeedsSize Φ.toLinear (2 ^ (c * ↑L ^ (1 / 10)))
+'DenseCNF.small_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.SmallLifts : Prop :=
+∀ (n k : ℕ) (F : ProofSystems.CNF (Fin n)),
+  F.WidthAtMost k → ∃ Φ, DenseCNF.IsLift F Φ ∧ Φ.WidthAtMost (5 * k) ∧ List.length Φ ≤ 16 ^ k * List.length F
+'DenseCNF.pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.Pigeonhole : Prop :=
+∃ c > 0,
+  ∀ (m ℓ : ℕ),
+    1 ≤ ℓ →
+      2 ^ ℓ < m →
+        ¬(DenseCNF.binaryPigeonhole m ℓ).Satisfiable ∧
+          DenseCNF.NeedsSize (DenseCNF.binaryPigeonhole m ℓ).toLinear (2 ^ (c * (2 ^ ℓ / ↑ℓ ^ 2) ^ (1 / 10)))
+'DenseCNF.nullstellensatz_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.NullstellensatzSeparation : Prop :=
+∃ C,
+  ∃ c > 0,
+    ∀ n ≥ 1,
+      ∃ V x Φ,
+        List.length Φ ≤ C * n ∧
+          Φ.WidthAtMost C ∧
+            ProofSystems.Nullstellensatz.RefutableInDegree (ProofSystems.CNF.equations (ZMod 2) Φ) C ∧
+              DenseCNF.NeedsSize Φ.toLinear (2 ^ (c * ↑n ^ (1 / 10)))
+'DenseCNF.proof_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.ProofSearch : Prop :=
+∃ reduce C,
+  Complexity.PolyTime reduce ∧
+    ∀ (F : ProofSystems.CNF ℕ),
+      F.WidthAtMost 3 →
+        have Φ := reduce F;
+        have N := ↑Φ.size;
+        ↑F.size ≤ N ∧
+          ¬Φ.Satisfiable ∧
+            (F.Satisfiable → DenseCNF.HasResolutionRefutation Φ (C * N)) ∧
+              (¬F.Satisfiable → DenseCNF.NeedsSize Φ.toLinear (2 ^ N ^ (1 / 100)))
+'DenseCNF.hard_to_approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.HardToApproximate : Prop :=
+∃ c > 0,
+  ∀ L ∈ Complexity.NP,
+    ∃ reduce,
+      Complexity.PolyTime reduce ∧
+        ∀ (x : List Bool),
+          match reduce x with
+          | (Φ, s) =>
+            ¬Φ.Satisfiable ∧
+              (x ∈ L → ∃ lines, ProofSystems.ParityResolution.Refutation Φ.toLinear lines ∧ lines.length ≤ s) ∧
+                (x ∉ L →
+                  ∀ (lines : List (ProofSystems.LinearClause ℕ)),
+                    ProofSystems.ParityResolution.Refutation Φ.toLinear lines → ↑s * 2 ^ ↑Φ.size ^ c < ↑lines.length)
+'DenseCNF.not_automatable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.NotAutomatable : Prop :=
+DenseCNF.Automatable → Complexity.P = Complexity.NP
+'DenseCNF.automatable_otherwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DenseCNF.AutomatableOtherwise : Prop :=
+Complexity.P = Complexity.NP → DenseCNF.Automatable

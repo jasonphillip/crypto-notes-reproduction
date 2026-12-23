@@ -1,0 +1,56 @@
+# lean exit status 0
+# theorems asked: 9
+'LearningDnf.encryption_from_dnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.EncryptionFromDnf : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    (LearningDnf.HardToLearn LearningDnf.dnfs LearningDnf.uniformOnly fun m => ↑m ^ ε) →
+      ∀ β < 1 + ε, BlockCiphers.Standard.PKE β
+'LearningDnf.usual_encryption_from_dnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.UsualEncryptionFromDnf : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    (LearningDnf.HardToLearn LearningDnf.dnfs LearningDnf.uniformOnly fun m => ↑m ^ ε) →
+      Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'LearningDnf.encryption_from_decision_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.EncryptionFromDecisionTrees : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    (LearningDnf.HardToLearn LearningDnf.decisionTrees LearningDnf.uniformOnly fun m => ↑m ^ ε) →
+      ∀ β < 1 + ε, BlockCiphers.Standard.PKE β
+'LearningDnf.encryption_from_log_juntas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.EncryptionFromLogJuntas : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    (LearningDnf.HardToLearn (fun N => LearningDnf.juntas (Nat.log 2 N) N) LearningDnf.uniformOnly fun m => ↑m ^ ε) →
+      ∀ β < 1 + ε, BlockCiphers.Standard.PKE β
+'LearningDnf.encryption_from_narrow_dnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.EncryptionFromNarrowDnf : Prop :=
+∀ (ε : ℝ),
+  1 / 2 < ε →
+    (LearningDnf.HardToLearn LearningDnf.narrowDnfs LearningDnf.allDistributions fun m => ↑m ^ ε) →
+      ∀ β < 2 / 3 * (1 + ε), BlockCiphers.Standard.PKE β
+'LearningDnf.encryption_from_juntas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.EncryptionFromJuntas : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    {K | LearningDnf.HardToLearn (LearningDnf.juntas K) LearningDnf.allDistributions fun x => ↑K ^ δ}.Infinite →
+      LearningDnf.PassiveEncryptionExists
+'LearningDnf.trying_all_terms_learns' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.TryingAllTermsLearns : Prop :=
+∃ c,
+  ∀ (m : ℕ),
+    0 < m →
+      LearningDnf.Learnable (LearningDnf.dnfs (2 ^ m)) (LearningDnf.uniformOnly (2 ^ m)) ((2 ^ m) ^ (c * m)) ∧
+        LearningDnf.Learnable (LearningDnf.narrowDnfs (2 ^ m)) (LearningDnf.allDistributions (2 ^ m))
+            ((2 ^ m) ^ (c * m)) ∧
+          ∀ (K : ℕ),
+            LearningDnf.Learnable (LearningDnf.juntas K (2 ^ m)) (LearningDnf.allDistributions (2 ^ m))
+              ((2 ^ m) ^ (c * (K + 1)))
+'LearningDnf.small_learners_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.SmallLearnersFail : Prop :=
+∀ e < 1, LearningDnf.HardToLearn (LearningDnf.juntas 1) LearningDnf.uniformOnly fun x => e
+'LearningDnf.conclusions_are_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LearningDnf.ConclusionsAreStandard : Prop :=
+(∀ (β : ℝ), 1 < β → BlockCiphers.Standard.PKE β → Cryptography.CCAEncryptionExists Cryptography.Polynomially) ∧
+  (LearningDnf.PassiveEncryptionExists → Cryptography.EncryptionExists Cryptography.Polynomially)

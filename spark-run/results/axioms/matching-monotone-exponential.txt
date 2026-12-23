@@ -1,0 +1,80 @@
+# lean exit status 0
+# theorems asked: 11
+'MonotoneMatching.matching_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.MatchingLowerBound : Prop :=
+MonotoneMatching.NeedsExponentialSize fun n C => C.Decides MonotoneMatching.HasPerfectMatching
+'MonotoneMatching.degree_three_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.DegreeThreeLowerBound : Prop :=
+∃ Γ,
+  MonotoneMatching.IsExplicitSubcubic Γ ∧
+    MonotoneMatching.NeedsExponentialSize fun n C => C.DecidesWithin (Γ n) MonotoneMatching.HasPerfectMatching
+'MonotoneMatching.separation_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.SeparationLowerBound : Prop :=
+∃ Γ, MonotoneMatching.IsExplicitSubcubic Γ ∧ MonotoneMatching.NeedsExponentialSize fun n C => C.Separates (Γ n)
+'MonotoneMatching.matching_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.MatchingUpperBound : Prop :=
+∃ c, ∀ n ≥ 1, ∃ C, C.Decides MonotoneMatching.HasPerfectMatching ∧ C.size ≤ c * n * 2 ^ n
+'MonotoneMatching.matching_with_negations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.MatchingWithNegations : Prop :=
+∃ c,
+  ∀ (n : ℕ),
+    Complexity.InSize Complexity.GateSet.binary (fun x => decide (MonotoneMatching.HasPerfectMatching {e | x e = true}))
+      (n ^ c + c)
+'MonotoneMatching.explicit_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.ExplicitFunction : Prop :=
+∃ Γ,
+  MonotoneMatching.IsExplicitSubcubic Γ ∧
+    (MonotoneMatching.NeedsExponentialSize fun n C => C.Separates (Γ n)) ∧
+      ∀ (F : Type) [inst : Field F],
+        ∃ f,
+          (∀ N ≥ 3,
+              ∃ bit,
+                ∀ (x : Fin N → Bool),
+                  f N x = true ↔
+                    MonotoneMatching.SpansOnes F {e | ∃ (edge : e ∈ Γ (N / 3)), x (bit ⟨e, edge⟩) = true}) ∧
+            (∀ (N : ℕ), Monotone (f N)) ∧
+              (∀ (N : ℕ),
+                  ∃ S, Function.Bijective S.label ∧ ∀ (x : Fin N → Bool), S.Accepts {i | x i = true} ↔ f N x = true) ∧
+                Complexity.Lang.ofFamily f ∈ Complexity.LOGSPACE ∧
+                  MonotoneMatching.NeedsExponentialSize fun N C =>
+                    ∀ (x : Fin N → Bool), C.Accepts {i | x i = true} ↔ f N x = true
+'MonotoneMatching.every_monotone_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.EveryMonotoneFunction : Prop :=
+∀ (N : ℕ) (f : (Fin N → Bool) → Bool),
+  Monotone f → ∃ C, (∀ (x : Fin N → Bool), C.Accepts {i | x i = true} ↔ f x = true) ∧ C.size ≤ 2 ^ (N + 1)
+'MonotoneMatching.clique_complexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.CliqueComplexity : Prop :=
+∃ c c',
+  0 < c ∧
+    ∀ (n k : ℕ),
+      2 ≤ k →
+        2 * k ≤ n →
+          (∀ (C : MonotoneMatching.MonotoneCircuit (Sym2 (Fin n))),
+              C.DecidesClique k → (↑n / ↑k) ^ (c * ↑k) ≤ ↑C.size) ∧
+            ∃ C, C.DecidesClique k ∧ ↑C.size ≤ (↑n / ↑k) ^ (c' * ↑k)
+'MonotoneMatching.simpler_questions_are_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.SimplerQuestionsAreEasy : Prop :=
+(∀ (F : Type) [inst : Field F], MonotoneMatching.IsEasy F fun x => MonotoneMatching.SpansOnes F) ∧
+  MonotoneMatching.IsEasy (ZMod 2) fun x => MonotoneMatching.AllComponentsEven
+'MonotoneMatching.simpler_questions_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.SimplerQuestionsLowerBound : Prop :=
+∃ Γ,
+  MonotoneMatching.IsExplicitSubcubic Γ ∧
+    (MonotoneMatching.NeedsExponentialSize fun n C => C.DecidesWithin (Γ n) MonotoneMatching.HasPerfectMatching) ∧
+      (MonotoneMatching.NeedsExponentialSize fun n C => C.DecidesWithin (Γ n) MonotoneMatching.AllComponentsEven) ∧
+        ∀ (F : Type) [inst : Field F],
+          MonotoneMatching.NeedsExponentialSize fun n C => C.DecidesWithin (Γ n) (MonotoneMatching.SpansOnes F)
+'MonotoneMatching.lifting_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MonotoneMatching.LiftingTheorem : Prop :=
+∃ c,
+  ∀ (η : ℝ),
+    0 < η →
+      η ≤ 1 →
+        ∃ J,
+          0 < J ∧
+            ↑J ≤ 2 ^ (c / η) ∧
+              ∃ v₀,
+                ∀ v ≥ v₀,
+                  ∀ (F : ProofSystems.CNF (Fin v)),
+                    (¬∃ lines, ProofSystems.Resolution.Refutation F lines ∧ lines.WidthAtMost ⌊η * ↑v⌋₊) →
+                      ∀ (D : MonotoneMatching.RectangleDag (MonotoneMatching.FalsifiedClause F J)), 2 ^ v < D.size

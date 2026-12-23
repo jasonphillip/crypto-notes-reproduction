@@ -56,7 +56,8 @@ def run(name: str) -> tuple[int, int, set[str]]:
         got = subprocess.run(['lean', '--tstack=65536', str(src)], env=dict(os.environ, LEAN_PATH=lean_path()),
                              capture_output=True, text=True)
     text = got.stdout + got.stderr
-    target = WORK / 'results' / 'axioms' / (name + '.txt')
+    complete = got.returncode == 0 and len(re.findall(r"depends on axioms|does not depend on any axioms", text)) == len(theorems)
+    target = WORK / 'results' / 'axioms' / (name + ('.txt' if complete else '.failed.txt'))
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text('# lean exit status %d\n# theorems asked: %d\n%s' % (got.returncode, len(theorems), text))
     used: set[str] = set()

@@ -1,0 +1,194 @@
+# 2026-12-23T01:47:04Z  check.py matching-no-small-sdp  JOBS=4
+OK Shared.LinearAlgebra.Positivity 2s
+OK Shared.Complexity.Definitions.Encoding 2s
+OK Shared.Probability.Definitions 3s
+OK Shared.Complexity.PolyTime.Calculus.Attr 0s
+OK Shared.LinearAlgebra.Definitions.Spectral 3s
+OK Shared.Complexity.Math.Sizes 3s
+OK Shared.Probability.Expectation 3s
+OK Shared.LinearAlgebra.Jensen 3s
+OK Shared.LinearAlgebra.Orthonormal 4s
+OK Shared.Probability.Events 2s
+OK Shared.Complexity.PolyTime.Calculus.Term 3s
+OK Shared.LinearAlgebra.VectorNorm 5s
+OK Shared.Complexity.PolyTime.Calculus.Order 2s
+OK Shared.Probability.Product 2s
+OK Shared.LinearAlgebra.SpectralTheorem 6s
+OK Shared.Complexity.PolyTime.Calculus.Coded 2s
+OK Shared.Probability.Conditioning 2s
+OK Shared.Complexity.PolyTime.Machine.Poly 2s
+OK Shared.Complexity.PolyTime.Calculus.Basic 3s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.LinearAlgebra.OperatorNorm 7s
+OK Shared.Probability.Uniform 3s
+OK Shared.LinearAlgebra.Convexity 3s
+OK Shared.LinearAlgebra.Spectral 7s
+OK Shared.LinearAlgebra.OperatorNormBounds 4s
+OK Shared.Algebra.Graphs.Defs 2s
+OK Shared.LinearAlgebra.Frobenius 5s
+OK Shared.Complexity.Machines.Basic 2s
+OK Shared.Algebra.Graphs.Basic 2s
+OK Shared.Complexity.PolyTime.Machine.Stacks 3s
+OK Shared.LinearAlgebra.Means 3s
+OK Shared.Algebra.Graphs.MultigraphDefs 2s
+OK Shared.Algebra.Graphs.Walks 2s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Probability.Fourier.Definitions 2s
+OK Shared.LinearAlgebra.Definitions.Growth 2s
+OK Shared.Probability.Distance 3s
+OK Shared.Probability.Fourier.Cube 3s
+OK Shared.LinearAlgebra.MatrixFunctions 16s
+OK MatchingSDP.Definitions 2s
+OK Shared.Algebra.Graphs.Multigraph 4s
+OK Shared.Probability.Concentration.Jensen 3s
+OK Shared.Probability.Bernoulli 3s
+OK Shared.LinearAlgebra.Limits 3s
+OK Shared.Probability.Basic 2s
+OK Shared.LinearAlgebra.Loewner 9s
+OK Shared.LinearAlgebra.Growth.LeadingTerm 4s
+OK Shared.LinearAlgebra.Derivative 3s
+OK Shared.LinearAlgebra.SingularValues 11s
+OK Shared.Algebra.Graphs.Mixing 4s
+OK Shared.Probability.Fourier.Degree 4s
+OK Shared.LinearAlgebra.PositiveMatrices 7s
+OK Shared.LinearAlgebra.Compactness 2s
+OK MatchingSDP.LogSpace.StackPrograms 3s
+OK Shared.LinearAlgebra.TraceNorm 8s
+OK MatchingSDP.Lifting.Averages 2s
+OK Shared.LinearAlgebra.Logb 3s
+OK Shared.LinearAlgebra.MeanValue 4s
+OK Shared.LinearAlgebra.Growth 3s
+OK MatchingSDP.Lifting.SquareRoots 4s
+OK Shared.LinearAlgebra.Growth.Exponential 5s
+OK MatchingSDP.LogSpace.CounterPrograms 5s
+OK Shared.Algebra.Graphs.Families 6s
+OK MatchingSDP.Lifting.Alternation 4s
+OK MatchingSDP.Lifting.FourierNorm 3s
+OK Shared.LinearAlgebra.Growth.Rules 4s
+OK MatchingSDP.Lifting.Rescaling 4s
+OK MatchingSDP.Matching.Patterns 4s
+OK MatchingSDP.Grigoriev 4s
+OK Shared.ProofSystems.CNF 0s
+OK MatchingSDP.Decoys 3s
+OK MatchingSDP.Lifting.HighDegree 4s
+OK MatchingSDP.Formulations.Basic 3s
+OK Shared.LinearAlgebra.GrowthTactic 6s
+OK Shared.ProofSystems.Tseitin 2s
+OK MatchingSDP.Lifting.SumOfSquares 3s
+OK Shared.Algebra.Graphs.Margulis 7s
+OK MatchingSDP.LogSpace.Loops 6s
+OK Shared.Probability.Duality.Separation 4s
+OK MatchingSDP.Matching.Partners 3s
+OK MatchingSDP.Matching.Gadget 5s
+OK MatchingSDP.Matching.Tseitin 3s
+OK Shared.ProofSystems.RandomCNF 4s
+OK MatchingSDP.Lifting 5s
+OK MatchingSDP.Statements 5s
+OK MatchingSDP.Graphs.Contraction 3s
+OK MatchingSDP.LogSpace.Arithmetic 4s
+OK MatchingSDP.Matching.Embedding 4s
+OK Shared.ProofSystems.RandomCNF.Basic 4s
+OK MatchingSDP.Graphs.Expanders 5s
+OK MatchingSDP.Formulations.Duality 5s
+OK MatchingSDP.LogSpace 4s
+OK MatchingSDP.Graphs.Numbering 4s
+OK MatchingSDP.Graphs.Splitting 7s
+OK Shared.ProofSystems.Expansion 4s
+OK Shared.ProofSystems.RandomCNF.OneClause 6s
+OK MatchingSDP.Formulations.Factorization 5s
+OK MatchingSDP.Matching.Rank 6s
+OK Shared.ProofSystems.Expansion.Basic 4s
+OK MatchingSDP.Graphs 5s
+OK MatchingSDP.Formulations.FreeVariables 5s
+OK MatchingSDP.Formulations.Linear 5s
+OK MatchingSDP.Matching 4s
+OK Shared.ProofSystems.RandomCNF.Expansion 8s
+OK MatchingSDP.MaxCSP.Instances 5s
+OK MatchingSDP.Polytopes.Faces 6s
+OK Shared.ProofSystems.RandomCNF.Law 5s
+OK MatchingSDP.UpperBounds.DynamicPrograms 6s
+OK MatchingSDP.Polytopes.Tours 8s
+OK MatchingSDP.Polytopes.Blossoms 7s
+OK MatchingSDP.MaxCSP.RandomInstances 10s
+OK MatchingSDP.Pattern 5s
+OK MatchingSDP.Polytopes.LineGraph 5s
+OK MatchingSDP.Polytopes.Cuts 4s
+OK MatchingSDP.UpperBounds.Tours 7s
+OK MatchingSDP.UpperBounds.Matchings 6s
+OK MatchingSDP.Sanity 25s
+OK MatchingSDP.Polytopes 4s
+OK MatchingSDP.MaxCSP 5s
+OK MatchingSDP.UpperBounds 4s
+OK MatchingSDP 3s
+built 136 of 136 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Algebra.Graphs.MultigraphDefs 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Fourier.Definitions 2s
+OK MatchingSDP.Definitions 2s
+OK MatchingSDP.Statements 3s
+built 9 of 9 modules
+TRUSTED 2 files, 306 lines
+LIBRARY 7 files, 719 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS MatchingSDP.perfectMatching_bound : MatchingSDP.PerfectMatchingBound (984 declarations replayed)
+PASS MatchingSDP.degreeThree_bound : MatchingSDP.DegreeThreeBound (500 declarations replayed)
+PASS MatchingSDP.oddSet_bound : MatchingSDP.OddSetBound (2 declarations replayed)
+PASS MatchingSDP.gadgetGraph_bound : MatchingSDP.GadgetGraphBound (0 declarations replayed)
+PASS MatchingSDP.perturbed_bound : MatchingSDP.PerturbedBound (2 declarations replayed)
+PASS MatchingSDP.travelingSalesman_bound : MatchingSDP.TravelingSalesmanBound (57 declarations replayed)
+PASS MatchingSDP.stableSet_bound : MatchingSDP.StableSetBound (12 declarations replayed)
+PASS MatchingSDP.correlation_bound : MatchingSDP.CorrelationBound (11 declarations replayed)
+PASS MatchingSDP.cut_bound : MatchingSDP.CutBound (8 declarations replayed)
+PASS MatchingSDP.approximateMatching_bound : MatchingSDP.ApproximateMatchingBound (11 declarations replayed)
+PASS MatchingSDP.linear_is_semidefinite : MatchingSDP.LinearIsSemidefinite (4 declarations replayed)
+PASS MatchingSDP.upper_bounds : MatchingSDP.UpperBounds (99 declarations replayed)
+PASS MatchingSDP.patternMatrix_bound : MatchingSDP.PatternMatrixBound (31 declarations replayed)
+PASS MatchingSDP.max3Xor_bound : MatchingSDP.Max3XorBound (205 declarations replayed)
+PASS MatchingSDP.max3Sat_bound : MatchingSDP.Max3SatBound (5 declarations replayed)
+PASS MatchingSDP.max3SatRatio_bound : MatchingSDP.Max3SatRatioBound (5 declarations replayed)
+PROOF-ONLY MatchingSDP.lifting [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.exists_admissible [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.hardGraph_degree_le [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.hardGraph_computableInLogSpace [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.hardGraph_psdRankAtLeast [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.HasFormulation.hasPsdFactorization (0 declarations replayed)
+PROOF-ONLY MatchingSDP.exists_certificate (0 declarations replayed)
+PROOF-ONLY MatchingSDP.exists_tseitin_pseudoExpectation [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.card_leaving [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.slack_eq_viol [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.sum_planted_sub_sq_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.ex_hide_sq_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.ex_hide_sub_sq_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.HasPsdFactorization.rescale (0 declarations replayed)
+PROOF-ONLY MatchingSDP.norm_sub_sq_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.exists_merge [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.Gadget.Hides.round [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.exists_merged [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.exists_sum_of_squares [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.IsPseudoExpectation.almost_nonneg [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.grigoriev_schoenebeck [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.exists_hard_pattern [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.cube_hasFormulation (10 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.disc_hasFormulation (6 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.distanceMatrix_hasPsdFactorization (1 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.bipartite_hasLinearFormulation (9 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.hasFormulation_zero (1 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.matchingPolytope_approximates (2 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.hasPsdFactorization_of_nonneg (1 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.slackMatrix_hasPsdFactorization (1 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.matrixInequality_bound (1 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.rothvoss (1 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.objective_bound (1 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.infimum_bound (10 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.exists_exact_relaxation (2 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.exists_small_relaxation (6 declarations replayed)
+PROOF-ONLY MatchingSDP.Sanity.exists_sumOfSquares_relaxation (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 5521f24eaeb3f39b passed

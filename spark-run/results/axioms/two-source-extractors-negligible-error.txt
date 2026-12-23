@@ -1,0 +1,101 @@
+# lean exit status 0
+# theorems asked: 7
+'TwoSource.extractor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoSource.Extractor : Prop :=
+∃ C c n₀ Ext,
+  0 < C ∧
+    0 < c ∧
+      (Complexity.PolyTime fun x =>
+          match x with
+          | ⟨n, (k, x, y)⟩ => List.ofFn (Ext n k x y)) ∧
+        ∀ (n k : ℕ),
+          n₀ ≤ n → TwoSource.threshold C n ≤ ↑k → k ≤ n → TwoSource.IsExtractor (Ext n k) (↑k) (↑k) (2 ^ (-↑k ^ c))
+'TwoSource.negligible_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoSource.NegligibleError : Prop :=
+∃ k₀ ε Ext,
+  (∀ (δ : ℝ), 0 < δ → ∀ᶠ (n : ℕ) in Filter.atTop, k₀ n ≤ ↑n ^ δ) ∧
+    Cryptography.Negligible ε ∧
+      (Complexity.PolyTime fun x =>
+          match x with
+          | ⟨n, (k, x, y)⟩ => List.ofFn (Ext n k x y)) ∧
+        ∀ (n k : ℕ), k₀ n ≤ ↑k → k ≤ n → TwoSource.IsExtractor (Ext n k) (↑k) (↑k) (ε n)
+'TwoSource.non_malleable_extractor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoSource.NonMalleableExtractor : Prop :=
+∃ C c n₀ Ext,
+  0 < C ∧
+    0 < c ∧
+      (Complexity.PolyTime fun x =>
+          match x with
+          | ⟨n, (k, τ, x, y)⟩ => List.ofFn (Ext n k τ x y)) ∧
+        ∀ (n k τ : ℕ),
+          n₀ ≤ n →
+            TwoSource.threshold C n ≤ ↑k →
+              k ≤ n → ↑τ ≤ ↑k ^ c → TwoSource.IsNonMalleable (Ext n k τ) τ (↑k) (2 ^ (-↑k ^ c))
+'TwoSource.unbalanced_extractor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoSource.UnbalancedExtractor : Prop :=
+∃ C c n₀ Ext,
+  0 < C ∧
+    0 < c ∧
+      (Complexity.PolyTime fun x =>
+          match x with
+          | ⟨n, ⟨n', (k, k', x, y)⟩⟩ => List.ofFn (Ext n n' k k' x y)) ∧
+        ∀ (n n' k k' : ℕ),
+          n₀ ≤ n' →
+            Real.logb 2 ↑n ^ C ≤ ↑k' →
+              TwoSource.threshold C n' ≤ ↑k' →
+                k' ≤ n' → k' ≤ k → k ≤ n → TwoSource.IsExtractor (Ext n n' k k') (↑k) (↑k') (2 ^ (-↑k' ^ c))
+'TwoSource.extractor_for_most_strings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoSource.ExtractorForMostStrings : Prop :=
+∃ c n₀ Ext,
+  0 < c ∧
+    (Complexity.PolyTime fun x =>
+        match x with
+        | ⟨n, ⟨n', (k, s, x, y)⟩⟩ => List.ofFn (Ext n n' k s x y)) ∧
+      ∀ (n n' k s : ℕ),
+        n₀ ≤ n' →
+          Real.logb 2 ↑n ≤ ↑s →
+            TwoSource.threshold 1 n' ≤ ↑s →
+              s ^ c ≤ n' →
+                s ^ c ≤ k →
+                  k ≤ n →
+                    ∀ (X : Law (TwoSource.BitString n)),
+                      X.HasMinEntropy ↑k →
+                        ∃ B,
+                          B.card ≤ 2 ^ s ^ c ∧
+                            ∀ y ∉ B,
+                              Close (2⁻¹ ^ s) (X.map fun x => Ext n n' k s x y)
+                                (unif (TwoSource.BitString (9 * k / 10)))
+'TwoSource.non_malleable_for_most_strings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoSource.NonMalleableForMostStrings : Prop :=
+∃ c n₀ Ext,
+  0 < c ∧
+    (Complexity.PolyTime fun x =>
+        match x with
+        | ⟨n, ⟨n', (r, s, x, y)⟩⟩ => List.ofFn (Ext n n' r s x y)) ∧
+      ∀ (n n' k r s τ : ℕ),
+        n₀ ≤ n' →
+          Real.logb 2 ↑n ≤ ↑s →
+            TwoSource.threshold 1 n' ≤ ↑s →
+              τ ≤ s →
+                s ^ c ≤ n' →
+                  s ^ c + (τ + 2) * r ≤ k →
+                    k ≤ n →
+                      ∀ (X : Law (TwoSource.BitString n × (Fin τ → TwoSource.BitString n))),
+                        (X.map Prod.fst).HasMinEntropy ↑k →
+                          ∃ B,
+                            B.card ≤ 2 ^ s ^ c ∧
+                              ∀ y₀ ∉ B,
+                                ∀ (y : Fin τ → TwoSource.BitString n'),
+                                  X.UniformGiven
+                                    (fun x =>
+                                      match x with
+                                      | (x₀, snd) => Ext n n' r s x₀ y₀)
+                                    (fun x j =>
+                                      match x, j with
+                                      | (x₀, x), j =>
+                                        if (x j, y j) = (x₀, y₀) then none else some (Ext n n' r s (x j) (y j)))
+                                    (2⁻¹ ^ s)
+'TwoSource.output_must_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoSource.OutputMustShrink : Prop :=
+∀ (n m k τ : ℕ) (ε : ℝ) (Ext : TwoSource.BitString n → TwoSource.BitString n → TwoSource.BitString m),
+  k ≤ n → τ < 2 ^ n → (↑τ + 1) * ε ≤ 1 / 2 → TwoSource.IsNonMalleable Ext τ (↑k) ε → (τ + 1) * m ≤ k + 1

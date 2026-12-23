@@ -1,0 +1,153 @@
+# 2026-12-23T01:48:44Z  check.py no-approximate-vbb-obfuscation  JOBS=4
+OK Shared.Cryptography.OneWay.Sampling 5s
+OK Shared.Complexity.Circuit.Majority 5s
+OK ApproximateObfuscation.Definitions 5s
+OK Shared.Complexity.PolyTime.Machine.Circuit 3s
+OK Shared.Cryptography.Approximate 5s
+OK Shared.Cryptography.OneWay.Counting 5s
+OK Shared.Probability.RandomLinear 3s
+OK Shared.Cryptography.Efficient 5s
+OK Shared.Cryptography.Spaces 5s
+OK Shared.Cryptography.Approximate.Loops 5s
+OK Shared.Cryptography.OneWay.ListDecoding 6s
+OK Shared.Cryptography.Definitions.Feistel 3s
+OK Shared.Probability.LeftoverHash 5s
+OK ApproximateObfuscation.Background.Attackers 6s
+OK Shared.Complexity.Bits.Linear 5s
+OK Shared.Cryptography.OneWay.GoldreichLevin 8s
+OK Shared.Cryptography.Ideal.Feistel 9s
+OK ApproximateObfuscation.Pseudorandom.Generator.Selection 5s
+OK ApproximateObfuscation.Background.Inverters 5s
+OK Shared.Cryptography.OneWay.ManyBits 5s
+OK ApproximateObfuscation.Background.Queries 6s
+OK ApproximateObfuscation.Construction 5s
+OK Shared.Cryptography.OneWay.Losses 5s
+OK Shared.Cryptography.OneWay.Column 5s
+OK ApproximateObfuscation.Pseudorandom.Generator.Search 5s
+OK Shared.Cryptography.OneWay.NextBits 6s
+OK Shared.Cryptography.OneWay.Staircase 5s
+OK ApproximateObfuscation.Hiding.Tables 7s
+OK Shared.Probability.Independence 4s
+OK Shared.Cryptography.OneWay.Construction 5s
+OK Shared.Cryptography.OneWay.Flatten 3s
+OK ApproximateObfuscation.Pseudorandom.Generator.FreshBits 8s
+OK ApproximateObfuscation.Pseudorandom.Generator.Replacement 7s
+OK Shared.Cryptography.Ideal.Games 4s
+OK Shared.Cryptography.OneWay.Stretch 6s
+OK Shared.Cryptography.EfficientIndependence 7s
+OK ApproximateObfuscation.Background.Oracles 9s
+OK ApproximateObfuscation.Pseudorandom.Generator.Column 5s
+OK ApproximateObfuscation.Pseudorandom.Stretch 5s
+OK ApproximateObfuscation.Hiding.Symbolic 12s
+OK ApproximateObfuscation.Pseudorandom.Generator.Staircase 5s
+OK ApproximateObfuscation.Background.Machines 4s
+OK ApproximateObfuscation.Pseudorandom.Tables 6s
+OK ApproximateObfuscation.Extraction.Calls 4s
+OK Shared.Cryptography.OneWay.DirectProduct 3s
+OK ApproximateObfuscation.Pseudorandom.Tree 3s
+OK ApproximateObfuscation.Pseudorandom.Generator 3s
+OK ApproximateObfuscation.Extraction.Nonces 3s
+OK Shared.Complexity.Classes.OracleClasses 4s
+OK ApproximateObfuscation.Hiding.Hit 7s
+OK ApproximateObfuscation.Background.Majority 4s
+OK ApproximateObfuscation.Pseudorandom 4s
+OK Shared.Cryptography.OneWay.Existence 6s
+OK ApproximateObfuscation.Background.Runs 6s
+OK ApproximateObfuscation.Construction.Efficiency 7s
+OK ApproximateObfuscation.Batches.Planting 3s
+OK ApproximateObfuscation.Limits.Examples 4s
+OK ApproximateObfuscation.Background.Strings 3s
+OK ApproximateObfuscation.Extraction.Voting 5s
+OK ApproximateObfuscation.Statements 3s
+OK ApproximateObfuscation.Limits.Necessity 4s
+OK ApproximateObfuscation.Hiding.Keys 6s
+OK ApproximateObfuscation.Extraction.Network 4s
+OK ApproximateObfuscation.Obfuscators.OracleCircuits 5s
+OK ApproximateObfuscation.Limits.InputLength 3s
+OK ApproximateObfuscation.Limits.Learning 3s
+OK ApproximateObfuscation.Batches 5s
+OK ApproximateObfuscation.Extraction.Lists 5s
+OK ApproximateObfuscation.Obfuscators.Circuits 3s
+OK ApproximateObfuscation.Obfuscators.Learner 3s
+OK Shared.Cryptography.Sanity 3s
+OK ApproximateObfuscation.Limits 3s
+OK ApproximateObfuscation.Obfuscators.Prefixes 6s
+OK ApproximateObfuscation.Hiding.Games 5s
+OK ApproximateObfuscation.Obfuscators.HeavyQueries 3s
+OK ApproximateObfuscation.Extraction.Extractor 5s
+OK ApproximateObfuscation.Obfuscators.RandomOracle 5s
+OK ApproximateObfuscation.Obfuscators.OneBit 6s
+OK ApproximateObfuscation.Extraction 7s
+OK ApproximateObfuscation.Construction.Errors 3s
+OK ApproximateObfuscation.Hiding 4s
+OK ApproximateObfuscation.Sanity 13s
+OK ApproximateObfuscation.Obfuscators 3s
+OK ApproximateObfuscation.SingleQuery 5s
+OK ApproximateObfuscation.Main 2s
+built 214 of 214 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK ApproximateObfuscation.Definitions 4s
+OK ApproximateObfuscation.Statements 3s
+built 15 of 15 modules
+TRUSTED 2 files, 313 lines
+LIBRARY 13 files, 1136 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS ApproximateObfuscation.robustlyUnobfuscatableFunctions : ApproximateObfuscation.RobustlyUnobfuscatableFunctions (2880 declarations replayed)
+PASS ApproximateObfuscation.singleQueryFamily : ApproximateObfuscation.SingleQueryFamily (0 declarations replayed)
+PASS ApproximateObfuscation.noApproximateObfuscator : ApproximateObfuscation.NoApproximateObfuscator (196 declarations replayed)
+PASS ApproximateObfuscation.noRandomOracleObfuscator : ApproximateObfuscation.NoRandomOracleObfuscator (102 declarations replayed)
+PASS ApproximateObfuscation.noOneBitObfuscator : ApproximateObfuscation.NoOneBitObfuscator (14 declarations replayed)
+PASS ApproximateObfuscation.oneWayFunctionsAreNecessary : ApproximateObfuscation.OneWayFunctionsAreNecessary (54 declarations replayed)
+PASS ApproximateObfuscation.obfuscatorsIfPEqualsNP : ApproximateObfuscation.ObfuscatorsIfPEqualsNP (182 declarations replayed)
+PASS ApproximateObfuscation.noExtractionAtOneHalf : ApproximateObfuscation.NoExtractionAtOneHalf (7 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.oneWayFunctionsExist_iff (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OneWayFunctionsExist.uniform (11 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OneWayFunctionsExist.P_ne_NP (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Attackers.CanRun.nonuniform (1 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Attackers.CanRun.polyBounded_rounds [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OracleNetlist.canRun (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.not_hidesSecret_of_leak (3 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.hidesSecret_of_ignores (1 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Family.blind_hides [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Family.leak_extractable [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Family.IsEfficient.not_extractable_half (1 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OracleNetlist.exists_call (1 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.IsObfuscator.withOracle (4 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.IsObfuscator.mono (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.isObfuscator_zero [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.isObfuscator_coin [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.not_isObfuscator_id (5 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.not_isOracleObfuscator_id (1 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Secrets.matching_bijective [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Secrets.add_labels [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Secrets.errorRate_function [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Secrets.errorRate_le [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.exists_extractor [74 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Services.Accurate.pr_nonce_ne_le [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Services.Accurate.close_nonce [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Services.Accurate.pr_gate_ne_le [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Services.Accurate.pr_spoiled_le [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.Hiding.view_independent [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OneWayFunctionsExist.hiding [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.SingleQueryFamily.robust (0 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OneWayFunctionsExist.pseudorandomGenerator (9 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OneWayFunctionsExist.pseudorandomFunction (2 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.OneWayFunctionsExist.strongPermutation (3 declarations replayed)
+PROOF-ONLY ApproximateObfuscation.IsOracleObfuscator.remove_oracle (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 5f04b11b3190a675 passed

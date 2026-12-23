@@ -1,0 +1,149 @@
+# 2026-12-23T01:51:05Z  check.py pke-from-dnf-learning-hardness  JOBS=4
+OK LearningDnf.Background.Chance 5s
+OK LearningDnf.Learning.Classes 5s
+OK LearningDnf.Identity.Merge 5s
+OK LearningDnf.Identity.Teams 7s
+OK LearningDnf.Labels.Defs 4s
+OK LearningDnf.ManyKeys.Garbling 5s
+OK LearningDnf.Learning.Learners 5s
+OK LearningDnf.ManyKeys.Masks 5s
+OK CircuitMinimization.Sums.LocalSums.Message 6s
+OK CircuitMinimization.Sums.Garbling 5s
+OK LearningDnf.Labels.Distinguishers 7s
+OK LearningDnf.Background.Minimax 4s
+OK LearningDnf.Identity.Serving 6s
+OK LearningDnf.Identity.OneLevel 7s
+OK LearningDnf.ManyKeys.Defs 3s
+OK LearningDnf.Identity.Halving 5s
+OK LearningDnf.Labels.Rejection 6s
+OK LearningDnf.ManyKeys.IndependentKey 6s
+OK LearningDnf.ManyKeys.TwoParts 3s
+OK LearningDnf.Identity.Game 4s
+OK CircuitMinimization.Sums.LocalSums.StageSize 5s
+OK LearningDnf.NoisyParities.Fourier 7s
+OK LearningDnf.Identity.Masks 7s
+OK LearningDnf.Labels.Voters 8s
+OK LearningDnf.ManyKeys.HardInstances 10s
+OK LearningDnf.Juntas.Sharing 7s
+OK LearningDnf.ManyKeys.Array 10s
+OK LearningDnf.Identity.Tower 8s
+OK LearningDnf.Equations.Defs 7s
+OK LearningDnf.Identity.TiledReferees 8s
+OK CircuitMinimization.Sums.LocalSums.Iteration 6s
+OK LearningDnf.Labels.OneRound 10s
+OK LearningDnf.Identity.Parameters 6s
+OK LearningDnf.Juntas.Strings 7s
+OK LearningDnf.Encryption.Translation 6s
+OK LearningDnf.NoisyParities.Projection 8s
+OK LearningDnf.Identity.ExactReferees 6s
+OK LearningDnf.Encryption.PadsFromArray 7s
+OK LearningDnf.Equations.Polynomial 4s
+OK LearningDnf.Juntas.Combiner 5s
+OK LearningDnf.Equations.FewStages 10s
+OK LearningDnf.ManyKeys 10s
+OK LearningDnf.Labels.Terms 5s
+OK LearningDnf.Identity 7s
+OK LearningDnf.NoisyParities.Samples 10s
+OK LearningDnf.Labels.Boosting 7s
+OK LearningDnf.Encryption.Pads 4s
+OK LearningDnf.Equations.ShortKeys 5s
+OK LearningDnf.Encryption.Shallow 6s
+OK LearningDnf.Labels.NextBit 4s
+OK LearningDnf.Definitions 5s
+OK LearningDnf.Juntas.AllSettings 5s
+OK LearningDnf.SearchForTerm.Consistency 5s
+OK LearningDnf.SearchForTerm.ShortKey 6s
+OK LearningDnf.NoisyParities.Reduction 5s
+OK LearningDnf.Encryption.FewLookups 5s
+OK LearningDnf.Equations 8s
+OK LearningDnf.Learning.Elimination 8s
+OK LearningDnf.Labels.HardCore 8s
+OK LearningDnf.SearchForJunta.KeyAndEquations 11s
+OK LearningDnf.Encryption.Exponents 9s
+OK LearningDnf.Learning.Translation 14s
+OK LearningDnf.Learning.FewInputs 11s
+OK LearningDnf.Labels.Draws 11s
+OK LearningDnf.Statements 13s
+OK LearningDnf.OneTerm 11s
+OK LearningDnf.Encryption 7s
+OK LearningDnf.NoisyParities 10s
+OK LearningDnf.Juntas 7s
+OK LearningDnf.Labels 6s
+OK LearningDnf.Learning 7s
+OK LearningDnf.Juntas.Translation 4s
+OK LearningDnf.SearchForJunta 6s
+OK LearningDnf.SearchForTerm 7s
+OK LearningDnf.Main 4s
+OK LearningDnf.Sanity 9s
+built 1210 of 1210 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK BlockCiphers.Standard.Learning 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK BlockCiphers.Standard.Encryption 4s
+OK LearningDnf.Definitions 4s
+OK LearningDnf.Statements 3s
+built 14 of 14 modules
+TRUSTED 4 files, 163 lines
+LIBRARY 10 files, 901 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS LearningDnf.encryption_from_dnf : LearningDnf.EncryptionFromDnf (21683 declarations replayed)
+PASS LearningDnf.usual_encryption_from_dnf : LearningDnf.UsualEncryptionFromDnf (4 declarations replayed)
+PASS LearningDnf.encryption_from_decision_trees : LearningDnf.EncryptionFromDecisionTrees (22 declarations replayed)
+PASS LearningDnf.encryption_from_log_juntas : LearningDnf.EncryptionFromLogJuntas (22 declarations replayed)
+PASS LearningDnf.encryption_from_narrow_dnf : LearningDnf.EncryptionFromNarrowDnf (1455 declarations replayed)
+PASS LearningDnf.encryption_from_juntas : LearningDnf.EncryptionFromJuntas (583 declarations replayed)
+PASS LearningDnf.trying_all_terms_learns : LearningDnf.TryingAllTermsLearns (42 declarations replayed)
+PASS LearningDnf.small_learners_fail : LearningDnf.SmallLearnersFail (14 declarations replayed)
+PASS LearningDnf.conclusions_are_standard : LearningDnf.ConclusionsAreStandard (10 declarations replayed)
+PROOF-ONLY LearningDnf.labels_of_uniform [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.labels_of_all [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.hard_juntas [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.draw_of_labels [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.smooth_draws [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.draws [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.OneTerm.read_send [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.generators_of_draws [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.noisy_parities_are_hard [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.hint_of_noisy_parities [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.hint_of_smooth_draws [70 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.hint_of_counting [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.hint_of_draws [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.identities_for_many_lookups [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.Identity.exact_referees [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.many_keys [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.encryption_of_generators [115 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.pke_of_generators [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.hypothesis_of_few_lookups [90 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY LearningDnf.hints_of_juntas [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.Juntas.passive_encryption_of_settings [194 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.encryption_of_hard_juntas [137 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BlockCiphers.Standard.CanLearn.of_rational (0 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.log_juntas_subset (4 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.allTrue_mem_dnfs [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.allTrue_mem_juntas_iff [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.allTrue_not_mem_narrowDnfs [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.parity_not_mem_dnfs [2 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.hypotheses_fail_above_one (3 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.examples_of_learner (14 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.all_functions_are_hard (2 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.encryption_from_one_distribution (1 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.one_le_of_message_ignored (4 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.broken_of_public_decryption (1 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.conclusions_give_key_agreement [22 declarations outside the trusted modules] (765 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.hard_labels_exist [31 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.known_variable_is_not_hard [31 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.examples_exist [46 declarations outside the trusted modules] (26 declarations replayed)
+PROOF-ONLY LearningDnf.Sanity.no_generator_without_key [29 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 9d97af5f54a3bf08 passed

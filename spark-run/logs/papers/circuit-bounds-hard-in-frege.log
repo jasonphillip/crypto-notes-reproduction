@@ -1,0 +1,155 @@
+# 2026-12-23T01:54:52Z  check.py circuit-bounds-hard-in-frege  JOBS=4
+OK CircuitBounds.Basics.Projections 5s
+OK Shared.ProofSystems.Algebraic 5s
+OK CircuitBounds.Masking.Rounds 6s
+OK CircuitBounds.Seeded.Programs 6s
+OK CircuitBounds.Generators.Convolution 5s
+OK CircuitBounds.Masking.Edges 5s
+OK Shared.ProofSystems.Bazzi.Encoding 7s
+OK CircuitBounds.Definitions 10s
+OK CircuitBounds.Switching.Queries 4s
+OK CircuitBounds.Basics.Trees 5s
+OK Shared.ProofSystems.Bazzi.Concentration 6s
+OK CircuitBounds.Seeded.Circuits 4s
+OK CircuitBounds.Generators.GeometricSeries 4s
+OK CircuitBounds.Switching.Cells 5s
+OK CircuitBounds.Seeded.Wires 4s
+OK Shared.ProofSystems.Bazzi.Sandwich 4s
+OK Shared.ProofSystems.Algebraic.Soundness 7s
+OK CircuitBounds.Switching.LongPaths 6s
+OK CircuitBounds.Generators.Symbols 5s
+OK CircuitBounds.Masking.EdgeGates 4s
+OK CircuitBounds.Seeded.Realization 5s
+OK CircuitBounds.Generators.FastConvolution 4s
+OK CircuitBounds.Barrier.Rules 7s
+OK CircuitBounds.Masking.Values 5s
+OK CircuitBounds.Basics.Switches 4s
+OK CircuitBounds.Masking.Records 4s
+OK CircuitBounds.Algebraic.Characters 7s
+OK CircuitBounds.Generators.FieldMultiplication 6s
+OK CircuitBounds.Masking.Wires 3s
+OK CircuitBounds.Switching.Questions 3s
+OK CircuitBounds.Switching.Tests 7s
+OK CircuitBounds.Algebraic.Monomials 8s
+OK CircuitBounds.Generators.SmallBias 8s
+OK CircuitBounds.Masking.Locality 3s
+OK CircuitBounds.Lifting.Layers 5s
+OK Shared.Algebra.Codes.BCH 6s
+OK Shared.ProofSystems.Bazzi.Theorem 8s
+OK CircuitBounds.Basics.Strategies 6s
+OK CircuitBounds.Switching.Encoding 5s
+OK CircuitBounds.Barrier.Pieces 4s
+OK CircuitBounds.Algebraic.Equations 6s
+OK CircuitBounds.Switching.CanonicalTree 6s
+OK CircuitBounds.Switching.Hybrid 7s
+OK CircuitBounds.Lifting.Reasons 9s
+OK Shared.ProofSystems.Resolution.Simulation 0s
+OK CircuitBounds.Algebraic.DecoyCircuit 8s
+OK Shared.Algebra.Codes.Independence 7s
+OK CircuitBounds.Algebraic.Bias 5s
+OK CircuitBounds.Algebraic.Degree 3s
+OK CircuitBounds.Masking.Indices 4s
+OK CircuitBounds.Barrier.Translation 5s
+OK CircuitBounds.Algebraic.LinearBluff 5s
+OK CircuitBounds.Lifting.Evaluations 4s
+OK CircuitBounds.Algebraic.Events 3s
+OK CircuitBounds.Algebraic.InnerProduct 5s
+OK CircuitBounds.Seeded.Descriptions 7s
+OK CircuitBounds.Algebraic.GoodKey 5s
+OK CircuitBounds.Generators.Independent 4s
+OK Shared.ProofSystems.Algebraic.SimulatesResolution 4s
+OK CircuitBounds.Switching 4s
+OK CircuitBounds.Masking.Parameters 4s
+OK CircuitBounds.Masking.Circuit 5s
+OK CircuitBounds.Lifting.Forcing 4s
+OK CircuitBounds.Algebraic.Decoys 5s
+OK CircuitBounds.UpperBound.CaseAnalysis 5s
+OK CircuitBounds.Lifting.LookupTable 6s
+OK CircuitBounds.Barrier.DepthReduction 5s
+OK CircuitBounds.Algebraic.SecondKey 3s
+OK CircuitBounds.Barrier.OneSystem 7s
+OK CircuitBounds.Seeded 3s
+OK CircuitBounds.Masking 4s
+OK CircuitBounds.Statements 4s
+OK CircuitBounds.Algebraic.Logarithms 5s
+OK CircuitBounds.Barrier.FewInputs 6s
+OK CircuitBounds.Lifting 5s
+OK CircuitBounds.UpperBound 4s
+OK CircuitBounds.Barrier 5s
+OK CircuitBounds.Algebraic 6s
+OK CircuitBounds.Checks.Meaning 3s
+OK CircuitBounds.Checks.Encodings 3s
+OK CircuitBounds.Main 4s
+OK CircuitBounds.Checks.Ranges 3s
+OK CircuitBounds.Checks 3s
+built 139 of 139 modules
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.ProofSystems.Resolution 0s
+OK Shared.ProofSystems.Frege 0s
+OK Shared.ProofSystems.FregeDepth 0s
+OK Shared.ProofSystems.FregeComplete 0s
+OK Shared.LinearAlgebra.Definitions.Growth 2s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.ProofSystems.Algebraic 3s
+OK CircuitBounds.Definitions 6s
+OK CircuitBounds.Statements 2s
+built 11 of 11 modules
+TRUSTED 2 files, 208 lines
+LIBRARY 9 files, 404 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS CircuitBounds.frege_lower_bound : CircuitBounds.FregeLowerBound (1492 declarations replayed)
+PASS CircuitBounds.no_short_frege_proofs : CircuitBounds.NoShortFregeProofs (6 declarations replayed)
+PASS CircuitBounds.no_short_proofs_of_superpolynomial_bounds : CircuitBounds.NoShortProofsOfSuperpolynomialBounds (3 declarations replayed)
+PASS CircuitBounds.removing_the_limit : CircuitBounds.RemovingTheLimit (540 declarations replayed)
+PASS CircuitBounds.improving_the_exponent : CircuitBounds.ImprovingTheExponent (10 declarations replayed)
+PASS CircuitBounds.algebraic_lower_bound : CircuitBounds.AlgebraicLowerBound (619 declarations replayed)
+PASS CircuitBounds.no_short_algebraic_proofs : CircuitBounds.NoShortAlgebraicProofs (4 declarations replayed)
+PASS CircuitBounds.trying_every_circuit : CircuitBounds.TryingEveryCircuit (68 declarations replayed)
+PASS CircuitBounds.split_frege_lower_bound : CircuitBounds.SplitFregeLowerBound (12 declarations replayed)
+PASS CircuitBounds.split_algebraic_lower_bound : CircuitBounds.SplitAlgebraicLowerBound (2 declarations replayed)
+PROOF-ONLY CircuitBounds.circuitFormula_satisfiable_iff [24 declarations outside the trusted modules] (67 declarations replayed)
+PROOF-ONLY CircuitBounds.splitFormula_satisfiable_iff (8 declarations replayed)
+PROOF-ONLY CircuitBounds.splitFormula_width (5 declarations replayed)
+PROOF-ONLY CircuitBounds.exists_unsatisfiable (16 declarations replayed)
+PROOF-ONLY ProofSystems.Frege.shoenfield_complete [7 declarations outside the trusted modules] (116 declarations replayed)
+PROOF-ONLY CircuitBounds.frege_refutations_exist (78 declarations replayed)
+PROOF-ONLY CircuitBounds.no_short_proofs_with_few_alternations (6 declarations replayed)
+PROOF-ONLY CircuitBounds.frege_proofs_exist (1 declarations replayed)
+PROOF-ONLY CircuitBounds.superpolynomial_two_pow_quarter (4 declarations replayed)
+PROOF-ONLY CircuitBounds.eventually_unsatisfiable (3 declarations replayed)
+PROOF-ONLY CircuitBounds.ranges_contain_unsatisfiable (1 declarations replayed)
+PROOF-ONLY CircuitBounds.circuitFormula_isEncoding [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.isEncoding_of_local [38 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CircuitBounds.IsEncoding.further_variables [32 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CircuitBounds.frege_lower_bound_of_encoding [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.algebraic_lower_bound_of_encoding [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.switching_lemma [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Masking.Layer.build_circuit [116 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Builds.toDisguise [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Masking.Strings.records_are_fresh [80 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Switching.simple_of_no_long_path [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Switching.longPaths_ideal [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Switching.FreshRecords.fools [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Switching.Fools.longPaths_le [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ProofSystems.bazzi [11 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY ProofSystems.bazzi_two_pow [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.stack_layers [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.lifting [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.lookup_table [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.hard_circuit_for_frege [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.exists_small_bias [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Algebraic.decoy_lemma [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Algebraic.exists_good_key [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Algebraic.exists_believer [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Algebraic.exists_bluffing_circuit [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Algebraic.needsAlgebraicSize_of_canBluff [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Barrier.exists_small_unsatisfiable_part (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Barrier.depth_reduction (0 declarations replayed)
+PROOF-ONLY CircuitBounds.Barrier.complete_simulates (0 declarations replayed)
+PROOF-ONLY CircuitBounds.shallow_refutations (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 7836cb54c628dfec passed

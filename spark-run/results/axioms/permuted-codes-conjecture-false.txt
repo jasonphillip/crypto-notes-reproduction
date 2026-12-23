@@ -1,0 +1,165 @@
+# lean exit status 0
+# theorems asked: 14
+'PermutedCodes.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.Counterexample : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+  Fintype.card K = 64 →
+    have A := PermutedCodes.Algorithm.test K;
+    ∃ C,
+      C.Explicit ∧
+        Complexity.PolyTime A ∧
+          (∀ (n : ℕ), PermutedCodes.IsAGCode (17 / 56) (C.code n)) ∧
+            (∀ n ≥ 1, 56 * n ≤ C.N n ∧ C.N n ≤ 448 * n ∧ ↑(C.N n / 56) < PermutedCodes.dualDistance (C.code n)) ∧
+              ∀ (Q : ℕ → ℕ),
+                (∀ᶠ (n : ℕ) in Filter.atTop, 7 * Real.logb 2 ↑(C.N n) ≤ ↑(Q n)) →
+                  Filter.Tendsto (fun n => PermutedCodes.Adv A (PermutedCodes.permutedCode (C.code n) (1 / 200) (Q n)))
+                    Filter.atTop (nhds 1)
+'PermutedCodes.size_of_the_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.SizeOfTheSystem : Prop :=
+(∀ᶠ (N : ℕ) in Filter.atTop, N ^ 19 ≤ (PermutedCodes.Algorithm.unknowns (PermutedCodes.Algorithm.rows N)).card) ∧
+  (∃ c,
+      ∀ᶠ (N : ℕ) in Filter.atTop,
+        (PermutedCodes.Algorithm.unknowns (PermutedCodes.Algorithm.rows N)).card ≤ c * N ^ 20) ∧
+    ∃ c,
+      ∀ (K : Type) [Field K] [inst : Fintype K],
+        Fintype.card K = 64 →
+          ∀ (N : ℕ) (y : Fin N → Fin (PermutedCodes.Algorithm.rows N) → K),
+            (PermutedCodes.Algorithm.equations y).card ≤ c * N ^ 16
+'PermutedCodes.binary_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.BinaryCounterexample : Prop :=
+∃ C A,
+  C.Explicit ∧
+    Complexity.PolyTime A ∧
+      (∃ K x x_1 B D, C = D.inBits B ∧ ∀ (n : ℕ), PermutedCodes.IsAGCode (17 / 56) (D.code n)) ∧
+        (∀ n ≥ 1, 336 * n ≤ C.N n ∧ C.N n ≤ 2688 * n ∧ ↑(C.N n / 336) < PermutedCodes.dualDistance (C.code n)) ∧
+          ∃ η > 0,
+            ∃ k,
+              ∀ (Q : ℕ → ℕ),
+                (∀ᶠ (n : ℕ) in Filter.atTop, ↑k * Real.logb 2 ↑(C.N n) ≤ ↑(Q n)) →
+                  Filter.Tendsto (fun n => PermutedCodes.Adv A (PermutedCodes.permutedCode (C.code n) η (Q n)))
+                    Filter.atTop (nhds 1)
+'PermutedCodes.conjecture_is_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.ConjectureIsFalse : Prop :=
+(∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+    Fintype.card K = 64 → ¬PermutedCodes.PermutedCodesConjecture K (1 / 200)) ∧
+  (∃ η > 0, ¬PermutedCodes.PermutedCodesConjecture (ZMod 2) η) ∧
+    ∀ η ∈ Set.Ico 0 1,
+      ∃ b ≥ 1,
+        ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+          Fintype.card K = 2 ^ b → ¬PermutedCodes.PermutedCodesConjecture K η
+'PermutedCodes.tower_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.TowerCodes : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K] (ℓ : ℕ),
+  (∃ e ≥ 3, ℓ = 2 ^ e) →
+    Fintype.card K = ℓ ^ 2 →
+      ∃ C,
+        C.Explicit ∧
+          ∀ (n : ℕ),
+            have J := ℓ ^ max 1 (Nat.clog ℓ n);
+            C.N n = (ℓ ^ 2 - ℓ) * J ∧
+              C.code n ≠ ⊤ ∧
+                ↑J < PermutedCodes.dualDistance (C.code n) ∧
+                  ∃ X, 0 ≤ X.G ∧ PermutedCodes.deg X.G = (2 * ↑ℓ + 1) * ↑J ∧ ↑(C.code n) = X.code
+'PermutedCodes.all_AG_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.AllAGCodes : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+  ∀ κ ∈ Set.Ico 0 1,
+    ∃ η₀ > 0,
+      ∃ k c A,
+        Complexity.PolyTime A ∧
+          ∀ N ≥ 2,
+            ∀ (C : LinearCode K (Fin N)),
+              PermutedCodes.IsAGCode κ C → PermutedCodes.Recognizes A C η₀ k (c / Real.logb 2 ↑N)
+'PermutedCodes.all_binary_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.AllBinaryImages : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Algebra (ZMod 2) K] (b : ℕ),
+  Fintype.card K = 2 ^ b →
+    ∀ κ ∈ Set.Ico 0 1,
+      ∃ η₀ > 0,
+        ∃ k c A,
+          Complexity.PolyTime A ∧
+            ∀ N ≥ 2,
+              ∀ (C : LinearCode K (Fin N)) (B : Fin N → Module.Basis (Fin b) (ZMod 2) K),
+                PermutedCodes.IsAGCode κ C →
+                  PermutedCodes.Recognizes A (PermutedCodes.binaryImage B C) η₀ k (c / Real.logb 2 ↑N)
+'PermutedCodes.noisy_McEliece_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.NoisyMcElieceKeys : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Algebra (ZMod 2) K] (b : ℕ),
+  Fintype.card K = 2 ^ b →
+    ∀ κ ∈ Set.Ico 0 1,
+      ∃ η₀ > 0,
+        ∃ k c A,
+          Complexity.PolyTime A ∧
+            ∀ N ≥ 2,
+              ∀ (C : LinearCode K (Fin N)) (B : Fin N → Module.Basis (Fin b) (ZMod 2) K),
+                PermutedCodes.IsAGCode κ C →
+                  ∀ (d Q : ℕ) (M : Matrix (Fin (N * b)) (Fin d) (ZMod 2)),
+                    LinearCode.ofGenerator M.transpose = PermutedCodes.binaryImage B C →
+                      ↑k * Real.logb 2 (↑N * ↑b) ≤ ↑Q →
+                        ∀ (σ : Equiv.Perm (Fin (N * b))) (S : Matrix (Fin d) (Fin Q) (ZMod 2)),
+                          ∀ η ∈ Set.Icc 0 η₀,
+                            1 - c / Real.logb 2 ↑N ≤ PermutedCodes.Adv A (PermutedCodes.noisyKey (η / 2) σ (M * S))
+'PermutedCodes.every_noise_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.EveryNoiseRate : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+    Fintype.card K = PermutedCodes.ell k ^ 2 →
+      ∃ C B B' N₀,
+        C.Explicit ∧
+          Complexity.PolyTime B ∧
+            Complexity.PolyTime B' ∧
+              (∀ (n : ℕ), PermutedCodes.IsAGCode (1 / (2 * ↑(PermutedCodes.rho k))) (C.code n)) ∧
+                (∀ n ≥ 1,
+                    n ≤ C.N n ∧ C.N n ≤ PermutedCodes.ell k ^ 3 * n ∧ ↑n < PermutedCodes.dualDistance (C.code n)) ∧
+                  ∀ (n : ℕ), N₀ ≤ C.N n → PermutedCodes.HeavyNoiseBounds k B B' (C.code n)
+'PermutedCodes.heavy_noise_all_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.HeavyNoiseAllCodes : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+    64 * PermutedCodes.rho k ^ 2 ≤ Fintype.card K →
+      ∃ B B' N₀,
+        Complexity.PolyTime B ∧
+          Complexity.PolyTime B' ∧
+            ∀ N ≥ N₀,
+              ∀ (X : PermutedCodes.Curve K N),
+                0 ≤ X.G →
+                  2 * ↑(PermutedCodes.rho k) * PermutedCodes.deg X.G ≤ ↑N →
+                    ∀ (C : LinearCode K (Fin N)), ↑C ⊆ X.code → PermutedCodes.HeavyNoiseBounds k B B' C
+'PermutedCodes.puzzle_distinguisher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.PuzzleDistinguisher : Prop :=
+∀ δ ∈ Set.Ioo 0 1,
+  ∀ (k : ℕ),
+    72 / δ ^ 2 ≤ ↑k →
+      ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+        Fintype.card K = PermutedCodes.ell k ^ 2 →
+          ∃ C,
+            C.Explicit ∧
+              (∀ n ≥ 1, n ≤ C.N n ∧ C.N n ≤ PermutedCodes.ell k ^ 3 * n ∧ ↑n < PermutedCodes.dualDistance (C.code n)) ∧
+                ∀ (w : ℕ → ℕ),
+                  (∀ n ≥ 1, δ * ↑(C.N n) ≤ ↑(w n) ∧ w n ≤ C.N n) →
+                    ∃ d D,
+                      Cryptography.Samplable D ∧
+                        Filter.Tendsto
+                            (fun n =>
+                              Cryptography.advantage (fun Y => D ⟨n ^ d, ⟨w n, ⟨C.N n, Y⟩⟩⟩)
+                                (PermutedCodes.puzzle (C.code n) (w n) (n ^ d)) (PermutedCodes.puzzle ⊤ (w n) (n ^ d)))
+                            Filter.atTop (nhds 1) ∧
+                          Filter.Tendsto
+                            (fun n =>
+                              Cryptography.advantage (fun Y => D ⟨n ^ d, ⟨w n, ⟨C.N n, fun t => (Y t).2⟩⟩⟩)
+                                (PermutedCodes.hintedPuzzle (C.code n) (w n) (n ^ d))
+                                (PermutedCodes.hintedPuzzle ⊤ (w n) (n ^ d)))
+                            Filter.atTop (nhds 1)
+'PermutedCodes.puzzles_conjecture_is_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.PuzzlesConjectureIsFalse : Prop :=
+∃ b ≥ 1,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] [inst_2 : Complexity.Coded K],
+    Fintype.card K = 2 ^ b → ¬PermutedCodes.PuzzlesConjecture K ∧ ¬PermutedCodes.HintedPuzzlesConjecture K
+'PermutedCodes.reedSolomon_in_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.ReedSolomonInBits : Prop :=
+(∀ α ∈ Set.Ioo 0 1, ∀ η₀ ∈ Set.Ioo 0 1, 2 * binaryEntropy (η₀ / 2) < 1 - α → PermutedCodes.RecognizesReedSolomon α η₀) ∧
+  PermutedCodes.RecognizesReedSolomon (1 / 2) (1 / 12)
+'PermutedCodes.few_entries_are_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PermutedCodes.FewEntriesAreUniform : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (N Q d : ℕ) (C : LinearCode K (Fin N)) (η : ℝ),
+  ↑d < PermutedCodes.dualDistance C → ((PermutedCodes.permutedCode C η Q).map Function.uncurry).KWiseUniform d

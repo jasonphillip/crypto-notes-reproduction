@@ -1,0 +1,232 @@
+# 2026-12-23T01:53:44Z  check.py pke-from-linearly-many-equations  JOBS=4
+OK DualDistance.Background.Filtration 3s
+OK Shared.Algebra.Graphs.Forests 3s
+OK DualDistance.Background.SquareField 4s
+OK Tanner.Definitions 4s
+OK DualDistance.Interpolation.Curve 3s
+OK Tanner.Hypergraph 4s
+OK Tanner.Series.Jets 5s
+OK Tanner.Series.Excess 5s
+OK DualDistance.Interpolation.Weights 4s
+OK LinearLength.Definitions 3s
+OK DualDistance.Definitions 4s
+OK DualDistance.Interpolation.Zeros 4s
+OK Tanner.Series.Taylor 3s
+OK Tanner.SquareZero 8s
+OK DualDistance.Expander.Graph.Series 5s
+OK Shared.Algebra.Graphs.Cycles 4s
+OK Tanner.Series.Products 4s
+OK DualDistance.Expander.Draw.Excess 5s
+OK Tanner.Statements 4s
+OK DualDistance.Background.InformationSets 5s
+OK DualDistance.Background.ParityChecks 5s
+OK Tanner.Series.Telescope 7s
+OK LinearLength.Definitions.Scheme 4s
+OK DualDistance.Interpolation.Sums 7s
+OK DualDistance.Explicit.Cosets 4s
+OK DualDistance.Interpolation.Steps 3s
+OK Tanner.Series 6s
+OK DualDistance.Expander.SitesAndHubs 4s
+OK Shared.Algebra.Graphs.Moore 4s
+OK Tanner.Rate.Root 7s
+OK DualDistance.Expander.Graph.Flow 4s
+OK DualDistance.Expander.Graph.Skew 6s
+OK Tanner.Rate.Fixed 4s
+OK DualDistance.Expander.Draw.Model 4s
+OK Tanner.Rate.Offsets 6s
+OK Tanner.Girth.Words 6s
+OK Tanner.Rate.Box 3s
+OK DualDistance.Explicit.Moore 4s
+OK LinearLength.Background.Codes 4s
+OK Tanner.Truncated 4s
+OK DualDistance.Explicit.Group 7s
+OK LinearLength.Background.Hypergraph 4s
+OK Tanner.Rate 3s
+OK DualDistance.Explicit.IncidenceGraph 4s
+OK DualDistance.Expander.Graph.Generators 5s
+OK DualDistance.Expander.Draw.Moment 7s
+OK DualDistance.RankTests.Form 4s
+OK DualDistance.Interpolation.Product 7s
+OK Tanner.Girth.Group 6s
+OK LinearLength.Background.Determined 3s
+OK LinearLength.Background.Equations 3s
+OK DualDistance.Interpolation.Truncation 5s
+OK DualDistance.Interpolation.Root 4s
+OK DualDistance.Explicit.Girth 5s
+OK DualDistance.Expander.Graph.Product 5s
+OK Tanner.Girth.Hereditary 4s
+OK Shared.Algebra.Graphs.ConnectedSets 5s
+OK DualDistance.Expander.Graph.Sites 4s
+OK DualDistance.RankTests.FullRank 6s
+OK LinearLength.Attacks.LowNoise.Test 5s
+OK Shared.Cryptography.PublicKey.Guessing 4s
+OK LinearLength.Attacks.LowNoise.RandomDiagonal 4s
+OK Shared.Cryptography.PublicKey.ProtocolOperations 4s
+OK Tanner.Girth 4s
+OK LinearLength.Background.MatroidUnion 4s
+OK Shared.Cryptography.PublicKey.Voting 3s
+OK DualDistance.Interpolation 6s
+OK LinearLength.Background.Girth 4s
+OK DualDistance.Expander.Draw.UnionBound 5s
+OK DualDistance.RankTests.HalfRank 3s
+OK DualDistance.Statements 2s
+OK DualDistance.Expander.Graph.Auxiliary 6s
+OK Shared.Cryptography.PublicKey.Conversions 6s
+OK Shared.Cryptography.OneWay.XorLemma 5s
+OK DualDistance.Explicit.Family 3s
+OK DualDistance.Explicit.Plane 5s
+OK LinearLength.Attacks.LowNoise.Spread 5s
+OK LinearLength.Statements.Sections 2s
+OK DualDistance.Expander.Draw.Deletion 4s
+OK LinearLength.Background.Computed 3s
+OK Shared.Cryptography.PublicKey.Repetition 5s
+OK DualDistance.Expander.Graph.Size 4s
+OK DualDistance.RankTests.Circuits 4s
+OK LinearLength.Background.Field 4s
+OK Shared.Cryptography.PublicKey.ProtocolRepetition 4s
+OK Shared.Complexity.Definitions.CircuitClasses 2s
+OK LinearLength.Blocks.Shape 4s
+OK LinearLength.Background.Scaling 3s
+OK Shared.Probability.Concentration.McDiarmid 3s
+OK LinearLength.Statements 2s
+OK DualDistance.RankTests 3s
+OK DualDistance.Explicit.Algorithm.Listing 6s
+OK LinearLength.Scheme.Decryption.OneBlock 5s
+OK LinearLength.RankTest 6s
+OK DualDistance.Explicit.Algorithm.Numbering 4s
+OK LinearLength.Attacks.LowNoise.Algorithm 6s
+OK DualDistance.Expander.Graph.Multipliers 6s
+OK DualDistance.Explicit.Multipliers 3s
+OK LinearLength.Background.LocalCodes 4s
+OK Shared.Complexity.Circuit.PPoly 4s
+OK Shared.Cryptography.PublicKey.WeakSchemes 4s
+OK DualDistance.Expander.Draw 4s
+OK LinearLength.Scheme.Security.Blockwise 3s
+OK DualDistance.Expander.Graph.Contraction 4s
+OK LinearLength.Attacks.LowNoise.Soundness 4s
+OK LinearLength.Blocks.Explicit.Listing 5s
+OK LinearLength.Attacks.Tests 5s
+OK LinearLength.Background.BoundedDifferences 5s
+OK LinearLength.Parameters 4s
+OK LinearLength.Background.Conditioning 5s
+OK LinearLength.Blocks.Explicit.Elimination 4s
+OK LinearLength.Blocks.Multipliers 6s
+OK DualDistance.Explicit.Algorithm 3s
+OK LinearLength.Hexagon 20s
+OK DualDistance.Explicit.Test 5s
+OK DualDistance.Explicit.ShortCheck 8s
+OK LinearLength.Scheme.Feasible 3s
+OK LinearLength.Scheme.Security.OneBlock 6s
+OK LinearLength.RankTest.Algorithm 4s
+OK DualDistance.Expander.Partner 4s
+OK DualDistance.Expander.Wiring 6s
+OK LinearLength.Lists 4s
+OK LinearLength.Scheme.Algorithms.Sampling 5s
+OK LinearLength.Attacks.LowNoise 3s
+OK DualDistance.Expander.Graph 4s
+OK LinearLength.Scheme.Decryption 6s
+OK LinearLength.Blocks.Explicit 5s
+OK LinearLength.Attacks.AttackersMultipliers 6s
+OK LinearLength.Scheme.Amplification 7s
+OK LinearLength.Attacks.Independence 5s
+OK DualDistance.Explicit 5s
+OK LinearLength.Cited.Systems 4s
+OK DualDistance.Expander 5s
+OK LinearLength.Scheme.Algorithms 6s
+OK LinearLength.Scheme.Security 5s
+OK LinearLength.Attacks.OnTheLists 4s
+OK LinearLength.Attacks.SchemeBroken.OneBlock 5s
+OK LinearLength.Blocks 4s
+OK LinearLength.Sanity.SmallCircuits 5s
+OK LinearLength.Sanity.NoNoise 6s
+OK LinearLength.Sanity.Advice 4s
+OK LinearLength.Background.Parts 4s
+OK LinearLength.Attacks.AssumptionFalse 4s
+OK LinearLength.Cited.Plane 6s
+OK LinearLength.Scheme.Advice 4s
+OK LinearLength.Encryption 6s
+OK LinearLength.Attacks.SchemeBroken 5s
+OK LinearLength.Cited.LinearExpanders 6s
+OK LinearLength.Sanity 6s
+OK LinearLength.Attacks.AllOnes 5s
+OK LinearLength.Sanity.LinearExpanders 4s
+OK LinearLength.Attacks.Plane 5s
+OK LinearLength.LinearExpanders 5s
+OK LinearLength.Main 3s
+built 353 of 353 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Algebra.Polynomial.Roots 5s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Tanner.Definitions 4s
+OK Shared.Algebra.Fields.Basic 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Algebra.Fields.Existence 3s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK Shared.Algebra.Fields.Defs 4s
+OK LinearLength.Definitions 5s
+OK LinearLength.Statements 4s
+OK LinearLength.Definitions.Scheme 4s
+OK LinearLength.Statements.Sections 3s
+built 20 of 20 modules
+TRUSTED 5 files, 713 lines
+LIBRARY 15 files, 1285 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS LinearLength.linearly_many_equations : LinearLength.LinearlyManyEquations (129 declarations replayed)
+PASS LinearLength.encryption_from_assumption : LinearLength.EncryptionFromAssumption (2684 declarations replayed)
+PASS LinearLength.false_at_low_noise : LinearLength.FalseAtLowNoise (480 declarations replayed)
+PASS LinearLength.constants_at_one_half : LinearLength.ConstantsAtOneHalf (8 declarations replayed)
+PASS LinearLength.few_equations_are_independent : LinearLength.FewEquationsAreIndependent (6 declarations replayed)
+PASS LinearLength.lists_expand : LinearLength.ListsExpand (44 declarations replayed)
+PASS LinearLength.easy_with_all_ones : LinearLength.EasyWithAllOnes (16 declarations replayed)
+PASS LinearLength.encryption_from_expanders : LinearLength.EncryptionFromExpanders (6 declarations replayed)
+PASS LinearLength.corank_of_sums : LinearLength.CorankOfSums (0 declarations replayed)
+PASS LinearLength.corank_of_uniform : LinearLength.CorankOfUniform (0 declarations replayed)
+PASS LinearLength.blocks_with_multipliers : LinearLength.BlocksWithMultipliers (57 declarations replayed)
+PASS LinearLength.triples_expand : LinearLength.TriplesExpand (0 declarations replayed)
+PASS LinearLength.decryption_works : LinearLength.DecryptionWorks (0 declarations replayed)
+PASS LinearLength.weak_security : LinearLength.WeakSecurity (0 declarations replayed)
+PASS LinearLength.low_noise_test : LinearLength.LowNoiseTest (15 declarations replayed)
+PASS LinearLength.scheme_broken_at_low_noise : LinearLength.SchemeBrokenAtLowNoise (38 declarations replayed)
+PROOF-ONLY LinearLength.weightedSum_lineValue [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LinearLength.Hypergraph.IsPartite.exists_all_ones [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LinearLength.Computed.feasible [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LinearLength.matroid_union [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LinearLength.LowNoise.pr_not_isSpread_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LinearLength.Directions.nonempty (0 declarations replayed)
+PROOF-ONLY LinearLength.Directions.hasMultipliers [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LinearLength.enough_bits (0 declarations replayed)
+PROOF-ONLY LinearLength.Blocks.exists_localCodes [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LinearLength.small_circuits_fail (10 declarations replayed)
+PROOF-ONLY LinearLength.looksRandom_of_expands (0 declarations replayed)
+PROOF-ONLY LinearLength.few_equations_are_random (0 declarations replayed)
+PROOF-ONLY LinearLength.Easy.not_hard (0 declarations replayed)
+PROOF-ONLY LinearLength.not_hard_at_rate_zero (7 declarations replayed)
+PROOF-ONLY LinearLength.hard_at_rate_one (2 declarations replayed)
+PROOF-ONLY LinearLength.not_easy_at_rate_one (1 declarations replayed)
+PROOF-ONLY LinearLength.hardOnExpanders_at_rate_one (1 declarations replayed)
+PROOF-ONLY LinearLength.HardOnExpanders.linear (4 declarations replayed)
+PROOF-ONLY LinearLength.nonUniform_of_uniform (45 declarations replayed)
+PROOF-ONLY LinearLength.le_advantage_of_fixed_secret (2 declarations replayed)
+PROOF-ONLY LinearLength.not_secure_of_fixed_secret (1 declarations replayed)
+PROOF-ONLY LinearLength.NonUniformEncryptionExists.far_but_indistinguishable (13 declarations replayed)
+PROOF-ONLY LinearLength.len_publicKey (2 declarations replayed)
+PROOF-ONLY LinearLength.len_ciphertext (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 414030b86c2b1c0d passed
+PASS LinearLength.easy_expanders_at_low_noise : LinearLength.EasyExpandersAtLowNoise (2665 declarations replayed)
+PASS LinearLength.encryption_from_linear_expanders : LinearLength.EncryptionFromLinearExpanders (1569 declarations replayed)
+PROOF-ONLY LinearLength.exists_linear_expanders (1 declarations replayed)
+PROOF-ONLY LinearLength.not_hardOnExpanders_linear_at_rate_zero (10 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP other-expanders cda51767c7ab1097 passed

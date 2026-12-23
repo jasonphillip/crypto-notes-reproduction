@@ -1,0 +1,69 @@
+# lean exit status 0
+# theorems asked: 7
+'LSLowerBound.exponential_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LSLowerBound.ExponentialLength : Prop :=
+∃ Φ c,
+  Complexity.PolyTime Φ ∧
+    ∀ n ≥ 1,
+      (Φ n).WidthAtMost c ∧
+        List.length (Φ n) ≤ c * n ∧
+          (∀ C ∈ Φ n, ∀ w ∈ C, w.1 < c * n) ∧ ¬(Φ n).Satisfiable ∧ LSLowerBound.NeedsMoreLines (Φ n) (2 ^ n)
+'LSLowerBound.lifted_tseitin_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LSLowerBound.LiftedTseitinIsHard : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [inst_2 : DecidableEq E] (G : Multigraph V E) (d : ℕ) (h : ℝ)
+  (t : ℕ),
+  LSLowerBound.Setting G d h t →
+    ∀ (charge : V → ZMod 2),
+      ∑ u, charge u = 1 →
+        ¬(LSLowerBound.liftedTseitin G charge t).Satisfiable ∧
+          LSLowerBound.NeedsMoreLines (LSLowerBound.liftedTseitin G charge t) (2 ^ Fintype.card E)
+'LSLowerBound.many_linear_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LSLowerBound.ManyLinearLines : Prop :=
+∀ (t : ℕ),
+  ∃ c,
+    ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [inst_2 : DecidableEq E] (G : Multigraph V E) (d : ℕ)
+      (h : ℝ),
+      LSLowerBound.Setting G d h t →
+        ∀ (charge : V → ZMod 2),
+          ∑ u, charge u = 1 →
+            ∀ (lines : List ((LSLowerBound.Var E t → Bool) → ℝ)),
+              LSLowerBound.BranchAndCut.LinearLines.Refutation (LSLowerBound.liftedTseitin G charge t) lines →
+                2 ^ Fintype.card E < c * Fintype.card E * lines.length
+'LSLowerBound.exponential_length_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LSLowerBound.ExponentialLengthSuffices : Prop :=
+∃ c,
+  ∀ (V : Type) [inst : DecidableEq V] (Φ : ProofSystems.CNF V) (vars : Finset V),
+    (∀ C ∈ Φ, ∀ w ∈ C, w.1 ∈ vars) →
+      ¬Φ.Satisfiable →
+        ∃ lines, ProofSystems.LovaszSchrijver.Refutation Φ lines ∧ lines.length ≤ 2 ^ (c * (vars.card + 1))
+'LSLowerBound.stronger_rules_give_short_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LSLowerBound.StrongerRulesGiveShortProofs : Prop :=
+∀ (d t : ℕ),
+  0 < d →
+    ∃ c,
+      ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [inst_2 : DecidableEq E] (G : Multigraph V E),
+        G.IsRegularOfDegree d →
+          ∀ (charge : V → ZMod 2),
+            ∑ u, charge u = 1 →
+              ∀
+                rule ∈
+                  [LSLowerBound.BranchAndCut.RoundAny, LSLowerBound.BranchAndCut.MultiplyAny,
+                    LSLowerBound.BranchAndCut.BranchAny],
+                ∃ lines,
+                  LSLowerBound.BranchAndCut.RefutationWith rule (LSLowerBound.liftedTseitin G charge t) lines ∧
+                    lines.length ≤ c * Fintype.card E ^ 2 ∧
+                      ∀ l ∈ lines, HasCubeDegreeLE l.f (4 * (d * (t + 2))) ∧ {v | l.context v ≠ none}.Subsingleton
+'LSLowerBound.exponential_circuit_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LSLowerBound.ExponentialCircuitSize : Prop :=
+∃ f c,
+  0 < c ∧
+    (Complexity.PolyTime fun x => f x.fst x.snd) ∧
+      (∀ (m : ℕ), Monotone (f m)) ∧
+        ∀ᶠ (m : ℕ) in Filter.atTop,
+          ∀ (s : ℕ) (C : LSLowerBound.Circuit (Fin m) (s + 1)), C.Separates (f m) → 2 ^ (c * ↑m) < ↑C.size
+'LSLowerBound.unsolvability_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LSLowerBound.UnsolvabilityIsHard : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E) (d : ℕ) (h : ℝ) (t : ℕ),
+  LSLowerBound.Setting G d h t →
+    ∀ (s : ℕ) (C : LSLowerBound.Circuit (LSLowerBound.VertexEquation G t) (s + 1)),
+      C.Separates (LSLowerBound.unsolvable G t) → 2 ^ Fintype.card E < C.size

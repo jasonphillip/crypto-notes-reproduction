@@ -1,0 +1,319 @@
+# 2026-12-23T01:47:24Z  check.py key-agreement-from-tensor-isomorphism  JOBS=4
+OK Shared.Complexity.Definitions.Bits 2s
+OK Shared.Complexity.Math.ListSum 2s
+OK Shared.Complexity.Math.Roots 2s
+OK Shared.Complexity.PolyTime.Calculus.Tactic 4s
+OK Shared.Complexity.PolyTime.Machine.TM2 2s
+OK Shared.Complexity.Math.Counting 3s
+OK Shared.Complexity.Math.F2 3s
+OK Shared.Complexity.PolyTime.Calculus.Loop 3s
+OK Shared.Complexity.PolyTime.Calculus.Pull 2s
+OK Shared.Complexity.Bits.Basic 3s
+OK Shared.Complexity.Machines.StackMachine 3s
+OK Shared.Complexity.PolyTime.Calculus.Nat 3s
+OK Shared.Complexity.Bits.Projection 2s
+OK Shared.Complexity.PolyTime.Machine.Compile 3s
+OK Shared.Complexity.Machines.Commands 3s
+OK Shared.Complexity.PolyTime.Calculus.List 3s
+OK Shared.Complexity.Bits.Affine 3s
+OK Shared.Algebra.Hamming 2s
+OK Shared.Complexity.Bits.Binary 3s
+OK Shared.Complexity.PolyTime.Calculus.Table 2s
+OK Shared.Complexity.Bits.Strings 2s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Complexity.Bits.Renaming 2s
+OK Shared.Complexity.Definitions.Oracle 2s
+OK Shared.Complexity.PolyTime.Calculus.Types 4s
+OK Shared.Complexity.Machines.Terms 4s
+OK Shared.Quantum.Vectors 4s
+OK Shared.Complexity.Circuit.Wires 3s
+OK Shared.Complexity.PolyTime.Calculus.Algebra 3s
+OK Shared.Complexity.PolyTime.Attr 0s
+OK Shared.Complexity.PolyTime.Calculus.Finset 4s
+OK Shared.Complexity.Bits.Shift 2s
+OK Shared.Complexity.PolyTime.Calculus.Tagged 3s
+OK Shared.Complexity.PolyTime.Calculus.Strings 2s
+OK Shared.Complexity.Circuit.Boolean 3s
+OK Shared.Complexity.PolyTime.Bits.Positions 3s
+OK Shared.Complexity.PolyTime.Facts 3s
+OK Shared.Quantum.Operators 4s
+OK Shared.Complexity.PolyTime.Calculus.MoreLists 4s
+OK Shared.Complexity.PolyTime.Bits.Affine 4s
+OK Shared.Complexity.Circuit.Gates 3s
+OK Shared.Complexity.PolyTime.Tactic 3s
+OK Shared.Quantum.Definitions.Circuits 3s
+OK Shared.Complexity.PolyTime.Bits.Space 3s
+OK Shared.Complexity.Circuit.GateGraph 3s
+OK Shared.Complexity.PolyTime.Search.Numbering 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreNumbers 3s
+OK Shared.Quantum.Circuits.Wires 4s
+OK Shared.Complexity.PolyTime.Circuit.Gates 4s
+OK Shared.Cryptography.Levels 4s
+OK Shared.LinearAlgebra.Estimates 7s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.PolyTime.Circuit.GateGraph 3s
+OK Shared.Complexity.PolyTime.Binary.Digits 4s
+OK Shared.Probability.PMF 3s
+OK Shared.Quantum.Circuits.Gates 4s
+OK Shared.Cryptography.Indist 4s
+OK Shared.Complexity.PolyTime.Circuit.Cells 4s
+OK Shared.Cryptography.Asymptotics 4s
+OK Shared.Probability.Concentration.SubGaussian 4s
+OK Shared.Complexity.PolyTime.Binary.Nat 4s
+OK Shared.Complexity.PolyTime.Machine.Symbols 3s
+OK Shared.Complexity.PolyTime.Machine.Locality 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Probability.Entropy.Definitions 3s
+OK Shared.Quantum.Circuits.Basic 4s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Complexity.PolyTime.Machine.PolyBd 3s
+OK Shared.Complexity.PolyTime.Machine.StacksIn 3s
+OK Shared.Cryptography.Ensembles 4s
+OK Shared.LinearAlgebra.Definitions.Matrices 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK Shared.Probability.Concentration.Chebyshev 4s
+OK Shared.Cryptography.Definitions.Indifferentiability 4s
+OK Shared.Probability.Concentration.Chernoff 4s
+OK Shared.Cryptography.Definitions.OracleProtocols 2s
+OK Shared.Probability.Concentration.Hoeffding 3s
+OK Shared.Cryptography.Definitions.KEM 3s
+OK Shared.Cryptography.Definitions.Obfuscation 2s
+OK Shared.Cryptography.Definitions.KeyAgreement 4s
+OK Shared.Cryptography.Definitions.LocalFunctions 3s
+OK Shared.Complexity.PolyTime.Machine.Gates 6s
+OK Shared.Cryptography.Sampling 6s
+OK Shared.LinearAlgebra.Subspaces 8s
+OK Shared.Cryptography.Definitions 3s
+OK Shared.Quantum.Circuits.Implementable 6s
+OK Shared.Quantum.Definitions.Mixed 4s
+OK Shared.Cryptography.Monotonic 4s
+OK Shared.Cryptography.Noise.Circuits 5s
+OK Shared.Complexity.PolyTime.Binary.Int 7s
+OK Shared.Cryptography.Noise.UniformMatrices 6s
+OK Shared.Probability.Concentration.Binomial 5s
+OK Shared.Complexity.Definitions.Promise 5s
+OK Shared.Quantum.Definitions.Queries 5s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Complexity.PolyTime.Search.Elimination 7s
+OK Shared.Algebra.Codes.Volume 7s
+OK Shared.Cryptography.Noise.Basic 6s
+OK Shared.Quantum.Circuits.Reversible 6s
+OK Shared.Quantum.Definitions.Efficient 6s
+OK Shared.Complexity.PolyTime.Binary.ZMod 7s
+OK Shared.Quantum.Circuits.Parallel 7s
+OK Shared.Algebra.Counting.Independent 7s
+OK Shared.Cryptography.Writing 4s
+OK Shared.Quantum.Queries.Basic 5s
+OK Shared.Cryptography.Noise.FixedWeight 5s
+OK Shared.Probability.Coupling 5s
+OK Shared.Complexity.PolyTime.Search.Graphs 5s
+OK TensorIsomorphism.Definitions.Conventions 4s
+OK Shared.Complexity.PolyTime.Search.Echelon 8s
+OK Shared.Complexity.PolyTime.Search.Determinant 5s
+OK Shared.Cryptography.Strings 6s
+OK Shared.Algebra.Counting.Subspaces 6s
+OK Shared.Complexity.PolyTime.Rules 3s
+OK Shared.Complexity.PolyTime.Calculus.Blocks 4s
+OK Shared.Quantum.Circuits.Measuring 7s
+OK TensorIsomorphism.Definitions.Ladder 4s
+OK Shared.Complexity.PolyTime.Calculus.Budget 3s
+OK Shared.Cryptography.Approximate.Permutations 5s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Cryptography.Definitions.Encodings 2s
+OK Shared.Probability.Sampling 7s
+OK Shared.Cryptography.Basic 2s
+OK Shared.Complexity.PolyTime 4s
+OK Shared.Algebra.Counting.RandomMatrix 7s
+OK Shared.Complexity.Circuit.OnBits 2s
+OK TensorIsomorphism.Definitions.Assumptions 3s
+OK TensorIsomorphism.Definitions.Walk 3s
+OK TensorIsomorphism.Basic.Efficiency 5s
+OK TensorIsomorphism.Definitions.ThreeLadders 3s
+OK Shared.Quantum.Circuits.Attackers 5s
+OK Shared.LinearAlgebra.Forms 4s
+OK TensorIsomorphism.Basic.Branching 3s
+OK TensorIsomorphism.Basic.Fields 4s
+OK Shared.Quantum.Circuits.Indist 4s
+OK Shared.Probability.Triangular 4s
+OK TensorIsomorphism.Basic.Adversaries 4s
+OK TensorIsomorphism.Basic.LinearAlgebra 7s
+OK TensorIsomorphism.Time.Parties 9s
+OK TensorIsomorphism.Tensors.Schedule 5s
+OK TensorIsomorphism.Walk.Fools 4s
+OK TensorIsomorphism.Moves.Feasible 4s
+OK TensorIsomorphism.Time.FairCoins 4s
+OK TensorIsomorphism.Walk.Cancellation 5s
+OK TensorIsomorphism.Codes.Ladder 6s
+OK TensorIsomorphism.Moves.LastColumns 4s
+OK TensorIsomorphism.Moves.Slices 5s
+OK TensorIsomorphism.Walk.Runs 5s
+OK TensorIsomorphism.Statements.PartTwo 3s
+OK TensorIsomorphism.Codes.Subspaces 5s
+OK TensorIsomorphism.Walk.Top 3s
+OK TensorIsomorphism.Walk.Messages 5s
+OK TensorIsomorphism.Moves.Grow 7s
+OK TensorIsomorphism.Moves.Cut 6s
+OK TensorIsomorphism.Walk.Relays 3s
+OK TensorIsomorphism.Statements.Headline 3s
+OK TensorIsomorphism.Tensors.Moves 5s
+OK TensorIsomorphism.Codes.Feasible 6s
+OK TensorIsomorphism.Walk.Theorem 3s
+OK TensorIsomorphism.Sanity.FewGates 5s
+OK TensorIsomorphism.Tensors.Ladder 3s
+OK TensorIsomorphism.Forms.Algebra 4s
+OK TensorIsomorphism.Walk.Estimates 3s
+OK TensorIsomorphism.Walk.Converse 8s
+OK TensorIsomorphism.Forms.Moves 5s
+OK TensorIsomorphism.Tensors.Feasible 6s
+OK TensorIsomorphism.Sanity.Forms 5s
+OK TensorIsomorphism.Time.Reductions 5s
+OK TensorIsomorphism.Forms.Ladder 5s
+OK TensorIsomorphism.Time.Asymptotics 3s
+OK TensorIsomorphism.Ladders 3s
+OK TensorIsomorphism.Time.Cubic 3s
+OK TensorIsomorphism.Forms.Feasible 7s
+OK TensorIsomorphism.Codes 4s
+OK TensorIsomorphism.Tensors 3s
+OK TensorIsomorphism.Forms 3s
+OK TensorIsomorphism.Sanity.Features 4s
+OK TensorIsomorphism.Sanity 4s
+OK TensorIsomorphism.Tensors.Figures 5s
+built 225 of 225 modules
+OK Shared.Complexity.PolyTime.Calculus.Attr 0s
+OK Shared.Complexity.Math.ListSum 3s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.PolyTime.Machine.Poly 4s
+OK Shared.Complexity.Math.Sizes 6s
+OK Shared.Complexity.PolyTime.Machine.TM2 3s
+OK Shared.Complexity.Machines.Basic 4s
+OK Shared.Complexity.Math.Counting 4s
+OK Shared.Complexity.PolyTime.Calculus.Term 4s
+OK Shared.Complexity.Math.Roots 3s
+OK Shared.Complexity.Machines.StackMachine 4s
+OK Shared.Complexity.PolyTime.Machine.Stacks 4s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.PolyTime.Calculus.Order 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.PolyTime.Calculus.Coded 3s
+OK Shared.Complexity.Math.F2 3s
+OK Shared.Complexity.Machines.Commands 5s
+OK Shared.Complexity.PolyTime.Machine.Compile 6s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.PolyTime.Calculus.Basic 4s
+OK Shared.Complexity.Bits.Basic 5s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.PolyTime.Attr 0s
+OK Shared.Complexity.PolyTime.Calculus.Tactic 4s
+OK Shared.Complexity.Bits.Projection 3s
+OK Shared.Complexity.Machines.Terms 5s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Complexity.PolyTime.Calculus.Pull 4s
+OK Shared.Complexity.PolyTime.Calculus.Loop 4s
+OK Shared.Complexity.Bits.Affine 5s
+OK Shared.Complexity.Bits.Renaming 3s
+OK Shared.Complexity.PolyTime.Calculus.Nat 3s
+OK Shared.Complexity.Bits.Binary 5s
+OK Shared.Complexity.Bits.Strings 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.LinearAlgebra.Definitions.Matrices 2s
+OK Shared.Complexity.PolyTime.Calculus.Tagged 4s
+OK Shared.Complexity.PolyTime.Calculus.List 5s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.PolyTime.Calculus.Table 4s
+OK Shared.LinearAlgebra.Subspaces 6s
+OK Shared.Complexity.PolyTime.Calculus.Parse 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Promise 4s
+OK Shared.Complexity.PolyTime.Calculus.Types 8s
+OK Shared.Quantum.Definitions.Adversaries 4s
+OK Shared.Cryptography.Definitions.Protocols 4s
+OK Shared.Cryptography.Definitions.Algorithms 5s
+OK Shared.Complexity.Machines.Simulation 6s
+OK Shared.Quantum.Definitions.Efficient 4s
+OK Shared.Complexity.PolyTime.Calculus.Algebra 6s
+OK Shared.Cryptography.Definitions.KeyAgreement 4s
+OK Shared.Complexity.PolyTime.Bridge 5s
+OK Shared.Complexity.PolyTime.Calculus.Finset 9s
+OK Shared.Algebra.Codes.Defs 4s
+OK TensorIsomorphism.Definitions.Conventions 4s
+OK Shared.Complexity.PolyTime.Calculus.Strings 4s
+OK Shared.Complexity.PolyTime.Facts 5s
+OK Shared.Complexity.PolyTime.Calculus.MoreLists 5s
+OK Shared.Cryptography.Definitions.Encodings 5s
+OK Shared.Complexity.PolyTime.Tactic 5s
+OK Shared.Complexity.PolyTime.Calculus.MoreNumbers 6s
+OK Shared.Complexity.PolyTime.Bits.Positions 7s
+OK Shared.Complexity.PolyTime.Bits.Affine 6s
+OK Shared.Complexity.PolyTime.Calculus.Matrix 6s
+OK Shared.Complexity.PolyTime.Bits.Space 4s
+OK Shared.Complexity.PolyTime.Search.Elimination 4s
+OK TensorIsomorphism.Definitions.Ladder 3s
+OK Shared.Complexity.PolyTime.Search.Echelon 4s
+OK TensorIsomorphism.Definitions.Walk 3s
+OK TensorIsomorphism.Definitions.Assumptions 3s
+OK TensorIsomorphism.Statements.Headline 3s
+OK TensorIsomorphism.Definitions.ThreeLadders 3s
+OK TensorIsomorphism.Statements.PartTwo 4s
+built 79 of 79 modules
+TRUSTED 7 files, 1042 lines
+LIBRARY 72 files, 9794 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS TensorIsomorphism.keys_from_tensors : TensorIsomorphism.KeysFromTensors (3202 declarations replayed)
+PASS TensorIsomorphism.keys_from_codes : TensorIsomorphism.KeysFromCodes (194 declarations replayed)
+PASS TensorIsomorphism.keys_from_forms : TensorIsomorphism.KeysFromForms (219 declarations replayed)
+PASS TensorIsomorphism.ladder_theorem : TensorIsomorphism.LadderTheorem (16 declarations replayed)
+PASS TensorIsomorphism.walk_is_efficient : TensorIsomorphism.WalkIsEfficient (3 declarations replayed)
+PASS TensorIsomorphism.keys_from_ladders : TensorIsomorphism.KeysFromLadders (4 declarations replayed)
+PASS TensorIsomorphism.codes_form_a_ladder : TensorIsomorphism.CodesFormALadder (0 declarations replayed)
+PASS TensorIsomorphism.code_theorem : TensorIsomorphism.CodeTheorem (11 declarations replayed)
+PASS TensorIsomorphism.matrices_and_codes : TensorIsomorphism.MatricesAndCodes (0 declarations replayed)
+PASS TensorIsomorphism.tensors_form_a_ladder : TensorIsomorphism.TensorsFormALadder (0 declarations replayed)
+PASS TensorIsomorphism.tensor_theorem : TensorIsomorphism.TensorTheorem (15 declarations replayed)
+PASS TensorIsomorphism.figures : TensorIsomorphism.Figures (149 declarations replayed)
+PASS TensorIsomorphism.forms_form_a_ladder : TensorIsomorphism.FormsFormALadder (0 declarations replayed)
+PASS TensorIsomorphism.form_theorem : TensorIsomorphism.FormTheorem (4 declarations replayed)
+PASS TensorIsomorphism.every_format_is_needed : TensorIsomorphism.EveryFormatIsNeeded (37 declarations replayed)
+PASS TensorIsomorphism.security_implies_assumption : TensorIsomorphism.SecurityImpliesAssumption (36 declarations replayed)
+PASS TensorIsomorphism.secure_iff_assumption : TensorIsomorphism.SecureIffAssumption (4 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Run.Balanced.cancellation [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Run.Balanced.error_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Run.Balanced.secure [14 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Ladder.Valid.advantage_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Ladder.Valid.predicts_eq_gap [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TensorIsomorphism.tensorLadder_polynomial [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.keyAgreement_classical (9 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.keyAgreement_implies_classical (4 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.adversaries_include_circuits (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.guess_le_of_secure [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.exists_tables (2 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.written_iff (4 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.erases_of_group (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.eve_sees_everything (9 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.tensors_hide (38 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.forms_hide (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.matrices_hide (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.feature_refutes (2 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.one_slice_fails (10 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.symmetric_even_fails (8 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.choice_is_needed (7 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.shown_key_insecure (2 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.codes_of_rate_half (6 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.alternating_matrices (5 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.symmetric_matrices (2 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.matrix_subst (0 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.quadratic_forms [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.quadraticForm_subst [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.bilinear_eq_polar [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.columns_in_range (1 declarations replayed)
+PROOF-ONLY TensorIsomorphism.Sanity.replaceColumn_child (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 5516d9055119f495 passed

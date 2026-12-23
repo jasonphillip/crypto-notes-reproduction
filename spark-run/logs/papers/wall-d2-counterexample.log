@@ -1,0 +1,106 @@
+# 2026-12-23T01:54:04Z  check.py wall-d2-counterexample  JOBS=4
+OK Shared.Algebra.Groups.Defs 4s
+OK RelationGap.RelationModule.Braids 5s
+OK RelationGap.Definitions.Topology 5s
+OK RelationGap.Background.Topology.Convex 8s
+OK RelationGap.Definitions.Groups 3s
+OK Shared.Algebra.Groups.Subgroups 5s
+OK Shared.Algebra.Groups.PresentationDefs 4s
+OK RelationGap.Background.FundamentalGroup.Cocycles 3s
+OK Shared.Algebra.Groups.FreeGroup 4s
+OK RelationGap.Background.Topology.Disc 5s
+OK RelationGap.Background.Groups.ExponentSums 5s
+OK RelationGap.Background.Cells.Attachment 5s
+OK RelationGap.Background.Homology.FormalSums 11s
+OK RelationGap.Group.Matrices 9s
+OK Shared.Algebra.Groups.SemidirectProduct 4s
+OK RelationGap.Background.Cells.Skeleta 5s
+OK RelationGap.Background.Homology.Chains 6s
+OK RelationGap.Background.Covers.Lifting 4s
+OK RelationGap.Background.FundamentalGroup.Spelling 3s
+OK RelationGap.Group.FiniteGroups 7s
+OK RelationGap.Background.Homology.Cones 5s
+OK RelationGap.Background.Groups.Labellings 4s
+OK RelationGap.RelationModule.Relations 7s
+OK RelationGap.Background.FundamentalGroup.Uniqueness 5s
+OK RelationGap.Background.Cells.Recognition 3s
+OK RelationGap.Background.Covers.Flat 4s
+OK RelationGap.Background.Homology.AcyclicModels 7s
+OK RelationGap.Background.Groups.Perfect 3s
+OK RelationGap.Group.Gluing 5s
+OK RelationGap.Complex.Tally 5s
+OK RelationGap.Background.Homology.HomotopyInvariance 3s
+OK RelationGap.Background.Homology.Subdivision 5s
+OK RelationGap.Background.FundamentalGroup.Basic 3s
+OK RelationGap.Background.Cells.Adjunction 4s
+OK RelationGap.Background.FundamentalGroup.Existence 4s
+OK RelationGap.Background.Homology.Excision 5s
+OK RelationGap.Tower.Levels 5s
+OK RelationGap.Background.Covers.Deck 4s
+OK RelationGap.Background.Covers.Attachment 6s
+OK RelationGap.Background.Homology.Cells 6s
+OK RelationGap.Complex.Derivations 4s
+OK RelationGap.Group.Tape 6s
+OK RelationGap.RelationModule.Generators 4s
+OK RelationGap.Background.CellularChains 4s
+OK RelationGap.Background.Cells.PresentationComplex 4s
+OK RelationGap.Tower.CyclicCovers 4s
+OK RelationGap.Background.Homology.LocalCoefficients 6s
+OK RelationGap.RelationModule 3s
+OK RelationGap.Background.FundamentalGroup.VanKampen 3s
+OK RelationGap.Tower.Bottom 3s
+OK RelationGap.Statements 2s
+OK RelationGap.Group.Peeling 5s
+OK RelationGap.Tower.Presentations 3s
+OK RelationGap.Complex.Sphere 5s
+OK RelationGap.Complex.LookingFlat 3s
+OK RelationGap.Background.Hurewicz 4s
+OK RelationGap.Group 4s
+OK RelationGap.Background.Covers.Universal 3s
+OK RelationGap.Background.Cells.FillingASphere 3s
+OK RelationGap.Tower.AlmostAcyclic 3s
+OK RelationGap.Gap 4s
+OK RelationGap.Complex 3s
+OK RelationGap.Tower 3s
+OK RelationGap.Gap.ThreeGenerators 4s
+OK RelationGap.Theorems 4s
+OK RelationGap.Examples.WallsCondition 5s
+OK RelationGap.Examples.PoincareSpine 5s
+OK RelationGap.Examples.GroupCohomology 6s
+OK RelationGap.Examples.TwistedCoefficients 13s
+built 69 of 69 modules
+OK RelationGap.Definitions.Groups 3s
+OK RelationGap.Definitions.Topology 4s
+OK RelationGap.Statements 3s
+built 3 of 3 modules
+TRUSTED 3 files, 293 lines
+LIBRARY 0 files, 0 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS RelationGap.d2_counterexample : RelationGap.D2Counterexample (1261 declarations replayed)
+PASS RelationGap.gap_of_one : RelationGap.GapOfOne (27 declarations replayed)
+PASS RelationGap.deficiency_zero : RelationGap.DeficiencyZero (4 declarations replayed)
+PASS RelationGap.obstruction : RelationGap.Obstruction (0 declarations replayed)
+PASS RelationGap.three_wishes : RelationGap.ThreeWishes (10 declarations replayed)
+PASS RelationGap.circular_proof : RelationGap.CircularProof (3 declarations replayed)
+PASS RelationGap.howies_tower : RelationGap.HowiesTower (0 declarations replayed)
+PASS RelationGap.perfect_subgroups : RelationGap.PerfectSubgroups (0 declarations replayed)
+PASS RelationGap.shape_of_G : RelationGap.ShapeOfG (0 declarations replayed)
+PASS RelationGap.vertex_groups : RelationGap.VertexGroups (5 declarations replayed)
+PASS RelationGap.abelianization_of_G : RelationGap.AbelianizationOfG (2 declarations replayed)
+PASS RelationGap.gap_with_three_generators : RelationGap.GapWithThreeGenerators (29 declarations replayed)
+PROOF-ONLY RelationGap.three_sphere_fails (4 declarations replayed)
+PROOF-ONLY RelationGap.two_complex_satisfiesD2 (1 declarations replayed)
+PROOF-ONLY RelationGap.CWSpace.DimLE.nonempty_universalCover (0 declarations replayed)
+PROOF-ONLY RelationGap.deck_eq_fundamentalGroup (5 declarations replayed)
+PROOF-ONLY RelationGap.twisted_coefficients_matter (73 declarations replayed)
+PROOF-ONLY RelationGap.h3Vanishes_iff_groupCohomology (31 declarations replayed)
+PROOF-ONLY RelationGap.exists_acyclic_cover (2 declarations replayed)
+PROOF-ONLY RelationGap.poincare_spine (23 declarations replayed)
+PROOF-ONLY RelationGap.RelationModule.smul_of (0 declarations replayed)
+PROOF-ONLY RelationGap.Derivation.hidden_commutator [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RelationGap.Filling.looksLike_L [54 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP relation-gap 8dbf27d267e2add6 passed

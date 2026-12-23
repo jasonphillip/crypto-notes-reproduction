@@ -1,0 +1,209 @@
+# 2026-12-23T01:46:22Z  check.py lwe-kem-from-one-instance  JOBS=4
+OK Shared.Complexity.PolyTime.Calculus.Attr 0s
+OK Shared.Complexity.Math.ListSum 2s
+OK Shared.Probability.Definitions 2s
+OK Shared.Complexity.Definitions.Encoding 2s
+OK Shared.Complexity.Math.Sizes 3s
+OK Shared.LinearAlgebra.Positivity 2s
+OK Shared.Complexity.Definitions.Bits 2s
+OK Shared.Probability.Expectation 3s
+OK Shared.Complexity.PolyTime.Calculus.Term 3s
+OK Shared.Complexity.Math.Roots 2s
+OK Shared.Complexity.Math.F2 2s
+OK Shared.Complexity.Math.Counting 3s
+OK Shared.Complexity.PolyTime.Calculus.Order 2s
+OK Shared.Probability.Events 2s
+OK Shared.Complexity.Bits.Basic 2s
+OK Shared.Complexity.PolyTime.Calculus.Coded 2s
+OK Shared.LinearAlgebra.Definitions.Spectral 3s
+OK Shared.Probability.Product 2s
+OK Shared.Complexity.Bits.Projection 2s
+OK Shared.Complexity.PolyTime.Calculus.Basic 3s
+OK Shared.Quantum.Definitions.States 2s
+OK Shared.Probability.Conditioning 2s
+OK Shared.Complexity.Bits.Affine 3s
+OK Shared.Complexity.PolyTime.Calculus.Tactic 3s
+OK Shared.Probability.Uniform 3s
+OK Shared.Quantum.Vectors 4s
+OK Shared.Complexity.Bits.Strings 2s
+OK Shared.Complexity.PolyTime.Calculus.Pull 2s
+OK Shared.Complexity.PolyTime.Calculus.Loop 3s
+OK Shared.Algebra.Hamming 2s
+OK Shared.Quantum.Operators 4s
+OK Shared.Complexity.Bits.Binary 2s
+OK Shared.Probability.Distance 3s
+OK Shared.Complexity.PolyTime.Calculus.Nat 3s
+OK Shared.Complexity.Bits.Renaming 2s
+OK Shared.Quantum.Definitions.Circuits 2s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Complexity.PolyTime.Calculus.List 3s
+OK Shared.Probability.Bernoulli 2s
+OK Shared.LinearAlgebra.Estimates 5s
+OK Shared.Cryptography.Definitions.Attackers 2s
+OK Shared.Probability.Basic 2s
+OK Shared.Complexity.PolyTime.Calculus.Table 3s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Quantum.Circuits.Wires 3s
+OK Shared.Algebra.Counting.Independent 3s
+OK Shared.Complexity.PolyTime.Calculus.Types 4s
+OK Shared.Probability.PMF 2s
+OK OneInstance.Definitions.Cost 2s
+OK Shared.Cryptography.Definitions.NoisyEquations 2s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Complexity.PolyTime.Calculus.Algebra 3s
+OK Shared.Complexity.PolyTime.Calculus.Finset 4s
+OK Shared.LinearAlgebra.Enclosures 4s
+OK Shared.Probability.Concentration.SubGaussian 3s
+OK OneInstance.Definitions.LWE 2s
+OK Shared.Complexity.PolyTime.Calculus.Strings 2s
+OK Shared.Cryptography.Definitions.Encryption 2s
+OK Shared.Probability.RandomLinear 3s
+OK Shared.Algebra.Counting.Subspaces 3s
+OK Shared.Complexity.PolyTime.Bits.Positions 3s
+OK Shared.Quantum.Circuits.Gates 3s
+OK Shared.LinearAlgebra.Definitions.Matrices 2s
+OK Shared.Probability.Fourier.Characters 2s
+OK Shared.Complexity.PolyTime.Bits.Affine 3s
+OK OneInstance.Definitions.Scheme 2s
+OK Shared.Probability.LeftoverHash 3s
+OK Shared.Probability.Concentration.Chebyshev 3s
+OK Shared.Probability.Concentration.Chernoff 3s
+OK Shared.Probability.Fourier.ComplexMean 3s
+OK Shared.Probability.Concentration.Hoeffding 3s
+OK Shared.Algebra.Counting.RandomMatrix 6s
+OK OneInstance.Definitions.Challenges 2s
+OK Shared.Probability.Fourier.CharacterSums 3s
+OK OneInstance.Definitions.Quantum 2s
+OK Shared.Quantum.Circuits.Basic 3s
+OK Shared.Probability.Birthday 3s
+OK OneInstance.Statements 3s
+OK Shared.Probability.Fourier.Abelian 5s
+OK Shared.Cryptography.Spaces 3s
+OK Shared.Probability.Concentration.Binomial 4s
+OK Shared.LinearAlgebra.Numerical 5s
+OK Shared.Probability.Part 4s
+OK OneInstance.Gates.Adder 3s
+OK OneInstance.Solver.Trials 3s
+OK Shared.Quantum.Definitions.Mixed 4s
+OK Shared.Probability.RandomSubsets 4s
+OK Shared.Quantum.Circuits.Implementable 5s
+OK OneInstance.Solver.UniformMatrices 3s
+OK OneInstance.Solver.SpareRows 3s
+OK Shared.Cryptography.Noise.Circuits 3s
+OK OneInstance.Gates.Residues 3s
+OK Shared.Quantum.Definitions.Queries 3s
+OK OneInstance.Gates.Gauss 5s
+OK Shared.Probability.Triangular 3s
+OK OneInstance.Cost.Distributions 3s
+OK OneInstance.Cost.BlackBox 3s
+OK OneInstance.Solver.Solver 3s
+OK OneInstance.Counting.Counts 3s
+OK OneInstance.Solver.IdealRates 4s
+OK OneInstance.Solver.Votes 3s
+OK Shared.Complexity.Circuit.Bool 4s
+OK OneInstance.Counting.Nondecreasing 3s
+OK OneInstance.Solver.Shuffling 3s
+OK OneInstance.Solver.Mixing 3s
+OK OneInstance.Gates.Matrices 3s
+OK OneInstance.Scheme.Sorting 3s
+OK Shared.Quantum.Circuits.Reversible 4s
+OK OneInstance.Solver.SecretVectors 3s
+OK OneInstance.Scheme.Loss 3s
+OK OneInstance.Solver.Candidates 2s
+OK Shared.Quantum.Circuits.Parallel 3s
+OK OneInstance.Counting.Multinomial 4s
+OK OneInstance.Gates.Elimination 4s
+OK OneInstance.Cost.Programs 5s
+OK Shared.Quantum.Queries.Basic 4s
+OK OneInstance.Scheme.Game 4s
+OK OneInstance.Solver.Success 6s
+OK OneInstance.Scheme.Sampler 5s
+OK Shared.Complexity.Circuit.Majority 6s
+OK Shared.Complexity.Circuit.Numbers 5s
+OK Shared.Quantum.Definitions.Adversaries 4s
+OK OneInstance.Scheme.NoiseTail 6s
+OK OneInstance.Scheme.Hybrid 5s
+OK OneInstance.Scheme.TestCost 6s
+OK Shared.Quantum.Circuits.Measuring 9s
+OK OneInstance.Gates.Trial 6s
+OK OneInstance.Solver.Padding 11s
+OK OneInstance.Cost.Quantum 5s
+OK OneInstance.Sanity.Locality 6s
+OK OneInstance.Gates.Vote 6s
+OK OneInstance.Scheme.Decryption 7s
+OK OneInstance.Sanity.CheapSolvers 5s
+OK OneInstance.Gates.Solver 7s
+OK OneInstance.Scheme.Message 6s
+OK OneInstance.Solver.Constants 10s
+OK OneInstance.Sanity.QuantumCircuits 6s
+OK OneInstance.Sanity.CheapQuantumSolvers 6s
+OK OneInstance.Sanity.Examples 6s
+OK OneInstance.Sanity.Unbounded 5s
+OK OneInstance.Main 7s
+OK OneInstance.Sanity 6s
+built 153 of 153 modules
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Attackers 6s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Cryptography.Definitions.Algorithms 5s
+OK Shared.Cryptography.Definitions.NoisyEquations 6s
+OK OneInstance.Definitions.Cost 6s
+OK Shared.Quantum.Definitions.States 5s
+OK Shared.Cryptography.Definitions.Encryption 6s
+OK OneInstance.Definitions.LWE 5s
+OK Shared.Quantum.Definitions.Circuits 5s
+OK OneInstance.Definitions.Quantum 3s
+OK OneInstance.Definitions.Scheme 5s
+OK OneInstance.Definitions.Challenges 2s
+OK OneInstance.Statements 3s
+built 20 of 20 modules
+TRUSTED 6 files, 511 lines
+LIBRARY 14 files, 1316 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS OneInstance.eavesdropper_solves_lwe : OneInstance.EavesdropperSolvesLWE (1259 declarations replayed)
+PASS OneInstance.no_better_than_key_search : OneInstance.NoBetterThanKeySearch (80 declarations replayed)
+PASS OneInstance.search_to_decision : OneInstance.SearchToDecision (10 declarations replayed)
+PASS OneInstance.finding_the_message : OneInstance.FindingTheMessage (5 declarations replayed)
+PASS OneInstance.hybrid_argument : OneInstance.HybridArgument (4 declarations replayed)
+PASS OneInstance.loss : OneInstance.Loss (0 declarations replayed)
+PASS OneInstance.decryption_succeeds : OneInstance.DecryptionSucceeds (41 declarations replayed)
+PASS OneInstance.test_solves_lwe : OneInstance.TestSolvesLWE (0 declarations replayed)
+PASS OneInstance.any_algorithms : OneInstance.AnyAlgorithms (2 declarations replayed)
+PASS OneInstance.quantum_attackers : OneInstance.QuantumAttackers (90 declarations replayed)
+PASS OneInstance.larger_costs : OneInstance.LargerCosts (0 declarations replayed)
+PASS OneInstance.spare_rows : OneInstance.SpareRows (0 declarations replayed)
+PASS OneInstance.comparing_counts : OneInstance.ComparingCounts (0 declarations replayed)
+PASS OneInstance.sampler : OneInstance.Sampler (7 declarations replayed)
+PROOF-ONLY OneInstance.circuits_costsAdd [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY OneInstance.programs_costsAdd (0 declarations replayed)
+PROOF-ONLY OneInstance.quantumPrograms_costsAdd (0 declarations replayed)
+PROOF-ONLY OneInstance.Parameters.real_game [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.circuits_are_programs (1 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.memory_remembers (9 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.programs_are_quantum_programs (1 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.quantum_coin (21 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.quantum_circuits_are_quantum_programs [7 declarations outside the trusted modules] (55 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.black_box_hides_no_work (2 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.hard_iff_assumption (4 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.hard_at_small_cost (33 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.quantum_hard_at_small_cost (13 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.not_hard_at_large_cost (22 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.centred_binomial_masses (3 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.some_eavesdropper_succeeds (0 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.some_test_has_a_gap (2 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.length_of_L (2 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.uniform_secret_is_a_shuffle (1 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.most_instances_can_be_padded (4 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.ties_cost_little (4 declarations replayed)
+PROOF-ONLY OneInstance.Sanity.key_and_ciphertext_sizes (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 5f91d20e1ce17df6 passed

@@ -1,0 +1,223 @@
+# 2026-12-23T01:46:42Z  check.py statistical-difference-in-szk  JOBS=4
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.PolyTime.Machine.Poly 2s
+OK Shared.Complexity.Machines.Basic 2s
+OK Shared.Complexity.PolyTime.Machine.TM2 2s
+OK Shared.Complexity.Machines.StackMachine 2s
+OK Shared.Complexity.PolyTime.Machine.Stacks 3s
+OK Shared.Complexity.Circuit.Wires 2s
+OK Shared.Complexity.Bits.Shift 2s
+OK Shared.Complexity.Machines.Commands 3s
+OK Shared.LinearAlgebra.Definitions.Growth 2s
+OK Shared.Complexity.PolyTime.Machine.Compile 3s
+OK Shared.Complexity.Circuit.Boolean 3s
+OK Shared.LinearAlgebra.Logb 3s
+OK Shared.Probability.Entropy.Definitions 2s
+OK Shared.Complexity.Definitions.Oracle 2s
+OK Shared.Complexity.Machines.Terms 4s
+OK Shared.Complexity.Machines.Simulation 3s
+OK Shared.Probability.Entropy.Shannon 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Complexity.PolyTime.Attr 0s
+OK Shared.Complexity.PolyTime.Calculus.Parse 2s
+OK Shared.Complexity.PolyTime.Calculus.Tagged 3s
+OK Shared.Complexity.PolyTime.Bridge 3s
+OK Shared.Complexity.Classes.Recognized 3s
+OK Shared.Probability.Entropy.Conditional 3s
+OK Shared.Complexity.PolyTime.Facts 2s
+OK Shared.Complexity.PolyTime.Calculus.MoreLists 3s
+OK Shared.Complexity.PolyTime.Bits.Space 3s
+OK Shared.LinearAlgebra.Jensen 3s
+OK Shared.LinearAlgebra.Derivative 3s
+OK Shared.LinearAlgebra.Compactness 2s
+OK Shared.Complexity.PolyTime.Circuit.Gates 3s
+OK Shared.Complexity.Classes.Membership 3s
+OK Shared.LinearAlgebra.Convexity 3s
+OK Shared.Complexity.PolyTime.Tactic 4s
+OK Shared.Complexity.PolyTime.Circuit.GateGraph 3s
+OK Shared.LinearAlgebra.Chebyshev 3s
+OK Shared.LinearAlgebra.MeanValue 4s
+OK Shared.Probability.Entropy.Families 3s
+OK Shared.Complexity.PolyTime.Circuit.Cells 4s
+OK Shared.Probability.Entropy.Binary 4s
+OK Shared.Complexity.Classes.OracleCalculus 4s
+OK Shared.LinearAlgebra.Markov 6s
+OK Shared.Complexity.PolyTime.Machine.Locality 3s
+OK Shared.Complexity.Classes.Witness 3s
+OK Shared.Probability.Entropy.Fano 3s
+OK Shared.Complexity.PolyTime.Binary.Digits 4s
+OK Shared.Probability.Duality.Separation 5s
+OK Shared.Probability.Entropy.BinaryCalculus 3s
+OK Shared.Cryptography.Definitions.ZeroKnowledge 3s
+OK Shared.Cryptography.Definitions.StatisticalDifference 3s
+OK Shared.Probability.Concentration.Martingale 3s
+OK Shared.LinearAlgebra.Binomial 5s
+OK StatisticalDifference.Definitions 3s
+OK Shared.Complexity.PolyTime.Binary.Nat 4s
+OK StatisticalDifference.Idea.Series 4s
+OK Shared.Probability.Entropy.Mixtures 3s
+OK Shared.Cryptography.ZeroKnowledge.Circuits 4s
+OK Shared.LinearAlgebra.MarkovCoefficients 5s
+OK Shared.Cryptography.ZeroKnowledge.Guessing 3s
+OK Shared.Probability.Divergence.ChangeOfMeasure 3s
+OK StatisticalDifference.LowerBound.Duality 5s
+OK Shared.Cryptography.Noise.Rates 5s
+OK Shared.Cryptography.ZeroKnowledge.EntropySums 3s
+OK StatisticalDifference.Idea.Bias 5s
+OK StatisticalDifference.UpperBound.Kernel 4s
+OK StatisticalDifference.Exponent 3s
+OK Shared.Cryptography.Definitions.Transcripts 2s
+OK StatisticalDifference.UpperBound.Lagrange 6s
+OK StatisticalDifference.LowerBound.Moments 4s
+OK Shared.Probability.Divergence.KullbackLeibler 6s
+OK Shared.Cryptography.Noise.Sampling 6s
+OK Shared.Cryptography.Ideal.Basic 5s
+OK Shared.LinearAlgebra.Means 5s
+OK StatisticalDifference.Definitions.Oracles 5s
+OK StatisticalDifference.UpperBound.Polynomial 9s
+OK StatisticalDifference.Constant.Combination 5s
+OK StatisticalDifference.UpperBound.Interpolation 7s
+OK Shared.Cryptography.ZeroKnowledge.Hashing 7s
+OK StatisticalDifference.Oracle.Sampling 6s
+OK StatisticalDifference.LowerBound.Comparison 7s
+OK StatisticalDifference.LowerBound.Tables 6s
+OK Shared.Cryptography.ZeroKnowledge.Score 4s
+OK Shared.Probability.Concentration.Jensen 5s
+OK StatisticalDifference.LowerBound.Hybrid 4s
+OK Shared.Cryptography.Ideal.Simulation 7s
+OK Shared.Cryptography.ZeroKnowledge.Polarization 5s
+OK StatisticalDifference.UpperBound.Rounding 11s
+OK StatisticalDifference.LowerBound.Concentration 5s
+OK StatisticalDifference.UpperBound.Computing 7s
+OK StatisticalDifference.Oracle.EntropySums 10s
+OK StatisticalDifference.Constant.Approximation 9s
+OK Shared.Cryptography.ZeroKnowledge.Hardness 7s
+OK Shared.Cryptography.ZeroKnowledge.Protocol 6s
+OK StatisticalDifference.Oracle.Polarization 6s
+OK StatisticalDifference.LowerBound.Instances 7s
+OK StatisticalDifference.Constant.Density 4s
+OK StatisticalDifference.UpperBound.Fast 7s
+OK StatisticalDifference.Oracle.Queries 4s
+OK StatisticalDifference.Statements 3s
+OK StatisticalDifference.Oracle.Hardness 6s
+OK StatisticalDifference.Oracle.Protocol 6s
+OK StatisticalDifference.Laconic.Density 5s
+OK StatisticalDifference.Oracle.Planting 6s
+OK StatisticalDifference.LowerBound.Margin 7s
+OK StatisticalDifference.Oracle.Machines 5s
+OK StatisticalDifference.UpperBound.Logarithmic 6s
+OK StatisticalDifference.Oracle.Completeness 4s
+OK Shared.Cryptography.ZeroKnowledge.Completeness 4s
+OK StatisticalDifference.LowerBound 7s
+OK StatisticalDifference.Laconic.Game 7s
+OK StatisticalDifference.Oracle.Diagonalization 5s
+OK StatisticalDifference.Oracle.Membership 5s
+OK StatisticalDifference.BlackBox.Polarization 5s
+OK StatisticalDifference.BlackBox.Reduction 6s
+OK StatisticalDifference.Idea.Pairs 6s
+OK StatisticalDifference.Laconic 5s
+OK StatisticalDifference.Oracle 6s
+OK StatisticalDifference.Constant 3s
+OK StatisticalDifference.Oracle.Sanity 3s
+OK StatisticalDifference.UpperBound 3s
+OK StatisticalDifference.Oracle.Plain 4s
+OK StatisticalDifference.Idea.Example 13s
+OK StatisticalDifference.Sanity 7s
+OK StatisticalDifference.Oblivious 5s
+OK StatisticalDifference.Main 3s
+built 218 of 218 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Netlist 2s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Entropy.Definitions 2s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Definitions.Promise 2s
+OK Shared.Cryptography.Definitions.StatisticalDifference 3s
+OK Shared.Cryptography.Definitions.ZeroKnowledge 3s
+OK StatisticalDifference.Definitions 3s
+OK StatisticalDifference.Definitions.Oracles 3s
+OK StatisticalDifference.Statements 2s
+built 19 of 19 modules
+TRUSTED 3 files, 369 lines
+LIBRARY 16 files, 1341 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS StatisticalDifference.constant_thresholds : StatisticalDifference.ConstantThresholds (2195 declarations replayed)
+PASS StatisticalDifference.completeness : StatisticalDifference.Completeness (3 declarations replayed)
+PASS StatisticalDifference.constant_polarization : StatisticalDifference.ConstantPolarization (2 declarations replayed)
+PASS StatisticalDifference.distance_from_informations : StatisticalDifference.DistanceFromInformations (5 declarations replayed)
+PASS StatisticalDifference.oblivious_reduction : StatisticalDifference.ObliviousReduction (18 declarations replayed)
+PASS StatisticalDifference.two_informations : StatisticalDifference.TwoInformations (147 declarations replayed)
+PASS StatisticalDifference.about_a_thousand_samples : StatisticalDifference.AboutAThousandSamples (2 declarations replayed)
+PASS StatisticalDifference.laconic_proofs : StatisticalDifference.LaconicProofs (69 declarations replayed)
+PASS StatisticalDifference.laconic_characterization : StatisticalDifference.LaconicCharacterization (5 declarations replayed)
+PASS StatisticalDifference.one_bit_suffices : StatisticalDifference.OneBitSuffices (2 declarations replayed)
+PASS StatisticalDifference.reduction : StatisticalDifference.Reduction (385 declarations replayed)
+PASS StatisticalDifference.polarization : StatisticalDifference.Polarization (2 declarations replayed)
+PASS StatisticalDifference.shrinking_gap : StatisticalDifference.ShrinkingGap (15 declarations replayed)
+PASS StatisticalDifference.logarithmic_gap : StatisticalDifference.LogarithmicGap (47 declarations replayed)
+PASS StatisticalDifference.near_one_half : StatisticalDifference.NearOneHalf (21 declarations replayed)
+PASS StatisticalDifference.black_box_reduction : StatisticalDifference.BlackBoxReduction (55 declarations replayed)
+PASS StatisticalDifference.black_box_polarization : StatisticalDifference.BlackBoxPolarization (348 declarations replayed)
+PASS StatisticalDifference.reduction_lower_bound : StatisticalDifference.ReductionLowerBound (225 declarations replayed)
+PASS StatisticalDifference.polarization_lower_bound : StatisticalDifference.PolarizationLowerBound (24 declarations replayed)
+PASS StatisticalDifference.oracle_separation : StatisticalDifference.OracleSeparation (200 declarations replayed)
+PASS StatisticalDifference.oracle_dichotomy : StatisticalDifference.OracleDichotomy (8 declarations replayed)
+PASS StatisticalDifference.oracle_small_gap : StatisticalDifference.OracleSmallGap (8 declarations replayed)
+PASS StatisticalDifference.oracle_near_one_half : StatisticalDifference.OracleNearOneHalf (3 declarations replayed)
+PROOF-ONLY Complexity.PromiseProblem.ReducesTo.inSZK (0 declarations replayed)
+PROOF-ONLY Cryptography.statisticalDifference_complete (6 declarations replayed)
+PROOF-ONLY Cryptography.statisticalDifference_polarizable (0 declarations replayed)
+PROOF-ONLY Cryptography.entropyDifference_complete (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.inSZKWith_iff_entropy_gap (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.hasSum_φ [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.statDist_eq_ex_abs [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.information_eq_ex_φ [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.exists_circuits_of_combination [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.mem_informationSpan_of_even [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.mem_mixtureSpan_of_continuous [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.sum_roundedVCoeff [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.le_roundedV_of_R_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.le_ex_roundedV [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.ex_roundedV_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.abs_levelWeight_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.abs_sum_levelWeight_mul_φ_sub_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.exists_fast_combination [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.LowerBound.exists_equal_even_moments [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.LowerBound.exists_momentsMatch [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.LowerBound.MomentsMatch.negMulLog_affine [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.LowerBound.ex_abs_tableDistance_sub_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.LowerBound.MomentsMatch.abs_ex_outputEntropy_sub_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.LowerBound.exists_hardInstances [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.polarization_lower_bound_away (15 declarations replayed)
+PROOF-ONLY StatisticalDifference.statDist_coinPair [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY StatisticalDifference.statDist_erasurePair [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY StatisticalDifference.closer_pair_leaks_more [2 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY StatisticalDifference.table_one [2 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY StatisticalDifference.R_lt_one_iff (1 declarations replayed)
+PROOF-ONLY StatisticalDifference.R_le_inv_gap (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.le_R (0 declarations replayed)
+PROOF-ONLY StatisticalDifference.inSZKWith_of_inSZK (3 declarations replayed)
+PROOF-ONLY StatisticalDifference.inSZKWith_empty_iff (4 declarations replayed)
+PROOF-ONLY StatisticalDifference.exists_oracleCircuitPair (32 declarations replayed)
+PROOF-ONLY StatisticalDifference.logarithmic_thresholds [1 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY StatisticalDifference.linear_thresholds [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY StatisticalDifference.lower_bound_applies (1 declarations replayed)
+PROOF-ONLY StatisticalDifference.polarization_lower_bound_applies (3 declarations replayed)
+PROOF-ONLY StatisticalDifference.not_hasObliviousReduction_zero (1 declarations replayed)
+PROOF-ONLY StatisticalDifference.FunctionPair.exists_circuitPair (2 declarations replayed)
+PROOF-ONLY StatisticalDifference.statisticalDifference_nonempty (1 declarations replayed)
+PROOF-ONLY StatisticalDifference.hasLaconicProof_statisticalDifference (1 declarations replayed)
+PROOF-ONLY StatisticalDifference.exists_not_inSZK (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main fa650d3a031101ab passed

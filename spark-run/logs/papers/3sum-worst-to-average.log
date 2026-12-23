@@ -1,0 +1,255 @@
+# 2026-12-23T01:52:42Z  check.py 3sum-worst-to-average  JOBS=4
+OK MerklePuzzles.Cost.Attribute 3s
+OK MerklePuzzles.Definitions.Construction.Numbering 4s
+OK Shared.Complexity.WordRAM.Fast.Attr 2s
+OK MerklePuzzles.Cost.Growth 6s
+OK Shared.Complexity.WordRAM.Fast.Term 8s
+OK Shared.Complexity.WordRAM.Compile 5s
+OK MerklePuzzles.Cost.Model 3s
+OK MerklePuzzles.Models.Circuits.Wires 5s
+OK Shared.Complexity.WordRAM.Fast.Runs 3s
+OK MerklePuzzles.Cost.Arrays 3s
+OK MerklePuzzles.Definitions.Construction.Parameters 4s
+OK MerklePuzzles.Definitions.Construction.Function 4s
+OK Shared.Complexity.WordRAM.Fast.Basic 4s
+OK MerklePuzzles.Definitions.Algorithms 3s
+OK MerklePuzzles.Cost.Stored 4s
+OK Shared.Complexity.Circuit.Sorting 5s
+OK Shared.Complexity.WordRAM.Fast.Rules 6s
+OK MerklePuzzles.Method.Modulo 4s
+OK MerklePuzzles.Cost.Sizes 7s
+OK Shared.Complexity.WordRAM.Fast.Tactic 4s
+OK Shared.Complexity.WordRAM.Fast.Heap 10s
+OK MerklePuzzles.Models.Circuits.Arithmetic 3s
+OK MerklePuzzles.Cost.Local 4s
+OK Shared.Complexity.WordRAM.Fast.Loops 3s
+OK MerklePuzzles.Method.Tables 3s
+OK MerklePuzzles.Cost.Tactic 3s
+OK MerklePuzzles.Merkle.Family 5s
+OK MerklePuzzles.Models.Writing 3s
+OK Shared.Complexity.WordRAM.Fast.Numbers 4s
+OK MerklePuzzles.Models.Realized 3s
+OK MerklePuzzles.Cost.Rules 4s
+OK AverageThreeSum.Definitions.Algorithms 3s
+OK MerklePuzzles.Method.Function 4s
+OK Shared.Complexity.WordRAM.Fast.Lists 6s
+OK MerklePuzzles.Cost.Tables 4s
+OK Shared.Complexity.WordRAM.Fast.Step 4s
+OK AverageThreeSum.Definitions.Problems 3s
+OK Shared.Complexity.WordRAM.Fast.Machine 3s
+OK MerklePuzzles.Definitions.Problems 5s
+OK MerklePuzzles.Cost.Fast 5s
+OK MerklePuzzles.Models.Circuits.Sorting 4s
+OK MerklePuzzles.Models.Programs.Timed 3s
+OK Shared.Complexity.WordRAM.Random 3s
+OK MerklePuzzles.Cost.Sums 3s
+OK AverageThreeSum.Method.Collect 3s
+OK Shared.LinearAlgebra.Definitions.Tensors 4s
+OK MerklePuzzles.Models.Circuits.Join 3s
+OK MerklePuzzles.Cost.Numbers 4s
+OK AverageThreeSum.Statements 4s
+OK MerklePuzzles.Method.Elimination 5s
+OK Shared.Complexity.WordRAM.Fast.Subroutine 5s
+OK MerklePuzzles.Cost.Search 5s
+OK MerklePuzzles.Cost.Parameters 4s
+OK MerklePuzzles.Method.FunctionCost 3s
+OK MerklePuzzles.Models.Reading 4s
+OK MerklePuzzles.Cost.Samples 3s
+OK MerklePuzzles.Cost.Noticeable 3s
+OK MerklePuzzles.Graphs.CliqueHypergraph 3s
+OK Shared.LinearAlgebra.Tensors 5s
+OK MerklePuzzles.Cost.Uniform 4s
+OK MerklePuzzles.Method.ChangeOfBasis 3s
+OK AverageThreeSum.Method.Planted 5s
+OK MerklePuzzles.Cost.Computes 3s
+OK MerklePuzzles.Models.Programs.Operations 5s
+OK MerklePuzzles.Method.Resampling 3s
+OK MerklePuzzles.Cost.Calls 3s
+OK MerklePuzzles.Method.Disguise 7s
+OK MerklePuzzles.Models.Solvable 5s
+OK MerklePuzzles.Models.Programs.Lists 4s
+OK AverageThreeSum.Cost.Exponents 5s
+OK MerklePuzzles.Models.Circuits.Operations 7s
+OK AverageThreeSum.Sums.Triples 3s
+OK AverageThreeSum.Method.Listing 3s
+OK AverageThreeSum.Models.Legible 3s
+OK AverageThreeSum.Cost.Lists 5s
+OK AverageThreeSum.Weakening 3s
+OK Shared.LinearAlgebra.MatrixMultiplication 4s
+OK AverageThreeSum.Cost.OneSided 6s
+OK MerklePuzzles.Models.Programs.FromMachine 3s
+OK AverageThreeSum.Models.Calls 6s
+OK AverageThreeSum.Sums.Forms.Targets 5s
+OK Shared.Probability.Entropy.Shearer 6s
+OK MerklePuzzles.Method.Listing 4s
+OK MerklePuzzles.Models.Programs.ToMachine 6s
+OK AverageThreeSum.Models.Header 4s
+OK AverageThreeSum.Models.Implements 6s
+OK AverageThreeSum.Models.Rescale 5s
+OK MerklePuzzles.Models.Circuits 3s
+OK AverageThreeSum.Sums.Forms.Influence 4s
+OK MerklePuzzles.Models.Programs 3s
+OK MerklePuzzles.Graphs.Bilinear 4s
+OK MerklePuzzles.Sums.Triples 3s
+OK MerklePuzzles.Merkle.Invertible 4s
+OK MerklePuzzles.Method.Comparison 5s
+OK AverageThreeSum.Sums.Forms.Enumerate 5s
+OK AverageThreeSum.Method.Shearer 6s
+OK AverageThreeSum.Models.Programs 5s
+OK MerklePuzzles.Vectors.Carries 5s
+OK MerklePuzzles.Method.Lists 7s
+OK MerklePuzzles.Sums.Radon 5s
+OK MerklePuzzles.Vectors.Projections 4s
+OK AverageThreeSum.Models.Circuits 3s
+OK MerklePuzzles.Graphs.Questions 4s
+OK AverageThreeSum.Sums.Forms.Suspects 5s
+OK MerklePuzzles.Sums.Hashing 5s
+OK MerklePuzzles.Graphs.MatrixProduct 7s
+OK MerklePuzzles.Vectors.FromIntegers 3s
+OK AverageThreeSum.Sums.Sample 6s
+OK AverageThreeSum.Models 6s
+OK MerklePuzzles.Sums.Counting 6s
+OK AverageThreeSum.Method.Copies 9s
+OK AverageThreeSum.Graphs.Bilinear 5s
+OK MerklePuzzles.Graphs.Paths.MinPlus 9s
+OK MerklePuzzles.Sums.Parameters 5s
+OK AverageThreeSum.Method.Solvers 4s
+OK MerklePuzzles.Method.Subtract 9s
+OK AverageThreeSum.Wedge.Fresh 3s
+OK AverageThreeSum.Graphs.Redraw 5s
+OK MerklePuzzles.Graphs.Paths.Walks 4s
+OK AverageThreeSum.Graphs.Blocks 6s
+OK AverageThreeSum.Sums.Hashing 6s
+OK AverageThreeSum.Sums.Forms.Decision 7s
+OK AverageThreeSum.Graphs.Products 6s
+OK AverageThreeSum.Wedge.Halving 6s
+OK AverageThreeSum.Wedge.OneInSixteen 10s
+OK MerklePuzzles.Graphs.Paths.Squaring 6s
+OK AverageThreeSum.Sums.Transform 5s
+OK AverageThreeSum.Sums.Listing 4s
+OK AverageThreeSum.Graphs.Planted 7s
+OK AverageThreeSum.Method.Residues 5s
+OK AverageThreeSum.Method.Subtract 11s
+OK AverageThreeSum.Sanity.Faithful 4s
+OK AverageThreeSum.Wedge.Search 6s
+OK AverageThreeSum.Sums.Forms 6s
+OK AverageThreeSum.Graphs.Edges 5s
+OK AverageThreeSum.Sanity.Solvers.Success 5s
+OK AverageThreeSum.Graphs.Coppersmith.Rank 5s
+OK AverageThreeSum.Sums.Tables 6s
+OK AverageThreeSum.Graphs.Count 9s
+OK AverageThreeSum.Graphs.Listing 7s
+OK AverageThreeSum.Wedge.Reading 4s
+OK AverageThreeSum.Sanity.Solvers.Lists 5s
+OK AverageThreeSum.Sums 5s
+OK AverageThreeSum.Graphs.Reduction 8s
+OK AverageThreeSum.Graphs.Coppersmith 11s
+OK AverageThreeSum.Moduli 5s
+OK AverageThreeSum.Wedge.MustRead 8s
+OK AverageThreeSum.Sums.Integers 5s
+OK AverageThreeSum.Sanity.ThinProducts 5s
+OK AverageThreeSum.Introduction 6s
+OK AverageThreeSum.Graphs 7s
+OK AverageThreeSum.Sanity.Solvers 10s
+OK AverageThreeSum.Wedge 3s
+OK AverageThreeSum.Sanity.Problems 5s
+OK AverageThreeSum.Main 2s
+built 250 of 250 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.LinearAlgebra.Definitions.Tensors 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Complexity.Definitions.WordMachine 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK AverageThreeSum.Definitions.Algorithms 3s
+OK AverageThreeSum.Definitions.Problems 3s
+OK AverageThreeSum.Statements 3s
+built 15 of 15 modules
+TRUSTED 3 files, 433 lines
+LIBRARY 12 files, 971 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS AverageThreeSum.main : AverageThreeSum.Main (3743 declarations replayed)
+PASS AverageThreeSum.main_for_xor : AverageThreeSum.MainForXor (24 declarations replayed)
+PASS AverageThreeSum.main_for_distinguishers : AverageThreeSum.MainForDistinguishers (5 declarations replayed)
+PASS AverageThreeSum.one_in_sixteen : AverageThreeSum.OneInSixteen (33 declarations replayed)
+PASS AverageThreeSum.wedge : AverageThreeSum.Wedge (159 declarations replayed)
+PASS AverageThreeSum.some_thin_products : AverageThreeSum.SomeThinProducts (209 declarations replayed)
+PASS AverageThreeSum.shortest_paths : AverageThreeSum.ShortestPaths (416 declarations replayed)
+PASS AverageThreeSum.shortest_paths_outright : AverageThreeSum.ShortestPathsOutright (3 declarations replayed)
+PASS AverageThreeSum.xors : AverageThreeSum.Xors (0 declarations replayed)
+PASS AverageThreeSum.sums : AverageThreeSum.Sums (0 declarations replayed)
+PASS AverageThreeSum.planted_search : AverageThreeSum.PlantedSearch (8 declarations replayed)
+PASS AverageThreeSum.planted_triangles : AverageThreeSum.PlantedTriangles (5 declarations replayed)
+PASS AverageThreeSum.other_distributions : AverageThreeSum.OtherDistributions (6 declarations replayed)
+PASS AverageThreeSum.triangles : AverageThreeSum.Triangles (3 declarations replayed)
+PASS AverageThreeSum.planted_cliques : AverageThreeSum.PlantedCliques (4 declarations replayed)
+PASS AverageThreeSum.cliques : AverageThreeSum.Cliques (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.reduces_to_random_lists (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Reduces.solvable (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Reduces.infinitely_often (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.HasSolver.one_le (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Solvable.one_le (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.residue_lists_solved [3 declarations outside the trusted modules] (92 declarations replayed)
+PROOF-ONLY AverageThreeSum.planted_residues_detected [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.vector_lists_solved [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.random_cliques_solved [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY AverageThreeSum.unique_cliques_solved [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.orderBetween_odd (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.orderBetween_two_pow (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.orderBetween_pow (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.wires_injective [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.cells_injective [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.faithful_entries [2 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY AverageThreeSum.faithful_inputs [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY AverageThreeSum.faithful_outputs [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.thinProducts_zero (3 declarations replayed)
+PROOF-ONLY AverageThreeSum.ThinProducts.thinner (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.ThinProducts.le_one (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.thinProducts_one_iff (11 declarations replayed)
+PROOF-ONLY AverageThreeSum.cliques_example (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_decision (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_recovery (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_search [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_plantedSearch [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_searchWithTarget (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_uniqueSearch [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_worstCase (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_zeroWeightClique (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.cliqueWeight_three (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_allEdgesTriangle (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_threeXor (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.blind_shortestPaths (3 declarations replayed)
+PROOF-ONLY AverageThreeSum.distances_unique (3 declarations replayed)
+PROOF-ONLY AverageThreeSum.distances_example [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY AverageThreeSum.Solvable.two_le (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.triangles_apply (3 declarations replayed)
+PROOF-ONLY AverageThreeSum.cliques_apply (2 declarations replayed)
+PROOF-ONLY AverageThreeSum.not_reduces (1 declarations replayed)
+PROOF-ONLY AverageThreeSum.IsListProblem.searches [98 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.IsCliqueProblem.findsPlanted (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.SolverAt.searchesCliques [82 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Searches.of_residues [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.ReadsRarely.ex_exp_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.redrawing_misses [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Searches.listsTriples [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Searches.listsCliques [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.fast_convolution [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Thin.fast_candidates [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.ListsZeros.clearsTable [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.ListsZeros.solvesCliques [81 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Saves.solvesTables [82 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.Searches.solvesCliques [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.SolvesTables.vectors [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.SolvesTables.integers [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AverageThreeSum.SolvesCliques.reliably [84 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 60ebc7d64897aeb8 passed

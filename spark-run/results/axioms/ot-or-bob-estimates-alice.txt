@@ -1,0 +1,198 @@
+# lean exit status 0
+# theorems asked: 22
+'OTThreshold.bob_knows_or_past_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.BobKnowsOrPastThreshold : Prop :=
+∀ (π : ℕ → OTThreshold.Protocol Unit Complexity.F2),
+  OTThreshold.IsPPT π →
+    ∀ (δ : ℝ),
+      0 < δ →
+        OTThreshold.Often fun J =>
+          OTThreshold.BobKnowsAlicesEstimate J δ π ∨
+            ∃ n out α a b Amp,
+              have π' := fun κ => OTThreshold.ProtocolWithInputs.withNewOutput (π κ) (n κ) (out κ);
+              OTThreshold.IsPPT π' ∧
+                √(a * b) < α ∧
+                  OTThreshold.HasParametersOn J π' α a b ∧
+                    Amp.WorksAt α a b ∧
+                      OTThreshold.IsOTOn J fun κ => Amp.run κ (OTThreshold.ProtocolWithInputs.source (π' κ))
+'OTThreshold.without_ot_bob_knows' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.WithoutOTBobKnows : Prop :=
+¬OTThreshold.IoOTExists ↔
+  ∀ (π : ℕ → OTThreshold.Protocol Unit Complexity.F2),
+    OTThreshold.IsPPT π → ∀ (δ : ℝ), 0 < δ → OTThreshold.Often fun J => OTThreshold.BobKnowsAlicesEstimate J δ π
+'OTThreshold.plain_communication' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.PlainCommunication : Prop :=
+(∀ (π : OTThreshold.Protocol Complexity.F2 Complexity.F2),
+    (OTThreshold.ProtocolWithInputs.source π).correlation ≤
+      √(OTThreshold.adv₂ (OTThreshold.ProtocolWithInputs.source π).forAlice *
+          OTThreshold.adv₂ (OTThreshold.ProtocolWithInputs.source π).forBob)) ∧
+  ∀ (π : OTThreshold.Protocol OTThreshold.Sent OTThreshold.Received) (p q ε : ℝ),
+    (OTThreshold.ProtocolWithInputs.source π).IsWeakOT p q ε → 1 ≤ p + q + 2 * ε
+'OTThreshold.threshold_for_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.ThresholdForSources : Prop :=
+∀ (α a b : ℝ),
+  0 < a → 0 < b → √(a * b) < α → ∃ Amp, Amp.WorksAt α a b ∧ ∃ c, ∀ (κ : ℕ), (Amp.protocol κ).rounds ≤ c * κ.log2 + c
+'OTThreshold.threshold_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.ThresholdIsExact : Prop :=
+∀ (a b : ℝ),
+  0 ≤ a →
+    a ≤ 1 →
+      0 ≤ b →
+        b ≤ 1 →
+          have S := OTThreshold.noisyCopies ((1 - √b) / 2) ((1 - √a) / 2);
+          OTThreshold.adv₂ S.forAlice = a ∧ OTThreshold.adv₂ S.forBob = b ∧ S.correlation = √(a * b) ∧ ¬S.GivesOT
+'OTThreshold.eighty_two_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.EightyTwoPercent : Prop :=
+((OTThreshold.noisyCopies 0.1 0.1).AtMostSure 0.9 ∧ (OTThreshold.noisyCopies 0.1 0.1).agreement = 0.82) ∧
+  (∀ (π : OTThreshold.Protocol Complexity.F2 Complexity.F2),
+      (OTThreshold.ProtocolWithInputs.source π).AtMostSure 0.9 →
+        (OTThreshold.ProtocolWithInputs.source π).agreement ≤ 0.82) ∧
+    ∀ (S : OTThreshold.Source Complexity.F2 Complexity.F2), S.AtMostSure 0.9 → 0.82 < S.agreement → S.GivesOT
+'OTThreshold.rabins_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.RabinsChannel : Prop :=
+OTThreshold.rabinChannel.correlation = 1 / 2 ∧
+  OTThreshold.adv₂ OTThreshold.rabinChannel.forAlice = 1 / 2 ∧
+    OTThreshold.adv₂ OTThreshold.rabinChannel.forBob = 1 / 4 ∧ OTThreshold.rabinChannel.GivesOT
+'OTThreshold.unfair_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.UnfairChannels : Prop :=
+∀ (γ δ : ℝ),
+  0 < γ →
+    γ ≤ δ →
+      δ < 1 / 2 →
+        ∀ (S : OTThreshold.Source Complexity.F2 Complexity.F2),
+          S.IsUnfairChannel γ δ → (S.GivesOT ↔ δ < 2 * γ * (1 - γ))
+'OTThreshold.threshold_for_protocols' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.ThresholdForProtocols : Prop :=
+∀ (π : ℕ → OTThreshold.Protocol Complexity.F2 Complexity.F2),
+  OTThreshold.IsPPT π → ∀ (I : Set ℕ), OTThreshold.IsPastThresholdOn I π → OTThreshold.OTExistsOn I
+'OTThreshold.amplifiers_work_on_protocols' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.AmplifiersWorkOnProtocols : Prop :=
+∀ (Amp : OTThreshold.Amplifier Complexity.F2 Complexity.F2) (α a b γ : ℝ),
+  0 < γ →
+    Amp.WorksAt (α - γ) (a + γ) (b + γ) →
+      ∀ (π : ℕ → OTThreshold.Protocol Complexity.F2 Complexity.F2),
+        OTThreshold.IsPPT π →
+          ∀ (I : Set ℕ) (z : ℕ → OTThreshold.Advice),
+            (∀ᶠ (κ : ℕ) in OTThreshold.along I, α ≤ (OTThreshold.ProtocolWithInputs.source (π κ)).correlation) →
+              OTThreshold.Adv₂LE I (fun κ => ((OTThreshold.ProtocolWithInputs.source (π κ)).withAdvice (z κ)).forAlice)
+                  a →
+                OTThreshold.Adv₂LE I (fun κ => ((OTThreshold.ProtocolWithInputs.source (π κ)).withAdvice (z κ)).forBob)
+                    b →
+                  OTThreshold.IsOTOn I fun κ =>
+                    (Amp.run κ (OTThreshold.ProtocolWithInputs.source (π κ))).withAdvice (z κ)
+'OTThreshold.common_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.CommonForecast : Prop :=
+¬OTThreshold.IoOTExists →
+  ∀ (π : ℕ → OTThreshold.Protocol Unit Complexity.F2),
+    OTThreshold.IsPPT π →
+      ∀ (δ : ℝ),
+        0 < δ →
+          OTThreshold.Often fun J =>
+            ∃ FA FB values,
+              (∀ (κ : ℕ) (v : OTThreshold.View Unit), (FA.run κ v).support ⊆ values ∧ (FB.run κ v).support ⊆ values) ∧
+                (∀ κ ∈ J,
+                    ((OTThreshold.ProtocolWithInputs.results (π κ) (FA.run κ) (FB.run κ)).pr fun t => t.1 ≠ t.2) ≤ δ) ∧
+                  ∀ (T : OTThreshold.Predictor (OTThreshold.View Unit × OTThreshold.Estimate)),
+                    ∀ᶠ (κ : ℕ) in OTThreshold.along J,
+                      |(OTThreshold.ProtocolWithInputs.source (π κ)).forAlice.ex fun x =>
+                            match x with
+                            | (v, y) => (FA.run κ v).ex fun t => (T.run κ (v, t)).ex fun u => (bitSign y - ↑↑t) * ↑↑u| ≤
+                        δ
+'OTThreshold.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.Dichotomy : Prop :=
+¬OTThreshold.IoOTExists ↔ OTThreshold.AllProtocolsTrivial
+'OTThreshold.weak_ot_needs_ot' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.WeakOTNeedsOT : Prop :=
+∀ (π : ℕ → OTThreshold.Protocol OTThreshold.Sent OTThreshold.Received) (I : Set ℕ) (p q ε : ℝ),
+  OTThreshold.IsPPT π → I.Infinite → OTThreshold.IsWeakOTOn I π p q ε → p + q + 2 * ε < 1 → OTThreshold.IoOTExists
+'OTThreshold.weak_ot_for_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.WeakOTForFree : Prop :=
+∀ (p q ε : ℝ),
+  0 ≤ p →
+    0 ≤ q →
+      0 ≤ ε →
+        1 < p + q + 2 * ε →
+          ∃ π,
+            (OTThreshold.IsPPT fun x => π) ∧
+              OTThreshold.IsWeakOTOn Set.univ (fun x => π) p q ε ∧
+                (OTThreshold.ProtocolWithInputs.source π).IsWeakOT p q ε
+'OTThreshold.fair_coin_toss_needs_ot' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.FairCoinTossNeedsOT : Prop :=
+∀ (R : ℕ), 0 < R → OTThreshold.FairCoinTossExists R (1 / (250 * √↑R)) → OTThreshold.IoOTExists
+'OTThreshold.weak_ot_from_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.WeakOTFromOutputs : Prop :=
+∀ (p q ε : ℝ),
+  0 ≤ p →
+    0 ≤ q →
+      p + q < 1 →
+        √(q * (1 - p)) + √(p * (1 - q)) < 1 - 2 * ε →
+          (∃ Amp,
+              ∀ (κ : ℕ) (S : OTThreshold.Source OTThreshold.Sent OTThreshold.Received),
+                S.IsWeakOT p q ε → (Amp.run κ S).IsWeakOT (1 / 2 ^ κ) (1 / 2 ^ κ) (1 / 2 ^ κ)) ∧
+            ∀ (π : ℕ → OTThreshold.ProtocolWithInputs Unit Unit OTThreshold.Sent OTThreshold.Received),
+              OTThreshold.IsPPT π → ∀ (I : Set ℕ), OTThreshold.IsWeakOTOn I π p q ε → OTThreshold.OTExistsOn I
+'OTThreshold.useless_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.UselessOutputs : Prop :=
+∀ (p q ε : ℝ),
+  0 ≤ p →
+    0 ≤ q →
+      p + q < 1 →
+        1 - 2 * ε ≤ √(q * (1 - p)) + p →
+          ∃ S,
+            S.IsWeakOT p q ε ∧
+              ∀ (N : ℕ)
+                (π :
+                  OTThreshold.ProtocolWithInputs (List (OTThreshold.Sent × OTThreshold.Received))
+                    (List (OTThreshold.Received × OTThreshold.Sent)) OTThreshold.Sent OTThreshold.Received),
+                ¬(π.onSamples N S.bothWays).IsWeakOT 0.1 0.1 0.1
+'OTThreshold.privacy_needs_ot' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.PrivacyNeedsOT : Prop :=
+∀ (ε ρ : ℝ),
+  0 < ε →
+    (OTThreshold.xorAccuracy (Real.exp ε) < ρ →
+        OTThreshold.PrivatelyComputable OTThreshold.XOR ε ρ → OTThreshold.OTExists) ∧
+      ∀ (ℓ : ℕ) (φ : Cryptography.Str ℓ → Cryptography.Str ℓ → Complexity.F2),
+        OTThreshold.DependsOnBoth φ →
+          OTThreshold.PrivatelyComputable φ ε ρ →
+            (OTThreshold.andAccuracy (Real.exp ε) < ρ → OTThreshold.IoOTExists) ∧
+              (OTThreshold.nearlyBestAccuracy (Real.exp ε) < ρ → OTThreshold.OTExists)
+'OTThreshold.privacy_for_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.PrivacyForFree : Prop :=
+∀ (ε ρ : ℝ),
+  0 < ε →
+    (ρ < OTThreshold.xorAccuracy (Real.exp ε) → OTThreshold.PrivatelyComputable OTThreshold.XOR ε ρ) ∧
+      (ρ < OTThreshold.andAccuracy (Real.exp ε) → OTThreshold.PrivatelyComputable OTThreshold.AND ε ρ)
+'OTThreshold.threshold_against_advice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.ThresholdAgainstAdvice : Prop :=
+∀ (π : ℕ → OTThreshold.Protocol Complexity.F2 Complexity.F2),
+  OTThreshold.IsPPT π →
+    ∀ (Z : Set (ℕ → OTThreshold.Advice)) (I : Set ℕ) (α a b : ℝ),
+      √(a * b) < α →
+        (∀ᶠ (κ : ℕ) in OTThreshold.along I, α ≤ (OTThreshold.ProtocolWithInputs.source (π κ)).correlation) →
+          (∀ z ∈ Z,
+              OTThreshold.Adv₂LE I (fun κ => ((OTThreshold.ProtocolWithInputs.source (π κ)).withAdvice (z κ)).forAlice)
+                a) →
+            (∀ z ∈ Z,
+                OTThreshold.Adv₂LE I (fun κ => ((OTThreshold.ProtocolWithInputs.source (π κ)).withAdvice (z κ)).forBob)
+                  b) →
+              OTThreshold.OTExistsAgainst Z I
+'OTThreshold.weak_ot_against_advice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.WeakOTAgainstAdvice : Prop :=
+∀ (p q ε : ℝ),
+  0 ≤ p →
+    0 ≤ q →
+      p + q < 1 →
+        √(q * (1 - p)) + √(p * (1 - q)) < 1 - 2 * ε →
+          ∀ (Z : Set (ℕ → OTThreshold.Advice)) (I : Set ℕ),
+            OTThreshold.WeakOTExistsAgainst Z I p q ε → OTThreshold.OTExistsAgainst Z I
+'OTThreshold.privacy_against_advice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OTThreshold.PrivacyAgainstAdvice : Prop :=
+∀ (ε ρ : ℝ),
+  0 < ε →
+    ∀ (Z : Set (ℕ → OTThreshold.Advice)),
+      (OTThreshold.xorAccuracy (Real.exp ε) < ρ →
+          OTThreshold.PrivatelyComputableAgainst Z OTThreshold.XOR ε ρ → OTThreshold.OTExistsAgainst Z Set.univ) ∧
+        ∀ (ℓ : ℕ) (φ : Cryptography.Str ℓ → Cryptography.Str ℓ → Complexity.F2),
+          OTThreshold.DependsOnBoth φ →
+            OTThreshold.nearlyBestAccuracy (Real.exp ε) < ρ →
+              OTThreshold.PrivatelyComputableAgainst Z φ ε ρ → OTThreshold.OTExistsAgainst Z Set.univ

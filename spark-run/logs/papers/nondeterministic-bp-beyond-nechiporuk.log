@@ -1,0 +1,134 @@
+# 2026-12-23T01:50:54Z  check.py nondeterministic-bp-beyond-nechiporuk  JOBS=4
+OK Nechiporuk.Definitions.Programs 3s
+OK Shared.Algebra.MvPolynomial.Leading 4s
+OK Shared.LinearAlgebra.Sums 5s
+OK Shared.Algebra.MvPolynomial.Multilinear 6s
+OK Nechiporuk.Basic.Walks 3s
+OK Nechiporuk.Definitions.Method 3s
+OK Nechiporuk.Definitions.Functions 3s
+OK Shared.LinearAlgebra.Permanent 4s
+OK Nechiporuk.Statements 3s
+OK Nechiporuk.RankBound.Monomials 5s
+OK Nechiporuk.Basic.Networks 4s
+OK Nechiporuk.Basic.Rates 3s
+OK Nechiporuk.Constructions.Fragments 4s
+OK Nechiporuk.Polynomials.Products 5s
+OK Nechiporuk.RankBound.Steps 4s
+OK Nechiporuk.Constructions.Calculus 3s
+OK Nechiporuk.Constructions.SpanPrograms 4s
+OK Nechiporuk.Models.AlgebraicPrograms 4s
+OK Nechiporuk.RankBound 4s
+OK Nechiporuk.Constructions.Trees 3s
+OK Nechiporuk.Basic.Blocks 3s
+OK Nechiporuk.Permanent.SquareZero 3s
+OK Nechiporuk.Connectivity.Behrend 4s
+OK Nechiporuk.Constructions.EveryFunction 3s
+OK Nechiporuk.Ceiling.Dimensions 6s
+OK Nechiporuk.Polynomials.Minors 5s
+OK Nechiporuk.Models.LeastSizes 3s
+OK Nechiporuk.Permanent.Valiant 7s
+OK Nechiporuk.Ceiling.BooleanInputs 4s
+OK Nechiporuk.Models.Subfunctions 4s
+OK Nechiporuk.Polynomials.DetectingMatrix 6s
+OK Nechiporuk.Models 5s
+OK Nechiporuk.Connectivity.CycleCovers 4s
+OK Nechiporuk.StorageAccess.LookUp 5s
+OK Nechiporuk.PathsAndTriangles.Blocks 4s
+OK Nechiporuk.Connectivity.SinglePath 3s
+OK Nechiporuk.TwoEqualWords 5s
+OK Nechiporuk.Connectivity.Routing 5s
+OK Nechiporuk.Permanent.Select 8s
+OK Nechiporuk.PathsAndTriangles.InnerProducts 8s
+OK Nechiporuk.Permanent.Independence 5s
+OK Nechiporuk.Determinant 8s
+OK Nechiporuk.NechiporuksMethod 8s
+OK Nechiporuk.StorageAccess.Cycles 8s
+OK Nechiporuk.Ceiling.Polynomials 10s
+OK Nechiporuk.Examples 24s
+OK Nechiporuk.Connectivity.FourLayers 9s
+OK Nechiporuk.Connectivity.Parameters 9s
+OK Nechiporuk.PathsAndTriangles 5s
+OK Nechiporuk.StorageAccess.LowerBounds 4s
+OK Nechiporuk.StorageAccess.Rates 8s
+OK Nechiporuk.Permanent.Circuit 13s
+OK Nechiporuk.Permanent.Averaging 7s
+OK Nechiporuk.Gaps.SmallPrograms 9s
+OK Nechiporuk.Connectivity 5s
+OK Nechiporuk.Multilinear.LookUp 15s
+OK Nechiporuk.Ceiling 4s
+OK Nechiporuk.StorageAccess 9s
+OK Nechiporuk.Permanent 5s
+OK Nechiporuk.Multilinear 6s
+OK Nechiporuk.Gaps 4s
+OK Nechiporuk.Main 3s
+built 147 of 147 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.MvPolynomial.Defs 2s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Nechiporuk.Definitions.Programs 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Nechiporuk.Definitions.Functions 3s
+OK Nechiporuk.Definitions.Method 4s
+OK Nechiporuk.Statements 3s
+built 8 of 8 modules
+TRUSTED 4 files, 571 lines
+LIBRARY 4 files, 368 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS Nechiporuk.two_equal_words_are_hard : Nechiporuk.TwoEqualWordsAreHard (363 declarations replayed)
+PASS Nechiporuk.determinant_is_hard : Nechiporuk.DeterminantIsHard (170 declarations replayed)
+PASS Nechiporuk.least_sizes_are_attained : Nechiporuk.LeastSizesAreAttained (35 declarations replayed)
+PASS Nechiporuk.relations_between_models : Nechiporuk.RelationsBetweenModels (14 declarations replayed)
+PASS Nechiporuk.nechiporuks_bound : Nechiporuk.NechiporuksBound (31 declarations replayed)
+PASS Nechiporuk.nechiporuks_ceiling : Nechiporuk.NechiporuksCeiling (22 declarations replayed)
+PASS Nechiporuk.rank_bound : Nechiporuk.RankBound (4 declarations replayed)
+PASS Nechiporuk.two_equal_words_exactly : Nechiporuk.TwoEqualWordsExactly (0 declarations replayed)
+PASS Nechiporuk.storage_access_exactly : Nechiporuk.StorageAccessExactly (40 declarations replayed)
+PASS Nechiporuk.storage_access_without_cycles : Nechiporuk.StorageAccessWithoutCycles (51 declarations replayed)
+PASS Nechiporuk.storage_access_with_cycles : Nechiporuk.StorageAccessWithCycles (43 declarations replayed)
+PASS Nechiporuk.storage_access_unambiguously : Nechiporuk.StorageAccessUnambiguously (2 declarations replayed)
+PASS Nechiporuk.determinant_exactly : Nechiporuk.DeterminantExactly (0 declarations replayed)
+PASS Nechiporuk.systems_paths_and_triangles : Nechiporuk.SystemsPathsAndTriangles (104 declarations replayed)
+PASS Nechiporuk.connectivity_is_hard : Nechiporuk.ConnectivityIsHard (168 declarations replayed)
+PASS Nechiporuk.non_connectivity_is_hard : Nechiporuk.NonConnectivityIsHard (55 declarations replayed)
+PASS Nechiporuk.gaps_between_models : Nechiporuk.GapsBetweenModels (12 declarations replayed)
+PASS Nechiporuk.cycles_help_connectivity : Nechiporuk.CyclesHelpConnectivity (8 declarations replayed)
+PASS Nechiporuk.dimension_bound : Nechiporuk.DimensionBound (7 declarations replayed)
+PASS Nechiporuk.multilinear_polynomial_is_hard : Nechiporuk.MultilinearPolynomialIsHard (921 declarations replayed)
+PASS Nechiporuk.permanent_is_hard : Nechiporuk.PermanentIsHard (356 declarations replayed)
+PASS Nechiporuk.ceiling_for_boolean_inputs : Nechiporuk.CeilingForBooleanInputs (25 declarations replayed)
+PASS Nechiporuk.ceiling_for_polynomials : Nechiporuk.CeilingForPolynomials (26 declarations replayed)
+PASS Nechiporuk.span_programs_help : Nechiporuk.SpanProgramsHelp (11 declarations replayed)
+PASS Nechiporuk.cover_bound : Nechiporuk.CoverBound (0 declarations replayed)
+PASS Nechiporuk.the_method : Nechiporuk.TheMethod (4 declarations replayed)
+PASS Nechiporuk.ceiling_for_covers : Nechiporuk.CeilingForCovers (5 declarations replayed)
+PROOF-ONLY Nechiporuk.twoEdges_spec [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Nechiporuk.twoEdges_cancel [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Nechiporuk.Graph.acyclic_iff (1 declarations replayed)
+PROOF-ONLY Nechiporuk.twoEqualWords_iff (4 declarations replayed)
+PROOF-ONLY Nechiporuk.NBP_twoEqualWords_le (5 declarations replayed)
+PROOF-ONLY Nechiporuk.determinant_two (1 declarations replayed)
+PROOF-ONLY Nechiporuk.determinant_upper_bound (10 declarations replayed)
+PROOF-ONLY Nechiporuk.isMultilinear_sumOfProducts (3 declarations replayed)
+PROOF-ONLY Nechiporuk.triangle_iff (6 declarations replayed)
+PROOF-ONLY Nechiporuk.Network.exists_proper_terminals (10 declarations replayed)
+PROOF-ONLY Nechiporuk.ArithmeticProgram.exists_proper_terminals (1 declarations replayed)
+PROOF-ONLY Nechiporuk.Network.exists_size_eq_two_mul_nodes (2 declarations replayed)
+PROOF-ONLY Nechiporuk.NBP_le_RS_sq (6 declarations replayed)
+PROOF-ONLY Nechiporuk.NBP_connectivity_le (3 declarations replayed)
+PROOF-ONLY Nechiporuk.hasCover_coverNumber (1 declarations replayed)
+PROOF-ONLY Nechiporuk.choose_le_rank_twoEqualWords (4 declarations replayed)
+PROOF-ONLY Nechiporuk.rank_le_finrank_productSpace (1 declarations replayed)
+PROOF-ONLY Nechiporuk.Storage.numVariables_storageAccess (0 declarations replayed)
+PROOF-ONLY Nechiporuk.Storage.exists_le_nechiporukSum (0 declarations replayed)
+PROOF-ONLY Nechiporuk.nechiporukSum_matrix_le (1 declarations replayed)
+PROOF-ONLY Nechiporuk.one_block_is_linear (1 declarations replayed)
+PROOF-ONLY Nechiporuk.one_block_is_linear_det (1 declarations replayed)
+PROOF-ONLY Nechiporuk.card_exponents_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Nechiporuk.ArithmeticProgram.le_reads_of_identifies [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Nechiporuk.Network.exists_spanProgram (0 declarations replayed)
+PROOF-ONLY Nechiporuk.Permanent.select [26 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 866209031a6b8d65 passed

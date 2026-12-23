@@ -1,0 +1,129 @@
+# lean exit status 0
+# theorems asked: 14
+'QuantumMerkle.quadratic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.QuadraticGap : Prop :=
+∃ π C,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∃ b L P,
+      (Real.logb 2 ↑n ^ 2 ≤ ↑b ∧ ↑b ≤ Real.logb 2 ↑n ^ 3) ∧
+        π.Run [n] P n (n * n.log2 ^ C) ∧
+          QuantumMerkle.Protocol.error P ≤ ↑C * Real.logb 2 ↑n ^ 7 / ↑n ∧
+            ∀ T ≥ n, QuantumMerkle.Protocol.Secure P T (↑C * Real.logb 2 ↑n ^ 7 * ↑T / ↑n ^ 2)
+'QuantumMerkle.repeated_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.RepeatedGap : Prop :=
+∃ π C,
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (t : ℕ),
+      1 ≤ t →
+        t ^ 2 ≤ n →
+          ∃ b L P,
+            (Real.logb 2 ↑n ^ 2 ≤ ↑b ∧ ↑b ≤ Real.logb 2 ↑n ^ 3) ∧
+              π.Run [n, t] P n (n * n.log2 ^ C) ∧
+                QuantumMerkle.Protocol.error P ≤ ↑C * ↑t ^ 2 * Real.logb 2 ↑n ^ 7 / ↑n ∧
+                  ∀ T ≥ n, QuantumMerkle.Protocol.Secure P T ((↑C * ↑t * Real.logb 2 ↑n ^ 7 * ↑T / ↑n ^ 2) ^ t)
+'QuantumMerkle.negligible_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.NegligibleAdvantage : Prop :=
+∃ π C,
+  0 < C ∧
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ b L P,
+        (Real.logb 2 ↑n ^ 2 ≤ ↑b ∧ ↑b ≤ Real.logb 2 ↑n ^ 3) ∧
+          π.Run [n] P n (n * n.log2 ^ C) ∧
+            QuantumMerkle.Protocol.error P ≤ ↑C * Real.logb 2 ↑n ^ 11 / ↑n ∧
+              ∀ (T : ℕ),
+                ↑T ≤ ↑n ^ 2 / (↑C * Real.logb 2 ↑n ^ 9) → QuantumMerkle.Protocol.Secure P T (↑n ^ (-Real.logb 2 ↑n))
+'QuantumMerkle.construction_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.ConstructionCost : Prop :=
+∃ π C, ∀ ℓ ≥ 12, ∃ S, π.RunInBits [2 ^ ℓ] S.protocol (3 * QuantumMerkle.leaves ℓ ^ 2 * 2 ^ ℓ) (2 ^ ℓ * ℓ ^ C)
+'QuantumMerkle.construction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.ConstructionBounds : Prop :=
+∀ ℓ ≥ 12,
+  ∀ (S : QuantumMerkle.Setup ℓ),
+    have m := 2 ^ ℓ;
+    have k := ↑(QuantumMerkle.leaves ℓ);
+    S.protocol.error ≤ 2 * k ^ 2 / m ∧ ∀ (T : ℕ), S.protocol.Secure T (3200 * ↑T / m ^ 2 + 110 * k ^ 2 / m)
+'QuantumMerkle.copies_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.CopiesCost : Prop :=
+∃ π C,
+  ∀ ℓ ≥ 12,
+    ∀ t ≥ 1,
+      ∃ S,
+        π.RunInBits [2 ^ ℓ, t] (S.protocol.copies t) (3 * t * QuantumMerkle.leaves ℓ ^ 2 * 2 ^ ℓ)
+          (t * 2 ^ ℓ * (t * 2 ^ ℓ).log2 ^ C)
+'QuantumMerkle.copies_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.CopiesBounds : Prop :=
+∀ ℓ ≥ 12,
+  ∀ (S : QuantumMerkle.Setup ℓ) (t : ℕ),
+    1 ≤ t →
+      have m := 2 ^ ℓ;
+      have k := ↑(QuantumMerkle.leaves ℓ);
+      (S.protocol.copies t).error ≤ 2 * ↑t * k ^ 2 / m ∧
+        ∀ (T : ℕ), (S.protocol.copies t).Secure T ((3200 * ↑T / (↑t * m ^ 2) + 110 * k ^ 2 / m) ^ t)
+'QuantumMerkle.concrete_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.ConcreteSize : Prop :=
+(∃ π time S, π.RunInBits [2 ^ 71] S.protocol (2 ^ 91) time) ∧
+  ∀ (S : QuantumMerkle.Setup 71), S.protocol.error ≤ 1 / 2 ^ 52 ∧ S.protocol.Secure (2 ^ 129) (1 / 2)
+'QuantumMerkle.many_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.ManySolutions : Prop :=
+∀ ℓ ≥ 12,
+  ∀ (S : QuantumMerkle.Setup ℓ),
+    ∀ h ≤ QuantumMerkle.depth ℓ,
+      ∀ (s : QuantumMerkle.Targets S.Label h),
+        have ζ := fun F => ↑(S.list F s).card / 2 ^ ℓ;
+        (unif (S.Table h)).ex ζ = 1 ∧ (unif (S.Table h)).variance ζ ≤ ↑(QuantumMerkle.leaves ℓ) / 2 ^ ℓ
+'QuantumMerkle.sorting_lists_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.SortingListsAll : Prop :=
+∃ solver C,
+  ∀ ℓ ≥ 12,
+    ∃ S digits a query,
+      ∀ (H : Cryptography.Str a → QuantumMerkle.Entry ℓ) (s : QuantumMerkle.Targets S.Label (QuantumMerkle.depth ℓ)),
+        have F := H ∘ query.write;
+        have write := fun labels => List.flatMap (fun x => QuantumMerkle.bits (digits x)) labels;
+        ¬S.Overflows F s →
+          ∃ solutions,
+            solutions.Nodup ∧
+              solutions.toFinset = S.list F s ∧
+                QuantumMerkle.Computes H solver (2 ^ ℓ :: write s.toList)
+                  (List.flatMap (fun z => write (List.ofFn z)) solutions) (QuantumMerkle.leaves ℓ * 2 ^ ℓ)
+                  (2 ^ ℓ * ℓ ^ C)
+'QuantumMerkle.overflow_is_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.OverflowIsRare : Prop :=
+∀ ℓ ≥ 12,
+  ∀ (S : QuantumMerkle.Setup ℓ),
+    ((unif (S.Table (QuantumMerkle.depth ℓ) × S.Tuple (QuantumMerkle.depth ℓ))).pr fun x =>
+        match x with
+        | (F, z) => S.Overflows F (S.targetsOf (S.restrict F z))) ≤
+      2 * (↑(QuantumMerkle.leaves ℓ) - 1) / 2 ^ ℓ
+'QuantumMerkle.one_solution_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.OneSolutionIsHard : Prop :=
+∀ ℓ ≥ 12,
+  ∀ (S : QuantumMerkle.Setup ℓ) (i : S.Position (QuantumMerkle.depth ℓ)) (T : ℕ)
+    (A : S.Puzzle → Shared.Quantum.QueryAlgorithm (S.Point × QuantumMerkle.Entry ℓ) (S.Tuple (QuantumMerkle.depth ℓ))),
+    (∀ (puzzle : S.Puzzle), (A puzzle).queries ≤ T) →
+      ((Cryptography.randomOracle S.Point (QuantumMerkle.Entry ℓ)).ex fun H =>
+          (law (S.make H (some i) (S.innerTable H i))).ex fun x =>
+            match x with
+            | ((targets, tag), snd) =>
+              (A (targets, tag)).prob (Shared.Quantum.standardOracle H) fun x =>
+                x ∈ S.list (S.innerTable H i) targets) ≤
+        36 * (↑T + ↑(QuantumMerkle.leaves ℓ)) / 2 ^ ℓ
+'QuantumMerkle.one_puzzle_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.OnePuzzleIsHard : Prop :=
+∀ ℓ ≥ 12,
+  ∀ (S : QuantumMerkle.Setup ℓ) (i : S.Position (QuantumMerkle.depth ℓ)) (T : ℕ)
+    (A : S.Puzzle → Shared.Quantum.QueryAlgorithm (S.Point × QuantumMerkle.Entry ℓ) (QuantumMerkle.Entry ℓ)),
+    (∀ (puzzle : S.Puzzle), (A puzzle).queries ≤ T) →
+      ((Cryptography.randomOracle S.Point (QuantumMerkle.Entry ℓ)).ex fun H =>
+          (law (S.make H (some i) (S.innerTable H i))).ex fun x =>
+            match x with
+            | (puzzle, key) => (A puzzle).prob (Shared.Quantum.standardOracle H) fun x => x = key) ≤
+        100 * (↑T + ↑(QuantumMerkle.leaves ℓ)) / 2 ^ ℓ
+'QuantumMerkle.exponent_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumMerkle.ExponentIsOptimal : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    ∃ C,
+      ∀ (π : QuantumMerkle.Programs) (parameters : List ℕ) (b : ℕ) (L : QuantumMerkle.Lengths)
+        (P : QuantumMerkle.BitProtocol b L) (n time : ℕ) (ε : ℝ),
+        π.Run parameters P n time →
+          QuantumMerkle.Protocol.Secure P (C * n ^ 2) ε → 1 - QuantumMerkle.Protocol.error P - 1 / 2 ^ b - δ ≤ ε

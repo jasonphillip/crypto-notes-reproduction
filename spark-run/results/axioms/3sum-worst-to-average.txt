@@ -1,0 +1,164 @@
+# lean exit status 0
+# theorems asked: 16
+'AverageThreeSum.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.Main : Prop :=
+∀ (cost : AverageThreeSum.Cost) (ε p : ℝ),
+  0 < ε →
+    ε ≤ 1 →
+      0 < p →
+        (AverageThreeSum.HasSolver cost AverageThreeSum.randomThreeSum (2 - ε) fun x => p) →
+          ∀ ε' < ε / 6, ∀ (c : ℕ), AverageThreeSum.Solvable cost (AverageThreeSum.threeSum c) (2 - ε')
+'AverageThreeSum.main_for_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.MainForXor : Prop :=
+∀ (cost : AverageThreeSum.Cost) (ε p : ℝ),
+  0 < ε →
+    ε ≤ 1 →
+      0 < p →
+        (AverageThreeSum.HasSolver cost
+            (fun n => AverageThreeSum.search (AverageThreeSum.tripleSum (Fin (3 * n.log2) → ZMod 2) n)) (2 - ε) fun x =>
+            p) →
+          ∀ ε' < ε / 6, ∀ (c : ℕ), AverageThreeSum.Solvable cost (AverageThreeSum.threeXor c) (2 - ε')
+'AverageThreeSum.main_for_distinguishers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.MainForDistinguishers : Prop :=
+∀ (cost : AverageThreeSum.Cost) (ρ : ℕ) (ε p : ℝ),
+  3 ≤ ρ →
+    0 < ε →
+      ε ≤ 1 →
+        0 < p →
+          (AverageThreeSum.HasSolver cost
+              (fun n => AverageThreeSum.plantedDecision (AverageThreeSum.tripleSum (ZMod (2 ^ (ρ * n.log2))) n)) (2 - ε)
+              fun x => p) →
+            ∀ ε' < ε / (2 * ↑ρ), ∀ (c : ℕ), AverageThreeSum.Solvable cost (AverageThreeSum.threeSum c) (2 - ε')
+'AverageThreeSum.one_in_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.OneInSixteen : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  ((unif (Fin n → AverageThreeSum.Bounded (n ^ 3))).pr fun h => ∃ I, AverageThreeSum.integerSum (n ^ 3) n h I = 0) ∈
+    Set.Icc (1 / 17) (1 / 16)
+'AverageThreeSum.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.Wedge : Prop :=
+∀ (cost : AverageThreeSum.Cost),
+  ∀ Q ∈ [AverageThreeSum.threeSum, AverageThreeSum.threeListSum],
+    have τ := sInf {τ | ∀ (c : ℕ), AverageThreeSum.Solvable cost (Q c) τ};
+    have ϑ := sInf {ϑ | ∃ p > 0, AverageThreeSum.HasSolver cost AverageThreeSum.randomThreeSum ϑ fun x => p};
+    1 ≤ ϑ ∧ (6 * τ - 10 ≤ ϑ ∧ ϑ ≤ τ) ∧ τ ≤ 2
+'AverageThreeSum.some_thin_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.SomeThinProducts : Prop :=
+AverageThreeSum.ThinProducts 0.14
+'AverageThreeSum.shortest_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.ShortestPaths : Prop :=
+AverageThreeSum.ThinProducts 0.321 →
+  ∀ (cost : AverageThreeSum.Cost) (ε : ℝ),
+    0 < ε →
+      ε ≤ 1 →
+        AverageThreeSum.HasWeakSolver cost (AverageThreeSum.randomClique 3) (3 - ε) →
+          ∀ (c : ℕ), AverageThreeSum.Solvable cost (AverageThreeSum.shortestPaths c) (3 - ε / 21)
+'AverageThreeSum.shortest_paths_outright' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.ShortestPathsOutright : Prop :=
+∀ (cost : AverageThreeSum.Cost) (ε : ℝ),
+  0 < ε →
+    ε ≤ 1 →
+      AverageThreeSum.HasWeakSolver cost (AverageThreeSum.randomClique 3) (3 - ε) →
+        ∀ (c : ℕ), AverageThreeSum.Solvable cost (AverageThreeSum.shortestPaths c) (3 - ε / 45)
+'AverageThreeSum.xors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.Xors : Prop :=
+∀ (ρ : ℝ) (m : ℕ → ℕ),
+  3 ≤ ρ →
+    (AverageThreeSum.OrderBetween 3 ρ fun n => 2 ^ m n) →
+      ∀ Q ∈ [AverageThreeSum.threeXor, AverageThreeSum.threeListXor],
+        ∀ (c : ℕ), AverageThreeSum.ReducesToLists (fun n => Fin (m n) → ZMod 2) (Q c) ρ
+'AverageThreeSum.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.Sums : Prop :=
+∀ (ρ : ℝ) (P : ℕ → ℕ) [inst : ∀ (n : ℕ), NeZero (P n)],
+  3 ≤ ρ →
+    AverageThreeSum.OrderBetween 3 ρ P →
+      ∀ Q ∈ [AverageThreeSum.threeSum, AverageThreeSum.threeListSum],
+        ∀ (c : ℕ), AverageThreeSum.ReducesToLists (fun n => ZMod (P n)) (Q c) ρ
+'AverageThreeSum.planted_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.PlantedSearch : Prop :=
+∀ (Γ : Type) [inst : AddCommGroup Γ] [inst_1 : Finite Γ] [inst_2 : AverageThreeSum.Written Γ] (n : ℕ) (p : ℝ),
+  n ^ 3 ≤ 16 * Nat.card Γ →
+    0 < p →
+      ∀
+        (A :
+          (AverageThreeSum.plantedSearch (AverageThreeSum.tripleSum Γ n)).Input →
+            Law (AverageThreeSum.plantedSearch (AverageThreeSum.tripleSum Γ n)).Output),
+        p ≤ (AverageThreeSum.plantedSearch (AverageThreeSum.tripleSum Γ n)).success A →
+          3 * p ^ 2 / 11 ≤ (AverageThreeSum.plantedRecovery (AverageThreeSum.tripleSum Γ n)).success A
+'AverageThreeSum.planted_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.PlantedTriangles : Prop :=
+∀ (cost : AverageThreeSum.Cost) (α ρ ξ x τ : ℝ) (ι : ℚ) (P : ℕ → ℕ) [inst : ∀ (n : ℕ), NeZero (P n)],
+  0 < α →
+    AverageThreeSum.ThinProducts α →
+      3 ≤ ρ →
+        AverageThreeSum.OrderBetween 3 ρ P →
+          ξ ≤ 1 →
+            0 ≤ x →
+              0 < ι →
+                ↑ι * (1 + ρ / α) < 1 →
+                  3 - ↑ι * (ξ - 4 * x) / 2 < τ →
+                    ∀ (c : ℕ),
+                      AverageThreeSum.Reduces cost (AverageThreeSum.allEdgesTriangle c) τ
+                        (fun n => AverageThreeSum.plantedRecovery (AverageThreeSum.cliqueWeight (ZMod (P n)) 3 n))
+                        (3 - ξ) x ↑ι
+'AverageThreeSum.other_distributions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.OtherDistributions : Prop :=
+∀ (k n P : ℕ) [inst : NeZero P] (p : ℝ),
+  2 ≤ k →
+    n ^ k ≤ P →
+      0 < p →
+        ∀
+          (A :
+            (AverageThreeSum.plantedRecovery (AverageThreeSum.cliqueWeight (ZMod P) k n)).Input →
+              Law (AverageThreeSum.plantedRecovery (AverageThreeSum.cliqueWeight (ZMod P) k n)).Output),
+          have weight := AverageThreeSum.cliqueWeight (ZMod P) k n;
+          have findsPlanted := (AverageThreeSum.plantedRecovery weight).success A;
+          (p ≤ (AverageThreeSum.search weight).success A → p / (↑n ^ k / ↑P) ≤ findsPlanted) ∧
+            (p ≤ (AverageThreeSum.uniqueSearch weight).success A → 2 * n ^ k ≤ P → p / 2 ≤ findsPlanted) ∧
+              (p ≤ (AverageThreeSum.plantedSearch weight).success A → p ^ 2 / 2 ≤ findsPlanted)
+'AverageThreeSum.triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.Triangles : Prop :=
+∀ (cost : AverageThreeSum.Cost) (α ρ ξ τ : ℝ) (P : ℕ → ℕ) [inst : ∀ (n : ℕ), NeZero (P n)],
+  0 < α →
+    AverageThreeSum.ThinProducts α →
+      3 ≤ ρ →
+        AverageThreeSum.OrderBetween 3 ρ P →
+          ξ ≤ 1 →
+            ∀ (R : ℕ → AverageThreeSum.Problem),
+              AverageThreeSum.IsCliqueProblem 3 P R →
+                AverageThreeSum.HasWeakSolver cost R (3 - ξ) →
+                  3 - ξ / (2 + 2 * ρ / α) < τ →
+                    ∀ (c : ℕ),
+                      AverageThreeSum.Solvable cost (AverageThreeSum.allEdgesTriangle c) τ ∧
+                        AverageThreeSum.Solvable cost (AverageThreeSum.shortestPaths c) τ
+'AverageThreeSum.planted_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.PlantedCliques : Prop :=
+∀ (cost : AverageThreeSum.Cost) (k : ℕ) (α ρ ξ x τ : ℝ) (ι : ℚ) (P : ℕ → ℕ) [inst : ∀ (n : ℕ), NeZero (P n)],
+  0 < k →
+    3 ∣ k →
+      0 < α →
+        AverageThreeSum.ThinProducts α →
+          ↑k ≤ ρ →
+            AverageThreeSum.OrderBetween (↑k) ρ P →
+              ξ ≤ ↑k - 2 →
+                0 ≤ x →
+                  0 < ι →
+                    ↑ι * (1 + 3 * ρ / (↑k * α)) < 1 →
+                      ↑k - ↑ι * (ξ - (↑k + 1) * x) / 2 < τ →
+                        ∀ (c : ℕ),
+                          AverageThreeSum.Reduces cost (AverageThreeSum.zeroWeightClique k c) τ
+                            (fun n => AverageThreeSum.plantedRecovery (AverageThreeSum.cliqueWeight (ZMod (P n)) k n))
+                            (↑k - ξ) x ↑ι
+'AverageThreeSum.cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AverageThreeSum.Cliques : Prop :=
+∀ (cost : AverageThreeSum.Cost) (k : ℕ) (α ξ τ : ℝ) (P : ℕ → ℕ) [inst : ∀ (n : ℕ), NeZero (P n)],
+  0 < k →
+    3 ∣ k →
+      0 < α →
+        AverageThreeSum.ThinProducts α →
+          AverageThreeSum.OrderBetween (↑k) (↑k) P →
+            ξ ≤ ↑k - 2 →
+              ∀ (R : ℕ → AverageThreeSum.Problem),
+                AverageThreeSum.IsCliqueProblem k P R →
+                  AverageThreeSum.HasWeakSolver cost R (↑k - ξ) →
+                    ↑k - ξ / (2 + 6 / α) < τ →
+                      ∀ (c : ℕ), AverageThreeSum.Solvable cost (AverageThreeSum.zeroWeightClique k c) τ

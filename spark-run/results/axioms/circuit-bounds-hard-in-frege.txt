@@ -1,0 +1,109 @@
+# lean exit status 0
+# theorems asked: 10
+'CircuitBounds.frege_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.FregeLowerBound : Prop :=
+∀ (F : ProofSystems.Frege.System),
+  ∃ C,
+    0 < C ∧
+      ∀ (d n s : ℕ),
+        0 < d →
+          0 < n →
+            (C * ↑n) ^ (25 * d) ≤ ↑s →
+              s ≤ 2 ^ n →
+                ∀ (f : CircuitBounds.Input n → Bool),
+                  CircuitBounds.NeedsFregeSize F d (CircuitBounds.circuitFormula s f) (2 ^ (↑s ^ (1 / (25 * ↑d)) / C))
+'CircuitBounds.no_short_frege_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.NoShortFregeProofs : Prop :=
+∀ (F : ProofSystems.Frege.System) (d k : ℕ) (c : ℝ),
+  0 < d →
+    25 * ↑d < c →
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (s : ℕ),
+          ↑n ^ c ≤ ↑s →
+            ∀ (f : CircuitBounds.Input n → Bool),
+              CircuitBounds.NeedsFregeSize F d (CircuitBounds.circuitFormula s f) ((2 ^ n) ^ k)
+'CircuitBounds.no_short_proofs_of_superpolynomial_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.NoShortProofsOfSuperpolynomialBounds : Prop :=
+∀ (F : ProofSystems.Frege.System) (d k : ℕ) (s : ℕ → ℕ),
+  Shared.Superpolynomial s →
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (f : CircuitBounds.Input n → Bool),
+        CircuitBounds.NeedsFregeSize F d (CircuitBounds.circuitFormula (s n) f) ((2 ^ n) ^ k)
+'CircuitBounds.removing_the_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.RemovingTheLimit : Prop :=
+∀ (G : ProofSystems.Frege.System) (basis : List ProofSystems.Frege.Connective),
+  G.Complete basis →
+    ProofSystems.Frege.Connective.const false ∈ basis →
+      (∃ c,
+          ∀ (d : ℕ),
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ (f : CircuitBounds.Input n → Bool),
+                CircuitBounds.NeedsFregeSymbols G basis d (CircuitBounds.circuitFormula (n ^ c) f) (2 ^ n)) →
+        ∀ (F : ProofSystems.Frege.System), ¬CircuitBounds.PolynomiallyBounded F
+'CircuitBounds.improving_the_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.ImprovingTheExponent : Prop :=
+∀ (G : ProofSystems.Frege.System) (basis : List ProofSystems.Frege.Connective),
+  G.Complete basis →
+    ProofSystems.Frege.Connective.const false ∈ basis →
+      (∃ ε r C,
+          Filter.Tendsto (fun d => ↑d * ε d) Filter.atTop Filter.atTop ∧
+            0 < C ∧
+              ∀ (d n s : ℕ),
+                0 < d →
+                  0 < n →
+                    (C * ↑n) ^ r d ≤ ↑s →
+                      s ≤ 2 ^ n →
+                        ∀ (f : CircuitBounds.Input n → Bool),
+                          CircuitBounds.NeedsFregeSymbols G basis d (CircuitBounds.circuitFormula s f)
+                            (2 ^ (↑s ^ ε d / C))) →
+        ∀ (F : ProofSystems.Frege.System), ¬CircuitBounds.PolynomiallyBounded F
+'CircuitBounds.algebraic_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.AlgebraicLowerBound : Prop :=
+∃ C,
+  0 < C ∧
+    ∀ (n s : ℕ),
+      4 ≤ n →
+        C * ↑n * CircuitBounds.Λ ↑n ≤ ↑s →
+          ∀ (f : CircuitBounds.Input n → Bool),
+            CircuitBounds.NeedsAlgebraicSize (CircuitBounds.circuitFormula s f) (2 ^ (↑s / (C * CircuitBounds.Λ ↑s)))
+'CircuitBounds.no_short_algebraic_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.NoShortAlgebraicProofs : Prop :=
+∀ (k : ℕ),
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (s : ℕ),
+      ↑n * Real.logb 2 ↑n ^ 3 ≤ ↑s →
+        ∀ (f : CircuitBounds.Input n → Bool),
+          CircuitBounds.NeedsAlgebraicSize (CircuitBounds.circuitFormula s f) ((2 ^ n) ^ k)
+'CircuitBounds.trying_every_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.TryingEveryCircuit : Prop :=
+∀ (n s : ℕ) (f : CircuitBounds.Input n → Bool),
+  ¬(CircuitBounds.circuitFormula s f).Satisfiable →
+    have S := (n + s + 2) ^ (26 * s);
+    (∃ R, R.size ≤ S) ∧
+      (∀ (K : Type) [inst : Field K],
+          ∃ lines,
+            ProofSystems.PolynomialCalculus.Refutation
+                (ProofSystems.CNF.twinEquations K (CircuitBounds.circuitFormula s f)) lines ∧
+              ProofSystems.monomialCount lines ≤ S) ∧
+        ∃ lines, ProofSystems.Resolution.Refutation (CircuitBounds.circuitFormula s f) lines ∧ List.length lines ≤ S
+'CircuitBounds.split_frege_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.SplitFregeLowerBound : Prop :=
+∀ (F : ProofSystems.Frege.System),
+  ∃ C,
+    0 < C ∧
+      ∀ (d n s : ℕ),
+        0 < d →
+          0 < n →
+            (C * ↑n) ^ (25 * d) ≤ ↑s →
+              s ≤ 2 ^ n →
+                ∀ (f : CircuitBounds.Input n → Bool),
+                  CircuitBounds.NeedsFregeSize F d (CircuitBounds.splitFormula s f) (2 ^ (↑s ^ (1 / (25 * ↑d)) / C))
+'CircuitBounds.split_algebraic_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitBounds.SplitAlgebraicLowerBound : Prop :=
+∃ C,
+  0 < C ∧
+    ∀ (n s : ℕ),
+      4 ≤ n →
+        C * ↑n * CircuitBounds.Λ ↑n ≤ ↑s →
+          ∀ (f : CircuitBounds.Input n → Bool),
+            CircuitBounds.NeedsAlgebraicSize (CircuitBounds.splitFormula s f) (2 ^ (↑s / (C * CircuitBounds.Λ ↑s)))

@@ -1,0 +1,206 @@
+# 2026-12-23T01:39:15Z  check.py beyond-five-n-gates  JOBS=4
+OK Bisection.Rule.Messages 0s
+OK Bisection.Certificate.Kernel 0s
+OK Bisection.Background.Independence 3s
+OK Bisection.Definitions 3s
+OK Bisection.Certificate.Packed 0s
+OK FiveNGates.Background.Indicator 3s
+OK Bisection.Background.Normal 3s
+OK Bisection.Background.Gaussians 3s
+OK FiveNGates.Definitions 3s
+OK Bisection.Background.Tree 5s
+OK FiveNGates.Drawing.Basic 7s
+OK Bisection.Certificate.Digits 4s
+OK FiveNGates.Background.Partitions 3s
+OK Bisection.Rule.Definition 3s
+OK Bisection.Rule.Variables 3s
+OK Bisection.Rule.Branch 4s
+OK FiveNGates.Kernel.Bottleneck 6s
+OK Bisection.Certificate.Loops 0s
+OK Bisection.Rule.Grid 4s
+OK FiveNGates.Decompositions 6s
+OK Bisection.Certificate.Masks 5s
+OK Bisection.Rule.Local 6s
+OK Bisection.Rule.Smoothing 5s
+OK Bisection.Transfer.Threshold 5s
+OK Bisection.Certificate.Weights 0s
+OK Bisection.Rule.Field 3s
+OK FiveNGates.Drawing.Values 5s
+OK Bisection.Rule.Mixtures 5s
+OK FiveNGates.Kernel.Contraction 5s
+OK Bisection.Rule.Densities 5s
+OK Bisection.Background.GaussianValues 3s
+OK Bisection.Transfer.Trade 3s
+OK Bisection.Certificate.Moves 5s
+OK Bisection.Rule.Sums 5s
+OK FiveNGates.Conversation 4s
+OK Bisection.Certificate.WeightBounds 7s
+OK FiveNGates.Background.FiniteLaw 3s
+OK FiveNGates.Background.Finner 3s
+OK Bisection.Certificate.Entries 3s
+OK Bisection.Rule.GridSums 4s
+OK FiveNGates.Gates.GoodRegions 3s
+OK Bisection.Statements 3s
+OK Bisection.Certificate.WeightTables 13s
+OK Bisection.Certificate.Tables 0s
+OK FiveNGates.RandomCuts.Regions 4s
+OK FiveNGates.Background.Kraft 4s
+OK Shared.Probability.Concentration.Bernstein 4s
+OK FiveNGates.Gates.Fresh 4s
+OK Bisection.Certificate.Values 5s
+OK FiveNGates.Gates.Codes 5s
+OK FiveNGates.Moves.Statement 4s
+OK Bisection.Background.Acyclic 4s
+OK Bisection.Background.FiniteSums 4s
+OK Shared.Probability.Concentration.Azuma 7s
+OK Bisection.Clusters.Free 7s
+OK Bisection.Background.Domination 8s
+OK FiveNGates.Moves.Picture 15s
+OK Bisection.Transfer.Cover 10s
+OK Bisection.Rule.Monotone 24s
+OK FiveNGates.Gates.Weights 46s
+OK Bisection.Certificate.TableBounds 21s
+OK Bisection.Background.Balls 14s
+OK FiveNGates.Gates.AndCode 8s
+OK Bisection.Rule.Rounds 15s
+OK Bisection.Clusters.Patterns 3s
+OK FiveNGates.Background.Azuma 13s
+OK Bisection.Background.LocalRules 5s
+OK Bisection.Certificate.Program 6s
+OK FiveNGates.Gates.Saving 8s
+OK FiveNGates.Moves.RandomPicture 8s
+OK Bisection.Transfer.Balance 7s
+OK Bisection.Clusters.Edges 12s
+OK Bisection.Wave.Sheppard 6s
+OK Bisection.Certificate.RoundBounds 12s
+OK Bisection.Transfer.Rebalancing 14s
+OK Bisection.Clusters.Shows 11s
+OK FiveNGates.Background.Means 9s
+OK Bisection.Clusters.Selection 6s
+OK Bisection.Certificate.LastStep 0s
+OK Bisection.Rule.LastStep 7s
+OK Bisection.Transfer 7s
+OK Bisection.Rule.Truncation 7s
+OK FiveNGates.Moves.OnTree 6s
+OK Bisection.Run.Schedule 0s
+OK FiveNGates.Gates.OneCoded 7s
+OK FiveNGates.Kernel.Concentration 3s
+OK FiveNGates.Gates.Census 12s
+OK FiveNGates.Drawing.OfCircuit 6s
+OK Bisection.Wave.Field 9s
+OK Bisection.Clusters.Program 1s
+OK Bisection.Certificate.LastStepBounds 8s
+OK Bisection.Certificate.Comparison 5s
+OK FiveNGates.Background.Subcubes 8s
+OK Bisection.Rule.Segments 12s
+OK Bisection.Clusters.Probability 4s
+OK FiveNGates.Background.Covers 4s
+OK FiveNGates.RandomCuts 7s
+OK Bisection.Wave.Arccos 6s
+OK FiveNGates.Gates.ReadOnce 6s
+OK FiveNGates.Gates.AddingUp 5s
+OK FiveNGates.Statements 3s
+OK Bisection.Certificate.Soundness 3s
+OK Bisection.Clusters.Soundness 5s
+OK Bisection.Wave 4s
+OK FiveNGates.Moves.RollUp 5s
+OK FiveNGates.Gates.Luck 5s
+OK FiveNGates.Gates.FewWires 4s
+OK FiveNGates.Kernel 6s
+OK FiveNGates.RandomExtractors 9s
+OK FiveNGates.Moves 8s
+OK FiveNGates.FullCut 10s
+OK FiveNGates.HardLanguage 7s
+OK Bisection.Sanity 7s
+OK FiveNGates.PlainCut 8s
+OK Bisection.Transfer.SimpleGraphs 4s
+OK FiveNGates.Sanity 7s
+OK FiveNGates.FromRules 6s
+OK FiveNGates.MajorityLimit 5s
+OK Bisection.Run.RedStates 269s
+OK Bisection.Run.BlueStates 289s
+OK Bisection.Run.Final 0s
+OK Bisection.Run.Checks 0s
+OK Bisection.Run.Segments 0s
+OK Bisection.Run.Leaves 26s
+OK Bisection.Run.Numbers 30s
+OK Bisection.Run.BlueSegments 80s
+OK Bisection.Run.RedClusters 26s
+OK Bisection.Run.RedSegments 89s
+OK Bisection.Run.BlueClusters 23s
+OK Bisection.Run.BlueRounds 215s
+OK Bisection.Run.RedRounds 211s
+OK Bisection.Run 5s
+OK Bisection.Rule 4s
+OK Bisection.Clusters 4s
+OK Bisection.Main 3s
+OK FiveNGates.Main 3s
+built 217 of 217 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Algebra.Graphs.Defs 4s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 5s
+OK FiveNGates.Definitions 4s
+OK Shared.Algebra.Graphs.MultigraphDefs 5s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Bisection.Definitions 3s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Bisection.Statements 5s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK FiveNGates.Statements 4s
+built 15 of 15 modules
+TRUSTED 4 files, 387 lines
+LIBRARY 11 files, 1045 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS FiveNGates.decompositions_do_not_predict : FiveNGates.DecompositionsDoNotPredict (95 declarations replayed)
+PASS FiveNGates.plain_cut : FiveNGates.PlainCut (800 declarations replayed)
+PASS FiveNGates.by_hand : FiveNGates.ByHand (140 declarations replayed)
+PASS FiveNGates.extractors_exist : FiveNGates.ExtractorsExist (103 declarations replayed)
+PASS FiveNGates.from_the_best_rule : FiveNGates.FromTheBestRule (788 declarations replayed)
+PROOF-ONLY FiveNGates.by_computer_of_rule (0 declarations replayed)
+PROOF-ONLY FiveNGates.Reaches.isHard (2 declarations replayed)
+PROOF-ONLY Complexity.hasCirc_iff_inSize (0 declarations replayed)
+PROOF-ONLY FiveNGates.by_hand_limit (4 declarations replayed)
+PROOF-ONLY FiveNGates.full_cut [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Circuit.Computes.hasRectangleDecomposition [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.exists_drawing [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Drawing.bottleneck_or_snipping [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Snipping.cubic [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Snipping.card_edge [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.hasRandomCuts_of_rule [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Circuit.isTerse_of_few_fresh [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Code.card_views_le [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Snipping.hasSumsetDecomposition_of_goodRegions [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Snipping.IsModified.saving_le [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Circuit.pr_saving_lt [94 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Shape.one_le_prod_balance [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.RandomPicture.hasMovedRegions [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Snipping.IsModified.expects_hiddenBits [110 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.Snipping.hasGoodRegions_of_random [79 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FiveNGates.hasCirc_slice_iff (4 declarations replayed)
+PROOF-ONLY FiveNGates.hasCirc_parity (1 declarations replayed)
+PROOF-ONLY FiveNGates.agreement_eq_card (1 declarations replayed)
+PROOF-ONLY FiveNGates.isSumsetExtractor_iff_card (3 declarations replayed)
+PROOF-ONLY FiveNGates.isSumsetExtractor_of_minEntropy (1 declarations replayed)
+PROOF-ONLY FiveNGates.not_isSumsetExtractor_linear (8 declarations replayed)
+PROOF-ONLY FiveNGates.IsSumsetExtractor.not_hasSumsetDecomposition (1 declarations replayed)
+PROOF-ONLY FiveNGates.ExtractorsNeedManyGates.not_hasCirc (1 declarations replayed)
+PROOF-ONLY FiveNGates.exists_isExtractorLanguage (6 declarations replayed)
+PROOF-ONLY FiveNGates.eventually_exists_not_hasSumsetDecomposition (1 declarations replayed)
+PROOF-ONLY FiveNGates.not_isHard_of_frequently (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP from-rules 0379848672da57df passed
+PASS FiveNGates.extractors_need_many_gates : FiveNGates.ExtractorsNeedManyGates (3161 declarations replayed)
+PASS FiveNGates.small_circuits_decompose : FiveNGates.SmallCircuitsDecompose (0 declarations replayed)
+PASS FiveNGates.by_computer : FiveNGates.ByComputer (15 declarations replayed)
+PASS FiveNGates.extractor_languages_are_hard : FiveNGates.ExtractorLanguagesAreHard (129 declarations replayed)
+PASS FiveNGates.hard_language_in_P : FiveNGates.HardLanguageInP (45 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main af5259a3be0bbda8 passed
