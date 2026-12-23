@@ -100,6 +100,12 @@ def main() -> None:
     known, recs = notes(repo), load(base / 'results' / 'papers.jsonl')
     rows: list[Row] = sorted((known[n][0], known[n][1], n, r) for n, r in recs.items() if n in known)
     passed = [r for r in rows if r[3]['exit'] == 0]
+    # While the sweep is still running, a note that passed a moment ago may have no axiom answer yet. Hold it back
+    # until it has one, so that every sentence on the page covers the same set of notes.
+    held = [r for r in passed if not (base / 'results' / 'axioms' / (r[2] + '.txt')).exists()]
+    if held and len(rows) < len(known):
+        rows = [r for r in rows if r not in held]
+        passed = [r for r in passed if r not in held]
     failed = [r for r in rows if r[3]['exit'] != 0]
     logs = base / 'logs' / 'papers'
     seen = {name: from_log(logs, name) for _, _, name, _ in passed}
@@ -117,6 +123,14 @@ def main() -> None:
         headline = ("I re-ran the proof checker for the %d Lean theory notes in Anthropic's crypto-notes on an NVIDIA DGX Spark, "
                     "using Claude Code, starting about six hours after the release. %d of the %d checked pass, and the %d that "
                     "don't are at the top of RESULTS.md with the checker's output." % (total, len(passed), done, len(failed)))
+    spread = len({r[3].get('machine', 'A') for r in rows}) > 1   # workers took part of the queue
+    if spread:
+        headline = headline.replace('on an NVIDIA DGX Spark', 'on three NVIDIA DGX Sparks').replace(
+            'on an NVIDIA DGX ' + 'Spark', 'on three NVIDIA DGX Sparks')
+        machines = ('The run started on one DGX Spark with 20 Arm cores and 128 GB of memory, and after the first hour I moved most '
+                    'of the queue to two more of the same model. The timings file names the machine for each note.')
+    else:
+        machines = 'The machine has 20 Arm cores and 128 GB of memory, and the run used 16 to 18 of the cores.'
     ran = ('The checks %s from source in a container with no network, against a read-only copy of the repository at commit '
            '`a9d52cd`.' % ('ran' if complete else 'run'))
     failrow = '| Notes that pass | %d of %d checked |\n' % (len(passed), done) if failed else ''
@@ -150,7 +164,7 @@ def main() -> None:
             'THEOREMS': format(sum(r[3]['pass_lines'] for r in passed), ','),
             'CONTROLS': format(sum(x['controls'] for x in seen.values()), ','), 'WALL': span((last - first).total_seconds()),
             'CPUH': '%.1f' % (sum(r[3]['cpu_s'] or 0 for r in rows) / 3600), 'AXIOMS': axiom_line, 'SELFTEST': selftest_line,
-            'FEATURED': featured, 'TYPICAL': typical, 'LEAN139': lean139, 'TRUSTED': trusted}
+            'FEATURED': featured, 'TYPICAL': typical, 'LEAN139': lean139, 'TRUSTED': trusted, 'MACHINES': machines}
     text = (base / 'scripts' / 'README.template.md').read_text()
     for key, value in fill.items():
         text = text.replace('@@%s@@' % key, value)
@@ -175,12 +189,12 @@ def main() -> None:
     mine = pub / 'spark-run'   # the records of this run; a reader's own run writes to results/ and logs/
     for folder in (mine / 'results' / 'axioms', mine / 'logs' / 'papers', pub / 'scripts', pub / 'docker'):
         folder.mkdir(parents=True, exist_ok=True)
-    tsv = ['note\tname\ttitle\tresult\ttheorems\tlemmas_proof_only\tmodules\ttrusted_lines\twall_min\tcpu_min\tstarted_utc']
+    tsv = ['note\tname\ttitle\tresult\ttheorems\tlemmas_proof_only\tmodules\ttrusted_lines\twall_min\tcpu_min\tstarted_utc\tmachine']
     for number, title, name, rec in rows:
         info = seen.get(name) or from_log(logs, name)
         tsv.append('\t'.join([str(number), name, title, 'pass' if rec['exit'] == 0 else 'fail (exit %s)' % rec['exit'],
                               str(rec['pass_lines']), str(rec['proof_only_lines']), str(info['modules']), str(info['trusted_lines']),
-                              minutes(rec['wall_s']), minutes(rec['cpu_s']), rec['started']]))
+                              minutes(rec['wall_s']), minutes(rec['cpu_s']), rec['started'], rec.get('machine', 'A')]))
         shutil.copy2(logs / (name + '.log'), mine / 'logs' / 'papers' / (name + '.log'))
         answer = base / 'results' / 'axioms' / (name + '.txt')
         if answer.exists():

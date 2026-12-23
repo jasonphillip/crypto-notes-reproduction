@@ -1,0 +1,172 @@
+# 2026-12-23T01:36:20Z  check.py lpn-from-worst-case-decoding  JOBS=4
+OK WorstCaseCodes.Background.Convolution 4s
+OK WorstCaseCodes.Background.Finner 5s
+OK BeyondAlekhnovich.Scheme.Correct 5s
+OK WorstCaseCodes.Definitions 6s
+OK WorstCaseCodes.Background.RandomBits 5s
+OK WorstCaseCodes.Reduction.Martingale 5s
+OK WorstCaseCodes.Converse.SelfDualCodes 5s
+OK WorstCaseCodes.Converse.LowRank 6s
+OK WorstCaseCodes.Converse.Matrices 3s
+OK WorstCaseCodes.Decoder 6s
+OK WorstCaseCodes.Converse.FixedError 6s
+OK WorstCaseCodes.Cost.Calls 7s
+OK WorstCaseCodes.Reduction.Notions 4s
+OK WorstCaseCodes.Reduction.Lightest 3s
+OK WorstCaseCodes.Cost.Sums 4s
+OK WorstCaseCodes.Converse.SymmetricCodes 8s
+OK WorstCaseCodes.Reduction.PartialDetector 5s
+OK WorstCaseCodes.Reduction.Trials 7s
+OK WorstCaseCodes.Reduction.GoodPairs 6s
+OK WorstCaseCodes.Reduction.Majority 6s
+OK WorstCaseCodes.Reduction.Check 5s
+OK Shared.Cryptography.PublicKey.Notions 3s
+OK WorstCaseCodes.Reduction.Failure 8s
+OK WorstCaseCodes.Converse.Gram 6s
+OK WorstCaseCodes.Converse.Shuffle 6s
+OK WorstCaseCodes.Cost.Detectors 7s
+OK BeyondAlekhnovich.UniformNoise.TopUp 5s
+OK WorstCaseCodes.Reduction.Practice 7s
+OK WorstCaseCodes.Cost.States 5s
+OK BeyondAlekhnovich.UniformNoise.Pads 4s
+OK BeyondAlekhnovich.Sanity 8s
+OK Shared.Cryptography.PublicKey.Voting 3s
+OK WorstCaseCodes.Cost.Basis 5s
+OK WorstCaseCodes.Statements 4s
+OK WorstCaseCodes.Converse.Sparsity 4s
+OK WorstCaseCodes.Background.Syndromes 4s
+OK Shared.Cryptography.Noise.Alekhnovich 5s
+OK WorstCaseCodes.Reduction.Parameters 8s
+OK Shared.Cryptography.PublicKey.Repetition 6s
+OK WorstCaseCodes.Background.OracleCircuits 4s
+OK WorstCaseCodes.Sanity.Assumption 6s
+OK WorstCaseCodes.Alekhnovich.Scheme 6s
+OK WorstCaseCodes.Cost 3s
+OK BeyondAlekhnovich.Scheme.Secure 3s
+OK BeyondAlekhnovich.UniformNoise.Hides 4s
+OK BeyondAlekhnovich.Scheme.MoreNoise 5s
+OK WorstCaseCodes.Reduction 6s
+OK WorstCaseCodes.Converse 7s
+OK BeyondAlekhnovich.Scheme.Efficient 6s
+OK Shared.Cryptography.Noise.Encryption 6s
+OK WorstCaseCodes.Hardness 6s
+OK WorstCaseCodes.Alekhnovich.NoisierLPN 5s
+OK BeyondAlekhnovich.Main 5s
+OK WorstCaseCodes.Sanity.Solvers 5s
+OK WorstCaseCodes.Sanity.Scheme 7s
+OK WorstCaseCodes.Main 6s
+built 296 of 296 modules
+OK Shared.Complexity.PolyTime.Calculus.Attr 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Math.ListSum 4s
+OK Shared.Complexity.Math.Sizes 5s
+OK Shared.Complexity.PolyTime.Machine.Poly 4s
+OK Shared.Complexity.Machines.Basic 4s
+OK Shared.Complexity.Math.Counting 5s
+OK Shared.Complexity.Math.Roots 5s
+OK Shared.Complexity.PolyTime.Calculus.Term 5s
+OK Shared.Complexity.PolyTime.Machine.TM2 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.PolyTime.Calculus.Order 4s
+OK Shared.Complexity.Machines.StackMachine 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.PolyTime.Machine.Stacks 5s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.PolyTime.Calculus.Coded 6s
+OK Shared.Complexity.Math.F2 4s
+OK Shared.Complexity.PolyTime.Machine.Compile 4s
+OK Shared.Complexity.PolyTime.Attr 0s
+OK Shared.Complexity.PolyTime.Calculus.Basic 4s
+OK Shared.Complexity.Machines.Commands 7s
+OK Shared.Complexity.Definitions.Classes 5s
+OK Shared.LinearAlgebra.Definitions.Matrices 4s
+OK Shared.Complexity.PolyTime.Calculus.Tactic 7s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Machines.Terms 9s
+OK Shared.LinearAlgebra.Subspaces 8s
+OK Shared.Complexity.PolyTime.Calculus.Pull 4s
+OK Shared.Complexity.PolyTime.Calculus.Loop 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Algebra.Hamming 3s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.PolyTime.Calculus.Nat 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Complexity.PolyTime.Calculus.List 4s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Complexity.PolyTime.Calculus.Parse 3s
+OK Shared.Complexity.PolyTime.Calculus.Tagged 5s
+OK Shared.Complexity.PolyTime.Calculus.Table 4s
+OK Shared.Complexity.PolyTime.Calculus.Types 5s
+OK Shared.Complexity.PolyTime.Calculus.Algebra 3s
+OK Shared.Complexity.Machines.Simulation 5s
+OK Shared.Complexity.PolyTime.Calculus.Finset 6s
+OK Shared.Complexity.PolyTime.Bridge 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreLists 4s
+OK Shared.Complexity.PolyTime.Facts 3s
+OK Shared.Complexity.PolyTime.Calculus.MoreNumbers 4s
+OK Shared.Complexity.PolyTime.Tactic 4s
+OK Shared.Complexity.PolyTime.Calculus.Matrix 4s
+OK Shared.Complexity.PolyTime.Search.Elimination 5s
+OK Shared.Complexity.PolyTime.Search.Echelon 4s
+OK WorstCaseCodes.Definitions 3s
+OK WorstCaseCodes.Statements 2s
+built 58 of 58 modules
+TRUSTED 2 files, 223 lines
+LIBRARY 56 files, 7957 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS WorstCaseCodes.lpn_from_decoding : WorstCaseCodes.LPNFromDecoding (2709 declarations replayed)
+PASS WorstCaseCodes.breaking_lpn_decodes : WorstCaseCodes.BreakingLPNDecodes (3 declarations replayed)
+PASS WorstCaseCodes.noisier_lpn_hard : WorstCaseCodes.NoisierLPNHard (135 declarations replayed)
+PASS WorstCaseCodes.alekhnovich_secure : WorstCaseCodes.AlekhnovichSecure (201 declarations replayed)
+PASS WorstCaseCodes.breaking_alekhnovich_decodes : WorstCaseCodes.BreakingAlekhnovichDecodes (2 declarations replayed)
+PASS WorstCaseCodes.breaking_alekhnovich_at_weight_decodes : WorstCaseCodes.BreakingAlekhnovichAtWeightDecodes (4 declarations replayed)
+PASS WorstCaseCodes.public_keys_below_quarter : WorstCaseCodes.PublicKeysBelowQuarter (192 declarations replayed)
+PASS WorstCaseCodes.public_keys_below_half : WorstCaseCodes.PublicKeysBelowHalf (1205 declarations replayed)
+PASS WorstCaseCodes.public_keys_or_decoder : WorstCaseCodes.PublicKeysOrDecoder (0 declarations replayed)
+PASS WorstCaseCodes.decoding_from_lpn : WorstCaseCodes.DecodingFromLPN (411 declarations replayed)
+PASS WorstCaseCodes.lpn_iff_decoding : WorstCaseCodes.LPNIffDecoding (2 declarations replayed)
+PASS WorstCaseCodes.decoder_from_solver : WorstCaseCodes.DecoderFromSolver (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.good_codes_exist (6 declarations replayed)
+PROOF-ONLY WorstCaseCodes.large_circuit_decodes (11 declarations replayed)
+PROOF-ONLY WorstCaseCodes.decodingEasy_of_neg (2 declarations replayed)
+PROOF-ONLY WorstCaseCodes.DecodingHard.not_easy (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.distance_needed (12 declarations replayed)
+PROOF-ONLY WorstCaseCodes.decodingHard_iff_any_generator (6 declarations replayed)
+PROOF-ONLY WorstCaseCodes.DecodingEasy.one_family (2 declarations replayed)
+PROOF-ONLY WorstCaseCodes.hypotheses_can_be_met (16 declarations replayed)
+PROOF-ONLY WorstCaseCodes.hasRandomCirc_run (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.alekhnovichScheme_error_zero_bernoulli (3 declarations replayed)
+PROOF-ONLY WorstCaseCodes.alekhnovichScheme_decrypts_zero (5 declarations replayed)
+PROOF-ONLY WorstCaseCodes.alekhnovichScheme_error_one (2 declarations replayed)
+PROOF-ONLY WorstCaseCodes.not_lpnHard_of_one_lt (7 declarations replayed)
+PROOF-ONLY WorstCaseCodes.alekhnovichScheme_needs_errors (2 declarations replayed)
+PROOF-ONLY WorstCaseCodes.sqrt_rate_covered (2 declarations replayed)
+PROOF-ONLY WorstCaseCodes.sqrt_weight_covered (1 declarations replayed)
+PROOF-ONLY WorstCaseCodes.isDetector_majority [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.State.Valid.pr_not_good_le [93 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Layered.exists_steady_step [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Layered.ex_sq_T₁_sub_le [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Layered.ex_sq_T_sub_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.State.Good.succeeds_or_steady [96 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Recipe.Steady.isPartialDetector [89 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Params.Suitable.practice_pays [107 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Params.Suitable.decode_fails_le [99 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.exists_algorithm [92 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.lpn_from_decoding_of (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.symmetricCode_selfDual [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.symmetricCode_injective [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.card_selfDualCodes_le_symmetric [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.exists_sparse_solver [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Gram.gram_add_noise_given [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.Gram.gram_add_noise [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.finner (0 declarations replayed)
+PROOF-ONLY WorstCaseCodes.card_selfDualCodes_le [1 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main f3810ba7e1da62ad passed

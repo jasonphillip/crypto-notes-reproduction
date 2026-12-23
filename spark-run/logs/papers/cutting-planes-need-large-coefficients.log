@@ -1,0 +1,106 @@
+# 2026-12-23T01:27:59Z  check.py cutting-planes-need-large-coefficients  JOBS=4
+OK Shared.ProofSystems.Derivation.Cost 0s
+OK Shared.ProofSystems.Resolution.Simulation 0s
+OK Shared.ProofSystems.CuttingPlanes 3s
+OK LargeCoefficients.Game 4s
+OK LargeCoefficients.Background.Agreement 4s
+OK LargeCoefficients.Background.Binary 3s
+OK LargeCoefficients.Circuit 4s
+OK LargeCoefficients.Adversary.SpreadRows 4s
+OK Shared.ProofSystems.CuttingPlanes.Basic 5s
+OK LargeCoefficients.Game.Instances 5s
+OK LargeCoefficients.Formula 4s
+OK LargeCoefficients.Adversary.Shifting 4s
+OK LargeCoefficients.Adversary.SpreadLemma 3s
+OK LargeCoefficients.ShortRefutation.Calculus 5s
+OK LargeCoefficients.Adversary.DenseColumns 3s
+OK LargeCoefficients.Definitions 3s
+OK Shared.ProofSystems.Consistency 0s
+OK LargeCoefficients.Adversary.Safe 4s
+OK LargeCoefficients.Formula.Size 5s
+OK LargeCoefficients.Statements 3s
+OK Shared.ProofSystems.Resolution.Width 0s
+OK LargeCoefficients.Game.Circuit 5s
+OK LargeCoefficients.ShortRefutation.Words 7s
+OK LargeCoefficients.Adversary.Extension 7s
+OK LargeCoefficients.Background.Derivations 4s
+OK LargeCoefficients.Game.Formula 4s
+OK LargeCoefficients.ShortRefutation 5s
+OK LargeCoefficients.Formula.Solutions 9s
+OK LargeCoefficients.Adversary 8s
+OK LargeCoefficients.Background.Renaming 5s
+OK LargeCoefficients.Parameters 7s
+OK LargeCoefficients.Optimality 10s
+OK LargeCoefficients.RealCircuits.Basic 8s
+OK LargeCoefficients.RealCircuits 3s
+OK LargeCoefficients.SmallCoefficients 11s
+OK LargeCoefficients.Explicit 12s
+OK LargeCoefficients.Separation 7s
+OK LargeCoefficients.Main 5s
+OK LargeCoefficients.Examples 7s
+built 126 of 126 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.ProofSystems.CuttingPlanes 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK LargeCoefficients.Game 4s
+OK LargeCoefficients.Definitions 2s
+OK LargeCoefficients.Statements 3s
+built 10 of 10 modules
+TRUSTED 3 files, 298 lines
+LIBRARY 7 files, 573 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS LargeCoefficients.cutting_planes_separation : LargeCoefficients.CuttingPlanesSeparation (2115 declarations replayed)
+PASS LargeCoefficients.polynomial_coefficients : LargeCoefficients.PolynomialCoefficients (9 declarations replayed)
+PASS LargeCoefficients.no_simulation : LargeCoefficients.NoSimulation (12 declarations replayed)
+PASS LargeCoefficients.circuit_separation : LargeCoefficients.CircuitSeparation (166 declarations replayed)
+PASS LargeCoefficients.game_explicit : LargeCoefficients.GameExplicit (0 declarations replayed)
+PASS LargeCoefficients.game_circuits : LargeCoefficients.GameCircuits (0 declarations replayed)
+PASS LargeCoefficients.many_values : LargeCoefficients.ManyValues (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.win_row (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.win_column (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.OneAhead.testBit [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.spread_rows [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.shifting_lemma [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.dense_columns [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.spread_lemma [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.Admissible.pr_not_grants_le [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.Safe.bits_le [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.Safe.shift [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.extension_lemma [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.forgetting [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.win_iff_le_value [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.standard_le_R (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.standard_admissible (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.long_refutation [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Derives.of_adder [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Derives.of_cases [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Derives.exists_lines [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.NumberCircuit.short_refutation [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.exists_minMaxPlusCircuit (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.MinMaxPlusCircuit.monotoneReal (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.large_circuit (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.NumberCircuit.exhaustive_refutation [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.Uniform.formula [81 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.Game.Uniform.win [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.standard_separates [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.MonotoneRealCircuit.monotone (0 declarations replayed)
+PROOF-ONLY LargeCoefficients.unit_clauses (2 declarations replayed)
+PROOF-ONLY LargeCoefficients.combination_is_semantic (2 declarations replayed)
+PROOF-ONLY LargeCoefficients.simulates_resolution [5 declarations outside the trusted modules] (24 declarations replayed)
+PROOF-ONLY LargeCoefficients.ExplicitCNFs.length_le (2 declarations replayed)
+PROOF-ONLY LargeCoefficients.ExplicitCNFs.tm2 (123 declarations replayed)
+PROOF-ONLY LargeCoefficients.exists_monotone_circuits (20 declarations replayed)
+PROOF-ONLY LargeCoefficients.number_of_inputs (1 declarations replayed)
+PROOF-ONLY LargeCoefficients.small_triangleDag (5 declarations replayed)
+PROOF-ONLY LargeCoefficients.formula_says [46 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY LargeCoefficients.holds_formula [49 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY Complexity.polyTime_iff_tm2 (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 588695ce3b7a24ef passed

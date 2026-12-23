@@ -1,0 +1,89 @@
+# lean exit status 0
+# theorems asked: 7
+'LargeCoefficients.cutting_planes_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LargeCoefficients.CuttingPlanesSeparation : Prop :=
+∃ n k Φ C,
+  LargeCoefficients.ExplicitCNFs Φ ∧
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (i : ℕ) in Filter.atTop,
+          have m := ↑(List.length (Φ i));
+          (Φ i).WidthAtMost 4 ∧
+            ¬(Φ i).Satisfiable ∧
+              ↑(n i) ≤ ↑C * m ∧
+                m ^ (1 / 10 - ε) ≤ ↑(k i) ∧
+                  ↑(k i) ≤ m ^ (1 / 10 + ε) ∧
+                    (∃ lines,
+                        ProofSystems.CuttingPlanes.Refutation (Φ i) lines ∧
+                          LargeCoefficients.NumbersBelow lines (2 ^ (C * k i)) ∧ ↑lines.length ≤ ↑C * m) ∧
+                      ∀ (lines : List (ProofSystems.CuttingPlanes.Inequality (Fin (n i)))),
+                        ProofSystems.CuttingPlanes.Refutation (Φ i) lines ∨
+                            ProofSystems.CuttingPlanes.SemanticRefutation (Φ i) lines →
+                          LargeCoefficients.CoefficientsBelow lines (2 ^ (↑(k i) / 3)) →
+                            2 ^ m ^ (1 / 10 - ε) ≤ ↑lines.length
+'LargeCoefficients.polynomial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LargeCoefficients.PolynomialCoefficients : Prop :=
+∃ n Φ C,
+  LargeCoefficients.ExplicitCNFs Φ ∧
+    ∀ (d : ℕ) (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (i : ℕ) in Filter.atTop,
+          have m := ↑(List.length (Φ i));
+          (Φ i).WidthAtMost 4 ∧
+            ↑(n i) ≤ ↑C * m ∧
+              (∃ lines, ProofSystems.CuttingPlanes.Refutation (Φ i) lines ∧ ↑lines.length ≤ ↑C * m) ∧
+                (∀ (lines : List (ProofSystems.CuttingPlanes.Inequality (Fin (n i)))),
+                    ProofSystems.CuttingPlanes.Refutation (Φ i) lines ∨
+                        ProofSystems.CuttingPlanes.SemanticRefutation (Φ i) lines →
+                      LargeCoefficients.CoefficientsBelow lines (m ^ d) → 2 ^ m ^ (1 / 10 - ε) ≤ ↑lines.length) ∧
+                  ∃ lines,
+                    ProofSystems.CuttingPlanes.Refutation (Φ i) lines ∧
+                      LargeCoefficients.CoefficientsBelow lines 3 ∧
+                        LargeCoefficients.NumbersBelow lines (↑C * m) ∧ ↑lines.length ≤ 2 ^ m ^ (1 / 10 + ε)
+'LargeCoefficients.no_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LargeCoefficients.NoSimulation : Prop :=
+¬∃ d,
+    ∀ (n : ℕ) (Φ : ProofSystems.CNF (Fin n)) (lines : List (ProofSystems.CuttingPlanes.Inequality (Fin n))) (bits : ℕ),
+      Φ.WidthAtMost 4 →
+        ProofSystems.CuttingPlanes.Refutation Φ lines →
+          LargeCoefficients.NumbersBelow lines (2 ^ bits) →
+            have size := n + List.length Φ + lines.length + bits + 2;
+            ∃ small,
+              (ProofSystems.CuttingPlanes.Refutation Φ small ∨ ProofSystems.CuttingPlanes.SemanticRefutation Φ small) ∧
+                small.length ≤ size ^ d ∧ LargeCoefficients.CoefficientsBelow small ((↑size + ↑small.length) ^ d)
+'LargeCoefficients.circuit_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LargeCoefficients.CircuitSeparation : Prop :=
+∃ m f C,
+  LargeCoefficients.ExplicitFunctions f ∧
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (i : ℕ) in Filter.atTop,
+          Monotone (f i) ∧
+            (∃ wires, LargeCoefficients.MonotoneRealCircuit (f i) wires ∧ wires.length ≤ C * m i) ∧
+              ∀ (s : ℕ), Complexity.InSize Complexity.GateSet.monotone (f i) s → 2 ^ ↑(m i) ^ (1 / 10 - ε) ≤ ↑s
+'LargeCoefficients.game_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LargeCoefficients.GameExplicit : Prop :=
+(∀ (G : LargeCoefficients.Game), Monotone G.win) ∧
+  ∃ order,
+    Complexity.PolyTime order ∧
+      LargeCoefficients.ExplicitFunctions fun i x =>
+        (LargeCoefficients.Game.standard (i + 2)).win fun bit => x ((order i) bit)
+'LargeCoefficients.game_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LargeCoefficients.GameCircuits : Prop :=
+∃ C,
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∀ᶠ (w : ℕ) in Filter.atTop,
+        have G := LargeCoefficients.Game.standard w;
+        (∃ wires, LargeCoefficients.MinMaxPlusCircuit G.win wires ∧ wires.length ≤ C * G.m) ∧
+          (∀ (wires : List (LargeCoefficients.Wire G.InputBit)),
+              LargeCoefficients.MonotoneRealCircuit G.win wires →
+                (∀ g ∈ wires, (Set.range g).ncard ≤ 2 ^ (G.k / 2)) →
+                  2 ^ (w - 3) < wires.length ∧ 2 ^ ↑G.m ^ (1 / 10 - ε) ≤ ↑wires.length) ∧
+            ∀ (s : ℕ), Complexity.InSize Complexity.GateSet.monotone G.win s → 2 ^ ↑G.m ^ (1 / 10 - ε) ≤ ↑s
+'LargeCoefficients.many_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LargeCoefficients.ManyValues : Prop :=
+∀ (G : LargeCoefficients.Game),
+  G.Admissible →
+    ∀ (nodes : List G.Node),
+      G.TriangleDag nodes → nodes.length ≤ 2 ^ (G.w - 3) → ∃ g ∈ nodes, G.R < ↑(Set.range g.a).ncard

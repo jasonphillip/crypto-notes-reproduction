@@ -1,0 +1,99 @@
+# 2026-12-23T01:28:19Z  check.py gowers-u4-polynomial-inverse  JOBS=4
+OK GowersFour.Definitions 3s
+OK Shared.Probability.Entropy.Sums 5s
+OK GowersFour.Background.Dimension 7s
+OK GowersFour.Background.Averages 7s
+OK Shared.Algebra.MvPolynomial.Differences 5s
+OK GowersFour.Background.PrimeField 5s
+OK GowersFour.LinearityTest.RankModulo 7s
+OK GowersFour.Statements 5s
+OK GowersFour.Marton.Ruzsa 9s
+OK GowersFour.Background.Entropy 5s
+OK GowersFour.Correlation.Norms 8s
+OK GowersFour.LinearityTest.OneSide 8s
+OK GowersFour.Marton.Array 10s
+OK GowersFour.Marton.Compactness 6s
+OK GowersFour.FreimanRuzsa.Misfit 7s
+OK GowersFour.LinearityTest.Correction 8s
+OK GowersFour.Marton.Endgame 7s
+OK GowersFour.Forms.Integration 9s
+OK GowersFour.Correlation.Twisted 12s
+OK GowersFour.Forms.SliceRank 7s
+OK GowersFour.Marton 7s
+OK GowersFour.LinearityTest 4s
+OK GowersFour.Converse 4s
+OK GowersFour.Forms.Symmetry 6s
+OK GowersFour.FreimanRuzsa.Exact 6s
+OK GowersFour.CubicTest 5s
+OK GowersFour.Correlation.Quadruples 3s
+OK GowersFour.FreimanRuzsa 4s
+OK GowersFour.Exponent 7s
+OK GowersFour.InverseU3 4s
+OK GowersFour.Sanity 8s
+OK GowersFour.InverseU4 6s
+OK GowersFour.Main 4s
+OK GowersFour.Nonclassical 6s
+OK GowersFour 3s
+built 80 of 80 modules
+OK GowersFour.Definitions 4s
+OK GowersFour.Statements 3s
+built 2 of 2 modules
+TRUSTED 2 files, 109 lines
+LIBRARY 0 files, 0 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS GowersFour.inverseTheoremOdd : GowersFour.InverseTheoremOdd (912 declarations replayed)
+PASS GowersFour.inverseTheoremTwo : GowersFour.InverseTheoremTwo (29 declarations replayed)
+PASS GowersFour.cubicTest : GowersFour.CubicTest (15 declarations replayed)
+PASS GowersFour.rankLinearityTest : GowersFour.RankLinearityTest (3 declarations replayed)
+PASS GowersFour.worstCaseLinearityTest : GowersFour.WorstCaseLinearityTest (4 declarations replayed)
+PASS GowersFour.rankFreimanRuzsa : GowersFour.RankFreimanRuzsa (7 declarations replayed)
+PROOF-ONLY GowersFour.balog_szemeredi_gowers [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.polynomial_freiman_ruzsa [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.inverseTheoremU3 (1 declarations replayed)
+PROOF-ONLY GowersFour.inverse_U3 [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_fit_of_graph [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_near_constant [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exchange [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.rank_freiman_ruzsa [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_recurring [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_popular [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_glue [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.rankMod_sub_estimate [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_correction [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.twisted₃_eq_gowersNorm [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.Large.twisted₃_of_agree [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.twisted₃_of_affine [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_trilinear [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_shrunk_subspace [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.exists_vanishing_product [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.slice_rank_le [11 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY GowersFour.rank_skew_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.Large.exists_symmetric [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.Large.exists_balanced [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.integrate_nonclassical [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.gowersNorm_four (1 declarations replayed)
+PROOF-ONLY GowersFour.gowersNorm_three (1 declarations replayed)
+PROOF-ONLY GowersFour.annihilated_four [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY GowersFour.gowersNorm_polynomial_phase (8 declarations replayed)
+PROOF-ONLY GowersFour.correlation_le_gowersNorm (2 declarations replayed)
+PROOF-ONLY GowersFour.Annihilated.gowersNorm_eq_one [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.Annihilated.correlation_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GowersFour.cubic_passes (1 declarations replayed)
+PROOF-ONLY GowersFour.weight_div_eight (6 declarations replayed)
+PROOF-ONLY GowersFour.correlation_weight [4 declarations outside the trusted modules] (26 declarations replayed)
+PROOF-ONLY GowersFour.classical_cubics_fail (1 declarations replayed)
+PROOF-ONLY GowersFour.cubicTest_two (1 declarations replayed)
+PROOF-ONLY GowersFour.cubicTest_fails_two (12 declarations replayed)
+PROOF-ONLY GowersFour.IsNonclassicalCubic.eighths (2 declarations replayed)
+PROOF-ONLY GowersFour.exponent_at_least_eight (111 declarations replayed)
+PROOF-ONLY GowersFour.exponent_at_least_eight_two (3 declarations replayed)
+PROOF-ONLY GowersFour.outer_nearly_additive (2 declarations replayed)
+PROOF-ONLY GowersFour.outer_respects_quadruples (7 declarations replayed)
+PROOF-ONLY GowersFour.outer_not_exact (1 declarations replayed)
+PROOF-ONLY GowersFour.exists_far_from_affine (15 declarations replayed)
+PROOF-ONLY GowersFour.exists_far_from_cubics (8 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 62d65db292d5b25e passed

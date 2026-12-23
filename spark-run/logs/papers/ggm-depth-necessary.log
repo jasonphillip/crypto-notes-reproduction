@@ -1,0 +1,116 @@
+# 2026-12-23T01:31:39Z  check.py ggm-depth-necessary  JOBS=4
+OK PRFDepth.Background.Compactness 3s
+OK PRFDepth.Definitions 4s
+OK Shared.LinearAlgebra.Exponents 5s
+OK PRFDepth.Background.RandomFunctions 4s
+OK PRFDepth.Background.Rounds 4s
+OK PRFDepth.Machines 5s
+OK PRFDepth.Background.Growth 6s
+OK PRFDepth.Score.Definition 3s
+OK PRFDepth.Constructions.LazySampling 4s
+OK PRFDepth.PolyTime.Rules 5s
+OK PRFDepth.Background.Reductions 3s
+OK PRFDepth.Score.Stability 4s
+OK PRFDepth.Score.Soundness 4s
+OK PRFDepth.Constructions.Attacks 5s
+OK PRFDepth.Distinguisher.Coupling 5s
+OK PRFDepth.PolyTime.Trees 4s
+OK PRFDepth.Score.Strings 4s
+OK PRFDepth.Statements 3s
+OK PRFDepth.Constructions.Hybrids 5s
+OK PRFDepth.Constructions.Reductions 4s
+OK PRFDepth.Distinguisher.Thresholds 4s
+OK PRFDepth.LowerBounds.OneWayFunctions 4s
+OK PRFDepth.Constructions.Tree 5s
+OK PRFDepth.Constructions.Iteration 5s
+OK PRFDepth.Distinguisher.AllLengths 5s
+OK PRFDepth.LowerBounds.Truncation 3s
+OK PRFDepth.Constructions.Leaves 5s
+OK PRFDepth.Constructions.Plain 5s
+OK PRFDepth.Constructions.Hashing 6s
+OK PRFDepth.Distinguisher.Asymptotic 6s
+OK PRFDepth.Distinguisher.Explicit 5s
+OK PRFDepth.LowerBounds.Generators 5s
+OK PRFDepth.Constructions.Levin 8s
+OK PRFDepth.Constructions.Blocks 10s
+OK PRFDepth.LowerBounds.Counting 4s
+OK PRFDepth.LowerBounds.Functions 4s
+OK PRFDepth.Constructions.Results 5s
+OK PRFDepth.Main 4s
+OK PRFDepth.Sanity 4s
+built 151 of 151 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK PRFDepth.Definitions 3s
+OK PRFDepth.Machines 4s
+OK PRFDepth.Statements 3s
+built 15 of 15 modules
+TRUSTED 3 files, 517 lines
+LIBRARY 12 files, 1030 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS PRFDepth.depth_of_ggm : PRFDepth.DepthOfGGM (1990 declarations replayed)
+PASS PRFDepth.depth_of_wide_ggm : PRFDepth.DepthOfWideGGM (7 declarations replayed)
+PASS PRFDepth.no_prf_with_few_rounds : PRFDepth.NoPRFWithFewRounds (0 declarations replayed)
+PASS PRFDepth.rounds_from_linear_stretch : PRFDepth.RoundsFromLinearStretch (0 declarations replayed)
+PASS PRFDepth.rounds_from_one_way_functions : PRFDepth.RoundsFromOneWayFunctions (24 declarations replayed)
+PASS PRFDepth.rounds_from_polynomial_stretch : PRFDepth.RoundsFromPolynomialStretch (0 declarations replayed)
+PASS PRFDepth.rounds_bound_stretch : PRFDepth.RoundsBoundStretch (10 declarations replayed)
+PASS PRFDepth.each_round_at_most_doubles : PRFDepth.EachRoundAtMostDoubles (23 declarations replayed)
+PASS PRFDepth.no_stretch_from_one_way_functions : PRFDepth.NoStretchFromOneWayFunctions (2 declarations replayed)
+PASS PRFDepth.tree_attains_stretch : PRFDepth.TreeAttainsStretch (23 declarations replayed)
+PASS PRFDepth.iteration_attains_stretch : PRFDepth.IterationAttainsStretch (24 declarations replayed)
+PASS PRFDepth.base_is_exact : PRFDepth.BaseIsExact (3 declarations replayed)
+PASS PRFDepth.tree_attains_depth : PRFDepth.TreeAttainsDepth (0 declarations replayed)
+PASS PRFDepth.depth_of_ggm_in_poly_time : PRFDepth.DepthOfGGMInPolyTime (123 declarations replayed)
+PASS PRFDepth.depth_of_wide_ggm_in_poly_time : PRFDepth.DepthOfWideGGMInPolyTime (2 declarations replayed)
+PASS PRFDepth.stretch_of_ggm_in_poly_time : PRFDepth.StretchOfGGMInPolyTime (10 declarations replayed)
+PASS PRFDepth.iteration_in_poly_time : PRFDepth.IterationInPolyTime (6 declarations replayed)
+PASS PRFDepth.tree_in_poly_time : PRFDepth.TreeInPolyTime (0 declarations replayed)
+PASS PRFDepth.round_limit_is_exact : PRFDepth.RoundLimitIsExact (28 declarations replayed)
+PASS PRFDepth.constructions_are_covered : PRFDepth.ConstructionsAreCovered (3 declarations replayed)
+PASS PRFDepth.reductions_are_covered : PRFDepth.ReductionsAreCovered (38 declarations replayed)
+PASS PRFDepth.inverters_are_covered : PRFDepth.InvertersAreCovered (6 declarations replayed)
+PASS PRFDepth.useless_distinguisher : PRFDepth.UselessDistinguisher (16 declarations replayed)
+PASS PRFDepth.distinguisher_defeats_lists : PRFDepth.DistinguisherDefeatsLists (3 declarations replayed)
+PASS PRFDepth.no_reduction_chosen_afterwards : PRFDepth.NoReductionChosenAfterwards (0 declarations replayed)
+PASS PRFDepth.no_machine_chosen_afterwards : PRFDepth.NoMachineChosenAfterwards (5 declarations replayed)
+PROOF-ONLY PRFDepth.score_run [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.weight_stable [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.stability [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.ex_weight_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.soundness [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.coupling [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.Construction.Bounds.exists_useless [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.defeats_oneWayness (0 declarations replayed)
+PROOF-ONLY PRFDepth.allLeaves_isPRG [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.hashedTree_isPRF [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.hashedTree_isWeakPRF [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.iterated_isPRG [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PRFDepth.ggm_isPRF [6 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY PRFDepth.inRounds_iff_hasQueries [1 declarations outside the trusted modules] (54 declarations replayed)
+PROOF-ONLY PRFDepth.two_rounds_are_more_than_one (2 declarations replayed)
+PROOF-ONLY PRFDepth.hasQueries_iff_interact [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY PRFDepth.Game.reducesTo_self (1 declarations replayed)
+PROOF-ONLY PRFDepth.Construction.isWeakPRFFrom_iff [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY PRFDepth.shallow_tree_fails [11 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY PRFDepth.two_parallel_calls_fail [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PRFDepth.one_call_fails (1 declarations replayed)
+PROOF-ONLY PRFDepth.Construction.HasPRFSizes.exists_breaks (3 declarations replayed)
+PROOF-ONLY PRFDepth.Construction.exists_breaks (2 declarations replayed)
+PROOF-ONLY PRFDepth.Machine.nonempty (1 declarations replayed)
+PROOF-ONLY PRFDepth.ill_formed_questions_do_not_help [1 declarations outside the trusted modules] (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all a616827637d29bfa passed

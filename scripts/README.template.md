@@ -64,7 +64,7 @@ python3 scripts/collate.py repo results/papers.jsonl --summary
 scripts/run_axioms.sh              # axioms and statement for each theorem that passed
 ```
 
-The runner checks five notes at a time with four Lean processes each, and `scripts/start_runner.sh 0-15 48g` limits it to those cores and that much memory. Your run writes to `results/` and `logs/`. My run's records are in [`spark-run/`](spark-run), with versions and the exact container in [`spark-run/results/environment.txt`](spark-run/results/environment.txt). The machine has 20 Arm cores and 128 GB of memory, and the run used 16 to 18 of the cores.
+The runner checks five notes at a time with four Lean processes each, and `scripts/start_runner.sh 0-15 48g` limits it to those cores and that much memory. Your run writes to `results/` and `logs/`. My run's records are in [`spark-run/`](spark-run), with versions and the exact container in [`spark-run/results/environment.txt`](spark-run/results/environment.txt). @@MACHINES@@
 
 I'm Jason Phillip, an AI systems architect and the founder of [Tychon AI](https://tychonai.com). You can reach me through my [personal site](https://jasonphillip.com), [LinkedIn](https://www.linkedin.com/in/jasonphillip/) or [X](https://x.com/jasonphillip).
 

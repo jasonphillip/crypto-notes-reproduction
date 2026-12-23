@@ -1,0 +1,112 @@
+# lean exit status 0
+# theorems asked: 12
+'NikeParties.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.Separation : Prop :=
+∀ (k : ℕ) [inst : NeZero k], ∃ O, NikeParties.Separates O k
+'NikeParties.noBlackBoxConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.NoBlackBoxConstruction : Prop :=
+∀ (M : NikeParties.Model) (k : ℕ) [inst : NeZero k], ¬NikeParties.BlackBoxConstruction M k (k + 1)
+'NikeParties.generalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.GeneralBound : Prop :=
+∀ (k : ℕ) [inst : NeZero k],
+  ∃ O,
+    NikeParties.Separates O k ∧
+      ∀ (M : NikeParties.Model) (d : ℕ), 1 ≤ d → d ≤ k → NikeParties.EavesdroppingBound O M (k + d) d (↑k / ↑d)
+'NikeParties.queryAttack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.QueryAttack : Prop :=
+∃ C,
+  ∀ (k d s N : ℕ) (γ : ℝ) (fixed : List (NikeParties.Point × NikeParties.Word))
+    (P : NikeParties.OracleProtocol (k + d)),
+    1 ≤ d →
+      d ≤ k →
+        1 ≤ N →
+          0 < γ →
+            γ ≤ 1 →
+              (NikeParties.idealTable k) {T | Cryptography.Agrees T fixed} ≠ 0 →
+                P.AsksAtMost N →
+                  (∀ (T : NikeParties.Table), (P.withTable T).HasListSize s) →
+                    ∃ j Eve q,
+                      ↑j < d ∧
+                        (∀ (τ : NikeParties.Transcript (k + d)), Cryptography.QueryAlg.AtMost (Eve τ) q) ∧
+                          ↑q ≤ C * (↑k * ↑N / γ) ^ 3 ∧
+                            have Ω := (NikeParties.idealTable k)[|{T | Cryptography.Agrees T fixed}];
+                            have ρ := ∫ (T : NikeParties.Table), (P.withTable T).agreement ∂Ω;
+                            (ρ / ↑s) ^ (↑k / ↑d) - γ ≤
+                              ∫ (T : NikeParties.Table),
+                                (P.withTable T).success fun τ =>
+                                  Law.pure (j, Cryptography.QueryAlg.run T.answer (Eve τ)) ∂Ω
+'NikeParties.almostEveryOracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.AlmostEveryOracle : Prop :=
+∀ (k : ℕ) [inst : NeZero k] (H : NikeParties.Oracle),
+  Complexity.CompleteFor Complexity.PSPACE {w | H w = true} →
+    ∀ᵐ (T : NikeParties.Table) ∂NikeParties.idealTable k,
+      NikeParties.Separates (NikeParties.world T H) k ∧
+        ∀ (M : NikeParties.Model) (d : ℕ),
+          1 ≤ d → d ≤ k → NikeParties.EavesdroppingBound (NikeParties.world T H) M (k + d) d (↑k / ↑d)
+'NikeParties.separationWithRandomOracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.SeparationWithRandomOracle : Prop :=
+∀ (k : ℕ) [inst : NeZero k],
+  ∃ O P,
+    NikeParties.Plain P ∧
+      NikeParties.Protocol.IsEfficient O NikeParties.Uniformity.uniform P ∧
+        ∀ᵐ (R : NikeParties.Oracle) ∂NikeParties.randomOracle,
+          ∀ (M : NikeParties.Model),
+            NikeParties.IsNIKE (O.join R) M P ∧
+              ¬NikeParties.NIKEExists (O.join R) M (k + 1) ∧
+                ∀ (d : ℕ), 1 ≤ d → d ≤ k → NikeParties.EavesdroppingBound (O.join R) M (k + d) d (↑k / ↑d)
+'NikeParties.noBlackBoxConstructionWithRandomOracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.NoBlackBoxConstructionWithRandomOracle : Prop :=
+∀ (M : NikeParties.Model) (k : ℕ) [inst : NeZero k], ¬NikeParties.BlackBoxConstructionWithRandomOracle M k (k + 1)
+'NikeParties.separationWithReuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.SeparationWithReuse : Prop :=
+∀ (k : ℕ) [inst : NeZero k],
+  ∃ O,
+    ∀ (M : NikeParties.Model),
+      (∃ P, NikeParties.Plain P ∧ NikeParties.IsNIKE O M P ∧ NikeParties.IsReusable O M P) ∧
+        ¬NikeParties.NIKEExists O M (k + 1)
+'NikeParties.noBlackBoxConstructionFromReusable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.NoBlackBoxConstructionFromReusable : Prop :=
+∀ (M : NikeParties.Model) (k : ℕ) [inst : NeZero k], ¬NikeParties.BlackBoxConstructionFromReusable M k (k + 1)
+'NikeParties.tightness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.Tightness : Prop :=
+∀ (O : NikeParties.Oracle) (M : NikeParties.Model) (k d r : ℕ) [inst : NeZero k] (q : ℕ → ℕ),
+  1 ≤ d →
+    d ≤ k →
+      r ≤ d →
+        Complexity.PolyTime q →
+          (∀ (n : ℕ), ∃ l, q n = 2 ^ (l + 1)) →
+            (d = 1 ∨ ∀ (n : ℕ), k + d ≤ q n) →
+              NikeParties.NIKEExists O M k →
+                ∃ P,
+                  NikeParties.Protocol.IsEfficient O M.parties P ∧
+                    (∀ (n : ℕ), (P n).HasListSize (q n ^ (d - r))) ∧
+                      (Cryptography.Negligible fun n => (P n).agreement - 1 / ↑(q n) ^ r) ∧
+                        ∀ (E : ℕ → NikeParties.Transcript (k + d) → Law (Fin (k + d) × NikeParties.Word)),
+                          NikeParties.PPT O M.attackers E →
+                            ∃ ε, Cryptography.Negligible ε ∧ ∀ (n : ℕ), (P n).success (E n) ≤ 1 / ↑(q n) ^ k + ε n
+'NikeParties.exponentOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.ExponentOptimal : Prop :=
+∀ (O : NikeParties.Oracle) (M : NikeParties.Model) (k d : ℕ) [inst : NeZero k] (e : ℝ),
+  1 ≤ d →
+    d ≤ k →
+      e < ↑k / ↑d →
+        NikeParties.NIKEExists O M k →
+          ¬NikeParties.EavesdroppingBound O M (k + d) (k + d) e ∧
+            ∃ P δ,
+              0 < δ ∧
+                NikeParties.Protocol.IsEfficient O M.parties P ∧
+                  (∀ (n : ℕ), (P n).HasListSize 1) ∧
+                    ∀ (E : ℕ → NikeParties.Transcript (k + d) → Law (Fin (k + d) × NikeParties.Word)),
+                      NikeParties.PPT O M.attackers E →
+                        ∀ᶠ (n : ℕ) in Filter.atTop, (P n).success (E n) ≤ (P n).agreement ^ e - δ
+'NikeParties.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NikeParties.Triangle : Prop :=
+∀ (W K : Type) (AB AC BC : Law W) (alice bob carol : W → W → K),
+  have secrets := AB.prod (AC.prod BC);
+  (secrets.pr fun x =>
+        match x with
+        | (ab, ac, bc) => alice ab ac = bob ab bc ∧ alice ab ac = carol ac bc) ^
+      2 ≤
+    (secrets.prod secrets).pr fun x =>
+      match x with
+      | ((ab, ac, snd), ab', fst, bc') => bob ab' bc' = alice ab ac

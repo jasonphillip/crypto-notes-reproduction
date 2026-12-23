@@ -1,0 +1,59 @@
+# lean exit status 0
+# theorems asked: 6
+'GowersFour.inverseTheoremOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GowersFour.InverseTheoremOdd : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+  p ≠ 2 →
+    ∃ C,
+      ∀ (n : ℕ) (δ : ℝ) (f : (Fin n → ZMod p) → ℂ),
+        0 < δ →
+          δ ≤ 1 / 2 →
+            GowersFour.OneBounded f →
+              δ ≤ GowersFour.gowersNorm 4 f →
+                ∃ P,
+                  P.totalDegree ≤ 3 ∧ δ ^ C ≤ GowersFour.correlation f fun x => GowersFour.ω ((MvPolynomial.eval x) P)
+'GowersFour.inverseTheoremTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GowersFour.InverseTheoremTwo : Prop :=
+∃ C,
+  ∀ (n : ℕ) (δ : ℝ) (f : (Fin n → ZMod 2) → ℂ),
+    0 < δ →
+      δ ≤ 1 / 2 →
+        GowersFour.OneBounded f →
+          δ ≤ GowersFour.gowersNorm 4 f →
+            ∃ P,
+              GowersFour.IsNonclassicalCubic P ∧ δ ^ C ≤ GowersFour.correlation f fun x => ↑(AddCircle.toCircle (P x))
+'GowersFour.cubicTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GowersFour.CubicTest : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+  p ≠ 2 →
+    ∃ C,
+      ∀ (n : ℕ) (ε : ℝ) (F : (Fin n → ZMod p) → ZMod p),
+        0 < ε →
+          (1 / ↑p + ε ≤
+              Finset.univ.expect fun a =>
+                Finset.univ.expect fun b =>
+                  Finset.univ.expect fun c =>
+                    Finset.univ.expect fun d => ↑{x | fwdDiff d (fwdDiff c (fwdDiff b (fwdDiff a F))) x = 0}.dens) →
+            ∃ P, P.totalDegree ≤ 3 ∧ 1 / ↑p + ε ^ C ≤ ↑{x | F x = (MvPolynomial.eval x) P}.dens
+'GowersFour.rankLinearityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GowersFour.RankLinearityTest : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (n l m : ℕ) (φ : (Fin n → ZMod p) → Matrix (Fin l) (Fin m) (ZMod p)),
+  ∃ L,
+    (Finset.univ.expect fun a => ↑(φ a - L a).rank) ≤
+      10 ^ 7 * Finset.univ.expect fun a => Finset.univ.expect fun b => ↑(φ a + φ b - φ (a + b)).rank
+'GowersFour.worstCaseLinearityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GowersFour.WorstCaseLinearityTest : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (n l m r : ℕ) (φ : (Fin n → ZMod p) → Matrix (Fin l) (Fin m) (ZMod p)),
+  (∀ (a b : Fin n → ZMod p), (φ a + φ b - φ (a + b)).rank ≤ r) →
+    ∃ L, ∀ (a : Fin n → ZMod p), (φ a - L a).rank ≤ (2 * 10 ^ 7 + 1) * r
+'GowersFour.rankFreimanRuzsa' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GowersFour.RankFreimanRuzsa : Prop :=
+∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+  ∃ C,
+    ∀ (n l m : ℕ) (r : ℝ) (A : Set (Fin n → ZMod p)) (φ : (Fin n → ZMod p) → Matrix (Fin l) (Fin m) (ZMod p)),
+      1 ≤ r →
+        ↑p ^ (3 * ↑n - r) ≤
+            ↑{(a₁, a₂, a₃, a₄) |
+                  (a₁ ∈ A ∧ a₂ ∈ A ∧ a₃ ∈ A ∧ a₄ ∈ A) ∧
+                    a₁ + a₂ = a₃ + a₄ ∧ ↑(φ a₁ + φ a₂ - φ a₃ - φ a₄).rank ≤ r}.ncard →
+          ∃ L M, ↑p ^ (↑n - C * r) ≤ ↑{a | a ∈ A ∧ ↑(φ a - (L a + M)).rank ≤ C * r}.ncard

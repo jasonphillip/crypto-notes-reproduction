@@ -1,0 +1,127 @@
+# 2026-12-23T01:39:45Z  check.py io-from-lpn  JOBS=4
+OK LpnObfuscation.Definitions 3s
+OK LpnObfuscation.ThreeXors.Quoted 3s
+OK LpnObfuscation.General.Demands 3s
+OK Shared.Cryptography.ExtraGates.Probabilistic 4s
+OK LpnObfuscation.ExactStatements 3s
+OK LpnObfuscation.General.Translate 3s
+OK LpnObfuscation.Parameters.Settings 4s
+OK LpnObfuscation.Lpn.LooksUniform 3s
+OK LpnObfuscation.General.RunningTime 3s
+OK LpnObfuscation.ThreeXors.QuotedConstruction 3s
+OK LpnObfuscation.General.Construction 4s
+OK LpnObfuscation.General.Programs 5s
+OK LpnObfuscation.General.Machines 3s
+OK LpnObfuscation.Lpn.Samples 4s
+OK LpnObfuscation.General.Numbers 5s
+OK LpnObfuscation.General.CommonString 4s
+OK LpnObfuscation.General.Layers 5s
+OK LpnObfuscation.Pads.Pairs 4s
+OK LpnObfuscation.General.Schemes 4s
+OK LpnObfuscation.General.Obfuscators 4s
+OK LpnObfuscation.General.Weaker 5s
+OK LpnObfuscation.Cipher.Formulas 5s
+OK LpnObfuscation.General.Covers 4s
+OK LpnObfuscation.Pads.Rank 6s
+OK LpnObfuscation.General.Assembly 6s
+OK LpnObfuscation.Cipher.Encryption 9s
+OK LpnObfuscation.Pads.Walk 9s
+OK LpnObfuscation.General.Shallow 11s
+OK LpnObfuscation.Pads.LpnMatrix 14s
+OK LpnObfuscation.General.Pads 14s
+OK LpnObfuscation.Quantum.ChoosingGates 15s
+OK LpnObfuscation.ThreeXors.Theorems 8s
+OK LpnObfuscation.General.Hint 10s
+OK LpnObfuscation.Quantum.FixingAnswers 8s
+OK LpnObfuscation.Cipher.CircularSecurity 6s
+OK LpnObfuscation.General.Attackers 7s
+OK LpnObfuscation.Cipher.ShallowDecryption 13s
+OK LpnObfuscation.Pads.NoiseForRank 15s
+OK LpnObfuscation.Statements 3s
+OK LpnObfuscation.Parameters.Growth 4s
+OK LpnObfuscation.General.Hypothesis 15s
+OK LpnObfuscation.Pads.TwoScales 12s
+OK LpnObfuscation.Conclusions.Asymptotics 10s
+OK LpnObfuscation.Parameters.LowRate 13s
+OK LpnObfuscation.Parameters.ConstantRate 13s
+OK LpnObfuscation.Conclusions.FixedSetting 8s
+OK LpnObfuscation.Conclusions.LowRate 8s
+OK LpnObfuscation.Conclusions.ConstantRate 12s
+OK LpnObfuscation.Main 7s
+OK LpnObfuscation.Sanity 12s
+built 1205 of 1205 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.LinearAlgebra.Definitions.Spectral 9s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Complexity.Definitions.Netlist 7s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Quantum.Definitions.States 8s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 5s
+OK Shared.Complexity.Definitions.Promise 4s
+OK Shared.Quantum.Definitions.Circuits 6s
+OK Shared.Quantum.Definitions.Adversaries 2s
+OK Shared.Cryptography.Definitions.Obfuscation 4s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK Shared.Quantum.Definitions.PublicKey 5s
+OK LpnObfuscation.Definitions 3s
+OK LpnObfuscation.Statements 4s
+OK LpnObfuscation.ExactStatements 4s
+built 25 of 25 modules
+TRUSTED 3 files, 240 lines
+LIBRARY 22 files, 1907 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS LpnObfuscation.main_theorem : LpnObfuscation.MainTheorem (23044 declarations replayed)
+PASS LpnObfuscation.quantum_main_theorem : LpnObfuscation.QuantumMainTheorem (9 declarations replayed)
+PASS LpnObfuscation.encryption_theorem : LpnObfuscation.EncryptionTheorem (6 declarations replayed)
+PASS LpnObfuscation.constant_rate_theorem : LpnObfuscation.ConstantRateTheorem (185 declarations replayed)
+PASS LpnObfuscation.low_rate : LpnObfuscation.LowRate (0 declarations replayed)
+PASS LpnObfuscation.constant_rate : LpnObfuscation.ConstantRate (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.HasPair.two_scales [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.pair_of_lpn [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.gap_walk [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.trade_noise_for_rank [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.pair_of_walk [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.LpnHardWith.encrypts_own_key [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.shallow_cipher_of_lpn [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.circular_security_of_lpn [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.pads_of_two_scales [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.weakPrf_of_shallow_cipher [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.hint_of_circular_security [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.hypothesis_of_low_rate [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.hypothesis_of_constant_rate [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.Attackers.exists_gates [160 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.Covers.construction [162 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.Construction.polynomial [76 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.Construction.subexponential [76 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.Quoted.identity_gives_pads [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.Quoted.hint_is_universal [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.Quoted.construction [137 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnObfuscation.few_samples_reveal_nothing (27 declarations replayed)
+PROOF-ONLY LpnObfuscation.QuantumHard.decisionHard (2 declarations replayed)
+PROOF-ONLY LpnObfuscation.obfuscationExistsIn_one (2 declarations replayed)
+PROOF-ONLY LpnObfuscation.obfuscation_from_lpn (32 declarations replayed)
+PROOF-ONLY LpnObfuscation.noise_is_needed (53 declarations replayed)
+PROOF-ONLY LpnObfuscation.obfuscation_for_all_circuits [12 declarations outside the trusted modules] (46 declarations replayed)
+PROOF-ONLY LpnObfuscation.lpnHard_half (8 declarations replayed)
+PROOF-ONLY LpnObfuscation.not_lpnHard_zero (4 declarations replayed)
+PROOF-ONLY LpnObfuscation.truthTable_good [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY LpnObfuscation.one_bit_is_too_much [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LpnObfuscation.ignoring_the_circuit_errs (1 declarations replayed)
+PROOF-ONLY LpnObfuscation.Attackers.GoodSetup.exists_string (1 declarations replayed)
+PROOF-ONLY LpnObfuscation.quasiPolynomial_programs_are_short (7 declarations replayed)
+PROOF-ONLY LpnObfuscation.truthTable_is_too_slow [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY LpnObfuscation.SetupRunsIn.short (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main fffd711589744b8f passed

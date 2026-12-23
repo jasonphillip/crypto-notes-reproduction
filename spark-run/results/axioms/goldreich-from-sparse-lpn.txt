@@ -1,0 +1,133 @@
+# lean exit status 0
+# theorems asked: 18
+'GoldreichFromLpn.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.Reduction : Prop :=
+∀ k ≥ 2,
+  ∀ r ≥ 1,
+    let K := GoldreichFromLpn.arity k r;
+    have P := GoldreichFromLpn.predicate k r;
+    ∃ C A,
+      max k K ≤ C ∧
+        GoldreichFromLpn.Balanced P ∧
+          (Cryptography.PPT fun p => A p.1 p.2.1 p.2.2.val) ∧
+            ∀ (n m : ℕ) [inst : NeZero n] (η : ℚ),
+              C ≤ n →
+                n ≤ m →
+                  0 ≤ η →
+                    η ≤ 1 / ↑C →
+                      have error := ↑C * ↑m * ↑η ^ (r + 1) + 3 * ↑n * Real.exp (-↑m / ↑n);
+                      (∀ (x : Cryptography.Str n),
+                          statDist ((GoldreichFromLpn.lpnSamples k (C * m) (↑η) x).bind (A n m η))
+                              (GoldreichFromLpn.goldreichSamples P m x) ≤
+                            error) ∧
+                        statDist ((GoldreichFromLpn.uniformSamples n (C * m) k).bind (A n m η))
+                            (GoldreichFromLpn.uniformSamples n m K) ≤
+                          error
+'GoldreichFromLpn.goldreich_from_sparse_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.GoldreichFromSparseLpn : Prop :=
+∀ k ≥ 3,
+  ∀ σ > 1,
+    ∀ δ > 0,
+      ∀ γ > 0,
+        ∃ K P,
+          ∃ C > 0,
+            ∀ (ε : ℕ → ℝ),
+              GoldreichFromLpn.SparseLpnHard k (fun n => C * ⌈↑n ^ σ⌉₊) (fun n => ↑n ^ (-δ)) ε →
+                GoldreichFromLpn.GoldreichPseudorandom P (fun n => ⌈↑n ^ σ⌉₊) fun n => ε n + ↑n ^ (-γ)
+'GoldreichFromLpn.explicit_predicate_is_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.ExplicitPredicateIsSecure : Prop :=
+∀ k ≥ 3,
+  ∀ r ≥ 1,
+    ∃ C > 0,
+      ∀ σ > 1,
+        ∀ δ > 0,
+          ∀ γ > 0,
+            σ + γ < δ * (↑r + 1) →
+              ∀ (ε : ℕ → ℝ),
+                GoldreichFromLpn.SparseLpnHard k (fun n => C * ⌈↑n ^ σ⌉₊) (fun n => ↑n ^ (-δ)) ε →
+                  GoldreichFromLpn.GoldreichPseudorandom (GoldreichFromLpn.predicate k r) (fun n => ⌈↑n ^ σ⌉₊) fun n =>
+                    ε n + ↑n ^ (-γ)
+'GoldreichFromLpn.goldreich_from_weak_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.GoldreichFromWeakHardness : Prop :=
+∀ σ > 1, GoldreichFromLpn.SparseLpnAssumption σ → GoldreichFromLpn.GoldreichIsSecureBelow σ
+'GoldreichFromLpn.local_generators_from_sparse_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.LocalGeneratorsFromSparseLpn : Prop :=
+∀ σ > 1, GoldreichFromLpn.SparseLpnAssumption σ → GoldreichFromLpn.LocalGeneratorsOfEveryStretch
+'GoldreichFromLpn.depth_three_is_hard_to_learn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.DepthThreeIsHardToLearn : Prop :=
+(∀ σ > 1, GoldreichFromLpn.SparseLpnAssumption σ) → ¬GoldreichFromLpn.Learnable GoldreichFromLpn.depthThree
+'GoldreichFromLpn.advantage_is_not_negligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.AdvantageIsNotNegligible : Prop :=
+∀ (k : ℕ) (m : ℕ → ℕ) (ε : ℕ → ℝ),
+  (∀ᶠ (n : ℕ) in Filter.atTop, 2 ≤ m n) →
+    (∀ (η : ℕ → ℝ),
+        (∀ (n : ℕ), η n ∈ Set.Icc 0 1) →
+          GoldreichFromLpn.SparseLpnHard k m η ε → ∀ᶠ (n : ℕ) in Filter.atTop, (1 - 2 * η n) ^ 2 / (2 * ↑n ^ k) ≤ ε n) ∧
+      ∀ (P : Cryptography.Str k → Complexity.F2),
+        GoldreichFromLpn.GoldreichPseudorandom P m ε → ∀ᶠ (n : ℕ) in Filter.atTop, 1 / (2 * ↑n ^ k) ≤ ε n
+'GoldreichFromLpn.local_noise_is_not_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.LocalNoiseIsNotRare : Prop :=
+∀ (d : ℕ) (f : Cryptography.Str d → Complexity.F2),
+  (∃ z, f z = 1) → 1 / 2 ^ d ≤ (unif (Cryptography.Str d)).pr fun x => f x = 1
+'GoldreichFromLpn.reuse_is_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.ReuseIsNecessary : Prop :=
+∀ (t s : ℕ),
+  s ≥ 1 →
+    ∀ (φ : GoldreichFromLpn.ReuseMap t s) (g : Cryptography.Str t → Complexity.F2),
+      (∀ (v : Fin t), φ.reuses v = none) →
+        (∀ (c : Cryptography.Str t), φ.Tolerates 1 g c) → ∀ (c : Cryptography.Str t), g c = g 0
+'GoldreichFromLpn.four_bits_tolerate_one_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.FourBitsTolerateOneError : Prop :=
+∀ (c : Cryptography.Str 4), ∃ φ, φ.Tolerates 1 GoldreichFromLpn.sort c
+'GoldreichFromLpn.vote_tolerates_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.VoteToleratesErrors : Prop :=
+∀ k ≥ 2,
+  ∀ r ≥ 1,
+    Odd (GoldreichFromLpn.voters k r) ∧
+      ∀ (c : Cryptography.Str (GoldreichFromLpn.voters k r * 4 ^ GoldreichFromLpn.height k r)),
+        ∃ φ, φ.Tolerates r (GoldreichFromLpn.vote (GoldreichFromLpn.height k r) (GoldreichFromLpn.voters k r)) c
+'GoldreichFromLpn.smallest_predicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.SmallestPredicate : Prop :=
+GoldreichFromLpn.height 3 1 = 8 ∧
+  GoldreichFromLpn.voters 3 1 = 26253 ∧
+    GoldreichFromLpn.arity 3 1 = 10323099648 ∧ ∀ k ≥ 3, ∀ r ≥ 1, GoldreichFromLpn.arity 3 1 ≤ GoldreichFromLpn.arity k r
+'GoldreichFromLpn.table_of_arities' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.TableOfArities : Prop :=
+(∀ column ∈ [(0.6, 1), (0.4, 2), (0.2, 5), (0.1, 11)],
+    IsLeast {r | 1 ≤ r ∧ 1.1 + 5e-2 < column.1 * (↑r + 1)} column.2) ∧
+  round (↑(GoldreichFromLpn.arity 3 1) / 10 ^ 10) = 1 ∧
+    round (↑(GoldreichFromLpn.arity 3 2) / 10 ^ 18) = 9 ∧
+      round (↑(GoldreichFromLpn.arity 3 5) / 10 ^ 32) = 2 ∧ round (↑(GoldreichFromLpn.arity 3 11) / 10 ^ 46) = 5
+'GoldreichFromLpn.half_noise_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.HalfNoiseIsHard : Prop :=
+∀ (k : ℕ) (m : ℕ → ℕ), GoldreichFromLpn.SparseLpnHard k m (fun x => 1 / 2) fun x => 0
+'GoldreichFromLpn.rare_noise_is_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.RareNoiseIsEasy : Prop :=
+∀ (k : ℕ),
+  ∀ σ > 1, ∀ δ > 1, ∀ ε < 1, ¬GoldreichFromLpn.SparseLpnHard k (fun n => ⌈↑n ^ σ⌉₊) (fun n => ↑n ^ (-δ)) fun x => ε
+'GoldreichFromLpn.conjunctions_are_learnable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.ConjunctionsAreLearnable : Prop :=
+GoldreichFromLpn.Learnable fun n => {f | ∃ S, ∀ (z : Cryptography.Str n), f z = ∏ i ∈ S, z i}
+'GoldreichFromLpn.search_hardness_is_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.SearchHardnessIsEnough : Prop :=
+(∀ σ > 1,
+    GoldreichFromLpn.SearchAssumption σ →
+      GoldreichFromLpn.GoldreichIsSecureBelow σ ∧ GoldreichFromLpn.LocalGeneratorsOfEveryStretch) ∧
+  ((∀ σ > 1, GoldreichFromLpn.SearchAssumption σ) → ¬GoldreichFromLpn.Learnable GoldreichFromLpn.depthThree)
+'GoldreichFromLpn.linear_tests_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GoldreichFromLpn.LinearTestsFail : Prop :=
+∀ (k C : ℕ),
+  ∀ σ ∈ Set.Ioo 1 (↑k / 2),
+    ∀ δ ∈ Set.Ioo 0 ((↑k - 2 * σ) / (↑k - 2)),
+      ∀ ε > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ [inst : NeZero n],
+            ∀ m ≤ C * ⌈↑n ^ σ⌉₊,
+              ∀ (chosen : Cryptography.Tuples n m k → Finset (Fin m)),
+                Cryptography.advantage
+                    (fun x =>
+                      match x with
+                      | (G, labels) => Law.pure (∑ i ∈ chosen G, labels i))
+                    ((unif (Cryptography.Str n)).bind (GoldreichFromLpn.lpnSamples k m (↑n ^ (-δ))))
+                    (GoldreichFromLpn.uniformSamples n m k) ≤
+                  ε

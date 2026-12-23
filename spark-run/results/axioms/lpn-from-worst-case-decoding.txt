@@ -1,0 +1,86 @@
+# lean exit status 0
+# theorems asked: 12
+'WorstCaseCodes.lpn_from_decoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.LPNFromDecoding : Prop :=
+∀ (a φ : ℝ), 0 < a → 0 < φ → φ < 1 - 2 * a → WorstCaseCodes.DecodingHard a → WorstCaseCodes.LPNHard φ
+'WorstCaseCodes.breaking_lpn_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.BreakingLPNDecodes : Prop :=
+∀ (a φ : ℝ), 0 < a → 0 < φ → φ < 1 - 2 * a → ¬WorstCaseCodes.LPNHard φ → WorstCaseCodes.DecodingEasy a
+'WorstCaseCodes.noisier_lpn_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.NoisierLPNHard : Prop :=
+∀ (a φ : ℝ),
+  0 < a →
+    0 < φ →
+      φ < 1 - 2 * a →
+        WorstCaseCodes.DecodingHard a →
+          ∀ (m : ℕ → ℕ) (errors : (k : ℕ) → Law (Cryptography.Str (m k))),
+            Shared.PolyBounded m →
+              (∀ᶠ (k : ℕ) in Filter.atTop, WorstCaseCodes.NoiseAtLeast (↑k ^ (-φ)) (errors k)) →
+                Cryptography.Polynomially fun k =>
+                  { matrix := unif (Matrix (Fin (m k)) (Fin k) Complexity.F2), secret := unif (Cryptography.Str k),
+                      error := errors k }.DecisionHard
+'WorstCaseCodes.alekhnovich_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.AlekhnovichSecure : Prop :=
+∀ (a φ : ℝ),
+  0 < a →
+    0 < φ →
+      φ < 1 - 2 * a →
+        WorstCaseCodes.DecodingHard a →
+          ∀ (errors : (k : ℕ) → Law (Cryptography.Str (2 * k))),
+            (∀ᶠ (k : ℕ) in Filter.atTop, WorstCaseCodes.NoiseAtLeast (↑k ^ (-φ)) (errors k)) →
+              Cryptography.Polynomially fun k => (WorstCaseCodes.alekhnovichScheme k (errors k)).Hides
+'WorstCaseCodes.breaking_alekhnovich_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.BreakingAlekhnovichDecodes : Prop :=
+∀ (errors : (k : ℕ) → Law (Cryptography.Str (2 * k))),
+  (∀ᶠ (k : ℕ) in Filter.atTop, WorstCaseCodes.NoiseAtLeast (↑k ^ (-0.51)) (errors k)) →
+    (¬Cryptography.Polynomially fun k => (WorstCaseCodes.alekhnovichScheme k (errors k)).Hides) →
+      WorstCaseCodes.DecodingEasy 0.24
+'WorstCaseCodes.breaking_alekhnovich_at_weight_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.BreakingAlekhnovichAtWeightDecodes : Prop :=
+∀ (a ε : ℝ),
+  0 < a →
+    0 < ε →
+      a < 1 / 4 - ε / 2 →
+        (¬Cryptography.Polynomially fun k =>
+              (WorstCaseCodes.alekhnovichScheme k (Cryptography.fixedWeight (2 * k) ⌈↑k ^ (1 / 2 - ε)⌉₊)).Hides) →
+          WorstCaseCodes.DecodingEasy a
+'WorstCaseCodes.public_keys_below_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.PublicKeysBelowQuarter : Prop :=
+WorstCaseCodes.PublicKeysBelow (1 / 4)
+'WorstCaseCodes.public_keys_below_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.PublicKeysBelowHalf : Prop :=
+WorstCaseCodes.PublicKeysBelow (1 / 2)
+'WorstCaseCodes.public_keys_or_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.PublicKeysOrDecoder : Prop :=
+∀ (a : ℝ), 0 < a → a < 1 / 2 → Cryptography.EncryptionExists Cryptography.Polynomially ∨ WorstCaseCodes.DecodingEasy a
+'WorstCaseCodes.decoding_from_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.DecodingFromLPN : Prop :=
+∀ (a φ : ℝ), a < 1 / 2 → 1 - a / 2 < φ → φ < 1 → WorstCaseCodes.LPNHard φ → WorstCaseCodes.DecodingHard a
+'WorstCaseCodes.lpn_iff_decoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.LPNIffDecoding : Prop :=
+(∀ (φ : ℝ), 0 < φ → φ < 1 → WorstCaseCodes.LPNHard φ) ↔ ∀ (a : ℝ), 0 < a → a < 1 / 2 → WorstCaseCodes.DecodingHard a
+'WorstCaseCodes.decoder_from_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseCodes.DecoderFromSolver : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    γ ≤ 1 →
+      ∃ decoder,
+        WorstCaseCodes.RandomizedOracleAlgorithm.IsPolyTime decoder ∧
+          ∀ δ > 0,
+            ∃ c,
+              ∀ (n m : ℕ) (w τ ε : ℝ),
+                0 < n →
+                  0 < m →
+                    c ≤ w →
+                      τ ≤ 1 / 2 →
+                        0 < ε →
+                          c * w ^ (2 + γ) * Real.log (4 * ↑m * ↑n / ε) ≤ τ * ↑n →
+                            ∀ (solver : WorstCaseCodes.Solver (n / 2) m),
+                              ε ≤ WorstCaseCodes.solveProb τ solver →
+                                ∀ (G : Matrix (Fin n) (Fin n) Complexity.F2),
+                                  WorstCaseCodes.SelfOrthogonal (LinearCode.ofGenerator G) →
+                                    (LinearCode.ofGenerator G).DistanceAtLeast (↑n * w ^ (-γ / 3)) →
+                                      (WorstCaseCodes.failureProb (LinearCode.ofGenerator G) w fun x =>
+                                          WorstCaseCodes.RandomizedOracleAlgorithm.run decoder
+                                            { n := n, m := m, T := ⌈1 / ε⌉₊, G := G, x := x } solver) ≤
+                                        δ

@@ -1,0 +1,118 @@
+# 2026-12-23T01:38:55Z  check.py nike-party-separation  JOBS=4
+OK NikeParties.Basic.Bound 3s
+OK NikeParties.Definitions 3s
+OK Shared.Complexity.Machines.SpaceCounting 3s
+OK NikeParties.Basic.Product 4s
+OK NikeParties.Space.Tree 4s
+OK NikeParties.Statements 3s
+OK Shared.Complexity.Definitions.QuantifiedFormula 3s
+OK NikeParties.Basic.Reads 4s
+OK NikeParties.Attack.Finner 3s
+OK NikeParties.Basic.RandomTable 4s
+OK NikeParties.Attack.Rehearse 4s
+OK Shared.Complexity.Machines.Games 6s
+OK NikeParties.Attack.MadeUp 4s
+OK NikeParties.Attack.Guess 4s
+OK NikeParties.Basic.Execution 3s
+OK NikeParties.Basic.Efficient 5s
+OK NikeParties.Fixed.Concentration 3s
+OK NikeParties.Attack.Hidden 3s
+OK NikeParties.Basic.Infinite 3s
+OK NikeParties.Oracle.Languages 4s
+OK NikeParties.Attack.Simulate 4s
+OK NikeParties.Space.Game 5s
+OK NikeParties.Fixed.Session 5s
+OK NikeParties.Oracle.World 4s
+OK NikeParties.Attack.Invent 4s
+OK NikeParties.Tight.Hybrid 5s
+OK NikeParties.Fixed.Secure 4s
+OK NikeParties.Attack.Imitate 4s
+OK NikeParties.Oracle.Runs 6s
+OK NikeParties.Space.Seeded 4s
+OK Shared.Complexity.Machines.TQBF 4s
+OK NikeParties.Attack.Eavesdropper 7s
+OK NikeParties.Tight.Groups 5s
+OK NikeParties.Fixed.Reuse 7s
+OK NikeParties.Oracle.Programs 10s
+OK NikeParties.Fixed.Insecure 6s
+OK NikeParties.Tight.Code 5s
+OK NikeParties.BlackBox 4s
+OK NikeParties.Oracle.KeyExchange 5s
+OK NikeParties.Tight.Lists 5s
+OK NikeParties.Triangle 4s
+OK NikeParties.Oracle.BestAttack 6s
+OK NikeParties.Tight.Tightness 3s
+OK NikeParties.Oracle.Eavesdropping 6s
+OK NikeParties.Tight.Exponent 4s
+OK NikeParties.Oracle.Separation 4s
+OK NikeParties.Oracle.RandomOracle 6s
+OK NikeParties.Oracle.Reuse 7s
+OK NikeParties.Sanity 5s
+OK NikeParties.Main 4s
+built 190 of 190 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 7s
+OK Shared.Cryptography.Definitions.Levels 8s
+OK Shared.Probability.Definitions 8s
+OK Shared.Complexity.Definitions.PolyTime 11s
+OK Shared.Cryptography.Definitions.Queries 16s
+OK Shared.Complexity.Definitions.Oracle 9s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Cryptography.Definitions.Transcripts 9s
+OK NikeParties.Definitions 9s
+OK NikeParties.Statements 7s
+built 11 of 11 modules
+TRUSTED 2 files, 419 lines
+LIBRARY 9 files, 823 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS NikeParties.separation : NikeParties.Separation (3356 declarations replayed)
+PASS NikeParties.noBlackBoxConstruction : NikeParties.NoBlackBoxConstruction (10 declarations replayed)
+PASS NikeParties.generalBound : NikeParties.GeneralBound (0 declarations replayed)
+PASS NikeParties.queryAttack : NikeParties.QueryAttack (18 declarations replayed)
+PASS NikeParties.almostEveryOracle : NikeParties.AlmostEveryOracle (0 declarations replayed)
+PASS NikeParties.separationWithRandomOracle : NikeParties.SeparationWithRandomOracle (37 declarations replayed)
+PASS NikeParties.noBlackBoxConstructionWithRandomOracle : NikeParties.NoBlackBoxConstructionWithRandomOracle (4 declarations replayed)
+PASS NikeParties.separationWithReuse : NikeParties.SeparationWithReuse (70 declarations replayed)
+PASS NikeParties.noBlackBoxConstructionFromReusable : NikeParties.NoBlackBoxConstructionFromReusable (5 declarations replayed)
+PASS NikeParties.tightness : NikeParties.Tightness (192 declarations replayed)
+PASS NikeParties.exponentOptimal : NikeParties.ExponentOptimal (4 declarations replayed)
+PASS NikeParties.triangle : NikeParties.Triangle (9 declarations replayed)
+PROOF-ONLY NikeParties.pr_intersect_le [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.OracleProtocol.Tapes.pr_collide_le [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.OracleProtocol.Tapes.pr_guess_le [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.finner [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.φ_le_madeUp [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.φ_le_madeUpSuccess [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.simulate_avoids [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.OracleProtocol.Tapes.run_simulate [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.Game.exists_invented_view [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.exists_eavesdroppers [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.Fixed.concentration [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.Fixed.pr_real_le_pr_uniform [10 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NikeParties.pr_sessionGap_ge [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.ae_abs_gap_lt [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.Fixed.pr_fallsShort_le [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.BestAttack.nonempty [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.ae_eve_succeeds [99 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.efficient_eve [97 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NikeParties.ae_isNIKE_baseProtocol [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NikeParties.publishedKey_insecure [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY NikeParties.blackBoxConstruction_dropLast (10 declarations replayed)
+PROOF-ONLY NikeParties.BlackBoxConstruction.withRandomOracle (1 declarations replayed)
+PROOF-ONLY NikeParties.BlackBoxConstruction.fromReusable (2 declarations replayed)
+PROOF-ONLY NikeParties.tagged_not_reusable [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NikeParties.parity_example (1 declarations replayed)
+PROOF-ONLY NikeParties.growing_field_size (3 declarations replayed)
+PROOF-ONLY NikeParties.isProbabilityMeasure_idealTable (0 declarations replayed)
+PROOF-ONLY NikeParties.isProbabilityMeasure_randomOracle (0 declarations replayed)
+PROOF-ONLY NikeParties.exists_complete (0 declarations replayed)
+PROOF-ONLY NikeParties.baseQueries_bounded [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NikeParties.baseQueries_secure [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY NikeParties.idealTable_agrees_ne_zero (1 declarations replayed)
+PROOF-ONLY NikeParties.integrable_agreement (1 declarations replayed)
+PROOF-ONLY NikeParties.integrable_success (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 7b30f90992528dae passed

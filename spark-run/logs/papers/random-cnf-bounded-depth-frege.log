@@ -1,0 +1,120 @@
+# 2026-12-23T01:30:24Z  check.py random-cnf-bounded-depth-frege  JOBS=4
+OK Shared.ProofSystems.Frege 0s
+OK Shared.ProofSystems.FregeComplete 0s
+OK Shared.ProofSystems.Frege.Basic 1s
+OK Shared.ProofSystems.FregeDepth 0s
+OK RandomFrege.Stacks.Points 4s
+OK RandomFrege.Subsets 4s
+OK RandomFrege.Search 4s
+OK Shared.ProofSystems.RandomCNF 3s
+OK RandomFrege.Simple.Circuits 3s
+OK Shared.ProofSystems.Frege.Depth 1s
+OK RandomFrege.Stacks.Uniform 4s
+OK RandomFrege.Reduction.Finds 3s
+OK RandomFrege.Stacks.Moves 7s
+OK Shared.ProofSystems.RandomCNF.Basic 5s
+OK RandomFrege.Sensitivity.Fourier 6s
+OK RandomFrege.Simple.Growth 4s
+OK RandomFrege.Stacks.Predictors 4s
+OK RandomFrege.Reduction.Disjuncts 6s
+OK RandomFrege.Definitions 3s
+OK RandomFrege.Simple.Events 4s
+OK RandomFrege.Sensitivity.Rare 4s
+OK RandomFrege.Limits 5s
+OK Shared.ProofSystems.RandomCNF.OneClause 7s
+OK RandomFrege.Simple.Functions 5s
+OK RandomFrege.Sensitivity.Boundary 8s
+OK RandomFrege.Labeling.Gate 8s
+OK RandomFrege.Reduction.Trees 6s
+OK Shared.ProofSystems.Frege.DerivedRules 1s
+OK Shared.ProofSystems.Frege.Shoenfield 1s
+OK RandomFrege.Sensitivity.Tail 7s
+OK RandomFrege.Reduction.Circuit 10s
+OK Shared.ProofSystems.RandomCNF.Unsatisfiable 6s
+OK Shared.ProofSystems.RandomCNF.Law 5s
+OK Shared.ProofSystems.Frege.Disjunctions 1s
+OK RandomFrege.Sensitivity.Lists 5s
+OK RandomFrege.Statements 3s
+OK RandomFrege.Reduction 7s
+OK Shared.ProofSystems.Frege.SimulatesResolution 0s
+OK RandomFrege.RandomFormulas 7s
+OK RandomFrege.Labeling.Chains 6s
+OK RandomFrege.Labeling.ShortLists 6s
+OK RandomFrege.Tests.Depth 6s
+OK RandomFrege.Remarks 6s
+OK RandomFrege.Labeling.Circuit 7s
+OK RandomFrege.Chances 5s
+OK RandomFrege.Liar 6s
+OK RandomFrege.Main 5s
+OK RandomFrege.Tests 5s
+OK RandomFrege.Tests.Negation 5s
+OK RandomFrege.Tests.Honest 5s
+built 93 of 93 modules
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.ProofSystems.Frege 0s
+OK Shared.ProofSystems.FregeDepth 0s
+OK Shared.ProofSystems.FregeComplete 0s
+OK Shared.ProofSystems.RandomCNF 3s
+OK Shared.ProofSystems.Expansion 3s
+OK RandomFrege.Definitions 3s
+OK RandomFrege.Statements 3s
+built 9 of 9 modules
+TRUSTED 2 files, 84 lines
+LIBRARY 7 files, 284 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS RandomFrege.random_CNFs_are_hard : RandomFrege.RandomCNFsAreHard (1586 declarations replayed)
+PASS RandomFrege.quadratically_many_clauses_are_hard : RandomFrege.QuadraticallyManyClausesAreHard (4 declarations replayed)
+PASS RandomFrege.sparse_CNFs_are_hard : RandomFrege.SparseCNFsAreHard (0 declarations replayed)
+PASS RandomFrege.hypotheses_can_be_met : RandomFrege.HypothesesCanBeMet (253 declarations replayed)
+PASS RandomFrege.overlap_is_needed : RandomFrege.OverlapIsNeeded (16 declarations replayed)
+PROOF-ONLY RandomFrege.short_refutation_catches [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.exists_liar [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.OrCircuit.invariant [84 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.Simple.boundary [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.Printed.depth_translate [3 declarations outside the trusted modules] (48 declarations replayed)
+PROOF-ONLY RandomFrege.exists_complete_system (122 declarations replayed)
+PROOF-ONLY RandomFrege.random_CNFs_have_refutations (2 declarations replayed)
+PROOF-ONLY RandomFrege.width_is_needed (2 declarations replayed)
+PROOF-ONLY RandomFrege.three_clauses (1 declarations replayed)
+PROOF-ONLY RandomFrege.refutation_of_proof [4 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY RandomFrege.negations_have_no_short_proofs [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RandomFrege.honest_values_are_caught [55 declarations outside the trusted modules] (43 declarations replayed)
+PROOF-ONLY RandomFrege.liar_gets_away [116 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.unnoticed_is_guess [19 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY RandomFrege.honest_test_notices [26 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RandomFrege.noticing_rare [94 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RandomFrege.repairs_rare [95 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RandomFrege.every_restriction_violates (10 declarations replayed)
+PROOF-ONLY RandomFrege.card_clauses_le (0 declarations replayed)
+PROOF-ONLY RandomFrege.sparse_likely (0 declarations replayed)
+PROOF-ONLY RandomFrege.Pr_pop [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.Simple.near [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.Rare.near [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.SimpleFun.few_moves [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.Small.nearby [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.reach [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.limit_exists [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.SettlesOn.stages [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.selector_limit [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.evades_or_predicts [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.evades_after [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.SimpleFun.small [84 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.small_selectorList [86 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.small_firstPredicted [88 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.Pr_not_evades_le [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.TameInputs.long_nearby [99 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.TameInputs.shortList [113 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.OrCircuit.exceptional_rare [90 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.firstTrue_noticesNothing [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.NoticesNothing.honest [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.repaired_eq_honest [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.exists_stable [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.repaired_noticesNothing [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.guess_misses [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomFrege.search_fails [146 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 6e355aabfc6504ad passed

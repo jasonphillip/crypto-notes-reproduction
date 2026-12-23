@@ -1,0 +1,67 @@
+# lean exit status 0
+# theorems asked: 5
+'AddingPhases.search_to_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AddingPhases.SearchToDecision : Prop :=
+∀ (K : Set AddingPhases.OracleKind) (n r t g d : ℕ) (ε : ℝ),
+  1 ≤ t →
+    t ≤ n →
+      0 < ε →
+        ε ≤ 1 / 2 ^ 10 →
+          ∀ (D : AddingPhases.Circuit K (AddingPhases.Instance n r) Complexity.F2),
+            D.Within g d →
+              (ε ≤ AddingPhases.advantage t fun x => D.prob x 1) →
+                let L := ⌈Real.logb 2 (1 / ε)⌉₊ + 9;
+                have g' := ↑g + 13 * ↑L * ↑r * (↑n + 1);
+                have d' := ↑d + 3 * ↑L + 2 * Real.logb 2 g';
+                ∃ R size depth,
+                  R.Within size depth ∧
+                    1 / 2 < AddingPhases.success t R.prob ∧
+                      ↑size * ↑depth < 150 * ↑L / ε * (g' * d') ∧ ↑depth ≤ 7 * ↑L * d'
+'AddingPhases.worked_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AddingPhases.WorkedExample : Prop :=
+∀ (K : Set AddingPhases.OracleKind),
+  (∀ (R : AddingPhases.Circuit K (AddingPhases.Instance 128000 (64000 + 308)) (Cryptography.Str 128000))
+      (size depth : ℕ), R.Within size depth → size * depth ≤ 2 ^ 240 → AddingPhases.success 250 R.prob < 1 / 2) →
+    ∀ (D : AddingPhases.Circuit K (AddingPhases.Instance 128000 64000) Complexity.F2),
+      D.Within (2 ^ 50) (2 ^ 30) → (AddingPhases.advantage 250 fun x => D.prob x 1) < 1 / 2 ^ 145
+'AddingPhases.few_runs_in_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AddingPhases.FewRunsInParallel : Prop :=
+∃ C,
+  ∀ (n r t : ℕ) (ε : ℝ),
+    1 ≤ r →
+      1 ≤ t →
+        t ≤ n →
+          0 < ε →
+            ε ≤ 1 / 2 ^ 10 →
+              let L := ⌈Real.logb 2 (1 / ε)⌉₊ + 9;
+              have mixing := L * (r * (n + 1));
+              have depth := C * (↑L + Real.logb 2 ↑mixing);
+              ∃ first second,
+                first.Within (C / ε) (6 * L) (C / ε * ↑mixing) depth ∧
+                  second.Within (C * ↑L / ε) 2 (C * ↑L / ε * ↑mixing) depth ∧
+                    ∀ (f : AddingPhases.Instance n r → Complexity.F2),
+                      (AddingPhases.advantage t fun I => if f I = 1 then 1 else 0) ∈ Set.Icc ε (2 * ε) →
+                        1 / 2 < AddingPhases.success t (first.prob f) ∨ 1 / 2 < AddingPhases.success t (second.prob f)
+'AddingPhases.superposition_is_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AddingPhases.SuperpositionIsNecessary : Prop :=
+∀ (n r r' t c q : ℕ) (ε : ℝ),
+  t ≤ n →
+    0 < ε →
+      ε ≤ 1 / 2 ^ 10 →
+        n.choose t * 2 ^ 12 ≤ 2 ^ r →
+          2 * Real.logb 2 (1 / ε) + 35 ≤ ↑r * ↑n →
+            ∀ (Coins : Type) (coins : Law Coins)
+              (R :
+                Coins →
+                  AddingPhases.Instance n r' →
+                    AddingPhases.OracleAlgorithm (AddingPhases.Instance n r) (Cryptography.Str n) c q),
+              AddingPhases.IsBlackBoxReduction t ε coins R → 1 / (121 * ε ^ 2) ≤ (↑c + ↑q) * max (↑q) 1
+'AddingPhases.bias_is_hard_to_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AddingPhases.BiasIsHardToDetect : Prop :=
+∀ (X Out Data : Type) [inst : Fintype X] [inst_1 : DecidableEq X] (Ω : Finset X) (c q : ℕ) (data : Law Data)
+  (A : Data → AddingPhases.OracleAlgorithm X Out c q) (E : Data → Out → Prop) (θ : ℝ),
+  0 ≤ θ →
+    θ < Real.pi / 4 →
+      have p := fun θ => (AddingPhases.biasedFunction Ω θ).ex fun f => data.ex fun ω => (A ω).prob f (E ω);
+      have u := ↑c * ↑q;
+      |Real.arcsin √(p θ) - Real.arcsin √(p 0)| ≤ θ * (2 * ↑q + √u + √(2 * u) + √(2 * u + ↑c))

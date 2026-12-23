@@ -1,0 +1,66 @@
+# lean exit status 0
+# theorems asked: 5
+'RandomFrege.random_CNFs_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomFrege.RandomCNFsAreHard : Prop :=
+∀ (F : ProofSystems.Frege.System) (a c d : ℕ) (k m : ℕ → ℕ),
+  ((fun n => ↑(k n)) =Θ[Filter.atTop] fun n => Real.logb 2 ↑n) →
+    (∀ᶠ (n : ℕ) in Filter.atTop, 2 ^ k n * n ≤ m n ∧ ↑(m n) ≤ 2 ^ k n * ↑n * Real.logb 2 ↑n ^ c) →
+      Filter.Tendsto
+        (fun n =>
+          ProofSystems.RandomCNF.prob n (k n) (m n) fun Φ =>
+            ¬Φ.Satisfiable ∧
+              ∀ (lines : List (ProofSystems.Frege.Formula ℕ)),
+                RandomFrege.RefutesInDepth F d (RandomFrege.overNat Φ) lines →
+                  n ^ a < ProofSystems.Frege.proofSize lines)
+        Filter.atTop (nhds 1)
+'RandomFrege.quadratically_many_clauses_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomFrege.QuadraticallyManyClausesAreHard : Prop :=
+∀ (F : ProofSystems.Frege.System) (a d : ℕ),
+  Filter.Tendsto
+    (fun n =>
+      ProofSystems.RandomCNF.prob n (Nat.log 2 n) (n ^ 2) fun Φ =>
+        ¬Φ.Satisfiable ∧
+          ∀ (lines : List (ProofSystems.Frege.Formula ℕ)),
+            RandomFrege.RefutesInDepth F d (RandomFrege.overNat Φ) lines → n ^ a < ProofSystems.Frege.proofSize lines)
+    Filter.atTop (nhds 1)
+'RandomFrege.sparse_CNFs_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomFrege.SparseCNFsAreHard : Prop :=
+∀ (F : ProofSystems.Frege.System) (ε : ℝ) (a c d q : ℕ),
+  0 < ε →
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (k : ℕ),
+        ε * Real.logb 2 ↑n ≤ ↑k →
+          ∀ (Φ : ProofSystems.CNF ℕ),
+            Φ.vars.card ≤ n →
+              RandomFrege.Width Φ k →
+                RandomFrege.Overlap Φ q →
+                  RandomFrege.Degree Φ (2 ^ k * Real.logb 2 ↑n ^ c) →
+                    ∀ (lines : List (ProofSystems.Frege.Formula ℕ)),
+                      RandomFrege.RefutesInDepth F d Φ lines →
+                        n ^ a < ProofSystems.Frege.distinctSubformulas lines ∧
+                          n ^ a < ProofSystems.Frege.proofSize lines
+'RandomFrege.hypotheses_can_be_met' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomFrege.HypothesesCanBeMet : Prop :=
+∀ (F : ProofSystems.Frege.System) (basis : List ProofSystems.Frege.Connective),
+  F.Complete basis →
+    ProofSystems.Frege.Connective.const false ∈ basis →
+      ∃ c d q,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∃ Φ,
+            Φ.vars.card ≤ n ∧
+              RandomFrege.Width Φ (Nat.log 2 n) ∧
+                RandomFrege.Overlap Φ q ∧
+                  RandomFrege.Degree Φ (2 ^ Nat.log 2 n * Real.logb 2 ↑n ^ c) ∧
+                    ∃ lines, RandomFrege.RefutesInDepth F d Φ lines
+'RandomFrege.overlap_is_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomFrege.OverlapIsNeeded : Prop :=
+∀ (F : ProofSystems.Frege.System) (basis : List ProofSystems.Frege.Connective),
+  F.Complete basis →
+    ProofSystems.Frege.Connective.const false ∈ basis →
+      ∃ a d,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∃ Φ,
+            Φ.vars.card ≤ n ∧
+              RandomFrege.Width Φ (Nat.log 2 n) ∧
+                RandomFrege.Degree Φ (2 ^ Nat.log 2 n) ∧
+                  ∃ lines, RandomFrege.RefutesInDepth F d Φ lines ∧ ProofSystems.Frege.proofSize lines ≤ n ^ a

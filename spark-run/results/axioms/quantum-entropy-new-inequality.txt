@@ -1,0 +1,92 @@
+# lean exit status 0
+# theorems asked: 14
+'QuantumEntropy.states_are_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.StatesAreBasic : Prop :=
+∀ (α : Type) [inst : Fintype α] [inst_1 : DecidableEq α] (ρ : QuantumEntropy.State α), QuantumEntropy.Basic ρ.entropy
+'QuantumEntropy.inequality_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.InequalityHolds : Prop :=
+∀ (ρ : QuantumEntropy.State QuantumEntropy.System), 0 ≤ QuantumEntropy.penalizedZY (10 ^ 5) ρ.entropy
+'QuantumEntropy.inequality_is_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.InequalityIsIndependent : Prop :=
+∃ S, QuantumEntropy.Basic S ∧ ∀ (C : ℝ), QuantumEntropy.penalizedZY C S = -1
+'QuantumEntropy.basic_inequalities_are_incomplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.BasicInequalitiesAreIncomplete : Prop :=
+∀ n ≥ 28,
+  ∃ L,
+    (∀ (ρ : QuantumEntropy.State (Fin n)), 0 ≤ L ρ.entropy) ∧
+      ¬∀ (S : Finset (Fin n) → ℝ), QuantumEntropy.Basic S → 0 ≤ L S
+'QuantumEntropy.cones_differ' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.ConesDiffer : Prop :=
+∀ n ≥ 28, QuantumEntropy.quantumCone n ⊂ QuantumEntropy.basicCone n
+'QuantumEntropy.violation_without_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.ViolationWithoutPenalty : Prop :=
+∀ (n : QuantumEntropy.Label → ℕ) [inst : ∀ (v : QuantumEntropy.Label), NeZero (n v)],
+  ∃ S,
+    QuantumEntropy.Basic S ∧
+      QuantumEntropy.ZY S ⟨QuantumEntropy.Label.a, 0⟩ ⟨QuantumEntropy.Label.b, 0⟩ ⟨QuantumEntropy.Label.c, 0⟩
+            ⟨QuantumEntropy.Label.d, 0⟩ =
+          -1 ∧
+        QuantumEntropy.penalty S = 0
+'QuantumEntropy.penalty_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.PenaltyDominates : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (n : V → ℕ),
+  (∀ (v : V), 4 ≤ n v) →
+    ∀ (ρ : QuantumEntropy.State (QuantumEntropy.Families n)),
+      0 ≤ QuantumEntropy.penalty ρ.entropy ∧ QuantumEntropy.CopiesUpTo ρ.entropy (QuantumEntropy.penalty ρ.entropy)
+'QuantumEntropy.approximate_copy_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.ApproximateCopyLemma : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (A B : Finset V) (q s : ℕ),
+  A = Bᶜ →
+    q = Fintype.card V →
+      3 ≤ q →
+        s = 2 ^ (q - 1) + 1 →
+          ∀ (ρ : QuantumEntropy.State (QuantumEntropy.Families fun x => 2 * s)) (ε err : ℝ),
+            QuantumEntropy.CopiesUpTo ρ.entropy ε →
+              ↑q * (16 * ↑s + 33) * ε < err →
+                ∃ N ω,
+                  1 ≤ N ∧
+                    (∀ X ⊆ A,
+                        ∀ Y ⊆ B,
+                          |ω.entropy (QuantumEntropy.unprimed X ∪ QuantumEntropy.unprimed Y) / ↑N -
+                                ρ.entropy (QuantumEntropy.originals (X ∪ Y))| ≤
+                            err) ∧
+                      (∀ X ⊆ A,
+                          ∀ Y ⊆ B,
+                            |ω.entropy (QuantumEntropy.primed X ∪ QuantumEntropy.unprimed Y) / ↑N -
+                                  ρ.entropy (QuantumEntropy.originals (X ∪ Y))| ≤
+                              (4 * ↑Y.card + 1) * err) ∧
+                        QuantumEntropy.condInfo ω.entropy (QuantumEntropy.unprimed A) (QuantumEntropy.primed A)
+                              (QuantumEntropy.unprimed B) /
+                            ↑N ≤
+                          (4 * ↑B.card + 4) * err
+'QuantumEntropy.quantum_cone_is_convex_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.QuantumConeIsConvexCone : Prop :=
+∀ (n : ℕ), ∃ C, QuantumEntropy.quantumCone n = ↑C
+'QuantumEntropy.cones_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.ConesAgree : Prop :=
+∀ n ≤ 3, QuantumEntropy.quantumCone n = QuantumEntropy.basicCone n
+'QuantumEntropy.classical_copies_have_no_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.ClassicalCopiesHaveNoPenalty : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (n : V → ℕ)
+  (ρ : QuantumEntropy.State (QuantumEntropy.Families n)),
+  ρ.matrix.IsDiag →
+    (∀ (z : (x : QuantumEntropy.Families n) → Fin (ρ.dim x)),
+        ρ.matrix z z ≠ 0 → ∀ (v : V) (i j : Fin (n v)), ↑(z ⟨v, i⟩) = ↑(z ⟨v, j⟩)) →
+      QuantumEntropy.penalty ρ.entropy = 0
+'QuantumEntropy.shared_classical_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.SharedClassicalValues : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (n : V → ℕ) (Ω T : Type) [Fintype T] (μ : Law Ω)
+  (x : V → Ω → T),
+  ∃ ρ,
+    QuantumEntropy.penalty ρ.entropy = 0 ∧
+      ∀ (J : Finset (QuantumEntropy.Families n)), ρ.entropy J = (μ.map fun ω v => x (↑v) ω).entropy
+'QuantumEntropy.classical_zhang_yeung' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.ClassicalZhangYeung : Prop :=
+∀ (Ω T : Type) [Fintype T] (μ : Law Ω) (a b c d : Ω → T),
+  μ.mutualInfo c d ≤
+    μ.mutualInfo a b + 2 * μ.condMutualInfo c d a + μ.condMutualInfo c d b + μ.condMutualInfo a c d +
+      μ.condMutualInfo a d c
+'QuantumEntropy.no_second_sample_of_entanglement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEntropy.NoSecondSampleOfEntanglement : Prop :=
+(∃ ρ, QuantumEntropy.condEntropy ρ.entropy {0} {1} = -1) ∧
+  ¬∃ ω, QuantumEntropy.condEntropy ω.entropy {0} {1} < 0 ∧ QuantumEntropy.condEntropy ω.entropy {0} {2} < 0

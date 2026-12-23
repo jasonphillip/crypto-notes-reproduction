@@ -1,0 +1,195 @@
+# 2026-12-23T01:32:14Z  check.py goldreich-from-sparse-lpn  JOBS=4
+OK SparseSearchToDecision.Background.Probability 3s
+OK SparseSearchToDecision.Definitions 4s
+OK SparseSearchToDecision.Background.PowBound 5s
+OK SparseSearchToDecision.Background.Subsets 6s
+OK SparseSearchToDecision.QuantitativeDefinitions 4s
+OK SparseSearchToDecision.Background.Circuits 4s
+OK SparseSearchToDecision.Vote 7s
+OK Shared.Complexity.Circuit.Select 4s
+OK SparseSearchToDecision.Lpn.Tables 3s
+OK SparseSearchToDecision.Recovery.Increments 3s
+OK SparseSearchToDecision.Samples 5s
+OK SparseSearchToDecision.Estimator.PlugIn 4s
+OK SparseSearchToDecision.Statistic.Schur 3s
+OK SparseSearchToDecision.Covers.Basic 4s
+OK SparseSearchToDecision.Recovery.Luck 5s
+OK SparseSearchToDecision.Estimator.Variance 5s
+OK SparseSearchToDecision.Recovery.Basic 3s
+OK SparseSearchToDecision.Lpn.Symmetries 4s
+OK SparseSearchToDecision.Recovery.Pairs 4s
+OK SparseSearchToDecision.Covers.Closed 5s
+OK SparseSearchToDecision.Statistic.Immunity 4s
+OK SparseSearchToDecision.Estimator.Assignments 4s
+OK SparseSearchToDecision.Statistic.Basic 6s
+OK SparseSearchToDecision.Recovery.Subinstance 6s
+OK SparseSearchToDecision.Recovery.Effects 7s
+OK SparseSearchToDecision.Estimator.Predictor 6s
+OK SparseSearchToDecision.Statistic.Likelihood 5s
+OK SparseSearchToDecision.Estimator.Light 6s
+OK SparseSearchToDecision.Lpn.WrongKeys 6s
+OK SparseSearchToDecision.Lpn.Blinding 3s
+OK SparseSearchToDecision.Statistic.Circuits 5s
+OK SparseSearchToDecision.Statistic.BlindParts 4s
+OK SparseSearchToDecision.Recovery.SensitiveTest 5s
+OK SparseSearchToDecision.Estimator 6s
+OK SparseSearchToDecision.Statistic.Setting 5s
+OK SparseSearchToDecision.Lpn.Selection 4s
+OK SparseSearchToDecision.Recovery.Reading 5s
+OK SparseSearchToDecision.Lpn.Test 6s
+OK SparseSearchToDecision.Statistic.CrossTerms 5s
+OK SparseSearchToDecision.Statistic.Cleaning 5s
+OK SparseSearchToDecision.Background.Calls 5s
+OK SparseSearchToDecision.Lpn.Reading 5s
+OK SparseSearchToDecision.Statements 3s
+OK SparseSearchToDecision.Background.Powers 5s
+OK SparseSearchToDecision.Recovery.Outside 5s
+OK SparseSearchToDecision.Lpn.Algorithm 4s
+OK SparseSearchToDecision.Covers.Girth 6s
+OK SparseSearchToDecision.Statistic.SmallBlindParts 7s
+OK SparseSearchToDecision.Recovery.WholeKey 7s
+OK SparseSearchToDecision.Lpn.Numbers 6s
+OK GoldreichFromLpn.Definitions 5s
+OK SparseSearchToDecision.Covers.Single 5s
+OK SparseSearchToDecision.QuantitativeStatements 7s
+OK SparseSearchToDecision.Background.Reductions 5s
+OK SparseSearchToDecision.Statistic 5s
+OK SparseSearchToDecision.Lpn.RunningTime 12s
+OK SparseSearchToDecision.Parameters.Advantage 8s
+OK SparseSearchToDecision.Recovery 6s
+OK GoldreichFromLpn.Reduction.Errors 8s
+OK GoldreichFromLpn.Background.Samples 5s
+OK GoldreichFromLpn.Predicate.Blocks 6s
+OK SparseSearchToDecision.Lpn 8s
+OK SparseSearchToDecision.Predicates 6s
+OK SparseSearchToDecision.Resilience 6s
+OK SparseSearchToDecision.Tightness.Pairs 6s
+OK GoldreichFromLpn.Reduction.Tuples 8s
+OK GoldreichFromLpn.Reduction.Guess 7s
+OK SparseSearchToDecision.Parameters.Hardness 7s
+OK GoldreichFromLpn.Predicate.Balanced 5s
+OK SparseSearchToDecision.Tightness.Parity 5s
+OK SparseSearchToDecision.Tightness.Twins 9s
+OK GoldreichFromLpn.Reduction.Supply 6s
+OK SparseSearchToDecision.Threshold.Rings 11s
+OK GoldreichFromLpn.Predicate.Lines 5s
+OK GoldreichFromLpn.Reduction.Trial 8s
+OK SparseSearchToDecision.Parameters.Polynomial 7s
+OK Shared.Probability.Sampling 8s
+OK SparseSearchToDecision.Tightness.Distinguisher 6s
+OK GoldreichFromLpn.Predicate.Reuse 9s
+OK GoldreichFromLpn.Reduction.Algorithm 8s
+OK GoldreichFromLpn.Background.Sampling 5s
+OK GoldreichFromLpn.Statements 6s
+OK GoldreichFromLpn.Negligible.Formulas 7s
+OK SparseSearchToDecision.Threshold.RingSum 11s
+OK GoldreichFromLpn.Background.Circuits 5s
+OK GoldreichFromLpn.Reduction.RunningTime 9s
+OK Shared.Cryptography.Noise.Local 6s
+OK GoldreichFromLpn.Predicate 5s
+OK GoldreichFromLpn.Negligible.Hypergraph 5s
+OK SparseSearchToDecision.Threshold.Beyond 9s
+OK GoldreichFromLpn.Negligible.HardCore 10s
+OK GoldreichFromLpn.Consequences.Amplification 5s
+OK GoldreichFromLpn.Reduction 4s
+OK SparseSearchToDecision.Threshold.Converse 5s
+OK GoldreichFromLpn.Checks.Hardness 5s
+OK GoldreichFromLpn.Consequences.DepthThree 7s
+OK GoldreichFromLpn.Checks.Conjunctions 4s
+OK SparseSearchToDecision.Tightness 4s
+OK GoldreichFromLpn.Negligible.Masking 4s
+OK GoldreichFromLpn.Negligible.Collections 6s
+OK SparseSearchToDecision.Parameters.QuasiPolynomial 4s
+OK GoldreichFromLpn.Negligible.Mask 4s
+OK SparseSearchToDecision.Parameters.FewSamples 4s
+OK GoldreichFromLpn.Pseudorandomness 5s
+OK GoldreichFromLpn.Checks.Examples 7s
+OK GoldreichFromLpn.Consequences.Examples 3s
+OK SparseSearchToDecision.Threshold 4s
+OK SparseSearchToDecision.Parameters.Subexponential 7s
+OK GoldreichFromLpn.LocalGenerators 7s
+OK GoldreichFromLpn.Learning 7s
+OK GoldreichFromLpn.Checks.LinearTests 6s
+OK SparseSearchToDecision.Main 3s
+OK GoldreichFromLpn.Consequences.Search 4s
+OK GoldreichFromLpn.Idea 4s
+OK GoldreichFromLpn.Size 5s
+OK GoldreichFromLpn.Search 4s
+OK GoldreichFromLpn.Main 3s
+built 300 of 300 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Cryptography.Definitions.LocalFunctions 2s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK GoldreichFromLpn.Definitions 4s
+OK GoldreichFromLpn.Statements 4s
+built 15 of 15 modules
+TRUSTED 2 files, 296 lines
+LIBRARY 13 files, 1158 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS GoldreichFromLpn.search_hardness_is_enough : GoldreichFromLpn.SearchHardnessIsEnough (3648 declarations replayed)
+PASS GoldreichFromLpn.linear_tests_fail : GoldreichFromLpn.LinearTestsFail (24 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.not_searchHard_of_rare_noise (40 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP search 047b06a5c00c1c80 passed
+PASS GoldreichFromLpn.reduction : GoldreichFromLpn.Reduction (1900 declarations replayed)
+PASS GoldreichFromLpn.goldreich_from_sparse_lpn : GoldreichFromLpn.GoldreichFromSparseLpn (373 declarations replayed)
+PASS GoldreichFromLpn.explicit_predicate_is_secure : GoldreichFromLpn.ExplicitPredicateIsSecure (0 declarations replayed)
+PASS GoldreichFromLpn.goldreich_from_weak_hardness : GoldreichFromLpn.GoldreichFromWeakHardness (59 declarations replayed)
+PASS GoldreichFromLpn.local_generators_from_sparse_lpn : GoldreichFromLpn.LocalGeneratorsFromSparseLpn (333 declarations replayed)
+PASS GoldreichFromLpn.depth_three_is_hard_to_learn : GoldreichFromLpn.DepthThreeIsHardToLearn (157 declarations replayed)
+PASS GoldreichFromLpn.advantage_is_not_negligible : GoldreichFromLpn.AdvantageIsNotNegligible (14 declarations replayed)
+PASS GoldreichFromLpn.local_noise_is_not_rare : GoldreichFromLpn.LocalNoiseIsNotRare (5 declarations replayed)
+PASS GoldreichFromLpn.reuse_is_necessary : GoldreichFromLpn.ReuseIsNecessary (2 declarations replayed)
+PASS GoldreichFromLpn.four_bits_tolerate_one_error : GoldreichFromLpn.FourBitsTolerateOneError (4 declarations replayed)
+PASS GoldreichFromLpn.vote_tolerates_errors : GoldreichFromLpn.VoteToleratesErrors (0 declarations replayed)
+PASS GoldreichFromLpn.smallest_predicate : GoldreichFromLpn.SmallestPredicate (7 declarations replayed)
+PASS GoldreichFromLpn.table_of_arities : GoldreichFromLpn.TableOfArities (28 declarations replayed)
+PASS GoldreichFromLpn.half_noise_is_hard : GoldreichFromLpn.HalfNoiseIsHard (3 declarations replayed)
+PASS GoldreichFromLpn.rare_noise_is_easy : GoldreichFromLpn.RareNoiseIsEasy (38 declarations replayed)
+PASS GoldreichFromLpn.conjunctions_are_learnable : GoldreichFromLpn.ConjunctionsAreLearnable (23 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.sort_eq_polynomial (2 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.sort_sensitive [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.sortTree_hasBlocks [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.sortTree_hasHittingSet [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.nonempty_layout [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.Layout.tolerates [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.exists_guess [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.Tolerant.Tuned.le_pr_accept [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.Tolerant.close_output [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.Tolerant.close_output_half [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.close_serve [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.Tolerant.close_algorithm [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.Tolerant.exists_machine [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.reducesTo_predicate [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.SparseLpnHard.amplify [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.target_mem_depthThree [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.GoldreichPseudorandom.localGeneratorExists (0 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.withAdvantage_iff_families [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.lpn_iff_plantedLocal (9 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.goldreich_iff_plantedLocal (2 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.samples_faithful [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.zero_not_pseudorandom (1 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.Balanced.pseudorandom_one (2 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.far_from_uniform (4 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.localGeneratorExists_id (1 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.LocalGeneratorExists.polyBounded [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.parity_not_indistinguishable (3 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.searchHard_half (3 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.parity_notMem_depthThree (219 declarations replayed)
+PROOF-ONLY GoldreichFromLpn.depthThree_learnable_slowly (27 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 54ca4d760634456c passed

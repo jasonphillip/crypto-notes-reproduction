@@ -1,0 +1,104 @@
+# 2026-12-23T01:28:39Z  check.py lwr-from-lwe  JOBS=4
+OK Shared.Probability.Measure.Series 5s
+OK OneUnknown.Definitions.Problems 6s
+OK OneUnknown.Background.Expectations 6s
+OK OneUnknown.Definitions.Reductions 3s
+OK Shared.Probability.Measure.PoissonSummation 6s
+OK OneUnknown.Background.ProgramRules 4s
+OK OneUnknown.Statements 5s
+OK Shared.Probability.Gaussian.Discrete 6s
+OK OneUnknown.Tests.Gates 7s
+OK OneUnknown.Background.ProgramTactic 4s
+OK Shared.Probability.Gaussian.Modular 6s
+OK OneUnknown.Background.Arithmetic 5s
+OK OneUnknown.Background.Reductions 4s
+OK OneUnknown.Background.Hybrid 5s
+OK OneUnknown.Background.Samples 5s
+OK OneUnknown.SameDimension.Square 4s
+OK OneUnknown.FewMoreUnknowns.Corners 5s
+OK OneUnknown.Rounding.Tiling 5s
+OK OneUnknown.Background.Elimination 7s
+OK OneUnknown.Rounding.Repair 4s
+OK OneUnknown.SameDimension.Divergence 5s
+OK OneUnknown.KeyExchange.Agreement 5s
+OK OneUnknown.ShortSecrets.NormalForm 4s
+OK OneUnknown.SameDimension.Guessing 4s
+OK OneUnknown.KeyExchange.SecondRounding 3s
+OK OneUnknown.SameDimension.Labels 5s
+OK OneUnknown.ShortSecrets 4s
+OK OneUnknown.Rounding 4s
+OK OneUnknown.FewMoreUnknowns.ErrorFree 6s
+OK OneUnknown.SameDimension 5s
+OK OneUnknown.KeyExchange 6s
+OK OneUnknown.Tests.Errors 4s
+OK OneUnknown.FewMoreUnknowns 4s
+OK OneUnknown.Dither 4s
+OK OneUnknown.Gaussian 4s
+OK OneUnknown.NumericalCases 4s
+OK OneUnknown.Tests.Circuits 4s
+OK OneUnknown.Tests.Sanity 4s
+OK OneUnknown 4s
+built 114 of 114 modules
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Probability.Measure.Definitions 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Probability.Gaussian.Definitions 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK OneUnknown.Definitions.Problems 4s
+OK OneUnknown.Definitions.Reductions 4s
+OK OneUnknown.Statements 4s
+built 11 of 11 modules
+TRUSTED 3 files, 422 lines
+LIBRARY 8 files, 612 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS OneUnknown.rounding : OneUnknown.Rounding (375 declarations replayed)
+PASS OneUnknown.rounding_numerical : OneUnknown.Rounding.Numerical (17 declarations replayed)
+PASS OneUnknown.converse : OneUnknown.Converse (11 declarations replayed)
+PASS OneUnknown.noise_then_rounding : OneUnknown.NoiseThenRounding (8 declarations replayed)
+PASS OneUnknown.noise_then_rounding_numerical : OneUnknown.NoiseThenRounding.Numerical (25 declarations replayed)
+PASS OneUnknown.short_secret_rounding : OneUnknown.ShortSecretRounding (155 declarations replayed)
+PASS OneUnknown.rounded_both_sides : OneUnknown.RoundedBothSides (68 declarations replayed)
+PASS OneUnknown.rounded_both_sides_numerical : OneUnknown.RoundedBothSides.Numerical (21 declarations replayed)
+PASS OneUnknown.alice_recovers_key : OneUnknown.AliceRecoversKey (41 declarations replayed)
+PASS OneUnknown.few_more_unknowns : OneUnknown.FewMoreUnknowns (101 declarations replayed)
+PASS OneUnknown.few_more_unknowns_numerical : OneUnknown.FewMoreUnknowns.Numerical (22 declarations replayed)
+PASS OneUnknown.same_dimension_rounding : OneUnknown.SameDimensionRounding (106 declarations replayed)
+PASS OneUnknown.same_dimension_rounding_numerical : OneUnknown.SameDimensionRounding.Numerical (9 declarations replayed)
+PASS OneUnknown.same_dimension_rounding_from_gaussian : OneUnknown.SameDimensionRounding.FromGaussian (82 declarations replayed)
+PASS OneUnknown.rounding_error_law : OneUnknown.RoundingErrorLaw (5 declarations replayed)
+PASS OneUnknown.errors_are_often_units : OneUnknown.ErrorsAreOftenUnits (4 declarations replayed)
+PASS OneUnknown.standard_errors : OneUnknown.StandardErrors (6 declarations replayed)
+PASS OneUnknown.reductions_preserve_hardness : OneUnknown.ReductionsPreserveHardness (211 declarations replayed)
+PASS OneUnknown.rounding_for_circuits : OneUnknown.Rounding.ForCircuits (11 declarations replayed)
+PASS OneUnknown.rounded_both_sides_for_circuits : OneUnknown.RoundedBothSides.ForCircuits (5 declarations replayed)
+PROOF-ONLY OneUnknown.rounding_example (1 declarations replayed)
+PROOF-ONLY OneUnknown.dither [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.pr_eliminate [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.ν_eq_totient (0 declarations replayed)
+PROOF-ONLY OneUnknown.ν_prime_power (0 declarations replayed)
+PROOF-ONLY OneUnknown.ν_lt_one (0 declarations replayed)
+PROOF-ONLY OneUnknown.normal_form [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.normal_form_search [5 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY OneUnknown.short_secret_LWR [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.error_free_samples [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.twoQuestions_random [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.twoQuestions_real [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.twoQuestions_exact [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.guessAndAsk_random [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.guessAndAsk_real [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneUnknown.Reduces.comp (0 declarations replayed)
+PROOF-ONLY OneUnknown.LWE_uniform_errors (1 declarations replayed)
+PROOF-ONLY OneUnknown.LWR_unrounded [15 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY OneUnknown.wider_errors_fail (1 declarations replayed)
+PROOF-ONLY OneUnknown.finer_rounding_fails (3 declarations replayed)
+PROOF-ONLY OneUnknown.steps_count [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY OneUnknown.Data.faithful [3 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY OneUnknown.binomial_example (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main a42e574e20f62a3d passed

@@ -1,0 +1,107 @@
+# 2026-12-23T01:33:15Z  check.py private-computation-lower-bounds  JOBS=4
+OK CostOfPrivacy.ThreeParties.Densities 4s
+OK CostOfPrivacy.Definitions 5s
+OK CostOfPrivacy.Sampling.Covering 5s
+OK CostOfPrivacy.Counting.Codes 6s
+OK CostOfPrivacy.Statements 6s
+OK CostOfPrivacy.ThreeParties.PrefixFree 6s
+OK CostOfPrivacy.Counting.AlmostAll 7s
+OK CostOfPrivacy.Sampling.Paste 7s
+OK CostOfPrivacy.Sampling.MaxInfo 6s
+OK CostOfPrivacy.ManyMessages.CommonEncoding 5s
+OK CostOfPrivacy.Protocols.OneTimeTable 6s
+OK CostOfPrivacy.Counting.Compression 6s
+OK CostOfPrivacy.Protocols.Masks 4s
+OK CostOfPrivacy.Sampling.Spread 5s
+OK CostOfPrivacy.TwoMessages.Window 7s
+OK CostOfPrivacy.Protocols.WeakPrivacy 6s
+OK CostOfPrivacy.ManyMessages.Description 7s
+OK CostOfPrivacy.Sampling.Transcript 7s
+OK CostOfPrivacy.ThreeParties.Triangles 8s
+OK CostOfPrivacy.Protocols.Beaver 8s
+OK CostOfPrivacy.Sampling.Lists 5s
+OK CostOfPrivacy.ThreeParties.Graph 5s
+OK CostOfPrivacy.ThreeParties.Delta 7s
+OK CostOfPrivacy.ManyMessages.Flips 10s
+OK CostOfPrivacy.TwoMessages.Patches 9s
+OK CostOfPrivacy.Protocols.RandomOTs 7s
+OK CostOfPrivacy.ThreeParties.Scarce 8s
+OK CostOfPrivacy.ThreeParties.FromProtocols 8s
+OK CostOfPrivacy.TwoMessages.FewMessages 7s
+OK CostOfPrivacy.Protocols.Circuits 7s
+OK CostOfPrivacy.ManyParties 9s
+OK CostOfPrivacy.TwoParties 7s
+OK CostOfPrivacy.Protocols.InnerProduct 5s
+OK CostOfPrivacy.ManyMessages 8s
+OK CostOfPrivacy.Protocols.ThreeParties 7s
+OK CostOfPrivacy.TwoMessages 9s
+OK CostOfPrivacy.ThreeParties 6s
+OK CostOfPrivacy.Protocols.Threshold 5s
+OK CostOfPrivacy.Main 5s
+OK CostOfPrivacy.Sanity 6s
+built 70 of 70 modules
+OK Shared.Probability.Definitions 4s
+OK Shared.Probability.Entropy.Definitions 3s
+OK CostOfPrivacy.Definitions 4s
+OK CostOfPrivacy.Statements 3s
+built 4 of 4 modules
+TRUSTED 2 files, 481 lines
+LIBRARY 2 files, 277 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS CostOfPrivacy.two_party_bound : CostOfPrivacy.TwoPartyBound (451 declarations replayed)
+PASS CostOfPrivacy.ot_bound : CostOfPrivacy.OTBound (83 declarations replayed)
+PASS CostOfPrivacy.ot_calls_bound : CostOfPrivacy.OTCallsBound (132 declarations replayed)
+PASS CostOfPrivacy.many_party_bound : CostOfPrivacy.ManyPartyBound (24 declarations replayed)
+PASS CostOfPrivacy.triple_bound : CostOfPrivacy.TripleBound (18 declarations replayed)
+PASS CostOfPrivacy.triple_leading_term : CostOfPrivacy.TripleLeadingTerm (5 declarations replayed)
+PASS CostOfPrivacy.three_party_entropy : CostOfPrivacy.ThreePartyEntropy (209 declarations replayed)
+PASS CostOfPrivacy.three_party_bits : CostOfPrivacy.ThreePartyBits (25 declarations replayed)
+PASS CostOfPrivacy.tailored_correlation_bound : CostOfPrivacy.TailoredCorrelationBound (32 declarations replayed)
+PASS CostOfPrivacy.two_message_bound : CostOfPrivacy.TwoMessageBound (128 declarations replayed)
+PASS CostOfPrivacy.two_message_threshold : CostOfPrivacy.TwoMessageThreshold (31 declarations replayed)
+PASS CostOfPrivacy.many_message_bound : CostOfPrivacy.ManyMessageBound (67 declarations replayed)
+PASS CostOfPrivacy.many_message_total : CostOfPrivacy.ManyMessageTotal (5 declarations replayed)
+PASS CostOfPrivacy.one_bit_inputs_bound : CostOfPrivacy.OneBitInputsBound (4 declarations replayed)
+PASS CostOfPrivacy.perfect_is_weakly_private : CostOfPrivacy.PerfectIsWeaklyPrivate (3 declarations replayed)
+PASS CostOfPrivacy.weak_privacy_many_parties : CostOfPrivacy.WeakPrivacyManyParties (12 declarations replayed)
+PASS CostOfPrivacy.weak_privacy_two_parties : CostOfPrivacy.WeakPrivacyTwoParties (8 declarations replayed)
+PASS CostOfPrivacy.max_info_counts : CostOfPrivacy.MaxInfoCounts (2 declarations replayed)
+PASS CostOfPrivacy.random_ots_implement_calls : CostOfPrivacy.RandomOTsImplementCalls (4 declarations replayed)
+PASS CostOfPrivacy.inner_product_protocol : CostOfPrivacy.InnerProductProtocol (24 declarations replayed)
+PASS CostOfPrivacy.ots_suffice : CostOfPrivacy.OTsSuffice (2 declarations replayed)
+PASS CostOfPrivacy.triples_suffice : CostOfPrivacy.TriplesSuffice (44 declarations replayed)
+PASS CostOfPrivacy.one_triple_per_and : CostOfPrivacy.OneTriplePerAnd (44 declarations replayed)
+PASS CostOfPrivacy.three_parties_suffice : CostOfPrivacy.ThreePartiesSuffice (45 declarations replayed)
+PASS CostOfPrivacy.simultaneous_messages_suffice : CostOfPrivacy.SimultaneousMessagesSuffice (4 declarations replayed)
+PROOF-ONLY CostOfPrivacy.Worth.incompressible [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.worth_exact [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.worth_noisy [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.Protocol.view_paste (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.Protocol.rectangle [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.Protocol.exists_samples [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.covering [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.HybridComputable.twoPartyComputable (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.ThreeParties.triangles_are_scarce [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.ThreeParties.triangles_are_scarce_of_protocol [13 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CostOfPrivacy.ManyMessages.flips [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CostOfPrivacy.ManyMessages.flips_of_private [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.fraction_eq_card (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.almostAll_iff (4 declarations replayed)
+PROOF-ONLY CostOfPrivacy.not_almostAll_false (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.not_almostAll_two_false (1 declarations replayed)
+PROOF-ONLY CostOfPrivacy.and_needs_a_dealer [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY CostOfPrivacy.and_costs_one_ot [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.and_costs_one_call [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CostOfPrivacy.and_costs_one_triple [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.callAnd_computesFor [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY CostOfPrivacy.callAnd_computesShares [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.and_in_each_form [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CostOfPrivacy.tellAlice_refused [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CostOfPrivacy.xor_in_three_bits [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY CostOfPrivacy.signalBySilence_refused [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY CostOfPrivacy.inTheClear_refused [1 declarations outside the trusted modules] (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main bcbc790a9b56bee7 passed

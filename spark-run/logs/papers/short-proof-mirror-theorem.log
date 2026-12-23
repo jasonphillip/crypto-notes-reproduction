@@ -1,0 +1,102 @@
+# 2026-12-23T01:35:10Z  check.py short-proof-mirror-theorem  JOBS=4
+OK Shared.Algebra.Graphs.Forests 3s
+OK MirrorTheory.Greedy.NonnegativeMatrices 3s
+OK MirrorTheory.Greedy.Products 5s
+OK MirrorTheory.Greedy.Process 6s
+OK MirrorTheory.Definitions 4s
+OK Shared.Algebra.Graphs.Cycles 5s
+OK MirrorTheory.Systems.HeadStart 4s
+OK MirrorTheory.Greedy.Influence 4s
+OK MirrorTheory.Systems.Glued 4s
+OK MirrorTheory.Statements 4s
+OK MirrorTheory.RandomSets.OneByOne 4s
+OK MirrorTheory.Greedy.OnePoint 5s
+OK MirrorTheory.Greedy.RepeatedDifferences 5s
+OK MirrorTheory.Lines.Parallel 4s
+OK MirrorTheory.Systems.Rigid 5s
+OK MirrorTheory.Greedy.Forecasts 4s
+OK MirrorTheory.Greedy.Concentration 4s
+OK MirrorTheory.Lines.Estimates 5s
+OK MirrorTheory.Systems.Numbering 5s
+OK MirrorTheory.Systems.Stars 4s
+OK MirrorTheory.Greedy.Trace 5s
+OK MirrorTheory.Constructions.TwoWorlds 4s
+OK MirrorTheory.Systems.Throws 5s
+OK MirrorTheory.Greedy.Balance 4s
+OK MirrorTheory.Lines.Planes 6s
+OK MirrorTheory.Systems.UnionBound 6s
+OK MirrorTheory.Lines.Threshold 5s
+OK MirrorTheory.Greedy.Surplus 4s
+OK MirrorTheory.Lines.Counterexamples 7s
+OK MirrorTheory.RandomSets.Symmetry 5s
+OK MirrorTheory.RandomSets.Disjoint 6s
+OK MirrorTheory.Sanity 10s
+OK MirrorTheory.Systems.LowerBound 6s
+OK MirrorTheory.RandomSets.AvoidingEvents 8s
+OK MirrorTheory.Systems.GluingHelps 6s
+OK MirrorTheory.Systems.MirrorTheorem 7s
+OK MirrorTheory.Systems.Variants 9s
+OK MirrorTheory.Constructions.DaviesMeyerTranscripts 10s
+OK MirrorTheory.Constructions.XorOfPermutation 11s
+OK MirrorTheory.Lines.Range 7s
+OK MirrorTheory.Systems.NonEquations 8s
+OK MirrorTheory.Constructions.EncryptedDaviesMeyer 8s
+OK MirrorTheory 4s
+built 94 of 94 modules
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.Algebra.Graphs.MultigraphDefs 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK MirrorTheory.Definitions 3s
+OK MirrorTheory.Statements 4s
+built 6 of 6 modules
+TRUSTED 2 files, 342 lines
+LIBRARY 4 files, 411 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS MirrorTheory.gluing_helps : MirrorTheory.GluingHelps (776 declarations replayed)
+PASS MirrorTheory.mirror_theorem : MirrorTheory.MirrorTheorem (121 declarations replayed)
+PASS MirrorTheory.usual_form : MirrorTheory.UsualForm (10 declarations replayed)
+PASS MirrorTheory.range_theorem : MirrorTheory.Range (140 declarations replayed)
+PASS MirrorTheory.xor_outputs_are_likely : MirrorTheory.XorOutputsAreLikely (14 declarations replayed)
+PASS MirrorTheory.xor_is_pseudorandom : MirrorTheory.XorIsPseudorandom (136 declarations replayed)
+PASS MirrorTheory.waiting_for_zero_is_best : MirrorTheory.WaitingForZeroIsBest (10 declarations replayed)
+PASS MirrorTheory.random_sets_theorem : MirrorTheory.RandomSetsTheorem (0 declarations replayed)
+PASS MirrorTheory.forbidden_values : MirrorTheory.ForbiddenValues (3 declarations replayed)
+PASS MirrorTheory.birthday_range : MirrorTheory.BirthdayRange (0 declarations replayed)
+PASS MirrorTheory.birthday_range_with_cycles : MirrorTheory.BirthdayRangeWithCycles (0 declarations replayed)
+PASS MirrorTheory.explicit_counterexample : MirrorTheory.ExplicitCounterexample (120 declarations replayed)
+PASS MirrorTheory.counterexamples : MirrorTheory.Counterexamples (0 declarations replayed)
+PASS MirrorTheory.cubes_are_tight : MirrorTheory.CubesAreTight (6 declarations replayed)
+PASS MirrorTheory.cubes_are_necessary : MirrorTheory.CubesAreNecessary (4 declarations replayed)
+PASS MirrorTheory.approximate_range : MirrorTheory.ApproximateRange (10 declarations replayed)
+PASS MirrorTheory.no_linear_condition : MirrorTheory.NoLinearCondition (2 declarations replayed)
+PASS MirrorTheory.small_intersections : MirrorTheory.SmallIntersections (2 declarations replayed)
+PASS MirrorTheory.several_permutations : MirrorTheory.SeveralPermutations (6 declarations replayed)
+PASS MirrorTheory.encrypted_davies_meyer_is_pseudorandom : MirrorTheory.EncryptedDaviesMeyerIsPseudorandom (45 declarations replayed)
+PASS MirrorTheory.random_sets_avoiding_events : MirrorTheory.RandomSetsAvoidingEvents (10 declarations replayed)
+PASS MirrorTheory.non_equations : MirrorTheory.NonEquations (11 declarations replayed)
+PROOF-ONLY MirrorTheory.Greedy.lipschitz_run [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Greedy.concentration [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Greedy.forecasts [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Greedy.sum_loss_eq [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Greedy.total_loss_le [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Greedy.balance [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.RandomSets.Hypotheses.greedy_b [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Glued.Describes.card_solutions [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Throws.hypotheses [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MirrorTheory.System.union_bound (0 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.repeated_equation_not_acyclic (1 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.degenerate_no_solution (2 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.average_is_mean (2 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.rods_meet_hypotheses [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.small_intersections_beyond_cubes (3 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.random_sets_meet_hypotheses (10 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.greedy_process_exists [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.permutation_fails_test (3 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.too_many_forbidden_values (1 declarations replayed)
+PROOF-ONLY MirrorTheory.Sanity.two_permutations_fall_short (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 9cb5d9ef0fb456e0 passed

@@ -1,0 +1,108 @@
+# 2026-12-23T01:33:35Z  check.py merkle-optimal-ideal-cipher  JOBS=4
+OK Shared.Cryptography.Ideal.Protocols 4s
+OK MerkleOptimal.Background.Sums 6s
+OK MerkleOptimal.Definitions 6s
+OK MerkleOptimal.Sequential.FeasibleSequences 11s
+OK MerkleOptimal.Oracles.OnePermutation 7s
+OK MerkleOptimal.Views.Entries 7s
+OK MerkleOptimal.Background.Protocols 8s
+OK MerkleOptimal.Statements 4s
+OK MerkleOptimal.Forward.Weights 6s
+OK MerkleOptimal.Views.Executions 7s
+OK MerkleOptimal.Background.Relabeling 6s
+OK MerkleOptimal.LowerBound.Protocol 7s
+OK MerkleOptimal.LowerBound.HashChain 7s
+OK MerkleOptimal.Oracles.RandomOracle 5s
+OK MerkleOptimal.Views.Cells 6s
+OK MerkleOptimal.Forward.Planting 6s
+OK MerkleOptimal.Views.Phases 6s
+OK MerkleOptimal.Oracles.Permutations 7s
+OK MerkleOptimal.Views.Idealized 8s
+OK MerkleOptimal.LowerBound.Analysis 8s
+OK MerkleOptimal.Oracles.Finishing 8s
+OK MerkleOptimal.Views.OneQueryAtATime 9s
+OK MerkleOptimal.Views.Failure 10s
+OK MerkleOptimal.Sequential.Attack 8s
+OK MerkleOptimal.LowerBound.Cipher 5s
+OK MerkleOptimal.Oracles.Cipher 8s
+OK MerkleOptimal.Views.Estimates 6s
+OK MerkleOptimal.LowerBound.Permutation 5s
+OK MerkleOptimal.Forward.Domination 6s
+OK MerkleOptimal.Batches.Families 5s
+OK MerkleOptimal.Sequential.Moves 7s
+OK MerkleOptimal.Forward.Oracle 7s
+OK MerkleOptimal.Batches.Progress 5s
+OK MerkleOptimal.Sequential.Potential 5s
+OK MerkleOptimal.Batches.Rules 5s
+OK MerkleOptimal.Batches.Cost 4s
+OK MerkleOptimal.Batches.Gain 5s
+OK MerkleOptimal.Batches.Iteration 4s
+OK MerkleOptimal.Batches.Attack 6s
+OK MerkleOptimal.Main 5s
+OK MerkleOptimal.Corollaries 5s
+OK MerkleOptimal.Sanity 4s
+built 67 of 67 modules
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Cryptography.Definitions.OracleProtocols 3s
+OK MerkleOptimal.Definitions 4s
+OK MerkleOptimal.Statements 4s
+built 6 of 6 modules
+TRUSTED 2 files, 251 lines
+LIBRARY 4 files, 400 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS MerkleOptimal.ideal_ciphers : MerkleOptimal.Statements.IdealCiphers (902 declarations replayed)
+PASS MerkleOptimal.usual_ideal_cipher : MerkleOptimal.Statements.UsualIdealCipher (7 declarations replayed)
+PASS MerkleOptimal.random_oracles : MerkleOptimal.Statements.RandomOracles (30 declarations replayed)
+PASS MerkleOptimal.usual_random_oracle : MerkleOptimal.Statements.UsualRandomOracle (8 declarations replayed)
+PASS MerkleOptimal.barak_mahmoody : MerkleOptimal.Statements.BarakMahmoody (3 declarations replayed)
+PASS MerkleOptimal.lower_bound : MerkleOptimal.Statements.LowerBound (108 declarations replayed)
+PASS MerkleOptimal.lower_bound_for_ciphers : MerkleOptimal.Statements.LowerBoundForCiphers (10 declarations replayed)
+PASS MerkleOptimal.tight_for_small_loss : MerkleOptimal.Statements.TightForSmallLoss (3 declarations replayed)
+PASS MerkleOptimal.few_batches : MerkleOptimal.Statements.FewBatches (194 declarations replayed)
+PASS MerkleOptimal.few_batches_for_ciphers : MerkleOptimal.Statements.FewBatchesForCiphers (9 declarations replayed)
+PASS MerkleOptimal.few_batches_for_any_loss : MerkleOptimal.Statements.FewBatchesForAnyLoss (5 declarations replayed)
+PASS MerkleOptimal.batches_are_needed : MerkleOptimal.Statements.BatchesAreNeeded (32 declarations replayed)
+PASS MerkleOptimal.large_permutations : MerkleOptimal.Statements.LargePermutations (116 declarations replayed)
+PASS MerkleOptimal.one_permutation_per_length : MerkleOptimal.Statements.OnePermutationPerLength (6 declarations replayed)
+PASS MerkleOptimal.one_way_permutation : MerkleOptimal.Statements.OneWayPermutation (8 declarations replayed)
+PASS MerkleOptimal.one_permutation_of_any_size : MerkleOptimal.Statements.OnePermutationOfAnySize (4 declarations replayed)
+PASS MerkleOptimal.alices_secret_too : MerkleOptimal.Statements.AlicesSecretToo (14 declarations replayed)
+PASS MerkleOptimal.batches_are_queries : MerkleOptimal.Statements.BatchesAreQueries (5 declarations replayed)
+PROOF-ONLY MerkleOptimal.one_query_at_a_time [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Execution.cut_and_paste [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Cell.mem_withViews_iff [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Cell.comparison_with_marginals [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Cell.near_product [70 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.sandwich [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Sandwich.two_sided_bound [70 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Sandwich.first_failure_le [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.cipherOracle.atLeastIndependent [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.cipherOracle.overlapBoundsCorrelation [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Sandwich.heavy_query [78 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Sandwich.time_step [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Sandwich.output [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Sandwich.potential [104 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.fixed_threshold [15 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerkleOptimal.rising_threshold [15 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerkleOptimal.short_for_large_loss [15 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerkleOptimal.feasible_sequence [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Family.rarely_not_ok [99 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Family.sum_cost_le [102 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Stepwise.Family.le_sum_gain [112 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Planting.sum_Ω_le [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.Planting.Γ_le_Ω [74 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.forwardOracle.planted_collisions [80 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerkleOptimal.cipher_eq_pi (13 declarations replayed)
+PROOF-ONLY MerkleOptimal.forwardOnly_eq_pi (1 declarations replayed)
+PROOF-ONLY MerkleOptimal.queries_are_batches (4 declarations replayed)
+PROOF-ONLY MerkleOptimal.coins_do_not_help (2 declarations replayed)
+PROOF-ONLY MerkleOptimal.cipher_unbroken (3 declarations replayed)
+PROOF-ONLY MerkleOptimal.forwardOnly_unbroken (5 declarations replayed)
+PROOF-ONLY MerkleOptimal.oneWay_unbroken (62 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main e1944452dd6ffa03 passed

@@ -1,0 +1,59 @@
+# lean exit status 0
+# theorems asked: 6
+'LpnObfuscation.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnObfuscation.MainTheorem : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ C,
+        (Cryptography.Subexponentially fun D => (Cryptography.lpn D (D ^ C) (↑D ^ (-δ))).DecisionHard) →
+          Cryptography.ObfuscationExists (Cryptography.AtSize fun x => 2 ^ x)
+'LpnObfuscation.quantum_main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnObfuscation.QuantumMainTheorem : Prop :=
+∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (δ : ℝ),
+      0 < δ →
+        δ < 1 →
+          ∃ C,
+            (Cryptography.Subexponentially fun D =>
+                LpnObfuscation.QuantumHard gates advice (Cryptography.lpn D (D ^ C) (↑D ^ (-δ)))) →
+              Shared.Quantum.QObfuscationExists gates advice (Cryptography.AtSize fun x => 2 ^ x)
+'LpnObfuscation.encryption_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnObfuscation.EncryptionTheorem : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ C,
+        (Cryptography.Polynomially fun D => (Cryptography.lpn D (D ^ C) (↑D ^ (-δ))).DecisionHard) →
+          Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'LpnObfuscation.constant_rate_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnObfuscation.ConstantRateTheorem : Prop :=
+∃ A,
+  ∀ (μ : ℝ),
+    0 ≤ μ →
+      μ < 1 / 2 →
+        have problem := fun D => Cryptography.lpn D (LpnObfuscation.quasiPolynomial A D) μ;
+        ((Cryptography.Subexponentially fun D => (problem D).DecisionHard) →
+            LpnObfuscation.ObfuscationExistsIn (LpnObfuscation.quasiPolynomial A)
+              (Cryptography.AtSize fun x => 2 ^ x)) ∧
+          (∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+              Shared.Quantum.IsGateSet gates →
+                (Cryptography.Subexponentially fun D => LpnObfuscation.QuantumHard gates advice (problem D)) →
+                  LpnObfuscation.QObfuscationExistsIn gates advice (LpnObfuscation.quasiPolynomial A)
+                    (Cryptography.AtSize fun x => 2 ^ x)) ∧
+            ((Cryptography.AtSize (LpnObfuscation.quasiPolynomial (A + 1)) fun D => (problem D).DecisionHard) →
+              Cryptography.CCAEncryptionExists Cryptography.Polynomially)
+'LpnObfuscation.low_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnObfuscation.LowRate : Prop :=
+∀ (V : LpnObfuscation.Attackers),
+  ∀ q ≥ 1,
+    ∀ᶠ (C : ℕ) in Filter.atTop,
+      ∀ (μ : ℕ → ℝ),
+        (∀ ζ ≥ 2, 0 ≤ μ ζ ∧ μ ζ ≤ 1 / 2 ^ ζ) →
+          have Hard := fun ζ => V.LpnHard (2 ^ (q * ζ)) (2 ^ (C * ζ)) (μ ζ);
+          ((∀ (i : ℕ), ∀ᶠ (ζ : ℕ) in Filter.atTop, Hard ζ (i * ζ)) → V.PolynomialConclusions) ∧
+            ∀ r ≥ 1, (∀ᶠ (ζ : ℕ) in Filter.atTop, Hard ζ (2 ^ (ζ / r))) → V.SubexponentialConclusions
+'LpnObfuscation.constant_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnObfuscation.ConstantRate : Prop :=
+∃ A, 0 < A ∧ LpnObfuscation.OneDimension A ∧ ∀ (μ : ℝ), 0 ≤ μ → μ < 1 / 2 → LpnObfuscation.AllDimensions A μ

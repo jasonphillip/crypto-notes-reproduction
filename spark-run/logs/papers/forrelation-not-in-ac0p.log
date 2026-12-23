@@ -1,0 +1,154 @@
+# 2026-12-23T01:40:05Z  check.py forrelation-not-in-ac0p  JOBS=4
+OK Forrelation.Background.Averaging 4s
+OK Shared.LinearAlgebra.Vandermonde 4s
+OK Forrelation.Background.Dimension 4s
+OK Forrelation.Background.Subcubes 4s
+OK Forrelation.Pairs.Operators 5s
+OK Shared.Quantum.Programs.Register 5s
+OK Shared.Quantum.Programs.Model 6s
+OK Forrelation.Pairs.Overlaps 7s
+OK Shared.Quantum.Programs.Wiring 7s
+OK Forrelation.Background.Multiplication 8s
+OK Forrelation.Pairs.Minors 10s
+OK Forrelation.Pairs.GeneratingFunction 8s
+OK Shared.Quantum.Programs.Padding 8s
+OK Forrelation.Definitions 11s
+OK Forrelation.Projections.Tents 18s
+OK Forrelation.Projections.Matrices 18s
+OK Forrelation.Pairs.OneState 12s
+OK Shared.Quantum.Programs.Realizes 7s
+OK Forrelation.Pairs 4s
+OK Forrelation.Projections.GradedPieces 8s
+OK Forrelation.Score.HilbertFunction 8s
+OK Shared.Quantum.Programs.Runs 4s
+OK Forrelation.Projections.Images 7s
+OK Forrelation.Statements 15s
+OK Forrelation.Projections.Cutting 8s
+OK Shared.Probability.Gaussian.Interpolation 14s
+OK Forrelation.Score.Surplus 9s
+OK Shared.Quantum.Programs.Recodes 10s
+OK Forrelation.Projections.Frullani 36s
+OK Forrelation.Background.Interpolation 11s
+OK Shared.Quantum.Programs.Reads 14s
+OK Forrelation.Fooling.BiasedBits 5s
+OK Forrelation.Score.TwoBits 13s
+OK Forrelation.Projections.Effects 13s
+OK Forrelation.Fooling.Correlation 7s
+OK Forrelation.Background.Hadamard 5s
+OK Shared.Quantum.Programs.Reversible 9s
+OK Forrelation.Projections.Scales 8s
+OK Forrelation.Fooling.Rounding 6s
+OK Forrelation.Score 9s
+OK Shared.Quantum.Programs.Reflection 11s
+OK Forrelation.Projections 10s
+OK Forrelation.Fooling 8s
+OK Forrelation.LowerBounds.Coefficients 8s
+OK Shared.Quantum.Circuits.Uniform 7s
+OK Forrelation.LowerBounds.ProbabilisticDegree 8s
+OK Forrelation.Oracle.Machines 9s
+OK Forrelation.LowerBounds.Advantage 6s
+OK Forrelation.Quantum 8s
+OK Forrelation.Oracle.Classes 7s
+OK Forrelation.Oracle.Repetition 9s
+OK Forrelation.LowerBounds 8s
+OK Forrelation.Oracle.Tables 5s
+OK Forrelation.Oracle.Randomness 7s
+OK Forrelation.Score.OneBit 6s
+OK Forrelation.Oracle.QuantumCircuit 5s
+OK Forrelation.Pairs.UnorderedOverlaps 7s
+OK Forrelation.Oracle.Diagonalization 4s
+OK Forrelation.Sanity.Problem 5s
+OK Forrelation.Oracle 5s
+OK Forrelation.Sanity.Hierarchy 4s
+OK Forrelation 3s
+built 232 of 232 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Quantum.Definitions.States 5s
+OK Shared.Probability.Fourier.Definitions 4s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Cryptography.Definitions.Attackers 6s
+OK Shared.Quantum.Definitions.Mixed 6s
+OK Shared.Quantum.Definitions.Circuits 7s
+OK Shared.Complexity.Definitions.Classes 6s
+OK Shared.Cryptography.Definitions.Algorithms 6s
+OK Shared.Quantum.Definitions.Adversaries 6s
+OK Shared.Quantum.Definitions.Queries 8s
+OK Shared.Complexity.Definitions.Promise 6s
+OK Shared.Algebra.MvPolynomial.Defs 5s
+OK Shared.Quantum.Definitions.Efficient 6s
+OK Forrelation.Definitions 5s
+OK Forrelation.Statements 5s
+built 23 of 23 modules
+TRUSTED 2 files, 199 lines
+LIBRARY 21 files, 1959 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS Forrelation.one_query : Forrelation.OneQuery (277 declarations replayed)
+PASS Forrelation.constant_queries : Forrelation.ConstantQueries (233 declarations replayed)
+PASS Forrelation.circuit_lower_bound : Forrelation.CircuitLowerBound (1232 declarations replayed)
+PASS Forrelation.exponential_size : Forrelation.ExponentialSize (69 declarations replayed)
+PASS Forrelation.oracle_separation : Forrelation.OracleSeparation (1110 declarations replayed)
+PASS Forrelation.oracle_separation_randomized : Forrelation.OracleSeparationRandomized (35 declarations replayed)
+PASS Forrelation.oracle_separation_stacked : Forrelation.OracleSeparationStacked (5 declarations replayed)
+PASS Forrelation.degree_over_every_field : Forrelation.DegreeOverEveryField (147 declarations replayed)
+PASS Forrelation.degree_modulo_prime : Forrelation.DegreeModuloPrime (2 declarations replayed)
+PASS Forrelation.forrelated_distribution : Forrelation.ForrelatedDistribution (7 declarations replayed)
+PASS Forrelation.surplus_is_small : Forrelation.SurplusIsSmall (8 declarations replayed)
+PASS Forrelation.fixing_a_bit_costs : Forrelation.FixingABitCosts (4 declarations replayed)
+PASS Forrelation.level_one_bound : Forrelation.LevelOneBound (5 declarations replayed)
+PASS Forrelation.level_two_bound : Forrelation.LevelTwoBound (0 declarations replayed)
+PASS Forrelation.level_two_bound_for_projections : Forrelation.LevelTwoBoundForProjections (0 declarations replayed)
+PROOF-ONLY Forrelation.Triangular.dim_W [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Triangular.dim_M [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Triangular.dim_W_inf_W [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Triangular.dim_M_inf_M [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Triangular.loss_eq [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.unordered_overlap_le [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY Forrelation.total_overlap_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Profile.hasDerivAt_gen [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.levelTwoWithin_accepts [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.biasedMean_sub_multilinear [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.sum_abs_biasedMean_difference_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.lt_ex_forr [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.le_pr_forrelated_yes [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.pr_unif_not_no (0 declarations replayed)
+PROOF-ONLY Forrelation.hasDerivAt_integral_blend [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.LevelTwoWithin.fooled [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.advantage_polynomial_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.advantage_boolean_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Complexity.InSizeDepth.razborov_smolensky [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.probDegreeLE_of_circuit (0 declarations replayed)
+PROOF-ONLY Forrelation.advantage_circuit_le [10 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY Forrelation.Averaging.total_sigma_le [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Averaging.total_tau_le [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Averaging.total_kappa_le [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Projections.Admissible.abs_coeff_piece_le [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Projections.LowDegreeProjection.ψ_one [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Projections.LowDegreeProjection.effect_stage_zero [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Projections.LowDegreeProjection.ψ_sub_ψ [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.Projections.value_le_average [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Forrelation.forr_normalized (1 declarations replayed)
+PROOF-ONLY Forrelation.both_answers_occur (2 declarations replayed)
+PROOF-ONLY Forrelation.standard_gates (3 declarations replayed)
+PROOF-ONLY Forrelation.exists_circuit (2 declarations replayed)
+PROOF-ONLY Forrelation.exists_probDegreeLE (43 declarations replayed)
+PROOF-ONLY Forrelation.levelL1_unbounded (9 declarations replayed)
+PROOF-ONLY Forrelation.score_one_bit (1 declarations replayed)
+PROOF-ONLY Forrelation.modPH_of_mem_alternating (300 declarations replayed)
+PROOF-ONLY Forrelation.modPH_count (3 declarations replayed)
+PROOF-ONLY Forrelation.self_mem_BPPWith (2 declarations replayed)
+PROOF-ONLY Forrelation.mem_BPPWith_of_inBP [29 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY Forrelation.BPP_subset_BPPWith (31 declarations replayed)
+PROOF-ONLY Forrelation.isUnitary_languageGate (0 declarations replayed)
+PROOF-ONLY Forrelation.raz_tal (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main bf190c24f3a84f92 passed

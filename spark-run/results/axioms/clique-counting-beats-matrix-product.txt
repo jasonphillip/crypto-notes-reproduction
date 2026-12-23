@@ -1,0 +1,59 @@
+# lean exit status 0
+# theorems asked: 11
+'CliqueCounting.faster_than_one_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.FasterThanOneProduct : Prop :=
+2 < CliqueCounting.ω → ∃ ε, 0 < ε ∧ ∀ (K : ℕ), 2 ≤ K → CliqueCounting.CountsCliques (3 * K) (↑K * CliqueCounting.ω - ε)
+'CliqueCounting.saving_grows_linearly' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.SavingGrowsLinearly : Prop :=
+2 < CliqueCounting.ω → ∃ c < CliqueCounting.ω / 3, ∀ᶠ (k : ℕ) in Filter.atTop, CliqueCounting.CountsCliques k (c * ↑k)
+'CliqueCounting.hypothesis_needs_omega_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.HypothesisNeedsOmegaTwo : Prop :=
+(∀ (K : ℕ), 2 ≤ K → CliqueCounting.CliqueHypothesis (3 * K) → CliqueCounting.ω = 2) ∧
+  (CliqueCounting.WeakCliqueHypothesis → CliqueCounting.ω = 2)
+'CliqueCounting.any_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.AnyField : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    ∃ ε,
+      0 < ε ∧
+        ∀ (K : ℕ),
+          2 ≤ K →
+            ∀ (τ : ℝ),
+              2 + γ ≤ τ →
+                ∀ (F : Type) [inst : Field F],
+                  CliqueCounting.MultipliesMatrices F τ → CliqueCounting.SumsCliques F (3 * K) (↑K * τ - ε)
+'CliqueCounting.below_field_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.BelowFieldExponent : Prop :=
+∀ (F : Type) [inst : Field F],
+  2 < Shared.matMulExponent F →
+    ∃ ε, 0 < ε ∧ ∀ (K : ℕ), 2 ≤ K → CliqueCounting.SumsCliques F (3 * K) (↑K * Shared.matMulExponent F - ε)
+'CliqueCounting.black_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.BlackBox : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    ∃ ε,
+      0 < ε ∧
+        ∀ (K : ℕ),
+          2 ≤ K →
+            ∃ s calls,
+              (∀ (n : ℕ), CliqueCounting.ReducesToProducts (3 * K) n (s n) (calls n)) ∧
+                ∀ (τ : ℝ),
+                  2 + γ ≤ τ →
+                    CliqueCounting.IsBigOPow (fun n => ↑(s n) + (List.map (fun N => ↑N ^ τ) (calls n)).sum) (↑K * τ - ε)
+'CliqueCounting.no_saving_for_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.NoSavingForTriangles : Prop :=
+∀ (α : ℝ), CliqueCounting.SumsCliques ℚ 3 α → CliqueCounting.ω ≤ α
+'CliqueCounting.cliqueSum_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.CliqueSumCounts : Prop :=
+∀ (k n : ℕ) (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj],
+  (CliqueCounting.cliqueSum fun p => SimpleGraph.adjMatrix ℤ G p.1.2 p.2.2) = ↑k.factorial * ↑(G.cliqueFinset k).card
+'CliqueCounting.nesetril_poljak' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.NesetrilPoljak : Prop :=
+∀ (K : ℕ), 1 ≤ K → ∀ (α : ℝ), ↑K * CliqueCounting.ω < α → CliqueCounting.CountsCliques (3 * K) α
+'CliqueCounting.detection_is_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.DetectionIsQuadratic : Prop :=
+∀ (k : ℕ), 2 ≤ k → ∀ (α : ℝ), CliqueCounting.DetectsCliques k α → 2 ≤ α
+'CliqueCounting.exponent_by_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueCounting.ExponentByCircuits : Prop :=
+(∀ (F : Type) [inst : Field F] (τ : ℝ), Shared.matMulExponent F < τ → CliqueCounting.MultipliesMatrices F τ) ∧
+  IsGLB {τ | CliqueCounting.MultipliesMatrices ℚ τ} CliqueCounting.ω

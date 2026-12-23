@@ -1,0 +1,131 @@
+# lean exit status 0
+# theorems asked: 15
+'PartitionRank.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.Main : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (V : Fin k → Type) [inst_2 : (i : Fin k) → AddCommGroup (V i)]
+    [inst_3 : (i : Fin k) → Module K (V i)] [inst_4 : (i : Fin k) → Fintype (V i)] (T : MultilinearMap K V K),
+    ↑(PartitionRank.prank T) ≤ PartitionRank.constant k * PartitionRank.arank T
+'PartitionRank.main_large_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.MainLargeField : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (V : Fin k → Type) [inst_2 : (i : Fin k) → AddCommGroup (V i)]
+    [inst_3 : (i : Fin k) → Module K (V i)] [inst_4 : (i : Fin k) → Fintype (V i)] (T : MultilinearMap K V K),
+    4 ^ k ^ 2 ≤ Fintype.card K → ↑(PartitionRank.prank T) ≤ ↑k * 2 ^ (k + 1) * PartitionRank.arank T
+'PartitionRank.biased_forms_are_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.BiasedFormsAreShortSums : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (V : Fin k → Type) [inst_2 : (i : Fin k) → AddCommGroup (V i)]
+    [inst_3 : (i : Fin k) → Module K (V i)] [inst_4 : (i : Fin k) → Fintype (V i)] (T : MultilinearMap K V K)
+    (χ : AddChar K ℂ),
+    χ ≠ 1 →
+      ∀ (r : ℝ),
+        ↑(Fintype.card K) ^ (-r) ≤ ‖Finset.univ.expect fun x => χ (T x)‖ →
+          ∃ m, ↑m ≤ PartitionRank.constant k * r ∧ PartitionRank.IsSumOfProducts (⇑T) m
+'PartitionRank.exponential_constant_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.ExponentialConstantSuffices : Prop :=
+∃ A,
+  ∀ k ≥ 2,
+    ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (V : Fin k → Type) [inst_2 : (i : Fin k) → AddCommGroup (V i)]
+      [inst_3 : (i : Fin k) → Module K (V i)] [inst_4 : (i : Fin k) → Fintype (V i)] (T : MultilinearMap K V K),
+      ↑(PartitionRank.prank T) ≤ 2 ^ (A * k) * PartitionRank.arank T
+'PartitionRank.analytic_rank_le_partition_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.AnalyticRankLePartitionRank : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (V : Fin k → Type) [inst_2 : (i : Fin k) → AddCommGroup (V i)]
+    [inst_3 : (i : Fin k) → Module K (V i)] [inst_4 : (i : Fin k) → Fintype (V i)] (T : MultilinearMap K V K),
+    PartitionRank.arank T ≤ ↑(PartitionRank.prank T)
+'PartitionRank.partition_rank_is_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.PartitionRankIsAttained : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [Fintype K] (V : Fin k → Type) [inst_2 : (i : Fin k) → AddCommGroup (V i)]
+    [inst_3 : (i : Fin k) → Module K (V i)] [(i : Fin k) → Fintype (V i)] (T : MultilinearMap K V K),
+    IsLeast {m | PartitionRank.IsSumOfProducts (⇑T) m} (PartitionRank.prank T)
+'PartitionRank.bias_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.BiasFormulas : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (V : Fin k → Type) [inst_2 : (i : Fin k) → AddCommGroup (V i)]
+    [inst_3 : (i : Fin k) → Module K (V i)] [inst_4 : (i : Fin k) → Fintype (V i)] (T : MultilinearMap K V K),
+    PartitionRank.bias T = ↑(Fintype.card K) ^ (-PartitionRank.arank T) ∧
+      (∀ (χ : AddChar K ℂ), χ ≠ 1 → ↑(PartitionRank.bias T) = Finset.univ.expect fun x => χ (T x)) ∧
+        ∀ (i : Fin k), PartitionRank.bias T = ↑{x | ∀ (v : V i), T (Function.update x i v) = 0}.dens
+'PartitionRank.bilinear_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.BilinearRanks : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : Fintype K] (n : Fin 2 → ℕ) (M : Matrix (Fin (n 0)) (Fin (n 1)) K)
+  (T : MultilinearMap K (fun i => Fin (n i) → K) K),
+  (∀ (x : (i : Fin 2) → Fin (n i) → K), T x = x 0 ⬝ᵥ M.mulVec (x 1)) →
+    PartitionRank.prank T = M.rank ∧ PartitionRank.arank T = ↑M.rank
+'PartitionRank.direct_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.DirectSums : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [Fintype K] (m : ℕ) (V : Fin m → Fin k → Type)
+    [inst_2 : (j : Fin m) → (i : Fin k) → AddCommGroup (V j i)] [inst_3 : (j : Fin m) → (i : Fin k) → Module K (V j i)]
+    [(j : Fin m) → (i : Fin k) → Fintype (V j i)] (T : (j : Fin m) → MultilinearMap K (V j) K),
+    (∑ j, ↑(PartitionRank.prank (T j))) / PartitionRank.constant k ≤ ↑(PartitionRank.prank (PartitionRank.directSum T))
+'PartitionRank.gowers_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.GowersFormulas : Prop :=
+∀ k ≥ 1,
+  ∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G],
+    (∀ (f : G → ℂ),
+        ↑(PartitionRank.gowersNorm k f ^ 2 ^ k) =
+          Finset.univ.expect fun x =>
+            Finset.univ.expect fun y => ∏ ω, (⇑(starRingEnd ℂ))^[∑ i, ↑(ω i)] (f (x + ∑ i, ↑(ω i) • y i))) ∧
+      ∀ (K : Type) [inst_2 : Field K] [Fintype K] (χ : AddChar K ℂ) (P : G → K),
+        ↑((PartitionRank.gowersNorm k fun x => χ (P x)) ^ 2 ^ k) =
+          Finset.univ.expect fun x => Finset.univ.expect fun y => χ (List.foldr fwdDiff P (List.ofFn y) x)
+'PartitionRank.inverse_theorem_for_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.InverseTheoremForPhases : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K],
+    k < ringChar K →
+      ∀ (χ : AddChar K ℂ),
+        χ ≠ 1 →
+          ∀ (n : ℕ) (P : MvPolynomial (Fin n) K),
+            P.totalDegree ≤ k →
+              have δ := (PartitionRank.gowersNorm k fun x => χ ((MvPolynomial.eval x) P)) ^ 2 ^ k;
+              0 < δ ∧
+                (∃ m,
+                    ↑m ≤ PartitionRank.constant k * Real.logb (↑(Fintype.card K)) (1 / δ) ∧
+                      PartitionRank.IsSumOfLowerProducts k ((MvPolynomial.homogeneousComponent k) P) m) ∧
+                  ∃ P',
+                    P'.totalDegree < k ∧
+                      δ ^ PartitionRank.constant k ≤
+                        ‖Finset.univ.expect fun x => χ ((MvPolynomial.eval x) P - (MvPolynomial.eval x) P')‖
+'PartitionRank.biased_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.BiasedPolynomials : Prop :=
+∀ k ≥ 2,
+  ∀ (K : Type) [inst : Field K] [inst_1 : Fintype K],
+    k < ringChar K →
+      ∀ (χ : AddChar K ℂ),
+        χ ≠ 1 →
+          ∀ (n : ℕ) (P : MvPolynomial (Fin n) K),
+            P.totalDegree ≤ k →
+              ∀ (r : ℝ),
+                ↑(Fintype.card K) ^ (-r) ≤ ‖Finset.univ.expect fun x => χ ((MvPolynomial.eval x) P)‖ →
+                  ∃ m,
+                    ↑m ≤ 2 ^ k * PartitionRank.constant k * r ∧
+                      PartitionRank.IsSumOfLowerProducts k ((MvPolynomial.homogeneousComponent k) P) m
+'PartitionRank.peeling_a_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.PeelingAMatrix : Prop :=
+∀ (K : Type) [inst : Field K] (n : Fin 3 → ℕ) (r : ℕ) (L : (Fin (n 1) → K) →ₗ[K] Matrix (Fin (n 0)) (Fin (n 2)) K),
+  (∀ (y : Fin (n 1) → K), (L y).rank ≤ r) →
+    (∃ Z X,
+        n 0 ≤ Module.finrank K ↥Z + 2 * r ∧
+          n 2 ≤ Module.finrank K ↥X + 2 * r ∧ ∀ z ∈ Z, ∀ (y : Fin (n 1) → K), ∀ x ∈ X, z ⬝ᵥ (L y).mulVec x = 0) ∧
+      ∃ m ≤ 4 * r, PartitionRank.IsSumOfProducts (fun x => x 0 ⬝ᵥ (L (x 1)).mulVec (x 2)) m
+'PartitionRank.constant_is_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.ConstantIsExponential : Prop :=
+∀ k ≥ 2,
+  ∃ T,
+    (∀ (x : Fin k → ZMod 2), T x = ∏ i, x i) ∧
+      PartitionRank.prank T = 1 ∧
+        PartitionRank.bias T = 1 - 2 / 2 ^ k ∧
+          PartitionRank.arank T ≤ 4 / 2 ^ k ∧
+            ∀ (C : ℝ), ↑(PartitionRank.prank T) ≤ C * PartitionRank.arank T → 2 ^ k / 4 ≤ C
+'PartitionRank.exponential_at_every_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PartitionRank.ExponentialAtEveryRank : Prop :=
+∀ k ≥ 2,
+  ∀ (m : ℕ),
+    ∃ T,
+      (∀ (x : Fin k → Fin m → ZMod 2), T x = ∑ j, ∏ i, x i j) ∧
+        PartitionRank.prank T = m ∧ PartitionRank.arank T ≤ ↑m * (4 / 2 ^ k)

@@ -1,0 +1,101 @@
+# 2026-12-23T01:35:30Z  check.py partition-rank-vs-analytic-rank  JOBS=4
+OK PartitionRank.Background.ShortSums 4s
+OK PartitionRank.Background.FieldSize 4s
+OK PartitionRank.Multilinear.Basic 5s
+OK PartitionRank.Taylor.Jets 6s
+OK PartitionRank.Background.Sampling 4s
+OK PartitionRank.Multilinear.Multiaffine 5s
+OK PartitionRank.Halving.Degrees 5s
+OK PartitionRank.Solutions.Interpolation 6s
+OK PartitionRank.Background.Entropy 5s
+OK PartitionRank.Definitions 4s
+OK PartitionRank.Multilinear.Zeros 5s
+OK PartitionRank.Background.Uniform 3s
+OK PartitionRank.Solutions.BoundedDegree 7s
+OK PartitionRank.Statements 5s
+OK PartitionRank.Multilinear.Maps 7s
+OK PartitionRank.Forms.Bias 6s
+OK PartitionRank.Taylor.Derivatives 5s
+OK PartitionRank.Consequences.Gowers 7s
+OK PartitionRank.Forms.Products 5s
+OK PartitionRank.Multilinear.Tensors 6s
+OK PartitionRank.Taylor.InverseFunction 6s
+OK PartitionRank.Forms.AsMaps 5s
+OK PartitionRank.Halving.Family 6s
+OK PartitionRank.Examples.Peeling 8s
+OK PartitionRank.Halving.EnlargedSystem 4s
+OK PartitionRank.Taylor.Decomposition 7s
+OK PartitionRank.Finish.Extension 7s
+OK PartitionRank.Halving.Construction 7s
+OK PartitionRank.Halving.Ranks 5s
+OK PartitionRank.Halving.Defect 5s
+OK PartitionRank.Examples.Ranks 6s
+OK PartitionRank.Consequences.Polarization 11s
+OK PartitionRank.Halving 8s
+OK PartitionRank.Finish.Repeat 4s
+OK PartitionRank.Finish.Multiplication 9s
+OK PartitionRank.Main 3s
+OK PartitionRank.Consequences.Phases 4s
+OK PartitionRank.Consequences.DirectSums 5s
+OK PartitionRank.Sanity 5s
+OK PartitionRank.Examples.Diagonal 6s
+OK PartitionRank 5s
+built 84 of 84 modules
+OK PartitionRank.Definitions 2s
+OK PartitionRank.Statements 3s
+built 2 of 2 modules
+TRUSTED 2 files, 227 lines
+LIBRARY 0 files, 0 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS PartitionRank.main : PartitionRank.Main (755 declarations replayed)
+PASS PartitionRank.main_large_field : PartitionRank.MainLargeField (2 declarations replayed)
+PASS PartitionRank.biased_forms_are_short_sums : PartitionRank.BiasedFormsAreShortSums (12 declarations replayed)
+PASS PartitionRank.exponential_constant_suffices : PartitionRank.ExponentialConstantSuffices (25 declarations replayed)
+PASS PartitionRank.analytic_rank_le_partition_rank : PartitionRank.AnalyticRankLePartitionRank (12 declarations replayed)
+PASS PartitionRank.partition_rank_is_attained : PartitionRank.PartitionRankIsAttained (0 declarations replayed)
+PASS PartitionRank.bias_formulas : PartitionRank.BiasFormulas (2 declarations replayed)
+PASS PartitionRank.bilinear_ranks : PartitionRank.BilinearRanks (25 declarations replayed)
+PASS PartitionRank.direct_sums : PartitionRank.DirectSums (6 declarations replayed)
+PASS PartitionRank.gowers_formulas : PartitionRank.GowersFormulas (27 declarations replayed)
+PASS PartitionRank.inverse_theorem_for_phases : PartitionRank.InverseTheoremForPhases (88 declarations replayed)
+PASS PartitionRank.biased_polynomials : PartitionRank.BiasedPolynomials (3 declarations replayed)
+PASS PartitionRank.peeling_a_matrix : PartitionRank.PeelingAMatrix (42 declarations replayed)
+PASS PartitionRank.constant_is_exponential : PartitionRank.ConstantIsExponential (6 declarations replayed)
+PASS PartitionRank.exponential_at_every_rank : PartitionRank.ExponentialAtEveryRank (10 declarations replayed)
+PROOF-ONLY PartitionRank.Map.IsRestriction.prank_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Map.IsRestriction.arank_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.pr_zero_le_pr_leadingPart_zero [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.arank_curryRight [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.prank_le_prank_curryRight [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.taylor_decomposition [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.solutions_nearly_fill [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.exists_isFamily [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.IsFamily.stepRank_le [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Tensor.isRestriction_derivative [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Tensor.sum_rank_system_le [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.IsFamily.excess_add_defect_le [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.halving [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Map.prank_le_of_large [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Tensor.arank_baseChange_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Tensor.prank_le_baseChange [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Tensor.mul_arank_baseChange_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Multiplies.of_basis [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Multiplies.interpolate [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Multiplies.groups [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Multiplies.of_card_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Multiplies.exponential [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Map.prank_le_two_pow_mul_arank [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.Map.exists_tensor [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.card_le_of_diagonal [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PartitionRank.card_mul_rank_corner_le (0 declarations replayed)
+PROOF-ONLY PartitionRank.exists_character (0 declarations replayed)
+PROOF-ONLY PartitionRank.Sanity.isSumOfProducts_iff_array (3 declarations replayed)
+PROOF-ONLY PartitionRank.Sanity.two_inner_products (1 declarations replayed)
+PROOF-ONLY PartitionRank.Sanity.no_trivial_split (1 declarations replayed)
+PROOF-ONLY PartitionRank.Sanity.sum_of_two_squares (2 declarations replayed)
+PROOF-ONLY PartitionRank.Sanity.gowersNorm_two_squares (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all 725d746e1f5396f3 passed

@@ -1,0 +1,101 @@
+# 2026-12-23T01:37:10Z  check.py functions-harder-than-permutations  JOBS=4
+OK FunctionInversion.Definitions 3s
+OK FunctionInversion.Background.Powers 3s
+OK FunctionInversion.Background.Probability 4s
+OK FunctionInversion.Parameters 5s
+OK FunctionInversion.Statements 4s
+OK FunctionInversion.Trees.Adaptive 4s
+OK FunctionInversion.Reduction.Found 4s
+OK FunctionInversion.Selection.Weights 5s
+OK FunctionInversion.Reduction.ShallowSearch 3s
+OK FunctionInversion.Trees 3s
+OK FunctionInversion.Trees.Information 3s
+OK FunctionInversion.Background.Inverters 3s
+OK FunctionInversion.Admissible 3s
+OK FunctionInversion.Intersections.Collisions 3s
+OK FunctionInversion.Reduction.Restriction 5s
+OK FunctionInversion.Reduction.Blocks 4s
+OK FunctionInversion.Locations 5s
+OK FunctionInversion.Selection.Truncation 4s
+OK FunctionInversion.Reduction.Popular 4s
+OK FunctionInversion.Permutations.LowerBound 6s
+OK FunctionInversion.Intersections.Configurations 5s
+OK FunctionInversion.Selection.Trials 5s
+OK FunctionInversion.Reduction 5s
+OK FunctionInversion.Permutations.UpperBound 4s
+OK FunctionInversion.Intersections.LightRuns 4s
+OK FunctionInversion.Verifier.Tests 5s
+OK FunctionInversion.Selection.Process 5s
+OK FunctionInversion.Intersections.Merging 7s
+OK FunctionInversion.Verifier.Rounds 5s
+OK FunctionInversion.Intersections.Following 3s
+OK FunctionInversion.Selection 5s
+OK FunctionInversion.Verifier.Soundness 4s
+OK FunctionInversion.Verifier.Overlap 5s
+OK FunctionInversion.Intersections 6s
+OK FunctionInversion.Verifier.Close 4s
+OK FunctionInversion.Verifier.Experiments 5s
+OK FunctionInversion.Verifier.HeavyPoints 5s
+OK FunctionInversion.Verifier.GoodRounds 4s
+OK FunctionInversion.Verifier.Completeness 7s
+OK FunctionInversion.FewAdmissible 6s
+OK FunctionInversion.LowerBound 6s
+OK FunctionInversion.Sanity 5s
+OK FunctionInversion.Main 7s
+built 68 of 68 modules
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK FunctionInversion.Definitions 3s
+OK FunctionInversion.Statements 3s
+built 4 of 4 modules
+TRUSTED 2 files, 129 lines
+LIBRARY 2 files, 287 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS FunctionInversion.function_lower_bound : FunctionInversion.FunctionLowerBound (1188 declarations replayed)
+PASS FunctionInversion.explicit_constants : FunctionInversion.ExplicitConstants (0 declarations replayed)
+PASS FunctionInversion.random_functions_need_log_squared : FunctionInversion.RandomFunctionsNeedLogSquared (6 declarations replayed)
+PASS FunctionInversion.beyond_one_logarithm : FunctionInversion.BeyondOneLogarithm (3 declarations replayed)
+PASS FunctionInversion.permutation_upper_bound : FunctionInversion.PermutationUpperBound (45 declarations replayed)
+PASS FunctionInversion.permutation_lower_bound : FunctionInversion.PermutationLowerBound (39 declarations replayed)
+PASS FunctionInversion.separation : FunctionInversion.Separation (6 declarations replayed)
+PASS FunctionInversion.separation_at_square_root : FunctionInversion.SeparationAtSquareRoot (2 declarations replayed)
+PROOF-ONLY FunctionInversion.Tree.same_queries [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FunctionInversion.Adaptive.meets_iff [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.chain_rule [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.forget_klAtMost [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.many_admissible [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.few_triangles [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.pr_candidate [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.selected_not_covered [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.selection_rate [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.plant_eq_collide [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.few_followingPairs [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.small_overlap_small_γ [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.little_is_known [76 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.segment_looks_uniform [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.overlap_small [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.most_rounds_good [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.blind_soundness [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.soundness [73 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY FunctionInversion.completeness [108 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.many_selected [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.each_point_counts [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.few_admissible [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.every_distribution_allowed [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.exists_rule [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.inverter_iff_rule [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.success_eq_count [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.lower_bound_by_counting [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.table_inverts (5 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.search_inverts (4 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.guessing_fails (3 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.success_on_permutations (1 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.guessing_misses_a_permutation [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.safePrefix_is_longest [5 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.some_function_admissible [26 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY FunctionInversion.Sanity.idle_not_admissible [29 declarations outside the trusted modules] (9 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 9aef9dff47c41ea1 passed

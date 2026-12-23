@@ -1,0 +1,89 @@
+# lean exit status 0
+# theorems asked: 13
+'VariableDensity.gives_public_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.GivesPublicKeys : Prop :=
+VariableDensity.VariableDensityLPN →
+  Cryptography.EncryptionExists Cryptography.Polynomially ∧ Cryptography.KeyAgreementExists Cryptography.Polynomially
+'VariableDensity.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.MainTheorem : Prop :=
+VariableDensity.SchemeIsFast ∧
+  VariableDensity.SchemeIsCorrect ∧
+    (VariableDensity.VariableDensityLPN →
+      ∃ ε' > 0,
+        ∀ᶠ (N : ℕ) in Filter.atTop,
+          have L := ε' * VariableDensity.securityExponent N;
+          VariableDensity.LPNIsHard N (VariableDensity.h₀ N) (VariableDensity.η₀ N) L ∧
+            VariableDensity.SchemeIsSecure N L ∧ (VariableDensity.scheme N).CPA (VariableDensity.size L) (2 ^ (-L)))
+'VariableDensity.hardness_of_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.HardnessOfLPN : Prop :=
+VariableDensity.VariableDensityLPN →
+  ∀ (γ : ℝ),
+    0 < γ →
+      γ < 1 / 2 →
+        ∃ ε' > 0,
+          ∀ᶠ (N : ℕ) in Filter.atTop, VariableDensity.LPNIsHardInRange γ N (ε' * VariableDensity.securityExponent N)
+'VariableDensity.reduction_to_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.ReductionToLPN : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    γ < 1 / 2 →
+      ∀ (N : ℕ),
+        4 ≤ N →
+          ∀ (w D : ℕ) (L : ℝ),
+            VariableDensity.Admissible γ (VariableDensity.lg ↑N) w D L →
+              VariableDensity.IsPseudorandom w D L →
+                VariableDensity.LPNIsHardInRange γ N (L - 3 * VariableDensity.lg ↑N)
+'VariableDensity.scheme_is_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.SchemeIsFast : Prop :=
+∃ gen enc dec T,
+  (∀ δ > 0, ∀ᶠ (N : ℕ) in Filter.atTop, ↑(T N) ≤ ↑N ^ (3 + δ)) ∧
+    ∀ (N : ℕ),
+      VariableDensity.Draws gen [N] ((VariableDensity.scheme N).gen.map VariableDensity.write) (T N) ∧
+        (∀ (pk : VariableDensity.PublicKey N) (m : Complexity.F2),
+            VariableDensity.Draws enc (N :: VariableDensity.write (pk, m))
+              (((VariableDensity.scheme N).enc pk m).map VariableDensity.write) (T N)) ∧
+          ∀ (v : VariableDensity.SecretKey N) (c : VariableDensity.Ciphertext N),
+            VariableDensity.Draws dec (N :: VariableDensity.write (v, c))
+              (Law.pure (VariableDensity.write (VariableDensity.decrypt v c))) (T N)
+'VariableDensity.scheme_is_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.SchemeIsCorrect : Prop :=
+∀ (N : ℕ), (VariableDensity.scheme N).Correct (2 ^ (-↑N / 4))
+'VariableDensity.security_from_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.SecurityFromLPN : Prop :=
+∀ (N : ℕ),
+  4 ≤ N →
+    ∀ (L : ℝ),
+      3 * VariableDensity.lg ↑N ≤ L →
+        VariableDensity.LPNIsHard N (VariableDensity.h₀ N) (VariableDensity.η₀ N) L →
+          VariableDensity.SchemeIsSecure N (L - 2 * VariableDensity.lg ↑N)
+'VariableDensity.less_hardness_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.LessHardnessSuffices : Prop :=
+∀ (L : ℕ → ℝ),
+  Filter.Tendsto (fun n => L n / √(↑n * VariableDensity.lg ↑n ^ 3)) Filter.atTop Filter.atTop →
+    VariableDensity.FunctionHasHardness L → VariableDensity.PolynomialSecurity
+'VariableDensity.subexponential_hardness_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.SubexponentialHardnessSuffices : Prop :=
+(VariableDensity.FunctionHasHardness fun n => ↑n ^ (51 / 100)) → VariableDensity.PolynomialSecurity
+'VariableDensity.exact_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.ExactSecurity : Prop :=
+∀ (N : ℕ),
+  4 ≤ N →
+    ∀ (w D : ℕ) (L : ℝ),
+      VariableDensity.Admissible (1 / 5) (VariableDensity.lg ↑N) w D L →
+        6 * VariableDensity.lg ↑N ≤ L →
+          VariableDensity.IsPseudorandom w D L → VariableDensity.SchemeIsSecure N (L - 5 * VariableDensity.lg ↑N)
+'VariableDensity.only_at_immense_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.OnlyAtImmenseSizes : Prop :=
+∀ (N w D : ℕ) (L : ℝ),
+  VariableDensity.Admissible (1 / 5) (VariableDensity.lg ↑N) w D L →
+    L ≤ ↑w → 3 * VariableDensity.lg ↑N < L - 5 * VariableDensity.lg ↑N → 2 ^ 30 < VariableDensity.lg ↑N
+'VariableDensity.same_as_their_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.SameAsTheirCandidate : Prop :=
+∀ (w D q : ℕ),
+  VariableDensity.samples w D q =
+    (unif (VariableDensity.Strings w D)).bind fun k =>
+      Cryptography.examples q fun x => ∑ j, ∑ i, ∏ b, (x j i b + k j i b)
+'VariableDensity.conjecture_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def VariableDensity.ConjectureSuffices : Prop :=
+VariableDensity.FirstConjecture ∨ VariableDensity.FirstConjectureForMatrices ∨ VariableDensity.SecondConjecture →
+  VariableDensity.VariableDensityLPN

@@ -1,0 +1,127 @@
+# lean exit status 0
+# theorems asked: 11
+'BackdooredHashes.xor_is_indifferentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.XorIsIndifferentiable : Prop :=
+∀ (N m q : ℕ) (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ S,
+        ∀ (D : BackdooredHashes.Distinguisher N m),
+          BackdooredHashes.QueriesAtMost S D (BackdooredHashes.queryBound q ε) ∧
+            (BackdooredHashes.ReceivesAtMost D q → BackdooredHashes.advantage S D ≤ 30 * ε)
+'BackdooredHashes.games_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.GamesTransfer : Prop :=
+∀ (N m q : ℕ) (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∀ (Message Reply : Type) (G : BackdooredHashes.SingleStageGame N m Message Reply)
+        (A : BackdooredHashes.Attacker Message Reply (BackdooredHashes.Query N m) (List BackdooredHashes.Bit)),
+        (∀ e ∈ (BackdooredHashes.playBackdoored G A).support,
+            e.evaluations * m + (List.map BackdooredHashes.Query.bits e.queries).sum ≤ q) →
+          ∃ B,
+            (∀ e ∈ (BackdooredHashes.playRandomOracle G B).support,
+                ↑e.queries.length ≤ BackdooredHashes.queryBound q ε) ∧
+              |BackdooredHashes.winning (BackdooredHashes.playRandomOracle G B) -
+                    BackdooredHashes.winning (BackdooredHashes.playBackdoored G A)| ≤
+                30 * ε
+'BackdooredHashes.security_transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.SecurityTransfers : Prop :=
+∀ (N m t : ℕ → ℕ),
+  Shared.PolyBounded m →
+    Shared.PolyBounded t →
+      ∀ (Message Reply : ℕ → Type) (G : (κ : ℕ) → BackdooredHashes.SingleStageGame (N κ) (m κ) (Message κ) (Reply κ))
+        (baseline : ℕ → ℝ),
+        (∀ (κ : ℕ),
+            ∀ g ∈ Law.support (G κ),
+              Cryptography.QueryAlg.CostsAtMost (fun query => if query.isLeft = true then 1 else 0) g (t κ)) →
+          BackdooredHashes.SecureWithRandomOracle G baseline → BackdooredHashes.SecureWithBackdoors G baseline
+'BackdooredHashes.xor_is_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.XorIsOneWay : Prop :=
+∀ (N m q : ℕ → ℕ) [inst : ∀ (κ : ℕ), NeZero (N κ)],
+  Shared.PolyBounded m →
+    Shared.PolyBounded q →
+      (Cryptography.Negligible fun κ => 1 / ↑(N κ)) →
+        (Cryptography.Negligible fun κ => 1 / 2 ^ m κ) →
+          ∀ (A : (κ : ℕ) → BackdooredHashes.Word (m κ) → BackdooredHashes.Attack (N κ) (m κ) (Fin (N κ))),
+            (∀ (κ : ℕ) (y : BackdooredHashes.Word (m κ)), (A κ y).ReceivesAtMost (q κ)) →
+              Cryptography.Negligible fun κ => BackdooredHashes.inversionProbability (A κ)
+'BackdooredHashes.xor_is_pseudorandom' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.XorIsPseudorandom : Prop :=
+∀ (N m q : ℕ → ℕ) [inst : ∀ (κ : ℕ), NeZero (N κ)],
+  Shared.PolyBounded m →
+    Shared.PolyBounded q →
+      (Cryptography.Negligible fun κ => 1 / ↑(N κ)) →
+        ∀ (A : (κ : ℕ) → BackdooredHashes.Word (m κ) → BackdooredHashes.Attack (N κ) (m κ) Bool),
+          (∀ (κ : ℕ) (y : BackdooredHashes.Word (m κ)), (A κ y).ReceivesAtMost (q κ)) →
+            Cryptography.Negligible fun κ => BackdooredHashes.pseudorandomnessAdvantage (A κ)
+'BackdooredHashes.xor_is_collision_resistant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.XorIsCollisionResistant : Prop :=
+∀ (N m q : ℕ → ℕ),
+  Shared.PolyBounded m →
+    Shared.PolyBounded q →
+      (Cryptography.Negligible fun κ => 1 / 2 ^ m κ) →
+        ∀ (A : (κ : ℕ) → BackdooredHashes.Attack (N κ) (m κ) (Fin (N κ) × Fin (N κ))),
+          (∀ (κ : ℕ), (A κ).ReceivesAtMost (q κ)) →
+            Cryptography.Negligible fun κ => BackdooredHashes.collisionProbability (A κ)
+'BackdooredHashes.every_simulator_is_caught' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.EverySimulatorIsCaught : Prop :=
+∀ (κ m : ℕ),
+  1 ≤ κ →
+    1 ≤ m →
+      ∃ D,
+        (∀ d ∈ Law.support D, BackdooredHashes.AsksOnly d 1 (2 * κ + 2)) ∧
+          ∀ (S : BackdooredHashes.BackdoorSimulator (2 ^ κ) m) (T : ℝ),
+            1 ≤ T →
+              T ≤ 2 ^ κ / 2 → BackdooredHashes.QueriesAtMost S D T → 1 / (16 * ↑κ * T) ≤ BackdooredHashes.advantage S D
+'BackdooredHashes.error_is_not_negligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.ErrorIsNotNegligible : Prop :=
+∀ (m : ℕ → ℕ),
+  (∀ (κ : ℕ), 1 ≤ m κ) →
+    ∃ D,
+      (∀ (κ : ℕ), BackdooredHashes.ReceivesAtMost (D κ) (m κ + 2 * κ + 2)) ∧
+        ∀ (S : (κ : ℕ) → BackdooredHashes.BackdoorSimulator (2 ^ κ) (m κ)) (T : ℕ → ℕ),
+          Shared.PolyBounded T →
+            (∀ (κ : ℕ), BackdooredHashes.QueriesAtMost (S κ) (D κ) ↑(T κ)) →
+              ¬Cryptography.Negligible fun κ => BackdooredHashes.advantage (S κ) (D κ)
+'BackdooredHashes.halving_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.HalvingAttack : Prop :=
+∀ (N m r p k : ℕ),
+  1 ≤ m →
+    1 ≤ r →
+      1 ≤ p →
+        r * p * 2 ^ k ≤ N →
+          ∃ D,
+            (∀ d ∈ Law.support D, BackdooredHashes.AsksOnly d p (2 * r + 2 * k)) ∧
+              BackdooredHashes.realWorld D = 1 ∧
+                ∀ (S : BackdooredHashes.BackdoorSimulator N m),
+                  BackdooredHashes.QueriesAtMost S D (↑r * ↑p * 2 ^ k / 2) →
+                    1 / 2 ^ (k + 2) ≤ BackdooredHashes.advantage S D
+'BackdooredHashes.quadratic_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.QuadraticLowerBound : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (N q : ℕ) (ε : ℝ),
+      0 < ε →
+        ε < 1 / 120 →
+          4 * Real.logb 2 (1 / ε) ≤ ↑q →
+            ↑q ^ 2 / ε ≤ ↑N →
+              ∃ D,
+                BackdooredHashes.ReceivesAtMost D q ∧
+                  ∀ (S : BackdooredHashes.BackdoorSimulator N 1),
+                    BackdooredHashes.QueriesAtMost S D (c * ↑q ^ 2 / ε) → 30 * ε < BackdooredHashes.advantage S D
+'BackdooredHashes.iteration_is_broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BackdooredHashes.IterationIsBroken : Prop :=
+∀ (N m b : ℕ),
+  m < b →
+    ∀ (input : BackdooredHashes.Word m × BackdooredHashes.Word b → Fin N) (iv : Fin 2 → BackdooredHashes.Word m),
+      ∃ A,
+        A.AtMost 2 ∧
+          Cryptography.QueryAlg.CostsAtMost BackdooredHashes.Query.bits A (2 * (m + 1) * (b + 1)) ∧
+            ∀ (H : Fin 2 → BackdooredHashes.Table N m),
+              have hash := fun M =>
+                BackdooredHashes.iterated input (H 0) (iv 0) M + BackdooredHashes.iterated input (H 1) (iv 1) M;
+              match Cryptography.QueryAlg.run (BackdooredHashes.oracles H) A with
+              | (M, M') =>
+                M ≠ M' ∧
+                  ∀ (padding : List (BackdooredHashes.Word b)),
+                    hash (List.ofFn M ++ padding) = hash (List.ofFn M' ++ padding)

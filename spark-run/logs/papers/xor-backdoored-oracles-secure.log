@@ -1,0 +1,94 @@
+# 2026-12-23T01:29:44Z  check.py xor-backdoored-oracles-secure  JOBS=4
+OK BackdooredHashes.Information.Survivors 3s
+OK BackdooredHashes.Definitions 4s
+OK BackdooredHashes.Parameters 4s
+OK Shared.Probability.Divergence.Information 5s
+OK Shared.Probability.Divergence.ChainRule 3s
+OK BackdooredHashes.OneBit.Model 3s
+OK Shared.Cryptography.Ideal.Indifferentiability 3s
+OK BackdooredHashes.Information.Erasures 4s
+OK BackdooredHashes.OneBit.Coins 3s
+OK BackdooredHashes.Statements 4s
+OK BackdooredHashes.LowerBound.Parity 4s
+OK BackdooredHashes.Information.Extrinsic 4s
+OK BackdooredHashes.Analysis.Bend 3s
+OK BackdooredHashes.Round.Answer 4s
+OK BackdooredHashes.Simulator 3s
+OK BackdooredHashes.OneBit.Reduction 5s
+OK BackdooredHashes.Information.Peak 5s
+OK BackdooredHashes.Information.Divergence 5s
+OK BackdooredHashes.Analysis.Ideal 3s
+OK BackdooredHashes.Analysis.Fixing 5s
+OK BackdooredHashes.Information.NearlyUniform 6s
+OK BackdooredHashes.Round.Reprogramming 6s
+OK BackdooredHashes.Round.Loss 5s
+OK BackdooredHashes.Round.Product 5s
+OK BackdooredHashes.Iteration 3s
+OK BackdooredHashes.Analysis.Real 4s
+OK BackdooredHashes.Analysis.Risk 4s
+OK BackdooredHashes.Round.Potential 5s
+OK BackdooredHashes.LowerBound.Halving 3s
+OK BackdooredHashes.Analysis.Comparison 4s
+OK BackdooredHashes.LowerBound.Consequences 5s
+OK BackdooredHashes.Main 3s
+OK BackdooredHashes.Games.Composition 4s
+OK BackdooredHashes.Games.Negligible 3s
+OK BackdooredHashes.Games.Challenges 3s
+OK BackdooredHashes.Games.Properties 5s
+OK BackdooredHashes.Sanity 7s
+OK BackdooredHashes 3s
+built 80 of 80 modules
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.LinearAlgebra.Definitions.Growth 6s
+OK Shared.Probability.Definitions 6s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Cryptography.Definitions.Indifferentiability 4s
+OK BackdooredHashes.Definitions 5s
+OK BackdooredHashes.Statements 3s
+built 7 of 7 modules
+TRUSTED 2 files, 308 lines
+LIBRARY 5 files, 414 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS BackdooredHashes.xor_is_indifferentiable : BackdooredHashes.XorIsIndifferentiable (931 declarations replayed)
+PASS BackdooredHashes.games_transfer : BackdooredHashes.GamesTransfer (60 declarations replayed)
+PASS BackdooredHashes.security_transfers : BackdooredHashes.SecurityTransfers (88 declarations replayed)
+PASS BackdooredHashes.xor_is_one_way : BackdooredHashes.XorIsOneWay (128 declarations replayed)
+PASS BackdooredHashes.xor_is_pseudorandom : BackdooredHashes.XorIsPseudorandom (22 declarations replayed)
+PASS BackdooredHashes.xor_is_collision_resistant : BackdooredHashes.XorIsCollisionResistant (14 declarations replayed)
+PASS BackdooredHashes.every_simulator_is_caught : BackdooredHashes.EverySimulatorIsCaught (90 declarations replayed)
+PASS BackdooredHashes.error_is_not_negligible : BackdooredHashes.ErrorIsNotNegligible (10 declarations replayed)
+PASS BackdooredHashes.halving_attack : BackdooredHashes.HalvingAttack (0 declarations replayed)
+PASS BackdooredHashes.quadratic_lower_bound : BackdooredHashes.QuadraticLowerBound (8 declarations replayed)
+PASS BackdooredHashes.iteration_is_broken : BackdooredHashes.IterationIsBroken (11 declarations replayed)
+PROOF-ONLY BackdooredHashes.simulator_fools [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.loss_round [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.extrinsic_martingale [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.area_theorem [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.bias_sq_le_extrinsic [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.extrinsic_mono [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.extrinsic_reveal [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.deficiency_fix [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.deficiency_answer [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.deficiency_le_sum_extrinsic [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.divergence_reveal [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BackdooredHashes.backdoor_inverts (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.backdoor_finds_collision (2 declarations replayed)
+PROOF-ONLY BackdooredHashes.long_answer_breaks_xor (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.attacker_relays_conversation [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY BackdooredHashes.reading_everything_simulates (10 declarations replayed)
+PROOF-ONLY BackdooredHashes.one_hash_is_not_simulated (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.simulator_with_any_coins (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.distinguisher_with_any_coins (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.long_answer_inverts_xor (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.long_answer_recognizes_xor (2 declarations replayed)
+PROOF-ONLY BackdooredHashes.conditions_are_needed (11 declarations replayed)
+PROOF-ONLY BackdooredHashes.collision_game_is_secure [7 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.parity_game_does_not_transfer (4 declarations replayed)
+PROOF-ONLY BackdooredHashes.usual_parameters (4 declarations replayed)
+PROOF-ONLY BackdooredHashes.stretching_parameters (1 declarations replayed)
+PROOF-ONLY BackdooredHashes.initial_is_calm [21 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main a15abbcb0590f81e passed

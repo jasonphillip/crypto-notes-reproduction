@@ -1,0 +1,77 @@
+# lean exit status 0
+# theorems asked: 16
+'SubgroupMembership.one_relator_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.OneRelatorUndecidable : Prop :=
+SubgroupMembership.HasUndecidableSubgroup SubgroupMembership.E
+'SubgroupMembership.free_by_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.FreeByCyclic : Prop :=
+∃ φ, Nonempty (SubgroupMembership.E ≃* SubgroupMembership.F 3 ⋊[φ] Multiplicative ℤ)
+'SubgroupMembership.cycles_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.CyclesUndecidable : Prop :=
+∀ n ≥ 5, SubgroupMembership.HasUndecidableSubgroup (SubgroupMembership.ArtinGroup (SimpleGraph.cycleGraph n))
+'SubgroupMembership.braids_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.BraidsUndecidable : Prop :=
+SubgroupMembership.HasUndecidableSubgroup (BraidGroup 4) ∧
+  SubgroupMembership.HasUndecidableSubgroup (MulAut (SubgroupMembership.F 2))
+'SubgroupMembership.artin_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.ArtinClassification : Prop :=
+∀ (V : Type) [Finite V] (Γ : SimpleGraph V),
+  SubgroupMembership.HasDecidableSubgroupMembership (SubgroupMembership.ArtinGroup Γ) ↔ SubgroupMembership.IsChordal Γ
+'SubgroupMembership.braid_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.BraidClassification : Prop :=
+∀ (n : ℕ), SubgroupMembership.HasDecidableSubgroupMembership (BraidGroup n) ↔ n ≤ 3
+'SubgroupMembership.double_coset_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.DoubleCosetUndecidable : Prop :=
+∃ K, K.FG ∧ SubgroupMembership.HasUndecidableMembership {g | ∃ h ∈ K, ∃ j, g = h * SubgroupMembership.BKS.t ^ j}
+'SubgroupMembership.halting_as_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.HaltingAsMembership : Prop :=
+have a := PresentedGroup.of 0;
+have s := PresentedGroup.of 1;
+∃ H,
+  H.FG ∧
+    ∀ (n : ℕ), a ^ (2 ^ n - 1) * s⁻¹ * (a ^ (2 ^ n - 1))⁻¹ * s ∈ H ↔ ((Denumerable.ofNat Nat.Partrec.Code n).eval 0).Dom
+'SubgroupMembership.collatz_as_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.CollatzAsMembership : Prop :=
+∀ (N : ℕ),
+  SubgroupMembership.Pentagon.a 1 ^ N * SubgroupMembership.Pentagon.a 4 * (SubgroupMembership.Pentagon.a 1 ^ N)⁻¹ ∈
+      SubgroupMembership.Pentagon.collatzSubgroup ↔
+    ∃ k, SubgroupMembership.collatz^[k] N = 1
+'SubgroupMembership.pentagon_in_braids' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.PentagonInBraids : Prop :=
+∀ k ≥ 3,
+  ∃ f, Function.Injective ⇑f ∧ ∀ (i : Fin 5), f (SubgroupMembership.Pentagon.a i) = SubgroupMembership.twist i ^ k
+'SubgroupMembership.no_product_of_free_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.NoProductOfFreeGroups : Prop :=
+¬∃ f, Function.Injective ⇑f
+'SubgroupMembership.quadratic_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.QuadraticGrowth : Prop :=
+∃ φ,
+  Nonempty
+      (SubgroupMembership.E ≃*
+        SubgroupMembership.F 3 ⋊[(zpowersHom (MulAut (SubgroupMembership.F 3))) φ] Multiplicative ℤ) ∧
+    (∀ (n : ℕ) (i : Fin 3), FreeGroup.norm ((φ ^ n) (FreeGroup.of i)) ≤ (n + 1) ^ 2) ∧
+      ∃ g, ∀ (n : ℕ) (h : SubgroupMembership.F 3), n ^ 2 ≤ FreeGroup.norm (h * (φ ^ (2 * n)) g * h⁻¹)
+'SubgroupMembership.orbit_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.OrbitUndecidable : Prop :=
+∃ φ X, SubgroupMembership.HasUndecidableMembership ↑(SubgroupMembership.orbitSubgroup φ X)
+'SubgroupMembership.distortion_not_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.DistortionNotComputable : Prop :=
+∀ (m k : ℕ) (x : Group.Generators SubgroupMembership.E (Fin m)) (z : Fin k → SubgroupMembership.E),
+  SubgroupMembership.HasUndecidableMembership ↑(Subgroup.closure (Set.range z)) →
+    ∀ (f : ℕ → ℕ),
+      Computable f →
+        ∃ w,
+          FreeGroup.evalWord x.val w ∈ Subgroup.closure (Set.range z) ∧
+            ∀ (u : List (Fin k × Bool)), FreeGroup.evalWord z u = FreeGroup.evalWord x.val w → f w.length < u.length
+'SubgroupMembership.generators_do_not_matter' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.GeneratorsDoNotMatter : Prop :=
+∀ (G : Type) [inst : Group G] (m n : ℕ) (x : Group.Generators G (Fin m)) (y : Group.Generators G (Fin n)),
+  (∀ (S : Set G),
+      ComputablePred (SubgroupMembership.MembershipProblem x.val S) ↔
+        ComputablePred (SubgroupMembership.MembershipProblem y.val S)) ∧
+    (ComputablePred (SubgroupMembership.SubgroupMembershipProblem x.val) ↔
+      ComputablePred (SubgroupMembership.SubgroupMembershipProblem y.val))
+'SubgroupMembership.decidable_excludes_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SubgroupMembership.DecidableExcludesUndecidable : Prop :=
+∀ (G : Type) [inst : Group G],
+  SubgroupMembership.HasDecidableSubgroupMembership G → ¬SubgroupMembership.HasUndecidableSubgroup G

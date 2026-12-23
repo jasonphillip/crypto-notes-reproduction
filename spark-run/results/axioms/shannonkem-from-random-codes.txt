@@ -1,0 +1,263 @@
+# lean exit status 0
+# theorems asked: 41
+'ShannonKEM.KEM.Basic.noisy_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.Basic.NoisyChannel : Prop :=
+∀ (D : ShannonKEM.KEM.Basic.Dimensions) (A : Matrix (Fin D.k) (Fin D.k) ShannonKEM.Bit) (e : Fin D.ℓA → D.Secret)
+  (f : Fin D.ℓB → D.Secret) (encoded : Fin D.ℓB → ShannonKEM.Bits D.Row) (j : Fin D.ℓB),
+  D.strip e (D.ciphertext (D.withPublicKey A e) f encoded j) = D.strip e (encoded j) + fun i => D.noise (e i) (f j)
+'ShannonKEM.KEM.Basic.noise_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.Basic.NoiseRate : Prop :=
+|ShannonKEM.KEM.Basic.dimensions1.noiseRate - 31 / 100| ≤ 1 / 200
+'ShannonKEM.KEM.Basic.square_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.Basic.SquareRootBound : Prop :=
+∀ (D : ShannonKEM.KEM.Basic.Dimensions) (W : ℝ) (G : ℕ),
+  D.Admissible →
+    D.Assumption W G →
+      ∀ (test : Law (ShannonKEM.KEM.ClassicalProgram ShannonKEM.KEM.noQueries D.Transcript Unit)) (T : ℕ),
+        (∀ B ∈ test.support, B.cost ≤ T) →
+          have accepts := fun x => test.pr fun B => B.eval x () = 1;
+          √(D.realTranscript.ex accepts) ≤ √((unif (ShannonKEM.Bits D.Transcript)).ex accepts) + √(D.Φ₀ * (↑T + ↑G) / W)
+'ShannonKEM.KEM.Basic.passive_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.Basic.PassiveSecurity : Prop :=
+∀ (D : ShannonKEM.KEM.Basic.Dimensions) (W : ℝ) (G : ℕ),
+  D.Admissible →
+    D.Assumption W G →
+      ∀ (m ℓK h : ℕ),
+        4 * m + 3 * ℓK + 5 ≤ h →
+          ∀ (enc : ShannonKEM.Bits (Fin m) → Fin D.ℓB → ShannonKEM.Bits D.Row)
+            (E :
+              ShannonKEM.KEM.ClassicalProgram (ShannonKEM.KEM.Basic.Dimensions.hashing m ℓK h) (D.Transcript ⊕ Fin ℓK)
+                Unit),
+            √|D.passiveGame enc E true - D.passiveGame enc E false| ≤
+              √(↑(ShannonKEM.KEM.Basic.queryCount E) / 2 ^ m) + √(D.Φ₀ * (↑E.cost + 2 * ↑G) / W)
+'ShannonKEM.KEM.Basic.loss_at_level1' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.Basic.LossAtLevel1 : Prop :=
+ShannonKEM.KEM.Basic.dimensions1.Admissible ∧
+  ShannonKEM.KEM.Basic.dimensions1.Φ₀ ≤ 2 ^ 29 ∧
+    ({ n := ShannonKEM.KEM.Basic.dimensions1.n, r := ShannonKEM.KEM.Basic.dimensions1.r,
+            t := ShannonKEM.KEM.Basic.dimensions1.t }.IsHard
+        (2 ^ 172) →
+      ShannonKEM.KEM.Basic.dimensions1.Assumption (2 ^ 172) (2 ^ 58))
+'ShannonKEM.KEM.classical_attackers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.ClassicalAttackers : Prop :=
+ShannonKEM.KEM.classicalLevel1.MatchesKeySearch 1 (2 ^ 167) ∧
+  ShannonKEM.KEM.classicalLevel3.MatchesKeySearch 1 (2 ^ 232) ∧
+    ShannonKEM.KEM.classicalLevel5.MatchesKeySearch 1 (2 ^ 298)
+'ShannonKEM.KEM.classical_attackers_on_many_ciphertexts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.ClassicalAttackersOnManyCiphertexts : Prop :=
+ShannonKEM.KEM.classicalLevel1.MatchesKeySearch (2 ^ 20) (2 ^ 185.1) ∧
+  ShannonKEM.KEM.classicalLevel3.MatchesKeySearch (2 ^ 20) (2 ^ 250.1) ∧
+    ShannonKEM.KEM.classicalLevel5.MatchesKeySearch (2 ^ 20) (2 ^ 316.2)
+'ShannonKEM.KEM.classical_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.ClassicalMargins : Prop :=
+ShannonKEM.KEM.classicalLevel1.HasMargin (2 ^ 167) 79 ∧
+  ShannonKEM.KEM.classicalLevel1.HasMargin (2 ^ 185.1) 61 ∧
+    ShannonKEM.KEM.classicalLevel3.HasMargin (2 ^ 232) 98 ∧
+      ShannonKEM.KEM.classicalLevel3.HasMargin (2 ^ 250.1) 80 ∧
+        ShannonKEM.KEM.classicalLevel5.HasMargin (2 ^ 298) 128 ∧
+          ShannonKEM.KEM.classicalLevel5.HasMargin (2 ^ 316.2) 110
+'ShannonKEM.KEM.square_root_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.SquareRootBounds : Prop :=
+ShannonKEM.KEM.classicalLevel1.SquareRootBound (2 ^ 24) (2 ^ 240) ∧
+  ShannonKEM.KEM.classicalLevel3.SquareRootBound (2 ^ 25) (2 ^ 304) ∧
+    ShannonKEM.KEM.classicalLevel5.SquareRootBound (2 ^ 26) (2 ^ 370)
+'ShannonKEM.KEM.decryption_rarely_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.DecryptionRarelyFails : Prop :=
+ShannonKEM.KEM.shannonKEM1.EveryKeyRarelyFails (1 / 2 ^ 128) ∧
+  ShannonKEM.KEM.shannonKEM1.RarelyFails (1 / 2 ^ 134) ∧
+    ShannonKEM.KEM.shannonKEM3.EveryKeyRarelyFails (1 / 2 ^ 192) ∧
+      ShannonKEM.KEM.shannonKEM3.RarelyFails (1 / 2 ^ 198) ∧
+        ShannonKEM.KEM.shannonKEM5.EveryKeyRarelyFails (1 / 2 ^ 256) ∧
+          ShannonKEM.KEM.shannonKEM5.RarelyFails (1 / 2 ^ 264)
+'ShannonKEM.KEM.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.Sizes : Prop :=
+ShannonKEM.KEM.shannonKEM1.HasSizes 669352 622587 ∧
+  ShannonKEM.KEM.shannonKEM3.HasSizes 1516072 1382364 ∧ ShannonKEM.KEM.shannonKEM5.HasSizes 2870824 2736234
+'ShannonKEM.KEM.specified_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.SpecifiedDecoder : Prop :=
+∀ P ∈ [ShannonKEM.KEM.shannonKEM1, ShannonKEM.KEM.shannonKEM3, ShannonKEM.KEM.shannonKEM5],
+  P.DecoderIsAdmissible ∧ P.HasImplementation
+'ShannonKEM.KEM.specified_hashes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.SpecifiedHashes : Prop :=
+ShannonKEM.KEM.shannonKEM1.HasSpecifiedImplementation 183 ∧
+  ShannonKEM.KEM.shannonKEM3.HasSpecifiedImplementation 180 ∧ ShannonKEM.KEM.shannonKEM5.HasSpecifiedImplementation 182
+'ShannonKEM.KEM.general_quantum_attackers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.GeneralQuantumAttackers : Prop :=
+ShannonKEM.KEM.quantumLevel1.ResistsGeneralAttackers 1 48 ∧
+  ShannonKEM.KEM.quantumLevel1Short.ResistsGeneralAttackers (2 ^ 20) 17 ∧
+    ShannonKEM.KEM.quantumLevel3.ResistsGeneralAttackers 1 65 ∧
+      ShannonKEM.KEM.quantumLevel3.ResistsGeneralAttackers (2 ^ 20) 34 ∧
+        ShannonKEM.KEM.quantumLevel5.ResistsGeneralAttackers 1 95 ∧
+          ShannonKEM.KEM.quantumLevel5.ResistsGeneralAttackers (2 ^ 20) 62
+'ShannonKEM.KEM.one_circuit_attackers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.OneCircuitAttackers : Prop :=
+ShannonKEM.KEM.quantumLevel1.ResistsOneCircuitAttackers 1 40 ∧
+  ShannonKEM.KEM.quantumLevel1Short.ResistsOneCircuitAttackers (2 ^ 20) 27 ∧
+    ShannonKEM.KEM.quantumLevel3.ResistsOneCircuitAttackers 1 55 ∧
+      ShannonKEM.KEM.quantumLevel3.ResistsOneCircuitAttackers (2 ^ 20) 44 ∧
+        ShannonKEM.KEM.quantumLevel5.ResistsOneCircuitAttackers 1 84 ∧
+          ShannonKEM.KEM.quantumLevel5.ResistsOneCircuitAttackers (2 ^ 20) 73
+'ShannonKEM.KEM.one_level_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.OneLevelLower : Prop :=
+ShannonKEM.KEM.quantumLevel3.MatchesLowerLevel ShannonKEM.KEM.quantumLevel1 1 65 ∧
+  ShannonKEM.KEM.quantumLevel3.MatchesLowerLevel ShannonKEM.KEM.quantumLevel1 (2 ^ 20) 34 ∧
+    ShannonKEM.KEM.quantumLevel5.MatchesLowerLevel ShannonKEM.KEM.quantumLevel3 1 95 ∧
+      ShannonKEM.KEM.quantumLevel5.MatchesLowerLevel ShannonKEM.KEM.quantumLevel3 (2 ^ 20) 62
+'ShannonKEM.KEM.quantum_baselines' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.QuantumBaselines : Prop :=
+ShannonKEM.KEM.quantumLevel1.keyProblem.HasQuantumBaseline 291 ∧
+  ShannonKEM.KEM.quantumLevel1.slotProblem.HasQuantumBaseline 293 ∧
+    ShannonKEM.KEM.quantumLevel1Short.keyProblem.HasQuantumBaseline 278 ∧
+      ShannonKEM.KEM.quantumLevel1Short.slotProblem.HasQuantumBaseline 278 ∧
+        ShannonKEM.KEM.quantumLevel3.keyProblem.HasQuantumBaseline 376 ∧
+          ShannonKEM.KEM.quantumLevel3.slotProblem.HasQuantumBaseline 375 ∧
+            ShannonKEM.KEM.quantumLevel5.keyProblem.HasQuantumBaseline 472 ∧
+              ShannonKEM.KEM.quantumLevel5.slotProblem.HasQuantumBaseline 465
+'ShannonKEM.KEM.failures_for_many_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.FailuresForManyKeys : Prop :=
+∀ L ∈ [ShannonKEM.KEM.manyKeyLevel1, ShannonKEM.KEM.manyKeyLevel3, ShannonKEM.KEM.manyKeyLevel5], L.WorstKeyRarelyFails
+'ShannonKEM.KEM.attackers_on_many_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.AttackersOnManyKeys : Prop :=
+ShannonKEM.KEM.manyKeyLevel1.GeneralBound ∧
+  ShannonKEM.KEM.manyKeyLevel1.MatchesKeySearchAt 169.1 165.1 ∧
+    ShannonKEM.KEM.manyKeyLevel3.GeneralBound ∧
+      ShannonKEM.KEM.manyKeyLevel3.MatchesKeySearchAt 234.9 230.1 ∧
+        ShannonKEM.KEM.manyKeyLevel5.GeneralBound ∧ ShannonKEM.KEM.manyKeyLevel5.MatchesKeySearchAt 300.4 296.2
+'ShannonKEM.KEM.attackers_with_corruptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.AttackersWithCorruptions : Prop :=
+ShannonKEM.KEM.manyKeyLevel1.GeneralBoundWithCorruptions ∧
+  ShannonKEM.KEM.manyKeyLevel1.MatchesKeySearchWithCorruptionsAt 169.1 165.1 ∧
+    ShannonKEM.KEM.manyKeyLevel3.GeneralBoundWithCorruptions ∧
+      ShannonKEM.KEM.manyKeyLevel3.MatchesKeySearchWithCorruptionsAt 234.9 230.1 ∧
+        ShannonKEM.KEM.manyKeyLevel5.GeneralBoundWithCorruptions ∧
+          ShannonKEM.KEM.manyKeyLevel5.MatchesKeySearchWithCorruptionsAt 300.4 296.2
+'ShannonKEM.KEM.many_keys_and_ciphertexts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.ManyKeysAndCiphertexts : Prop :=
+ShannonKEM.KEM.manyKeyLevel1.ManyKeysMatchKeySearch (2 ^ 10) (2 ^ 20) (2 ^ 185.1) ∧
+  ShannonKEM.KEM.manyKeyLevel3.ManyKeysMatchKeySearch (2 ^ 10) (2 ^ 20) (2 ^ 250.1) ∧
+    ShannonKEM.KEM.manyKeyLevel5.ManyKeysMatchKeySearch (2 ^ 10) (2 ^ 20) (2 ^ 316.2)
+'ShannonKEM.KEM.very_many_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.VeryManyKeys : Prop :=
+ShannonKEM.KEM.manyKeyLevel1.ManyKeysMatchKeySearch (2 ^ 26) (2 ^ 46) (2 ^ 215) ∧
+  ShannonKEM.KEM.classicalLevel1.HasMargin (2 ^ 215) 31 ∧
+    ShannonKEM.KEM.manyKeyLevel3.ManyKeysMatchKeySearch (2 ^ 26) (2 ^ 46) (2 ^ 280) ∧
+      ShannonKEM.KEM.classicalLevel3.HasMargin (2 ^ 280) 50 ∧
+        ShannonKEM.KEM.manyKeyLevel5.ManyKeysMatchKeySearch (2 ^ 18) (2 ^ 38) (2 ^ 340) ∧
+          ShannonKEM.KEM.classicalLevel5.HasMargin (2 ^ 340) 86
+'ShannonKEM.KEM.Sanity.every_function_has_a_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.EveryFunctionHasACircuit : Prop :=
+∀ (In Out : Type) [Finite In] [Nonempty In] [Finite Out] (f : ShannonKEM.Bits In → ShannonKEM.Bits Out), ∃ C, C.eval = f
+'ShannonKEM.KEM.Sanity.game_can_be_won' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.GameCanBeWon : Prop :=
+∀ P ∈ [ShannonKEM.KEM.shannonKEM1, ShannonKEM.KEM.shannonKEM3, ShannonKEM.KEM.shannonKEM5],
+  ∀ (X : P.Implementation) (h d : ℕ), ∃ E, 99 / 100 ≤ X.advantage E.accepts
+'ShannonKEM.KEM.Sanity.coins_do_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.CoinsDoNotHelp : Prop :=
+∀ (P : ShannonKEM.KEM.Params) (X : P.Implementation) (S h d : ℕ) (Ω : Type) (coins : Law Ω)
+  (accepts : Ω → (P.attackerQueries h d).Oracles → ShannonKEM.Bits (P.Challenge S) → ℝ),
+  ∃ best, (X.advantage fun O y => coins.ex fun x => accepts x O y) ≤ X.advantage (accepts best)
+'ShannonKEM.KEM.Sanity.hardness_depends_on_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.HardnessDependsOnCost : Prop :=
+∀ (p : ShannonKEM.KEM.SD),
+  0 < p.t →
+    p.t < p.n →
+      p.IsHard 0 ∧
+        (∀ (Ξ maxDepth : ℝ), p.IsQuantumHard Ξ 0 maxDepth) ∧ (2 * p.n.choose p.t ≤ 2 ^ p.r → ∃ W, ¬p.IsHard W)
+'ShannonKEM.KEM.Sanity.guessing_does_not_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.GuessingDoesNotDecode : Prop :=
+∀ (p : ShannonKEM.KEM.SD) (guess : ShannonKEM.Bits (Fin p.n)),
+  (p.success fun x e => if e = guess then 1 else 0) ≤ 1 / ↑(p.n.choose p.t)
+'ShannonKEM.KEM.Sanity.quantum_programs_are_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.QuantumProgramsAreNormalized : Prop :=
+∀ (I : ShannonKEM.KEM.QuantumInterface) (In : Type) (n : ℕ) (M : ShannonKEM.KEM.QuantumProgram I In (Fin n))
+  (O : I.Oracles) (x : ShannonKEM.Bits In), (∀ (y : ShannonKEM.Bits (Fin n)), 0 ≤ M.prob O x y) ∧ ∑ y, M.prob O x y = 1
+'ShannonKEM.KEM.Sanity.quantum_hardness_implies_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.QuantumHardnessImpliesClassical : Prop :=
+∀ (p : ShannonKEM.KEM.SD) (Ξ W maxDepth : ℝ), 0 ≤ Ξ → 0 ≤ maxDepth → p.IsQuantumHard Ξ W maxDepth → p.IsHard W
+'ShannonKEM.KEM.Sanity.deutsch_algorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.DeutschAlgorithm : Prop :=
+∃ E,
+  E.IsOneCircuit ∧
+    E.gates = 103 ∧
+      E.depth = 4 ∧
+        E.classicalCost = 4 ∧
+          ∀ (f : ShannonKEM.Bit → ShannonKEM.Bit),
+            (E.prob (fun x q x_1 => f (q ())) (fun a => nomatch a) fun x => f 0 + f 1) = 1
+'ShannonKEM.KEM.Sanity.assumptions_can_hold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.AssumptionsCanHold : Prop :=
+∀ (p : ShannonKEM.KEM.SD),
+  2 * 2 ^ p.r < p.n.choose p.t → ∀ (Ξ W maxDepth : ℝ), p.IsHard W ∧ p.IsQuantumHard Ξ W maxDepth
+'ShannonKEM.KEM.Sanity.square_root_bound_is_not_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.SquareRootBoundIsNotVacuous : Prop :=
+∃ D W G, D.Admissible ∧ D.Assumption W G ∧ D.Φ₀ * (2 * ↑G) / W ≤ 1 / 2 ^ 23
+'ShannonKEM.KEM.Sanity.classical_attackers_are_quantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.ClassicalAttackersAreQuantum : Prop :=
+∀ (L : ShannonKEM.KEM.QuantumLevel) (S : ℕ)
+  (E :
+    ShannonKEM.KEM.ClassicalProgram (L.params.attackerQueries ShannonKEM.KEM.hashGates L.d) (L.params.Challenge S)
+      Unit),
+  ∃ E',
+    ShannonKEM.KEM.QuantumProgram.classicalCost E' = E.cost ∧
+      ShannonKEM.KEM.QuantumProgram.gates E' = 0 ∧ ShannonKEM.KEM.QuantumProgram.accepts E' = E.accepts
+'ShannonKEM.KEM.Sanity.larger_margins_assume_less' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.LargerMarginsAssumeLess : Prop :=
+∀ (L : ShannonKEM.KEM.QuantumLevel) (margin margin' D D' : ℕ),
+  margin ≤ margin' → D' ≤ D → L.Assumption margin D → L.Assumption margin' D'
+'ShannonKEM.KEM.Sanity.same_transcripts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.SameTranscripts : Prop :=
+∀ (P : ShannonKEM.KEM.Params) (c : ℕ),
+  P.realTranscript = { k := P.k, t := P.t, ℓA := P.ℓA, ℓB := P.ℓB, c := c }.realTranscript
+'ShannonKEM.KEM.Sanity.same_dimensions' depends on axioms: [propext]
+def ShannonKEM.KEM.SameDimensions : Prop :=
+ShannonKEM.KEM.Basic.dimensions1 =
+    { k := ShannonKEM.KEM.shannonKEM1.k, t := ShannonKEM.KEM.shannonKEM1.t, ℓA := ShannonKEM.KEM.shannonKEM1.ℓA,
+      ℓB := ShannonKEM.KEM.shannonKEM1.ℓB, c := 216 } ∧
+  ShannonKEM.KEM.classicalLevel1.problem =
+    { n := ShannonKEM.KEM.Basic.dimensions1.n, r := ShannonKEM.KEM.Basic.dimensions1.r,
+      t := ShannonKEM.KEM.Basic.dimensions1.t }
+'ShannonKEM.KEM.Sanity.same_problem_as_the_library' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.SameProblemAsTheLibrary : Prop :=
+∀ (p : ShannonKEM.KEM.SD) (outputs : ShannonKEM.Bits p.Instance → ShannonKEM.Bits (Fin p.n) → ℝ),
+  p.t ≤ p.n →
+    p.success outputs =
+      (Cryptography.syndromeDecoding p.r (Cryptography.fixedWeight p.n p.t)).ex fun x =>
+        match x with
+        | ((H, s), e) =>
+          outputs
+            (Sum.elim
+              (fun x =>
+                match x with
+                | (i, j) => H i j)
+              s)
+            e
+'ShannonKEM.KEM.Sanity.symbols_form_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.SymbolsFormFields : Prop :=
+∀ C ∈ [ShannonKEM.code1, ShannonKEM.code3, ShannonKEM.code5],
+  Irreducible (ShannonKEM.ReedSolomon.modulus C.first.h C.first.poly) ∧
+    Irreducible (ShannonKEM.ReedSolomon.modulus C.second.h C.second.poly) ∧
+      Irreducible (ShannonKEM.ReedSolomon.modulus C.b C.p)
+'ShannonKEM.KEM.Sanity.one_key_is_the_usual_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.OneKeyIsTheUsualGame : Prop :=
+∀ (P : ShannonKEM.KEM.Params) (X : P.Implementation) (S h d : ℕ)
+  (E : ShannonKEM.KEM.ClassicalProgram (P.attackerQueries h d) (P.Challenge S) Unit),
+  ∃ E',
+    ShannonKEM.KEM.ClassicalProgram.cost E' = E.cost ∧
+      X.manyKeyAdvantage 0 (ShannonKEM.KEM.World.Accepts E') = X.advantage E.accepts
+'ShannonKEM.KEM.Sanity.network_game_can_be_won' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.NetworkGameCanBeWon : Prop :=
+∀ P ∈ [ShannonKEM.KEM.shannonKEM1, ShannonKEM.KEM.shannonKEM3, ShannonKEM.KEM.shannonKEM5],
+  ∀ (X : P.Implementation) (h d : ℕ), ∃ net E, 99 / 100 ≤ X.manyKeyAdvantage net.recipient (net.Accepts E)
+'ShannonKEM.KEM.Sanity.legitimate_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShannonKEM.KEM.LegitimateRuns : Prop :=
+∀ (P : ShannonKEM.KEM.Params) (U S h d : ℕ) (net : ShannonKEM.KEM.Network U S) (s s' : Fin S) (u : Fin U),
+  (∀ (w : ShannonKEM.KEM.World P U S),
+      net.oracles w ShannonKEM.KEM.NetworkRequest.test (net.index s) = w.challenge s ∧
+        net.oracles w ShannonKEM.KEM.NetworkRequest.reveal (net.index s') = w.key s' ∧
+          net.oracles w ShannonKEM.KEM.NetworkRequest.corrupt (net.userIndex u) = w.masterSeed u) ∧
+    ∃ E,
+      ∀ (w : ShannonKEM.KEM.World P U S),
+        ShannonKEM.KEM.queriesOf (net.oracles w) E.steps
+              (ShannonKEM.KEM.State.start (Sum.elim (Function.uncurry w.user) (Function.uncurry w.ciphertext))) =
+            [⟨ShannonKEM.KEM.NetworkRequest.test, net.index s⟩, ⟨ShannonKEM.KEM.NetworkRequest.reveal, net.index s'⟩,
+              ⟨ShannonKEM.KEM.NetworkRequest.corrupt, net.userIndex u⟩] ∧
+          (net.Accepts E w ↔ s ∈ net.targets ∧ s' ≠ s ∧ u ≠ net.recipient s)

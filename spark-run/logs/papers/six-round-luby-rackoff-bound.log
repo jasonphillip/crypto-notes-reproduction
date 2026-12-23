@@ -1,0 +1,102 @@
+# 2026-12-23T01:32:54Z  check.py six-round-luby-rackoff-bound  JOBS=4
+OK LubyRackoffSix.Definitions 4s
+OK LubyRackoffSix.Indicators 4s
+OK LubyRackoffSix.Fewer.Strategy 4s
+OK LubyRackoffSix.Middle.Swapping 4s
+OK LubyRackoffSix.Rounds 4s
+OK LubyRackoffSix.Middle.Weights 4s
+OK LubyRackoffSix.Statements 5s
+OK LubyRackoffSix.Limits.Matchings 6s
+OK LubyRackoffSix.Middle.Quantities 4s
+OK LubyRackoffSix.Middle.Moving 4s
+OK LubyRackoffSix.Distinguishers.TypicalTranscripts 5s
+OK LubyRackoffSix.Limits.ImpossiblePatterns 4s
+OK LubyRackoffSix.Middle.Patterns 5s
+OK LubyRackoffSix.Outer.FirstRound 5s
+OK LubyRackoffSix.Limits.KeySearch 4s
+OK LubyRackoffSix.Middle.Imposing 5s
+OK LubyRackoffSix.Outer.ForcedCollisions 9s
+OK LubyRackoffSix.Middle.Witnesses 6s
+OK LubyRackoffSix.Fewer.UniformAnswers 6s
+OK LubyRackoffSix.Limits.CountingPairs 15s
+OK LubyRackoffSix.Middle.CountingChains 6s
+OK LubyRackoffSix.Middle.Occurring 7s
+OK LubyRackoffSix.Middle.Trees 7s
+OK LubyRackoffSix.Middle.SameValue 10s
+OK LubyRackoffSix.Sanity 7s
+OK LubyRackoffSix.Middle.Search 8s
+OK LubyRackoffSix.Middle.CountingWitnesses 10s
+OK LubyRackoffSix.Middle.TotalWeight 10s
+OK LubyRackoffSix.Middle.FourRounds 4s
+OK LubyRackoffSix.Outer.EveryTranscript 9s
+OK LubyRackoffSix.Fewer.Means 9s
+OK LubyRackoffSix.Distinguishers.Ratio 6s
+OK LubyRackoffSix.Fewer.FiveAndFour 6s
+OK LubyRackoffSix.Distinguishers.Composition 4s
+OK LubyRackoffSix.Distinguishers.SixRounds 4s
+OK LubyRackoffSix.ByCounting 4s
+OK LubyRackoffSix.Abelian 5s
+OK LubyRackoffSix.Distinguishers.Cascade 6s
+OK LubyRackoffSix.Main 4s
+built 64 of 64 modules
+OK Shared.Cryptography.Definitions.Feistel 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK LubyRackoffSix.Definitions 3s
+OK LubyRackoffSix.Statements 3s
+built 5 of 5 modules
+TRUSTED 2 files, 214 lines
+LIBRARY 3 files, 310 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS LubyRackoffSix.six_rounds : LubyRackoffSix.SixRounds (896 declarations replayed)
+PASS LubyRackoffSix.six_rounds_abelian : LubyRackoffSix.SixRoundsAbelian (24 declarations replayed)
+PASS LubyRackoffSix.earlier_bound : LubyRackoffSix.EarlierBound (4 declarations replayed)
+PASS LubyRackoffSix.six_rounds_multi_user : LubyRackoffSix.SixRoundsMultiUser (0 declarations replayed)
+PASS LubyRackoffSix.every_transcript_six : LubyRackoffSix.EveryTranscriptSix (4 declarations replayed)
+PASS LubyRackoffSix.every_transcript_seven : LubyRackoffSix.EveryTranscriptSeven (6 declarations replayed)
+PASS LubyRackoffSix.five_rounds : LubyRackoffSix.FiveRounds (142 declarations replayed)
+PASS LubyRackoffSix.four_rounds : LubyRackoffSix.FourRounds (31 declarations replayed)
+PASS LubyRackoffSix.multiples_of_six_rounds : LubyRackoffSix.MultiplesOfSixRounds (44 declarations replayed)
+PASS LubyRackoffSix.queries_are_optimal : LubyRackoffSix.QueriesAreOptimal (14 declarations replayed)
+PASS LubyRackoffSix.five_rounds_are_tight : LubyRackoffSix.FiveRoundsAreTight (36 declarations replayed)
+PASS LubyRackoffSix.impossible_patterns : LubyRackoffSix.ImpossiblePatterns (50 declarations replayed)
+PROOF-ONLY LubyRackoffSix.four_middle_rounds [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.one_sub_middleRatio_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.Words.one_more_equation [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.Scene.switchable [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.Words.HoldByChance.tie_leaving [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.Words.ex_pr_occurs_le [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.Words.sum_weight_witness_le [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.pr_nextWords_eq_mul [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.pr_two_collisions_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.ex_agreements_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.ex_crowding_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.ex_relatedness_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Cryptography.QueryAlg.expectation_method [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Cryptography.QueryIndist.randomized (1 declarations replayed)
+PROOF-ONLY LubyRackoffSix.transcriptProb_six_ge_worst_case (4 declarations replayed)
+PROOF-ONLY LubyRackoffSix.ex_chanceAgreements_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.earlier_transcript_bound (1 declarations replayed)
+PROOF-ONLY LubyRackoffSix.impossible_patterns_example (5 declarations replayed)
+PROOF-ONLY LubyRackoffSix.impossible_patterns_larger_example (3 declarations replayed)
+PROOF-ONLY LubyRackoffSix.Ψ₆_eq_feistel (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.cascade_eq_feistel (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.other_rounds_eq_feistel (1 declarations replayed)
+PROOF-ONLY LubyRackoffSix.twoWayOracle_unif (1 declarations replayed)
+PROOF-ONLY LubyRackoffSix.multiUserOracle_unif (0 declarations replayed)
+PROOF-ONLY LubyRackoffSix.knownPlaintexts_inputs (1 declarations replayed)
+PROOF-ONLY LubyRackoffSix.one_round_is_broken (3 declarations replayed)
+PROOF-ONLY LubyRackoffSix.one_round_is_broken_by_known_plaintext (1 declarations replayed)
+PROOF-ONLY LubyRackoffSix.four_rounds_are_broken (4 declarations replayed)
+PROOF-ONLY LubyRackoffSix.four_rounds_miss_the_bound (4 declarations replayed)
+PROOF-ONLY LubyRackoffSix.six_rounds_two_queries (4 declarations replayed)
+PROOF-ONLY LubyRackoffSix.shared_key_is_broken (4 declarations replayed)
+PROOF-ONLY LubyRackoffSix.alikePairs_example (1 declarations replayed)
+PROOF-ONLY LubyRackoffSix.exists_switchable_scene [21 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY LubyRackoffSix.ByCounting.six_rounds_by_counting [5 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY LubyRackoffSix.ByCounting.decrypt_encrypt [3 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main a56c91643120877f passed

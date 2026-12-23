@@ -1,0 +1,115 @@
+# lean exit status 0
+# theorems asked: 12
+'LubyRackoffSix.six_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.SixRounds : Prop :=
+∀ (G H : Type) [inst : Group G] [inst_1 : Group H] [inst_2 : Fintype G] [inst_3 : Fintype H] (q : ℕ),
+  24 * q ≤ LubyRackoffSix.halfSize G H →
+    Cryptography.QueryIndist q (100 * ↑q ^ 2 / ↑(LubyRackoffSix.halfSize G H) ^ 2)
+      (LubyRackoffSix.twoWayOracle (LubyRackoffSix.Ψ₆ G H)) (Cryptography.idealPermutation (G × H))
+'LubyRackoffSix.six_rounds_abelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.SixRoundsAbelian : Prop :=
+∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G] (q : ℕ),
+  24 * q ≤ Fintype.card G →
+    Cryptography.QueryIndist q (100 * ↑q ^ 2 / ↑(Fintype.card G) ^ 2)
+      (law fun f => Cryptography.bothWays (Cryptography.feistel f)) (Cryptography.idealPermutation (G × G))
+'LubyRackoffSix.earlier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.EarlierBound : Prop :=
+∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G] (q : ℕ),
+  24 * q ≤ Fintype.card G →
+    Cryptography.QueryIndist q (8 * ↑q / ↑(Fintype.card G))
+      (law fun f => Cryptography.bothWays (Cryptography.feistel f)) (Cryptography.idealPermutation (G × G))
+'LubyRackoffSix.six_rounds_multi_user' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.SixRoundsMultiUser : Prop :=
+∀ (G H U : Type) [inst : Group G] [inst_1 : Group H] [inst_2 : Fintype G] [inst_3 : Fintype H] [inst_4 : Fintype U]
+  [inst_5 : DecidableEq U] (q qmax : ℕ),
+  24 * qmax ≤ LubyRackoffSix.halfSize G H →
+    ∀ (D : Cryptography.QueryAlg (U × Bool × G × H) (G × H) Bool),
+      D.AtMost q →
+        (∀ (user : U), Cryptography.QueryAlg.CostsAtMost (fun query => if query.1 = user then 1 else 0) D qmax) →
+          D.advantage (LubyRackoffSix.multiUserOracle U (LubyRackoffSix.Ψ₆ G H)) (Cryptography.idealCipher U (G × H)) ≤
+            100 * ↑q * ↑qmax / ↑(LubyRackoffSix.halfSize G H) ^ 2
+'LubyRackoffSix.every_transcript_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.EveryTranscriptSix : Prop :=
+∀ (G H : Type) [inst : Group G] [inst_1 : Group H] [inst_2 : Fintype G] [inst_3 : Fintype H] (q : ℕ),
+  24 * q ≤ LubyRackoffSix.halfSize G H →
+    ∀ (x y : Fin q → G × H),
+      Function.Injective x →
+        Function.Injective y →
+          have ρ := ↑q / ↑(LubyRackoffSix.halfSize G H);
+          (1 - 96 * ρ ^ 2 - 2 * ρ ^ 2 * ↑(LubyRackoffSix.alikePairs x y) / ↑(LubyRackoffSix.halfSize G H)) /
+              ↑(Fintype.card (G × H)) ^ q ≤
+            LubyRackoffSix.transcriptProb (LubyRackoffSix.Ψ₆ G H) x y
+'LubyRackoffSix.every_transcript_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.EveryTranscriptSeven : Prop :=
+∀ (G H : Type) [inst : Group G] [inst_1 : Group H] [inst_2 : Fintype G] [inst_3 : Fintype H] (q : ℕ),
+  24 * q ≤ LubyRackoffSix.halfSize G H →
+    ∀ (x : Fin q → G × H) (y : Fin q → H × G),
+      Function.Injective x →
+        Function.Injective y →
+          have ρ := ↑q / ↑(LubyRackoffSix.halfSize G H);
+          (1 - 97 * ρ ^ 2) / ↑(Fintype.card (G × H)) ^ q ≤ LubyRackoffSix.transcriptProb (LubyRackoffSix.Ψ₇ G H) x y
+'LubyRackoffSix.five_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.FiveRounds : Prop :=
+∀ (G H : Type) [inst : Group G] [inst_1 : Group H] [inst_2 : Fintype G] [inst_3 : Fintype H] (q : ℕ),
+  24 * q ≤ LubyRackoffSix.halfSize G H →
+    have ε := 100 * ↑q ^ 2 / ↑(LubyRackoffSix.halfSize G H) ^ 2;
+    Cryptography.QueryIndist q ε (LubyRackoffSix.forwardOracle (LubyRackoffSix.Ψ₅ G H))
+        (Cryptography.randomOracle (G × H) (H × G)) ∧
+      Cryptography.QueryIndist q ε (LubyRackoffSix.forwardOracle (LubyRackoffSix.Ψ₅ G H))
+        (LubyRackoffSix.forwardOracle (LubyRackoffSix.uniformBijection G H))
+'LubyRackoffSix.four_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.FourRounds : Prop :=
+∀ (G H : Type) [inst : Group G] [inst_1 : Group H] [inst_2 : Fintype G] [inst_3 : Fintype H] (q : ℕ),
+  24 * q ≤ LubyRackoffSix.halfSize G H →
+    have ε := 100 * ↑q ^ 2 / ↑(LubyRackoffSix.halfSize G H) ^ 2;
+    have real := LubyRackoffSix.knownPlaintexts q (LubyRackoffSix.forwardOracle (LubyRackoffSix.Ψ₄ G H));
+    Close ε real (LubyRackoffSix.knownPlaintexts q (Cryptography.randomOracle (G × H) (G × H))) ∧
+      Close ε real (LubyRackoffSix.knownPlaintexts q (LubyRackoffSix.forwardOracle (unif (Equiv.Perm (G × H)))))
+'LubyRackoffSix.multiples_of_six_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.MultiplesOfSixRounds : Prop :=
+∀ (G H : Type) [inst : Group G] [inst_1 : Group H] [inst_2 : Fintype G] [inst_3 : Fintype H] (q k : ℕ),
+  24 * q ≤ LubyRackoffSix.halfSize G H →
+    Cryptography.QueryIndist q ((100 * ↑q ^ 2 / ↑(LubyRackoffSix.halfSize G H) ^ 2) ^ k)
+      (LubyRackoffSix.twoWayOracle (LubyRackoffSix.cascade (LubyRackoffSix.Ψ₆ G H) k))
+      (Cryptography.idealPermutation (G × H))
+'LubyRackoffSix.queries_are_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.QueriesAreOptimal : Prop :=
+∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G],
+  8 ≤ Fintype.card G →
+    ∃ D,
+      D.AtMost (4 * Fintype.card G) ∧
+        1 - (1 / 4) ^ Fintype.card G ≤
+          D.advantage (law fun f => Cryptography.bothWays (Cryptography.feistel f))
+            (Cryptography.idealPermutation (G × G))
+'LubyRackoffSix.five_rounds_are_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.FiveRoundsAreTight : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (q : ℕ),
+  24 * q ≤ Fintype.card G →
+    have ε := ↑q * (↑q - 1) / (5 * ↑(Fintype.card G) ^ 2);
+    ∃ D,
+      D.AtMost q ∧
+        ε ≤
+            D.advantage (LubyRackoffSix.forwardOracle (LubyRackoffSix.Ψ₅ G G))
+              (Cryptography.randomOracle (G × G) (G × G)) ∧
+          ε ≤
+            D.advantage (LubyRackoffSix.forwardOracle (LubyRackoffSix.Ψ₅ G G))
+              (LubyRackoffSix.forwardOracle (LubyRackoffSix.uniformBijection G G))
+'LubyRackoffSix.impossible_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LubyRackoffSix.ImpossiblePatterns : Prop :=
+∀ (n : ℕ),
+  let Word := Fin n → ZMod 2;
+  ∀ (V V' : Submodule (ZMod 2) Word) (q : ℕ),
+    2 * Nat.card ↥V = q →
+      2 * Nat.card ↥V' = q →
+        V ⊔ V' = ⊤ →
+          have N := 2 ^ n;
+          have m := ↑q ^ 2 / (4 * N);
+          m < N / 2 →
+            ∀ (a a' : Word) (f₁ : Word → Word),
+              a ≠ a' →
+                have plaintext := Sum.elim (fun v => (↑v, a)) fun v => (↑v, a');
+                have x₃ := fun f₂ i =>
+                  ((Cryptography.feistelRound f₂) ((Cryptography.feistelRound f₁) (plaintext i))).2;
+                ((unif (↥V ⊕ ↥V' → Word)).pr fun balls =>
+                    ∃ f₂, LubyRackoffSix.pattern balls = LubyRackoffSix.pattern (x₃ f₂)) ≤
+                  Real.exp (-(m * (2 * m - 1) / N) + m ^ 2 / (N - 2 * m) ^ 2)

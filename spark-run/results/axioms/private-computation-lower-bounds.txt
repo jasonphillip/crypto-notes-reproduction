@@ -1,0 +1,154 @@
+# lean exit status 0
+# theorems asked: 25
+'CostOfPrivacy.two_party_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.TwoPartyBound : Prop :=
+∀ (n ℓ : ℕ) (R : Type) [Finite R] (D : CostOfPrivacy.Correlation 2 R),
+  Nat.card R ≤ 2 ^ ℓ →
+    CostOfPrivacy.maxInfo D ≤ 2 * ↑n - 2 * Real.logb 2 (↑n + ↑ℓ) - 16 →
+      (CostOfPrivacy.fraction fun f => CostOfPrivacy.TwoPartyComputable D f) ≤ 2 ^ (-(2 ^ n / 32))
+'CostOfPrivacy.ot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.OTBound : Prop :=
+CostOfPrivacy.AlmostAll₂ fun n f =>
+  ∀ (m : ℕ),
+    CostOfPrivacy.TwoPartyComputable (CostOfPrivacy.copies m CostOfPrivacy.randomOT) f →
+      2 * ↑n - 2 * Real.logb 2 ↑n - 21 < ↑m
+'CostOfPrivacy.ot_calls_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.OTCallsBound : Prop :=
+CostOfPrivacy.AlmostAll₂ fun n f =>
+  ∀ (m : ℕ), CostOfPrivacy.HybridComputable m f → 2 * ↑n - 2 * Real.logb 2 ↑n - 21 < ↑m
+'CostOfPrivacy.many_party_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.ManyPartyBound : Prop :=
+∀ (k n ℓ : ℕ) (R : Type) [Finite R] (D : CostOfPrivacy.Correlation k R),
+  2 ≤ k →
+    1 ≤ n →
+      Nat.card R ≤ 2 ^ ℓ →
+        CostOfPrivacy.maxInfo D < ↑(k.choose 2) * ↑n - (↑k - 1) * Real.logb 2 (16 * ↑k ^ 2 * (↑n + ↑ℓ + 1)) →
+          (CostOfPrivacy.fraction fun f => CostOfPrivacy.SharesComputable D f) ≤ 2 ^ (-(↑k ^ 2 * 2 ^ n))
+'CostOfPrivacy.triple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.TripleBound : Prop :=
+∃ C,
+  CostOfPrivacy.AlmostAll fun k n f =>
+    ∀ (m : ℕ),
+      CostOfPrivacy.SharesComputable (CostOfPrivacy.copies m (CostOfPrivacy.triple k)) f →
+        ↑(k.choose 2) * ↑n - C * ↑k * Real.logb 2 (↑k * ↑n) ≤ ↑m
+'CostOfPrivacy.triple_leading_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.TripleLeadingTerm : Prop :=
+∀ c < 1 / 2,
+  ∃ k₀,
+    CostOfPrivacy.AlmostAll fun k n f =>
+      k₀ ≤ k →
+        ∀ (m : ℕ),
+          CostOfPrivacy.SharesComputable (CostOfPrivacy.copies m (CostOfPrivacy.triple k)) f → c * ↑k ^ 2 * ↑n ≤ ↑m
+'CostOfPrivacy.three_party_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.ThreePartyEntropy : Prop :=
+∃ C,
+  CostOfPrivacy.AlmostAll₂ fun n f =>
+    ∀ (M : Type) (π : CostOfPrivacy.Protocol 3 n Unit M),
+      π.ComputesForCarol f →
+        (4 * ↑n - C * Real.logb 2 ↑n ≤ π.H fun e => (π.channel e 0 2, π.channel e 1 2)) ∧
+          (5 * ↑n - C * Real.logb 2 ↑n ≤ π.H fun e => (π.channel e 0 1, π.channel e 0 2)) ∧
+            (5 * ↑n - C * Real.logb 2 ↑n ≤ π.H fun e => (π.channel e 0 1, π.channel e 1 2)) ∧
+              7 * ↑n - C * Real.logb 2 ↑n ≤
+                ((π.H fun x => π.channel x 0 1) + π.H fun x => π.channel x 0 2) + π.H fun x => π.channel x 1 2
+'CostOfPrivacy.three_party_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.ThreePartyBits : Prop :=
+∃ C,
+  CostOfPrivacy.AlmostAll₂ fun n f =>
+    ∀ (π : CostOfPrivacy.Protocol 3 n Unit (List CostOfPrivacy.Bit)),
+      π.ComputesForCarol f →
+        π.HasPrefixFreeMessages →
+          ∀ (x : CostOfPrivacy.Inputs 2 n), 7 * ↑n - C * Real.logb 2 ↑n ≤ (π.plainRun x).ex fun e => ↑(π.bitsSent e)
+'CostOfPrivacy.tailored_correlation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.TailoredCorrelationBound : Prop :=
+∃ C,
+  CostOfPrivacy.AlmostAll₂ fun n f =>
+    ∀ (R : Type) (D : CostOfPrivacy.Correlation 2 R),
+      CostOfPrivacy.SharesComputable D f → 4 * ↑n - C * Real.logb 2 ↑n ≤ Law.entropy D
+'CostOfPrivacy.two_message_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.TwoMessageBound : Prop :=
+∀ (δ ε : ℝ),
+  0 ≤ δ →
+    0 ≤ ε →
+      2 * δ + ε < 1 →
+        CostOfPrivacy.AlmostAll₂ fun n f =>
+          ∀ (π : CostOfPrivacy.PSM 2 n),
+            π.Correct f δ →
+              π.Private f ε → 4 * ↑n - 2 * Real.logb 2 ↑n - 9 * Real.logb 2 (1 / (1 - 2 * δ - ε)) - 35 ≤ π.communication
+'CostOfPrivacy.two_message_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.TwoMessageThreshold : Prop :=
+∀ (δ ε : ℝ),
+  0 ≤ δ →
+    0 ≤ ε →
+      1 ≤ 2 * δ + ε →
+        ∀ (n : ℕ) (f : CostOfPrivacy.Fn 2 n), ∃ π, π.Correct f δ ∧ π.Private f ε ∧ π.communication ≤ 2 * ↑n + 4
+'CostOfPrivacy.many_message_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.ManyMessageBound : Prop :=
+∀ (δ ε : ℝ),
+  0 ≤ δ →
+    0 ≤ ε →
+      2 * δ + ε < 1 →
+        CostOfPrivacy.AlmostAll fun k n f =>
+          ∀ (π : CostOfPrivacy.PSM k n),
+            π.Correct f δ ∧ π.Private f ε ∨ π.WeaklyPrivate f →
+              ↑(Nat.card { i // π.length i ≤ ↑k * ↑n / 3 - 5 * Real.logb 2 (↑k * ↑n) }) ≤
+                2 + 11 / (1 - 2 * δ - ε) * √(↑k / ↑n)
+'CostOfPrivacy.many_message_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.ManyMessageTotal : Prop :=
+∀ (δ ε : ℝ),
+  0 ≤ δ →
+    0 ≤ ε →
+      2 * δ + ε < 1 →
+        ∀ c < 1 / 3,
+          ∃ k₀,
+            CostOfPrivacy.AlmostAll fun k n f =>
+              k₀ ≤ k →
+                ∀ (π : CostOfPrivacy.PSM k n),
+                  π.Correct f δ ∧ π.Private f ε ∨ π.WeaklyPrivate f → c * ↑k ^ 2 * ↑n ≤ π.communication
+'CostOfPrivacy.one_bit_inputs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.OneBitInputsBound : Prop :=
+CostOfPrivacy.AlmostAll fun k n f =>
+  n = 1 →
+    ∀ (π : CostOfPrivacy.PSM k n),
+      π.WeaklyPrivate f →
+        3 * ↑k ^ 2 / 8 - 6 * ↑k * Real.logb 2 ↑k ≤ π.communication ∧ ∃ i, ↑k / 2 - 5 * Real.logb 2 ↑k < π.length i
+'CostOfPrivacy.perfect_is_weakly_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.PerfectIsWeaklyPrivate : Prop :=
+∀ (k n : ℕ) (f : CostOfPrivacy.Fn k n) (π : CostOfPrivacy.PSM k n), π.Correct f 0 → π.Private f 0 → π.WeaklyPrivate f
+'CostOfPrivacy.weak_privacy_many_parties' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.WeakPrivacyManyParties : Prop :=
+∀ (k : ℕ) (f : CostOfPrivacy.Fn k 1), 0 < k → ∃ π, π.WeaklyPrivate f ∧ ∀ (i : Fin k), π.length i = 2 * ↑k
+'CostOfPrivacy.weak_privacy_two_parties' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.WeakPrivacyTwoParties : Prop :=
+∀ (n : ℕ) (f : CostOfPrivacy.Fn 2 n), ∃ π, π.WeaklyPrivate f ∧ ∀ (i : Fin 2), π.length i = ↑n + 4
+'CostOfPrivacy.max_info_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.MaxInfoCounts : Prop :=
+∀ (m : ℕ),
+  CostOfPrivacy.maxInfo (CostOfPrivacy.copies m CostOfPrivacy.randomOT) = ↑m ∧
+    ∀ (k : ℕ), 2 ≤ k → CostOfPrivacy.maxInfo (CostOfPrivacy.copies m (CostOfPrivacy.triple k)) = ↑m
+'CostOfPrivacy.random_ots_implement_calls' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.RandomOTsImplementCalls : Prop :=
+∀ (m n : ℕ) (f : CostOfPrivacy.Fn 2 n),
+  CostOfPrivacy.ComputableWithOTCalls m f → ∃ M π, π.ComputesPrivately (CostOfPrivacy.copies m CostOfPrivacy.randomOT) f
+'CostOfPrivacy.inner_product_protocol' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.InnerProductProtocol : Prop :=
+∀ (n : ℕ), CostOfPrivacy.ComputableWithOTCalls n fun x => ∑ i, x 0 i * x 1 i
+'CostOfPrivacy.ots_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.OTsSuffice : Prop :=
+∀ (n : ℕ) (f : CostOfPrivacy.Fn 2 n), CostOfPrivacy.ComputableWithOTCalls (2 ^ n) f
+'CostOfPrivacy.triples_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.TriplesSuffice : Prop :=
+∀ (k n : ℕ) (f : CostOfPrivacy.Fn k n),
+  0 < k → ∃ m, CostOfPrivacy.SharesComputable (CostOfPrivacy.copies m (CostOfPrivacy.triple k)) f
+'CostOfPrivacy.one_triple_per_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.OneTriplePerAnd : Prop :=
+∀ (k n m : ℕ) (gate : Fin m → CostOfPrivacy.Fn k n) (f : CostOfPrivacy.Fn k n),
+  0 < k →
+    (∀ (t : Fin m), ∃ l r, CostOfPrivacy.IsXorOf gate (↑t) l ∧ CostOfPrivacy.IsXorOf gate (↑t) r ∧ gate t = l * r) →
+      CostOfPrivacy.IsXorOf gate m f →
+        CostOfPrivacy.SharesComputable (CostOfPrivacy.copies m (CostOfPrivacy.triple k)) f
+'CostOfPrivacy.three_parties_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.ThreePartiesSuffice : Prop :=
+∀ (n : ℕ) (f : CostOfPrivacy.Fn 2 n), ∃ π, π.ComputesForCarol f ∧ π.HasPrefixFreeMessages
+'CostOfPrivacy.simultaneous_messages_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CostOfPrivacy.SimultaneousMessagesSuffice : Prop :=
+∀ (k n : ℕ) (f : CostOfPrivacy.Fn k n), 0 < k → ∃ π, π.Correct f 0 ∧ π.Private f 0

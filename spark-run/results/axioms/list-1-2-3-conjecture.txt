@@ -1,0 +1,203 @@
+# lean exit status 0
+# theorems asked: 28
+'List123.list_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.ListOneTwoThree : Prop :=
+∀ (V : Type) [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  List123.NoIsolatedEdge G →
+    ∀ (a : V → ℝ) (L : Sym2 V → Finset ℝ),
+      (∀ e ∈ G.edgeSet, (L e).card = 3) →
+        ∃ y,
+          (∀ e ∈ G.edgeSet, y e ∈ L e) ∧
+            ∀ (u v : V), G.Adj u v → a u + List123.vertexSum G y u ≠ a v + List123.vertexSum G y v
+'List123.one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.OneTwoThree : Prop :=
+∀ (V : Type) [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  List123.NoIsolatedEdge G →
+    ∃ y,
+      (∀ e ∈ G.edgeSet, y e ∈ Finset.Icc 1 3) ∧
+        ∀ (u v : V), G.Adj u v → List123.vertexSum G y u ≠ List123.vertexSum G y v
+'List123.isolated_edges_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.IsolatedEdgesFail : Prop :=
+∀ (V : Type) [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj] (y : Sym2 V → ℝ),
+  (∀ (u v : V), G.Adj u v → List123.vertexSum G y u ≠ List123.vertexSum G y v) → List123.NoIsolatedEdge G
+'List123.triangle_needs_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.TriangleNeedsThree : Prop :=
+∀ (L : Finset ℝ) (y : Sym2 (Fin 3) → ℝ),
+  (∀ e ∈ ⊤.edgeSet, y e ∈ L) → (∀ (u v : Fin 3), u ≠ v → List123.vertexSum ⊤ y u ≠ List123.vertexSum ⊤ y v) → 3 ≤ L.card
+'List123.counting_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.CountingCriterion : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K], List123.CriterionOver K
+'List123.criterion_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.CriterionIsSharp : Prop :=
+∀ (K : Type) [inst : Field K] (m : ℕ),
+  1 ≤ m →
+    ∃ σ x A α L,
+      (∀ (i : σ), (L i).card = 2) ∧
+        List123.spareValues A L Finset.univ = 2 * m - 2 ∧
+          (∀ (J : Finset (Fin m)), J ≠ Finset.univ → 2 * J.card - 1 ≤ List123.spareValues A L J) ∧
+            ¬List123.CanBeMet A α L
+'List123.splitting_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.SplittingTheorem : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K], List123.SplittingOver K
+'List123.fails_modulo_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.FailsModuloPrimes : Prop :=
+∀ (K : Type) [inst : Field K] (p : ℕ) [CharP K p], Nat.Prime p → ¬List123.SplittingOver K ∧ ¬List123.CriterionOver K
+'List123.refined_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.RefinedSplitting : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (ι σ : Type) [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]
+  [inst_4 : Fintype σ] (A : Matrix ι σ K) (b : ι → ℕ) (c : σ → ℕ),
+  (∀ (j : ι), 1 ≤ b j) →
+    (∀ (J : Finset ι), ∑ j ∈ J, b j ≤ ∑ i ∈ List123.occurring A J, c i) →
+      ∀ (j₀ : Option ι),
+        ∃ k J I,
+          (∀ (r : Fin k), j₀ ≠ some (J r)) ∧
+            (A.submatrix ⇑J ⇑I).det ≠ 0 ∧
+              List123.HasMonomialDividing
+                ((∏ r, MvPolynomial.X (I r)) *
+                  ∏ j, List123.rowForm A j ^ if j ∈ Finset.map J Finset.univ then b j - 1 else b j)
+                c
+'List123.general_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.GeneralCriterion : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (ι σ : Type) [inst_2 : Fintype ι] [inst_3 : Fintype σ] (A : Matrix ι σ K)
+  (t : ι → ℕ) (c : σ → ℕ),
+  (∀ (j : ι), 1 ≤ t j) →
+    ((∀ (J : Finset ι), J.Nonempty → ∑ j ∈ J, t j + J.card - 1 ≤ ∑ i ∈ List123.occurring A J, c i) ∨
+        ∀ (J : Finset ι),
+          (∑ j ∈ J, if (List123.occurring A {j}).card = 1 then t j else t j + 1) ≤ ∑ i ∈ List123.occurring A J, c i) →
+      List123.HasMonomialDividing (∏ j, List123.rowForm A j ^ t j) c
+'List123.monomial_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.MonomialSuffices : Prop :=
+∀ (K : Type) [inst : Field K] (ι σ : Type) [inst_1 : Fintype ι] [inst_2 : Fintype σ] (A : Matrix ι σ K) (t : ι → ℕ)
+  (c : σ → ℕ),
+  List123.HasMonomialDividing (∏ j, List123.rowForm A j ^ t j) c →
+    ∀ (L : σ → Finset K) (F : ι → Finset K),
+      (∀ (i : σ), c i < (L i).card) →
+        (∀ (j : ι), (F j).card ≤ t j) → ∃ y, (∀ (i : σ), y i ∈ L i) ∧ ∀ (j : ι), A j ⬝ᵥ y ∉ F j
+'List123.algebraic_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.AlgebraicOneTwoThree : Prop :=
+∀ (n : ℕ) (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj],
+  List123.NoIsolatedEdge G →
+    List123.HasMonomialDividing
+      (∏ u, ∏ v with u < v ∧ G.Adj u v, (List123.vertexSum G MvPolynomial.X u - List123.vertexSum G MvPolynomial.X v))
+      fun x => 2
+'List123.nonzero_permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.NonzeroPermanent : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (m n : ℕ) (A : Matrix (Fin m) (Fin n) K),
+  (∀ (J : Finset (Fin m)), J.Nonempty → 2 * J.card - 1 ≤ (List123.occurring A J).card) → List123.HasFullPermanentRank A
+'List123.saxton_yu' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.SaxtonYu : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (A : Matrix (Fin (n + 1)) (Fin (n + 1)) K)
+  (B : Matrix (Fin (n + 1)) (Fin n) K),
+  List123.HasNonzeroDiagonal A → (∃ row, ∀ (i : Fin n), B (row i) i ≠ 0) → List123.HasFullPermanentRank (A.fromCols B)
+'List123.kahn_yu' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.KahnYu : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (A B : Matrix (Fin n) (Fin n) K),
+  A.det ≠ 0 → B.det ≠ 0 → List123.HasFullPermanentRank (A.fromCols B)
+'List123.tarsi_shader' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.TarsiShader : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (n : ℕ) (A : Matrix (Fin n) (Fin n) K),
+  List123.HasNonzeroDiagonal A →
+    List123.HasFullPermanentRank (A.fromCols A) ∧ ∃ k J I, n ≤ 2 * k ∧ (A.submatrix ⇑J ⇑I).permanent ≠ 0
+'List123.forbidden_out_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.ForbiddenOutDegrees : Prop :=
+∀ (V E : Type) [Fintype V] [inst : DecidableEq V] [inst_1 : Fintype E] (G : Multigraph V E),
+  G.IsLoopless →
+    ∀ (F : V → Finset ℤ),
+      (∀ (v : V), F v = ∅ ∨ ↑(F v).card ≤ ↑(G.degree v) / 2 - 1) →
+        ∃ D, List123.IsOrientation D G ∧ ∀ (v : V), ↑(List123.outDegree D v) ∉ F v
+'List123.even_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.EvenDegrees : Prop :=
+∀ (V E : Type) [Fintype V] [inst : DecidableEq V] [inst_1 : Fintype E] (G : Multigraph V E),
+  G.IsLoopless →
+    (∀ (v : V), Even (G.degree v)) →
+      ∀ (F : V → Finset ℤ),
+        (∀ (v : V), F v = ∅ ∨ 2 * (F v).card < G.degree v) →
+          ∃ D, List123.IsOrientation D G ∧ ∀ (v : V), ↑(List123.outDegree D v) ∉ F v
+'List123.additive_colorings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.AdditiveColorings : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (V : Type) [inst_2 : Fintype V] (G : SimpleGraph V)
+  [inst_3 : DecidableRel G.Adj] (μ : ℝ),
+  (∀ (U : Finset V), ↑(G.interedges U U).card ≤ μ * ↑U.card) →
+    ∀ (L : V → Finset K),
+      (∀ (v : V), (L v).card = ⌈μ⌉₊ + 1) → ∃ y, (∀ (v : V), y v ∈ L v) ∧ List123.IsAdditiveColoring G y
+'List123.bounded_degree_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.BoundedDegreeLists : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (V : Type) [inst_2 : Fintype V] (G : SimpleGraph V)
+  [inst_3 : DecidableRel G.Adj] (Δ : ℕ),
+  (∀ (v : V), G.degree v ≤ Δ) →
+    ∀ (L : V → Finset K), (∀ (v : V), (L v).card = Δ + 1) → ∃ y, (∀ (v : V), y v ∈ L v) ∧ List123.IsAdditiveColoring G y
+'List123.planar_lists_of_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.PlanarListsOfSeven : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (V : Type) [inst_2 : Fintype V] (G : SimpleGraph V)
+  [inst_3 : DecidableRel G.Adj],
+  G.IsPlanar →
+    ∀ (L : V → Finset K), (∀ (v : V), (L v).card = 7) → ∃ y, (∀ (v : V), y v ∈ L v) ∧ List123.IsAdditiveColoring G y
+'List123.planar_one_to_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.PlanarOneToSeven : Prop :=
+∀ (V : Type) [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  G.IsPlanar → ∃ y, (∀ (v : V), y v ∈ Finset.Icc 1 7) ∧ List123.IsAdditiveColoring G y
+'List123.alon_tarsi_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.AlonTarsiNumbers : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (V E : Type) [inst_2 : Fintype V] [inst_3 : DecidableEq V]
+  [inst_4 : Fintype E] (H : E → Finset V) (ρ : ℝ),
+  (∀ (e : E), (H e).Nonempty) →
+    (∀ (U : Finset V), U.Nonempty → ↑{e | H e ⊆ U}.card ≤ ρ * ↑U.card) →
+      ∀ (A : Matrix E V K),
+        (∀ (e : E) (v : V), A e v ≠ 0 ↔ v ∈ H e) →
+          List123.HasMonomialDividing (∏ e, List123.rowForm A e) fun x => ⌈2 * ρ⌉₊
+'List123.outside_a_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.OutsideAForest : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (V : Type) [inst_2 : Fintype V] (G : SimpleGraph V)
+  [inst_3 : DecidableRel G.Adj],
+  ∃ G₀ ≤ G,
+    G₀.IsAcyclic ∧
+      ∀ (a : V → K) (L : Sym2 V → Finset K),
+        (∀ e ∈ G.edgeSet, (L e).card = 2) →
+          ∃ y,
+            (∀ e ∈ G.edgeSet, y e ∈ L e) ∧
+              ∀ (u v : V), G.Adj u v → ¬G₀.Adj u v → a u + List123.vertexSum G y u ≠ a v + List123.vertexSum G y v
+'List123.weak_hypergraph_weighting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.WeakHypergraphWeighting : Prop :=
+∀ (V E : Type) [Fintype V] [inst : DecidableEq V] [inst_1 : Fintype E] (H : E → Finset V) (r : ℕ),
+  2 ≤ r →
+    (∀ (e : E), (H e).card = r) →
+      Function.Injective H →
+        (∀ (e : E), ∃ e', e' ≠ e ∧ (H e ∩ H e').Nonempty) →
+          ∀ (L : E → Finset ℝ),
+            (∀ (e : E), (L e).card = 3 ∧ ∀ x ∈ L e, 0 < x) →
+              ∃ y,
+                (∀ (e : E), y e ∈ L e) ∧
+                  ∀ (e : E), ∃ u ∈ H e, ∃ v ∈ H e, List123.hyperSum H y u ≠ List123.hyperSum H y v
+'List123.uniform_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.UniformOneTwoThree : Prop :=
+∀ (V E : Type) [Fintype V] [inst : DecidableEq V] [inst_1 : Fintype E] (H : E → Finset V) (r : ℕ),
+  2 ≤ r →
+    (∀ (e : E), (H e).card = r) →
+      Function.Injective H →
+        (∀ (e : E), ∃ e', e' ≠ e ∧ (H e ∩ H e').Nonempty) →
+          ∃ y,
+            (∀ (e : E), y e ∈ Finset.Icc 1 3) ∧
+              ∀ (e : E), ∃ u ∈ H e, ∃ v ∈ H e, List123.hyperSum H y u ≠ List123.hyperSum H y v
+'List123.strong_hypergraph_weighting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.StrongHypergraphWeighting : Prop :=
+∀ (K : Type) [inst : Field K] [CharZero K] (V E : Type) [Fintype V] [inst_3 : DecidableEq V] [inst_4 : Fintype E]
+  (H : E → Finset V) (r : ℕ),
+  2 ≤ r →
+    (∀ (e : E), (H e).card ≤ r) →
+      (∀ (u v : V), (∀ (e : E), u ∈ H e ↔ v ∈ H e) → u = v) →
+        ∀ (a : V → K) (L : E → Finset K),
+          (∀ (e : E), (L e).card = r ^ 2 - r + 1) →
+            ∃ y,
+              (∀ (e : E), y e ∈ L e) ∧
+                ∀ (e : E), ∀ u ∈ H e, ∀ v ∈ H e, u ≠ v → a u + List123.hyperSum H y u ≠ a v + List123.hyperSum H y v
+'List123.strong_weighting_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def List123.StrongWeightingIsSharp : Prop :=
+∀ (P L : Type) [inst : Membership P L] [Finite P] [Finite L] [inst_3 : Configuration.ProjectivePlane P L] (r : ℕ),
+  r = Configuration.ProjectivePlane.order P L + 1 →
+    ∃ V E x x x_1 H,
+      (∀ (e : E), (H e).card = r) ∧
+        (∀ (u v : V), (∀ (e : E), u ∈ H e ↔ v ∈ H e) → u = v) ∧
+          ∀ (S : Finset ℝ) (y : E → ℝ),
+            (∀ (e : E), y e ∈ S) →
+              (∀ (e : E), ∀ u ∈ H e, ∀ v ∈ H e, u ≠ v → List123.hyperSum H y u ≠ List123.hyperSum H y v) →
+                r ^ 2 - r + 1 ≤ S.card

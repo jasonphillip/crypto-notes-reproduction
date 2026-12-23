@@ -1,0 +1,111 @@
+# 2026-12-23T01:25:19Z  check.py clique-counting-beats-matrix-product  JOBS=4
+OK Shared.Complexity.Definitions.ArithCircuit 4s
+OK Shared.Complexity.Definitions.WordMachine 4s
+OK Shared.Complexity.WordRAM.Fast.Attr 5s
+OK Shared.Complexity.WordRAM.Fast.Term 7s
+OK Shared.LinearAlgebra.Definitions.Tensors 3s
+OK CliqueCounting.Batching 4s
+OK Shared.Complexity.WordRAM.Hierarchy.Stack 4s
+OK Shared.Complexity.WordRAM.Fast.Runs 4s
+OK CliqueCounting.Definitions 4s
+OK CliqueCounting.Background.BigO 4s
+OK Shared.Complexity.WordRAM.Fast.Basic 7s
+OK Shared.LinearAlgebra.Tensors 9s
+OK CliqueCounting.Batching.Grid 13s
+OK CliqueCounting.Algorithm.Identity 6s
+OK Shared.LinearAlgebra.MatrixMultiplication 6s
+OK Shared.Complexity.WordRAM.Fast.Rules 7s
+OK Shared.Complexity.WordRAM.Hierarchy.Wide 6s
+OK Shared.Complexity.WordRAM.Fast.Tactic 5s
+OK CliqueCounting.Background.Programs 6s
+OK Shared.Complexity.WordRAM.Fast.Heap 11s
+OK Shared.Complexity.WordRAM.Fast.Int 6s
+OK Shared.Complexity.WordRAM.Fast.Loops 4s
+OK Shared.Complexity.WordRAM.Fast.Machine 5s
+OK CliqueCounting.Background.Bilinear 6s
+OK Shared.Complexity.WordRAM.Hierarchy.Trie 5s
+OK Shared.Complexity.WordRAM.Fast.Numbers 7s
+OK CliqueCounting.Statements 7s
+OK Shared.Complexity.WordRAM.Hierarchy.Round 7s
+OK Shared.Complexity.WordRAM.Fast.Lists 5s
+OK Shared.Complexity.WordRAM.Hierarchy.Universal 14s
+OK CliqueCounting.Background.Loops 4s
+OK Shared.Complexity.WordRAM.Hierarchy 4s
+OK CliqueCounting.Background.ShortLoops 4s
+OK CliqueCounting.Background.Lookup 4s
+OK CliqueCounting.Background.Listed 5s
+OK CliqueCounting.Model 5s
+OK CliqueCounting.Batching.Computing 5s
+OK CliqueCounting.Model.WordRAM 6s
+OK CliqueCounting.Model.Products 11s
+OK CliqueCounting.Tests.Reading 6s
+OK CliqueCounting.Model.Circuits 4s
+OK CliqueCounting.Model.FastMultiplication 6s
+OK CliqueCounting.Algorithm.Cost 8s
+OK CliqueCounting.Algorithm.Grouping 7s
+OK CliqueCounting.Algorithm 6s
+OK CliqueCounting.Operations 5s
+OK CliqueCounting.Counting 6s
+OK CliqueCounting.Schoolbook 5s
+OK CliqueCounting.Time 6s
+OK CliqueCounting.Triangles 8s
+OK CliqueCounting.Tests.Baseline 4s
+OK CliqueCounting.Sanity 5s
+OK CliqueCounting 3s
+built 84 of 84 modules
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.LinearAlgebra.Definitions.Tensors 3s
+OK Shared.Complexity.Definitions.ArithCircuit 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.Complexity.Definitions.WordMachine 3s
+OK CliqueCounting.Definitions 4s
+OK CliqueCounting.Statements 3s
+built 7 of 7 modules
+TRUSTED 2 files, 167 lines
+LIBRARY 5 files, 436 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS CliqueCounting.faster_than_one_product : CliqueCounting.FasterThanOneProduct (1683 declarations replayed)
+PASS CliqueCounting.saving_grows_linearly : CliqueCounting.SavingGrowsLinearly (10 declarations replayed)
+PASS CliqueCounting.hypothesis_needs_omega_two : CliqueCounting.HypothesisNeedsOmegaTwo (7 declarations replayed)
+PASS CliqueCounting.any_field : CliqueCounting.AnyField (70 declarations replayed)
+PASS CliqueCounting.below_field_exponent : CliqueCounting.BelowFieldExponent (6 declarations replayed)
+PASS CliqueCounting.black_box : CliqueCounting.BlackBox (4 declarations replayed)
+PASS CliqueCounting.no_saving_for_triangles : CliqueCounting.NoSavingForTriangles (21 declarations replayed)
+PASS CliqueCounting.cliqueSum_counts : CliqueCounting.CliqueSumCounts (0 declarations replayed)
+PASS CliqueCounting.nesetril_poljak : CliqueCounting.NesetrilPoljak (3 declarations replayed)
+PASS CliqueCounting.detection_is_quadratic : CliqueCounting.DetectionIsQuadratic (26 declarations replayed)
+PASS CliqueCounting.exponent_by_circuits : CliqueCounting.ExponentByCircuits (7 declarations replayed)
+PROOF-ONLY CliqueCounting.Grid.card_kept_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.Grid.card_label_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.Grid.kept_cross [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.Batching.Together.induced_matching [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.Grid.saving_lt [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CliqueCounting.Grid.saving_lt_of_quarter [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CliqueCounting.exists_batching [96 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.Weights.Φ_eq [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.has_mainTerm [125 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.has_correction [124 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.Model.Multiplies.sums [92 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.operations_le [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CliqueCounting.below_field_exponent_polynomial (1 declarations replayed)
+PROOF-ONLY CliqueCounting.saving_pos [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.countsCliques_saving [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.countsCliques_saving_large [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.Reaches.exists_circuit [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueCounting.schoolbook [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CliqueCounting.cliqueHypothesis_two (1 declarations replayed)
+PROOF-ONLY CliqueCounting.cliqueHypothesis_three (1 declarations replayed)
+PROOF-ONLY CliqueCounting.not_cliqueHypothesis_one (3 declarations replayed)
+PROOF-ONLY CliqueCounting.weakCliqueHypothesis_of_frequently (3 declarations replayed)
+PROOF-ONLY CliqueCounting.exists_not_inTime (19 declarations replayed)
+PROOF-ONLY CliqueCounting.sumsCliques_by_one_product (1 declarations replayed)
+PROOF-ONLY CliqueCounting.SumsCliques.two_le (4 declarations replayed)
+PROOF-ONLY CliqueCounting.ReducesToProducts.exists_circuit (2 declarations replayed)
+PROOF-ONLY CliqueCounting.MultipliesMatrices.sumsCliques_of_calls (2 declarations replayed)
+PROOF-ONLY CliqueCounting.no_saving_on_calls_for_triangles (1 declarations replayed)
+PROOF-ONLY Complexity.WordRAM.time_hierarchy (319 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 19c0caf95615131e passed

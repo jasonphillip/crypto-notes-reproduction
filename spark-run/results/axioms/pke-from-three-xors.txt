@@ -1,0 +1,198 @@
+# lean exit status 0
+# theorems asked: 22
+'ThreeXors.Paper.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.MainTheorem : Prop :=
+∀ (d : ℕ),
+  0 < d →
+    ThreeXors.Paper.GivesPublicKeys (ThreeXors.Paper.HardToInvert ThreeXors.Paper.triSumAnd (ThreeXors.Paper.outputs d))
+'ThreeXors.Paper.for_any_predicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.ForAnyPredicate : Prop :=
+∀ (k : ℕ) (P : Cryptography.Str k → Complexity.F2) (m : ℕ → ℕ),
+  ThreeXors.Paper.IsBalanced P →
+    ThreeXors.Paper.HasPolynomialStretch m → ThreeXors.Paper.GivesPublicKeys (ThreeXors.Paper.HardToInvert P m)
+'ThreeXors.Paper.theorems_in_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.TheoremsInFull : Prop :=
+ThreeXors.Paper.TheoremsAgainst ThreeXors.Paper.circuits (1 / 2)
+'ThreeXors.Paper.general_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.GeneralConstruction : Prop :=
+∃ κ > 0, ∃ c₀ a₀ a, ThreeXors.Paper.ConstructionWorks κ c₀ a₀ a
+'ThreeXors.Paper.local_generators_give_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.LocalGeneratorsGiveHypothesis : Prop :=
+∀ κ > 0,
+  ∀ (c₀ k d : ℕ),
+    d > 0 →
+      ∃ s,
+        ∀ L ∈ {Cryptography.Polynomially, Cryptography.Subexponentially},
+          ThreeXors.Paper.circuits.LocalGeneratorsExist k (ThreeXors.Paper.outputs d) (1 / ↑s.W) L →
+            ThreeXors.Paper.circuits.HintProblemIsHard L → s.HypothesisHolds L
+'ThreeXors.Paper.one_wayness_gives_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.OneWaynessGivesHypothesis : Prop :=
+∀ κ > 0,
+  ∀ (c₀ k : ℕ) (M : ℕ → ℕ),
+    ThreeXors.Paper.HasPolynomialStretch M →
+      ∃ s,
+        ∀ (P : Cryptography.Str k → Complexity.F2),
+          ThreeXors.Paper.IsBalanced P →
+            ∀ L ∈ {Cryptography.Polynomially, Cryptography.Subexponentially},
+              ThreeXors.Paper.HardToInvert P M L → s.HypothesisHolds L
+'ThreeXors.Paper.halves_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.HalvesMeet : Prop :=
+∀ (κ c₀ a : ℕ) (s : ThreeXors.Paper.Setting κ c₀),
+  (s.HypothesisHolds Cryptography.Polynomially → ∀ (q : ℕ), ∀ᶠ (m : ℕ) in Filter.atTop, s.HypothesisFor a m (q * m)) ∧
+    (s.HypothesisHolds Cryptography.Subexponentially →
+      ∃ r > 1, ∀ᶠ (m : ℕ) in Filter.atTop, s.HypothesisFor a m (2 ^ (m / r)))
+'ThreeXors.Paper.same_schemes_for_every_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.SameSchemesForEveryFunction : Prop :=
+∃ κ c₀ a₀ a E O,
+  ThreeXors.Paper.EncryptionWorks κ c₀ a₀ a E ∧
+    ThreeXors.Paper.ObfuscationWorks κ c₀ a₀ a O ∧
+      ∀ (k : ℕ) (M : ℕ → ℕ),
+        ThreeXors.Paper.HasPolynomialStretch M →
+          ∃ s,
+            ∀ (P : Cryptography.Str k → Complexity.F2),
+              ThreeXors.Paper.IsBalanced P →
+                (ThreeXors.Paper.HardToInvert P M Cryptography.Polynomially →
+                    ∀ (q : ℕ),
+                      ∀ᶠ (m : ℕ) in Filter.atTop,
+                        ∃ (h : c₀ ≤ m), ThreeXors.Paper.SecureAt E O { toSetting := s, m := m, isScale := h } (q * m)) ∧
+                  (ThreeXors.Paper.HardToInvert P M Cryptography.Subexponentially →
+                    ∃ r > 1,
+                      ∀ᶠ (m : ℕ) in Filter.atTop,
+                        ∃ (h : c₀ ≤ m),
+                          ThreeXors.Paper.SecureAt E O { toSetting := s, m := m, isScale := h } (2 ^ (m / r)))
+'ThreeXors.Paper.forms_give_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.FormsGivePads : Prop :=
+∀ (t : ThreeXors.Paper.PadTree) (T τ Λ S : ℕ) (ε : ℝ),
+  t.HasRoom T τ Λ →
+    (∀ (R G R' G' : Set (Fin t.n)),
+        List.Pairwise Disjoint [R, G, R', G'] →
+          ∀ (D : ThreeXors.Paper.Rule R G T) (Z : ThreeXors.Paper.Rule R' G' 2),
+            ThreeXors.Paper.PseudorandomWithin
+              {F |
+                ∀ (α β : Cryptography.Str (4 * t.ℓ)),
+                  ∃ f g, D.IsForm Λ f ∧ Z.IsForm (τ * (G.ncard + t.u)) g ∧ F α β = f + g}
+              S ε) →
+      t.HasPads S (2 ^ t.u * ε)
+'ThreeXors.Paper.identity_gives_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.IdentityGivesPads : Prop :=
+∀ (t : ThreeXors.Paper.PadTree) (T τ Λ S : ℕ) (ε : ℝ),
+  t.HasRoom T (τ + 1) Λ →
+    ∀ b ≤ t.u,
+      (∀ f ∈ Set.Icc b (2 * t.n),
+          ThreeXors.Paper.PseudorandomWithin
+            {θ |
+              ∀ (p : ThreeXors.Paper.Placement t.n T f) (a : Cryptography.Str t.n),
+                ThreeXors.Paper.HasTwoParts (τ * f + t.u) Λ fun o x y => θ (a, p.put o y) x}
+            S ε) →
+        t.HasPads S (2 ^ t.u * ε)
+'ThreeXors.Paper.decomposition_gives_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.DecompositionGivesPads : Prop :=
+∀ (t : ThreeXors.Paper.PadTree) (T τ B K b b' L L' : ℕ),
+  t.HasRoom T (τ + 1) (B + b') →
+    b + b' ≤ t.u →
+      L + t.u ≤ L' →
+        ThreeXors.Paper.LookupMatrixExists t.n K b b' L' →
+          (∀ f ∈ Set.Icc b (2 * t.n), ThreeXors.Paper.HasDecomposition K f T (τ * f) B) → t.HasPads (2 ^ L) (1 / 2 ^ L)
+'ThreeXors.Paper.decompositions_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.DecompositionsExist : Prop :=
+∀ (i c : ℕ),
+  ∀ᶠ (s : ℕ) in Filter.atTop,
+    ∃ T τ B,
+      0 < T ∧
+        ↑T ≤ 2 ^ ↑s ^ (3 / 10) ∧
+          τ ≤ 2 ^ s ∧
+            ∀ᶠ (f : ℕ) in Filter.atTop,
+              ∀ K ≤ 2 ^ (i * s), ThreeXors.Paper.HasDecomposition K f T (τ * f) (B + f / 2 ^ (c * s))
+'ThreeXors.Paper.matrix_gives_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.MatrixGivesPads : Prop :=
+∀ κ > 0,
+  ∀ (c₀ x : ℕ),
+    x > 0 →
+      ∀ᶠ (j : ℕ) in Filter.atTop,
+        ∃ s,
+          s.j = j ∧
+            s.W = x * (ThreeXors.Paper.exponent κ * j + 4) ∧
+              ∀ᶠ (z : ℕ) in Filter.atTop,
+                ∀ K ≤ (8 * s.U) ^ x,
+                  ∀ (L : ℕ),
+                    ThreeXors.Paper.LookupMatrixExists (s.U * z) K z z (L + (s.tree z).u) →
+                      (s.tree z).HasPads (2 ^ L) (1 / 2 ^ L)
+'ThreeXors.Paper.generators_give_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.GeneratorsGiveMatrix : Prop :=
+∀ (k d : ℕ),
+  d > 0 →
+    ∃ x > 0,
+      ∀ (e c : ℕ),
+        ∃ F,
+          ∀ᶠ (z : ℕ) in Filter.atTop,
+            ∀ n ≥ z,
+              ∀ (L : ℕ),
+                4 * n + 3 ≤ 2 ^ e * z →
+                  16 * (L + F * n) ≤ 2 ^ z →
+                    (∀ v ∈ Set.Icc z (4 * n + 3),
+                        ThreeXors.Paper.LocalGeneratorAt k d c v (2 ^ (F * (L + n))) (1 / (↑x * (↑e + 1)))) →
+                      (∃ K ≤ 2 ^ (x * e), ThreeXors.Paper.LookupMatrixExists n K z z L) ∧
+                        ThreeXors.Paper.ShallowWeakPRFExists n (3 * z) (x * (e + 1)) (2 ^ L) (1 / 2 ^ L) ∧
+                          ThreeXors.Paper.ShallowWeakPRFExists n (x * (e + 1) * z) (x * (e + 1)) (2 ^ L) (1 / 2 ^ L)
+'ThreeXors.Paper.generators_give_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.GeneratorsGivePads : Prop :=
+∀ (k d : ℕ),
+  d > 0 →
+    ∃ x,
+      ∀ κ > 0,
+        ∀ (c₀ : ℕ),
+          ∀ᶠ (j : ℕ) in Filter.atTop,
+            ∃ s,
+              s.j = j ∧
+                s.W = x * (ThreeXors.Paper.exponent κ * j + 4) ∧
+                  ∀ (c : ℕ),
+                    ∃ F > 0,
+                      ∀ᶠ (z : ℕ) in Filter.atTop,
+                        ∀ (L : ℕ),
+                          have n := s.U * z;
+                          F * (L + n) ≤ 2 ^ z →
+                            (∀ v ∈ Set.Icc z (5 * n),
+                                ThreeXors.Paper.LocalGeneratorAt k d c v (2 ^ (F * (L + n))) (1 / ↑s.W)) →
+                              (s.tree z).HasPads (2 ^ L) (1 / 2 ^ L) ∧
+                                ThreeXors.Paper.ShallowWeakPRFExists n (s.W * z) s.W (2 ^ L) (1 / 2 ^ L)
+'ThreeXors.Paper.quantum_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.QuantumTheorem : Prop :=
+∀ (G : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  ThreeXors.Paper.IsAdmissible G →
+    ∀ η < 1 / 2,
+      ∀ (k : ℕ) (P : Cryptography.Str k → Complexity.F2) (m : ℕ → ℕ),
+        ThreeXors.Paper.IsBalanced P →
+          ThreeXors.Paper.HasPolynomialStretch m →
+            (ThreeXors.Paper.quantumCircuits G advice).GivesPublicKeys
+              ((ThreeXors.Paper.quantumCircuits G advice).HardToInvert P m η)
+'ThreeXors.Paper.quantum_theorems_in_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.Paper.QuantumTheoremsInFull : Prop :=
+∀ (G : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  ThreeXors.Paper.IsAdmissible G →
+    ∀ η < 1 / 2, ThreeXors.Paper.TheoremsAgainst (ThreeXors.Paper.quantumCircuits G advice) η
+'ThreeXors.KinderWorld.scheme_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.KinderWorld.SchemeWorks : Prop :=
+∀ (d m : ℕ) (D : (n : ℕ) → Law (Fin (n ^ d + 1) → BeyondAlekhnovich.Mat (n ^ m))),
+  ThreeXors.KinderWorld.IsGoodNoise d m D →
+    have E := fun n => BeyondAlekhnovich.scheme (n ^ d) (n ^ m) (D n);
+    Cryptography.Encryption.IsEfficient E ∧
+      (∀ᶠ (n : ℕ) in Filter.atTop, (E n).Correct 0) ∧
+        Cryptography.Polynomially fun n S ε =>
+          ∀ (μ : Complexity.F2), Cryptography.Pseudorandom ((E n).view fun x => μ) S ε
+'ThreeXors.KinderWorld.independent_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.KinderWorld.IndependentNoise : Prop :=
+ThreeXors.KinderWorld.LowRankPadsExist →
+  ThreeXors.KinderWorld.HardHintProblemsExist → ∃ d m D, ThreeXors.KinderWorld.IsGoodNoise d m D
+'ThreeXors.KinderWorld.pads_and_labels_give_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.KinderWorld.PadsAndLabelsGiveEncryption : Prop :=
+ThreeXors.KinderWorld.LowRankPadsExist →
+  ThreeXors.KinderWorld.HardHintProblemsExist → Cryptography.EncryptionExists Cryptography.Polynomially
+'ThreeXors.KinderWorld.kind_under_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.KinderWorld.KindUnderLPN : Prop :=
+∀ δ > 0, BeyondAlekhnovich.LPN δ → ThreeXors.KinderWorld.LowRankPadsExist ∧ ThreeXors.KinderWorld.HardHintProblemsExist
+'ThreeXors.KinderWorld.goldreich_gives_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ThreeXors.KinderWorld.GoldreichGivesLabels : Prop :=
+∀ (k : ℕ) (P : Cryptography.Str k → Complexity.F2) (m : ℕ → ℕ),
+  ThreeXors.Paper.IsBalanced P →
+    ThreeXors.Paper.HasPolynomialStretch m →
+      ThreeXors.Paper.HardToInvert P m Cryptography.Polynomially → ThreeXors.KinderWorld.HardHintProblemsExist

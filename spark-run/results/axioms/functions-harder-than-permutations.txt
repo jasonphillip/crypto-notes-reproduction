@@ -1,0 +1,76 @@
+# lean exit status 0
+# theorems asked: 8
+'FunctionInversion.function_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.FunctionLowerBound : Prop :=
+∀ (ε : ℝ), 0 < ε → ε ≤ 1 → ∃ c > 0, ∃ C > 0, FunctionInversion.TradeOff ε c C
+'FunctionInversion.explicit_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.ExplicitConstants : Prop :=
+∀ (ε : ℝ), 0 < ε → ε ≤ 1 → FunctionInversion.TradeOff ε (ε ^ 3 / 10 ^ 11) (2 ^ (10 ^ 6 / √(ε ^ 3)))
+'FunctionInversion.random_functions_need_log_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.RandomFunctionsNeedLogSquared : Prop :=
+∀ (ε δ : ℝ),
+  0 < ε →
+    0 < δ →
+      ∃ c > 0,
+        ∃ N₀,
+          ∀ (N S T : ℕ) [inst : NeZero N],
+            N₀ ≤ N →
+              ↑N ^ δ ≤ ↑T →
+                ↑T ≤ ↑N ^ (1 - δ) →
+                  ∀ (𝒜 : Law (FunctionInversion.Inverter N N S T)),
+                    ε ≤ FunctionInversion.success 𝒜 (FunctionInversion.randomFunction N N) →
+                      c * ↑N * Real.logb 2 ↑N ^ 2 ≤ ↑S * ↑T
+'FunctionInversion.beyond_one_logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.BeyondOneLogarithm : Prop :=
+∀ (ε a : ℝ),
+  0 < ε →
+    ∃ b,
+      ∀ (N S T : ℕ) [inst : NeZero N],
+        2 ≤ N →
+          1 ≤ T →
+            b * √(Real.logb 2 ↑N) ≤ Real.logb 2 (min (↑T) (↑N / ↑T)) →
+              ∀ (𝒜 : Law (FunctionInversion.Inverter N N S T)),
+                ε ≤ FunctionInversion.success 𝒜 (FunctionInversion.randomFunction N N) →
+                  a * ↑N * Real.logb 2 ↑N ≤ ↑S * ↑T
+'FunctionInversion.permutation_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.PermutationUpperBound : Prop :=
+∀ (N T : ℕ) [NeZero N], 1 ≤ T → ∃ S A, A.InvertsEveryPermutation ∧ S * T ≤ 4 * N * Nat.clog 2 N
+'FunctionInversion.permutation_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.PermutationLowerBound : Prop :=
+∀ (ε δ : ℝ),
+  0 < ε →
+    0 < δ →
+      ∃ c > 0,
+        ∃ N₀,
+          ∀ (N S T : ℕ) [inst : NeZero N],
+            N₀ ≤ N →
+              1 ≤ T →
+                ↑T ≤ ↑N ^ (1 - δ) →
+                  ∀ (𝒜 : Law (FunctionInversion.Inverter N N S T)),
+                    ε ≤ FunctionInversion.success 𝒜 (FunctionInversion.randomPermutation N) →
+                      c * ↑N * Real.logb 2 ↑N ≤ ↑S * ↑T
+'FunctionInversion.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.Separation : Prop :=
+∀ (ε δ : ℝ),
+  0 < ε →
+    0 < δ →
+      ∃ c > 0,
+        ∃ N₀,
+          ∀ (N T : ℕ) [inst : NeZero N],
+            N₀ ≤ N →
+              ↑N ^ δ ≤ ↑T →
+                ↑T ≤ ↑N ^ (1 - δ) →
+                  ∃ S₀ > 0,
+                    (∃ B, B.InvertsEveryPermutation) ∧
+                      ∀ (S : ℕ) (𝒜 : Law (FunctionInversion.Inverter N N S T)),
+                        ε ≤ FunctionInversion.success 𝒜 (FunctionInversion.randomFunction N N) →
+                          c * ↑S₀ * Real.logb 2 ↑N ≤ ↑S
+'FunctionInversion.separation_at_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FunctionInversion.SeparationAtSquareRoot : Prop :=
+∀ (N T : ℕ) [inst : NeZero N],
+  T ^ 2 = N →
+    2 * 10 ^ 12 ≤ Real.logb 2 ↑N →
+      ∃ S₀,
+        (∃ B, B.InvertsEveryPermutation) ∧
+          ∀ (S : ℕ) (𝒜 : Law (FunctionInversion.Inverter N N S T)),
+            FunctionInversion.success 𝒜 (FunctionInversion.randomFunction N N) = 1 → S₀ < S

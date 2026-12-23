@@ -1,0 +1,210 @@
+# lean exit status 0
+# theorems asked: 31
+'CircularFlows.tree_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.TreePacking : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E) (m : ℕ),
+  CircularFlows.Multigraph.HasDisjointSpanningTrees G m ↔ ↑m ≤ CircularFlows.Multigraph.strength G
+'CircularFlows.fractional_tree_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FractionalTreePacking : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E),
+  IsGreatest {t | CircularFlows.Multigraph.PacksFractionally G t} (CircularFlows.Multigraph.strength G)
+'CircularFlows.strength_from_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.StrengthFromConnectivity : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E) (l : ℕ),
+  1 ≤ l →
+    CircularFlows.Multigraph.IsEdgeConnected G l →
+      ↑l * ↑(Fintype.card V) / (2 * (↑(Fintype.card V) - 1)) ≤ CircularFlows.Multigraph.strength G ∧
+        ↑l / 2 < CircularFlows.Multigraph.strength G
+'CircularFlows.prescribed_out_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.PrescribedOutDegrees : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E) (m : ℕ),
+  1 ≤ m →
+    CircularFlows.Multigraph.HasDisjointSpanningTrees G m →
+      ∀ (α : V → ℤ),
+        ∑ v, α v ≡ ↑(Fintype.card E) [ZMOD ↑m] →
+          ∃ D, CircularFlows.Multigraph.IsOrientationOf D G ∧ CircularFlows.Multigraph.HasOutDegreesModulo D m α
+'CircularFlows.strongly_connected_out_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.StronglyConnectedOutDegrees : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E) (m : ℕ),
+  1 ≤ m →
+    (↑m < CircularFlows.Multigraph.strength G ↔
+      ∀ (α : V → ℤ),
+        ∑ v, α v ≡ ↑(Fintype.card E) [ZMOD ↑m] →
+          ∃ D,
+            CircularFlows.Multigraph.IsOrientationOf D G ∧
+              CircularFlows.Multigraph.HasOutDegreesModulo D m α ∧ CircularFlows.Multigraph.IsStronglyConnected D)
+'CircularFlows.modulo_orientations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.ModuloOrientations : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E) (k : ℕ),
+  CircularFlows.Multigraph.IsEdgeConnected G (4 * k + 2) →
+    ∃ D,
+      CircularFlows.Multigraph.IsOrientationOf D G ∧
+        CircularFlows.Multigraph.IsBalancedModulo D (2 * k + 1) ∧ CircularFlows.Multigraph.IsStronglyConnected D
+'CircularFlows.modulo_orientations_of_simple_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.ModuloOrientationsOfSimpleGraphs : Prop :=
+∀ (V : Type) [Fintype V] (G : SimpleGraph V) (k : ℕ),
+  G.IsEdgeConnected (4 * k + 2) →
+    ∃ D,
+      D.toSimpleGraphInclusive = G ∧
+        (∀ (u v : V), D.Adj u v → ¬D.Adj v u) ∧
+          (∀ (v : V), {w | D.Adj v w}.ncard ≡ {u | D.Adj u v}.ncard [MOD 2 * k + 1]) ∧
+            ∀ (u v : V), Relation.ReflTransGen D.Adj u v
+'CircularFlows.flow_number_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FlowNumberExists : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E),
+  (CircularFlows.Multigraph.IsBridgeless G ↔ ∃ φ, CircularFlows.Multigraph.HasFlowNumber G φ) ∧
+    ∀ (φ r : ℝ),
+      CircularFlows.Multigraph.HasFlowNumber G φ →
+        (CircularFlows.Multigraph.HasCircularFlow G r ↔ φ ≤ r) ∧ (CircularFlows.Multigraph.FlowNumberBelow G r ↔ φ < r)
+'CircularFlows.nowhere_zero_iff_circular' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.NowhereZeroIffCircular : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E) (r : ℕ),
+  2 ≤ r → (CircularFlows.Multigraph.HasNowhereZeroFlow G r ↔ CircularFlows.Multigraph.HasCircularFlow G ↑r)
+'CircularFlows.orientation_iff_circular' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.OrientationIffCircular : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E) (k : ℕ),
+  1 ≤ k →
+    (CircularFlows.Multigraph.HasModuloOrientation G (2 * k + 1) ↔
+      CircularFlows.Multigraph.HasCircularFlow G (2 + 1 / ↑k))
+'CircularFlows.flows_from_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FlowsFromStrength : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E),
+  (CircularFlows.Multigraph.IsConnected G →
+      CircularFlows.Multigraph.IsBridgeless G → 1 < CircularFlows.Multigraph.strength G) ∧
+    (1 < CircularFlows.Multigraph.strength G →
+      CircularFlows.Multigraph.HasCircularFlow G
+        (2 * CircularFlows.Multigraph.strength G / (CircularFlows.Multigraph.strength G - 1)))
+'CircularFlows.flows_from_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FlowsFromPacking : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E) (t : ℝ),
+  1 < t → CircularFlows.Multigraph.PacksFractionally G t → CircularFlows.Multigraph.HasCircularFlow G (2 * t / (t - 1))
+'CircularFlows.flows_from_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FlowsFromConnectivity : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E) (l : ℕ),
+  3 ≤ l → CircularFlows.Multigraph.IsEdgeConnected G l → CircularFlows.Multigraph.FlowNumberBelow G (2 + 4 / (↑l - 2))
+'CircularFlows.flows_from_odd_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FlowsFromOddCuts : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E) (l : ℕ),
+  3 ≤ l →
+    Odd l →
+      CircularFlows.Multigraph.IsOddEdgeConnected G l → CircularFlows.Multigraph.FlowNumberBelow G (2 + 4 / (↑l - 2))
+'CircularFlows.six_flow_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.SixFlowTheorem : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E),
+  CircularFlows.Multigraph.IsBridgeless G → CircularFlows.Multigraph.HasNowhereZeroFlow G 6
+'CircularFlows.flows_at_small_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FlowsAtSmallConnectivity : Prop :=
+∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E),
+  (CircularFlows.Multigraph.IsEdgeConnected G 4 → CircularFlows.Multigraph.FlowNumberBelow G (10 / 3)) ∧
+    (CircularFlows.Multigraph.IsEdgeConnected G 6 → CircularFlows.Multigraph.FlowNumberBelow G (14 / 5)) ∧
+      (CircularFlows.Multigraph.IsEdgeConnected G 8 → CircularFlows.Multigraph.FlowNumberBelow G (18 / 7))
+'CircularFlows.planar_homomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.PlanarHomomorphisms : Prop :=
+∀ (V : Type) [Fintype V] (G : SimpleGraph V) (k : ℕ),
+  1 ≤ k → G.IsPlanar → CircularFlows.OddGirthAtLeast G (4 * k + 3) → Nonempty (G →g SimpleGraph.cycleGraph (2 * k + 1))
+'CircularFlows.boundaries_modulo_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.BoundariesModuloOne : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E) (a s : E → ℝ),
+  (∀ (e : E), 0 ≤ s e) →
+    (CircularFlows.Multigraph.PartitionInequalities G s ↔
+      ∀ (y : V → ℝ),
+        ∑ v, y v = 0 →
+          ∃ h,
+            (∀ (e : E), h e ∈ Set.Icc (a e) (a e + s e)) ∧
+              ∀ (v : V), CircularFlows.Multigraph.boundary G h v ≡ y v [PMOD 1])
+'CircularFlows.strength_of_edge_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.StrengthOfEdgeTransitive : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] [Nontrivial V] (G : Multigraph V E),
+  CircularFlows.Multigraph.IsConnected G →
+    CircularFlows.Multigraph.IsEdgeTransitive G →
+      CircularFlows.Multigraph.strength G = ↑(Fintype.card E) / (↑(Fintype.card V) - 1)
+'CircularFlows.petersen_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.PetersenIsSharp : Prop :=
+CircularFlows.Multigraph.strength CircularFlows.petersenGraph = 5 / 3 ∧
+  CircularFlows.Multigraph.HasFlowNumber CircularFlows.petersenGraph 5
+'CircularFlows.complete_graphs_are_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.CompleteGraphsAreSharp : Prop :=
+∀ (m : ℕ),
+  2 ≤ m →
+    CircularFlows.Multigraph.strength (CircularFlows.completeGraph (2 * m)) = ↑m ∧
+      CircularFlows.Multigraph.HasFlowNumber (CircularFlows.completeGraph (2 * m)) (2 * ↑m / (↑m - 1)) ∧
+        IsGreatest {l | CircularFlows.Multigraph.IsEdgeConnected (CircularFlows.completeGraph (2 * m)) l} (2 * m - 1)
+'CircularFlows.least_connectivity_below_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.LeastConnectivityBelowThree : Prop :=
+IsLeast
+  {l |
+    ∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E),
+      G.IsLoopless → CircularFlows.Multigraph.IsEdgeConnected G l → CircularFlows.Multigraph.FlowNumberBelow G 3}
+  6
+'CircularFlows.fewer_trees_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.FewerTreesFail : Prop :=
+∀ (m : ℕ),
+  3 ≤ m →
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ V E x x_1,
+          ∃ (_ : Nontrivial V),
+            ∃ G,
+              G.IsSimple ∧
+                CircularFlows.Multigraph.HasDisjointSpanningTrees G (m - 1) ∧
+                  ↑m - ε ≤ CircularFlows.Multigraph.strength G ∧
+                    ∃ α,
+                      ∑ v, α v ≡ ↑(Fintype.card E) [ZMOD ↑m] ∧
+                        ¬∃ D,
+                            CircularFlows.Multigraph.IsOrientationOf D G ∧
+                              CircularFlows.Multigraph.HasOutDegreesModulo D m α
+'CircularFlows.jaeger_conjecture_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.JaegerConjectureFails : Prop :=
+∀ k ≥ 3, ¬CircularFlows.ForcesOrientation (4 * k) (2 * k + 1)
+'CircularFlows.least_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.LeastConnectivity : Prop :=
+∀ k ≥ 5, IsLeast {l | CircularFlows.ForcesOrientation l (2 * k + 1)} (4 * k + 2)
+'CircularFlows.least_connectivity_of_simple_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.LeastConnectivityOfSimpleGraphs : Prop :=
+∀ k ≥ 5,
+  IsLeast
+    {l |
+      ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
+        G.IsEdgeConnected l →
+          ∃ D,
+            D.toSimpleGraphInclusive = G ∧
+              (∀ (u v : V), D.Adj u v → ¬D.Adj v u) ∧
+                ∀ (v : V), {w | D.Adj v w}.ncard ≡ {u | D.Adj u v}.ncard [MOD 2 * k + 1]}
+    (4 * k + 2)
+'CircularFlows.simple_graphs_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.SimpleGraphsSuffice : Prop :=
+∀ (l m : ℕ),
+  CircularFlows.ForcesOrientation l m ↔
+    ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
+      G.IsEdgeConnected l →
+        ∃ D,
+          D.toSimpleGraphInclusive = G ∧
+            (∀ (u v : V), D.Adj u v → ¬D.Adj v u) ∧ ∀ (v : V), {w | D.Adj v w}.ncard ≡ {u | D.Adj u v}.ncard [MOD m]
+'CircularFlows.least_odd_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.LeastOddConnectivity : Prop :=
+∀ k ≥ 3,
+  IsLeast
+    {l |
+      Odd l ∧
+        ∀ (V E : Type) [Fintype V] [inst : Fintype E] (G : Multigraph V E),
+          G.IsLoopless →
+            CircularFlows.Multigraph.IsOddEdgeConnected G l →
+              CircularFlows.Multigraph.HasModuloOrientation G (2 * k + 1)}
+    (4 * k + 3)
+'CircularFlows.zonotopes_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.ZonotopesCover : Prop :=
+∀ (N d : ℕ) (b : Fin N → Fin d → ℤ),
+  ∀ w ∈ CircularFlows.basePolytope b, CircularFlows.CoversSpace (∑ i, segment ℝ 0 (w i • CircularFlows.toReal (b i)))
+'CircularFlows.zonotopes_cover_with_generated_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.ZonotopesCoverWithGeneratedLattice : Prop :=
+∀ (N d : ℕ) (b : Fin N → Fin d → ℤ),
+  ∀ w ∈ CircularFlows.basePolytope b,
+    ∑ i, segment ℝ 0 (w i • CircularFlows.toReal (b i)) + CircularFlows.toReal '' ↑(Submodule.span ℤ (Set.range b)) =
+      Set.univ
+'CircularFlows.covering_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircularFlows.CoveringRadius : Prop :=
+∀ (N d : ℕ) (b : Fin N → Fin d → ℤ),
+  1 ≤ d →
+    d ≤ N →
+      (∀ (T : Finset (Fin N)), T.card = d → LinearIndepOn ℝ (CircularFlows.toReal ∘ b) ↑T) →
+        CircularFlows.CoversSpace ((↑d / ↑N) • ∑ i, segment ℝ 0 (CircularFlows.toReal (b i)))

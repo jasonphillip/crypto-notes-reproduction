@@ -1,0 +1,89 @@
+# 2026-12-23T01:30:04Z  check.py list-1-2-3-conjecture  JOBS=4
+OK List123.GraphCount 5s
+OK List123.Applications.Conditions 6s
+OK Shared.Algebra.Graphs.Planar.VanKampen 7s
+OK Shared.Algebra.Graphs.Planar.Mader 7s
+OK List123.Applications.AlonTarsi 4s
+OK List123.Applications.Orientations 3s
+OK List123.Triangle 3s
+OK List123.Applications.Hypergraphs 7s
+OK List123.EdgeForms 4s
+OK Shared.Algebra.Graphs.Planar 4s
+OK List123.Sanity 4s
+OK List123.Sharpness 7s
+OK List123.Applications.Additive 3s
+OK List123.Applications.Forest 5s
+OK List123.OneTwoThree 3s
+OK List123.Applications.Planar 3s
+OK Shared.Algebra.Graphs.Planar.Examples 5s
+OK List123.Main 3s
+built 55 of 55 modules
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Algebra.Graphs.MultigraphDefs 3s
+OK Shared.Algebra.Graphs.PlanarDefs 3s
+OK List123.Definitions 2s
+OK List123.Statements 5s
+built 5 of 5 modules
+TRUSTED 2 files, 299 lines
+LIBRARY 3 files, 150 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS List123.list_one_two_three : List123.ListOneTwoThree (414 declarations replayed)
+PASS List123.one_two_three : List123.OneTwoThree (2 declarations replayed)
+PASS List123.isolated_edges_fail : List123.IsolatedEdgesFail (2 declarations replayed)
+PASS List123.triangle_needs_three : List123.TriangleNeedsThree (3 declarations replayed)
+PASS List123.counting_criterion : List123.CountingCriterion (23 declarations replayed)
+PASS List123.criterion_is_sharp : List123.CriterionIsSharp (10 declarations replayed)
+PASS List123.splitting_theorem : List123.SplittingTheorem (22 declarations replayed)
+PASS List123.fails_modulo_primes : List123.FailsModuloPrimes (9 declarations replayed)
+PASS List123.refined_splitting : List123.RefinedSplitting (2 declarations replayed)
+PASS List123.general_criterion : List123.GeneralCriterion (2 declarations replayed)
+PASS List123.monomial_suffices : List123.MonomialSuffices (2 declarations replayed)
+PASS List123.algebraic_one_two_three : List123.AlgebraicOneTwoThree (3 declarations replayed)
+PASS List123.nonzero_permanent : List123.NonzeroPermanent (4 declarations replayed)
+PASS List123.saxton_yu : List123.SaxtonYu (4 declarations replayed)
+PASS List123.kahn_yu : List123.KahnYu (5 declarations replayed)
+PASS List123.tarsi_shader : List123.TarsiShader (6 declarations replayed)
+PASS List123.forbidden_out_degrees : List123.ForbiddenOutDegrees (23 declarations replayed)
+PASS List123.even_degrees : List123.EvenDegrees (3 declarations replayed)
+PASS List123.additive_colorings : List123.AdditiveColorings (8 declarations replayed)
+PASS List123.bounded_degree_lists : List123.BoundedDegreeLists (3 declarations replayed)
+PASS List123.planar_lists_of_seven : List123.PlanarListsOfSeven (120 declarations replayed)
+PASS List123.planar_one_to_seven : List123.PlanarOneToSeven (3 declarations replayed)
+PASS List123.alon_tarsi_numbers : List123.AlonTarsiNumbers (4 declarations replayed)
+PASS List123.outside_a_forest : List123.OutsideAForest (15 declarations replayed)
+PASS List123.weak_hypergraph_weighting : List123.WeakHypergraphWeighting (15 declarations replayed)
+PASS List123.uniform_one_two_three : List123.UniformOneTwoThree (3 declarations replayed)
+PASS List123.strong_hypergraph_weighting : List123.StrongHypergraphWeighting (11 declarations replayed)
+PASS List123.strong_weighting_is_sharp : List123.StrongWeightingIsSharp (3 declarations replayed)
+PROOF-ONLY List123.sum_demand_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.lower [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.raise [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.brion_vergne [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.linearIndependent_frac [32 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY List123.IsBasis.frac_mem_span [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.canExchange_of_hall [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.safe_route [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.exists_identity [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY List123.nonzero_permanent_is_sharp (2 declarations replayed)
+PROOF-ONLY List123.triangle_cancels [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY List123.triangle_written_twice [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY List123.noIsolatedEdge_triangle (1 declarations replayed)
+PROOF-ONLY List123.not_hasFullPermanentRank_allOnes (1 declarations replayed)
+PROOF-ONLY List123.noIsolatedEdge_iff (6 declarations replayed)
+PROOF-ONLY List123.vertexSum_eq_sum_incidenceFinset (1 declarations replayed)
+PROOF-ONLY List123.hasMonomialDividing_iff (2 declarations replayed)
+PROOF-ONLY List123.Splits.hasNonzeroDiagonal (1 declarations replayed)
+PROOF-ONLY List123.triangle_lists [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY List123.cube_in_characteristic_three (1 declarations replayed)
+PROOF-ONLY List123.orientation_examples (4 declarations replayed)
+PROOF-ONLY List123.additive_examples (1 declarations replayed)
+PROOF-ONLY List123.hypergraph_example (1 declarations replayed)
+PROOF-ONLY List123.triangleFamily_canExchange [15 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY List123.X_smul_ofPoly [9 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SimpleGraph.isPlanar_top_fin_four (3 declarations replayed)
+PROOF-ONLY SimpleGraph.not_isPlanar_top_fin_five (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3a13cc7a432af5d0 passed

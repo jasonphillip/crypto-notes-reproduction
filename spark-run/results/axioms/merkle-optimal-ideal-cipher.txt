@@ -1,0 +1,147 @@
+# lean exit status 0
+# theorems asked: 18
+'MerkleOptimal.ideal_ciphers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.IdealCiphers : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (Key : Type) [inst_2 : Finite Key] (Block : Key → Type)
+  [inst_3 : ∀ (κ : Key), Finite (Block κ)] (QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB →
+      0 < γ →
+        γ ≤ 1 →
+          MerkleOptimal.AllBroken (MerkleOptimal.together (Law.pi answer) (MerkleOptimal.cipher Block)) QA QB γ
+            (420 * ↑QA * ↑QB / γ)
+'MerkleOptimal.usual_ideal_cipher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.UsualIdealCipher : Prop :=
+∀ (Key Block : Type) [inst : Finite Key] [inst_1 : Finite Block] (QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB → 0 < γ → γ ≤ 1 → MerkleOptimal.AllBroken (Cryptography.idealCipher Key Block) QA QB γ (420 * ↑QA * ↑QB / γ)
+'MerkleOptimal.random_oracles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.RandomOracles : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA → 1 ≤ QB → 0 < γ → γ ≤ 1 → MerkleOptimal.AllBroken (Law.pi answer) QA QB γ (42 * ↑QA * ↑QB / γ)
+'MerkleOptimal.usual_random_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.UsualRandomOracle : Prop :=
+∀ (X Y : Type) [inst : Finite X] [inst_1 : Finite Y] [inst_2 : Nonempty Y] (QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA → 1 ≤ QB → 0 < γ → γ ≤ 1 → MerkleOptimal.AllBroken (Cryptography.randomOracle X Y) QA QB γ (42 * ↑QA * ↑QB / γ)
+'MerkleOptimal.barak_mahmoody' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.BarakMahmoody : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (QA QB : ℕ) (δ : ℝ),
+  1 ≤ QA → 1 ≤ QB → 0 < δ → δ ≤ 1 → MerkleOptimal.AllBroken (Law.pi answer) QA QB δ (400 * ↑QA * ↑QB / δ ^ 2)
+'MerkleOptimal.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.LowerBound : Prop :=
+∀ (QA QB j : ℕ) (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB →
+      4 ≤ j →
+        γ = 1 / (5 * ↑j) →
+          ∃ X Y,
+            ∃ (x : Finite X) (x_1 : Finite Y) (x_2 : Nonempty Y),
+              MerkleOptimal.SomeUnbroken (Cryptography.randomOracle X Y) QA QB γ (↑QA * ↑QB / (20 * γ))
+'MerkleOptimal.lower_bound_for_ciphers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.LowerBoundForCiphers : Prop :=
+∀ (QA QB j : ℕ) (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB →
+      4 ≤ j →
+        γ = 1 / (5 * ↑j) →
+          ∃ Key Block,
+            ∃ (x : Finite Key) (x_1 : Finite Block),
+              MerkleOptimal.SomeUnbroken (Cryptography.idealCipher Key Block) QA QB γ (↑QA * ↑QB / (20 * γ))
+'MerkleOptimal.tight_for_small_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.TightForSmallLoss : Prop :=
+∀ (QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB →
+      0 < γ →
+        γ ≤ 1 / 20 →
+          (∃ X Y,
+              ∃ (x : Finite X) (x_1 : Finite Y) (x_2 : Nonempty Y),
+                MerkleOptimal.SomeUnbroken (Cryptography.randomOracle X Y) QA QB γ (↑QA * ↑QB / (25 * γ))) ∧
+            ∃ Key Block,
+              ∃ (x : Finite Key) (x_1 : Finite Block),
+                MerkleOptimal.SomeUnbroken (Cryptography.idealCipher Key Block) QA QB γ (↑QA * ↑QB / (25 * γ))
+'MerkleOptimal.few_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.FewBatches : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (QA QB L k : ℕ),
+  1 ≤ QA →
+    1 ≤ QB →
+      1 ≤ L →
+        (QA + QB) * L ≤ 2 ^ k →
+          MerkleOptimal.AllBrokenInBatches (Law.pi answer) QA QB (11 / ↑L) (16 * (↑QA + ↑QB) * ↑L)
+            (32 * ↑k * ↑L ^ 2 * ↑QA * ↑QB)
+'MerkleOptimal.few_batches_for_ciphers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.FewBatchesForCiphers : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (Key : Type) [inst_2 : Finite Key] (Block : Key → Type)
+  [inst_3 : ∀ (κ : Key), Finite (Block κ)] (QA QB L k : ℕ),
+  1 ≤ QA →
+    1 ≤ QB →
+      1 ≤ L →
+        4 * (QA + QB) * L ≤ 2 ^ k →
+          MerkleOptimal.AllBrokenInBatches (MerkleOptimal.together (Law.pi answer) (MerkleOptimal.cipher Block)) QA QB
+            (11 / ↑L) (56 * (↑QA + ↑QB) * ↑L) (672 * ↑k * ↑L ^ 2 * ↑QA * ↑QB)
+'MerkleOptimal.few_batches_for_any_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.FewBatchesForAnyLoss : Prop :=
+∃ C,
+  ∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (Key : Type) [inst_2 : Finite Key]
+    (Block : Key → Type) [inst_3 : ∀ (κ : Key), Finite (Block κ)] (QA QB : ℕ) (γ : ℝ),
+    1 ≤ QA →
+      1 ≤ QB →
+        0 < γ →
+          γ ≤ 1 →
+            have batches := C * (↑QA + ↑QB) / γ;
+            have queries := C * ↑QA * ↑QB * Real.log ((↑QA + ↑QB) / γ) / γ ^ 2;
+            MerkleOptimal.AllBrokenInBatches (Law.pi answer) QA QB γ batches queries ∧
+              MerkleOptimal.AllBrokenInBatches (MerkleOptimal.together (Law.pi answer) (MerkleOptimal.cipher Block)) QA
+                QB γ batches queries
+'MerkleOptimal.batches_are_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.BatchesAreNeeded : Prop :=
+∀ (X : Type) [inst : Finite X] [inst_1 : Nonempty X] (n batches queries : ℕ),
+  batches < n →
+    100 * n * (n + queries) < Nat.card X →
+      ¬MerkleOptimal.AllBrokenInBatches (Cryptography.randomOracle X X) n n (99 / 100) ↑batches ↑queries
+'MerkleOptimal.large_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.LargePermutations : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (Key : Type) [inst_2 : Finite Key] (Block : Key → Type)
+  [inst_3 : ∀ (κ : Key), Finite (Block κ)] (QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB →
+      0 < γ →
+        γ ≤ 1 →
+          (∀ (κ : Key), 32 * ↑QA * ↑QB / γ ≤ ↑(Nat.card (Block κ))) →
+            MerkleOptimal.AllBroken (MerkleOptimal.together (Law.pi answer) (MerkleOptimal.forwardOnly Block)) QA QB γ
+              (112 * ↑QA * ↑QB / γ)
+'MerkleOptimal.one_permutation_per_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.OnePermutationPerLength : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (bound QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB →
+      0 < γ →
+        γ ≤ 1 →
+          MerkleOptimal.AllBroken
+            (MerkleOptimal.together (Law.pi answer) (MerkleOptimal.forwardOnly fun ℓ => Fin ↑ℓ → Bool)) QA QB γ
+            (176 * ↑QA * ↑QB / γ)
+'MerkleOptimal.one_way_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.OneWayPermutation : Prop :=
+∀ (Block : Type) [inst : Finite Block] (QA QB : ℕ) (γ : ℝ),
+  1 ≤ QA → 1 ≤ QB → 0 < γ → γ ≤ 1 → MerkleOptimal.AllBroken (law fun π x => π x) QA QB γ (112 * ↑QA * ↑QB / γ)
+'MerkleOptimal.one_permutation_of_any_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.OnePermutationOfAnySize : Prop :=
+∀ (X Y : Type) [inst : Finite X] [Finite Y] (answer : X → Law Y) (Block : Type) [inst_2 : Finite Block] (QA QB : ℕ)
+  (γ : ℝ),
+  1 ≤ QA →
+    1 ≤ QB →
+      0 < γ →
+        γ ≤ 1 →
+          MerkleOptimal.AllBroken (MerkleOptimal.together (Law.pi answer) (law fun π x => π x)) QA QB γ
+            (144 * ↑QA * ↑QB / γ)
+'MerkleOptimal.alices_secret_too' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.AlicesSecretToo : Prop :=
+∀ (Q R : Type) (world : Law (Q → R)) (QA QB : ℕ) (γ queries : ℝ),
+  MerkleOptimal.AllBroken world QB QA γ queries →
+    ∀ (A B M K : Type) (P : Cryptography.OracleProtocol Q R A B M K),
+      P.Budget world QA QB →
+        ∃ eve, (∀ (t : List M), (eve t).AtMost ⌊queries⌋₊) ∧ 1 - P.error world - γ ≤ P.success world eve
+'MerkleOptimal.batches_are_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerkleOptimal.Statements.BatchesAreQueries : Prop :=
+∀ (Q R : Type) (world : Law (Q → R)) (QA QB : ℕ) (γ batches queries : ℝ),
+  MerkleOptimal.AllBrokenInBatches world QA QB γ batches queries → MerkleOptimal.AllBroken world QA QB γ queries

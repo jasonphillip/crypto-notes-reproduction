@@ -1,0 +1,67 @@
+# lean exit status 0
+# theorems asked: 6
+'Homomorphic.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Homomorphic.MainTheorem : Prop :=
+∀ (k : ℕ) (μ : ℚ),
+  3 ≤ k →
+    0 < μ →
+      μ < 1 →
+        have b := Homomorphic.sampleExponent k μ;
+        (Homomorphic.SparseLPN k (fun n => 2 * ⌊↑n ^ b⌋₊) fun n => ↑n ^ (-↑μ) / Real.logb 2 ↑n ^ 16) →
+          ∃ E, Cryptography.Polynomially E.CorrectAndSecure ∧ E.HasSizes (↑μ) (2 * b)
+'Homomorphic.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Homomorphic.Reduction : Prop :=
+∀ (k : ℕ) (μ : ℚ),
+  3 ≤ k →
+    0 < μ →
+      μ < 1 →
+        have b := Homomorphic.sampleExponent k μ;
+        have Hard := fun N => Homomorphic.HardToRecover k N (2 * ⌊↑N ^ b⌋₊) (↑N ^ (-↑μ) / Real.logb 2 ↑N ^ 16);
+        ∃ E,
+          E.HasSizes (↑μ) (2 * b) ∧
+            Cryptography.Polynomially E.Correct ∧
+              ∀ σ < 1,
+                ∃ c,
+                  ∀ (a : ℕ),
+                    ∀ᶠ (n : ℕ) in Filter.atTop,
+                      (∀ (r : ℕ), n ≤ 2 ^ r → 2 ^ r ≤ n ^ 3 → Hard (2 ^ r) (n ^ ((a + 1) * c)) σ) →
+                        E.Secure n (n ^ a) (1 / ↑n ^ a)
+'Homomorphic.running_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Homomorphic.RunningExample : Prop :=
+(Homomorphic.SparseLPN 3 (fun n => 2 * ⌊↑n ^ 1.4⌋₊) fun n => ↑n ^ (-0.2) / Real.logb 2 ↑n ^ 16) →
+  ∃ E, Cryptography.Polynomially E.CorrectAndSecure ∧ E.HasSizes 0.2 2.8
+'Homomorphic.subexponential_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Homomorphic.SubexponentialTheorem : Prop :=
+∀ (k : ℕ) (μ ν : ℚ),
+  3 ≤ k →
+    0 < μ →
+      μ < ν →
+        ν < 1 →
+          (Homomorphic.SubexponentialSparseLPN k (fun n => 2 * ⌊↑n ^ Homomorphic.sampleExponent k μ⌋₊) fun n =>
+              ↑n ^ (-↑ν)) →
+            ∃ E, Cryptography.Subexponentially E.CorrectAndSecure
+'Homomorphic.weight_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Homomorphic.WeightReduction : Prop :=
+∀ (k : ℕ) (μ : ℚ),
+  3 ≤ k →
+    0 < μ →
+      μ < 1 →
+        let m := fun n => ⌊↑n ^ Homomorphic.sampleExponent k μ⌋₊;
+        ∃ select,
+          Cryptography.Efficient select ∧
+            ∀ᶠ (n : ℕ) in Homomorphic.powersOfTwo,
+              have ℓ := ⌈2 ^ 21 * ↑n ^ ↑μ * Real.logb 2 ↑n ^ 7⌉₊;
+              have t := 2 * Real.logb 2 ↑n + 1;
+              1 - t / 2 ^ ℓ ≤
+                ((Cryptography.fixedWeight n k).iid (Fin (m n))).pr fun rows =>
+                  ∀ (v : Cryptography.Str n),
+                    hammingNorm (v + ∑ i ∈ select n (rows, v), rows i) < ℓ ∧
+                      ↑(select n (rows, v)).card ≤ t * ↑(hammingNorm v)
+'Homomorphic.decision_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Homomorphic.DecisionSuffices : Prop :=
+∀ (k : ℕ) (q : ℕ → ℕ) (η : ℕ → ℝ),
+  3 ≤ k →
+    (∀ (C : ℕ), ∀ᶠ (n : ℕ) in Homomorphic.powersOfTwo, C * n ≤ q n) →
+      (∃ c, ∀ᶠ (n : ℕ) in Homomorphic.powersOfTwo, q n ≤ n ^ c) →
+        (∀ᶠ (n : ℕ) in Homomorphic.powersOfTwo, η n ≤ 1 / 16) →
+          Homomorphic.DecisionSparseLPN k q η → Homomorphic.SparseLPN k q η

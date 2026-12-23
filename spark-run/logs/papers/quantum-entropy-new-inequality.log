@@ -1,0 +1,110 @@
+# 2026-12-23T01:24:59Z  check.py quantum-entropy-new-inequality  JOBS=4
+OK QuantumEntropy.Definitions 3s
+OK Shared.Quantum.Entropy.Typical 5s
+OK Shared.Quantum.Mixed.TraceDistance 5s
+OK Shared.Quantum.Entropy.Monotonicity 5s
+OK QuantumEntropy.Statements 3s
+OK Shared.Quantum.Definitions.Mixtures 3s
+OK Shared.Quantum.Entropy.DataProcessing 4s
+OK Shared.Quantum.Mixed.Laws 4s
+OK Shared.Quantum.Entropy.Inequalities 4s
+OK Shared.Quantum.Entropy.Concavity 4s
+OK Shared.Quantum.Entropy.Marginals 4s
+OK Shared.Quantum.Entropy.Holevo 5s
+OK QuantumEntropy.Matrices 5s
+OK QuantumEntropy.Systems.Coordinates 5s
+OK QuantumEntropy.Tables 6s
+OK QuantumEntropy.Systems.Operators 6s
+OK QuantumEntropy.Systems.Products 5s
+OK QuantumEntropy.Systems.Norms 6s
+OK QuantumEntropy.Systems.Allows 5s
+OK QuantumEntropy.Systems.Doubling 6s
+OK QuantumEntropy.Typical 7s
+OK QuantumEntropy.Systems.Entropy 7s
+OK QuantumEntropy.Moves 12s
+OK QuantumEntropy.Penalty 6s
+OK QuantumEntropy.Repetition 7s
+OK QuantumEntropy.Gluing 8s
+OK QuantumEntropy.EqualityTest 8s
+OK QuantumEntropy.Spares 6s
+OK QuantumEntropy.Construction 10s
+OK QuantumEntropy.SecondSample 8s
+OK QuantumEntropy.Inequality 6s
+OK QuantumEntropy.CopyLemma 7s
+OK QuantumEntropy.Cones 4s
+OK QuantumEntropy.Examples 5s
+OK QuantumEntropy.Remarks 5s
+OK QuantumEntropy.Pippenger.ConvexCone 7s
+OK QuantumEntropy.Pippenger.ThreeSystems 11s
+OK QuantumEntropy.Main 4s
+OK QuantumEntropy.Sanity 7s
+built 96 of 96 modules
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Probability.Entropy.Definitions 3s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Information 4s
+OK QuantumEntropy.Definitions 3s
+OK QuantumEntropy.Statements 4s
+built 8 of 8 modules
+TRUSTED 2 files, 211 lines
+LIBRARY 6 files, 545 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS QuantumEntropy.states_are_basic : QuantumEntropy.StatesAreBasic (271 declarations replayed)
+PASS QuantumEntropy.inequality_holds : QuantumEntropy.InequalityHolds (1167 declarations replayed)
+PASS QuantumEntropy.inequality_is_independent : QuantumEntropy.InequalityIsIndependent (11 declarations replayed)
+PASS QuantumEntropy.basic_inequalities_are_incomplete : QuantumEntropy.BasicInequalitiesAreIncomplete (8 declarations replayed)
+PASS QuantumEntropy.cones_differ : QuantumEntropy.ConesDiffer (7 declarations replayed)
+PASS QuantumEntropy.violation_without_penalty : QuantumEntropy.ViolationWithoutPenalty (2 declarations replayed)
+PASS QuantumEntropy.penalty_dominates : QuantumEntropy.PenaltyDominates (0 declarations replayed)
+PASS QuantumEntropy.approximate_copy_lemma : QuantumEntropy.ApproximateCopyLemma (22 declarations replayed)
+PASS QuantumEntropy.quantum_cone_is_convex_cone : QuantumEntropy.QuantumConeIsConvexCone (112 declarations replayed)
+PASS QuantumEntropy.cones_agree : QuantumEntropy.ConesAgree (58 declarations replayed)
+PASS QuantumEntropy.classical_copies_have_no_penalty : QuantumEntropy.ClassicalCopiesHaveNoPenalty (11 declarations replayed)
+PASS QuantumEntropy.shared_classical_values : QuantumEntropy.SharedClassicalValues (4 declarations replayed)
+PASS QuantumEntropy.classical_zhang_yeung : QuantumEntropy.ClassicalZhangYeung (7 declarations replayed)
+PASS QuantumEntropy.no_second_sample_of_entanglement : QuantumEntropy.NoSecondSampleOfEntanglement (15 declarations replayed)
+PROOF-ONLY QuantumEntropy.card_system (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Basic.five_systems (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Basic.union_le (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Basic.le_union (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Basic.replace (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.exists_normalized [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Allows.minEntropyGE [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.opNorm_chain_le (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.HasTypicalProjectors.exists_flat [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.HasTypicalProjectors.exists_tie [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.eventually_hasTypicalProjectors [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.moves_reduced [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Ties.isEqualityTest [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Setting.exists_equalityTest [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.schmidt_glue_le [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.maxEntropyLE_glue_tie [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Setting.exists_flattened [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Setting.le_norm_glue [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.Setting.exists_threeProperties [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.State.exists_dilution (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.exists_codeState (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.basicCone_three_subset (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.CopiesUpTo.nonneg (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.zhangYeung_of_copies (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.exists_secondSample [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEntropy.zhangYeung_of_three_parts (4 declarations replayed)
+PROOF-ONLY QuantumEntropy.inequality_of_copy_lemma (2 declarations replayed)
+PROOF-ONLY QuantumEntropy.Basic.slack (2 declarations replayed)
+PROOF-ONLY QuantumEntropy.Basic.mem_closure_unconstrained (7 declarations replayed)
+PROOF-ONLY QuantumEntropy.cones_differ_of_zhangYeung (1 declarations replayed)
+PROOF-ONLY QuantumEntropy.State.trace_marginal_mul (1 declarations replayed)
+PROOF-ONLY QuantumEntropy.State.entropy_eq_sum_eigenvalues (1 declarations replayed)
+PROOF-ONLY QuantumEntropy.basic_iff (16 declarations replayed)
+PROOF-ONLY QuantumEntropy.ZY_eq (1 declarations replayed)
+PROOF-ONLY QuantumEntropy.exists_perfect_copies (3 declarations replayed)
+PROOF-ONLY QuantumEntropy.exists_tight_state (1 declarations replayed)
+PROOF-ONLY QuantumEntropy.exists_negative_term (1 declarations replayed)
+PROOF-ONLY QuantumEntropy.copy_lemma_needs_spares (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main c633336ef2fd0eb9 passed

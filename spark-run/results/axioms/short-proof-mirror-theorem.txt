@@ -1,0 +1,191 @@
+# lean exit status 0
+# theorems asked: 22
+'MirrorTheory.gluing_helps' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.GluingHelps : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (k : ℕ) (A : Fin k → Finset G),
+  8 * ∑ j, (A j).card ^ 3 ≤ Fintype.card G →
+    (unif (Fin (∑ j, (A j).card) → G)).pr Function.Injective ≤
+      (unif (Fin k → G)).pr fun g => Pairwise fun i j => Disjoint (g i • A i) (g j • A j)
+'MirrorTheory.mirror_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.MirrorTheorem : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (p e : ℕ) (S : MirrorTheory.System G (Fin p) (Fin e)),
+  S.IsAcyclic → S.NonDegenerate → 8 * ∑ A ∈ S.nontrivialComponents, A.card ^ 3 ≤ Fintype.card G → S.MirrorInequality
+'MirrorTheory.usual_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.UsualForm : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (p e : ℕ) (S : MirrorTheory.System G (Fin p) (Fin e)),
+  S.IsAcyclic →
+    S.NonDegenerate →
+      8 * S.maxSize ^ 2 * p ≤ Fintype.card G ∨ 67 * (S.maxSize - 1) ^ 2 * p ≤ Fintype.card G → S.MirrorInequality
+'MirrorTheory.range_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.Range : Prop :=
+∀ (n : ℕ) (ξ : ℝ),
+  18 ≤ n →
+    64 ≤ ξ →
+      ξ ≤ 2 ^ n →
+        have M := max (2 ^ n / ξ ^ 2) √(2 ^ n);
+        ∃ p₀, M / 8 < ↑p₀ ∧ ↑p₀ ≤ 81 * M ∧ MirrorTheory.IsThreshold 1 n ξ p₀
+'MirrorTheory.xor_outputs_are_likely' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.XorOutputsAreLikely : Prop :=
+∀ (n q : ℕ) (x : Fin q → Fin n → ZMod 2) (y : Fin q → Fin (n + 1) → ZMod 2),
+  64 * q ≤ 2 ^ (n + 1) →
+    Function.Injective x →
+      (∀ (i : Fin q), y i ≠ 0) →
+        (1 / 2 ^ (n + 1)) ^ q ≤ (law MirrorTheory.xorOfPermutation).pr fun f => ∀ (i : Fin q), f (x i) = y i
+'MirrorTheory.xor_is_pseudorandom' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.XorIsPseudorandom : Prop :=
+∀ (n q : ℕ),
+  64 * q ≤ 2 ^ (n + 1) →
+    have N := 2 ^ (n + 1);
+    have ideal := Cryptography.randomOracle (Fin n → ZMod 2) (Fin (n + 1) → ZMod 2);
+    Cryptography.QueryIndist q (1 - (1 - 1 / N) ^ q) (law MirrorTheory.xorOfPermutation) ideal ∧
+      Cryptography.QueryIndist q (↑q / N) (law MirrorTheory.xorOfPermutation) ideal
+'MirrorTheory.waiting_for_zero_is_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.WaitingForZeroIsBest : Prop :=
+∀ (n : ℕ) (xs : List (Fin n → ZMod 2)),
+  xs.Nodup →
+    have D := MirrorTheory.waitForZero xs;
+    have advantage := fun D =>
+      D.advantage (law MirrorTheory.xorOfPermutation)
+        (Cryptography.randomOracle (Fin n → ZMod 2) (Fin (n + 1) → ZMod 2));
+    D.AtMost xs.length ∧
+      advantage D = 1 - (1 - 1 / 2 ^ (n + 1)) ^ xs.length ∧
+        (64 * xs.length ≤ 2 ^ (n + 1) →
+          ∀ (D' : Cryptography.QueryAlg (Fin n → ZMod 2) (Fin (n + 1) → ZMod 2) Bool),
+            D'.AtMost xs.length → advantage D' ≤ advantage D)
+'MirrorTheory.random_sets_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.RandomSetsTheorem : Prop :=
+∀ (H Ω C : Type) [inst : Group H] [Fintype H] [inst_2 : MulAction H Ω] [inst_3 : Fintype Ω] [inst_4 : DecidableEq Ω]
+  [inst_5 : Fintype C] [inst_6 : DecidableEq C] (R : MirrorTheory.RandomSets Ω C),
+  R.Hypotheses H →
+    R.s ≤ 1 / 8 →
+      Real.exp (R.γ / 3 - 4 * R.s * R.m) * ∏ i ∈ Finset.Icc 1 R.k', R.b i ≤
+        (Law.pi fun j => R.μ ↑j).pr fun B => Pairwise fun i j => Disjoint (B i) (B j)
+'MirrorTheory.forbidden_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.ForbiddenValues : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (F : Finset G) (p e : ℕ) (S : MirrorTheory.System G (Fin p) (Fin e)),
+  S.IsAcyclic →
+    S.NonDegenerate →
+      8 * (S.maxSize * F.card ^ 2 + ∑ A ∈ S.nontrivialComponents, A.card ^ 3) ≤ Fintype.card G →
+        ↑((Fintype.card G - F.card).descFactorial p) / ↑(Fintype.card G) ^ e ≤
+          ↑(Nat.card { P // S.IsSolution P ∧ Function.Injective P ∧ ∀ (a : Fin p), P a ∉ F })
+'MirrorTheory.birthday_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.BirthdayRange : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (p e : ℕ) (S : MirrorTheory.System G (Fin p) (Fin e)),
+  S.IsAcyclic → S.NonDegenerate → p ^ 2 ≤ Fintype.card G → S.MirrorInequality
+'MirrorTheory.birthday_range_with_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.BirthdayRangeWithCycles : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (p e : ℕ) (S : MirrorTheory.System G (Fin p) (Fin e)),
+  (∃ P, S.IsSolution P) → S.NonDegenerate → p ^ 2 ≤ Fintype.card G → S.MirrorInequality
+'MirrorTheory.explicit_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.ExplicitCounterexample : Prop :=
+∃ e S,
+  S.IsAcyclic ∧ S.NonDegenerate ∧ (∀ A ∈ S.components, A.card = 256) ∧ ↑S.distinctSolutions < 999 / 1000 * S.average
+'MirrorTheory.counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.Counterexamples : Prop :=
+∀ (n t p : ℕ),
+  6 ≤ t →
+    2 ^ t ∣ p →
+      have N := 2 ^ n;
+      have ξ := 2 ^ t;
+      max (20 * N / ξ ^ 2) (4 * √N) ≤ ↑p →
+        ↑p ≤ N / (2 * ξ) →
+          ∃ e S,
+            S.IsAcyclic ∧
+              S.NonDegenerate ∧
+                (∀ A ∈ S.components, A.card = 2 ^ t) ∧
+                  ↑S.distinctSolutions ≤ Real.exp (-(ξ * ↑p ^ 3 / (50 * N ^ 2))) * S.average
+'MirrorTheory.cubes_are_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.CubesAreTight : Prop :=
+∀ (t : ℕ),
+  6 ≤ t →
+    ∃ n p e S,
+      S.IsAcyclic ∧
+        S.NonDegenerate ∧
+          (∀ A ∈ S.components, A.card = 2 ^ t) ∧
+            ∑ A ∈ S.components, A.card ^ 3 = 20 * 2 ^ n ∧ ↑S.distinctSolutions < S.average / 100
+'MirrorTheory.cubes_are_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.CubesAreNecessary : Prop :=
+∀ (α c : ℝ),
+  α < 3 →
+    0 < c →
+      ∃ n p e S,
+        S.IsAcyclic ∧
+          S.NonDegenerate ∧ ∑ A ∈ S.components, ↑A.card ^ α ≤ c * 2 ^ n ∧ ↑S.distinctSolutions < S.average / 100
+'MirrorTheory.approximate_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.ApproximateRange : Prop :=
+∀ (n : ℕ) (ξ : ℝ),
+  18 ≤ n →
+    64 ≤ ξ →
+      ξ ≤ 2 ^ n →
+        have N := 2 ^ n;
+        have M := max (max (N / ξ ^ 2) √N) ((N ^ 2 / ξ) ^ (1 / 3));
+        ∃ p₀, M / 81 < ↑p₀ ∧ ↑p₀ ≤ 81 * M ∧ MirrorTheory.IsThreshold (99 / 100) n ξ p₀
+'MirrorTheory.no_linear_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.NoLinearCondition : Prop :=
+∀ (c : ℝ),
+  0 < c →
+    ∃ n p e S, S.IsAcyclic ∧ S.NonDegenerate ∧ ↑S.maxSize * ↑p ≤ c * 2 ^ n ∧ ↑S.distinctSolutions < S.average / 100
+'MirrorTheory.small_intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.SmallIntersections : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (p e : ℕ)
+  (S : MirrorTheory.System G (Fin p) (Fin e)) (P : Fin p → G) (w : ℝ),
+  S.IsAcyclic →
+    S.NonDegenerate →
+      S.IsSolution P →
+        2 ≤ w →
+          (∀ A ∈ S.nontrivialComponents,
+              ∀ B ∈ S.nontrivialComponents, A ≠ B → ∀ (g : G), ↑(g • Finset.image P A ∩ Finset.image P B).card ≤ w) →
+            (∀ A ∈ S.nontrivialComponents, ∀ (g : G), g ≠ 1 → ↑{x ∈ A ×ˢ A | (P x.1)⁻¹ * P x.2 = g}.card ≤ w) →
+              w * ∑ A ∈ S.nontrivialComponents, ↑A.card ^ 2 ≤ ↑(Fintype.card G) / 8 → S.MirrorInequality
+'MirrorTheory.several_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.SeveralPermutations : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (p e r : ℕ) (cls : Fin p → Fin r)
+  (S : MirrorTheory.System G (Fin p) (Fin e)),
+  S.IsAcyclic →
+    (∀ (a b : Fin p), a ≠ b → cls a = cls b → ¬S.Identifies a b) →
+      have N := ↑(Fintype.card G);
+      have pairs := fun A => ↑A.card * (↑A.card - 1);
+      have s := (∑ A ∈ S.nontrivialComponents, ↑A.card ^ 3) / N;
+      have m := (∑ A ∈ S.nontrivialComponents, pairs A) / N;
+      have m' := (∑ A ∈ S.nontrivialComponents, ∑ c, pairs ({a ∈ A | cls a = c})) / N;
+      s ≤ 1 / 8 →
+        Real.exp (m' / 2 - 4 * s * m) * ↑(∏ c, (Fintype.card G).descFactorial {a | cls a = c}.card) / N ^ e ≤
+          ↑(Nat.card { P // S.IsSolution P ∧ ∀ (a b : Fin p), a ≠ b → cls a = cls b → P a ≠ P b })
+'MirrorTheory.encrypted_davies_meyer_is_pseudorandom' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.EncryptedDaviesMeyerIsPseudorandom : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (u q : ℕ) (D : Cryptography.QueryAlg (Fin u × G) G Bool),
+  128 * q ≤ Fintype.card G →
+    (∀ (i : Fin u), Cryptography.QueryAlg.CostsAtMost (fun x => if x.1 = i then 1 else 0) D q) →
+      D.advantage (law fun π x => MirrorTheory.encryptedDaviesMeyer (π x.1) x.2)
+          (Cryptography.randomOracle (Fin u × G) G) ≤
+        161 * ↑u * ↑q ^ 2 / ↑(Fintype.card G) ^ 2
+'MirrorTheory.random_sets_avoiding_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.RandomSetsAvoidingEvents : Prop :=
+∀ (H Ω C : Type) [inst : Group H] [Fintype H] [inst_2 : MulAction H Ω] [inst_3 : Fintype Ω] [inst_4 : DecidableEq Ω]
+  [inst_5 : Fintype C] [inst_6 : DecidableEq C] (R : MirrorTheory.RandomSets Ω C),
+  R.Hypotheses H →
+    R.s ≤ 1 / 8 →
+      4 * ∑ j ∈ Finset.range (R.k' + 1), R.n j ≤ R.N →
+        ∀ (X : Type) (ν : Fin (R.k' + 1) → Law X) (B : Fin (R.k' + 1) → X → Finset Ω)
+          (E : Fin (R.k' + 1) → (Fin (R.k' + 1) → X) → Prop) (d : Fin (R.k' + 1) → ℝ),
+          (∀ (j : Fin (R.k' + 1)), (ν j).map (B j) = R.μ ↑j) →
+            (∀ (j : Fin (R.k' + 1)), DependsOn (E j) (Set.Iic j)) →
+              (∀ (j : Fin (R.k' + 1)) (ω : Fin (R.k' + 1) → X), ((ν j).pr fun x => E j (Function.update ω j x)) ≤ d j) →
+                (∀ (j : Fin (R.k' + 1)), d j ≤ 1 / 2) →
+                  have p' := ∑ j ∈ Finset.Icc 1 R.k, ↑(R.n j);
+                  Real.exp (R.γ / 3 - 4 * R.s * R.m - 3 * ∑ j, d j * (1 + ↑(R.n ↑j) * p' / ↑R.N)) *
+                      ∏ i ∈ Finset.Icc 1 R.k', R.b i ≤
+                    (Law.pi ν).pr fun ω =>
+                      (Pairwise fun i j => Disjoint (B i (ω i)) (B j (ω j))) ∧ ∀ (j : Fin (R.k' + 1)), ¬E j ω
+'MirrorTheory.non_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MirrorTheory.NonEquations : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (p e v : ℕ) (S : MirrorTheory.System G (Fin p) (Fin e))
+  (T : MirrorTheory.System G (Fin p) (Fin v)),
+  S.IsAcyclic →
+    S.NonDegenerate →
+      (∀ (i : Fin v), S.component (T.tail i) ≠ S.component (T.head i)) →
+        2 ≤ S.maxSize →
+          8 * S.maxSize ^ 2 * p ≤ Fintype.card G →
+            2 * v ≤ Fintype.card G →
+              Real.exp (-(16 / 5 * ↑v / ↑(Fintype.card G))) * S.average ≤
+                ↑(Nat.card { P // S.IsSolution P ∧ Function.Injective P ∧ ∀ (i : Fin v), ¬T.Holds P i })

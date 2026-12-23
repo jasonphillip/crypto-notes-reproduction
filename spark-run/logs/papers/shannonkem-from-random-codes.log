@@ -1,0 +1,676 @@
+# 2026-12-23T01:00:29Z  check.py shannonkem-from-random-codes  JOBS=4
+OK ShannonKEM.Background.KeepTactic 0s
+OK ShannonKEM.Definitions.Bits 3s
+OK ShannonKEM.Quantum.Near 3s
+OK ShannonKEM.Quantum.Reprogramming.Overlap 5s
+OK ShannonKEM.GeneralForm.Probability 3s
+OK ShannonKEM.Quantum.Solver.Walk 6s
+OK ShannonKEM.Definitions.ReedSolomon 4s
+OK ShannonKEM.Definitions.SecretVectors 3s
+OK ShannonKEM.GeneralForm.Decoding 3s
+OK ShannonKEM.GeneralForm.OracleCircuits 4s
+OK ShannonKEM.Definitions.Programs 4s
+OK ShannonKEM.Definitions.MessageCode 3s
+OK ShannonKEM.GeneralForm.Transform 3s
+OK ShannonKEM.Background.Means 4s
+OK ShannonKEM.Background.MatrixForm 4s
+OK ShannonKEM.GeneralForm.Games 3s
+OK ShannonKEM.Background.TailBounds 4s
+OK ShannonKEM.Specification.Equations 6s
+OK ShannonKEM.Definitions.Sampler 3s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.InnerGame 3s
+OK ShannonKEM.Background.Circuits.GateCounts 4s
+OK ShannonKEM.GeneralForm.Channel 3s
+OK ShannonKEM.GeneralForm.Corruptions 3s
+OK ShannonKEM.Background.BinomialSums 6s
+OK ShannonKEM.Definitions.QuantumPrograms 4s
+OK ShannonKEM.GeneralForm.Encryption 5s
+OK ShannonKEM.Definitions.Parameters 3s
+OK ShannonKEM.SquareRootBound.Trial.RecombiningRows 6s
+OK ShannonKEM.Definitions.Assumptions 3s
+OK ShannonKEM.GeneralForm.Failures 3s
+OK ShannonKEM.Quantum.Programs.Basic 6s
+OK ShannonKEM.Background.Circuits.Elimination 5s
+OK ShannonKEM.Background.FixedWeight 4s
+OK ShannonKEM.GeneralForm.Bounds 4s
+OK ShannonKEM.Background.CloseNumbers 4s
+OK ShannonKEM.Quantum.Simulation.Actions 5s
+OK ShannonKEM.SquareRootBound.Trial.OneInstance 5s
+OK ShannonKEM.Background.RangeSums 4s
+OK ShannonKEM.Quantum.Programs.Resources 4s
+OK ShannonKEM.Quantum.Simulation.Gadgets 4s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.LazySampling 4s
+OK ShannonKEM.Background.CloseRates 4s
+OK ShannonKEM.Background.CloseMeans 3s
+OK ShannonKEM.Background.UniformVectors 3s
+OK ShannonKEM.Background.Powers 3s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.RareEvents 4s
+OK ShannonKEM.Background.NoiseBits 4s
+OK ShannonKEM.SquareRootBound.Trial.ResampledColumns 5s
+OK ShannonKEM.Background.SumsOverSubsets 4s
+OK ShannonKEM.ClassicalSecurity.HashChain.Shares 5s
+OK ShannonKEM.Background.ReadingOrder 4s
+OK ShannonKEM.Background.BinomialTail 3s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.AdaptiveRuns 5s
+OK ShannonKEM.Background.TableEntries 3s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.TableOfQueries 6s
+OK ShannonKEM.Specification.Sampler.FromRanks 4s
+OK ShannonKEM.Quantum.Simulation.Schedules 5s
+OK ShannonKEM.Background.ComputableSums 4s
+OK ShannonKEM.Specification.Sampler.FirstPassingDraw 4s
+OK ShannonKEM.ClassicalSecurity.HashChain.EveryLinkIsNeeded 5s
+OK ShannonKEM.Specification.EncryptionCircuit.Relabel 4s
+OK ShannonKEM.Background.TermOfSum 4s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.TablesInMemory 3s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.Potential 6s
+OK ShannonKEM.Background.MetricSums 4s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.BadEvents 5s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.DeletingColumns 4s
+OK ShannonKEM.Background.ComputableBinomials 3s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.SimulatorCost 6s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.AdvantageNeedsAHit 7s
+OK ShannonKEM.DecryptionFailures.PackedTables.Operations 3s
+OK ShannonKEM.Quantum.Programs.Embedding 5s
+OK ShannonKEM.DecryptionFailures.PackedTables.Digits 3s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.KeysFromSeeds 4s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.SaltTest 9s
+OK ShannonKEM.DecryptionFailures.PackedTables.Truncation 4s
+OK ShannonKEM.Quantum.Reprogramming.QueryMass 6s
+OK ShannonKEM.ClassicalSecurity.SimulatedDecapsulation.LongTag 4s
+OK ShannonKEM.Background.GroupedSums 4s
+OK ShannonKEM.DecryptionFailures.PackedTables.Convolution 3s
+OK ShannonKEM.Background.Circuits.CircuitsOnWires 3s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.OverlapConditions 3s
+OK ShannonKEM.Background.Circuits.BinaryAddition 4s
+OK ShannonKEM.DecryptionFailures.PackedTables.DistributionFunctions 4s
+OK ShannonKEM.Specification.EncryptionCircuit.ChoosingOutputs 3s
+OK ShannonKEM.ClassicalSecurity.FinalHash.LongHash 4s
+OK ShannonKEM.ClassicalSecurity.FinalHash.FreshKeys 5s
+OK ShannonKEM.DecryptionFailures.PackedTables.BinomialTable 4s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.SwappingHalves 3s
+OK ShannonKEM.ClassicalSecurity.FinalHash.Attacker 4s
+OK ShannonKEM.Definitions.KEM 4s
+OK ShannonKEM.Background.Circuits.BinaryComparison 4s
+OK ShannonKEM.DecryptionFailures.Steps.BlockBounds 4s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.Conditions 3s
+OK ShannonKEM.ClassicalSecurity.FinalHash.FromInnerGame 6s
+OK ShannonKEM.Quantum.Simulation.Comparisons 4s
+OK ShannonKEM.Specification.Fields.SymbolSums 5s
+OK ShannonKEM.SquareRootBound.Trial.BothRates 4s
+OK ShannonKEM.ClassicalSecurity.Corruptions.QueryTrees 3s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.LinearSystem 4s
+OK ShannonKEM.Specification.Fields.SymbolsAsNumbers 4s
+OK ShannonKEM.Quantum.Reprogramming.Stopping 4s
+OK ShannonKEM.SquareRootBound.Hybrid.OneAtATime 3s
+OK ShannonKEM.ClassicalSecurity.Corruptions.Runs 5s
+OK ShannonKEM.Specification.Fields.MinimumDistance 3s
+OK ShannonKEM.Quantum.Reprogramming.QueryDepth 4s
+OK ShannonKEM.DecryptionFailures.NotCovered.Sums 3s
+OK ShannonKEM.Quantum.Reprogramming.Similar 4s
+OK ShannonKEM.DecryptionFailures.Steps.BlockModel 4s
+OK ShannonKEM.Quantum.Simulation.Layers 5s
+OK ShannonKEM.Quantum.Simulation.LookUp 5s
+OK ShannonKEM.Quantum.Simulation.Knowledge 6s
+OK ShannonKEM.Hashing.Fields 2s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.SolverCircuit 6s
+OK ShannonKEM.ClassicalSecurity.Corruptions.GuessedTags 5s
+OK ShannonKEM.Definitions.ChosenCiphertext 3s
+OK ShannonKEM.Quantum.Reprogramming.Neighbors 6s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.Inequalities 4s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.GroupedSums 5s
+OK ShannonKEM.Hashing.Inputs 4s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.NearCodewords 3s
+OK ShannonKEM.DecryptionFailures.NotCovered.OverBudget 5s
+OK ShannonKEM.Definitions.QuantumAttackers 4s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.Dimensions 3s
+OK ShannonKEM.ClassicalSecurity.Corruptions.GameAsTree 4s
+OK ShannonKEM.DecryptionFailures.PackedTables.Products 3s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Trees 4s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.SingleWeights 3s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.Tables 3s
+OK ShannonKEM.Hashing.Dependence 3s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.SumOverCodewords 3s
+OK ShannonKEM.Quantum.Solver.Tests 3s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.Transcripts 4s
+OK ShannonKEM.Quantum.Simulation.Hadamards 4s
+OK ShannonKEM.Quantum.Simulation.Oracles 3s
+OK ShannonKEM.Quantum.Solver.Plan 3s
+OK ShannonKEM.Quantum.Simulation.Subroutines 4s
+OK ShannonKEM.Quantum.Games.Stages 3s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.TwoCodewords 5s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.OneMoreError 5s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.Computation 3s
+OK ShannonKEM.Quantum.Chain.Rerouting 4s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.Sums 3s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Circuits 4s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.Solver 8s
+OK ShannonKEM.Quantum.Reprogramming.Unpredictable 3s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.AttackerAsTest 3s
+OK ShannonKEM.Quantum.Solver.Tails 6s
+OK ShannonKEM.Hashing.Resampling 3s
+OK ShannonKEM.Quantum.Simulation.Phases 4s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.QueriesBySalt 3s
+OK ShannonKEM.Quantum.Chain.Sizes 4s
+OK ShannonKEM.Specification.Sampler.GroupOfDraws 5s
+OK ShannonKEM.ClassicalSecurity.Corruptions.SimulatedDecapsulation 5s
+OK ShannonKEM.Quantum.Simulation.Preparation 3s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.PackedSteps 4s
+OK ShannonKEM.Quantum.Simulation.Network.InPlace 4s
+OK ShannonKEM.Quantum.Chain.RareChanges 4s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.CommonSlots 6s
+OK ShannonKEM.Quantum.Games.ChainWork 2s
+OK ShannonKEM.Quantum.Simulation.TranslationCosts 5s
+OK ShannonKEM.Quantum.Chain.Streams 4s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.ProgrammingTheMatrix 6s
+OK ShannonKEM.Quantum.Simulation.QueryLayer 4s
+OK ShannonKEM.Quantum.Solver.Search 8s
+OK ShannonKEM.DecryptionFailures.NotCovered.CorrectBlocks 5s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Prefix 6s
+OK ShannonKEM.Quantum.Games.Hybrids 4s
+OK ShannonKEM.Background.Circuits.Remainders 3s
+OK ShannonKEM.Quantum.Simulation.Freezing 3s
+OK ShannonKEM.Quantum.Simulation.Tags 3s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.SharedPositions 3s
+OK ShannonKEM.Quantum.Watching.Damping 3s
+OK ShannonKEM.DecryptionFailures.OneBlock.Ranks 3s
+OK ShannonKEM.Quantum.Chain.ChainLemma 6s
+OK ShannonKEM.Quantum.Simulation.Run 6s
+OK ShannonKEM.Quantum.Watching.WatchedRuns 6s
+OK ShannonKEM.Background.Circuits.HashCalls 8s
+OK ShannonKEM.Quantum.Simulation.Network.Sorting 9s
+OK ShannonKEM.Quantum.Solver.Tuning 11s
+OK ShannonKEM.Specification.Sampler.NearlyUniformVectors 11s
+OK ShannonKEM.DecryptionFailures.Steps.Rejection 8s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Answer 9s
+OK ShannonKEM.DecryptionFailures.PackedTables.Checks 6s
+OK ShannonKEM.Specification.DecoderCircuit.LinearMaps 8s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.UnionBound 11s
+OK ShannonKEM.DecryptionFailures.NotCovered.AlteredBlocks 10s
+OK ShannonKEM.Quantum.Simulation.Network.Pipeline 12s
+OK ShannonKEM.Quantum.Watching.Probes 11s
+OK ShannonKEM.DecryptionFailures.Decapsulation.ThroughTheHash 11s
+OK ShannonKEM.Quantum.Planting.Symmetry 13s
+OK ShannonKEM.Specification.EncryptionCircuit.PositionsFromRanks 13s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.Recursion 13s
+OK ShannonKEM.DecryptionFailures.Steps.Ranges 11s
+OK ShannonKEM.DecryptionFailures.OneBlock.TieBreaking 11s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Fingerprint 11s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.FirstAndSecond 15s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.Computation 2s
+OK ShannonKEM.DecryptionFailures.NotNearest.Coefficient 7s
+OK ShannonKEM.Quantum.Solver.Score 19s
+OK ShannonKEM.DecryptionFailures.OneBlock.RankAndReliability 9s
+OK ShannonKEM.Quantum.Watching.Strengths 12s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.Recursion 9s
+OK ShannonKEM.Quantum.Games.Views 10s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Checks 9s
+OK ShannonKEM.ClassicalSecurity.Corruptions.TableSteps 10s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.AdvantagePerStep 16s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.RealKeys 8s
+OK ShannonKEM.Quantum.Simulation.Network.Switches 22s
+OK ShannonKEM.DecryptionFailures.PackedTables.ChecksAreSound 10s
+OK ShannonKEM.Quantum.Chain.TotalLoad 10s
+OK ShannonKEM.Specification.DecoderCircuit.TestPatterns 11s
+OK ShannonKEM.Quantum.Simulation.Labels 9s
+OK ShannonKEM.Quantum.Watching.ProbedLayer 11s
+OK ShannonKEM.Quantum.Simulation.Telescoping 11s
+OK ShannonKEM.DecryptionFailures.OneBlock.Computation 10s
+OK ShannonKEM.DecryptionFailures.NotCovered.OneTerm 10s
+OK ShannonKEM.Specification.DecoderCircuit.SortingSymbols 10s
+OK ShannonKEM.DecryptionFailures.PackedTables.SumOverBlocks 11s
+OK ShannonKEM.DecryptionFailures.KeyClasses.Counts 9s
+OK ShannonKEM.Quantum.Solver.Columns 10s
+OK ShannonKEM.Quantum.Solver.Batches 9s
+OK ShannonKEM.Quantum.Reprogramming.Halting 12s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.Independence 8s
+OK ShannonKEM.DecryptionFailures.Decapsulation.KeysAgree 9s
+OK ShannonKEM.Specification.EncryptionCircuit.SenderVectors 11s
+OK ShannonKEM.DecryptionFailures.OneBlock.RankLemmas 8s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Addresses 10s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.FiniteDifferences 11s
+OK ShannonKEM.DecryptionFailures.NotNearest.NumberOfSymbols 8s
+OK ShannonKEM.Quantum.Simulation.RowChanges 9s
+OK ShannonKEM.Quantum.Solver.Accuracy 9s
+OK ShannonKEM.Quantum.Planting.OneMessage 9s
+OK ShannonKEM.Bridge.Means 7s
+OK ShannonKEM.ClassicalSecurity.Corruptions.KeyByKey 12s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Replies 9s
+OK ShannonKEM.DecryptionFailures.KeyClasses.OnesInASet 8s
+OK Shared.Probability.RandomSubsets 9s
+OK ShannonKEM.Quantum.Simulation.HashQuery.OwnQueries 10s
+OK ShannonKEM.Specification.Fields.Linearity 10s
+OK ShannonKEM.DecryptionFailures.OneBlock.SumsOverDistances 13s
+OK ShannonKEM.Quantum.Watching.Backwards 19s
+OK ShannonKEM.Hashing.KeyGeneration 11s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.LinkedPairs 15s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.ComputationIsSound 12s
+OK ShannonKEM.Quantum.Solver.Circuits 14s
+OK ShannonKEM.Specification.DecoderCircuit.SortingBlocks 23s
+OK ShannonKEM.Quantum.Solver.Success 26s
+OK ShannonKEM.Quantum.Watching.Probing 26s
+OK ShannonKEM.Correctness.Noise 21s
+OK ShannonKEM.DecryptionFailures.NotNearest.UnionOverPolynomials 41s
+OK ShannonKEM.Quantum.Simulation.SameChanges 46s
+OK ShannonKEM.ClassicalSecurity.ManyCiphertexts.HitsAreRare 51s
+OK ShannonKEM.Specification.Fields.SlotCode 44s
+OK ShannonKEM.DecryptionFailures.KeyClasses.SharedPositions 10s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.Digits 19s
+OK ShannonKEM.DecryptionFailures.NotCovered.NoPatternFits 28s
+OK ShannonKEM.Quantum.Facts.Statements 28s
+OK ShannonKEM.Quantum.Simulation.Products 40s
+OK ShannonKEM.Quantum.Simulation.Network.SumsBelow 29s
+OK ShannonKEM.DecryptionFailures.RandomCoding.MasksHideTheMessage 31s
+OK ShannonKEM.Quantum.Solver.Mixing 30s
+OK ShannonKEM.Quantum.Simulation.HashQuery.Entries 25s
+OK ShannonKEM.Definitions.Decoder 21s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.LinkedPairsComputation 20s
+OK ShannonKEM.ClassicalSecurity.Corruptions.SimulatedRun 15s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.RationalSteps 27s
+OK ShannonKEM.Quantum.Simulation.Network.Listing 13s
+OK ShannonKEM.Quantum.Solver.Selections 17s
+OK ShannonKEM.DecryptionFailures.KeyClasses.ProductsOverPositions 11s
+OK ShannonKEM.Quantum.Simulation.HashQuery.AnswerCircuit 18s
+OK ShannonKEM.Bridge.Streams 12s
+OK ShannonKEM.Specification.DecoderCircuit.OnePolynomial 12s
+OK ShannonKEM.Quantum.Planting.HiddenMessage 12s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.Expansion 13s
+OK ShannonKEM.Quantum.Simulation.Decapsulation 12s
+OK ShannonKEM.Correctness.FailureRates 11s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.Computation 9s
+OK ShannonKEM.Quantum.Watching.ProbingCost 12s
+OK ShannonKEM.Statements.Classical 10s
+OK ShannonKEM.Specification.Sampler.DistributionOfKey 11s
+OK ShannonKEM.DecryptionFailures.NotNearest.OtherPolynomials 12s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.PackedSteps 10s
+OK ShannonKEM.Specification.EncryptionCircuit.SparseProduct 19s
+OK ShannonKEM.Quantum.Simulation.TagEnds 10s
+OK ShannonKEM.DecryptionFailures.KeyClasses.TotalOverlap 14s
+OK ShannonKEM.DecryptionFailures.RandomCoding.IndependentBlocks 10s
+OK ShannonKEM.Quantum.Solver.Trial 12s
+OK ShannonKEM.DecryptionFailures.OneBlock.Moments.LinkedPairsAreSound 14s
+OK ShannonKEM.Quantum.Simulation.StoredGadgets 12s
+OK ShannonKEM.DecryptionFailures.NotNearest.SharperComputation 10s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.OnePass 17s
+OK ShannonKEM.Quantum.Watching.Echo 25s
+OK ShannonKEM.Quantum.Simulation.SharedLookUp 26s
+OK ShannonKEM.Quantum.Solver.Machine 16s
+OK ShannonKEM.Quantum.Simulation.Changes 15s
+OK ShannonKEM.Quantum.Solver.Affording 28s
+OK ShannonKEM.Specification.DecoderCircuit.Interface 26s
+OK ShannonKEM.Definitions.ManyKeys 27s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.OneCell 46s
+OK ShannonKEM.DecryptionFailures.NotCovered.CorrectBlocksTable 25s
+OK ShannonKEM.Quantum.Simulation.HashQuery 30s
+OK ShannonKEM.Quantum.Simulation.Terms 23s
+OK ShannonKEM.Quantum.Simulation.FrozenValues 18s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.PackedIntervals 16s
+OK ShannonKEM.Quantum.Solver.BlockMixing 23s
+OK ShannonKEM.Bridge.Encryption 19s
+OK ShannonKEM.Quantum.Watching.Detector 22s
+OK ShannonKEM.ClassicalSecurity.Corruptions.PassiveInnerGame 25s
+OK ShannonKEM.DecryptionFailures.OneBlock.DependencyGraph 24s
+OK ShannonKEM.DecryptionFailures.OneBlock.RankOfCorrectSymbol 18s
+OK ShannonKEM.DecryptionFailures.Decapsulation.FromMessageCode 27s
+OK ShannonKEM.Specification.DecoderCircuit.WholeDecoder 5s
+OK ShannonKEM.DecryptionFailures.KeyClasses.ProbabilityOfClass 5s
+OK ShannonKEM.Correctness.Exchange 10s
+OK ShannonKEM.DecryptionFailures.NotNearest.NoNearCodeword 13s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.EveryKey 12s
+OK ShannonKEM.Quantum.Solver.Affine 10s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.EveryKey 9s
+OK ShannonKEM.Quantum.Solver.Moves 10s
+OK ShannonKEM.Quantum.Planting.Shares 7s
+OK ShannonKEM.DecryptionFailures.OneBlock.SharperComputation 7s
+OK ShannonKEM.GeneralForm.Circuits 7s
+OK ShannonKEM.Quantum.Simulation.RunTerms 9s
+OK ShannonKEM.Quantum.Simulation.Entries 9s
+OK ShannonKEM.Statements.ManyKeys 8s
+OK ShannonKEM.Quantum.Solver.SolverCircuit 11s
+OK ShannonKEM.Quantum.Simulation.Copies 7s
+OK ShannonKEM.Quantum.Solver.TrialCircuit 7s
+OK ShannonKEM.Quantum.Solver.Budget 6s
+OK ShannonKEM.Quantum.Games.Averages 5s
+OK ShannonKEM.Bridge.Programs 7s
+OK ShannonKEM.ClassicalSecurity.Corruptions.Simulator 7s
+OK ShannonKEM.ClassicalSecurity.Corruptions.CollectingTerms 11s
+OK ShannonKEM.ClassicalSecurity.MasterSeed 4s
+OK ShannonKEM.Specification.Fields.NoZeroDivisors 5s
+OK ShannonKEM.DecryptionFailures.NotCovered.TableInOnePass 6s
+OK ShannonKEM.Bridge.Decapsulation 8s
+OK ShannonKEM.ClassicalSecurity.Corruptions.FromInnerGame 6s
+OK ShannonKEM.Specification.EncryptionCircuit.EncryptAndStrip 4s
+OK ShannonKEM.Quantum.Programs.Widen 7s
+OK ShannonKEM.DecryptionFailures.RandomCoding.FourEvents 10s
+OK ShannonKEM.Quantum.Simulation.ProductStates 11s
+OK ShannonKEM.DecryptionFailures.OneBlock.FromCertificates 10s
+OK ShannonKEM.Quantum.Watching.FirstDetection 10s
+OK ShannonKEM.GeneralForm.ParameterSets 5s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.ComputationIsSound 8s
+OK ShannonKEM.DecryptionFailures.NotCovered.Computation 7s
+OK ShannonKEM.Quantum.Solver.Hybrids 9s
+OK ShannonKEM.ClassicalSecurity.FinalHash.CollectingTerms 11s
+OK ShannonKEM.Quantum.Evaluation.KeySearch 12s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Taylor.FromCertificates 11s
+OK ShannonKEM.Quantum.Games.Failures 9s
+OK ShannonKEM.Quantum.Simulation.Sequence 8s
+OK ShannonKEM.Statements.BasicScheme 6s
+OK ShannonKEM.ManyKeys.Queries 7s
+OK ShannonKEM.Quantum.Simulation.RareEnds 8s
+OK ShannonKEM.Quantum.Watching.Forward 16s
+OK ShannonKEM.Quantum.Solver.OneScale 7s
+OK ShannonKEM.BasicScheme.OneInstance 9s
+OK ShannonKEM.Quantum.Solver.Bounds 7s
+OK ShannonKEM.Quantum.Games.Seeds 11s
+OK ShannonKEM.Specification.DecoderCircuit.SingleMessage 6s
+OK ShannonKEM.Quantum.Games.Guessing 11s
+OK ShannonKEM.Quantum.Games.AdvantageToDetection 7s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner1.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner0.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Middle0.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing1.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing0.Weights 0s
+OK ShannonKEM.Specification.DecoderCircuit.ForParameters 6s
+OK ShannonKEM.DecryptionFailures.NotCovered.FromCertificates 9s
+OK ShannonKEM.DecryptionFailures.OneBlock.Numerals 7s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Levels 9s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing1.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing2.Weights 1s
+OK ShannonKEM.DecryptionFailures.NotNearest.FromCertificates 15s
+OK ShannonKEM.GeneralForm.Theorems 10s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing0.Weights 1s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner0.Weights 1s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Middle0.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner1.Weights 0s
+OK ShannonKEM.Bridge.Game 11s
+OK ShannonKEM.Quantum.Simulation.LockStep 9s
+OK ShannonKEM.Specification.EncryptionCircuit.Digest 10s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle0.Weights 1s
+OK ShannonKEM.Quantum.Simulation.Answering 9s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Passing0.Weights 0s
+OK ShannonKEM.Quantum.Solver.Scales 11s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle1.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner1.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner0.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Levels 7s
+OK ShannonKEM.ManyKeys.MasterSeeds 10s
+OK ShannonKEM.Quantum.Solver.OneStep 14s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Levels 7s
+OK ShannonKEM.Quantum.Simulation.Collisions 6s
+OK ShannonKEM.Quantum.Simulation.Sources 9s
+OK ShannonKEM.DecryptionFailures.KeyClasses.AverageOverKeys 6s
+OK ShannonKEM.Quantum.Games.HybridSteps 6s
+OK ShannonKEM.BasicScheme.Counting 7s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Coarse.Noise 22s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner0.Events 78s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner1.Events 93s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Middle0.Events 92s
+OK ShannonKEM.DecryptionFailures.NoiseWeight.Coarse.FromCertificates 9s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Coarse.Noise 18s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing1.Events 84s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing1.Events 58s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing0.Events 95s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing0.Events 67s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing2.Events 71s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Coarse.Noise 14s
+OK ShannonKEM.BasicScheme.SecretVectors 8s
+OK ShannonKEM.Quantum.Evaluation.SmallTerms 7s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Coarse.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner0.Events 38s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Coarse.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Middle0.Events 38s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner1.Events 32s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle0.Events 50s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Coarse.Weights 0s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Passing0.Events 49s
+OK ShannonKEM.Quantum.Simulation.ReadingTags 4s
+OK ShannonKEM.ClassicalSecurity 5s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle1.Events 50s
+OK ShannonKEM.Quantum.Simulation.SolverProgram 5s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner1.Events 51s
+OK ShannonKEM.DecryptionFailures.Decapsulation.WorstOfManyKeys 4s
+OK ShannonKEM.Specification 4s
+OK ShannonKEM.BasicScheme.Programs 6s
+OK ShannonKEM.Quantum.Simulation.HiddenTags 4s
+OK ShannonKEM.Bridge.Assumption 4s
+OK ShannonKEM.Quantum.Solver.AllSteps 10s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.KeyClasses 6s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.KeyClasses 8s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.KeyClasses 8s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Coarse.Bound 7s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Coarse.Bound 5s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Coarse.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner0.Events 57s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing0.Noise 26s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Passing0.Noise 23s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing1.Noise 28s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle1.Noise 18s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing1.Noise 9s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle0.Noise 18s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner1.Noise 18s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing2.Noise 9s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Middle0.Noise 21s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner1.Noise 6s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Middle0.Noise 6s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing0.Noise 8s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner0.Noise 6s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner0.Noise 18s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner1.Noise 9s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner0.Noise 10s
+OK ShannonKEM.BasicScheme.Blocks 6s
+OK ShannonKEM.DecryptionFailures 5s
+OK ShannonKEM.Quantum.Simulation.Staging 5s
+OK ShannonKEM.Bridge.Security 5s
+OK ShannonKEM.QuantumSecurity 9s
+OK ShannonKEM.ManyKeys.Views 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing1.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing2.Bound 3s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Passing0.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Middle0.Bound 3s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner1.Bound 3s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Inner0.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing0.Bound 3s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Passing1.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Passing0.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Middle0.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle1.Bound 3s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Middle0.Bound 3s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner1.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Inner0.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner1.Bound 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Inner0.Bound 4s
+OK ShannonKEM.ManyKeys.Subroutines 5s
+OK ShannonKEM.Quantum.Solver.AllScales 4s
+OK ShannonKEM.Bridge.Sampler 4s
+OK ShannonKEM.Quantum.Simulation.Runs 5s
+OK ShannonKEM.DecryptionFailures.Certificates.Level1.Ranges 3s
+OK ShannonKEM.Correctness.Decoder 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level5.Ranges 4s
+OK ShannonKEM.DecryptionFailures.Certificates.Level3.Ranges 3s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.Certificates.Level5 3s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.Certificates.Level3 3s
+OK ShannonKEM.ClassicalSecurity.LocatingErrors.Certificates.Level1 3s
+OK ShannonKEM.Quantum.Simulation.FrozenRuns 3s
+OK ShannonKEM.Statements.Sanity 3s
+OK ShannonKEM.Statements.Quantum 3s
+OK ShannonKEM.BasicScheme.Elimination 4s
+OK ShannonKEM.BasicScheme.Hybrid 5s
+OK ShannonKEM.Bridge.SquareRootBound 4s
+OK ShannonKEM.Quantum.Solver.SquareRootBounds 6s
+OK ShannonKEM.MainTheorems.Level5 4s
+OK ShannonKEM.MainTheorems.Level1 3s
+OK ShannonKEM.MainTheorems.Level3 4s
+OK ShannonKEM.Correctness.Interpolation 3s
+OK ShannonKEM.Definitions.Shake 3s
+OK ShannonKEM.ManyKeys.SquareRoots 5s
+OK ShannonKEM.Quantum.Simulation 5s
+OK ShannonKEM.BasicScheme.Hits 6s
+OK ShannonKEM.Quantum.Evaluation.Comparison 7s
+OK ShannonKEM.Sanity.Decoding 7s
+OK ShannonKEM.ManyKeys.Simulator 8s
+OK ShannonKEM.ClassicalSecurity.Margins 6s
+OK ShannonKEM.Correctness.Levels 7s
+OK ShannonKEM.Quantum.Games.StepsFromRuns 8s
+OK ShannonKEM.Quantum.Evaluation.Overhead 9s
+OK ShannonKEM.Specification.ShakeCircuit 7s
+OK ShannonKEM.ManyKeys.WithoutCorruptions 4s
+OK ShannonKEM.ManyKeys.KeySearch 11s
+OK ShannonKEM.MainTheorems.Classical 5s
+OK ShannonKEM.BasicScheme.SolverProgram 8s
+OK ShannonKEM.BasicScheme.HashTable 6s
+OK ShannonKEM.Quantum.Solver.Numbers 9s
+OK ShannonKEM.Statements.Hashes 3s
+OK ShannonKEM.BasicScheme.NoiseBits 6s
+OK ShannonKEM.Sanity.WholeTable 5s
+OK ShannonKEM.Quantum.Facts.WorstMessage 7s
+OK ShannonKEM.Sanity.QuantumPrograms 12s
+OK ShannonKEM.Sanity.ShortSyndromes 6s
+OK ShannonKEM.MainTheorems.Hashes 5s
+OK ShannonKEM.Sanity.Search 8s
+OK ShannonKEM.Quantum.Evaluation.Assumption 12s
+OK ShannonKEM.ManyKeys.VeryManyKeys 14s
+OK ShannonKEM.BasicScheme 10s
+OK ShannonKEM.Quantum.Solver 16s
+OK ShannonKEM.Sanity.Shake 14s
+OK ShannonKEM.Sanity 6s
+OK ShannonKEM.Quantum.Facts 7s
+OK ShannonKEM.Quantum.Evaluation.Baselines 6s
+OK ShannonKEM.ManyKeys.WorstKey 6s
+OK ShannonKEM.Sanity.ManyKeys 6s
+OK ShannonKEM.ManyKeys.WithCorruptions 12s
+OK ShannonKEM.Sanity.Prange 9s
+OK ShannonKEM.Sanity.QuantumCosts 4s
+OK ShannonKEM.Sanity.OneCircuit 7s
+OK ShannonKEM.MainTheorems.Quantum 14s
+OK ShannonKEM.Sanity.Classical 9s
+OK ShannonKEM.MainTheorems.ManyKeys 4s
+OK ShannonKEM.Sanity.LegitimateRuns 4s
+OK ShannonKEM.Specification.Checks 5s
+OK ShannonKEM.Sanity.KeysAndPatterns 3s
+OK ShannonKEM.Sanity.Examples 31s
+built 596 of 596 modules
+OK ShannonKEM.Definitions.Bits 2s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK ShannonKEM.Definitions.ReedSolomon 4s
+OK ShannonKEM.Definitions.SecretVectors 4s
+OK ShannonKEM.Definitions.Programs 4s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK ShannonKEM.Definitions.Sampler 3s
+OK ShannonKEM.Definitions.MessageCode 3s
+OK ShannonKEM.Definitions.QuantumPrograms 4s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Algebra.Hamming 4s
+OK ShannonKEM.Definitions.Assumptions 3s
+OK ShannonKEM.Definitions.Parameters 4s
+OK ShannonKEM.Definitions.Decoder 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK ShannonKEM.Definitions.Shake 3s
+OK ShannonKEM.Definitions.KEM 4s
+OK ShannonKEM.Statements.Hashes 3s
+OK ShannonKEM.Definitions.ChosenCiphertext 4s
+OK ShannonKEM.Definitions.ManyKeys 4s
+OK ShannonKEM.Definitions.QuantumAttackers 4s
+OK ShannonKEM.Statements.Classical 4s
+OK ShannonKEM.Statements.BasicScheme 5s
+OK ShannonKEM.Statements.Quantum 3s
+OK ShannonKEM.Statements.Sanity 3s
+OK ShannonKEM.Statements.ManyKeys 4s
+built 29 of 29 modules
+TRUSTED 21 files, 2153 lines
+LIBRARY 8 files, 679 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS ShannonKEM.KEM.Basic.noisy_channel : ShannonKEM.KEM.Basic.NoisyChannel (17 declarations replayed)
+PASS ShannonKEM.KEM.Basic.noise_rate : ShannonKEM.KEM.Basic.NoiseRate (107 declarations replayed)
+PASS ShannonKEM.KEM.Basic.square_root_bound : ShannonKEM.KEM.Basic.SquareRootBound (690 declarations replayed)
+PASS ShannonKEM.KEM.Basic.passive_security : ShannonKEM.KEM.Basic.PassiveSecurity (60 declarations replayed)
+PASS ShannonKEM.KEM.Basic.loss_at_level1 : ShannonKEM.KEM.Basic.LossAtLevel1 (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP basic-scheme 2938096fedaa2d0a passed
+PASS ShannonKEM.KEM.classical_attackers : ShannonKEM.KEM.ClassicalAttackers (7631 declarations replayed)
+PASS ShannonKEM.KEM.classical_attackers_on_many_ciphertexts : ShannonKEM.KEM.ClassicalAttackersOnManyCiphertexts (12 declarations replayed)
+PASS ShannonKEM.KEM.classical_margins : ShannonKEM.KEM.ClassicalMargins (18 declarations replayed)
+PASS ShannonKEM.KEM.square_root_bounds : ShannonKEM.KEM.SquareRootBounds (55 declarations replayed)
+PASS ShannonKEM.KEM.decryption_rarely_fails : ShannonKEM.KEM.DecryptionRarelyFails (82 declarations replayed)
+PASS ShannonKEM.KEM.sizes : ShannonKEM.KEM.Sizes (3 declarations replayed)
+PASS ShannonKEM.KEM.specified_decoder : ShannonKEM.KEM.SpecifiedDecoder (44 declarations replayed)
+PASS ShannonKEM.KEM.specified_hashes : ShannonKEM.KEM.SpecifiedHashes (54 declarations replayed)
+PASS ShannonKEM.KEM.general_quantum_attackers : ShannonKEM.KEM.GeneralQuantumAttackers (4154 declarations replayed)
+PASS ShannonKEM.KEM.one_circuit_attackers : ShannonKEM.KEM.OneCircuitAttackers (165 declarations replayed)
+PASS ShannonKEM.KEM.one_level_lower : ShannonKEM.KEM.OneLevelLower (5 declarations replayed)
+PASS ShannonKEM.KEM.quantum_baselines : ShannonKEM.KEM.QuantumBaselines (11 declarations replayed)
+PASS ShannonKEM.KEM.failures_for_many_keys : ShannonKEM.KEM.FailuresForManyKeys (59 declarations replayed)
+PASS ShannonKEM.KEM.attackers_on_many_keys : ShannonKEM.KEM.AttackersOnManyKeys (155 declarations replayed)
+PASS ShannonKEM.KEM.attackers_with_corruptions : ShannonKEM.KEM.AttackersWithCorruptions (118 declarations replayed)
+PASS ShannonKEM.KEM.many_keys_and_ciphertexts : ShannonKEM.KEM.ManyKeysAndCiphertexts (11 declarations replayed)
+PASS ShannonKEM.KEM.very_many_keys : ShannonKEM.KEM.VeryManyKeys (41 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.every_function_has_a_circuit : ShannonKEM.KEM.EveryFunctionHasACircuit (2 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.game_can_be_won : ShannonKEM.KEM.GameCanBeWon (14 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.coins_do_not_help : ShannonKEM.KEM.CoinsDoNotHelp (3 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.hardness_depends_on_cost : ShannonKEM.KEM.HardnessDependsOnCost (37 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.guessing_does_not_decode : ShannonKEM.KEM.GuessingDoesNotDecode (2 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.quantum_programs_are_normalized : ShannonKEM.KEM.QuantumProgramsAreNormalized (3 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.quantum_hardness_implies_classical : ShannonKEM.KEM.QuantumHardnessImpliesClassical (4 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.deutsch_algorithm : ShannonKEM.KEM.DeutschAlgorithm (21 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.assumptions_can_hold : ShannonKEM.KEM.AssumptionsCanHold (4 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.square_root_bound_is_not_vacuous : ShannonKEM.KEM.SquareRootBoundIsNotVacuous (22 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.classical_attackers_are_quantum : ShannonKEM.KEM.ClassicalAttackersAreQuantum (2 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.larger_margins_assume_less : ShannonKEM.KEM.LargerMarginsAssumeLess (2 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.same_transcripts : ShannonKEM.KEM.SameTranscripts (16 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.same_dimensions : ShannonKEM.KEM.SameDimensions (3 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.same_problem_as_the_library : ShannonKEM.KEM.SameProblemAsTheLibrary (14 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.symbols_form_fields : ShannonKEM.KEM.SymbolsFormFields (6 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.one_key_is_the_usual_game : ShannonKEM.KEM.OneKeyIsTheUsualGame (20 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.network_game_can_be_won : ShannonKEM.KEM.NetworkGameCanBeWon (6 declarations replayed)
+PASS ShannonKEM.KEM.Sanity.legitimate_runs : ShannonKEM.KEM.LegitimateRuns (5 declarations replayed)
+PROOF-ONLY ShannonKEM.Specification.specified_digest [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.MainTheorems.level1_theorems [249 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.MainTheorems.level3_theorems [249 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.MainTheorems.level5_theorems [249 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.Scheme.sizes_in_bytes [26 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShannonKEM.Scheme.points_and_slots (2 declarations replayed)
+PROOF-ONLY ShannonKEM.Scheme.always_accepting [103 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ShannonKEM.Scheme.wrong_decoder_fails [18 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ShannonKEM.MainTheorems.level1_unrounded [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.MainTheorems.level3_unrounded [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.MainTheorems.level5_unrounded [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.prange_refutes_large_costs (90 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.problems_have_the_dimensions_of_the_scheme (3 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.oracle_decapsulates (2 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.eavesdropper_matches_key_search (222 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.passive_game_can_be_won (2 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.generated_keys_qualify (3 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.keyGen_rarely_runs_out (3 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.patterns_at_the_limit [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.key_search_figures (1 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.complete_break (1 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.classical_attackers_are_one_circuit (11 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.one_circuit_game_can_be_won (3 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.quantum_hardness_fails (1 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.quantum_instances_can_be_decoded (4 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.costs_of_a_small_program [4 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY ShannonKEM.Keccak.shake256_empty [1 declarations outside the trusted modules] (54 declarations replayed)
+PROOF-ONLY ShannonKEM.Keccak.shake256_a3 [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.sampler_examples [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.overlap_test_rejects (6 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.tree_examples [2 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Sanity.hashed_examples [11 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Reprogramming.similar_of_unpredictable [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Reprogramming.Neighbors.reaches_le [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Planting.planted_eq [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Planting.message_is_hidden [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Chain.reaches_hidden [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Chain.replacement_unnoticed [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Simulation.canRun_key [118 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Simulation.canRun_slot [122 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Simulation.Network.exists_sorter [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Simulation.Network.exists_merger [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Watching.one_way_to_hiding_echo [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShannonKEM.KEM.Watching.one_way_to_hiding [32 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 2b916d992f3f300e passed

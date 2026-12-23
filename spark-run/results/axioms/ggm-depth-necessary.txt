@@ -1,0 +1,228 @@
+# lean exit status 0
+# theorems asked: 26
+'PRFDepth.depth_of_ggm' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.DepthOfGGM : Prop :=
+∀ (r : ℕ → ℕ),
+  (PRFDepth.PRFInRounds (PRFDepth.pseudorandomness fun k => 2 * k) r ↔ PRFDepth.Superlogarithmic r) ∧
+    (PRFDepth.WeakPRFInRounds (PRFDepth.pseudorandomness fun k => 2 * k) r ↔ PRFDepth.Superlogarithmic r)
+'PRFDepth.depth_of_wide_ggm' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.DepthOfWideGGM : Prop :=
+∀ (r : ℕ → ℕ),
+  (PRFDepth.PRFInRounds (PRFDepth.pseudorandomness fun k => k ^ 2) r ↔ Filter.Tendsto r Filter.atTop Filter.atTop) ∧
+    (PRFDepth.WeakPRFInRounds (PRFDepth.pseudorandomness fun k => k ^ 2) r ↔ Filter.Tendsto r Filter.atTop Filter.atTop)
+'PRFDepth.no_prf_with_few_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.NoPRFWithFewRounds : Prop :=
+∀ (m : ℕ → ℕ) (F : PRFDepth.Construction m),
+  F.HasPRFSizes →
+    F.HasFewRounds → ¬F.IsWeakPRFFrom (PRFDepth.pseudorandomness m) ∧ ¬F.IsPRFFrom (PRFDepth.pseudorandomness m)
+'PRFDepth.rounds_from_linear_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.RoundsFromLinearStretch : Prop :=
+∀ (m r : ℕ → ℕ),
+  ((fun k => ↑(m k)) =O[Filter.atTop] fun k => ↑k) →
+    PRFDepth.WeakPRFInRounds (PRFDepth.pseudorandomness m) r ∨ PRFDepth.PRFInRounds (PRFDepth.pseudorandomness m) r →
+      PRFDepth.Superlogarithmic r
+'PRFDepth.rounds_from_one_way_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.RoundsFromOneWayFunctions : Prop :=
+∀ (r : ℕ → ℕ),
+  PRFDepth.WeakPRFInRounds PRFDepth.oneWayness r ∨ PRFDepth.PRFInRounds PRFDepth.oneWayness r →
+    PRFDepth.Superlogarithmic r
+'PRFDepth.rounds_from_polynomial_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.RoundsFromPolynomialStretch : Prop :=
+∀ (m r : ℕ → ℕ),
+  Shared.PolyBounded m →
+    PRFDepth.WeakPRFInRounds (PRFDepth.pseudorandomness m) r ∨ PRFDepth.PRFInRounds (PRFDepth.pseudorandomness m) r →
+      Filter.Tendsto r Filter.atTop Filter.atTop
+'PRFDepth.rounds_bound_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.RoundsBoundStretch : Prop :=
+∀ (σ : ℝ) (m r : ℕ → ℕ) (G : PRFDepth.Construction m),
+  1 ≤ σ →
+    (∀ᶠ (k : ℕ) in Filter.atTop, ↑(m k) ≤ σ * ↑k + 1) →
+      (∀ (n : ℕ), G.keyLength n = n) →
+        G.HasRounds r →
+          Shared.ExponentAtMost r 0 →
+            G.IsPRGFrom (PRFDepth.pseudorandomness m) →
+              ∀ (γ : ℝ), 0 < γ → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(G.outputLength n) ≤ (1 + γ) * σ ^ r n * ↑n
+'PRFDepth.each_round_at_most_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.EachRoundAtMostDoubles : Prop :=
+∀ (r : ℕ → ℕ) (G : PRFDepth.Construction fun k => 2 * k),
+  (∀ (n : ℕ), G.keyLength n = n) →
+    G.HasRounds r →
+      G.IsPRGFrom (PRFDepth.pseudorandomness fun k => 2 * k) →
+        ∀ (γ : ℝ), 0 < γ → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(G.outputLength n) ≤ (1 + γ) * 2 ^ r n * ↑n
+'PRFDepth.no_stretch_from_one_way_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.NoStretchFromOneWayFunctions : Prop :=
+∀ (r : ℕ → ℕ) (G : PRFDepth.Construction fun k => k),
+  (∀ (n : ℕ), G.keyLength n = n) →
+    G.HasRounds r →
+      Shared.ExponentAtMost r 0 →
+        G.IsPRGFrom PRFDepth.oneWayness →
+          ∀ (γ : ℝ), 0 < γ → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(G.outputLength n) ≤ (1 + γ) * ↑n
+'PRFDepth.tree_attains_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.TreeAttainsStretch : Prop :=
+∀ (σ : ℕ) (r : ℕ → ℕ),
+  2 ≤ σ →
+    (Shared.PolyBounded fun n => σ ^ r n) →
+      ∃ G,
+        (∀ (n : ℕ), G.Domain n = Unit ∧ G.keyLength n = n ∧ G.outputLength n = σ ^ r n * n) ∧
+          (G.Within r (fun n => σ ^ r n) fun n => n) ∧ G.IsPRGFrom (PRFDepth.pseudorandomness fun k => σ * k)
+'PRFDepth.iteration_attains_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.IterationAttainsStretch : Prop :=
+∀ (m r : ℕ → ℕ),
+  (∀ (k : ℕ), k ≤ m k) →
+    Shared.PolyBounded m →
+      Shared.PolyBounded r →
+        (Shared.PolyBounded fun n => m^[r n] n) →
+          ∃ G,
+            (∀ (n : ℕ), G.Domain n = Unit ∧ G.keyLength n = n ∧ G.outputLength n = m^[r n] n) ∧
+              (G.Within r (fun x => 1) fun n => m^[r n] n) ∧ G.IsPRGFrom (PRFDepth.pseudorandomness m)
+'PRFDepth.base_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.BaseIsExact : Prop :=
+∀ (σ : ℝ) (r : ℕ → ℕ),
+  1 ≤ σ →
+    Shared.PolyBounded r →
+      (Shared.PolyBounded fun n => ⌈σ ^ r n⌉₊) →
+        ∃ G,
+          (∀ (n : ℕ), G.Domain n = Unit ∧ G.keyLength n = n ∧ σ ^ r n * ↑n ≤ ↑(G.outputLength n)) ∧
+            G.HasRounds r ∧ G.IsPRGFrom (PRFDepth.pseudorandomness fun k => ⌈σ * ↑k⌉₊)
+'PRFDepth.tree_attains_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.TreeAttainsDepth : Prop :=
+∀ (m b r : ℕ → ℕ),
+  (∀ (k : ℕ), 2 ^ b k * k ≤ m k) →
+    Shared.PolyBounded m →
+      Shared.PolyBounded r →
+        (PRFDepth.Superlogarithmic fun n => r n * b n) →
+          ∃ F,
+            (∀ (n : ℕ), F.Domain n = Cryptography.Str n ∧ F.keyLength n = n ∧ F.outputLength n = n) ∧
+              F.HasPRFSizes ∧
+                (F.Within r (fun x => 1) fun n => n) ∧
+                  F.IsPRFFrom (PRFDepth.pseudorandomness m) ∧ F.IsWeakPRFFrom (PRFDepth.pseudorandomness m)
+'PRFDepth.depth_of_ggm_in_poly_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.DepthOfGGMInPolyTime : Prop :=
+∀ (r : ℕ → ℕ),
+  Complexity.PolyTime r →
+    (PRFDepth.PolyTimePRFInRounds (fun k => 2 * k) r ↔ PRFDepth.Superlogarithmic r) ∧
+      (PRFDepth.PolyTimeWeakPRFInRounds (fun k => 2 * k) r ↔ PRFDepth.Superlogarithmic r)
+'PRFDepth.depth_of_wide_ggm_in_poly_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.DepthOfWideGGMInPolyTime : Prop :=
+∀ (r : ℕ → ℕ),
+  Complexity.PolyTime r →
+    (PRFDepth.PolyTimePRFInRounds (fun k => k ^ 2) r ↔ Filter.Tendsto r Filter.atTop Filter.atTop) ∧
+      (PRFDepth.PolyTimeWeakPRFInRounds (fun k => k ^ 2) r ↔ Filter.Tendsto r Filter.atTop Filter.atTop)
+'PRFDepth.stretch_of_ggm_in_poly_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.StretchOfGGMInPolyTime : Prop :=
+∀ (σ : ℕ) (r : ℕ → ℕ),
+  2 ≤ σ →
+    Complexity.PolyTime r →
+      (Shared.PolyBounded fun n => σ ^ r n) →
+        PRFDepth.PolyTimePRGInRounds (fun k => σ * k) (fun n => σ ^ r n * n) r ∧
+          ∀ (M : ℕ → ℕ),
+            PRFDepth.PolyTimePRGInRounds (fun k => σ * k) M r →
+              ∀ (γ : ℝ), 0 < γ → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(M n) ≤ (1 + γ) * ↑σ ^ r n * ↑n
+'PRFDepth.iteration_in_poly_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.IterationInPolyTime : Prop :=
+∀ (m r : ℕ → ℕ),
+  (∀ (k : ℕ), k ≤ m k) →
+    Complexity.PolyTime m →
+      Complexity.PolyTime r →
+        (Shared.PolyBounded fun n => m^[r n] n) →
+          ∃ g,
+            let G := PRFDepth.Construction.generator (fun n => m^[r n] n) g;
+            (G.Within r (fun x => 1) fun n => m^[r n] n) ∧ G.RunsInPolyTime r ∧ ∀ (c : ℕ), G.prgGame.ReducesInPolyTime c
+'PRFDepth.tree_in_poly_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.TreeInPolyTime : Prop :=
+∀ (m b r : ℕ → ℕ),
+  (∀ (k : ℕ), 2 ^ b k * k ≤ m k) →
+    Complexity.PolyTime m →
+      Complexity.PolyTime b →
+        Complexity.PolyTime r →
+          (PRFDepth.Superlogarithmic fun n => r n * b n) →
+            ∃ g,
+              let F := PRFDepth.Construction.function g;
+              (F.Within r (fun x => 1) fun n => n) ∧
+                F.RunsInPolyTime r ∧
+                  ∀ (c : ℕ),
+                    (F.prfGame fun x => x ^ c).ReducesInPolyTime c ∧ (F.weakPRFGame fun x => x ^ c).ReducesInPolyTime c
+'PRFDepth.round_limit_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.RoundLimitIsExact : Prop :=
+∀ (d : ℕ),
+  ∃ r M, (∀ n ≥ 1, r n ^ d ≤ n) ∧ (∀ (n : ℕ), 2 * n ≤ M n + 2 * r n) ∧ PRFDepth.PolyTimePRGInRounds (fun x => x + 1) M r
+'PRFDepth.constructions_are_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.ConstructionsAreCovered : Prop :=
+∀ (m r : ℕ → ℕ) (F : PRFDepth.Construction m) [inst : (n : ℕ) → Complexity.Coded (F.Domain n)],
+  Shared.PolyBounded F.keyLength →
+    (∃ P, Shared.PolyBounded P ∧ ∀ (n : ℕ) (x : F.Domain n), Complexity.codeLength x ≤ P n) →
+      F.RunsInPolyTime r → F.HasRounds r
+'PRFDepth.reductions_are_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.ReductionsAreCovered : Prop :=
+∀ (m : ℕ → ℕ) (G : PRFDepth.Game m) [inst : (n : ℕ) → Complexity.Coded (G.Input n)]
+  [inst_1 : (n : ℕ) → Complexity.Coded (G.Output n)],
+  Shared.PolyBounded m →
+    ∃ R, (∀ (i : ℕ), (R i).IsPolynomial) ∧ ∀ (M : PRFDepth.Machine G), ∃ i, (R i).advantage = M.advantage
+'PRFDepth.inverters_are_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.InvertersAreCovered : Prop :=
+∀ (G : PRFDepth.Game fun k => k) [inst : (n : ℕ) → Complexity.Coded (G.Input n)]
+  [inst_1 : (n : ℕ) → Complexity.Coded (G.Output n)] (coins : ℕ → ℕ)
+  (M :
+    Complexity.OracleAlgorithm (ℕ × PRFDepth.Point × PRFDepth.Point) (PRFDepth.Point ⊕ (n : ℕ) × G.Input n)
+      (PRFDepth.Point ⊕ (n : ℕ) × G.Output n) PRFDepth.Point),
+  Complexity.PolyTime coins →
+    M.IsPolyTime →
+      ∃ R,
+        R.IsPolynomial ∧
+          ∀ (f : PRFDepth.Oracle fun k => k) (A : G.Adversary) (k : ℕ),
+            ((unif (Cryptography.Str (coins k))).ex fun c =>
+                (unif (Cryptography.Str k)).pr fun z =>
+                  f.answer (M.run (G.both f A) (k, ⟨coins k, c⟩, f.answer ⟨k, z⟩)) = f.answer ⟨k, z⟩) ≤
+              R.advantage f A k
+'PRFDepth.useless_distinguisher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.UselessDistinguisher : Prop :=
+∀ (m r w l e σ L : ℕ → ℕ) (G : PRFDepth.Construction m)
+  (R : PRFDepth.Reduction G.prgGame (PRFDepth.pseudorandomness m)),
+  (∀ (n : ℕ), G.keyLength n = n) →
+    G.Within r w l →
+      (∀ (n : ℕ), 2 * (r n * w n) ≤ 2 ^ e n) →
+        (∀ (n : ℕ), 1 ≤ σ n) →
+          (∀ (n k : ℕ), 1 ≤ k → k ≤ l n → m k ≤ σ n * k) →
+            (∀ (k : ℕ),
+                R.Within k (2 ^ (k / 32)) fun q =>
+                  q.length ≤ L k ∧
+                    ∀ (n : ℕ) (u : G.prgGame.Input n), q = PRFDepth.Game.Call.adversary n u → 8 * e n ≤ k) →
+              ∃ f T,
+                (∀ (n : ℕ) (seed : Cryptography.Str (G.keyLength n)) (c : G.Domain n),
+                    T n (c, G.eval n f seed c) = true) ∧
+                  (∀ n ≥ 384,
+                      (2 * σ n) ^ r n * (2 * n + r n) ≤ G.outputLength n →
+                        ((unif (G.prgGame.Input n)).pr fun x => T n x = true) ≤ 1 / 2) ∧
+                    ∀ k ≥ 384, |R.advantage f T k| ≤ 1 / 2 ^ (k / 32)
+'PRFDepth.distinguisher_defeats_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.DistinguisherDefeatsLists : Prop :=
+∀ (m r w l σ : ℕ → ℕ) (G : PRFDepth.Construction m),
+  (∀ (n : ℕ), G.keyLength n = n) →
+    G.Within r w l →
+      (Shared.PolyBounded fun n => r n * w n) →
+        (∀ (n : ℕ), 1 ≤ σ n) →
+          (∀ (n k : ℕ), 1 ≤ k → k ≤ l n → m k ≤ σ n * k) →
+            ∀ (R : ℕ → PRFDepth.Reduction G.prgGame (PRFDepth.pseudorandomness m)),
+              (∀ (i : ℕ), (R i).IsPolynomial) →
+                ∃ f T,
+                  (∀ (n : ℕ) (seed : Cryptography.Str (G.keyLength n)) (c : G.Domain n),
+                      T n (c, G.eval n f seed c) = true) ∧
+                    (∀ᶠ (n : ℕ) in Filter.atTop,
+                        (2 * σ n) ^ r n * (2 * n + r n) ≤ G.outputLength n →
+                          ((unif (G.prgGame.Input n)).pr fun x => T n x = true) ≤ 1 / 2) ∧
+                      ∀ (i : ℕ), Cryptography.Negligible ((R i).advantage f T)
+'PRFDepth.no_reduction_chosen_afterwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.NoReductionChosenAfterwards : Prop :=
+∀ (m : ℕ → ℕ) (F : PRFDepth.Construction m),
+  F.HasPRFSizes →
+    F.HasFewRounds →
+      ∃ c,
+        (F.weakPRFGame fun x => x ^ c).Defeats c (PRFDepth.pseudorandomness m) ∧
+          (F.prfGame fun x => x ^ c).Defeats c (PRFDepth.pseudorandomness m)
+'PRFDepth.no_machine_chosen_afterwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PRFDepth.NoMachineChosenAfterwards : Prop :=
+∀ (m : ℕ → ℕ) (F : PRFDepth.Construction m) [inst : (n : ℕ) → Complexity.Coded (F.Domain n)],
+  Shared.PolyBounded m →
+    F.HasPRFSizes →
+      F.HasFewRounds →
+        ∃ c, (F.weakPRFGame fun x => x ^ c).DefeatsMachines c ∧ (F.prfGame fun x => x ^ c).DefeatsMachines c

@@ -1,0 +1,126 @@
+# 2026-12-23T01:38:00Z  check.py pke-from-variable-density-lpn  JOBS=4
+OK VariableDensity.Reduction.Reader 3s
+OK VariableDensity.Definitions 5s
+OK VariableDensity.Reduction.Samples 6s
+OK VariableDensity.Reduction.Stacks.Schedule 7s
+OK Shared.Complexity.WordRAM.Random 4s
+OK VariableDensity.Reduction.Program 5s
+OK VariableDensity.Reduction.Locks.Blocks 6s
+OK VariableDensity.Scheme.Time.Stream 4s
+OK VariableDensity.Reduction.Locks.Waiting 5s
+OK VariableDensity.Reduction.Tables.Row 5s
+OK VariableDensity.Scheme.Time.Rejection 5s
+OK VariableDensity.Reduction.Stacks.Step 6s
+OK VariableDensity.Reduction.Locks.Copy 7s
+OK VariableDensity.Reduction.Tables.WrongGuesses 6s
+OK VariableDensity.Reduction.Locks.Counting 5s
+OK VariableDensity.Reduction.Stacks.TruePaths 6s
+OK VariableDensity.Statements 5s
+OK VariableDensity.Reduction.Tables.RightGuesses 3s
+OK VariableDensity.Scheme.Time.Tail 4s
+OK VariableDensity.Reduction.Stacks.Cut 3s
+OK VariableDensity.Scheme.Parameters 3s
+OK VariableDensity.Scheme.Time.Machine 4s
+OK VariableDensity.Monotonicity 4s
+OK VariableDensity.Reduction.Locks 6s
+OK VariableDensity.Reduction.Tables 3s
+OK VariableDensity.Scheme.Correctness 3s
+OK VariableDensity.Reduction.Stacks 3s
+OK VariableDensity.Reduction.Parameters 4s
+OK VariableDensity.Reduction.Masks 3s
+OK VariableDensity.Reduction.AllLocks 3s
+OK VariableDensity.Conjectures.MatrixForm 6s
+OK VariableDensity.Scheme.Security 4s
+OK VariableDensity.Scheme.Existence 4s
+OK VariableDensity.Scheme.Time.Formats 3s
+OK VariableDensity.Scheme.Time.Secrets 5s
+OK Shared.Complexity.WordRAM.Fast.Step 3s
+OK VariableDensity.Reduction.Count 6s
+OK VariableDensity.Reduction.Padding 3s
+OK VariableDensity.Sanity.Insecurity 7s
+OK VariableDensity.Scheme.Time 4s
+OK VariableDensity.Conjectures 3s
+OK VariableDensity.Asymptotics 6s
+OK VariableDensity.Reduction 3s
+OK VariableDensity.ImmenseSizes 3s
+OK VariableDensity.Sanity.Assumption 5s
+OK VariableDensity.Sanity.Time 4s
+OK VariableDensity.Main 3s
+built 217 of 217 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Complexity.Definitions.WordMachine 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK VariableDensity.Definitions 3s
+OK VariableDensity.Statements 3s
+built 19 of 19 modules
+TRUSTED 2 files, 275 lines
+LIBRARY 17 files, 1411 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS VariableDensity.gives_public_keys : VariableDensity.GivesPublicKeys (2660 declarations replayed)
+PASS VariableDensity.main_theorem : VariableDensity.MainTheorem (1127 declarations replayed)
+PASS VariableDensity.hardness_of_lpn : VariableDensity.HardnessOfLPN (0 declarations replayed)
+PASS VariableDensity.reduction_to_lpn : VariableDensity.ReductionToLPN (0 declarations replayed)
+PASS VariableDensity.scheme_is_fast : VariableDensity.SchemeIsFast (0 declarations replayed)
+PASS VariableDensity.scheme_is_correct : VariableDensity.SchemeIsCorrect (0 declarations replayed)
+PASS VariableDensity.security_from_lpn : VariableDensity.SecurityFromLPN (0 declarations replayed)
+PASS VariableDensity.less_hardness_suffices : VariableDensity.LessHardnessSuffices (12 declarations replayed)
+PASS VariableDensity.subexponential_hardness_suffices : VariableDensity.SubexponentialHardnessSuffices (5 declarations replayed)
+PASS VariableDensity.exact_security : VariableDensity.ExactSecurity (8 declarations replayed)
+PASS VariableDensity.only_at_immense_sizes : VariableDensity.OnlyAtImmenseSizes (24 declarations replayed)
+PASS VariableDensity.same_as_their_candidate : VariableDensity.SameAsTheirCandidate (6 declarations replayed)
+PASS VariableDensity.conjecture_suffices : VariableDensity.ConjectureSuffices (54 declarations replayed)
+PROOF-ONLY VariableDensity.F_eq_dotProduct (0 declarations replayed)
+PROOF-ONLY VariableDensity.long_strings_are_noise [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.waitFor_pr_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.rarely_none_suitable [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.copy_right [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.lock_wrong [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.lock_unif [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.lock_opens [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.Stacks.exists_secret [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.Program.rows_indist_keeping [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.Program.ClosesUp.row_keeping_right [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.SomeSecretIsHard.lpn [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.parameters_of_width [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.lpn_from_function [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY VariableDensity.IsPseudorandom.mono (0 declarations replayed)
+PROOF-ONLY VariableDensity.LPNIsHard.mono (0 declarations replayed)
+PROOF-ONLY VariableDensity.SchemeIsSecure.mono (0 declarations replayed)
+PROOF-ONLY VariableDensity.few_samples_are_uniform (33 declarations replayed)
+PROOF-ONLY VariableDensity.pseudorandom_at_small_exponents (1 declarations replayed)
+PROOF-ONLY VariableDensity.lpn_is_hard_at_half (9 declarations replayed)
+PROOF-ONLY VariableDensity.eventually_admissible (2 declarations replayed)
+PROOF-ONLY VariableDensity.admissible_at_immense_sizes (2 declarations replayed)
+PROOF-ONLY VariableDensity.eventually_in_range (4 declarations replayed)
+PROOF-ONLY VariableDensity.linear_case_is_broken (7 declarations replayed)
+PROOF-ONLY VariableDensity.narrow_case_is_broken (3 declarations replayed)
+PROOF-ONLY VariableDensity.shallow_case_is_broken (37 declarations replayed)
+PROOF-ONLY VariableDensity.noiseless_lpn_is_easy (6 declarations replayed)
+PROOF-ONLY VariableDensity.lpn_of_scheme_is_subexponential (4 declarations replayed)
+PROOF-ONLY VariableDensity.scheme_is_broken_by_table (12 declarations replayed)
+PROOF-ONLY VariableDensity.flip_ciphertext (1 declarations replayed)
+PROOF-ONLY VariableDensity.measurable_runningTime (1 declarations replayed)
+PROOF-ONLY VariableDensity.draws_of_outputsLaw (7 declarations replayed)
+PROOF-ONLY VariableDensity.Draws.close_outputLaw (7 declarations replayed)
+PROOF-ONLY VariableDensity.write_injective (2 declarations replayed)
+PROOF-ONLY VariableDensity.Draws.ex_length_le (4 declarations replayed)
+PROOF-ONLY VariableDensity.cube_le_time (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 73dccf8bcd1d2994 passed

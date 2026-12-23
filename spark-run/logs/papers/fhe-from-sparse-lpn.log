@@ -1,0 +1,105 @@
+# 2026-12-23T01:30:44Z  check.py fhe-from-sparse-lpn  JOBS=4
+OK Homomorphic.Background.Vectors 5s
+OK Homomorphic.Definitions 5s
+OK Homomorphic.Background.Scan 5s
+OK Shared.Cryptography.Noise.Sampling 6s
+OK Homomorphic.Background.Circuits 4s
+OK Homomorphic.Statements 4s
+OK Homomorphic.Background.Majority 5s
+OK Homomorphic.Paths.Rule 7s
+OK Homomorphic.Voting.Unreliable 5s
+OK Homomorphic.Background.Powers 7s
+OK Homomorphic.Background.Writing 6s
+OK Homomorphic.Tables.Table 5s
+OK Homomorphic.Voting.Scheme 4s
+OK Homomorphic.Efficiency.Strings 4s
+OK Homomorphic.Tables.Errors 5s
+OK Homomorphic.Paths.Growth 8s
+OK Homomorphic.Gate.Gate 3s
+OK Homomorphic.Security.Assumption 5s
+OK Homomorphic.Efficiency.Voter 8s
+OK Homomorphic.Security.Votes 7s
+OK Homomorphic.Gate.Errors 5s
+OK Homomorphic.Security.Prediction 5s
+OK Homomorphic.Efficiency.Algorithms 8s
+OK Homomorphic.Paths.Success 13s
+OK Homomorphic.Voting.Correctness 4s
+OK Homomorphic.Security.Hiding 4s
+OK Homomorphic.Voting.Security 4s
+OK Homomorphic.Security.Sender 4s
+OK Homomorphic.Paths.WeightReduction 9s
+OK Homomorphic.Gate.Hiding 4s
+OK Homomorphic.Parameters.Tuning 4s
+OK Homomorphic.Decision 4s
+OK Homomorphic.Parameters.Estimates 9s
+OK Homomorphic.Construction 7s
+OK Homomorphic.Sizes 5s
+OK Homomorphic.Subexponential 6s
+OK Homomorphic.Sanity 9s
+OK Homomorphic.MainTheorem 5s
+built 190 of 190 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Complexity.Definitions.Netlist 5s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK Homomorphic.Definitions 3s
+OK Homomorphic.Statements 3s
+built 14 of 14 modules
+TRUSTED 2 files, 169 lines
+LIBRARY 12 files, 1039 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS Homomorphic.main_theorem : Homomorphic.MainTheorem (2721 declarations replayed)
+PASS Homomorphic.reduction : Homomorphic.Reduction (0 declarations replayed)
+PASS Homomorphic.running_example : Homomorphic.RunningExample (2 declarations replayed)
+PASS Homomorphic.subexponential_theorem : Homomorphic.SubexponentialTheorem (28 declarations replayed)
+PASS Homomorphic.weight_reduction : Homomorphic.WeightReduction (8 declarations replayed)
+PASS Homomorphic.decision_suffices : Homomorphic.DecisionSuffices (63 declarations replayed)
+PROOF-ONLY Homomorphic.assumption_of_decision (7 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.blind_guess_fails (3 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.hard_at_noise_half (6 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.easy_with_many_samples (12 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.samples_determine_secret (24 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.easy_without_noise (35 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.depth_le_gates (1 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.depth_one_iff (2 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.ignoring_the_circuit_fails (2 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.ignoring_the_inputs_fails (1 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.public_decryption_fails (1 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.compact [1 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.gives_encryption (8 declarations replayed)
+PROOF-ONLY Homomorphic.Sanity.subexponential_suffices (11 declarations replayed)
+PROOF-ONLY Homomorphic.pathRule_lowers [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.pr_not_alwaysSucceeds_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.paths_succeed [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.pr_combine_errs_le [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.pr_gate_errs_le [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Unreliable.Errs.correct [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Unreliable.Errs.evaluates [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Tuning.errs [97 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.exists_position [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.exists_size_secretOfPredictor [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Cryptography.Unpredictable.xor [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.tables_hide [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.close_withCopy [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.sparseGate_hides [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Unreliable.Hides.leveled [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Unreliable.IsEfficient.leveled [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.exists_voter [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Scheme.AlmostEfficient.exists_implements [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Tuning.exists_construction [123 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Tuning.Construction.correct [124 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Tuning.Construction.secure [126 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Homomorphic.Tuning.Construction.hasSizes [125 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 63e2d7298ac9c8a8 passed

@@ -1,0 +1,96 @@
+# 2026-12-23T01:31:09Z  check.py quantum-decoding-search-to-decision  JOBS=4
+OK AddingPhases.Definitions.Decoding 3s
+OK AddingPhases.Definitions.Circuits 4s
+OK AddingPhases.Definitions.OracleAlgorithms 5s
+OK AddingPhases.LowerBound.Cells 5s
+OK AddingPhases.Reduction.Decoders 5s
+OK AddingPhases.Circuits.Layers 4s
+OK AddingPhases.Circuits.Registers 5s
+OK AddingPhases.LowerBound.Potential 8s
+OK AddingPhases.Reduction.Gap 5s
+OK AddingPhases.Reduction.Copies 4s
+OK AddingPhases.Circuits.Runs 5s
+OK AddingPhases.Reduction.ReadOut 4s
+OK AddingPhases.Definitions.BoxCircuits 4s
+OK AddingPhases.Circuits.Applies 4s
+OK AddingPhases.LowerBound.Observable 5s
+OK AddingPhases.Statements 3s
+OK AddingPhases.Circuits.Encodes 4s
+OK AddingPhases.Reduction.FirstDecoder 6s
+OK AddingPhases.Reduction.SecondDecoder 5s
+OK AddingPhases.LowerBound.Arcsine 3s
+OK AddingPhases.Circuits.Samples 5s
+OK AddingPhases.LowerBound.RandomBox 6s
+OK AddingPhases.LowerBound.Drift 6s
+OK Shared.Quantum.Circuits.Queries 3s
+OK AddingPhases.Circuits.Trees 4s
+OK AddingPhases.Circuits.Hadamard 4s
+OK AddingPhases.Circuits.Coins 4s
+OK AddingPhases.Sanity.OracleAlgorithms 5s
+OK AddingPhases.Circuits.Workspace 4s
+OK AddingPhases.Reduction.Vote 5s
+OK AddingPhases.Circuits.Box 4s
+OK AddingPhases.LowerBound 5s
+OK AddingPhases.Sanity.Circuits 5s
+OK AddingPhases.Sanity.BoxCircuits 3s
+OK AddingPhases.Reduction.Phase 7s
+OK AddingPhases.Reduction.Construction 4s
+OK AddingPhases.Reduction 4s
+OK AddingPhases.FewRuns 6s
+built 131 of 131 modules
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Algebra.Hamming 6s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.Quantum.Definitions.Circuits 5s
+OK Shared.Quantum.Definitions.Queries 3s
+OK AddingPhases.Definitions.Decoding 4s
+OK AddingPhases.Definitions.Circuits 3s
+OK AddingPhases.Definitions.OracleAlgorithms 3s
+OK AddingPhases.Definitions.BoxCircuits 3s
+OK AddingPhases.Statements 4s
+built 16 of 16 modules
+TRUSTED 5 files, 308 lines
+LIBRARY 11 files, 1101 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS AddingPhases.search_to_decision : AddingPhases.SearchToDecision (1127 declarations replayed)
+PASS AddingPhases.worked_example : AddingPhases.WorkedExample (20 declarations replayed)
+PASS AddingPhases.few_runs_in_parallel : AddingPhases.FewRunsInParallel (64 declarations replayed)
+PASS AddingPhases.superposition_is_necessary : AddingPhases.SuperpositionIsNecessary (259 declarations replayed)
+PASS AddingPhases.bias_is_hard_to_detect : AddingPhases.BiasIsHardToDetect (0 declarations replayed)
+PROOF-ONLY AddingPhases.one_matrix_stands_for_all [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.one_pass [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.parallel_copies [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.first_decoder [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.second_decoder [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.realizable_addPhases [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.realizable_singlePasses [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.exists_decoder [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.scale_of_small [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.exists_hats [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.Circuit.sum_prob [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.fitsInLayers_iff_depthAtMost (7 declarations replayed)
+PROOF-ONLY AddingPhases.exists_distinguisher (2 declarations replayed)
+PROOF-ONLY AddingPhases.advantage_of_ignoring_syndrome (1 declarations replayed)
+PROOF-ONLY AddingPhases.success_of_blind_guess (2 declarations replayed)
+PROOF-ONLY AddingPhases.success_le_of_few_checks (1 declarations replayed)
+PROOF-ONLY AddingPhases.OracleAlgorithm.prob_total (1 declarations replayed)
+PROOF-ONLY AddingPhases.OracleAlgorithm.exists_of_queryAlgorithm (26 declarations replayed)
+PROOF-ONLY AddingPhases.OracleAlgorithm.exists_attaining_bound (2 declarations replayed)
+PROOF-ONLY AddingPhases.exists_blackBoxReduction (8 declarations replayed)
+PROOF-ONLY AddingPhases.first_decoder_fixed [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.addPhases_with_box [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.singlePasses_with_box [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.BoxCircuit.sum_prob [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY AddingPhases.OracleAlgorithm.exists_of_boxCircuit [6 declarations outside the trusted modules] (60 declarations replayed)
+PROOF-ONLY AddingPhases.FitsInRounds.chain [1 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main f599cbbdbd163b99 passed

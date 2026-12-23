@@ -1,0 +1,111 @@
+# 2026-12-23T01:37:30Z  check.py one-relator-membership-undecidable  JOBS=4
+OK SubgroupMembership.OneRelator.Networks 4s
+OK SubgroupMembership.Definitions 4s
+OK SubgroupMembership.Background.Lengths 5s
+OK SubgroupMembership.Decidable.Lattices 7s
+OK SubgroupMembership.OneRelator.Gadgets 4s
+OK SubgroupMembership.Background.Problems 4s
+OK SubgroupMembership.Background.ArtinGroups 5s
+OK SubgroupMembership.OneRelator.Groups 5s
+OK SubgroupMembership.Background.Drawings 4s
+OK SubgroupMembership.OneRelator.Bennett 6s
+OK SubgroupMembership.Decidable.Dirac 6s
+OK SubgroupMembership.Braids.Subwords 4s
+OK SubgroupMembership.OneRelator.Orbit 3s
+OK SubgroupMembership.OneRelator.Action 5s
+OK SubgroupMembership.Decidable.Extension 6s
+OK SubgroupMembership.Background.FreeGroups 5s
+OK SubgroupMembership.Background.Nielsen 6s
+OK SubgroupMembership.Braids.Relations 3s
+OK SubgroupMembership.Braids.Sanov 8s
+OK SubgroupMembership.Decidable.Saturation 6s
+OK SubgroupMembership.Cycles.Maps 6s
+OK SubgroupMembership.Statements 3s
+OK SubgroupMembership.OneRelator.DoubleCoset 5s
+OK SubgroupMembership.Braids.ThreeStrands 8s
+OK SubgroupMembership.Decidable.PathProblem 5s
+OK SubgroupMembership.Braids.Twists 6s
+OK SubgroupMembership.Cycles.Subgroup 6s
+OK SubgroupMembership.OneRelator.SquareRoot 5s
+OK SubgroupMembership.Braids.PingPong 5s
+OK SubgroupMembership.OneRelator.FreeByCyclic 5s
+OK SubgroupMembership.Decidable.Chordal 8s
+OK SubgroupMembership.Braids.Centre 6s
+OK SubgroupMembership.Braids.ArtinAction 5s
+OK SubgroupMembership.Cycles.Action 5s
+OK SubgroupMembership.Braids.Automorphisms 6s
+OK SubgroupMembership.Braids.Pentagon 5s
+OK SubgroupMembership.OneRelator.OrbitSubgroup 6s
+OK SubgroupMembership.OneRelator.Distortion 7s
+OK SubgroupMembership.Decidable.FiniteIndex 5s
+OK SubgroupMembership.OneRelator.Growth 12s
+OK SubgroupMembership.Cycles.Square 5s
+OK SubgroupMembership.Cycles.Undecidable 3s
+OK SubgroupMembership.Main 4s
+OK SubgroupMembership.Sanity 4s
+built 109 of 109 modules
+OK Shared.Algebra.Groups.Defs 2s
+OK Shared.Algebra.Groups.PresentationDefs 2s
+OK SubgroupMembership.Definitions 3s
+OK SubgroupMembership.Statements 3s
+built 4 of 4 modules
+TRUSTED 2 files, 196 lines
+LIBRARY 2 files, 52 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS SubgroupMembership.one_relator_undecidable : SubgroupMembership.OneRelatorUndecidable (1457 declarations replayed)
+PASS SubgroupMembership.free_by_cyclic : SubgroupMembership.FreeByCyclic (27 declarations replayed)
+PASS SubgroupMembership.cycles_undecidable : SubgroupMembership.CyclesUndecidable (140 declarations replayed)
+PASS SubgroupMembership.braids_undecidable : SubgroupMembership.BraidsUndecidable (357 declarations replayed)
+PASS SubgroupMembership.artin_classification : SubgroupMembership.ArtinClassification (265 declarations replayed)
+PASS SubgroupMembership.braid_classification : SubgroupMembership.BraidClassification (31 declarations replayed)
+PASS SubgroupMembership.double_coset_undecidable : SubgroupMembership.DoubleCosetUndecidable (3 declarations replayed)
+PASS SubgroupMembership.halting_as_membership : SubgroupMembership.HaltingAsMembership (6 declarations replayed)
+PASS SubgroupMembership.collatz_as_membership : SubgroupMembership.CollatzAsMembership (29 declarations replayed)
+PASS SubgroupMembership.pentagon_in_braids : SubgroupMembership.PentagonInBraids (2 declarations replayed)
+PASS SubgroupMembership.no_product_of_free_groups : SubgroupMembership.NoProductOfFreeGroups (8 declarations replayed)
+PASS SubgroupMembership.quadratic_growth : SubgroupMembership.QuadraticGrowth (45 declarations replayed)
+PASS SubgroupMembership.orbit_undecidable : SubgroupMembership.OrbitUndecidable (15 declarations replayed)
+PASS SubgroupMembership.distortion_not_computable : SubgroupMembership.DistortionNotComputable (17 declarations replayed)
+PASS SubgroupMembership.generators_do_not_matter : SubgroupMembership.GeneratorsDoNotMatter (3 declarations replayed)
+PASS SubgroupMembership.decidable_excludes_undecidable : SubgroupMembership.DecidableExcludesUndecidable (2 declarations replayed)
+PROOF-ONLY Complexity.IsEnumerable.exists_counterMachine [63 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY Complexity.exists_undecidable_counterMachine [67 declarations outside the trusted modules] (47 declarations replayed)
+PROOF-ONLY SubgroupMembership.Network.exists_lists [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.Gadget.exists_eval [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.Gadget.exists_eval_partrec [20 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SubgroupMembership.OneRelator.mem_doubleCoset_iff [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.OneRelator.ladder_mem_iff [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.OneRelator.exists_subgroup [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.OneRelator.toE_a [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.OneRelator.toE_t [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.OneRelator.toE_injective [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SubgroupMembership.MappingTorus.inl_conj [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.MappingTorus.exists_orbit [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.E.mappingTorus [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.Growth.basis_ψ [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.BKS.freeByCyclic (4 declarations replayed)
+PROOF-ONLY SubgroupMembership.Cycle.test_mem_iff [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.Cycle.subgroup_standard [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.FourStrands.ker_toAut [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SubgroupMembership.hasUndecidableSubgroup_artinGroup (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.hasUndecidableSubgroup_braidGroup (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.Pentagon.comp_toBraids_injective [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.Square.hasUndecidableSubgroup (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.Square.exists_injective_product (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.ArtinGroup.not_commute (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.isChordal_iff (35 declarations replayed)
+PROOF-ONLY SubgroupMembership.isChordal_top (5 declarations replayed)
+PROOF-ONLY SubgroupMembership.isChordal_pathGraph (4 declarations replayed)
+PROOF-ONLY SubgroupMembership.not_isChordal_cycleGraph (1 declarations replayed)
+PROOF-ONLY SubgroupMembership.not_hasUndecidableMembership_univ (2 declarations replayed)
+PROOF-ONLY SubgroupMembership.not_hasUndecidableSubgroup_free (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.E.wordProblem_decidable (0 declarations replayed)
+PROOF-ONLY SubgroupMembership.exists_undecidable_closure (1 declarations replayed)
+PROOF-ONLY SubgroupMembership.braids_not_commute (1 declarations replayed)
+PROOF-ONLY SubgroupMembership.collatz_examples (3 declarations replayed)
+PROOF-ONLY SubgroupMembership.Gadget.Takes.unique [19 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 8ffbce1f51bce77c passed

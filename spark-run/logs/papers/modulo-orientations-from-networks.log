@@ -1,0 +1,120 @@
+# 2026-12-23T01:36:00Z  check.py modulo-orientations-from-networks  JOBS=4
+OK Shared.LinearAlgebra.BlockDeterminant 5s
+OK CircularFlows.Definitions 5s
+OK Shared.LinearAlgebra.CauchyBinet 6s
+OK Shared.Algebra.Graphs.Flows 9s
+OK CircularFlows.Statements 3s
+OK CircularFlows.Electrical.Networks 5s
+OK CircularFlows.Electrical.Limit 4s
+OK CircularFlows.Trees.Bases 8s
+OK CircularFlows.Graphs.Boundary 6s
+OK CircularFlows.Planar.Examples 7s
+OK CircularFlows.Electrical.Determinant 5s
+OK CircularFlows.Graphs.Orientations 4s
+OK CircularFlows.Planar.Duality 5s
+OK CircularFlows.Sharpness.Valuations 4s
+OK CircularFlows.Graphs.Strength 9s
+OK CircularFlows.Electrical 8s
+OK CircularFlows.Trees.Incidence 6s
+OK CircularFlows.Zonotopes 3s
+OK CircularFlows.Planar.Grid 8s
+OK CircularFlows.Counterexamples.Wheel 7s
+OK CircularFlows.Boundaries 5s
+OK CircularFlows.Planar.Pixels 5s
+OK CircularFlows.OddCuts.SplittingOff 5s
+OK CircularFlows.TreePacking 6s
+OK CircularFlows.Planar.GridMinor 4s
+OK CircularFlows.Rounding.Lemmas 6s
+OK CircularFlows.Planar.OddCycles 5s
+OK CircularFlows.Sharpness.EdgeTransitive 5s
+OK CircularFlows.Sharpness.StrongConnectivity 3s
+OK CircularFlows.Sharpness.Bipartite 4s
+OK CircularFlows.Sharpness.Complete 5s
+OK CircularFlows.Rounding 7s
+OK CircularFlows.Counterexamples.Cliques 4s
+OK CircularFlows.OddCuts.Contraction 4s
+OK CircularFlows.SimpleGraphs 3s
+OK CircularFlows.Sharpness.Petersen 11s
+OK CircularFlows.Counterexamples.Gadget 10s
+OK CircularFlows.OddCuts 5s
+OK CircularFlows.Sharpness 3s
+OK CircularFlows.FlowNumber 3s
+OK CircularFlows.Counterexamples 3s
+OK CircularFlows.Planar 5s
+OK CircularFlows.Sanity 4s
+OK CircularFlows.Main 3s
+built 63 of 63 modules
+OK Shared.Algebra.Graphs.Defs 3s
+OK Shared.Algebra.Graphs.MultigraphDefs 3s
+OK Shared.Algebra.Graphs.PlanarDefs 4s
+OK CircularFlows.Definitions 4s
+OK CircularFlows.Statements 4s
+built 5 of 5 modules
+TRUSTED 2 files, 346 lines
+LIBRARY 3 files, 150 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS CircularFlows.tree_packing : CircularFlows.TreePacking (148 declarations replayed)
+PASS CircularFlows.fractional_tree_packing : CircularFlows.FractionalTreePacking (6 declarations replayed)
+PASS CircularFlows.strength_from_connectivity : CircularFlows.StrengthFromConnectivity (10 declarations replayed)
+PASS CircularFlows.prescribed_out_degrees : CircularFlows.PrescribedOutDegrees (116 declarations replayed)
+PASS CircularFlows.strongly_connected_out_degrees : CircularFlows.StronglyConnectedOutDegrees (19 declarations replayed)
+PASS CircularFlows.modulo_orientations : CircularFlows.ModuloOrientations (14 declarations replayed)
+PASS CircularFlows.modulo_orientations_of_simple_graphs : CircularFlows.ModuloOrientationsOfSimpleGraphs (20 declarations replayed)
+PASS CircularFlows.flow_number_exists : CircularFlows.FlowNumberExists (92 declarations replayed)
+PASS CircularFlows.nowhere_zero_iff_circular : CircularFlows.NowhereZeroIffCircular (0 declarations replayed)
+PASS CircularFlows.orientation_iff_circular : CircularFlows.OrientationIffCircular (13 declarations replayed)
+PASS CircularFlows.flows_from_strength : CircularFlows.FlowsFromStrength (7 declarations replayed)
+PASS CircularFlows.flows_from_packing : CircularFlows.FlowsFromPacking (2 declarations replayed)
+PASS CircularFlows.flows_from_connectivity : CircularFlows.FlowsFromConnectivity (3 declarations replayed)
+PASS CircularFlows.flows_from_odd_cuts : CircularFlows.FlowsFromOddCuts (0 declarations replayed)
+PASS CircularFlows.six_flow_theorem : CircularFlows.SixFlowTheorem (0 declarations replayed)
+PASS CircularFlows.flows_at_small_connectivity : CircularFlows.FlowsAtSmallConnectivity (12 declarations replayed)
+PASS CircularFlows.planar_homomorphisms : CircularFlows.PlanarHomomorphisms (102 declarations replayed)
+PASS CircularFlows.boundaries_modulo_one : CircularFlows.BoundariesModuloOne (7 declarations replayed)
+PASS CircularFlows.strength_of_edge_transitive : CircularFlows.StrengthOfEdgeTransitive (7 declarations replayed)
+PASS CircularFlows.petersen_is_sharp : CircularFlows.PetersenIsSharp (24 declarations replayed)
+PASS CircularFlows.complete_graphs_are_sharp : CircularFlows.CompleteGraphsAreSharp (36 declarations replayed)
+PASS CircularFlows.least_connectivity_below_three : CircularFlows.LeastConnectivityBelowThree (6 declarations replayed)
+PASS CircularFlows.fewer_trees_fail : CircularFlows.FewerTreesFail (23 declarations replayed)
+PASS CircularFlows.jaeger_conjecture_fails : CircularFlows.JaegerConjectureFails (99 declarations replayed)
+PASS CircularFlows.least_connectivity : CircularFlows.LeastConnectivity (3 declarations replayed)
+PASS CircularFlows.least_connectivity_of_simple_graphs : CircularFlows.LeastConnectivityOfSimpleGraphs (15 declarations replayed)
+PASS CircularFlows.simple_graphs_suffice : CircularFlows.SimpleGraphsSuffice (0 declarations replayed)
+PASS CircularFlows.least_odd_connectivity : CircularFlows.LeastOddConnectivity (9 declarations replayed)
+PASS CircularFlows.zonotopes_cover : CircularFlows.ZonotopesCover (9 declarations replayed)
+PASS CircularFlows.zonotopes_cover_with_generated_lattice : CircularFlows.ZonotopesCoverWithGeneratedLattice (0 declarations replayed)
+PASS CircularFlows.covering_radius : CircularFlows.CoveringRadius (6 declarations replayed)
+PROOF-ONLY CircularFlows.laplacian_posDef [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.attainsAll_share [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.exists_conductances [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.Multigraph.exists_rounding (0 declarations replayed)
+PROOF-ONLY CircularFlows.Multigraph.hasCircularFlow_iff (0 declarations replayed)
+PROOF-ONLY CircularFlows.Multigraph.exists_splitOff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.flows_at_even_connectivity (0 declarations replayed)
+PROOF-ONLY CircularFlows.forcesOrientation_of_simple (0 declarations replayed)
+PROOF-ONLY CircularFlows.CompleteBipartite.strength_eq [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.CompleteBipartite.exists_impossible_outDegrees [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.planar_duality [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.cycle_meets_hypotheses (14 declarations replayed)
+PROOF-ONLY CircularFlows.oddGirth_of_homomorphism (1 declarations replayed)
+PROOF-ONLY CircularFlows.planar_without_homomorphism (4 declarations replayed)
+PROOF-ONLY CircularFlows.Multigraph.isBasis_incidence_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircularFlows.mem_sum_segment_iff (0 declarations replayed)
+PROOF-ONLY CircularFlows.Multigraph.isEdgeConnected_iff (0 declarations replayed)
+PROOF-ONLY CircularFlows.Complete.isSimple (0 declarations replayed)
+PROOF-ONLY CircularFlows.Complete.toSimpleGraph_eq (0 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.isSpanningTree_iff_isTree (2 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.isBridgeless_iff (1 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.complete_trees (2 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.complete_odd_cuts (3 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.parallel_edges (3 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.modulo_three (2 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.petersen_pairs (6 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.complete_not_hasDual [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.moment_independent [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY CircularFlows.Sanity.moment_not_covers [1 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 5c71f0da1bad500a passed

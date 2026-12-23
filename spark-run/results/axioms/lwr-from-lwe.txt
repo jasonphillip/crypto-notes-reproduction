@@ -1,0 +1,186 @@
+# lean exit status 0
+# theorems asked: 20
+'OneUnknown.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.Rounding : Prop :=
+∀ (n m q k p : ℕ) [inst : NeZero q] [inst_1 : NeZero k] [inst_2 : NeZero p] (o : ℤ),
+  q = k * p →
+    have ξ := OneUnknown.roundingError k p o;
+    have budget := { modulus := q, steps := (2 * m + 1) * (n + 3) };
+    (OneUnknown.Reduces (OneUnknown.LWE n m q ξ) (OneUnknown.LWR (n + 1) m q p o) budget fun ε =>
+        ε + OneUnknown.ν q ^ n) ∧
+      OneUnknown.Reduces (OneUnknown.searchLWE n m q ξ) (OneUnknown.searchLWR (n + 1) m q p o) budget fun ε =>
+        ε + OneUnknown.ν q ^ n
+'OneUnknown.rounding_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.Rounding.Numerical : Prop :=
+OneUnknown.Reduces (OneUnknown.LWE 768 1536 (2 ^ 13) (OneUnknown.interval 8 4))
+  (OneUnknown.LWR 769 1536 (2 ^ 13) (2 ^ 10) (2 ^ 12)) { modulus := 2 ^ 13, steps := 2 ^ 23 } fun ε => ε + 2⁻¹ ^ 768
+'OneUnknown.converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.Converse : Prop :=
+∀ (n m q k p : ℕ) [inst : NeZero q] [inst_1 : NeZero k] [inst_2 : NeZero p] (o : ℤ),
+  q = k * p →
+    OneUnknown.Reduces (OneUnknown.searchLWR (n + 1) m q p o)
+      (OneUnknown.searchLWE n m q (OneUnknown.roundingError k p o)) { modulus := q, steps := 4 * m + 1 } fun ε => ↑q * ε
+'OneUnknown.noise_then_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.NoiseThenRounding : Prop :=
+∀ (n m q k p : ℕ) [inst : NeZero q] [inst_1 : NeZero k] [inst_2 : NeZero p] (o : ℤ) (ψ : Law ℤ),
+  q = k * p →
+    OneUnknown.Reduces (OneUnknown.LWE n m q (OneUnknown.convolution (OneUnknown.roundingError k p o) ψ))
+      (OneUnknown.roundedLWE (n + 1) m q p o (unif (Fin (n + 1) → ZMod q)) ψ)
+      { modulus := q, steps := (2 * m + 1) * (n + 3) } fun ε => ε + OneUnknown.ν q ^ n
+'OneUnknown.noise_then_rounding_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.NoiseThenRounding.Numerical : Prop :=
+OneUnknown.Reduces (OneUnknown.LWE 640 1280 (2 ^ 15) (OneUnknown.centeredBinomial 8))
+  (OneUnknown.roundedLWE 641 1280 (2 ^ 15) (2 ^ 14) (2 ^ 14) (unif (Fin 641 → ZMod (2 ^ 15)))
+    (OneUnknown.fairBits 15 8))
+  { modulus := 2 ^ 15, steps := 2 ^ 21 } fun ε => ε + 2⁻¹ ^ 640
+'OneUnknown.short_secret_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.ShortSecretRounding : Prop :=
+∀ (n m q k p g : ℕ) [inst : NeZero q] [inst_1 : NeZero k] [inst_2 : NeZero p] (o : ℤ) (ψ : Law ℤ),
+  q = k * p →
+    IsPrimePow q →
+      1 ≤ g →
+        have φ := OneUnknown.convolution (OneUnknown.roundingError k p o) ψ;
+        OneUnknown.Reduces (OneUnknown.LWE n (n + 2 * g + m) q φ)
+          (OneUnknown.roundedLWE (n + 1) m q p o ((OneUnknown.modulo q φ).iid (Fin (n + 1))) ψ)
+          { modulus := q, steps := 100 * (n + g + m) ^ 3 } fun ε =>
+          (ε + OneUnknown.nonUnit (OneUnknown.modulo q φ) ^ n) / (1 - 2⁻¹ ^ g) ^ 2
+'OneUnknown.rounded_both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.RoundedBothSides : Prop :=
+∀ (n m q k p t l l' g : ℕ) [inst : NeZero q] [inst_1 : NeZero k] [inst_2 : NeZero p] [inst_3 : NeZero t] (o o' : ℤ),
+  q = k * p →
+    IsPrimePow q →
+      k * t ∣ p →
+        ↑k ∣ o' / ↑t - o / ↑p →
+          1 ≤ g →
+            2 * n + l + 1 + 2 * g ≤ m →
+              have ξ := OneUnknown.roundingError k p o;
+              OneUnknown.Reduces (OneUnknown.LWE n m q ξ)
+                (OneUnknown.versusUniform
+                  ((OneUnknown.exchange (n + 1) l l' q p t o o' ξ).map fun x =>
+                    match x with
+                    | (_X, A, C, B, K) => (A, C, B, K)))
+                { modulus := q, steps := 100 * (m + l') ^ 3, programs := l + l' } fun ε =>
+                (↑l + ↑l') * (ε + OneUnknown.nonUnit (OneUnknown.modulo q ξ) ^ n) / (1 - 2⁻¹ ^ g) ^ 2
+'OneUnknown.rounded_both_sides_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.RoundedBothSides.Numerical : Prop :=
+∀ (M : Matrix (Fin 8) (Fin 8) (ZMod 4)),
+  OneUnknown.Reduces (OneUnknown.LWE 976 1985 (2 ^ 15) (OneUnknown.interval 8 4))
+    (OneUnknown.versusUniform
+      ((OneUnknown.sendKey M).map fun x =>
+        match x with
+        | (seen, _read) => seen))
+    { modulus := 2 ^ 15, steps := 2 ^ 40, programs := 16 } fun ε => 16.01 * (ε + 2⁻¹ ^ 976)
+'OneUnknown.alice_recovers_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.AliceRecoversKey : Prop :=
+∀ (M : Matrix (Fin 8) (Fin 8) (ZMod 4)),
+  ((OneUnknown.sendKey M).pr fun x =>
+      match x with
+      | (_seen, read) => read ≠ M) ≤
+    2⁻¹ ^ 78
+'OneUnknown.few_more_unknowns' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.FewMoreUnknowns : Prop :=
+∀ (n m q k p J η : ℕ) [inst : NeZero q] [NeZero k] [inst_2 : NeZero p] (o : ℤ) (ψ : Law ℤ),
+  q = k * p →
+    1 ≤ J →
+      J ≤ n →
+        OneUnknown.Narrow η ψ →
+          2 * η < k →
+            have τ := (binomial m (2 * ↑η / ↑k)).pr fun x => J < x;
+            have budget := { modulus := q, steps := 100 * (n + m) ^ 3 };
+            have bound := fun ε => ε + τ + (2 * ↑J + 1) * OneUnknown.ν q ^ (n - J + 1);
+            OneUnknown.Reduces (OneUnknown.LWE n m q ψ) (OneUnknown.LWR (n + J + 1) m q p o) budget bound ∧
+              OneUnknown.Reduces (OneUnknown.searchLWE n m q ψ) (OneUnknown.searchLWR (n + J + 1) m q p o) budget bound
+'OneUnknown.few_more_unknowns_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.FewMoreUnknowns.Numerical : Prop :=
+∀ (o : ℤ),
+  OneUnknown.Reduces (OneUnknown.LWE 1024 4096 (2 ^ 22) (OneUnknown.centeredBinomial 2))
+    (OneUnknown.LWR (1024 + 35) 4096 (2 ^ 22) (2 ^ 8) o) { modulus := 2 ^ 22, steps := 2 ^ 44 } fun ε => ε + 2⁻¹ ^ 134
+'OneUnknown.same_dimension_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.SameDimensionRounding : Prop :=
+∀ (n m q p η : ℕ) [inst : NeZero q] [inst_1 : NeZero p] (o : ℤ) (ψ : Law ℤ),
+  2 ≤ n →
+    1 ≤ m →
+      OneUnknown.Narrow η ψ →
+        OneUnknown.MedianZero ψ →
+          2 * m * η * p ≤ q →
+            have budget := { modulus := max q p, steps := 100 * (m + 1) * (n + 1), calls := 2 };
+            have bound := fun θ ε =>
+              (√(8 * θ ^ 3 * (ε + 2 * OneUnknown.ν q ^ (n - 1))) + OneUnknown.ν q ^ n) / (1 - OneUnknown.ν q);
+            (∀ θ > 0,
+                (∃ x, 1 / θ ≤ (OneUnknown.modulo q ψ).mass x) →
+                  OneUnknown.Reduces (OneUnknown.LWE n (m + 3) q ψ) (OneUnknown.LWR n m q p o) budget (bound θ)) ∧
+              OneUnknown.Reduces (OneUnknown.LWE n m q ψ) (OneUnknown.LWR n m q p o) budget (bound ↑q)
+'OneUnknown.same_dimension_rounding_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.SameDimensionRounding.Numerical : Prop :=
+∀ (o : ℤ),
+  OneUnknown.Reduces (OneUnknown.LWE 1024 4099 (2 ^ 22) (OneUnknown.centeredBinomial 2))
+    (OneUnknown.LWR 1024 4096 (2 ^ 22) (2 ^ 8) o) { modulus := 2 ^ 22, steps := 2 ^ 29, calls := 2 } fun ε =>
+    25 * √ε + 2⁻¹ ^ 500
+'OneUnknown.same_dimension_rounding_from_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.SameDimensionRounding.FromGaussian : Prop :=
+∀ (n m q p η : ℕ) [inst : NeZero q] [inst_1 : NeZero p] (o : ℤ) (σ : ℝ),
+  2 ≤ n →
+    1 ≤ m →
+      0 < σ →
+        2 * m * η * p ≤ q →
+          have gaussianLWE := fun samples =>
+            OneUnknown.versusUniform (Cryptography.lwe q n samples (discreteGaussianMod q σ)).sample;
+          have tail := 2 * Real.exp (-(↑η + 1) ^ 2 / (2 * σ ^ 2));
+          have budget := { modulus := max q p, steps := 100 * (m + 1) * (n + 1), calls := 2 };
+          have bound := fun θ ε =>
+            (√(8 * θ ^ 3 * (ε + 2 * OneUnknown.ν q ^ (n - 1))) + OneUnknown.ν q ^ n) / (1 - OneUnknown.ν q);
+          (OneUnknown.Reduces (gaussianLWE (m + 3)) (OneUnknown.LWR n m q p o) budget fun ε =>
+              bound (2 * ↑η + 1) (ε + (↑m + 3) * tail)) ∧
+            OneUnknown.Reduces (gaussianLWE m) (OneUnknown.LWR n m q p o) budget fun ε => bound (↑q) (ε + ↑m * tail)
+'OneUnknown.rounding_error_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.RoundingErrorLaw : Prop :=
+∀ (q k p : ℕ) [inst : NeZero q] [inst_1 : NeZero k] [NeZero p] (o : ℤ),
+  q = k * p →
+    ((unif (ZMod q)).map fun x => ↑k * ↑(OneUnknown.roundTo p o x).val - x) =
+      OneUnknown.modulo q (OneUnknown.roundingError k p o)
+'OneUnknown.errors_are_often_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.ErrorsAreOftenUnits : Prop :=
+∀ (q k p : ℕ) [NeZero q] [inst : NeZero k] [NeZero p] (o : ℤ) (ψ : Law ℤ),
+  q = k * p →
+    IsPrimePow q →
+      2 ≤ k →
+        have ξ := OneUnknown.roundingError k p o;
+        OneUnknown.nonUnit (OneUnknown.modulo q ξ) ≤ 2⁻¹ ∧
+          OneUnknown.nonUnit (OneUnknown.modulo q (OneUnknown.convolution ξ ψ)) ≤ 2⁻¹
+'OneUnknown.standard_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.StandardErrors : Prop :=
+∀ (η : ℕ) (σ : ℝ),
+  ∀ ψ ∈ [OneUnknown.centeredBinomial η, truncatedGaussian σ η], OneUnknown.Narrow η ψ ∧ OneUnknown.MedianZero ψ
+'OneUnknown.reductions_preserve_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.ReductionsPreserveHardness : Prop :=
+∀ {X' X : Type} [inst : OneUnknown.Data X'] [inst_1 : OneUnknown.Data X] (budget : OneUnknown.Budget) (bound : ℝ → ℝ)
+  (S : ℕ) (ε : ℝ),
+  have S' := budget.calls * S + budget.steps * OneUnknown.gatesPerStep budget.modulus;
+  (∀ (real' random' : Law X') (real random : Law X),
+      OneUnknown.Reduces (OneUnknown.distinguish real' random') (OneUnknown.distinguish real random) budget bound →
+        Cryptography.Indist S' ε real' random' → Cryptography.Indist S (bound ε) real random) ∧
+    ∀ {Y' Y : Type} [inst_2 : OneUnknown.Data Y'] [inst_3 : OneUnknown.Data Y] (source : Law (X' × Y'))
+      (target : Law (X × Y)),
+      OneUnknown.Reduces (OneUnknown.find source) (OneUnknown.find target) budget bound →
+        Cryptography.Unpredictable source S' ε → Cryptography.Unpredictable target S (bound ε)
+'OneUnknown.rounding_for_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.Rounding.ForCircuits : Prop :=
+∀ (n m q k p S : ℕ) [inst : NeZero q] [inst_1 : NeZero k] [inst_2 : NeZero p] (o : ℤ) (ε : ℝ),
+  q = k * p →
+    (Cryptography.lwe q n m (OneUnknown.modulo q (OneUnknown.roundingError k p o))).DecisionHard
+        (S + (2 * m + 1) * (n + 3) * OneUnknown.gatesPerStep q) ε →
+      Cryptography.Indist S (ε + OneUnknown.ν q ^ n) ((OneUnknown.plantedLWR (n + 1) m q p o).map Prod.fst)
+        (unif (Matrix (Fin m) (Fin (n + 1)) (ZMod q) × (Fin m → ZMod p)))
+'OneUnknown.rounded_both_sides_for_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneUnknown.RoundedBothSides.ForCircuits : Prop :=
+∀ (M : Matrix (Fin 8) (Fin 8) (ZMod 4)) (S : ℕ) (ε : ℝ),
+  (Cryptography.lwe (2 ^ 15) 976 1985 (OneUnknown.modulo (2 ^ 15) (OneUnknown.interval 8 4))).DecisionHard (S + 2 ^ 59)
+      ε →
+    Cryptography.Indist S (16.01 * (ε + 2⁻¹ ^ 976))
+      ((OneUnknown.sendKey M).map fun x =>
+        match x with
+        | (seen, _read) => seen)
+      (unif
+        (Matrix (Fin 977) (Fin 977) (ZMod (2 ^ 15)) ×
+          Matrix (Fin 8) (Fin 977) (ZMod (2 ^ 12)) ×
+            Matrix (Fin 977) (Fin 8) (ZMod (2 ^ 12)) × Matrix (Fin 8) (Fin 8) (ZMod (2 ^ 6))))
