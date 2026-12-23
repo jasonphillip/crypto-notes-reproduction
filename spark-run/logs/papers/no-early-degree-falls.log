@@ -1,0 +1,184 @@
+# 2026-12-23T02:11:44Z  check.py no-early-degree-falls  JOBS=4
+OK Shared.Algebra.MvPolynomial.Determinant 4s
+OK DegreeFalls.Definitions 5s
+OK DegreeFalls.Curve.Interpolation.Degrees 5s
+OK DegreeFalls.SecondExample.Sorted 7s
+OK DegreeFalls.Curve.Maps 4s
+OK DegreeFalls.Guessing.Certificate.Digits 5s
+OK DegreeFalls.Curve.Interpolation.Covers 5s
+OK DegreeFalls.Regularity.Ring 7s
+OK DegreeFalls.Transfer.Moore 4s
+OK DegreeFalls.Curve.Vandermonde 7s
+OK DegreeFalls.Curve.Interpolation.Forest 4s
+OK DegreeFalls.Regularity.Grading 6s
+OK DegreeFalls.Curve.Fibres 6s
+OK DegreeFalls.Curve.Interpolation.Trees 5s
+OK DegreeFalls.Curve.Alternating 6s
+OK DegreeFalls.Regularity.Derivative 5s
+OK DegreeFalls.Regularity.Syzygies 8s
+OK DegreeFalls.Curve.Functionals 6s
+OK DegreeFalls.Transfer.CutOut 8s
+OK DegreeFalls.SecondExample.Reg 3s
+OK DegreeFalls.Curve.Steps 8s
+OK DegreeFalls.Regularity.Hilbert 7s
+OK DegreeFalls.Regularity.Rename 5s
+OK DegreeFalls.MinRank.Definitions 3s
+OK DegreeFalls.SecondExample.Lists 3s
+OK DegreeFalls.SecondExample.Condition 4s
+OK DegreeFalls.Regularity.Minors 5s
+OK DegreeFalls.Regularity.Extension 4s
+OK DegreeFalls.Curve.Interpolation.Horace 6s
+OK DegreeFalls.SecondExample.NewVariables 6s
+OK DegreeFalls.SecondExample.Limits 6s
+OK DegreeFalls.Curve.Products 6s
+OK DegreeFalls.Regularity.Counting 4s
+OK DegreeFalls.SecondExample.Relations 5s
+OK DegreeFalls.SecondExample.Blocks 6s
+OK DegreeFalls.SecondExample.Truncated 5s
+OK DegreeFalls.Transfer.RandomVector 6s
+OK DegreeFalls.MinRank.Bidegree 4s
+OK DegreeFalls.Regularity.BaseChange 5s
+OK DegreeFalls.SecondExample.Deformation 9s
+OK DegreeFalls.SecondExample.Layers 4s
+OK DegreeFalls.Curve.Duality 6s
+OK DegreeFalls.Curve.Walks 4s
+OK DegreeFalls.SecondExample.Minors 6s
+OK DegreeFalls.SecondExample.OneBlock 6s
+OK DegreeFalls.Statements 4s
+OK DegreeFalls.Curve.Interpolation.AnyValue 5s
+OK DegreeFalls.Transfer.Sublist 5s
+OK DegreeFalls.SecondExample.AddY 5s
+OK DegreeFalls.SecondExample.AddX 4s
+OK DegreeFalls.MinRank.Statements 4s
+OK DegreeFalls.Falls.Boolean 6s
+OK DegreeFalls.SecondExample.Monotone 8s
+OK DegreeFalls.Curve.Interpolation 6s
+OK DegreeFalls.Guessing.Event 4s
+OK DegreeFalls.SecondExample.GenericSequence 8s
+OK DegreeFalls.Guessing.Case 5s
+OK DegreeFalls.Transfer 5s
+OK DegreeFalls.SecondExample 5s
+OK DegreeFalls.Curve.Points 5s
+OK DegreeFalls.Curve.Budgets 4s
+OK DegreeFalls.Curve.BinaryForms 4s
+OK DegreeFalls.Guessing.Certificate.Checker 3s
+OK DegreeFalls.Guessing.UnionBound 3s
+OK DegreeFalls.Guessing.Recursion 5s
+OK DegreeFalls.Falls.Lifting 8s
+OK DegreeFalls.Thresholds.Examples 4s
+OK DegreeFalls.Thresholds.Series 9s
+OK DegreeFalls.Curve 5s
+OK DegreeFalls.Guessing.Certificate.Runs 6s
+OK DegreeFalls.Guessing.Asymptotic.Range 7s
+OK DegreeFalls.Guessing.Equations 8s
+OK DegreeFalls.Guessing.Rectangles 6s
+OK DegreeFalls.Thresholds.Budgets 10s
+OK DegreeFalls.Guessing.Certificate.Tables 6s
+OK DegreeFalls.Guessing.Cost 6s
+OK DegreeFalls.Guessing.Asymptotic.Parameters 6s
+OK DegreeFalls.Guessing.Certificate.Strips 7s
+OK DegreeFalls.Thresholds.Above 12s
+OK DegreeFalls.Thresholds.Below 7s
+OK DegreeFalls.Guessing.NoFalls 5s
+OK DegreeFalls.Falls 5s
+OK DegreeFalls.Guessing.Asymptotic 3s
+OK DegreeFalls.Guessing.Certificate.CheckSmallRuns 14s
+OK DegreeFalls.MinRank.Sanity 9s
+OK DegreeFalls.Guessing.Certificate.CheckLargeRuns 14s
+OK DegreeFalls.Thresholds 6s
+OK DegreeFalls.Thresholds.Finite 5s
+OK DegreeFalls.Guessing.Certificate.CheckPlan 22s
+OK DegreeFalls.Sanity 7s
+OK DegreeFalls.MinRank.OneVector 6s
+OK DegreeFalls.Guessing.Certificate 5s
+OK DegreeFalls.Main 6s
+OK DegreeFalls.BothKernels 6s
+OK DegreeFalls.Guessing 4s
+OK DegreeFalls.MinRank.Main 5s
+built 138 of 138 modules
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Probability.Definitions 5s
+OK DegreeFalls.Definitions 6s
+OK DegreeFalls.Statements 3s
+OK DegreeFalls.MinRank.Definitions 3s
+OK DegreeFalls.MinRank.Statements 3s
+built 6 of 6 modules
+TRUSTED 4 files, 383 lines
+LIBRARY 2 files, 241 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS DegreeFalls.no_early_degree_falls : DegreeFalls.NoEarlyDegreeFalls (1209 declarations replayed)
+PASS DegreeFalls.predicted_degree : DegreeFalls.PredictedDegree (3 declarations replayed)
+PASS DegreeFalls.no_early_bilinear_falls : DegreeFalls.NoEarlyBilinearFalls (14 declarations replayed)
+PASS DegreeFalls.quadratic_threshold : DegreeFalls.QuadraticThreshold (0 declarations replayed)
+PASS DegreeFalls.bilinear_threshold : DegreeFalls.BilinearThreshold (81 declarations replayed)
+PASS DegreeFalls.regularity_excludes_falls : DegreeFalls.RegularityExcludesFalls (11 declarations replayed)
+PASS DegreeFalls.series_counts_monomials : DegreeFalls.SeriesCountsMonomials (0 declarations replayed)
+PASS DegreeFalls.regularity_breaks_down : DegreeFalls.RegularityBreaksDown (4 declarations replayed)
+PASS DegreeFalls.finite_sizes : DegreeFalls.FiniteSizes (26 declarations replayed)
+PASS DegreeFalls.linearly_many_equations : DegreeFalls.LinearlyManyEquations (7 declarations replayed)
+PASS DegreeFalls.one_example_is_enough : DegreeFalls.OneExampleIsEnough (0 declarations replayed)
+PASS DegreeFalls.examples_from_a_curve : DegreeFalls.ExamplesFromACurve (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Quadratics.RegularUpTo.sublist (0 declarations replayed)
+PROOF-ONLY DegreeFalls.sum_mul_eq_zero_of_trivial (1 declarations replayed)
+PROOF-ONLY DegreeFalls.Quadratics.regularUpTo_iff_each (4 declarations replayed)
+PROOF-ONLY DegreeFalls.Derivable.sound (1 declarations replayed)
+PROOF-ONLY DegreeFalls.derivable_of_refutable [9 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY DegreeFalls.Quadratics.RegularUpTo.not_refutable [9 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY DegreeFalls.falls_of_unsolvable (7 declarations replayed)
+PROOF-ONLY DegreeFalls.pr_uniform_or_planted_le (21 declarations replayed)
+PROOF-ONLY DegreeFalls.isUnit_one_add_X_sq (0 declarations replayed)
+PROOF-ONLY DegreeFalls.fall_of_same_part (2 declarations replayed)
+PROOF-ONLY DegreeFalls.exists_in_range (1 declarations replayed)
+PROOF-ONLY DegreeFalls.curve_example (1 declarations replayed)
+PROOF-ONLY DegreeFalls.IsCutOut.pr_not_liesIn_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.isCutOut_ofBinary [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.isCutOut_frobeniusSequence [4 declarations outside the trusted modules] (27 declarations replayed)
+PROOF-ONLY DegreeFalls.regular_union [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Regular.of_hilbert_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.IsWalk.injective [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.large_of_budget (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.exists_goodPoints [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.exists_extension [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.exists_extension_closure [13 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.Problem.exists_tree_solution [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.Problem.extends_of_generic [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.regularUpTo_of_products [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.exists_regular_products [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.regular_formAt [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Curve.ExtendsFrom.alternating [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.descent (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 31d52b775b310ec4 passed
+PASS DegreeFalls.MinRank.one_kernel_vector : DegreeFalls.MinRank.OneKernelVector (1151 declarations replayed)
+PASS DegreeFalls.MinRank.concrete_bound : DegreeFalls.MinRank.ConcreteBound (833 declarations replayed)
+PASS DegreeFalls.MinRank.asymptotic_bound : DegreeFalls.MinRank.AsymptoticBound (112 declarations replayed)
+PROOF-ONLY DegreeFalls.pr_not_reg_le [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.BoolPoly.sum_monomials (2 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.rank_le_of_solution (3 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.pr_transpose (1 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.pr_change_bases (4 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.isDegreeFall_of_one_side (4 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.kernel_attack (2 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.not_noCheapFall_rank (1 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.NoCheapFall.restrict_eq_zero (3 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.cost_example (4 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.not_noCheapFall_zero (2 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.NoLowFall.not_hasDegreeFall (4 declarations replayed)
+PROOF-ONLY DegreeFalls.both_kernels [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.not_noLowFall_zero (1 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.exists_in_range (7 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.mac_total (0 declarations replayed)
+PROOF-ONLY DegreeFalls.Regular.extension [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.RegOn.mono [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.SecondExample.Conditions.eventually_regular [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.SecondExample.exists_frobenius_sequence [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.not_isDegreeFall [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.restrict_mem_mac [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.pr_not_withstandsGuessing_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DegreeFalls.MinRank.InRange.pr_not_stronglyRegular_le [28 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP minrank 5e8603ab3e12c6e4 passed

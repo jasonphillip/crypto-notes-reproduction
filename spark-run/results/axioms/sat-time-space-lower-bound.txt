@@ -1,0 +1,96 @@
+# lean exit status 0
+# theorems asked: 20
+'SatTimeSpace.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.MainTheorem : Prop :=
+∀ c < SatTimeSpace.cStar, SatTimeSpace.LowerBound SatTimeSpace.RAM c
+'SatTimeSpace.headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.Headline : Prop :=
+∀ (F : SatTimeSpace.Format) (s : ℕ → ℕ),
+  Shared.ExponentAtMost s 0 → ¬SatTimeSpace.RAM.Solves (SatTimeSpace.SAT F) (fun n => ↑n ^ 1.9087) fun n => ↑(s n)
+'SatTimeSpace.values' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.Values : Prop :=
+(1.80193 < SatTimeSpace.c₀ ∧ SatTimeSpace.c₀ < 1.80194) ∧
+  (1.86676 < SatTimeSpace.cHidden ∧ SatTimeSpace.cHidden < 1.86677) ∧
+    (1.90321 < SatTimeSpace.c₁ ∧ SatTimeSpace.c₁ < 1.90322) ∧
+      1.90879 < SatTimeSpace.cStar ∧ SatTimeSpace.cStar < 1.90880
+'SatTimeSpace.other_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.OtherModels : Prop :=
+∀ c < SatTimeSpace.cStar,
+  SatTimeSpace.LowerBound SatTimeSpace.randomAccessTM c ∧
+    SatTimeSpace.LowerBound SatTimeSpace.wordRAM c ∧
+      SatTimeSpace.LowerBound SatTimeSpace.logCostRAM c ∧
+        ∀ (M : SatTimeSpace.Model), M.SimulatedByRAM → SatTimeSpace.LowerBound M c
+'SatTimeSpace.other_problems' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.OtherProblems : Prop :=
+∀ c < SatTimeSpace.cStar,
+  ∃ ε > 0,
+    ∀ (F : SatTimeSpace.Format),
+      ∀ A ∈ SatTimeSpace.problems F,
+        ∀ (B : SatTimeSpace.Problem), SatTimeSpace.ReducesLocally A B → ¬SatTimeSpace.RAM.SolvesIn B c ε
+'SatTimeSpace.class_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.ClassSeparation : Prop :=
+∀ c < SatTimeSpace.cStar,
+  ∃ ε > 0, ¬(SatTimeSpace.NTIME fun n => n) ⊆ SatTimeSpace.DTISP (fun n => ↑n ^ c) fun n => ↑n ^ ε
+'SatTimeSpace.restriction_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.RestrictionLemma : Prop :=
+∀ (m r S : ℕ) (β Seed : Type) [Finite Seed] [Nonempty Seed] (trees : List (Complexity.DecisionTree (Fin m × Fin r) β))
+  (H : Seed → Fin m → Fin r),
+  trees.length ≤ 2 ^ S →
+    (∀ T ∈ trees, T.depth ≤ r) →
+      SatTimeSpace.HiddenBits.Independent S H →
+        have Good := fun seed => ∀ (X : Fin m → Bool), ∀ T ∈ trees, SatTimeSpace.HiddenBits.found T (H seed) X < S;
+        Nat.card { seed // ¬Good seed } * S.factorial ≤ 4 ^ S * Nat.card Seed ∧ (9 ≤ S → ∃ seed, Good seed)
+'SatTimeSpace.short_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.ShortSeeds : Prop :=
+∀ (m k S e : ℕ), m ≤ 2 ^ e → k ≤ e → ∃ H, SatTimeSpace.HiddenBits.Independent S H
+'SatTimeSpace.limits_of_the_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.LimitsOfTheLoop : Prop :=
+∀ c > 1,
+  ((SatTimeSpace.Loop.Succeeds c fun x x_1 => 1) ↔ c < SatTimeSpace.c₀) ∧
+    ((SatTimeSpace.Loop.Succeeds c fun ν x => ν) ↔ c < SatTimeSpace.cHidden) ∧
+      ((SatTimeSpace.Loop.Succeeds c fun ν γ => (c - 1) * ν / γ) ↔ c < SatTimeSpace.c₁)
+'SatTimeSpace.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.FirstBound : Prop :=
+∀ c < SatTimeSpace.c₁, SatTimeSpace.LowerBound SatTimeSpace.RAM c
+'SatTimeSpace.limit_of_the_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.LimitOfTheRules : Prop :=
+∀ c > 1,
+  (SatTimeSpace.RuleSystem.Succeeds SatTimeSpace.RuleSystem.System.withoutHiding c ↔ c < SatTimeSpace.c₀) ∧
+    (SatTimeSpace.RuleSystem.Succeeds SatTimeSpace.RuleSystem.System.withHiding c ↔ c < SatTimeSpace.cStar)
+'SatTimeSpace.limit_of_alternation_trading' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.LimitOfAlternationTrading : Prop :=
+∀ c > 1, SatTimeSpace.AlternationTrading.HasRefutation c ↔ c < SatTimeSpace.c₀
+'SatTimeSpace.dimacs_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.DimacsExample : Prop :=
+SatTimeSpace.dimacs.write [[(0, true), (11, false), (3, true)], [(0, false), (11, true)]] =
+  SatTimeSpace.ascii "p cnf 12 2\n1 -12 4 0\n-1 12 0\n"
+'SatTimeSpace.solvable_at_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.SolvableAtAll : Prop :=
+∃ T s,
+  SatTimeSpace.RAM.Solves (SatTimeSpace.SAT SatTimeSpace.dimacs) T s ∧
+    SatTimeSpace.RAM.Solves (SatTimeSpace.ThreeSAT SatTimeSpace.dimacs) T s ∧
+      SatTimeSpace.RAM.Solves (SatTimeSpace.xSAT SatTimeSpace.dimacs) T s
+'SatTimeSpace.fixed_width_well_posed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.FixedWidthWellPosed : Prop :=
+∀ A ∈ [SatTimeSpace.SAT₀, SatTimeSpace.xSAT₀], ∀ (x : List Bool), ¬(A x true ∧ A x false)
+'SatTimeSpace.ram_has_random_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.RAMHasRandomAccess : Prop :=
+∀ c > 1, ∀ ε > 0, SatTimeSpace.RAM.SolvesIn (fun x b => b = true ↔ x.reverse = x) c ε
+'SatTimeSpace.tm_has_random_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.TMHasRandomAccess : Prop :=
+∃ M,
+  ∀ (x : List Bool) (k : ℕ) (h : 2 ^ k < x.length),
+    List.replicate k true ++ [false] <+: x → SatTimeSpace.randomAccessTM.Answers M x x[2 ^ k] (k + 3) (k + 1)
+'SatTimeSpace.word_ram_has_random_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.WordRAMHasRandomAccess : Prop :=
+∃ T, SatTimeSpace.wordRAM.Solves (fun x b => x[x.length / 2]? = some b) (fun x => T) fun x => 0
+'SatTimeSpace.log_cost_is_comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.LogCostIsComparable : Prop :=
+SatTimeSpace.logCostRAM.SimulatedByRAM ∧
+  ∀ (P : List SatTimeSpace.RAM.Instruction),
+    ∃ κ,
+      ∀ (x : List Bool) (b : Bool) (T s : ℕ),
+        SatTimeSpace.RAM.Answers P x b T s → SatTimeSpace.logCostRAM.Answers P x b (T * (9 * s + κ)) (s * s)
+'SatTimeSpace.reduction_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SatTimeSpace.ReductionExample : Prop :=
+SatTimeSpace.ReducesLocally SatTimeSpace.xSAT₀ SatTimeSpace.SAT₀

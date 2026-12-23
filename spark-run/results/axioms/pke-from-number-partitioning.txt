@@ -1,0 +1,93 @@
+# lean exit status 0
+# theorems asked: 12
+'NumberPartitioning.encryption_from_partitioning' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.EncryptionFromPartitioning : Prop :=
+∀ (C : ℝ),
+  (NumberPartitioning.PartitioningIsHard fun N => C * Real.logb 2 ↑N ^ 2) →
+    NumberPartitioning.PostQuantumEncryptionExists (Cryptography.AtSize fun x => 2 ^ x)
+'NumberPartitioning.encryption_from_weaker_partitioning' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.EncryptionFromWeakerPartitioning : Prop :=
+∀ (g : ℕ → ℝ),
+  (g =o[Filter.atTop] fun N => Real.logb 2 ↑N ^ 3 / Real.logb 2 (Real.logb 2 ↑N)) →
+    NumberPartitioning.PartitioningIsHard g → NumberPartitioning.PostQuantumEncryptionExists Cryptography.Polynomially
+'NumberPartitioning.encryption_from_balancing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.EncryptionFromBalancing : Prop :=
+NumberPartitioning.BlockReduction →
+  ∀ (C : ℝ),
+    NumberPartitioning.BalancingIsHard C →
+      NumberPartitioning.PostQuantumEncryptionExists (Cryptography.AtSize fun x => 2 ^ x)
+'NumberPartitioning.noise_is_a_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.NoiseIsADistribution : Prop :=
+∀ (P : NumberPartitioning.Parameters) (t : ℝ), (P.noise t).mass = P.blur t
+'NumberPartitioning.scheme_is_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.SchemeIsCorrect : Prop :=
+∀ (P : NumberPartitioning.Parameters),
+  Cryptography.Encryption.Correct P.scheme (Real.exp (-↑P.m)) ∧
+    ∀ (E : P.Scheme), P.IsRounding E → Cryptography.Encryption.Correct E (Real.exp (-↑P.m) + 1 / 4 ^ P.m)
+'NumberPartitioning.scheme_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.SchemeIsEfficient : Prop :=
+∃ E c,
+  (Cryptography.Samplable fun P => (E P).gen) ∧
+    (Cryptography.PPT fun P => Function.uncurry (E P).enc) ∧
+      (Cryptography.Efficient fun P => Function.uncurry (E P).dec) ∧
+        ∀ (P : NumberPartitioning.Parameters),
+          P.R ≤ 2 ^ P.m → P.IsRounding (E P) ∧ Cryptography.Encryption.HasSize (E P) (P.R * P.m ^ c)
+'NumberPartitioning.adversary_gives_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.AdversaryGivesPartition : Prop :=
+∃ c,
+  ∀ (P : NumberPartitioning.Parameters) (E : P.Scheme) (B N : ℕ),
+    P.IsRounding E →
+      max P.R (P.m ^ P.k) ≤ B →
+        ↑B ≤ 2 ^ (↑P.m / 100) →
+          NumberPartitioning.BrokenAtSize E B →
+            B ^ 35 ≤ N →
+              N ≤ 2 ^ P.m →
+                NumberPartitioning.CanPartition N (3 * P.m + 1) (N * P.m ^ c) (2 ^ (-(↑P.m / 2))) (1 - 1 / 2 ^ P.m)
+'NumberPartitioning.scheme_of_part_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.SchemeOfPartA : Prop :=
+∀ (C : ℕ),
+  1 ≤ C →
+    (NumberPartitioning.PartitioningIsHard fun N => ↑C * Real.logb 2 ↑N ^ 2) →
+      Cryptography.AtSize (fun x => 2 ^ x) fun ℓ => NumberPartitioning.SchemeIsSecure (2450 * C * ℓ ^ 2) ℓ
+'NumberPartitioning.degree_is_enormous' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.DegreeIsEnormous : Prop :=
+∀ (C : ℕ),
+  1 ≤ C →
+    ∀ᶠ (ℓ : ℕ) in Filter.atTop,
+      (∃ P, P.Fits (2450 * C * ℓ ^ 2) ℓ ∧ P.R ≤ ℓ ^ (290000 * C)) ∧
+        ∀ (P : NumberPartitioning.Parameters), P.Fits (2450 * C * ℓ ^ 2) ℓ → ℓ ^ (68000 * C) ≤ P.R
+'NumberPartitioning.scheme_of_part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.SchemeOfPartB : Prop :=
+∀ (g : ℕ → ℝ),
+  (g =o[Filter.atTop] fun N => Real.logb 2 ↑N ^ 3 / Real.logb 2 (Real.logb 2 ↑N)) →
+    NumberPartitioning.PartitioningIsHard g →
+      Cryptography.Polynomially fun n =>
+        have L := Nat.clog 2 n;
+        NumberPartitioning.SchemeIsSecure (L ^ 3 / (400 * Nat.clog 2 L)) L
+'NumberPartitioning.both_schemes_are_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.BothSchemesAreEfficient : Prop :=
+(∀ (C : ℕ), 1 ≤ C → NumberPartitioning.RunsInPolynomialTime (fun ℓ => 2450 * C * ℓ ^ 2) fun ℓ => ℓ) ∧
+  NumberPartitioning.RunsInPolynomialTime
+    (fun n =>
+      have L := Nat.clog 2 n;
+      L ^ 3 / (400 * Nat.clog 2 L))
+    (Nat.clog 2)
+'NumberPartitioning.random_lists_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NumberPartitioning.RandomListsSuffice : Prop :=
+NumberPartitioning.BlockReduction →
+  ∀ (c : ℝ),
+    ∃ d k,
+      0 < d ∧
+        ∀ (ε : ℝ),
+          0 < ε →
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              ∀ (m N₀ : ℕ) (q : NumberPartitioning.Modulus m),
+                Real.logb 2 ↑N ^ 2 ≤ ↑m →
+                  ↑m ≤ c * Real.logb 2 ↑N ^ 2 →
+                    ↑N₀ ≤ ↑N ^ d →
+                      ∃ T,
+                        ↑T.calls ≤ ↑N ^ (1 / 5) * ↑(Nat.log 2 N) ^ k ∧
+                          T.HasSize (N * Nat.log 2 N ^ k) ∧
+                            ∀ (S : NumberPartitioning.Solver (↑q) (Fin N₀) 1),
+                              0.95 ≤ NumberPartitioning.successRate S →
+                                ∀ (a : Fin N → ZMod ↑q), 1 - ε ≤ (T.run S a).pr (NumberPartitioning.IsRelation a)

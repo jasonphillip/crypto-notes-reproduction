@@ -1,0 +1,217 @@
+# lean exit status 0
+# theorems asked: 24
+'SemiHonest.never_if_deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.NeverIfDeterministic : Prop :=
+∀ (X Y OA OB : ℕ → Type) (fA : (κ : ℕ) → X κ → Y κ → OA κ) (fB : (κ : ℕ) → X κ → Y κ → OB κ),
+  SemiHonest.Long X →
+    SemiHonest.Long Y →
+      (SemiHonest.PossibleWithOracle fun κ => SemiHonest.evaluation (fA κ) (fB κ)) →
+        SemiHonest.PossibleWithoutOracle fun κ => SemiHonest.evaluation (fA κ) (fB κ)
+'SemiHonest.never_if_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.NeverIfShort : Prop :=
+∀ (X Y OA OB : ℕ → Type) (F : (κ : ℕ) → SemiHonest.Task (X κ) (Y κ) (OA κ) (OB κ)),
+  SemiHonest.Short X → SemiHonest.Short Y → SemiHonest.PossibleWithOracle F → SemiHonest.PossibleWithoutOracle F
+'SemiHonest.sometimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.Sometimes : Prop :=
+SemiHonest.Long SemiHonest.Vote.Proposal ∧
+  SemiHonest.Long SemiHonest.Vote.Ballot ∧
+    SemiHonest.PossibleWithOracle SemiHonest.vote ∧ ¬SemiHonest.PossibleWithoutOracle SemiHonest.vote
+'SemiHonest.vote_with_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.VoteWithOracle : Prop :=
+∀ (κ : ℕ),
+  32 ≤ κ →
+    ∃ P simA simB,
+      P.messages = 3 ∧
+        SemiHonest.Protocol.QueriesAtMost P 1 ∧
+          (∀ (H : P.Point → SemiHonest.Word P.width) (t : List P.Message),
+              t.length = 3 →
+                (∀ (x : SemiHonest.Vote.Proposal κ) (r : P.alice.Tape), (P.alice.asked 0 x r t H).length ≤ 1) ∧
+                  ∀ (y : SemiHonest.Vote.Ballot κ) (s : P.bob.Tape), (P.bob.asked 1 y s t H).length ≤ 1) ∧
+            Nat.card P.Message ≤ 2 ^ (8 * κ) ∧
+              Nat.card P.Point = 2 ^ κ ∧
+                P.width = 4 * κ ∧
+                  (∀ (x : SemiHonest.Vote.Proposal κ) (o : SemiHonest.Vote.Outcome κ),
+                      SemiHonest.Protocol.OnlyQueries P 1 (simA x o)) ∧
+                    (∀ (y : SemiHonest.Vote.Ballot κ) (o : SemiHonest.Vote.Outcome κ),
+                        SemiHonest.Protocol.OnlyQueries P 1 (simB y o)) ∧
+                      ∀ (T : ℕ), SemiHonest.Protocol.SimulatedBy P (SemiHonest.vote κ) T ((↑T + 3) / 2 ^ κ) simA simB
+'SemiHonest.vote_without_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.VoteWithoutOracle : Prop :=
+∀ (κ : ℕ),
+  32 ≤ κ →
+    ∀ (P : SemiHonest.VoteProtocol κ),
+      SemiHonest.Protocol.NoOracle P → ¬SemiHonest.Protocol.Secure P (SemiHonest.vote κ) 0 (1 / 128)
+'SemiHonest.common_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.CommonOutput : Prop :=
+∃ C,
+  ∀ (n : ℕ) (O : Type) (dom : Set (SemiHonest.Word n × SemiHonest.Word n))
+    (f : SemiHonest.Word n → SemiHonest.Word n → O), SemiHonest.OracleRemovable C dom f f
+'SemiHonest.different_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.DifferentOutputs : Prop :=
+∃ C,
+  ∀ (n : ℕ) (OA OB : Type) (fA : SemiHonest.Word n → SemiHonest.Word n → OA)
+    (fB : SemiHonest.Word n → SemiHonest.Word n → OB), SemiHonest.OracleRemovable C Set.univ fA fB
+'SemiHonest.deterministic_asymptotically' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.DeterministicAsymptotically : Prop :=
+∀ (X Y : ℕ → Type),
+  SemiHonest.Long X →
+    SemiHonest.Long Y →
+      (∀ (O : ℕ → Type) (dom : (κ : ℕ) → Set (X κ × Y κ)) (f : (κ : ℕ) → X κ → Y κ → O κ),
+          SemiHonest.OracleRemovableAsymptotically dom f f) ∧
+        ∀ (OA OB : ℕ → Type) (fA : (κ : ℕ) → X κ → Y κ → OA κ) (fB : (κ : ℕ) → X κ → Y κ → OB κ),
+          SemiHonest.OracleRemovableAsymptotically (fun x => Set.univ) fA fB
+'SemiHonest.perfect_iff_decomposable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.PerfectIffDecomposable : Prop :=
+∀ (X Y O : Type) [Finite X] [Finite Y] [Nonempty X] [Nonempty Y] (f : X → Y → O),
+  (∃ P, P.Perfect f) ↔ SemiHonest.Decomposable f
+'SemiHonest.short_iff_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.ShortIffPerfect : Prop :=
+∀ (X Y OA OB : ℕ → Type) (fA : (κ : ℕ) → X κ → Y κ → OA κ) (fB : (κ : ℕ) → X κ → Y κ → OB κ),
+  SemiHonest.Short X →
+    SemiHonest.Short Y →
+      ((SemiHonest.PossibleWithOracle fun κ => SemiHonest.evaluation (fA κ) (fB κ)) ↔
+        ∀ᶠ (κ : ℕ) in Filter.atTop, ∃ P, P.NoOracle ∧ P.Secure (SemiHonest.evaluation (fA κ) (fB κ)) 0 0)
+'SemiHonest.short_iff_decomposable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.ShortIffDecomposable : Prop :=
+∀ (X Y O : ℕ → Type) (f : (κ : ℕ) → X κ → Y κ → O κ),
+  SemiHonest.Short X →
+    SemiHonest.Short Y →
+      ((SemiHonest.PossibleWithOracle fun κ => SemiHonest.evaluation (f κ) (f κ)) ↔
+        ∀ᶠ (κ : ℕ) in Filter.atTop, SemiHonest.Decomposable (f κ))
+'SemiHonest.boolean_iff_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.BooleanIffXor : Prop :=
+∀ (X Y : ℕ → Type) (f : (κ : ℕ) → X κ → Y κ → Bool),
+  SemiHonest.Long X →
+    SemiHonest.Long Y →
+      ((SemiHonest.PossibleWithOracle fun κ => SemiHonest.evaluation (f κ) (f κ)) ↔
+        ∀ᶠ (κ : ℕ) in Filter.atTop, ∃ g h, ∀ (x : X κ) (y : Y κ), f κ x y = (g x ^^ h y))
+'SemiHonest.cycle_nearly_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.CycleNearlyPrivate : Prop :=
+∃ C,
+  ∀ (n : ℕ),
+    3 ≤ n →
+      ¬SemiHonest.Decomposable SemiHonest.cycle ∧
+        ∃ P,
+          P.NoOracle ∧
+            P.Correct Set.univ SemiHonest.cycle SemiHonest.cycle 0 ∧
+              P.Private Set.univ SemiHonest.cycle SemiHonest.cycle 0 (4 / 2 ^ n) ∧ P.SendsAtMost (↑C * ↑n)
+'SemiHonest.auction_by_counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.AuctionByCounting : Prop :=
+∀ (N : ℕ),
+  1 ≤ N →
+    SemiHonest.Decomposable SemiHonest.auction ∧
+      (∃ P, P.Perfect SemiHonest.auction ∧ P.SendsAtMost (2 * ↑N)) ∧
+        ∀ (P : SemiHonest.Protocol (Fin N) (Fin N) ℕ ℕ), P.Perfect SemiHonest.auction → 2 * (N - 1) ≤ P.messages
+'SemiHonest.auction_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.AuctionImpossible : Prop :=
+(¬∃ P, SemiHonest.ComputesPrivately P (fun x => Set.univ) (fun n => SemiHonest.auction) fun x => SemiHonest.auction) ∧
+  ¬SemiHonest.PossibleWithOracle fun n => SemiHonest.evaluation SemiHonest.auction SemiHonest.auction
+'SemiHonest.short_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.ShortInputs : Prop :=
+∀ (X Y OA OB : ℕ → Type) (F : (κ : ℕ) → SemiHonest.Task (X κ) (Y κ) (OA κ) (OB κ)),
+  SemiHonest.Short X →
+    SemiHonest.Short Y →
+      ∀ (P : (κ : ℕ) → SemiHonest.Protocol (X κ) (Y κ) (OA κ) (OB κ)),
+        SemiHonest.Performs P F →
+          ∃ Q δ,
+            Cryptography.Negligible δ ∧
+              ∀ (κ : ℕ), (Q κ).NoOracle ∧ (Q κ).messages = (P κ).messages ∧ (Q κ).Secure (F κ) 0 (δ κ)
+'SemiHonest.imitation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.Imitation : Prop :=
+∃ C,
+  ∀ (X Y OA OB : Type) [Finite X] [Finite Y] [Nonempty X] [Nonempty Y] (P : SemiHonest.Protocol X Y OA OB) (k w L : ℕ)
+    (ε : ℝ),
+    1 ≤ k →
+      1 ≤ w →
+        P.QueriesAtMost k →
+          P.width ≤ w →
+            Nat.card X ≤ L →
+              Nat.card Y ≤ L →
+                0 < ε →
+                  ε ≤ 1 →
+                    ∃ Q read eve,
+                      Q.NoOracle ∧
+                        Q.messages = P.messages ∧
+                          (∀ (t : List P.Message),
+                              t.length = P.messages →
+                                ∀ E ∈ (eve t).support,
+                                  E.AtMost ⌊↑C * (↑k * ↑w * ↑P.messages * ↑L / ε) ^ 21⌋₊ ∧
+                                    ∀ (H : P.Point → SemiHonest.Word P.width),
+                                      List.map read (Cryptography.QueryAlg.run H E) = t) ∧
+                            ∀ (x : X) (y : Y),
+                              Close ε
+                                ((P.execute x y).bind fun e =>
+                                  (eve e.transcript).map fun E =>
+                                    (Cryptography.QueryAlg.run e.oracle E, e.viewA, e.viewB))
+                                ((Q.execute x y).map fun e => (e.transcript, e.outputs))
+'SemiHonest.secure_imitation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.SecureImitation : Prop :=
+∃ C,
+  ∀ (X Y OA OB : Type) [Finite X] [Finite Y] [Nonempty X] [Nonempty Y] (P : SemiHonest.Protocol X Y OA OB) (k w L : ℕ)
+    (ε : ℝ),
+    1 ≤ k →
+      1 ≤ w →
+        P.QueriesAtMost k →
+          P.width ≤ w →
+            Nat.card X ≤ L →
+              Nat.card Y ≤ L →
+                0 < ε →
+                  ε ≤ 1 →
+                    ∀ (F : SemiHonest.Task X Y OA OB) (δ : ℝ),
+                      P.Secure F ⌊↑C * (↑k * ↑w * ↑P.messages * ↑L / ε) ^ 21⌋₊ δ →
+                        ∃ Q, Q.NoOracle ∧ Q.messages = P.messages ∧ Q.Secure F 0 (δ + ε)
+'SemiHonest.no_oracle_is_statistical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.NoOracleIsStatistical : Prop :=
+∀ (Z V α : Type) (T : ℕ) (δ : ℝ) (μ ν : Law ((Z → V) × α)), IsEmpty Z → (SemiHonest.LookAlike T δ μ ν ↔ Close δ μ ν)
+'SemiHonest.coins_do_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.CoinsDoNotHelp : Prop :=
+∀ (Z V α : Type) (T : ℕ) (δ : ℝ) (μ ν : Law ((Z → V) × α)),
+  SemiHonest.LookAlike T δ μ ν →
+    ∀ (D : α → Law (Cryptography.QueryAlg Z V Bool)),
+      (∀ (a : α), ∀ d ∈ (D a).support, d.AtMost T) →
+        |(μ.ex fun w => (D w.2).pr fun x => Cryptography.QueryAlg.run w.1 x = true) -
+              ν.ex fun w => (D w.2).pr fun x => Cryptography.QueryAlg.run w.1 x = true| ≤
+          δ
+'SemiHonest.security_is_privacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.SecurityIsPrivacy : Prop :=
+∀ (X Y OA OB : Type) (P : SemiHonest.Protocol X Y OA OB) (fA : X → Y → OA) (fB : X → Y → OB) (T : ℕ) (ε δ : ℝ),
+  (P.Secure (SemiHonest.evaluation fA fB) T δ → P.Correct Set.univ fA fB δ ∧ P.Private Set.univ fA fB T (2 * δ)) ∧
+    (P.Correct Set.univ fA fB ε → P.Private Set.univ fA fB T δ → P.Secure (SemiHonest.evaluation fA fB) T (ε + δ))
+'SemiHonest.oracle_never_hurts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.OracleNeverHurts : Prop :=
+∀ (X Y OA OB : ℕ → Type) (F : (κ : ℕ) → SemiHonest.Task (X κ) (Y κ) (OA κ) (OB κ)),
+  SemiHonest.PossibleWithoutOracle F → SemiHonest.PossibleWithOracle F
+'SemiHonest.memory_does_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.MemoryDoesNotHelp : Prop :=
+∀ (X Y OA OB : Type) (P : SemiHonest.Memory.Protocol X Y OA OB),
+  ∃ alice bob,
+    let Q :=
+      { Point := P.Point, finitePoint := ⋯, width := P.width, Message := P.Message, finiteMessage := ⋯,
+        messages := P.messages, messages_pos := ⋯, alice := alice, bob := bob };
+    (∀ (k : ℕ), P.QueriesAtMost k → Q.QueriesAtMost k) ∧
+      (∀ (F : SemiHonest.Task X Y OA OB) (T : ℕ) (δ : ℝ), P.Secure F T δ ↔ Q.Secure F T δ) ∧
+        (∃ a b,
+            ∀ (x : X) (y : Y),
+              Q.execute x y =
+                (P.execute x y).map fun e =>
+                  { oracle := e.oracle, transcript := e.transcript, viewA := a e.viewA, viewB := b e.viewB,
+                    outputs := e.outputs }) ∧
+          ∃ a b,
+            ∀ (x : X) (y : Y),
+              P.execute x y =
+                (Q.execute x y).map fun e =>
+                  { oracle := e.oracle, transcript := e.transcript, viewA := a e.viewA, viewB := b e.viewB,
+                    outputs := e.outputs }
+'SemiHonest.interaction_does_not_help' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SemiHonest.InteractionDoesNotHelp : Prop :=
+(∀ (X Y OA OB : Type) (P : SemiHonest.Protocol X Y OA OB) (F : SemiHonest.Task X Y OA OB) (T : ℕ) (δ : ℝ),
+    P.Secure F T δ → SemiHonest.Interactive.Secure P F T δ) ∧
+  ∀ (X Y OA OB : ℕ → Type),
+    (∀ (fA : (κ : ℕ) → X κ → Y κ → OA κ) (fB : (κ : ℕ) → X κ → Y κ → OB κ),
+        SemiHonest.Long X →
+          SemiHonest.Long Y →
+            (SemiHonest.Interactive.PossibleWithOracle fun κ => SemiHonest.evaluation (fA κ) (fB κ)) →
+              SemiHonest.PossibleWithoutOracle fun κ => SemiHonest.evaluation (fA κ) (fB κ)) ∧
+      ∀ (F : (κ : ℕ) → SemiHonest.Task (X κ) (Y κ) (OA κ) (OB κ)),
+        SemiHonest.Short X →
+          SemiHonest.Short Y → SemiHonest.Interactive.PossibleWithOracle F → SemiHonest.PossibleWithoutOracle F

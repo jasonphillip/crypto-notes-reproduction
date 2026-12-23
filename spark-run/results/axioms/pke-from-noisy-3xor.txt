@@ -1,0 +1,109 @@
+# lean exit status 0
+# theorems asked: 13
+'NoisyXor.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.MainTheorem : Prop :=
+∀ (ε μ : ℝ),
+  0 < ε →
+    0 ≤ μ →
+      μ < 1 / 2 →
+        ((∀ (c : ℕ), NoisyXor.SecretIsHard ε μ fun x => x ^ c) →
+            Cryptography.CCAEncryptionExists Cryptography.Polynomially) ∧
+          ∀ (δ : ℝ),
+            0 < δ →
+              (NoisyXor.SecretIsHard ε μ fun n => 2 ^ ⌊↑n ^ δ⌋₊) →
+                Cryptography.CCAEncryptionExists (Cryptography.AtSize fun x => 2 ^ x) ∧
+                  Cryptography.ObfuscationExists (Cryptography.AtSize fun x => 2 ^ x)
+'NoisyXor.quantum_main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.QuantumMainTheorem : Prop :=
+∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+  Shared.Quantum.IsGateSet gates →
+    ∀ (ε μ : ℝ),
+      0 < ε →
+        0 ≤ μ →
+          μ < 1 / 2 →
+            ((∀ (c : ℕ), NoisyXor.SecretIsQuantumHard gates advice ε μ fun x => x ^ c) →
+                Shared.Quantum.PostQuantumCCAEncryptionExists gates advice Cryptography.Polynomially) ∧
+              ∀ (δ : ℝ),
+                0 < δ →
+                  (NoisyXor.SecretIsQuantumHard gates advice ε μ fun n => 2 ^ ⌊↑n ^ δ⌋₊) →
+                    Shared.Quantum.PostQuantumCCAEncryptionExists gates advice (Cryptography.AtSize fun x => 2 ^ x) ∧
+                      Shared.Quantum.QObfuscationExists gates advice (Cryptography.AtSize fun x => 2 ^ x)
+'NoisyXor.coins_remove_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.CoinsRemoveNoise : Prop :=
+∀ (h : ℕ),
+  have coin := fun ξ => bernoulliBit (NoisyXor.chance ξ);
+  NoisyXor.RarelyErrs coin NoisyXor.favorite ((97 / 100) ^ h) ∧ NoisyXor.TossesLookUniform coin
+'NoisyXor.dice_remove_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.DiceRemoveNoise : Prop :=
+∀ (h' q : ℕ), ∃ die dec, NoisyXor.RarelyErrs die dec (1 / 2 ^ q) ∧ NoisyXor.TossesLookUniform die
+'NoisyXor.any_predicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.AnyPredicate : Prop :=
+∀ (hardness : NoisyXor.Hardness) (model : NoisyXor.Positions) (k d : ℕ) (P : NoisyXor.Predicate k),
+  0 < d →
+    (∃ z z', P z ≠ P z') →
+      NoisyXor.PredicateIsHard NoisyXor.Attackers.classical hardness model (fun x => P) (NoisyXor.stretch d)
+          (NoisyXor.tiny k d) →
+        NoisyXor.Attackers.classical.PublicKeysExist hardness
+'NoisyXor.any_predicate_any_attackers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.AnyPredicateAnyAttackers : Prop :=
+∀ (V : NoisyXor.Attackers) (hardness : NoisyXor.Hardness) (model : NoisyXor.Positions) (k d i : ℕ)
+  (P : NoisyXor.Predicate k),
+  0 < d →
+    (∃ z z', P z ≠ P z') →
+      NoisyXor.PredicateIsHard V hardness model (fun x => P) (NoisyXor.stretch d) (NoisyXor.inversePower i) →
+        V.PublicKeysExist hardness
+'NoisyXor.from_one_wayness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.FromOneWayness : Prop :=
+∀ (V : NoisyXor.Attackers) (hardness : NoisyXor.Hardness) (model : NoisyXor.Positions) (k : ℕ)
+  (P : Cryptography.Str k → Complexity.F2), NoisyXor.GoldreichIsOneWay V hardness model P → V.PublicKeysExist hardness
+'NoisyXor.from_noisy_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.FromNoisyOutputs : Prop :=
+∀ (V : NoisyXor.Attackers) (hardness : NoisyXor.Hardness) (model : NoisyXor.Positions) (k i : ℕ)
+  (P : Cryptography.Str k → Complexity.F2) (s μ : ℝ) (rate : ℕ → ℝ),
+  (∃ z z', P z ≠ P z') →
+    1 < s →
+      μ < 1 / 2 →
+        (∀ (u : ℕ), 0 ≤ rate u ∧ rate u ≤ μ) →
+          NoisyXor.PredicateIsHard V hardness model (fun u => NoisyXor.withNoise (rate u) P) (NoisyXor.power s)
+              (NoisyXor.inversePower i) →
+            V.PublicKeysExist hardness
+'NoisyXor.three_xor_in_both_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.ThreeXorInBothModels : Prop :=
+∀ (V : NoisyXor.Attackers) (model : NoisyXor.Positions) (ε μ : ℝ),
+  0 < ε →
+    0 ≤ μ →
+      μ < 1 / 2 →
+        ((∀ (c : ℕ), ∀ᶠ (n : ℕ) in Filter.atTop, V.SecretHidden model ε μ n (n ^ c)) →
+            V.PublicKeysExist NoisyXor.Hardness.polynomial) ∧
+          ∀ (δ : ℝ),
+            0 < δ →
+              (∀ᶠ (n : ℕ) in Filter.atTop, V.SecretHidden model ε μ n (2 ^ ⌊↑n ^ δ⌋₊)) →
+                V.PublicKeysExist NoisyXor.Hardness.subexponential
+'NoisyXor.predicate_gives_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.PredicateGivesParities : Prop :=
+∀ (k d : ℕ) (P : NoisyXor.Predicate k),
+  0 < d →
+    (∃ z z', P z ≠ P z') →
+      ∃ κ μ,
+        ∀ (hardness : NoisyXor.Hardness) (model : NoisyXor.Positions),
+          NoisyXor.PredicateIsHard NoisyXor.Attackers.classical hardness model (fun x => P) (NoisyXor.stretch d)
+              (NoisyXor.tiny k d) →
+            NoisyXor.ParitiesAreHard hardness κ μ (2 * d)
+'NoisyXor.parities_are_weakest' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.ParitiesAreWeakest : Prop :=
+∀ (hardness : NoisyXor.Hardness) (model : NoisyXor.Positions) (k : ℕ) (P : Cryptography.Str k → Complexity.F2),
+  NoisyXor.GoldreichIsOneWay NoisyXor.Attackers.classical hardness model P →
+    ∃ κ μ d, NoisyXor.ParitiesAreHard hardness κ μ d
+'NoisyXor.parities_give_generator_and_hint' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.ParitiesGiveGeneratorAndHint : Prop :=
+∀ (hardness : NoisyXor.Hardness) (κ : ℕ) (μ : ℝ) (d : ℕ),
+  NoisyXor.ParitiesAreHard hardness κ μ d →
+    NoisyXor.NoisyGeneratorsExist NoisyXor.Attackers.classical hardness κ μ (2 * d) ∧
+      NoisyXor.HintIsHard NoisyXor.Attackers.classical hardness
+'NoisyXor.from_noisy_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoisyXor.FromNoisyGenerators : Prop :=
+∀ (V : NoisyXor.Attackers) (hardness : NoisyXor.Hardness) (k d : ℕ) (μ : ℝ),
+  0 < d →
+    0 ≤ μ →
+      μ < 1 / 2 →
+        NoisyXor.NoisyGeneratorsExist V hardness k μ d → NoisyXor.HintIsHard V hardness → V.PublicKeysExist hardness

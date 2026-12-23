@@ -1,0 +1,163 @@
+# 2026-12-23T02:11:04Z  check.py random-oracle-two-party-computation  JOBS=4
+OK SemiHonest.Background.Threshold 3s
+OK SemiHonest.Definitions 3s
+OK SemiHonest.Background.Diagonal 3s
+OK SemiHonest.Background.Tables 4s
+OK SemiHonest.Statements 3s
+OK SemiHonest.Background.Cheap 3s
+OK SemiHonest.Background.Partition 4s
+OK SemiHonest.Short.Weights 4s
+OK SemiHonest.Background.Conversation 4s
+OK SemiHonest.Background.Relabel 3s
+OK SemiHonest.Background.LookAlike 4s
+OK SemiHonest.Short.Mass 4s
+OK SemiHonest.Deterministic.Learner.ProductFormula 4s
+OK SemiHonest.Deterministic.Tests 4s
+OK SemiHonest.NoOracle.Rectangles 4s
+OK SemiHonest.Short.Phase.Rules 3s
+OK SemiHonest.Deterministic.Rehearsal.Rules 4s
+OK SemiHonest.Short.Phase.Steps 4s
+OK SemiHonest.Deterministic.Learner.Light 8s
+OK SemiHonest.Short.Phase.Answers 5s
+OK SemiHonest.Short.State 9s
+OK SemiHonest.Deterministic.Rehearsal.Priced 5s
+OK SemiHonest.Short.Phase.Oracle 4s
+OK SemiHonest.Deterministic.Rehearsal.Goal 3s
+OK SemiHonest.Short.Phase.Pairs 7s
+OK SemiHonest.Deterministic.Learner.Algorithm 8s
+OK SemiHonest.Deterministic.Rehearsal.Stable 8s
+OK SemiHonest.Deterministic.Rehearsal.DecisionLists 4s
+OK SemiHonest.Short.Phase.Counts 4s
+OK SemiHonest.Deterministic.Rehearsal.Setting 4s
+OK SemiHonest.Deterministic.Learner.Independence 7s
+OK SemiHonest.Deterministic.Trees 6s
+OK SemiHonest.Short.Phase.Groups 5s
+OK SemiHonest.Short.Phase.Ending 4s
+OK SemiHonest.Short.Phase.Drift 11s
+OK SemiHonest.Short.Phase.Interference 9s
+OK SemiHonest.Deterministic.Rehearsal.Objections 4s
+OK SemiHonest.Deterministic.Announcing 4s
+OK SemiHonest.Deterministic.ChangingInput 5s
+OK SemiHonest.Short.Phase 5s
+OK SemiHonest.Deterministic.CutAndPaste 4s
+OK SemiHonest.Deterministic.Rehearsal.Distance 6s
+OK SemiHonest.Background.Security 4s
+OK SemiHonest.Short.Eve 5s
+OK SemiHonest.Deterministic.Rehearsable 7s
+OK SemiHonest.Deterministic.Rehearsal.Far 6s
+OK SemiHonest.Short.Real 5s
+OK SemiHonest.Deterministic.Rehearsal.Numbers 7s
+OK SemiHonest.Deterministic.Repetition 6s
+OK SemiHonest.Deterministic.Rehearsal.Combine 7s
+OK SemiHonest.Vote.Task 6s
+OK SemiHonest.Short.Stumble 7s
+OK SemiHonest.Deterministic.Kernel 4s
+OK SemiHonest.Deterministic.Step 5s
+OK SemiHonest.NoOracle.Prefixes 4s
+OK Shared.ProofSystems.Communication.Newman 3s
+OK SemiHonest.Short.Reading 5s
+OK SemiHonest.Vote.Scrambler 4s
+OK SemiHonest.Background.Views 3s
+OK SemiHonest.NoOracle.Rules 3s
+OK SemiHonest.Vote.Protocol 5s
+OK SemiHonest.Short.Good 7s
+OK SemiHonest.Deterministic.Removal 8s
+OK SemiHonest.NoOracle.Perfect 4s
+OK SemiHonest.Interactive.Statements 4s
+OK SemiHonest.Short.Imitation 5s
+OK SemiHonest.Short.NormalForm 6s
+OK SemiHonest.Vote.Simulators 6s
+OK SemiHonest.Decomposable.Perfect 4s
+OK SemiHonest.Short.Translation 4s
+OK SemiHonest.Deterministic.Asymptotics 4s
+OK SemiHonest.Vote.Secrets 4s
+OK SemiHonest.NoOracle.NeverHurts 4s
+OK SemiHonest.Interactive.Basic 5s
+OK SemiHonest.Memory.Statements 5s
+OK SemiHonest.Examples.CycleNoCut 4s
+OK SemiHonest.Short.Parameters 8s
+OK SemiHonest.Decomposable.SmallTables 7s
+OK SemiHonest.Vote.Impossible 6s
+OK SemiHonest.Examples.Counting 5s
+OK SemiHonest.Sanity 6s
+OK SemiHonest.Short 5s
+OK SemiHonest.Deterministic 4s
+OK SemiHonest.Examples.Cycle 9s
+OK SemiHonest.Memory.Replay 5s
+OK SemiHonest.Decomposable.Boolean 5s
+OK SemiHonest.Interactive.Removal 3s
+OK SemiHonest.Examples.Auction 4s
+OK SemiHonest.Vote.Sometimes 7s
+OK SemiHonest 5s
+built 117 of 117 modules
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Cryptography.Definitions.Transcripts 4s
+OK SemiHonest.Definitions 4s
+OK SemiHonest.Memory.Statements 4s
+OK SemiHonest.Interactive.Statements 4s
+OK SemiHonest.Statements 4s
+built 9 of 9 modules
+TRUSTED 4 files, 627 lines
+LIBRARY 5 files, 373 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS SemiHonest.never_if_deterministic : SemiHonest.NeverIfDeterministic (1282 declarations replayed)
+PASS SemiHonest.never_if_short : SemiHonest.NeverIfShort (715 declarations replayed)
+PASS SemiHonest.sometimes : SemiHonest.Sometimes (212 declarations replayed)
+PASS SemiHonest.vote_with_oracle : SemiHonest.VoteWithOracle (18 declarations replayed)
+PASS SemiHonest.vote_without_oracle : SemiHonest.VoteWithoutOracle (0 declarations replayed)
+PASS SemiHonest.common_output : SemiHonest.CommonOutput (6 declarations replayed)
+PASS SemiHonest.different_outputs : SemiHonest.DifferentOutputs (3 declarations replayed)
+PASS SemiHonest.deterministic_asymptotically : SemiHonest.DeterministicAsymptotically (0 declarations replayed)
+PASS SemiHonest.perfect_iff_decomposable : SemiHonest.PerfectIffDecomposable (51 declarations replayed)
+PASS SemiHonest.short_iff_perfect : SemiHonest.ShortIffPerfect (24 declarations replayed)
+PASS SemiHonest.short_iff_decomposable : SemiHonest.ShortIffDecomposable (6 declarations replayed)
+PASS SemiHonest.boolean_iff_xor : SemiHonest.BooleanIffXor (8 declarations replayed)
+PASS SemiHonest.cycle_nearly_private : SemiHonest.CycleNearlyPrivate (91 declarations replayed)
+PASS SemiHonest.auction_by_counting : SemiHonest.AuctionByCounting (34 declarations replayed)
+PASS SemiHonest.auction_impossible : SemiHonest.AuctionImpossible (6 declarations replayed)
+PASS SemiHonest.short_inputs : SemiHonest.ShortInputs (0 declarations replayed)
+PASS SemiHonest.imitation : SemiHonest.Imitation (0 declarations replayed)
+PASS SemiHonest.secure_imitation : SemiHonest.SecureImitation (3 declarations replayed)
+PASS SemiHonest.no_oracle_is_statistical : SemiHonest.NoOracleIsStatistical (2 declarations replayed)
+PASS SemiHonest.coins_do_not_help : SemiHonest.CoinsDoNotHelp (2 declarations replayed)
+PASS SemiHonest.security_is_privacy : SemiHonest.SecurityIsPrivacy (2 declarations replayed)
+PASS SemiHonest.oracle_never_hurts : SemiHonest.OracleNeverHurts (0 declarations replayed)
+PASS SemiHonest.memory_does_not_help : SemiHonest.MemoryDoesNotHelp (78 declarations replayed)
+PASS SemiHonest.interaction_does_not_help : SemiHonest.InteractionDoesNotHelp (6 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.exists_learner [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.cut_and_paste [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.change_input [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.Choice.chosen_rare [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.Choice.chosen_catches [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.Choice.chosen_stable [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.Setting.pr_stops_le [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.Setting.pr_separates_le [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.Setting.distance_adjacent_le [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.Setting.exists_spread [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.exists_partition (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.exists_step [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Deterministic.exists_public_coin [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Short.State.apart_le_real [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Short.Setting.Suit.weight_le_imitation [113 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Short.Phase.Ready.potential_ge [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Short.Setting.risk_le [109 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Short.Setting.Suit.good_ge [111 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SemiHonest.Memory.possibleWithOracle (1 declarations replayed)
+PROOF-ONLY SemiHonest.Interactive.secure_imitation (0 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.padded_queries [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.padded_correct [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.one_query_matters [3 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.deterministic_hypotheses_met [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.short_hypotheses_met [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.no_oblivious_transfer (4 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.common_coin [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.memory_is_used [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SemiHonest.Sanity.long_not_short (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 328b6b4fce1e6cc2 passed

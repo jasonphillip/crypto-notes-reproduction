@@ -1,0 +1,174 @@
+# 2026-12-23T02:09:29Z  check.py pke-from-number-partitioning  JOBS=4
+OK Shared.Quantum.Programs.Register 5s
+OK NumberPartitioning.Definitions.Scheme 5s
+OK NumberPartitioning.Definitions.Coefficients 5s
+OK Shared.Quantum.Circuits.Control 8s
+OK Shared.Quantum.Programs.Wiring 4s
+OK NumberPartitioning.Definitions.Relations 5s
+OK Shared.Quantum.Programs.Padding 3s
+OK NumberPartitioning.Background.Machines.Reals 8s
+OK NumberPartitioning.Background.Calls 6s
+OK NumberPartitioning.Background.Coefficients 4s
+OK NumberPartitioning.Scheme.Circle 4s
+OK NumberPartitioning.Scheme.Basic 6s
+OK NumberPartitioning.Background.Quantum.BlockEncodings 7s
+OK NumberPartitioning.WorstCase.Seminorms 7s
+OK NumberPartitioning.WorstCase.Basic 4s
+OK NumberPartitioning.Solver.Basic 6s
+OK NumberPartitioning.Background.Quantum.Amplification 6s
+OK NumberPartitioning.WorstCase.Scale 6s
+OK NumberPartitioning.Background.Machines.Sampling 6s
+OK NumberPartitioning.Background.Quantum.FewQubits 5s
+OK NumberPartitioning.WorstCase.Differencing 6s
+OK NumberPartitioning.Background.Arithmetic 9s
+OK NumberPartitioning.Background.Quantum.Registers 5s
+OK NumberPartitioning.Background.Machines.Cosines 8s
+OK NumberPartitioning.Scheme.Noise 7s
+OK NumberPartitioning.WorstCase.ValidCoefficients 5s
+OK NumberPartitioning.Background.Quantum.Decoding 5s
+OK NumberPartitioning.Implementation.OneCopy 6s
+OK NumberPartitioning.WorstCase.Hashing 11s
+OK NumberPartitioning.Background.Retry 4s
+OK NumberPartitioning.WorstCase.Sizes 7s
+OK NumberPartitioning.WorstCase.OneRun 4s
+OK NumberPartitioning.Background.Quantum.States 6s
+OK NumberPartitioning.WorstCase.Coordinates 6s
+OK NumberPartitioning.Background.BinarySpaces 5s
+OK NumberPartitioning.Background.Machines.RandomCircuits 3s
+OK NumberPartitioning.Background.Polynomial 4s
+OK NumberPartitioning.WorstCase.Repetition 5s
+OK NumberPartitioning.Implementation.Steps 4s
+OK NumberPartitioning.Definitions.Problems 4s
+OK NumberPartitioning.Background.Comparison 4s
+OK NumberPartitioning.Background.Machines.Primality 7s
+OK NumberPartitioning.Definitions.Encryption 3s
+OK NumberPartitioning.Definitions.BlockReduction 3s
+OK NumberPartitioning.WorstCase.Algorithm 4s
+OK NumberPartitioning.Background.Quantum.Residues 6s
+OK NumberPartitioning.Background.Quantum.ApproximatingGates 5s
+OK NumberPartitioning.Implementation.Cost 5s
+OK NumberPartitioning.Partition.Greedy 5s
+OK NumberPartitioning.Statements 4s
+OK NumberPartitioning.Partition.SignedSums 5s
+OK NumberPartitioning.Background.Quantum.RealAmplitudes 6s
+OK NumberPartitioning.Background.Quantum.NearbyFrequencies 8s
+OK NumberPartitioning.Implementation.Prime 4s
+OK NumberPartitioning.WorstCase.PolynomialTime 9s
+OK NumberPartitioning.Scheme.Range 4s
+OK NumberPartitioning.Background.Quantum.FourierTransform 4s
+OK NumberPartitioning.Parameters.Bias 7s
+OK NumberPartitioning.Background.Digits 3s
+OK NumberPartitioning.Partition.Rounding 3s
+OK NumberPartitioning.Partition.Signs 4s
+OK NumberPartitioning.Background.Quantum.ToffoliHadamard 3s
+OK NumberPartitioning.Implementation 3s
+OK NumberPartitioning.Solver.Waves 3s
+OK NumberPartitioning.Background.Quantum.FourierSampling 3s
+OK NumberPartitioning.Secret.UniformKeys 5s
+OK NumberPartitioning.Background.UniformReals 4s
+OK NumberPartitioning.Scheme.Correctness 5s
+OK NumberPartitioning.Parameters.Choice 7s
+OK NumberPartitioning.Secret.Coefficients 5s
+OK NumberPartitioning.Solver.Halving 6s
+OK NumberPartitioning.Secret.Hybrids 3s
+OK NumberPartitioning.Background.Translation 4s
+OK NumberPartitioning.Partition.Shifting 5s
+OK NumberPartitioning.Background.Lattices.FindingRelations 7s
+OK NumberPartitioning.Implementation.Strings 3s
+OK NumberPartitioning.WorstCase.Circuit 7s
+OK NumberPartitioning.Solver.Pools 5s
+OK NumberPartitioning.Solver.RegevStep 5s
+OK NumberPartitioning.Secret 4s
+OK NumberPartitioning.Partition.Reals 5s
+OK NumberPartitioning.WorstCase.SmallRelations 4s
+OK NumberPartitioning.Partition.CorrectionTerms 5s
+OK NumberPartitioning.Sanity.FewDigits 5s
+OK NumberPartitioning.Security 6s
+OK NumberPartitioning.Sanity.LighterSide 4s
+OK NumberPartitioning.WorstCase 4s
+OK NumberPartitioning.Balancing 6s
+OK NumberPartitioning.Sanity 6s
+OK NumberPartitioning.Partition 8s
+OK NumberPartitioning.Solver 4s
+OK NumberPartitioning.Parameters.Degree 4s
+OK NumberPartitioning.Main 3s
+built 273 of 273 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Math.F2 4s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Complexity.Bits.Binary 4s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Quantum.Definitions.Circuits 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Complexity.Definitions.Promise 3s
+OK Shared.Cryptography.Definitions.Encodings 4s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK NumberPartitioning.Definitions.Coefficients 4s
+OK NumberPartitioning.Definitions.BlockReduction 5s
+OK Shared.Quantum.Definitions.Efficient 5s
+OK NumberPartitioning.Definitions.Scheme 5s
+OK NumberPartitioning.Definitions.Relations 4s
+OK NumberPartitioning.Definitions.Problems 3s
+OK NumberPartitioning.Definitions.Encryption 5s
+OK NumberPartitioning.Statements 3s
+built 27 of 27 modules
+TRUSTED 7 files, 440 lines
+LIBRARY 20 files, 1748 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS NumberPartitioning.encryption_from_partitioning : NumberPartitioning.EncryptionFromPartitioning (3794 declarations replayed)
+PASS NumberPartitioning.encryption_from_weaker_partitioning : NumberPartitioning.EncryptionFromWeakerPartitioning (49 declarations replayed)
+PASS NumberPartitioning.encryption_from_balancing : NumberPartitioning.EncryptionFromBalancing (475 declarations replayed)
+PASS NumberPartitioning.noise_is_a_distribution : NumberPartitioning.NoiseIsADistribution (2 declarations replayed)
+PASS NumberPartitioning.scheme_is_correct : NumberPartitioning.SchemeIsCorrect (4 declarations replayed)
+PASS NumberPartitioning.scheme_is_efficient : NumberPartitioning.SchemeIsEfficient (0 declarations replayed)
+PASS NumberPartitioning.adversary_gives_partition : NumberPartitioning.AdversaryGivesPartition (0 declarations replayed)
+PASS NumberPartitioning.scheme_of_part_a : NumberPartitioning.SchemeOfPartA (0 declarations replayed)
+PASS NumberPartitioning.degree_is_enormous : NumberPartitioning.DegreeIsEnormous (10 declarations replayed)
+PASS NumberPartitioning.scheme_of_part_b : NumberPartitioning.SchemeOfPartB (0 declarations replayed)
+PASS NumberPartitioning.both_schemes_are_efficient : NumberPartitioning.BothSchemesAreEfficient (9 declarations replayed)
+PASS NumberPartitioning.random_lists_suffice : NumberPartitioning.RandomListsSuffice (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.finding_the_secret [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.short_solutions [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.pools [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.halving [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.solver_from_adversary [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.building_the_partition [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.logb_inv_bias_sq_mem (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.parameters_for_part_a (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.parameters_for_part_b [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.WorstCase.exists_sizes [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.WorstCase.differencing_finds_signs [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.WorstCase.one_run_succeeds [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.toffoli_hadamard_suffice [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.few_digits_do_not_partition (13 declarations replayed)
+PROOF-ONLY NumberPartitioning.few_digits_do_not_balance (1 declarations replayed)
+PROOF-ONLY NumberPartitioning.rough_partitions_are_easy (12 declarations replayed)
+PROOF-ONLY NumberPartitioning.rough_balancing_is_easy (4 declarations replayed)
+PROOF-ONLY NumberPartitioning.too_many_bits_are_hard (4 declarations replayed)
+PROOF-ONLY NumberPartitioning.integrable_success [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.balancing_exists (5 declarations replayed)
+PROOF-ONLY NumberPartitioning.numberOf_digits [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NumberPartitioning.norm_is_euclidean (1 declarations replayed)
+PROOF-ONLY NumberPartitioning.shortest_vector_exists (1 declarations replayed)
+PROOF-ONLY NumberPartitioning.IsNearlyShortest.one_le (1 declarations replayed)
+PROOF-ONLY NumberPartitioning.solver_exists (6 declarations replayed)
+PROOF-ONLY NumberPartitioning.sending_the_bit_is_broken (1 declarations replayed)
+PROOF-ONLY NumberPartitioning.ignoring_the_bit_is_wrong (4 declarations replayed)
+PROOF-ONLY NumberPartitioning.PostQuantumEncryptionExists.encryptionExists (10 declarations replayed)
+PROOF-ONLY NumberPartitioning.PostQuantumEncryptionExists.polynomially (2 declarations replayed)
+PROOF-ONLY NumberPartitioning.scheme_is_a_rounding (1 declarations replayed)
+PROOF-ONLY NumberPartitioning.range_is_not_empty (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3d6a001ff60371b8 passed

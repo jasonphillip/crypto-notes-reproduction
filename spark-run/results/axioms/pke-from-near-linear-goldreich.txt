@@ -1,0 +1,22 @@
+# lean exit status 0
+# theorems asked: 4
+'NearLinearGoldreich.headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NearLinearGoldreich.Headline : Prop :=
+∃ ξ > 0, NearLinearGoldreich.StretchSuffices fun n => 1 / Real.logb 2 ↑n ^ ξ
+'NearLinearGoldreich.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NearLinearGoldreich.MainTheorem : Prop :=
+∃ ξ > 0,
+  ∃ p s c E,
+    Cryptography.Encryption.IsEfficient E ∧
+      (∀ᶠ (t : ℕ) in Filter.atTop, (E t).HasSize t) ∧
+        (NearLinearGoldreich.LocalFunctionAssumption ξ ∨ NearLinearGoldreich.SparseLpnAssumption ξ →
+          NearLinearGoldreich.QuasiPolynomially fun t S δ => (E t).CorrectForMostKeys δ ∧ (E t).CCA S δ)
+'NearLinearGoldreich.less_than_polynomial_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NearLinearGoldreich.LessThanPolynomialStretch : Prop :=
+∀ ξ > 0,
+  ∃ m,
+    NearLinearGoldreich.HasStretch (fun n => 1 / Real.logb 2 ↑n ^ ξ) m ∧
+      ∀ σ > 1, ∀ᶠ (n : ℕ) in Filter.atTop, ↑(m n) ≤ ↑n ^ σ
+'NearLinearGoldreich.explicit_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NearLinearGoldreich.ExplicitCase : Prop :=
+∀ (j : ℕ), NearLinearGoldreich.StretchSuffices fun n => 1 / Real.logb 2 (Real.logb 2 ↑n) ^ j

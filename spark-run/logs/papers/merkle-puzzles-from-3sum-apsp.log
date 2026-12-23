@@ -1,0 +1,157 @@
+# 2026-12-23T02:10:02Z  check.py merkle-puzzles-from-3sum-apsp  JOBS=4
+OK MerklePuzzles.Merkle.Planting 3s
+OK MerklePuzzles.Definitions.Security 5s
+OK MerklePuzzles.Merkle.Preimages 6s
+OK MerklePuzzles.Merkle.Independence 7s
+OK MerklePuzzles.Graphs.Cuts.Splitting 5s
+OK MerklePuzzles.Definitions.Construction.Merkle 4s
+OK MerklePuzzles.Merkle.ManyValues 4s
+OK MerklePuzzles.Definitions.Construction.Implements 4s
+OK MerklePuzzles.Graphs.Cuts.Scaling 6s
+OK MerklePuzzles.Merkle.Binary 4s
+OK MerklePuzzles.Merkle.Batches 5s
+OK MerklePuzzles.Merkle.GoldreichLevin 6s
+OK MerklePuzzles.Models.BothModels 4s
+OK MerklePuzzles.Definitions.Construction 4s
+OK MerklePuzzles.Merkle.Run 4s
+OK MerklePuzzles.Merkle.Parities 5s
+OK MerklePuzzles.Models.Codes 5s
+OK MerklePuzzles.Graphs.Cuts.Moduli 6s
+OK MerklePuzzles.Graphs.Cuts.Numerals 7s
+OK MerklePuzzles.Merkle.PartyCosts 6s
+OK MerklePuzzles.Models.SamplingError 4s
+OK MerklePuzzles.Statements 5s
+OK MerklePuzzles.Graphs.Cuts.Encoding 6s
+OK MerklePuzzles.Merkle.ReductionCosts 5s
+OK MerklePuzzles.Models.Messages 4s
+OK Shared.Complexity.Math.Log2 4s
+OK MerklePuzzles.Graphs.CliqueCount 10s
+OK MerklePuzzles.Merkle 8s
+OK MerklePuzzles.Graphs.Cuts.Reduction 7s
+OK MerklePuzzles.Models.KeyExchange 9s
+OK MerklePuzzles.Models.OneWayFunction 5s
+OK MerklePuzzles.Merkle.BruteForce 5s
+OK MerklePuzzles.Setting 5s
+OK Shared.Complexity.Circuit.MajoritySize 5s
+OK MerklePuzzles.Graphs.Cuts.Output 4s
+OK MerklePuzzles.Graphs.Cliques 7s
+OK MerklePuzzles.Graphs.Cuts 5s
+OK MerklePuzzles.Graphs.WithoutCoins 6s
+OK MerklePuzzles.Gap 7s
+OK MerklePuzzles.Weakening 4s
+OK MerklePuzzles.Sums 6s
+OK MerklePuzzles.Graphs.Paths 5s
+OK MerklePuzzles.Balance 5s
+OK MerklePuzzles.Sanity.MustRead 3s
+OK MerklePuzzles.Sanity.Faithful 3s
+OK MerklePuzzles.Sanity.Ranges 6s
+OK MerklePuzzles.Theorems.Graphs 6s
+OK MerklePuzzles.Theorems.Sums 4s
+OK MerklePuzzles.Sanity.CanCompute 7s
+OK MerklePuzzles.Theorems.Introduction 5s
+OK MerklePuzzles.Sanity.CanFail 6s
+OK MerklePuzzles.Sanity.Graphs 5s
+OK MerklePuzzles.Main 4s
+built 228 of 228 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Probability.Definitions 7s
+OK MerklePuzzles.Definitions.Construction.Numbering 5s
+OK MerklePuzzles.Definitions.Construction.Parameters 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.PolyTime 6s
+OK Shared.Complexity.Definitions.WordMachine 4s
+OK MerklePuzzles.Definitions.Construction.Function 3s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.LinearAlgebra.Definitions.Tensors 5s
+OK MerklePuzzles.Definitions.Algorithms 5s
+OK MerklePuzzles.Definitions.Problems 4s
+OK MerklePuzzles.Definitions.Security 3s
+OK MerklePuzzles.Definitions.Construction.Implements 5s
+OK MerklePuzzles.Definitions.Construction.Merkle 5s
+OK MerklePuzzles.Definitions.Construction 4s
+OK MerklePuzzles.Statements 3s
+built 21 of 21 modules
+TRUSTED 10 files, 733 lines
+LIBRARY 11 files, 941 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS MerklePuzzles.headline : MerklePuzzles.Headline (3539 declarations replayed)
+PASS MerklePuzzles.from_threeSum : MerklePuzzles.FromThreeSum (14 declarations replayed)
+PASS MerklePuzzles.from_threeXor : MerklePuzzles.FromThreeXor (2 declarations replayed)
+PASS MerklePuzzles.from_shortestPaths : MerklePuzzles.FromShortestPaths (308 declarations replayed)
+PASS MerklePuzzles.from_cliques : MerklePuzzles.FromCliques (9 declarations replayed)
+PASS MerklePuzzles.from_cuts : MerklePuzzles.FromCuts (212 declarations replayed)
+PASS MerklePuzzles.from_cuts_without_coins : MerklePuzzles.FromCutsWithoutCoins (61 declarations replayed)
+PASS MerklePuzzles.polynomial_gap : MerklePuzzles.PolynomialGap (7 declarations replayed)
+PASS MerklePuzzles.table_of_exponents : MerklePuzzles.TableOfExponents (4 declarations replayed)
+PASS MerklePuzzles.gap_from_cliques_and_cuts : MerklePuzzles.GapFromCliquesAndCuts (2 declarations replayed)
+PASS MerklePuzzles.merkle_from_sums : MerklePuzzles.MerkleFromSums (0 declarations replayed)
+PASS MerklePuzzles.merkle_from_shortestPaths : MerklePuzzles.MerkleFromShortestPaths (5 declarations replayed)
+PASS MerklePuzzles.merkle_at_every_exponent : MerklePuzzles.MerkleAtEveryExponent (2 declarations replayed)
+PASS MerklePuzzles.headline_for_paths : MerklePuzzles.HeadlineForPaths (3 declarations replayed)
+PASS MerklePuzzles.exhaustive_search : MerklePuzzles.ExhaustiveSearch (19 declarations replayed)
+PROOF-ONLY MerklePuzzles.SecureUnder.at_all_large_lengths (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.SecureUnder.infinitely_often (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.BrokenAt.of_implements [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY MerklePuzzles.threeSum_needs_size (16 declarations replayed)
+PROOF-ONLY MerklePuzzles.threeSum_needs_time (9 declarations replayed)
+PROOF-ONLY MerklePuzzles.threeSum_hard_below_one (4 declarations replayed)
+PROOF-ONLY MerklePuzzles.threeSum_textbook (15 declarations replayed)
+PROOF-ONLY MerklePuzzles.threeXor_textbook (16 declarations replayed)
+PROOF-ONLY MerklePuzzles.inTheClear_broken [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY MerklePuzzles.inTheClear_insecure [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_bool [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_prod [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_array [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_option [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_bounded [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_fin [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_residue [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_table [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.faithful_messages [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.omega_range (10 declarations replayed)
+PROOF-ONLY MerklePuzzles.sums_have_gap (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.triangles_have_gap (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.cliques_have_gap (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.triangleProblems_textbook (18 declarations replayed)
+PROOF-ONLY MerklePuzzles.zeroWeightClique_textbook (2 declarations replayed)
+PROOF-ONLY MerklePuzzles.cutProblems_textbook (2 declarations replayed)
+PROOF-ONLY MerklePuzzles.shortestPaths_unique (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.shortestPaths_example [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY MerklePuzzles.shortestPaths_hard_below_two (4 declarations replayed)
+PROOF-ONLY MerklePuzzles.BrokenAt.fails_both_parts (1 declarations replayed)
+PROOF-ONLY MerklePuzzles.merkle_works_without_gap (2 declarations replayed)
+PROOF-ONLY MerklePuzzles.silent_advantage [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerklePuzzles.silent_fails [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MerklePuzzles.identity_not_oneWay (3 declarations replayed)
+PROOF-ONLY MerklePuzzles.InTime.length_le (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Works.messages_short (3 declarations replayed)
+PROOF-ONLY MerklePuzzles.Suitable.invertible_of_eavesdropper [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Hypergraph.listing_complete [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Invertible.lists [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Hypergraph.never_cleared [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Lists.decide [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Sums.fast_candidates [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Lists.threeSum [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Lists.cliqueBlocks [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.triangles_solvable [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.cuts_solvable [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.secureUnder_of_reduction [133 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Fast.tally [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Merkle.goldreich_levin [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.sum_eq_iff_exists_carries [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Suitable.invertible_of_attacker [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Hypergraph.almostInjective [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Hypergraph.resampling [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Lists.computes_vectors [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Sums.fast_count_zeros [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.Lists.computes_table [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MerklePuzzles.gap_of_cliques [60 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main ce11317a242ed4a5 passed

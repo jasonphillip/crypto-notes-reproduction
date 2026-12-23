@@ -1,0 +1,84 @@
+# lean exit status 0
+# theorems asked: 11
+'BeyondAlekhnovich.encryption_from_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.EncryptionFromLPN : Prop :=
+∀ δ > 0,
+  BeyondAlekhnovich.LPN δ →
+    ∃ p s c E,
+      Cryptography.Encryption.IsEfficient E ∧
+        (∀ (n : ℕ), (E n).Correct 0) ∧ Cryptography.Polynomially fun n => (E n).CPA
+'BeyondAlekhnovich.always_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.AlwaysCorrect : Prop :=
+∀ (J N : ℕ) (D : Law (Fin (J + 1) → BeyondAlekhnovich.Mat N)),
+  (∀ E ∈ D.support, ∃ u v, BeyondAlekhnovich.IsBorderNoise u v E ∧ 4 * (u + v) < N) →
+    (BeyondAlekhnovich.scheme J N D).Correct 0
+'BeyondAlekhnovich.secure_if_noise_hides' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.SecureIfNoiseHides : Prop :=
+∀ (J N : ℕ → ℕ) (D : (n : ℕ) → Law (Fin (J n + 1) → BeyondAlekhnovich.Mat (N n))),
+  Shared.PolyBounded J →
+    Shared.PolyBounded N →
+      (Cryptography.Polynomially fun n => BeyondAlekhnovich.HidesSecret (D n) (J n)) →
+        Cryptography.Polynomially fun n => (BeyondAlekhnovich.scheme (J n) (N n) (D n)).CPA
+'BeyondAlekhnovich.uniform_scheme_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.UniformSchemeCorrect : Prop :=
+∀ (J N : ℕ), 0 < N → (BeyondAlekhnovich.uniformScheme J N).Correct 0
+'BeyondAlekhnovich.uniform_scheme_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.UniformSchemeEfficient : Prop :=
+∀ (J N : ℕ → ℕ),
+  Complexity.PolyTime J →
+    Complexity.PolyTime N → Cryptography.Encryption.IsEfficient fun n => BeyondAlekhnovich.uniformScheme (J n) (N n)
+'BeyondAlekhnovich.one_arm_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.OneArmFails : Prop :=
+∀ (J N u : ℕ → ℕ),
+  Complexity.PolyTime J →
+    Complexity.PolyTime N →
+      Complexity.PolyTime u →
+        ∃ attack,
+          Cryptography.Efficient attack ∧
+            ∀ (n : ℕ) (D : Law (Fin (J n + 1) → BeyondAlekhnovich.Mat (N n))),
+              (∀ E ∈ D.support, BeyondAlekhnovich.IsBorderNoise (u n) 0 E) →
+                ((BeyondAlekhnovich.scheme (J n) (N n) D).gen.pr fun x =>
+                    match x with
+                    | (pk, sk) => attack n pk ≠ sk) ≤
+                  2 ^ ((J n + 1) * (u n + 1)) / 2 ^ (J n * N n)
+'BeyondAlekhnovich.border_noise_hides' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.BorderNoiseHides : Prop :=
+∀ δ > 0,
+  BeyondAlekhnovich.LPN δ →
+    ∀ (θ : ℕ),
+      ∃ a,
+        ∀ (d : ℕ),
+          ∀ᶠ (m : ℕ) in Filter.atTop,
+            Cryptography.Polynomially fun n =>
+              BeyondAlekhnovich.HidesSecret (BeyondAlekhnovich.uniformBorder (n ^ d) (n ^ (m + θ)) (n ^ m) (n ^ m))
+                (n ^ a)
+'BeyondAlekhnovich.secure_at_some_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.SecureAtSomeSize : Prop :=
+∀ δ > 0,
+  BeyondAlekhnovich.LPN δ →
+    ∃ a m, Cryptography.Polynomially fun n => (BeyondAlekhnovich.uniformScheme (n ^ a) (n ^ m)).CPA
+'BeyondAlekhnovich.square_scheme_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.SquareSchemeSecure : Prop :=
+∀ δ > 0, BeyondAlekhnovich.LPN δ → Cryptography.Polynomially fun N => (BeyondAlekhnovich.uniformScheme N N).CPA
+'BeyondAlekhnovich.minrank_from_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.MinRankFromLPN : Prop :=
+∀ δ > 0,
+  BeyondAlekhnovich.LPN δ →
+    ∀ (x y : ℝ),
+      0 < x →
+        0 < y →
+          y < 1 →
+            2 < x + 2 * y →
+              Cryptography.Polynomially fun N =>
+                BeyondAlekhnovich.HidesSecret (BeyondAlekhnovich.uniformLowRank N ⌈↑N ^ y⌉₊) ⌈↑N ^ x⌉₊
+'BeyondAlekhnovich.search_minrank_from_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BeyondAlekhnovich.SearchMinRankFromLPN : Prop :=
+∀ δ > 0,
+  BeyondAlekhnovich.LPN δ →
+    ∀ (x y : ℝ),
+      0 < x →
+        0 < y →
+          y < 1 →
+            2 < x + 2 * y →
+              Cryptography.Polynomially fun N =>
+                BeyondAlekhnovich.SecretIsHardToFind (BeyondAlekhnovich.uniformLowRank N ⌈↑N ^ y⌉₊) ⌈↑N ^ x⌉₊

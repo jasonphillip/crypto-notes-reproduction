@@ -1,0 +1,182 @@
+# 2026-12-23T02:09:22Z  check.py sat-time-space-lower-bound  JOBS=4
+OK SatTimeSpace.Definitions.RAM 3s
+OK SatTimeSpace.Background.Programs 3s
+OK SatTimeSpace.Slowdown.BinarySearch 3s
+OK SatTimeSpace.LocalReduction.RoutingNetwork.Routing 5s
+OK SatTimeSpace.Definitions.OtherModels 3s
+OK SatTimeSpace.Background.Sizes 3s
+OK SatTimeSpace.Background.PolynomialTime.Tactic 3s
+OK SatTimeSpace.LocalReduction.Constraints 3s
+OK SatTimeSpace.Background.Bounds 4s
+OK SatTimeSpace.Background.PolynomialTime.Schoolbook 4s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.ProgramTable 5s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.System 3s
+OK SatTimeSpace.Background.PolynomialTime.Closure 4s
+OK SatTimeSpace.Background.Rows 4s
+OK SatTimeSpace.LocalReduction.RecordsAsClauses.Words 4s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.Conditions 3s
+OK SatTimeSpace.Background.PolynomialTime.Loops 3s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.Preorder 4s
+OK SatTimeSpace.Background.Nondeterminism.Paths 4s
+OK SatTimeSpace.Background.PolynomialTime.Arithmetic 3s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.Equations 7s
+OK SatTimeSpace.LocalReduction.RecordsAsClauses.Rules 3s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.Completeness 5s
+OK SatTimeSpace.Background.PolynomialTime.SmallNumbers 3s
+OK SatTimeSpace.Background.Nondeterminism.Subroutines 3s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.Soundness 4s
+OK SatTimeSpace.Background.PolynomialTime.Decoding 3s
+OK SatTimeSpace.Slowdown.Hypothesis 5s
+OK SatTimeSpace.Definitions.Formulas 5s
+OK SatTimeSpace.Definitions.Exponents 5s
+OK SatTimeSpace.LocalReduction.PathsAsRecords.Input 4s
+OK SatTimeSpace.LocalReduction.RoutingNetwork.Clauses 5s
+OK SatTimeSpace.Background.PolynomialTime.Arrays 4s
+OK SatTimeSpace.LocalReduction.RecordsAsClauses.Formula 5s
+OK SatTimeSpace.Slowdown.SearchMachine 4s
+OK SatTimeSpace.SpeedupAndBatches.ThreeProperties 4s
+OK SatTimeSpace.Background.Nondeterminism 5s
+OK SatTimeSpace.Definitions.Classes 4s
+OK SatTimeSpace.LocalReduction 6s
+OK SatTimeSpace.HidingTheInput.Constructions 4s
+OK SatTimeSpace.SpeedupAndBatches.Lists 3s
+OK SatTimeSpace.Definitions.HiddenBits 5s
+OK SatTimeSpace.Slowdown.Formulas 5s
+OK SatTimeSpace.Definitions 3s
+OK SatTimeSpace.SpeedupAndBatches.Diagonalization 5s
+OK SatTimeSpace.HidingTheInput.Composition.Segments 5s
+OK SatTimeSpace.Slowdown 4s
+OK SatTimeSpace.HidingTheInput.Restriction.UnionBound 5s
+OK SatTimeSpace.HidingTheInput.Restriction.Family 6s
+OK SatTimeSpace.Models.SmallSpace 6s
+OK SatTimeSpace.Programs.Language 3s
+OK SatTimeSpace.Statements 4s
+OK SatTimeSpace.SpeedupAndBatches 4s
+OK SatTimeSpace.HidingTheInput.Composition.Intervals 3s
+OK SatTimeSpace.FullExponent.Joining 4s
+OK SatTimeSpace.HidingTheInput.Restriction.Runs 5s
+OK SatTimeSpace.HidingTheInput.Composition.Replay 5s
+OK SatTimeSpace.Constants 7s
+OK SatTimeSpace.Optimality.Rules 5s
+OK SatTimeSpace.HidingTheInput.Composition.Or 5s
+OK SatTimeSpace.Models.Memory 5s
+OK SatTimeSpace.Programs.Compiler 6s
+OK SatTimeSpace.Programs.Dimacs 8s
+OK SatTimeSpace.FullExponent.Concatenation 6s
+OK SatTimeSpace.Models.Simulable 4s
+OK SatTimeSpace.Optimality.CriticalValues 5s
+OK SatTimeSpace.HidingTheInput 6s
+OK SatTimeSpace.Models.WordRAM 5s
+OK SatTimeSpace.Loop.Thresholds 7s
+OK SatTimeSpace.Loop.BestExponents 5s
+OK SatTimeSpace.FullExponent.FasterBatches 5s
+OK SatTimeSpace.Programs.OtherExamples 5s
+OK SatTimeSpace.Models.RAM 6s
+OK SatTimeSpace.Optimality.Nonexistence 7s
+OK SatTimeSpace.Loop 8s
+OK SatTimeSpace.FullExponent.Improvements 5s
+OK SatTimeSpace.Encodings.LocalEncoding 6s
+OK SatTimeSpace.Programs.RAMExamples 4s
+OK SatTimeSpace.FullExponent.Conditions 6s
+OK SatTimeSpace.Programs.Evaluator 12s
+OK SatTimeSpace.Encodings.LocalText 3s
+OK SatTimeSpace.Models.Bounds 4s
+OK SatTimeSpace.Encodings.Formats 8s
+OK SatTimeSpace.Encodings.DistinctVariables 6s
+OK SatTimeSpace.FullExponent.LessTime 4s
+OK SatTimeSpace.Optimality.Existence 4s
+OK SatTimeSpace.Encodings.FixedWidth 5s
+OK SatTimeSpace.FullExponent.ThreeSteps 8s
+OK SatTimeSpace.Optimality.AlternationTrading 5s
+OK SatTimeSpace.Models.NoProcess 4s
+OK SatTimeSpace.Models.TuringMachine 8s
+OK SatTimeSpace.Models.SimulatedByRAM 5s
+OK SatTimeSpace.Programs.Search 4s
+OK SatTimeSpace.Encodings 4s
+OK SatTimeSpace.Programs.WordSimulation 22s
+OK SatTimeSpace.Programs.Verifier 16s
+OK SatTimeSpace.HidingTheInput.Restriction.ShortSeeds 7s
+OK SatTimeSpace.FullExponent 4s
+OK SatTimeSpace.Models 4s
+OK SatTimeSpace.Models.Reductions 6s
+OK SatTimeSpace.Optimality 7s
+OK SatTimeSpace.Models.LogCostRAM 7s
+OK SatTimeSpace.HidingTheInput.Restriction 4s
+OK SatTimeSpace.Programs.Counting 8s
+OK SatTimeSpace.FirstExponent 7s
+OK SatTimeSpace.Programs 9s
+OK SatTimeSpace.Main 4s
+OK SatTimeSpace.Sanity 7s
+built 125 of 125 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK SatTimeSpace.Definitions.RAM 4s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK SatTimeSpace.Definitions.Exponents 5s
+OK SatTimeSpace.Definitions.HiddenBits 5s
+OK SatTimeSpace.Definitions.Formulas 4s
+OK SatTimeSpace.Definitions.Classes 3s
+OK SatTimeSpace.Definitions.OtherModels 4s
+OK SatTimeSpace.Definitions 3s
+OK SatTimeSpace.Statements 2s
+built 12 of 12 modules
+TRUSTED 8 files, 703 lines
+LIBRARY 4 files, 214 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS SatTimeSpace.main_theorem : SatTimeSpace.MainTheorem (1957 declarations replayed)
+PASS SatTimeSpace.headline : SatTimeSpace.Headline (17 declarations replayed)
+PASS SatTimeSpace.values : SatTimeSpace.Values (0 declarations replayed)
+PASS SatTimeSpace.other_models : SatTimeSpace.OtherModels (244 declarations replayed)
+PASS SatTimeSpace.other_problems : SatTimeSpace.OtherProblems (21 declarations replayed)
+PASS SatTimeSpace.class_separation : SatTimeSpace.ClassSeparation (329 declarations replayed)
+PASS SatTimeSpace.restriction_lemma : SatTimeSpace.RestrictionLemma (9 declarations replayed)
+PASS SatTimeSpace.short_seeds : SatTimeSpace.ShortSeeds (20 declarations replayed)
+PASS SatTimeSpace.limits_of_the_loop : SatTimeSpace.LimitsOfTheLoop (39 declarations replayed)
+PASS SatTimeSpace.first_bound : SatTimeSpace.FirstBound (7 declarations replayed)
+PASS SatTimeSpace.limit_of_the_rules : SatTimeSpace.LimitOfTheRules (95 declarations replayed)
+PASS SatTimeSpace.limit_of_alternation_trading : SatTimeSpace.LimitOfAlternationTrading (24 declarations replayed)
+PASS SatTimeSpace.dimacs_example : SatTimeSpace.DimacsExample (3 declarations replayed)
+PASS SatTimeSpace.solvable_at_all : SatTimeSpace.SolvableAtAll (53 declarations replayed)
+PASS SatTimeSpace.fixed_width_well_posed : SatTimeSpace.FixedWidthWellPosed (13 declarations replayed)
+PASS SatTimeSpace.ram_has_random_access : SatTimeSpace.RAMHasRandomAccess (76 declarations replayed)
+PASS SatTimeSpace.tm_has_random_access : SatTimeSpace.TMHasRandomAccess (22 declarations replayed)
+PASS SatTimeSpace.word_ram_has_random_access : SatTimeSpace.WordRAMHasRandomAccess (25 declarations replayed)
+PASS SatTimeSpace.log_cost_is_comparable : SatTimeSpace.LogCostIsComparable (9 declarations replayed)
+PASS SatTimeSpace.reduction_example : SatTimeSpace.ReductionExample (17 declarations replayed)
+PROOF-ONLY SatTimeSpace.RAM.simulatedByRAM (1 declarations replayed)
+PROOF-ONLY SatTimeSpace.RuleSystem.State.Valid.subdivision [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.RuleSystem.State.Valid.inputRemoval [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.RuleSystem.State.Valid.slowdown_first [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.RuleSystem.State.Valid.slowdown_second [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.threshold_c₀ [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.threshold_cHidden [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.threshold_c₁ [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.threshold_cStar [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.local_reduction [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.refuted_of_speedup [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.Hiding.hiddenPosition_pt [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.HiddenBits.few_bad_seeds [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.Algorithm.improvements [85 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.RuleSystem.improvements [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.sat_in_ntime (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.no_faster_verification (2 declarations replayed)
+PROOF-ONLY SatTimeSpace.RAM.answers_mono (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.TM.run_halted (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.Programs.answer_unique (0 declarations replayed)
+PROOF-ONLY SatTimeSpace.Programs.tm_counts_and_jumps (78 declarations replayed)
+PROOF-ONLY SatTimeSpace.Programs.word_ram_simulates (101 declarations replayed)
+PROOF-ONLY SatTimeSpace.Programs.word_ram_palindromes (7 declarations replayed)
+PROOF-ONLY SatTimeSpace.not_lowerBound_oracle [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY SatTimeSpace.not_simulatedByRAM_oracle [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SatTimeSpace.not_reducesLocally_palindromes (2 declarations replayed)
+PROOF-ONLY SatTimeSpace.palindromes_mem_dtisp (1 declarations replayed)
+PROOF-ONLY SatTimeSpace.ntime_countable (22 declarations replayed)
+PROOF-ONLY SatTimeSpace.zeros_not_mem_ntime (8 declarations replayed)
+PROOF-ONLY SatTimeSpace.ambiguous_format (2 declarations replayed)
+PROOF-ONLY SatTimeSpace.not_independent_constant (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main fc13e9cfbc3bb76e passed

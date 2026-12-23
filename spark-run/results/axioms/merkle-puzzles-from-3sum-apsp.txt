@@ -1,0 +1,236 @@
+# lean exit status 0
+# theorems asked: 15
+'MerklePuzzles.headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.Headline : Prop :=
+have M := fun N => ↑N ^ 0.2971;
+∃ protocol,
+  MerklePuzzles.Implements id protocol (MerklePuzzles.sumProtocol 0.297) ∧
+    MerklePuzzles.Works id protocol M ∧
+      ∃ x > 0,
+        (∃ c,
+            ∀ (A : (N : ℕ) → (MerklePuzzles.threeSum c N).Input → Law (MerklePuzzles.threeSum c N).Output),
+              (MerklePuzzles.InTime id A fun x => ↑x ^ 1.9) →
+                ∀ᶠ (N : ℕ) in Filter.atTop, ¬(MerklePuzzles.threeSum c N).SolvedBy (A N)) →
+          ∀
+            (eve :
+              (N : ℕ) →
+                MerklePuzzles.Merkle.AliceMessage
+                      (MerklePuzzles.Table (Fin 3)
+                        (Fin (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N) (MerklePuzzles.approxPow N 0.297)) →
+                          ZMod (MerklePuzzles.fieldFor N))
+                        (MerklePuzzles.Entry (ZMod (MerklePuzzles.fieldFor N))
+                          (MerklePuzzles.digitCount 2 N * MerklePuzzles.digitCount 2 N)
+                          (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                            ((MerklePuzzles.digitCount 2 N * MerklePuzzles.digitCount 2 N) ^ 2 *
+                              MerklePuzzles.count
+                                ((Fin
+                                      (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                        (MerklePuzzles.approxPow N 0.297)) →
+                                    ZMod (MerklePuzzles.fieldFor N)) ×
+                                  (Fin
+                                      (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                        (MerklePuzzles.approxPow N 0.297)) →
+                                    ZMod (MerklePuzzles.fieldFor N)))))))
+                      (Fin
+                          (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                            ((MerklePuzzles.digitCount 2 N * MerklePuzzles.digitCount 2 N) ^ 2 *
+                              MerklePuzzles.count
+                                ((Fin
+                                      (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                        (MerklePuzzles.approxPow N 0.297)) →
+                                    ZMod (MerklePuzzles.fieldFor N)) ×
+                                  (Fin
+                                      (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                        (MerklePuzzles.approxPow N 0.297)) →
+                                    ZMod (MerklePuzzles.fieldFor N))))) →
+                        ZMod (MerklePuzzles.fieldFor N))
+                      (MerklePuzzles.approxSqrt
+                        (MerklePuzzles.count
+                          ((Fin
+                                (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                  (MerklePuzzles.approxPow N 0.297)) →
+                              ZMod (MerklePuzzles.fieldFor N)) ×
+                            (Fin
+                                (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                  (MerklePuzzles.approxPow N 0.297)) →
+                              ZMod (MerklePuzzles.fieldFor N)))))
+                      (MerklePuzzles.digitCount 2 N * MerklePuzzles.digitCount 2 N) ×
+                    MerklePuzzles.Merkle.BobMessage
+                      ((Fin (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N) (MerklePuzzles.approxPow N 0.297)) →
+                          ZMod (MerklePuzzles.fieldFor N)) ×
+                        (Fin (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N) (MerklePuzzles.approxPow N 0.297)) →
+                          ZMod (MerklePuzzles.fieldFor N)))
+                      (MerklePuzzles.approxSqrt
+                        (MerklePuzzles.count
+                          ((Fin
+                                (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                  (MerklePuzzles.approxPow N 0.297)) →
+                              ZMod (MerklePuzzles.fieldFor N)) ×
+                            (Fin
+                                (MerklePuzzles.digitCount (MerklePuzzles.fieldFor N)
+                                  (MerklePuzzles.approxPow N 0.297)) →
+                              ZMod (MerklePuzzles.fieldFor N)))))
+                      (MerklePuzzles.digitCount 2 N * MerklePuzzles.digitCount 2 N) →
+                  Law Bool),
+            (MerklePuzzles.InTime id eve fun x => M x ^ 1.66) →
+              ∀ᶠ (N : ℕ) in Filter.atTop, (protocol N).advantage (eve N) < M N ^ (-x)
+'MerklePuzzles.from_threeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.FromThreeSum : Prop :=
+∀ (τ E : ℝ),
+  7 / 4 < τ →
+    τ < 2 →
+      1 ≤ E →
+        E < MerklePuzzles.sumExponent τ →
+          MerklePuzzles.GivesKeyExchange id (Set.range MerklePuzzles.threeSum) τ E ∧
+            MerklePuzzles.GivesOneWayFunction id (Set.range MerklePuzzles.threeSum) τ E
+'MerklePuzzles.from_threeXor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.FromThreeXor : Prop :=
+∀ (τ E : ℝ),
+  7 / 4 < τ →
+    τ < 2 →
+      1 ≤ E →
+        E < MerklePuzzles.sumExponent τ →
+          MerklePuzzles.GivesKeyExchange id (Set.range MerklePuzzles.threeXor) τ E ∧
+            MerklePuzzles.GivesOneWayFunction id (Set.range MerklePuzzles.threeXor) τ E
+'MerklePuzzles.from_shortestPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.FromShortestPaths : Prop :=
+∀ (τ E : ℝ),
+  (18 - 2 * MerklePuzzles.ω) / (7 - MerklePuzzles.ω) < τ →
+    τ < 3 →
+      1 ≤ E →
+        E < MerklePuzzles.triangleExponent τ →
+          MerklePuzzles.GivesKeyExchange id MerklePuzzles.triangleProblems τ E ∧
+            MerklePuzzles.GivesOneWayFunction id MerklePuzzles.triangleProblems τ E
+'MerklePuzzles.from_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.FromCliques : Prop :=
+∀ (k : ℕ) (γ E : ℝ),
+  6 ≤ k →
+    3 ∣ k →
+      (12 - MerklePuzzles.ω) / (15 - 2 * MerklePuzzles.ω) < γ →
+        γ < 1 →
+          1 ≤ E →
+            E < MerklePuzzles.cliqueExponent γ →
+              MerklePuzzles.GivesKeyExchange id (Set.range (MerklePuzzles.zeroWeightClique k)) (γ * ↑k) E
+'MerklePuzzles.from_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.FromCuts : Prop :=
+∀ (γ E : ℝ),
+  (12 - MerklePuzzles.ω) / (15 - 2 * MerklePuzzles.ω) < γ →
+    γ < 1 →
+      1 ≤ E →
+        E < MerklePuzzles.cliqueExponent γ →
+          MerklePuzzles.GivesKeyExchange (fun x => 2 ^ x) MerklePuzzles.cutProblems γ E
+'MerklePuzzles.from_cuts_without_coins' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.FromCutsWithoutCoins : Prop :=
+∀ (γ E : ℝ),
+  (12 - MerklePuzzles.ω) / (15 - 2 * MerklePuzzles.ω) < γ →
+    γ < 1 →
+      1 ≤ E →
+        E < MerklePuzzles.cliqueExponent γ →
+          ∃ l protocol,
+            ∃ μ > 0,
+              MerklePuzzles.HasGap (fun x => 2 ^ x) protocol MerklePuzzles.cutProblems γ μ E ∧
+                ∃ x > 0,
+                  have M := fun N => ↑(2 ^ N) ^ μ;
+                  ∀ P ∈ MerklePuzzles.cutProblems,
+                    ∀ᶠ (N : ℕ) in Filter.atTop,
+                      ¬(P N).SolvedWithoutCoins (2 ^ (γ * ↑N)) →
+                        ∀ (eve : MerklePuzzles.BitString (l N) × MerklePuzzles.BitString (l N) → Law Bool),
+                          MerklePuzzles.InSize eve (M N ^ E) → (protocol N).advantage eve < M N ^ (-x)
+'MerklePuzzles.polynomial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.PolynomialGap : Prop :=
+(∀ (τ : ℝ),
+    7 / 4 < τ →
+      ∃ E > 1,
+        MerklePuzzles.GivesKeyExchange id (Set.range MerklePuzzles.threeSum) τ E ∧
+          MerklePuzzles.GivesOneWayFunction id (Set.range MerklePuzzles.threeSum) τ E) ∧
+  (MerklePuzzles.ω ≤ 2.372 →
+    ∀ (τ : ℝ),
+      2.865 ≤ τ →
+        ∃ E > 1,
+          MerklePuzzles.GivesKeyExchange id (Set.range MerklePuzzles.shortestPaths) τ E ∧
+            MerklePuzzles.GivesOneWayFunction id (Set.range MerklePuzzles.shortestPaths) τ E)
+'MerklePuzzles.table_of_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.TableOfExponents : Prop :=
+(∀ (τ bound : ℝ),
+    (τ, bound) ∈ [(1.751, 1.005), (1.8, 1.25), (1.9, 1.66)] →
+      ∀ E < bound, MerklePuzzles.GivesKeyExchange id (Set.range MerklePuzzles.threeSum) τ E) ∧
+  (MerklePuzzles.ω ≤ 2.372 →
+    ∀ (τ bound : ℝ),
+      (τ, bound) ∈ [(2.865, 1.003), (2.9, 1.15), (2.95, 1.34)] →
+        ∀ E < bound, MerklePuzzles.GivesKeyExchange id (Set.range MerklePuzzles.shortestPaths) τ E)
+'MerklePuzzles.gap_from_cliques_and_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.GapFromCliquesAndCuts : Prop :=
+MerklePuzzles.ω ≤ 2.372 →
+  ∃ E > 1,
+    (∀ (k : ℕ),
+        6 ≤ k →
+          3 ∣ k → MerklePuzzles.GivesKeyExchange id (Set.range (MerklePuzzles.zeroWeightClique k)) (0.939 * ↑k) E) ∧
+      MerklePuzzles.GivesKeyExchange (fun x => 2 ^ x) (Set.range MerklePuzzles.maxCut) 0.939 E
+'MerklePuzzles.merkle_from_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.MerkleFromSums : Prop :=
+∀ (σ : ℚ) (τ μ E : ℝ),
+  0 < σ →
+    σ < 1 →
+      ↑σ < μ →
+        1 ≤ E →
+          1 + 3 * ↑σ < τ →
+            2 * (1 - ↑σ) + μ * E < τ →
+              (∃ protocol,
+                  MerklePuzzles.Implements id protocol (MerklePuzzles.xorProtocol σ) ∧
+                    MerklePuzzles.HasGap id protocol (Set.range MerklePuzzles.threeXor) τ μ E) ∧
+                ∃ protocol,
+                  MerklePuzzles.Implements id protocol (MerklePuzzles.sumProtocol σ) ∧
+                    MerklePuzzles.HasGap id protocol (Set.range MerklePuzzles.threeSum) τ μ E
+'MerklePuzzles.merkle_from_shortestPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.MerkleFromShortestPaths : Prop :=
+∀ (σ : ℚ) (τ μ E : ℝ),
+  0 < σ →
+    σ < 1 →
+      2 * ↑σ < μ →
+        1 ≤ E →
+          6 * ↑σ + MerklePuzzles.ω * (1 - ↑σ) < τ →
+            3 * (1 - ↑σ) + μ * E < τ →
+              ∃ protocol,
+                MerklePuzzles.Implements id protocol (MerklePuzzles.triangleProtocol σ) ∧
+                  MerklePuzzles.HasGap id protocol MerklePuzzles.triangleProblems τ μ E
+'MerklePuzzles.merkle_at_every_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.MerkleAtEveryExponent : Prop :=
+(∀ (τ E : ℝ),
+    7 / 4 < τ →
+      τ < 2 →
+        1 ≤ E →
+          E < MerklePuzzles.sumExponent τ →
+            ∃ σ μ,
+              0 < σ ∧
+                ↑σ < μ ∧
+                  (∃ protocol,
+                      MerklePuzzles.Implements id protocol (MerklePuzzles.xorProtocol σ) ∧
+                        MerklePuzzles.HasGap id protocol (Set.range MerklePuzzles.threeXor) τ μ E) ∧
+                    ∃ protocol,
+                      MerklePuzzles.Implements id protocol (MerklePuzzles.sumProtocol σ) ∧
+                        MerklePuzzles.HasGap id protocol (Set.range MerklePuzzles.threeSum) τ μ E) ∧
+  ∀ (τ E : ℝ),
+    (18 - 2 * MerklePuzzles.ω) / (7 - MerklePuzzles.ω) < τ →
+      τ < 3 →
+        1 ≤ E →
+          E < MerklePuzzles.triangleExponent τ →
+            ∃ σ μ,
+              0 < σ ∧
+                2 * ↑σ < μ ∧
+                  ∃ protocol,
+                    MerklePuzzles.Implements id protocol (MerklePuzzles.triangleProtocol σ) ∧
+                      MerklePuzzles.HasGap id protocol MerklePuzzles.triangleProblems τ μ E
+'MerklePuzzles.headline_for_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.HeadlineForPaths : Prop :=
+MerklePuzzles.ω ≤ 2.372 →
+  ∃ protocol,
+    MerklePuzzles.Implements id protocol (MerklePuzzles.triangleProtocol 0.159) ∧
+      MerklePuzzles.HasGap id protocol (Set.range MerklePuzzles.shortestPaths) 2.95 0.3181 1.34
+'MerklePuzzles.exhaustive_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MerklePuzzles.ExhaustiveSearch : Prop :=
+∀ (σ : ℚ) (e : ℝ),
+  0 < σ →
+    (2 * ↑σ < e →
+        (MerklePuzzles.BrokenAt id (MerklePuzzles.xorProtocol σ) fun x => ↑x ^ e) ∧
+          MerklePuzzles.BrokenAt id (MerklePuzzles.sumProtocol σ) fun x => ↑x ^ e) ∧
+      (3 * ↑σ < e → MerklePuzzles.BrokenAt id (MerklePuzzles.triangleProtocol σ) fun x => ↑x ^ e)

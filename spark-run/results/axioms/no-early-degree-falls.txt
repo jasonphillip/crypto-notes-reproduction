@@ -1,0 +1,162 @@
+# lean exit status 0
+# theorems asked: 15
+'DegreeFalls.no_early_degree_falls' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.NoEarlyDegreeFalls : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ C,
+        0 < C ∧
+          ∀ (n M : ℕ),
+            0 < n →
+              C * ↑n ≤ ↑M →
+                ↑M ≤ ↑n ^ 2 / C →
+                  ((unif (DegreeFalls.Quadratics M n)).pr fun f =>
+                      ∃ F, f.ArePartsOf F ∧ DegreeFalls.HasDegreeFall F ⌊(1 - ε) * ↑n ^ 2 / (8 * ↑M)⌋₊) ≤
+                    2 ^ (-(ε * ↑M / 4))
+'DegreeFalls.predicted_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.PredictedDegree : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ C,
+        0 < C ∧
+          ∀ (n M : ℕ),
+            0 < n →
+              C * ↑n ≤ ↑M →
+                ↑M ≤ ↑n ^ 2 / C →
+                  (∀ (d : ℕ), ↑d ≤ (1 - ε) * ↑n ^ 2 / (8 * ↑M) → 0 < DegreeFalls.predicted M n d) ∧
+                    ∃ d, ↑d ≤ (1 + ε) * ↑n ^ 2 / (8 * ↑M) ∧ DegreeFalls.predicted M n d < 0
+'DegreeFalls.no_early_bilinear_falls' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.NoEarlyBilinearFalls : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ C,
+        0 < C ∧
+          ∀ (m n M : ℕ),
+            0 < M →
+              C * (↑m + ↑n) ≤ ↑M →
+                ↑M ≤ ↑m * ↑n / C →
+                  ((unif (DegreeFalls.Bilinears M m n)).pr fun f =>
+                      ∃ F, f.ArePartsOf F ∧ DegreeFalls.HasDegreeFall F ⌊(1 - ε) * (↑m * ↑n / (2 * ↑M))⌋₊) ≤
+                    2 ^ (-(ε * ↑M / 4))
+'DegreeFalls.quadratic_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.QuadraticThreshold : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ C,
+        0 < C ∧
+          ∀ (n M : ℕ),
+            0 < n →
+              C * ↑n ≤ ↑M →
+                ↑M ≤ ↑n ^ 2 / C →
+                  ((unif (DegreeFalls.Quadratics M n)).pr fun f => ¬f.RegularUpTo ⌊(1 - ε) * ↑n ^ 2 / (8 * ↑M)⌋₊) ≤
+                      2 ^ (-(ε * ↑M / 4)) ∧
+                    ∀ (f : DegreeFalls.Quadratics M n) (D : ℕ), (1 + ε) * ↑n ^ 2 / (8 * ↑M) ≤ ↑D → ¬f.RegularUpTo D
+'DegreeFalls.bilinear_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.BilinearThreshold : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ C,
+        0 < C ∧
+          ∀ (m n M : ℕ),
+            0 < M →
+              C * (↑m + ↑n) ≤ ↑M →
+                ↑M ≤ ↑m * ↑n / C →
+                  ((unif (DegreeFalls.Bilinears M m n)).pr fun f =>
+                        ∃ a b, (√↑a + √↑b) ^ 2 ≤ (1 - ε) * (↑m * ↑n / ↑M) ∧ ¬f.RegularUpTo a b) ≤
+                      2 ^ (-(ε * ↑M / 4)) ∧
+                    ∀ (f : DegreeFalls.Bilinears M m n) (a b : ℕ),
+                      1 ≤ a → 1 ≤ b → (1 + ε) * (↑m * ↑n / ↑M) ≤ (√↑a + √↑b) ^ 2 → ¬f.RegularUpTo a b
+'DegreeFalls.regularity_excludes_falls' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.RegularityExcludesFalls : Prop :=
+∀ (n M D : ℕ) (f : DegreeFalls.Quadratics M n) (F : Fin M → DegreeFalls.BoolPoly (Fin n)),
+  2 ≤ D →
+    f.ArePartsOf F →
+      f.RegularUpTo D →
+        ¬DegreeFalls.HasDegreeFall F D ∧
+          ∀ (P : DegreeFalls.BoolPoly (Fin n)),
+            DegreeFalls.Derivable F D P → P ∈ DegreeFalls.Mac F D ∧ (HasDegreeLE P 1 → P = 0)
+'DegreeFalls.series_counts_monomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.SeriesCountsMonomials : Prop :=
+∀ (n M d : ℕ) (f : DegreeFalls.Quadratics M n),
+  f.RegularUpTo d → ↑(f.independentMonomials d) = DegreeFalls.predicted M n d
+'DegreeFalls.regularity_breaks_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.RegularityBreaksDown : Prop :=
+∀ (n M : ℕ),
+  0 < M →
+    (∃ d, DegreeFalls.predicted M n d < 0) ∧
+      ∀ (d : ℕ), DegreeFalls.predicted M n d < 0 → ∀ (f : DegreeFalls.Quadratics M n), ¬f.RegularUpTo d
+'DegreeFalls.finite_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.FiniteSizes : Prop :=
+DegreeFalls.AtSize 300000 10000 40 48 ∧ DegreeFalls.AtSize 10000 1000 11 17
+'DegreeFalls.linearly_many_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.LinearlyManyEquations : Prop :=
+∀ (A : ℕ),
+  ∃ c,
+    0 < c ∧
+      ∀ (n M : ℕ),
+        M ≤ A * n →
+          ((unif (DegreeFalls.Quadratics M n)).pr fun f =>
+              ¬f.RegularUpTo ⌊c * ↑n⌋₊ ∨ ∃ F, f.ArePartsOf F ∧ DegreeFalls.HasDegreeFall F ⌊c * ↑n⌋₊) ≤
+            1 / 2 ^ n
+'DegreeFalls.one_example_is_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.OneExampleIsEnough : Prop :=
+(∀ (n M s D : ℕ),
+    2 ≤ D →
+      (∃ f, f.RegularUpTo D) →
+        ((unif (DegreeFalls.Quadratics M n)).pr fun f => ¬f.RegularUpTo D) ≤ ↑(DegreeFalls.monomialsUpTo n D) / 2 ^ s) ∧
+  ∀ (m n M s a b : ℕ),
+    1 ≤ a →
+      1 ≤ b →
+        (∃ f, f.RegularUpTo a b) →
+          ((unif (DegreeFalls.Bilinears M m n)).pr fun f => ¬f.RegularUpTo a b) ≤
+            ↑(DegreeFalls.monomialsUpTo m a) * ↑(DegreeFalls.monomialsUpTo n b) / 2 ^ s
+'DegreeFalls.examples_from_a_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.ExamplesFromACurve : Prop :=
+∀ (m n a b kx ky w N : ℕ),
+  1 ≤ a →
+    1 ≤ b →
+      Odd kx →
+        Odd ky →
+          3 ≤ kx →
+            3 ≤ ky →
+              w < N →
+                ↑N ≤ ↑kx * (↑m - ↑a - ↑ky * ↑b) →
+                  ↑N ≤ ↑ky * (↑n - ↑b - ↑kx * ↑a) →
+                    ↑N ≤ ↑(min kx ky) * (↑w - ↑kx * ↑a - ↑ky * ↑b) → ∃ f, f.RegularUpTo a b
+'DegreeFalls.MinRank.one_kernel_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.MinRank.OneKernelVector : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 →
+      ∃ C,
+        0 < C ∧
+          ∀ (K r M : ℕ),
+            0 < M →
+              C * (↑K + ↑r) ≤ ↑M →
+                ↑M ≤ ↑K * ↑r / C →
+                  ((unif (Fin K → Matrix (Fin M) (Fin M) (ZMod 2))).pr fun T =>
+                      ∃ T₀,
+                        DegreeFalls.HasDegreeFall (DegreeFalls.MinRank.kipnisShamir r 1 T₀ T 0)
+                          ⌊(1 - ε) * (↑K * ↑r / (2 * ↑M))⌋₊) ≤
+                    2 ^ (-(ε * ↑M / 4))
+'DegreeFalls.MinRank.concrete_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.MinRank.ConcreteBound : Prop :=
+((unif (Fin 1176 → Matrix (Fin 9764) (Fin 9764) (ZMod 2))).pr fun T => ¬DegreeFalls.MinRank.NoCheapFall 284 214 T) ≤
+  1 / 2 ^ 225
+'DegreeFalls.MinRank.asymptotic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DegreeFalls.MinRank.AsymptoticBound : Prop :=
+∃ C,
+  ∀ (M K r : ℕ),
+    0 < M →
+      C * K ≤ M →
+        C * M ≤ K * r →
+          K * r ^ 2 ≤ M ^ 2 →
+            have θ := ⌊2 * ↑K * ↑r / (3 * ↑M) * Real.logb 2 (↑M / ↑(max K r))⌋₊;
+            ((unif (Fin K → Matrix (Fin M) (Fin M) (ZMod 2))).pr fun T =>
+                ¬(DegreeFalls.MinRank.NoCheapFall r θ T ∧ DegreeFalls.MinRank.NoLowFall r θ (↑K * ↑r / (3 * ↑M)) T)) ≤
+              1 / 2 ^ K

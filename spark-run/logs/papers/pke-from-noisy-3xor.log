@@ -1,0 +1,275 @@
+# 2026-12-23T02:03:29Z  check.py pke-from-noisy-3xor  JOBS=4
+OK ThreeXors.PostQuantum.FixingAnswers.Counting 5s
+OK ThreeXors.PuncturedKeys.AnyNotion.Notions 7s
+OK ThreeXors.PostQuantum.FixingAnswers.Programs 4s
+OK ThreeXors.GeneralTheorem.ExplicitTree.GeneratorsWithLongSeeds 6s
+OK ThreeXors.PuncturedKeys.Simulations 4s
+OK ThreeXors.PuncturedKeys.AnyNotion.FromObfuscator 9s
+OK ThreeXors.GeneralTheorem.ExplicitTree.LargeIntersections 9s
+OK ThreeXors.GeneralTheorem.ExplicitTree.FixingThePublicString 6s
+OK LpnObfuscation.Definitions 5s
+OK ThreeXors.Statements.PostQuantum 3s
+OK ThreeXors.PuncturedKeys.AnyNotion.FromCompression 8s
+OK ThreeXors.GeneralTheorem.ExplicitTree.JoiningTwoScales 6s
+OK ThreeXors.GeneralTheorem.ExplicitTree.NodesAsLists 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.EncryptionFromCompression 9s
+OK LpnObfuscation.ExactStatements 5s
+OK ThreeXors.PuncturedKeys.AnyNotion.FromTables 6s
+OK ThreeXors.PostQuantum.FixingAnswers.Definitions 4s
+OK ThreeXors.GeneralTheorem.ExplicitTree.ObfuscationFromCompression 3s
+OK ThreeXors.PostQuantum.FixingAnswers.Moments 5s
+OK ThreeXors.PostQuantum.PuncturedKeys 1s
+OK ThreeXors.PostQuantum.ChosenCiphertexts.FewQueries 6s
+OK ThreeXors.PostQuantum.FixingAnswers.Compactness 5s
+OK ThreeXors.Quantum.ExtraGates.Lift 4s
+OK ThreeXors.GeneralTheorem.ExplicitTree.PadsFromDecomposition 7s
+OK ThreeXors.GeneralTheorem.ExplicitTree.PadsFromSplitNodes 6s
+OK ThreeXors.PuncturedKeys.TwoCiphertexts 7s
+OK ThreeXors.PostQuantum.FixingAnswers.Guessing 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.DrawingThePublicFamily 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.ConstructionAtOneScale 11s
+OK ThreeXors.GeneralTheorem.ExplicitTree.SeedsAsBitStrings 5s
+OK ThreeXors.Quantum.ExtraGates.CircuitsWithExtraGates 6s
+OK ThreeXors.PuncturedKeys.AnyNotion.FromPublicString 16s
+OK ThreeXors.PuncturedKeys.OnStrings 6s
+OK LpnObfuscation.General.RunningTime 5s
+OK ThreeXors.PostQuantum.ChosenCiphertexts.IdealView 7s
+OK ThreeXors.PuncturedKeys.Packaging 6s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.GeneratorAndHintProblem 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.SchemesForAllSettings 8s
+OK ThreeXors.PostQuantum.FixingAnswers.LazySampling 6s
+OK LpnObfuscation.General.Demands 3s
+OK ThreeXors.PostQuantum.FixingAnswers.Distinguishers 6s
+OK ThreeXors.PuncturedKeys.Chain 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.GrowingSettings 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.EquivalenceOfPads 4s
+OK LpnObfuscation.ThreeXors.Quoted 3s
+OK ThreeXors.GeneralTheorem.ExplicitTree.CompressionAndGenerator 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.SecurityAtOneScale 6s
+OK ThreeXors.GeneralTheorem.ExplicitTree.CycleOfConstants 9s
+OK ThreeXors.GeneralTheorem.ExplicitTree.PadsFromTwoParts 9s
+OK ThreeXors.PublicKeys 5s
+OK Shared.Quantum.Interactive.Challenger 4s
+OK ThreeXors.Background.Translation.ShallowFunctionsAndParities 5s
+OK ThreeXors.Pads 5s
+OK ThreeXors.IndependentFactors 4s
+OK LpnObfuscation.General.Machines 5s
+OK ThreeXors.ThreeObjects 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.FittingTheTree 7s
+OK ThreeXors.GeneralTheorem.ExplicitTree.PadsFromLookups 4s
+OK LpnObfuscation.Lpn.LooksUniform 7s
+OK ThreeXors.PostQuantum.TwoDefinitionsOfGates 4s
+OK ThreeXors.PuncturedKeys.Explicit.Schemes 11s
+OK LpnObfuscation.General.Construction 5s
+OK ThreeXors.GeneralTheorem.ExplicitTree.EncryptionAlongIndices 6s
+OK ThreeXors.PuncturedKeys.SizeOfViews 12s
+OK ThreeXors.PostQuantum.FixingAnswers.WorstCase 6s
+OK ThreeXors.PostQuantum.ChosenCiphertexts.RealView 4s
+OK ThreeXors.Statements.PostQuantumInFull 4s
+OK LpnObfuscation.Parameters.Settings 5s
+OK ThreeXors.PublicKeys.CircuitFamilies.ObfuscationFromLocalFunctions 7s
+OK ThreeXors.PuncturedKeys.Explicit.Machines 6s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.AnyStretch 4s
+OK ThreeXors.PostQuantum.FixingAnswers.Games 7s
+OK LpnObfuscation.General.CommonString 6s
+OK ThreeXors.GeneralTheorem.ExplicitTree.PadsGivePublicKeys 6s
+OK LpnObfuscation.General.Numbers 6s
+OK LpnObfuscation.General.Translate 5s
+OK ThreeXors.PuncturedKeys.BothNotions 5s
+OK LpnObfuscation.ThreeXors.QuotedConstruction 4s
+OK ThreeXors.PostQuantum.AgainstGates 1s
+OK ThreeXors.PuncturedKeys.AllLengths 7s
+OK ThreeXors.PostQuantum.ChosenCiphertexts.Simulations 6s
+OK ThreeXors.InFull 6s
+OK LpnObfuscation.Lpn.Samples 6s
+OK ThreeXors.PostQuantum.FixingAnswers.HintProblem 8s
+OK ThreeXors.PuncturedKeys.Explicit.Construction 5s
+OK LpnObfuscation.General.Obfuscators 6s
+OK LpnObfuscation.General.Schemes 5s
+OK ThreeXors.Quantum.ExtraGates.EquivalentCircuitModels 5s
+OK ThreeXors.PuncturedKeys 4s
+OK ThreeXors.PuncturedKeys.Explicit.HintProblem 6s
+OK ThreeXors.PostQuantum.ChosenCiphertexts 6s
+OK ThreeXors.PostQuantum.FixingAnswers 7s
+OK ThreeXors.ExplicitGeneralTheorem 6s
+OK LpnObfuscation.General.Weaker 4s
+OK ThreeXors.Quantum.ExtraGates.ComparisonWithOrdinaryCircuits 1s
+OK LpnObfuscation.General.Covers 5s
+OK ThreeXors.Quantum.ExtraGates.LargerCircuits 4s
+OK Shared.Cryptography.ExtraGates.Rejection 4s
+OK LpnObfuscation.Quantum.ChoosingGates 5s
+OK LpnObfuscation.General.Assembly 7s
+OK LpnObfuscation.Quantum.FixingAnswers 5s
+OK NoisyXor.Levels 8s
+OK NoisyXor.Circular.Reading 6s
+OK NoisyXor.Pads.Summands 5s
+OK NoisyXor.Pads.Simple 5s
+OK LpnObfuscation.Parameters.Growth 5s
+OK NoisyXor.Circular.Instances 5s
+OK LpnObfuscation.General.Programs 6s
+OK NoisyXor.Parities.Intervals 8s
+OK NoisyXor.Parities.Makes 4s
+OK NoisyXor.Parities.SquaredError 11s
+OK NoisyXor.Pads.Splitting.Splits 5s
+OK NoisyXor.Parities.HiddenParity 5s
+OK NoisyXor.Parities.ProductSets 4s
+OK NoisyXor.Generator.OneStep 7s
+OK NoisyXor.Generator.SumOfCopies 4s
+OK NoisyXor.Parities.Challenge 3s
+OK NoisyXor.Pads.Remainder 5s
+OK NoisyXor.Pads.Source 4s
+OK NoisyXor.Circular.SelfEncryption 7s
+OK NoisyXor.Parities.Votes 4s
+OK NoisyXor.Pads.Splitting.FewOnes 6s
+OK NoisyXor.Parities.WrongKeys 5s
+OK LpnObfuscation.General.Layers 4s
+OK NoisyXor.Circular.OneHardBit 4s
+OK LpnObfuscation.Cipher.Formulas 4s
+OK NoisyXor.Parities.Conversion 4s
+OK NoisyXor.Pads.Splitting.Forms 5s
+OK NoisyXor.Pads.Splitting.Tree 4s
+OK NoisyXor.Generator.Feedback 6s
+OK NoisyXor.Pads.Round 4s
+OK NoisyXor.Parities.BestCandidate 6s
+OK NoisyXor.Generator.FromParities 6s
+OK NoisyXor.Circular.Stretching 5s
+OK NoisyXor.Parities.Lists 4s
+OK NoisyXor.Shallow.Decryption 5s
+OK NoisyXor.Pads.Layout 5s
+OK NoisyXor.ThreeXors.Hint 7s
+OK LpnObfuscation.General.Shallow 7s
+OK NoisyXor.Pads.Identity 6s
+OK NoisyXor.Generator.TwoCopies 6s
+OK NoisyXor.Circular.Pad 5s
+OK NoisyXor.Parities.Candidates 5s
+OK NoisyXor.Conclusion.Attackers 4s
+OK NoisyXor.Pads.Splitting.ThreeParts 3s
+OK NoisyXor.ExactStatements 3s
+OK NoisyXor.Circular.ShortGenerator 4s
+OK NoisyXor.Parities.Checking 6s
+OK NoisyXor.Conclusion.Samples 4s
+OK NoisyXor.Pads.Rounds 5s
+OK NoisyXor.Shallow.Encryption 5s
+OK NoisyXor.Generator.Matrix 4s
+OK NoisyXor.Pads.Array 4s
+OK NoisyXor.Shallow.WeakPrf 4s
+OK NoisyXor.Parities.Sums 4s
+OK NoisyXor.Circular.Parameters 6s
+OK NoisyXor.Circular.LongLabels 4s
+OK LpnObfuscation.General.Pads 3s
+OK LpnObfuscation.General.Hint 2s
+OK NoisyXor.Pads.Splitting.Lifted 5s
+OK NoisyXor.Parities.Numbers 6s
+OK NoisyXor.Pads.Parameters 3s
+OK NoisyXor.Pads.Constants 4s
+OK NoisyXor.Statements 3s
+OK NoisyXor.Pads.Splitting.WithGates 3s
+OK NoisyXor.Parities 3s
+OK NoisyXor.Generator 6s
+OK NoisyXor.Shallow 7s
+OK NoisyXor.Conclusion.Numbers 3s
+OK NoisyXor.Circular 3s
+OK NoisyXor.Pads 4s
+OK NoisyXor.Coins 4s
+OK Shared.Quantum.Interactive.Classical 3s
+OK ThreeXors.PostQuantum.ExtraGates.Lifted 196s
+OK LpnObfuscation.ThreeXors.Theorems 5s
+OK LpnObfuscation.General.Attackers 4s
+OK LpnObfuscation.General.Hypothesis 5s
+OK LpnObfuscation.Conclusions.Asymptotics 6s
+OK LpnObfuscation.Conclusions.FixedSetting 6s
+OK NoisyXor.ThreeXors.Construction 4s
+OK NoisyXor.ThreeXors.Gates 5s
+OK NoisyXor.Route 6s
+OK NoisyXor.Conclusion.AgainstGates 8s
+OK NoisyXor.Conclusion.Corollaries 4s
+OK NoisyXor.Main 6s
+OK NoisyXor.Sanity 11s
+built 1290 of 1290 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.Netlist 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Cryptography.Definitions.LocalFunctions 2s
+OK Shared.Cryptography.Definitions.Pseudorandomness 5s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK Shared.Cryptography.Definitions.Obfuscation 3s
+OK Shared.Complexity.Definitions.Promise 4s
+OK Shared.Quantum.Definitions.Adversaries 5s
+OK ThreeXors.Paper.Definitions 4s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK ThreeXors.Paper.StatementsInFull 3s
+OK Shared.Quantum.Definitions.PublicKey 3s
+OK NoisyXor.Statements 2s
+OK NoisyXor.Definitions 3s
+OK NoisyXor.ExactStatements 2s
+built 28 of 28 modules
+TRUSTED 5 files, 591 lines
+LIBRARY 23 files, 1982 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS NoisyXor.main_theorem : NoisyXor.MainTheorem (24799 declarations replayed)
+PASS NoisyXor.quantum_main_theorem : NoisyXor.QuantumMainTheorem (6 declarations replayed)
+PASS NoisyXor.coins_remove_noise : NoisyXor.CoinsRemoveNoise (46 declarations replayed)
+PASS NoisyXor.dice_remove_noise : NoisyXor.DiceRemoveNoise (4 declarations replayed)
+PASS NoisyXor.any_predicate : NoisyXor.AnyPredicate (3 declarations replayed)
+PASS NoisyXor.any_predicate_any_attackers : NoisyXor.AnyPredicateAnyAttackers (3 declarations replayed)
+PASS NoisyXor.from_one_wayness : NoisyXor.FromOneWayness (16 declarations replayed)
+PASS NoisyXor.from_noisy_outputs : NoisyXor.FromNoisyOutputs (0 declarations replayed)
+PASS NoisyXor.three_xor_in_both_models : NoisyXor.ThreeXorInBothModels (0 declarations replayed)
+PASS NoisyXor.predicate_gives_parities : NoisyXor.PredicateGivesParities (9 declarations replayed)
+PASS NoisyXor.parities_are_weakest : NoisyXor.ParitiesAreWeakest (3 declarations replayed)
+PASS NoisyXor.parities_give_generator_and_hint : NoisyXor.ParitiesGiveGeneratorAndHint (11 declarations replayed)
+PASS NoisyXor.from_noisy_generators : NoisyXor.FromNoisyGenerators (39 declarations replayed)
+PROOF-ONLY NoisyXor.Bets.tosses_look_uniform [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Die.teams_error_le [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Bets.applyOnce_looks_uniform [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.exists_noiseless_generator [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.WordGenerator.iterate [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.matrices_of_generator [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.NoisyMatrix.Secure.weakPrf [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.shallow_of_matrices [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Pads.Splitting.splits_of_fewOnes [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Pads.pads_of_three_parts [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Pads.identities_exist [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Pads.HasThreeParts.round [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.pads_of_matrices [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.hypothesis_of_generator [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.generator_of_weak [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.constructionWorks_classical [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Parities.sums_look_uniform [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Parities.Makes.block [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Parities.exists_intervals [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.Parities.not_hard_of_list [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.parities_of_predicate [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.circular_of_parities [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoisyXor.equations_mass (1 declarations replayed)
+PROOF-ONLY NoisyXor.guessing_fails (2 declarations replayed)
+PROOF-ONLY NoisyXor.hard_at_rate_half (2 declarations replayed)
+PROOF-ONLY NoisyXor.hidden_at_rate_half (1 declarations replayed)
+PROOF-ONLY NoisyXor.coin_of_the_table (1 declarations replayed)
+PROOF-ONLY NoisyXor.noisyGenerator_of_public_index (1 declarations replayed)
+PROOF-ONLY NoisyXor.fair_coin_errs (1 declarations replayed)
+PROOF-ONLY NoisyXor.one_equation_is_uniform (1 declarations replayed)
+PROOF-ONLY NoisyXor.constant_coin_is_noticed (5 declarations replayed)
+PROOF-ONLY NoisyXor.generator_at_rate_half (1 declarations replayed)
+PROOF-ONLY NoisyXor.generators_fall_to_search (7 declarations replayed)
+PROOF-ONLY NoisyXor.hints_fall_to_search (2 declarations replayed)
+PROOF-ONLY NoisyXor.predicates_fall_to_search (8 declarations replayed)
+PROOF-ONLY NoisyXor.secret_falls_to_search (2 declarations replayed)
+PROOF-ONLY NoisyXor.public_keys_give_one_way_function (434 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 0c541a46114b57e8 passed

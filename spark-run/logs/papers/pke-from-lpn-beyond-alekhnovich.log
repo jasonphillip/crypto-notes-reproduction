@@ -1,0 +1,271 @@
+# 2026-12-23T02:07:49Z  check.py pke-from-lpn-beyond-alekhnovich  JOBS=4
+OK BeyondAlekhnovich.Definitions 3s
+OK PlainMinRank.Definitions 3s
+OK PlainMinRank.Rules.SameLaw 3s
+OK BeyondAlekhnovich.Conventions.RareErrors 3s
+OK Shared.Complexity.Bits.Degree 8s
+OK PlainMinRank.Rules.Affine 5s
+OK BeyondAlekhnovich.Conventions.Rank 6s
+OK BeyondAlekhnovich.Conventions.Votes 3s
+OK Shared.Complexity.Circuit.Degree 3s
+OK PlainMinRank.Rules.Tactics 4s
+OK BeyondAlekhnovich.Conventions.Families 4s
+OK BeyondAlekhnovich.Garbling.Circuit 4s
+OK BeyondAlekhnovich.Conventions.Sizes 3s
+OK PlainMinRank.Rules.Tests 3s
+OK BeyondAlekhnovich.Rewriting.Packing 3s
+OK BeyondAlekhnovich.Conventions.Pseudorandom 3s
+OK PlainMinRank.Rules.Pseudorandom 3s
+OK BeyondAlekhnovich.Garbling.Form 5s
+OK BeyondAlekhnovich.Conventions.HybridStep 3s
+OK BeyondAlekhnovich.Conventions.Rules 3s
+OK BeyondAlekhnovich.Conventions.Sums 3s
+OK PlainMinRank.Rules.Pads 5s
+OK BeyondAlekhnovich.Conventions.Hybrid 3s
+OK PlainMinRank.Definitions.Primitives 3s
+OK BeyondAlekhnovich.Garbling.Hiding 4s
+OK BeyondAlekhnovich.Garbling.Pads 3s
+OK BeyondAlekhnovich.Rewriting.Entries 3s
+OK BeyondAlekhnovich.Conventions.Assumption 3s
+OK PlainMinRank.Rules.Noise 4s
+OK BeyondAlekhnovich.Shortening.Degree 3s
+OK BeyondAlekhnovich.Garbling.Reduction 4s
+OK Shared.Complexity.Bits.DegreeSmul 2s
+OK BeyondAlekhnovich.Shortening.Decoding 4s
+OK BeyondAlekhnovich.Garbling.Circular 3s
+OK BeyondAlekhnovich.Conventions.Degrees 3s
+OK BeyondAlekhnovich.Rewriting.Rule 4s
+OK BeyondAlekhnovich.Conventions.Cosets 3s
+OK PlainMinRank.Rules.Regime 2s
+OK BeyondAlekhnovich.Garbling.Coefficients 3s
+OK PlainMinRank.Rules.Monotone 4s
+OK BeyondAlekhnovich.Shortening.Operators 3s
+OK BeyondAlekhnovich.Shortening.Seed 3s
+OK PlainMinRank.BlowUp.Tiling 4s
+OK BeyondAlekhnovich.Conventions.Tuples 3s
+OK PlainMinRank.Region.Draw 2s
+OK BeyondAlekhnovich.Garbling.Garble 4s
+OK BeyondAlekhnovich.Shortening.ProductsOfPads 5s
+OK BeyondAlekhnovich.UniformFactor.HiddenNoise 3s
+OK BeyondAlekhnovich.UniformFactor.ShortNoise 4s
+OK PlainMinRank.Rules.Compression 4s
+OK PlainMinRank.Region.PublicPart 3s
+OK PlainMinRank.BlowUp 4s
+OK BeyondAlekhnovich.Shortening.Polynomial 3s
+OK BeyondAlekhnovich.UniformFactor.Cover 4s
+OK BeyondAlekhnovich.Shortening.Lower 3s
+OK BeyondAlekhnovich.UniformFactor.Stack 4s
+OK PlainMinRank.Region.PublicPad 4s
+OK BeyondAlekhnovich.UniformFactor.Absorb 4s
+OK PlainMinRank.Garbling.Parts 2s
+OK BeyondAlekhnovich.Shortening.Admissible 3s
+OK BeyondAlekhnovich.Shortening.Telescope 4s
+OK BeyondAlekhnovich.UniformFactor.Forms 3s
+OK BeyondAlekhnovich.Shortening.Split 5s
+OK BeyondAlekhnovich.Shortening.Differences 4s
+OK BeyondAlekhnovich.UniformFactor.Pads 5s
+OK PlainMinRank.Garbling.Wiring 8s
+OK PlainMinRank.Region.Forms 5s
+OK PlainMinRank.Region.Nest 8s
+OK BeyondAlekhnovich.Shortening.Shorten 6s
+OK BeyondAlekhnovich.SecretList.BorderRank 5s
+OK PlainMinRank.Garbling.Coefficients 7s
+OK BeyondAlekhnovich.Conventions.CosetRules 4s
+OK BeyondAlekhnovich.UniformFactor.Lemma 5s
+OK PlainMinRank.Garbling.Reduction 5s
+OK BeyondAlekhnovich.Kronecker 5s
+OK BeyondAlekhnovich.SecretList.MatrixProduct 8s
+OK PlainMinRank.Stages 4s
+OK PlainMinRank.Region.Arrow 12s
+OK PlainMinRank.Rules.Mimics 3s
+OK PlainMinRank.Decomposition.Definitions 3s
+OK PlainMinRank.Garbling 9s
+OK BeyondAlekhnovich.SecretList.Pieces 6s
+OK PlainMinRank.Relations.Definitions 2s
+OK PlainMinRank.Decomposition.Descriptions 8s
+OK PlainMinRank.Decomposition.Narrow 3s
+OK PlainMinRank.Region.Powers 13s
+OK BeyondAlekhnovich.SecretList.Listed 4s
+OK PlainMinRank.Relations.Homogeneous 6s
+OK PlainMinRank.Region.RightFactor 11s
+OK PlainMinRank.Rules.FamilyPads 7s
+OK PlainMinRank.Uniform.Inputs 7s
+OK BeyondAlekhnovich.SecretList.List 11s
+OK PlainMinRank.Uniform.Kinds 5s
+OK PlainMinRank.Decomposition.Trains 6s
+OK PlainMinRank.Decomposition.Independent 6s
+OK PlainMinRank.Region.Thin 10s
+OK BeyondAlekhnovich.UniformNoise.Border 6s
+OK PlainMinRank.Relations.Planting 7s
+OK BeyondAlekhnovich.SecretList.Plant 5s
+OK PlainMinRank.Attackers.Circuits 5s
+OK PlainMinRank.Uniform.Absorb 4s
+OK PlainMinRank.Cipher.AndGates 7s
+OK PlainMinRank.Decomposition.Widen 4s
+OK PlainMinRank.OnePoint.Step 7s
+OK PlainMinRank.Uniform.Garble 9s
+OK PlainMinRank.Region.Round 7s
+OK BeyondAlekhnovich.UniformNoise.Compress 4s
+OK BeyondAlekhnovich.MatrixPads 6s
+OK PlainMinRank.Attackers.Budget 4s
+OK PlainMinRank.Relations.Contraction 5s
+OK PlainMinRank.Decomposition.NarrowPads 4s
+OK PlainMinRank.Cipher.Elimination 4s
+OK PlainMinRank.Uniform.SystematicForm 8s
+OK PlainMinRank.Cipher.Ciphers 5s
+OK PlainMinRank.OnePoint.Recursion 6s
+OK PlainMinRank.Region.Substitution 8s
+OK PlainMinRank.Region.Chains 7s
+OK PlainMinRank.Decomposition.Exponents 3s
+OK PlainMinRank.Cipher.Syndromes 3s
+OK PlainMinRank.Uniform.ExactRanks 4s
+OK PlainMinRank.Uniform.LeftFactor 3s
+OK BeyondAlekhnovich.UniformNoise.BorderPads 5s
+OK PlainMinRank.Uniform.Ladder 7s
+OK PlainMinRank.Attackers.Levels 3s
+OK PlainMinRank.Cipher.Hint 6s
+OK BeyondAlekhnovich.UniformNoise.TopUp 5s
+OK PlainMinRank.Cipher.FromMinRank 7s
+OK PlainMinRank.Relations.Flooding 4s
+OK PlainMinRank.Decomposition.Parameters 14s
+OK PlainMinRank.Uniform.Rows 6s
+OK PlainMinRank.Attackers.Primitives 4s
+OK PlainMinRank.OnePoint 4s
+OK BeyondAlekhnovich.UniformNoise.Pads 4s
+OK PlainMinRank.Region.FiveStages 12s
+OK PlainMinRank.Region.TallInstance 6s
+OK PlainMinRank.Uniform.TwoSided 8s
+OK BeyondAlekhnovich.Statements 3s
+OK PlainMinRank.Decomposition 4s
+OK PlainMinRank.Primitives.Hardness 3s
+OK PlainMinRank.Cipher 5s
+OK PlainMinRank.Uniform.Rounding 4s
+OK PlainMinRank.Relations.Parameters 4s
+OK PlainMinRank.Cipher.Planted 4s
+OK BeyondAlekhnovich.UniformNoise.Hides 3s
+OK PlainMinRank.Uniform.Primitives 4s
+OK BeyondAlekhnovich.MinRank.Tiles 4s
+OK PlainMinRank.Primitives.PlantedAndHints 4s
+OK PlainMinRank.Region.Decrease 8s
+OK PlainMinRank.Statements.Primitives 3s
+OK PlainMinRank.Relations 5s
+OK PlainMinRank.Uniform.Circuits 4s
+OK BeyondAlekhnovich.Scheme.Correct 4s
+OK PlainMinRank.Primitives.Pads 4s
+OK BeyondAlekhnovich.MinRank.Syndromes 4s
+OK BeyondAlekhnovich.MinRank.Independent 4s
+OK PlainMinRank.Region 4s
+OK BeyondAlekhnovich.MinRank.Scales 3s
+OK PlainMinRank.Uniform 3s
+OK BeyondAlekhnovich.MinRank.Squaring 5s
+OK BeyondAlekhnovich.MinRank.Zeros 4s
+OK PlainMinRank.Shapes 5s
+OK PlainMinRank.Statements 5s
+OK PlainMinRank.Primitives 5s
+OK BeyondAlekhnovich.Sanity 11s
+OK BeyondAlekhnovich.Scheme.Secure 5s
+OK BeyondAlekhnovich.MinRank.Hints 7s
+OK PlainMinRank.Equivalences 4s
+OK PlainMinRank.Attackers.Matrices 4s
+OK BeyondAlekhnovich.MinRank.Pads 5s
+OK BeyondAlekhnovich.UniformNoise.Products 5s
+OK BeyondAlekhnovich.MinRank.Planted 10s
+OK PlainMinRank.Sanity.Easy 6s
+OK BeyondAlekhnovich.MinRank.Imported 3s
+OK BeyondAlekhnovich.Scheme.MoreNoise 4s
+OK BeyondAlekhnovich.MinRank.Search 5s
+OK BeyondAlekhnovich.Scheme.OneArm 6s
+OK BeyondAlekhnovich.Scheme.Efficient 5s
+OK BeyondAlekhnovich.MinRank.Main 6s
+OK BeyondAlekhnovich.Main 5s
+built 367 of 367 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Cryptography.Definitions.Encryption 5s
+OK Shared.Cryptography.Definitions.Pseudorandomness 6s
+OK BeyondAlekhnovich.Definitions 4s
+OK BeyondAlekhnovich.Statements 4s
+built 16 of 16 modules
+TRUSTED 2 files, 166 lines
+LIBRARY 14 files, 1208 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS BeyondAlekhnovich.encryption_from_lpn : BeyondAlekhnovich.EncryptionFromLPN (2724 declarations replayed)
+PASS BeyondAlekhnovich.always_correct : BeyondAlekhnovich.AlwaysCorrect (0 declarations replayed)
+PASS BeyondAlekhnovich.secure_if_noise_hides : BeyondAlekhnovich.SecureIfNoiseHides (0 declarations replayed)
+PASS BeyondAlekhnovich.uniform_scheme_correct : BeyondAlekhnovich.UniformSchemeCorrect (0 declarations replayed)
+PASS BeyondAlekhnovich.uniform_scheme_efficient : BeyondAlekhnovich.UniformSchemeEfficient (0 declarations replayed)
+PASS BeyondAlekhnovich.one_arm_fails : BeyondAlekhnovich.OneArmFails (31 declarations replayed)
+PASS BeyondAlekhnovich.border_noise_hides : BeyondAlekhnovich.BorderNoiseHides (0 declarations replayed)
+PASS BeyondAlekhnovich.secure_at_some_size : BeyondAlekhnovich.SecureAtSomeSize (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.view_pseudorandom [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.one_arm_hides_nothing (220 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.CanLookUniform.mask [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.CanLookUniform.subst [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.CanLookUniform.to_coset [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.CanLookUniform.encrypt [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.Assumption.lpn [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.Thin.add [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.Thin.kron [6 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.product_pads [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.matrix_pads [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.uniform_pads [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.circular_security [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.garbling [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.rewriting [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.classes_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.closer_of_classOf_eq [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.packing [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.uniform_product_pad [6 declarations outside the trusted modules] (23 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.absorb_uniform [12 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.absorb [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.uniform_factor [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.short_seed [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.polynomial_family [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.Shortening.lowered_monomial [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.Shortening.split [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.shortening [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.kronecker [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.one_round [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.secret_list [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.matrix_product [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.lpn_iff (19 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.lpn_iff_search (121 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.lpn_weakens (32 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.lpn_at_one_half (7 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.not_lpn_of_one_le (42 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.isBorderNoise_iff (40 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.hidden_border_close (12 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.hidesSecret_unif (1 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.border_instance_far (8 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.minRank_instance_far (2 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.unif_noise_incorrect (1 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.pr_second_solution_le (1 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.any_solution_hard_to_find (2 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.SearchMinRankFromLPN.any_solution (15 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.clear_text_insecure (1 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.EncryptionFromLPN.encryptionExists (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 817cb745947d48db passed
+PASS BeyondAlekhnovich.square_scheme_secure : BeyondAlekhnovich.SquareSchemeSecure (3445 declarations replayed)
+PASS BeyondAlekhnovich.minrank_from_lpn : BeyondAlekhnovich.MinRankFromLPN (5 declarations replayed)
+PASS BeyondAlekhnovich.search_minrank_from_lpn : BeyondAlekhnovich.SearchMinRankFromLPN (22 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.MinRank.squaring [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.MinRank.imported [101 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.primitives_from_lpn [93 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BeyondAlekhnovich.minrank_easy_below (875 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP minrank fcc4155f9d20c813 passed
