@@ -1,0 +1,49 @@
+# lean exit status 0
+# theorems asked: 8
+'LpnToLwe.fromLPNAlone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.FromLPNAlone : Prop :=
+∀ (φ : ℝ), 0 < φ → φ < 1 → LpnToLwe.LPNHard φ → ∀ (C : ℝ), LpnToLwe.LWEHardUpTo fun n => 2 ^ (C * √(Real.logb 2 ↑n))
+'LpnToLwe.withOneWayFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.WithOneWayFunction : Prop :=
+∀ (φ : ℝ),
+  0 < φ →
+    φ < 1 →
+      LpnToLwe.LPNHard φ →
+        Cryptography.OneWayFunctionExists Cryptography.Subexponentially →
+          ∃ c, 0 < c ∧ LpnToLwe.LWEHardUpTo fun n => ↑n ^ c
+'LpnToLwe.fromSubexponentialLPN' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.FromSubexponentialLPN : Prop :=
+∀ (φ : ℝ),
+  0 < φ →
+    φ < 1 →
+      LpnToLwe.LPNHard φ →
+        ∀ (ψ : ℝ), 0 < ψ → ψ < 1 → LpnToLwe.SubexponentialLPN ψ → ∃ c, 0 < c ∧ LpnToLwe.LWEHardUpTo fun n => ↑n ^ c
+'LpnToLwe.roundingFromLPNAlone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.RoundingFromLPNAlone : Prop :=
+∀ (φ : ℝ), 0 < φ → φ < 1 → LpnToLwe.LPNHard φ → ∀ (C : ℝ), LpnToLwe.LWRHardUpTo fun n => 2 ^ (C * √(Real.logb 2 ↑n))
+'LpnToLwe.roundingWithOneWayFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.RoundingWithOneWayFunction : Prop :=
+∀ (φ : ℝ),
+  0 < φ →
+    φ < 1 →
+      LpnToLwe.LPNHard φ →
+        Cryptography.OneWayFunctionExists Cryptography.Subexponentially →
+          ∃ c, 0 < c ∧ LpnToLwe.LWRHardUpTo fun n => ↑n ^ c
+'LpnToLwe.withWeakOneWayFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.WithWeakOneWayFunction : Prop :=
+∀ (φ : ℝ),
+  0 < φ →
+    φ < 1 →
+      LpnToLwe.LPNHard φ →
+        LpnToLwe.WeakSubexponentialOneWay →
+          ∃ c, 0 < c ∧ (LpnToLwe.LWEHardUpTo fun n => ↑n ^ c) ∧ LpnToLwe.LWRHardUpTo fun n => ↑n ^ c
+'LpnToLwe.nearlySquareRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.NearlySquareRoot : Prop :=
+(∀ (φ : ℝ), 0 < φ → φ < 1 → LpnToLwe.LPNHard φ) →
+  LpnToLwe.LinearSpaceOneWay →
+    ∀ (ε : ℝ), 0 < ε → ε < 1 / 2 → (LpnToLwe.LWEHardUpTo fun n => ↑n ^ (1 / 2 - ε)) ∧ LpnToLwe.LWEHardForEveryModulus ε
+'LpnToLwe.nearlySquareRootWithWeakOneWayFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LpnToLwe.NearlySquareRootWithWeakOneWayFunction : Prop :=
+(∀ (φ : ℝ), 0 < φ → φ < 1 → LpnToLwe.LPNHard φ) →
+  LpnToLwe.WeakLinearSpaceOneWay →
+    ∀ (ε : ℝ), 0 < ε → ε < 1 / 2 → (LpnToLwe.LWEHardUpTo fun n => ↑n ^ (1 / 2 - ε)) ∧ LpnToLwe.LWEHardForEveryModulus ε

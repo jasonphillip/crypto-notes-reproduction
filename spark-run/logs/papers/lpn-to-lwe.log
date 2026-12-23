@@ -1,0 +1,342 @@
+# 2026-12-23T02:13:59Z  check.py lpn-to-lwe  JOBS=4
+OK DecodingToLWE.Preliminaries.Probability.Experiments 4s
+OK LpnToLwe.Basic.Convolution 4s
+OK DecodingToLWE.Preliminaries.PolynomialBounds 6s
+OK LpnToLwe.Basic.Affine 6s
+OK DecodingToLWE.Preliminaries.Advantage 4s
+OK DecodingToLWE.Preliminaries.Probability.Independence 5s
+OK DecodingToLWE.Preliminaries.Probability.Conditioning 5s
+OK LpnToLwe.Circuits.Checked 6s
+OK LpnToLwe.Basic.Indistinguishable 5s
+OK DecodingToLWE.Preliminaries.Programs.Model 4s
+OK DecodingToLWE.Preliminaries.Probability.Weights 5s
+OK DecodingToLWE.Preliminaries.LargeNumbers 5s
+OK LpnToLwe.Basic.Noise 5s
+OK DecodingToLWE.Preliminaries.Programs.Rules 5s
+OK DecodingToLWE.Preliminaries.Problems 5s
+OK LpnToLwe.Circuits.Building 4s
+OK LpnToLwe.Garbling.Hiding 5s
+OK LpnToLwe.Basic.Instances 4s
+OK DecodingToLWE.Preliminaries.Programs.Arithmetic 6s
+OK DecodingToLWE.SmallErrors.Lines 5s
+OK LpnToLwe.Circuits.Reader 5s
+OK LpnToLwe.Garbling.Construction 5s
+OK DecodingToLWE.Preliminaries.Programs.Wire 5s
+OK LpnToLwe.Circuits.Space 5s
+OK LpnToLwe.Circuits.Frames 5s
+OK DecodingToLWE.Preliminaries.Reductions.OneProblem 4s
+OK DecodingToLWE.Preliminaries.Programs.Gates 3s
+OK Shared.Quantum.Circuits.GateSets 5s
+OK DecodingToLWE.LongLists.Formulas 4s
+OK DecodingToLWE.Preliminaries.Reductions.SeveralProblems 3s
+OK DecodingToLWE.Definitions.QuantumAttackers 3s
+OK DecodingToLWE.SmallErrors.Sizes 5s
+OK DecodingToLWE.LongLists.BranchingPrograms 3s
+OK DecodingToLWE.Preliminaries.Reductions.Hardness 3s
+OK DecodingToLWE.Tools.MakeRegular 4s
+OK DecodingToLWE.Tools.Carries 5s
+OK DecodingToLWE.Tools.UniformMatrix.Hybrids 4s
+OK DecodingToLWE.Translation.Stages 4s
+OK DecodingToLWE.Preliminaries.Reductions.Indistinguishable 4s
+OK DecodingToLWE.Tools.GoldreichLevin 5s
+OK LpnToLwe.Garbling.Garble 6s
+OK DecodingToLWE.Tools.Enlarging 9s
+OK LpnToLwe.Garbling.ManyPads 4s
+OK LpnToLwe.Generator.Definition 4s
+OK DecodingToLWE.Tools.SparseNoise 4s
+OK LpnToLwe.Circuits.Rounds 5s
+OK DecodingToLWE.SmallErrors.Hardness 4s
+OK DecodingToLWE.ShortLists.Spheres 4s
+OK DecodingToLWE.Attackers.QuantumCircuits 5s
+OK LpnToLwe.Shares.Parties 3s
+OK DecodingToLWE.Tools.UniformMatrix.Reduction 5s
+OK LpnToLwe.Shares.MissingSeed 4s
+OK DecodingToLWE.LongLists.Pseudodensity 4s
+OK DecodingToLWE.Definitions.Attackers 3s
+OK DecodingToLWE.LongLists.GarbledProgram.Tree 4s
+OK DecodingToLWE.SmallErrors.LargeErrors 3s
+OK DecodingToLWE.Attackers.UnarySize 3s
+OK DecodingToLWE.ShortLists.Packing 4s
+OK DecodingToLWE.Tools.FixedWeight 5s
+OK DecodingToLWE.Tools.UniformMatrix.LinearEquations 4s
+OK LpnToLwe.Shares.Cost 5s
+OK DecodingToLWE.Tools.SearchToDecision 6s
+OK DecodingToLWE.SmallErrors.DrawingTheLines 3s
+OK LpnToLwe.Shares.Joining 5s
+OK DecodingToLWE.Attackers.Mixtures 3s
+OK DecodingToLWE.Attackers.Model 4s
+OK DecodingToLWE.Attackers.Cells 4s
+OK DecodingToLWE.Preliminaries.Programs.Elimination 6s
+OK DecodingToLWE.LongLists.Hybrids 4s
+OK LpnToLwe.Circuits.Programming 4s
+OK DecodingToLWE.LongLists.GarbledProgram.Construction 7s
+OK DecodingToLWE.SmallErrors.HidingTheLines 6s
+OK DecodingToLWE.Attackers.Calls 5s
+OK DecodingToLWE.ShortLists.LowRankNoise 9s
+OK LpnToLwe.Circuits.Running 4s
+OK DecodingToLWE.Tools.RandomSums 9s
+OK LpnToLwe.LPN.Locks 5s
+OK LpnToLwe.Basic.Addition 3s
+OK DecodingToLWE.Tools.Conditioning 4s
+OK LpnToLwe.Shares.OneShare 4s
+OK LpnToLwe.Generator.Tree 4s
+OK DecodingToLWE.SmallErrors.Collisions 5s
+OK Shared.Cryptography.Noise.Residues 3s
+OK LpnToLwe.Reduction.Multiply 3s
+OK LpnToLwe.Generator.HardCore 3s
+OK LpnToLwe.Basic.TwoCopies 3s
+OK Shared.Algebra.Codes.Krawtchouk 5s
+OK DecodingToLWE.BinaryProblems.Decision 5s
+OK DecodingToLWE.Attackers.Steps 3s
+OK DecodingToLWE.LongLists.GarbledProgram.Loop 5s
+OK LpnToLwe.Shares.SharedRelation 4s
+OK LpnToLwe.Matching.Moves 5s
+OK LpnToLwe.Relation.Machine 5s
+OK DecodingToLWE.Definitions.Problems 4s
+OK DecodingToLWE.ShortLists.Disguises 5s
+OK LpnToLwe.Errors.Tails 3s
+OK DecodingToLWE.LongLists.GarbledProgram.PlantedSolution 7s
+OK LpnToLwe.Definitions 4s
+OK DecodingToLWE.Preliminaries.Probability.InvertibleMatrices 4s
+OK LpnToLwe.Relation.Stacks 5s
+OK DecodingToLWE.Samples.Bounds 3s
+OK LpnToLwe.Reduction.System 7s
+OK LpnToLwe.SubsetSum.Planted 4s
+OK LpnToLwe.Determinant.Shears 5s
+OK LpnToLwe.Circuits.Monomial 7s
+OK DecodingToLWE.SmallErrors.BinaryErrors 5s
+OK LpnToLwe.LPN.Digits 7s
+OK LpnToLwe.Shares.PartyCircuit 5s
+OK DecodingToLWE.Attackers.Basic 4s
+OK LpnToLwe.Circuits.Testing 3s
+OK LpnToLwe.Matching.Bilinear 4s
+OK LpnToLwe.Relation.Definition 4s
+OK DecodingToLWE.Translation.RegularVectors 4s
+OK DecodingToLWE.BinaryProblems.SystematicForm 7s
+OK DecodingToLWE.LongLists.Pads.Definition 3s
+OK DecodingToLWE.ShortLists.Selectors 5s
+OK DecodingToLWE.Samples.Laws 4s
+OK DecodingToLWE.Attackers.Compile 6s
+OK LpnToLwe.Generator.FirstLink 6s
+OK DecodingToLWE.BinaryProblems.NoiseRate 6s
+OK DecodingToLWE.Gaussians.Theta 3s
+OK LpnToLwe.Generator.Universal 3s
+OK LpnToLwe.Relation.Tape 3s
+OK DecodingToLWE.LongLists.GarbledProgram.TwoCases 4s
+OK DecodingToLWE.LongLists.BatchEncryption.RelatedSecrets 3s
+OK LpnToLwe.SubsetSum.Lists 7s
+OK DecodingToLWE.ShortVectors.Counting 7s
+OK DecodingToLWE.Samples.Reductions 4s
+OK LpnToLwe.Reduction.Decryption 5s
+OK LpnToLwe.Relation.Columns 6s
+OK LpnToLwe.Determinant.Basis 6s
+OK DecodingToLWE.GaussianErrors.Compensation 5s
+OK LpnToLwe.Reduction.Counts 5s
+OK DecodingToLWE.SmallErrors.ErrorTail 7s
+OK LpnToLwe.Determinant.Interpolation 8s
+OK LpnToLwe.LPN.Hardness 5s
+OK DecodingToLWE.Gaussians.RandomizedRounding 4s
+OK LpnToLwe.Garbling.OneInstance 6s
+OK LpnToLwe.Errors.Rows 7s
+OK LpnToLwe.Shares.TwoSeeds 6s
+OK LpnToLwe.Determinant.Minors 8s
+OK LpnToLwe.LPN.Layers 8s
+OK LpnToLwe.Matching.Graphs 7s
+OK DecodingToLWE.Translation.LongerBlocks 6s
+OK LpnToLwe.Shares.Raising 6s
+OK DecodingToLWE.Gaussians.IndependentSums 5s
+OK DecodingToLWE.BinaryProblems.LPN 10s
+OK DecodingToLWE.LongLists.FromExpDecoding.LinearSystems 7s
+OK LpnToLwe.Generator.FromOneWay 9s
+OK DecodingToLWE.LongLists.BatchEncryption.Votes 8s
+OK DecodingToLWE.Attackers 6s
+OK DecodingToLWE.LongLists.BatchEncryption.TwoLayers 6s
+OK DecodingToLWE.Statements 5s
+OK LpnToLwe.Relation.Cycle 4s
+OK DecodingToLWE.ShortLists.PadsAsErrors 6s
+OK DecodingToLWE.BinaryProblems.Lists 9s
+OK DecodingToLWE.SmallErrors.ManySamples 8s
+OK LpnToLwe.Reduction.Main 6s
+OK LpnToLwe.SubsetSum.Pads 8s
+OK LpnToLwe.Determinant.Differentiate 7s
+OK LpnToLwe.SubsetSum.Binary 7s
+OK DecodingToLWE.Gaussians.Convolution 5s
+OK LpnToLwe.Shares.Logarithmic 7s
+OK DecodingToLWE.LongLists.FromExpDecoding.Lengths 6s
+OK DecodingToLWE.LongLists.BatchEncryption.Definition 5s
+OK DecodingToLWE.ShortVectors.Basis 5s
+OK DecodingToLWE.Attackers.Hybrids 5s
+OK DecodingToLWE.Attackers.QuantumChosenPlaintexts 4s
+OK DecodingToLWE.Rounding.Intervals 8s
+OK LpnToLwe.Shares.Halving 8s
+OK LpnToLwe.Determinant.Code 7s
+OK LpnToLwe.LPN.Pads 10s
+OK DecodingToLWE.LongLists.Pads 13s
+OK LpnToLwe.Matching.Rounds 12s
+OK DecodingToLWE.ShortLists.OneRound 11s
+OK DecodingToLWE.Translation.RegularSecrets 7s
+OK DecodingToLWE.ShortVectors.Inverse 4s
+OK LpnToLwe.Errors.Deconvolution 6s
+OK DecodingToLWE.Translation.Assumptions 4s
+OK LpnToLwe.Relation.Main 8s
+OK LpnToLwe.SubsetSum.Shares 8s
+OK LpnToLwe.LPN.Shares 6s
+OK DecodingToLWE.SmallErrors.Statement 5s
+OK LpnToLwe.Matching.Gates 6s
+OK LpnToLwe.Reduction.Matrix 8s
+OK DecodingToLWE.LongLists.GarbledProgram 5s
+OK DecodingToLWE.LongLists.FromPolylogDecoding.ErrorPositions 5s
+OK DecodingToLWE.LongLists.BatchEncryption 6s
+OK DecodingToLWE.LongLists.FromExpDecoding.MarkedParts 7s
+OK DecodingToLWE.LongLists.FromExpDecoding.TinyProblems 7s
+OK DecodingToLWE.LongLists.FromPolylogDecoding.Segments 5s
+OK LpnToLwe.SubsetSum.Ingredients 7s
+OK DecodingToLWE.BinaryProblems.FewErrors 5s
+OK DecodingToLWE.SmallErrors.MoreLists 5s
+OK DecodingToLWE.Encryption.Pseudorandom 4s
+OK DecodingToLWE.Encryption.Parameters 7s
+OK DecodingToLWE.OtherModuli.Switching 4s
+OK DecodingToLWE.Gaussians.Tails 7s
+OK LpnToLwe.Determinant.Reader 5s
+OK DecodingToLWE.GaussianErrors.Deconvolution 8s
+OK LpnToLwe.Errors.Hypothesis 3s
+OK DecodingToLWE.ShortVectors.WorstCase 5s
+OK DecodingToLWE.Translation.Decoding 6s
+OK LpnToLwe.Errors.Interval 5s
+OK DecodingToLWE.Translation.SubsetSum 6s
+OK DecodingToLWE.Attackers.ChosenPlaintexts 5s
+OK LpnToLwe.Shares.Dimensions 6s
+OK DecodingToLWE.Rounding.UniformSecret 5s
+OK DecodingToLWE.Samples.SmallErrors 5s
+OK LpnToLwe.Matching.Reader 6s
+OK DecodingToLWE.GaussianErrors.AddingNoise 3s
+OK DecodingToLWE.Rounding.Lifting 4s
+OK DecodingToLWE.Translation.LPN 6s
+OK LpnToLwe.OneWay.Formula 4s
+OK DecodingToLWE.ShortVectors.Parameters 6s
+OK DecodingToLWE.ShortLists.Iteration 8s
+OK DecodingToLWE.ShortVectors.Finding 5s
+OK DecodingToLWE.LongLists.FromPolylogDecoding 6s
+OK DecodingToLWE.Encryption.SmallDimension 4s
+OK DecodingToLWE.Encryption.Correctness 4s
+OK DecodingToLWE.LongLists.Parameters 5s
+OK DecodingToLWE.SmallErrors.ChoosingSizes 6s
+OK LpnToLwe.Errors.Independent 11s
+OK DecodingToLWE.LongLists.FromExpDecoding 9s
+OK LpnToLwe.Errors.Rounding 5s
+OK LpnToLwe.SubsetSum.Main 13s
+OK LpnToLwe.Reduction.ThreeDimensions 7s
+OK DecodingToLWE.Encryption.Messages 4s
+OK DecodingToLWE.GaussianErrors 5s
+OK LpnToLwe.Shares.ShortSeeds 7s
+OK LpnToLwe.Errors.Gaussian 5s
+OK LpnToLwe.OneWay.Simulation 6s
+OK DecodingToLWE.OtherModuli.Reduction 3s
+OK DecodingToLWE.BinaryProblems 3s
+OK DecodingToLWE.Translation.ExpDecoding 5s
+OK DecodingToLWE.ShortVectors 4s
+OK Shared.Algebra.Codes.Random 5s
+OK LpnToLwe.Statements 4s
+OK LpnToLwe.OneWay.Compile 6s
+OK DecodingToLWE.Rounding 6s
+OK DecodingToLWE.Encryption 4s
+OK LpnToLwe.WithOneWayFunction 5s
+OK DecodingToLWE.OtherModuli 4s
+OK DecodingToLWE.ShortLists 3s
+OK LpnToLwe.Sanity 11s
+OK DecodingToLWE.LongLists 4s
+OK DecodingToLWE.SmallErrors 3s
+OK DecodingToLWE.Tools 3s
+OK DecodingToLWE.Translation 3s
+OK DecodingToLWE.Preliminaries 3s
+OK LpnToLwe.SubsetSum.Companion 4s
+OK LpnToLwe.Errors.Main 6s
+OK LpnToLwe.OneWay.FromLPN 6s
+OK LpnToLwe.FromLPNAlone 8s
+OK DecodingToLWE.Main 3s
+OK LpnToLwe.OneWay.Machine 4s
+OK LpnToLwe.OneWay.Standard 3s
+OK LpnToLwe.Main 3s
+OK LpnToLwe.NearlySquareRoot 4s
+built 474 of 474 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Probability.Measure.Definitions 3s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Probability.Gaussian.Definitions 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK LpnToLwe.Definitions 3s
+OK LpnToLwe.Statements 3s
+built 16 of 16 modules
+TRUSTED 2 files, 190 lines
+LIBRARY 14 files, 1177 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS LpnToLwe.fromLPNAlone : LpnToLwe.FromLPNAlone (1635 declarations replayed)
+PASS LpnToLwe.withOneWayFunction : LpnToLwe.WithOneWayFunction (2140 declarations replayed)
+PASS LpnToLwe.fromSubexponentialLPN : LpnToLwe.FromSubexponentialLPN (229 declarations replayed)
+PASS LpnToLwe.roundingFromLPNAlone : LpnToLwe.RoundingFromLPNAlone (2 declarations replayed)
+PASS LpnToLwe.roundingWithOneWayFunction : LpnToLwe.RoundingWithOneWayFunction (2 declarations replayed)
+PASS LpnToLwe.withWeakOneWayFunction : LpnToLwe.WithWeakOneWayFunction (0 declarations replayed)
+PROOF-ONLY LpnToLwe.system_digits [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.exists_productGate [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.garble [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.Garbled.solves [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.Garbled.hides [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.exists_monomialReader [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.Reader.run [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.lpnInstance_secure [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.lpnInstance_error [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.HardLPN.hasPad [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.lock_erases [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.lock_opens [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.reduction [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.SmallErrorsAreHard.lweHard [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.SmallErrorsAreHard.independent [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.SmallErrorsAreHard.lwrHard [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.determinantReader [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.smallErrors_of_lpn [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.SubexponentialLPN.oneWayFunctionExists (0 declarations replayed)
+PROOF-ONLY LpnToLwe.generator_of_goodLength [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.Kit.has_of_parties [96 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.HasInstance.halving [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.Kit.LogarithmicSizes.has [83 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.hasHardSystem [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.matchingReader [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.smallErrors_of_oneWay [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.AffIndist.cond [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.weakOneWay_of_exists (0 declarations replayed)
+PROOF-ONLY LpnToLwe.LinearSpaceOneWay.weak (95 declarations replayed)
+PROOF-ONLY LpnToLwe.GoodLength.hardness_le (0 declarations replayed)
+PROOF-ONLY LpnToLwe.step_bits_injective [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LpnToLwe.registers_eq_foldl (2 declarations replayed)
+PROOF-ONLY LpnToLwe.goodLength_of_margin (1 declarations replayed)
+PROOF-ONLY LpnToLwe.lwe_far_from_uniform (31 declarations replayed)
+PROOF-ONLY LpnToLwe.lwr_far_from_uniform (1 declarations replayed)
+PROOF-ONLY LpnToLwe.not_lwrHard_self (54 declarations replayed)
+PROOF-ONLY LpnToLwe.not_lweHard_narrow (7 declarations replayed)
+PROOF-ONLY LpnToLwe.not_lpnHard (3 declarations replayed)
+PROOF-ONLY LpnToLwe.not_subexponentialLPN (5 declarations replayed)
+PROOF-ONLY LpnToLwe.copier_is_efficient [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY LpnToLwe.not_oneWay_copy (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 26b2afd424af97d8 passed
+PASS LpnToLwe.nearlySquareRoot : LpnToLwe.NearlySquareRoot (7397 declarations replayed)
+PASS LpnToLwe.nearlySquareRootWithWeakOneWayFunction : LpnToLwe.NearlySquareRootWithWeakOneWayFunction (0 declarations replayed)
+PROOF-ONLY DecodingToLWE.four_implications [115 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.subsetSum_hard [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.hasRelation [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LpnToLwe.HasRelation.hasInstance [20 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP square-root 28deb17217f889e0 passed

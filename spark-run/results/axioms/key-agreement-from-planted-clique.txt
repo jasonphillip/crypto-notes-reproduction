@@ -1,0 +1,74 @@
+# lean exit status 0
+# theorems asked: 11
+'PlantedClique.key_agreement_from_planted_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.KeyAgreementFromPlantedClique : Prop :=
+PlantedClique.PlantedCliqueAssumption →
+  ∀ (χ : ℕ → ℕ),
+    Computable χ →
+      Monotone χ → Filter.Tendsto χ Filter.atTop Filter.atTop → Cryptography.KeyAgreementIn χ Cryptography.Polynomially
+'PlantedClique.longer_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.LongerKeys : Prop :=
+∀ (χ : ℕ → ℕ),
+  Cryptography.KeyAgreementIn χ Cryptography.Polynomially →
+    ∃ a b m P,
+      Cryptography.Protocol.IsEfficient P ∧
+        (∀ (n : ℕ), (P n).messages ≤ χ n) ∧ Cryptography.Polynomially fun n S ε => (P n).error ≤ ε ∧ (P n).Secure S ε
+'PlantedClique.any_polynomial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.AnyPolynomialGap : Prop :=
+PlantedClique.PlantedCliqueAssumption →
+  ∀ (C : ℕ),
+    ∃ messages, PlantedClique.KeyAgreementInTime (fun n => n) (fun x => messages) (Cryptography.AtSize fun x => x ^ C)
+'PlantedClique.subhypergraphs_are_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.SubhypergraphsAreHard : Prop :=
+PlantedClique.PlantedCliqueAssumption →
+  ∀ (P : ℕ),
+    2 ≤ P →
+      ∀ (δ : ℝ),
+        0 < δ →
+          ∀ (C : ℕ),
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ (θ : ℝ),
+                |θ| ≤ ↑n ^ (-δ) →
+                  ∀ (s : ℕ),
+                    ↑n ^ (1 / 3) ≤ ↑s →
+                      ↑s ≤ √↑n / Real.log ↑n →
+                        ¬PlantedClique.Findable (PlantedClique.withDenseSubhypergraph P n θ) s (n ^ C) 0.95
+'PlantedClique.assumption_iff_near_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.AssumptionIffNearThreshold : Prop :=
+PlantedClique.PlantedCliqueAssumption ↔
+  ∀ (C : ℕ),
+    ∃ ε,
+      0 < ε ∧
+        ε ≤ 1 ∧
+          ∀ᶠ (N : ℕ) in Filter.atTop,
+            ∀ (κ : ℕ), 1 ≤ κ → ↑κ ≤ ε * √↑N → ¬PlantedClique.Findable (PlantedClique.withClique N) κ (N ^ C) 0.9
+'PlantedClique.some_pattern_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.SomePatternIsHard : Prop :=
+PlantedClique.PlantedCliqueAssumption → ∀ (C : ℕ), ∃ v ≥ 1, ∀ᶠ (m : ℕ) in Filter.atTop, ∃ H, H.IsHard C m
+'PlantedClique.key_agreement_from_tensor_pca' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.KeyAgreementFromTensorPca : Prop :=
+PlantedClique.TensorPcaAssumption →
+  ∀ (χ : ℕ → ℕ),
+    Computable χ →
+      Monotone χ →
+        Filter.Tendsto χ Filter.atTop Filter.atTop →
+          PlantedClique.KeyAgreementInTime (fun x => x ^ 10) χ Cryptography.Polynomially
+'PlantedClique.timed_key_agreement_from_planted_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.TimedKeyAgreementFromPlantedClique : Prop :=
+PlantedClique.PlantedCliqueAssumption →
+  ∀ (χ : ℕ → ℕ),
+    Computable χ →
+      Monotone χ →
+        Filter.Tendsto χ Filter.atTop Filter.atTop →
+          PlantedClique.KeyAgreementInTime (fun x => x ^ 10) χ Cryptography.Polynomially
+'PlantedClique.two_consequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.TwoConsequences : Prop :=
+PlantedClique.TensorPcaAssumption → PlantedClique.HardAtOddOrders ∧ PlantedClique.HardNearThreshold
+'PlantedClique.some_contraction_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.SomeContractionIsHard : Prop :=
+PlantedClique.HardAtOddOrders →
+  PlantedClique.HardNearThreshold →
+    ∀ (C : ℕ), 10 ≤ C → ∃ k ≥ 4, Even k ∧ ∀ᶠ (n : ℕ) in Filter.atTop, ∃ H, H.IsHard C (n ^ (30 * k ^ 2))
+'PlantedClique.tensor_pca_from_planted_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedClique.TensorPcaFromPlantedClique : Prop :=
+PlantedClique.PlantedCliqueAssumption → PlantedClique.TensorPcaAssumption

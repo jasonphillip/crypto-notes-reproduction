@@ -1,0 +1,144 @@
+# lean exit status 0
+# theorems asked: 18
+'ShiftConjugacy.conjugacy_decidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.ConjugacyDecidable : Prop :=
+ComputablePred fun input =>
+  ShiftConjugacy.Conjugate (ShiftConjugacy.edgeShift input.1.snd) (ShiftConjugacy.edgeShift input.2.snd)
+'ShiftConjugacy.conjugacy_decidable_from_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.ConjugacyDecidableFromWords : Prop :=
+ComputablePred fun input =>
+  ShiftConjugacy.Conjugate (ShiftConjugacy.avoiding input.1.1 input.1.2) (ShiftConjugacy.avoiding input.2.1 input.2.2)
+'ShiftConjugacy.all_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.AllPeriods : Prop :=
+∀ {n m : ℕ} (A : ShiftConjugacy.Mat n) (B : ShiftConjugacy.Mat m),
+  ShiftConjugacy.Primitive A →
+    ShiftConjugacy.Primitive B →
+      ShiftConjugacy.ShiftEquivalent A B →
+        (∀ (k : ℕ), 2 ≤ k → ∃ x ∈ ShiftConjugacy.edgeShift A, ShiftConjugacy.leastPeriod x = k) →
+          ShiftConjugacy.Conjugate (ShiftConjugacy.edgeShift A) (ShiftConjugacy.edgeShift B)
+'ShiftConjugacy.full_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.FullShift : Prop :=
+∀ {n : ℕ} (A : ShiftConjugacy.Mat n) (d : ℕ),
+  2 ≤ d →
+    (ShiftConjugacy.presentation A).det = 1 - ↑d * Polynomial.X →
+      ShiftConjugacy.Conjugate (ShiftConjugacy.edgeShift A) Set.univ
+'ShiftConjugacy.two_by_two_or_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.TwoByTwoOrPositive : Prop :=
+∀ {n m : ℕ} (A : ShiftConjugacy.Mat n) (B : ShiftConjugacy.Mat m),
+  ShiftConjugacy.Primitive A →
+    (n = 2 ∨ ∀ (i j : Fin n), 0 < A i j) →
+      ShiftConjugacy.Primitive B →
+        ShiftConjugacy.ShiftEquivalent A B →
+          ShiftConjugacy.Conjugate (ShiftConjugacy.edgeShift A) (ShiftConjugacy.edgeShift B)
+'ShiftConjugacy.baker_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.BakerPairs : Prop :=
+∀ (k : ℕ),
+  2 ≤ k →
+    ShiftConjugacy.Conjugate (ShiftConjugacy.edgeShift !![1, k; k - 1, 1])
+      (ShiftConjugacy.edgeShift !![1, k * (k - 1); 1, 1])
+'ShiftConjugacy.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.ProductFormula : Prop :=
+∀ {n : ℕ} (A : ShiftConjugacy.Mat n) (N j : ℕ),
+  j ≤ N →
+    (ShiftConjugacy.presentation A).det.coeff j =
+      (∏ k ∈ Finset.Icc 1 N, (1 - Polynomial.X ^ k) ^ ShiftConjugacy.orbitCount A k).coeff j
+'ShiftConjugacy.obstruction_group_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.ObstructionGroupFinite : Prop :=
+∀ {n : ℕ} (A : ShiftConjugacy.Mat n),
+  ShiftConjugacy.InfiniteMixing A →
+    Finite (ShiftConjugacy.Missing (ShiftConjugacy.orbitCount A)) ∧
+      Finite (ShiftConjugacy.Ob (ShiftConjugacy.orbitCount A))
+'ShiftConjugacy.orbit_counts_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.OrbitCountsInvariant : Prop :=
+∀ {n m : ℕ} (A : ShiftConjugacy.Mat n) (B : ShiftConjugacy.Mat m),
+  (ShiftConjugacy.orbitCount A = ShiftConjugacy.orbitCount B ↔
+      (ShiftConjugacy.presentation A).det = (ShiftConjugacy.presentation B).det) ∧
+    (Nonempty (ShiftConjugacy.ModuleIso A B) → ShiftConjugacy.orbitCount A = ShiftConjugacy.orbitCount B)
+'ShiftConjugacy.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.Criterion : Prop :=
+∃ invariants,
+  (∀ {n m : ℕ} {A : ShiftConjugacy.Mat n} {B : ShiftConjugacy.Mat m} (φ : ShiftConjugacy.ModuleIso A B) (k : ℕ)
+      (c : ZMod k), 0 < k → (ShiftConjugacy.HasInvariant k φ c ↔ c = invariants φ k)) ∧
+    ShiftConjugacy.IsCompleteObstruction fun o x x_1 x_2 x_3 φ => ShiftConjugacy.Ob.mk o (invariants φ)
+'ShiftConjugacy.finite_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.FiniteIndex : Prop :=
+∀ {n : ℕ} (A : ShiftConjugacy.Mat n),
+  ShiftConjugacy.InfiniteMixing A →
+    ∃ image orderAuts,
+      (∀ (φ : ShiftConjugacy.ModuleIso A A), φ ∈ image ↔ ShiftConjugacy.Realizable φ) ∧
+        (∀ (φ : ShiftConjugacy.ModuleIso A A), φ ∈ orderAuts ↔ ShiftConjugacy.IsOrderIso φ) ∧
+          image ≤ orderAuts ∧
+            image.IsFiniteRelIndex orderAuts ∧
+              image.relIndex orderAuts ≤ Nat.card (ShiftConjugacy.Ob (ShiftConjugacy.orbitCount A))
+'ShiftConjugacy.finitely_many_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.FinitelyManyClasses : Prop :=
+∀ {n : ℕ} (A : ShiftConjugacy.Mat n),
+  ShiftConjugacy.InfiniteMixing A →
+    ∃ classes,
+      classes.card ≤ Nat.card (ShiftConjugacy.Ob (ShiftConjugacy.orbitCount A)) ∧
+        ∀ {m : ℕ} (B : ShiftConjugacy.Mat m),
+          ShiftConjugacy.Primitive B →
+            ShiftConjugacy.ShiftEquivalent A B →
+              ∃ C ∈ classes, ShiftConjugacy.Conjugate (ShiftConjugacy.edgeShift B) (ShiftConjugacy.edgeShift C.snd)
+'ShiftConjugacy.kim_roush_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.KimRoushBit : Prop :=
+have A :=
+  !![0, 0, 1, 1, 3, 0, 0;
+    1, 0, 0, 0, 3, 0, 0;
+    0, 1, 0, 0, 3, 0, 0;
+    0, 0, 1, 0, 3, 0, 0;
+    0, 0, 0, 0, 0, 0, 1;
+    1, 1, 1, 1, 10, 0, 0;
+    1, 1, 1, 1, 0, 1, 0];
+have B :=
+  !![0, 0, 1, 1, 3, 0, 0;
+    1, 0, 0, 0, 0, 0, 0;
+    0, 1, 0, 0, 0, 0, 0;
+    0, 0, 1, 0, 0, 0, 0;
+    0, 0, 0, 0, 0, 0, 1;
+    4, 5, 6, 3, 10, 0, 0;
+    4, 5, 6, 3, 0, 1, 0];
+have R :=
+  !![2, 2, 2, 1, 3, 0, 0;
+    1, 2, 2, 1, 3, 0, 0;
+    1, 1, 2, 1, 3, 0, 0;
+    1, 1, 1, 1, 3, 0, 0;
+    0, 0, 0, 0, 0, 0, 1;
+    4, 5, 6, 3, 10, 0, 0;
+    4, 5, 6, 3, 0, 1, 0];
+ShiftConjugacy.InfiniteMixing A ∧
+  ShiftConjugacy.InfiniteMixing B ∧
+    List.map (ShiftConjugacy.orbitCount A) [1, 2, 3, 4, 5] = [0, 0, 23, 28, 33] ∧
+      Nat.card (ShiftConjugacy.Ob (ShiftConjugacy.orbitCount A)) = 2 ∧
+        ∃ φ,
+          ShiftConjugacy.Represents [R] φ ∧
+            ShiftConjugacy.IsOrderIso φ ∧ ShiftConjugacy.HasInvariant 2 φ 1 ∧ ¬ShiftConjugacy.Realizable φ
+'ShiftConjugacy.harmless_missing_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.HarmlessMissingPeriod : Prop :=
+have A := !![1, 1, 0; 0, 1, 1; 1, 0, 0];
+ShiftConjugacy.InfiniteMixing A ∧
+  (∀ (k : ℕ), 0 < k → (ShiftConjugacy.orbitCount A k = 0 ↔ k = 2)) ∧
+    Nat.card (ShiftConjugacy.Ob (ShiftConjugacy.orbitCount A)) = 1
+'ShiftConjugacy.curtis_hedlund_lyndon' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.CurtisHedlundLyndon : Prop :=
+∀ {n m : ℕ} (A : ShiftConjugacy.Mat n) (B : ShiftConjugacy.Mat m)
+  (h : ↑(ShiftConjugacy.edgeShift A) ≃ ↑(ShiftConjugacy.edgeShift B)),
+  ShiftConjugacy.IsConjugacy h ↔
+    IsHomeomorph ⇑h ∧
+      ∀ (x y : ↑(ShiftConjugacy.edgeShift A)),
+        ↑y = SymbolicDynamics.FullShift.shift 1 ↑x → ↑(h y) = SymbolicDynamics.FullShift.shift 1 ↑(h x)
+'ShiftConjugacy.williams' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.Williams : Prop :=
+∀ {n m : ℕ} (A : ShiftConjugacy.Mat n) (B : ShiftConjugacy.Mat m),
+  ShiftConjugacy.Conjugate (ShiftConjugacy.edgeShift A) (ShiftConjugacy.edgeShift B) ↔
+    ShiftConjugacy.StrongShiftEquivalent A B
+'ShiftConjugacy.krieger' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.Krieger : Prop :=
+∀ {n m : ℕ} (A : ShiftConjugacy.Mat n) (B : ShiftConjugacy.Mat m),
+  ShiftConjugacy.ShiftEquivalent A B ↔ ∃ φ, ShiftConjugacy.IsOrderIso φ
+'ShiftConjugacy.conjugacy_induces_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShiftConjugacy.ConjugacyInducesIso : Prop :=
+∀ {n m : ℕ} (A : ShiftConjugacy.Mat n) (B : ShiftConjugacy.Mat m)
+  (h : ↑(ShiftConjugacy.edgeShift A) ≃ ↑(ShiftConjugacy.edgeShift B)),
+  ShiftConjugacy.IsConjugacy h →
+    ∃ φ, ShiftConjugacy.IsOrderIso φ ∧ ∀ (ψ : ShiftConjugacy.ModuleIso A B), ShiftConjugacy.Induces (⇑h) ψ ↔ ψ = φ

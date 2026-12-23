@@ -1,0 +1,210 @@
+# 2026-12-23T02:15:13Z  check.py no-key-agreement-from-garbling  JOBS=4
+OK Garbling.Definitions.Basic 6s
+OK Garbling.Common.Randomized 6s
+OK Garbling.Blind.Sums 7s
+OK Shared.Probability.Divergence.Hellinger 9s
+OK Garbling.Blind.Decoupling.Indicators 5s
+OK Garbling.Blind.Decoupling.SmallSets 4s
+OK Garbling.Definitions.Oracle 6s
+OK Garbling.Blind.Decoupling.Information 5s
+OK Garbling.Separation.Algorithms 5s
+OK Garbling.Definitions.BlackBox 5s
+OK Garbling.Common.Queries 5s
+OK Shared.Cryptography.Ideal.Protocols 5s
+OK Garbling.Definitions.Attack 5s
+OK Garbling.Definitions.Scheme 5s
+OK Garbling.Common.Counting 6s
+OK Garbling.Separation.Repetition 6s
+OK Garbling.Separation.Sampling 6s
+OK Garbling.Separation.Strings 6s
+OK Garbling.Common.Tables 6s
+OK Garbling.Separation.Implementation 4s
+OK Garbling.Separation.Locality 7s
+OK Garbling.Corollaries.Definitions 7s
+OK Garbling.Blind.Decoupling.Stopping 3s
+OK Garbling.Common.Conversation 6s
+OK Garbling.Common.Guessing 6s
+OK Garbling.Blind.Requests 3s
+OK Garbling.Statements 3s
+OK Garbling.Separation.Planting 5s
+OK Garbling.Rejecting.Answering 4s
+OK Garbling.Blind.Entries 3s
+OK Garbling.Common.Locality 5s
+OK Garbling.Rejecting.Independence 5s
+OK Garbling.Blind.Decoupling.Crowd 4s
+OK Garbling.Rejecting.Actions 6s
+OK Garbling.Blind.Board 4s
+OK Garbling.Separation.Concentration 5s
+OK Garbling.Blind.Decoupling.Symmetry 4s
+OK Garbling.Rejecting.Process 5s
+OK Garbling.Blind.Holding 6s
+OK Garbling.Blind.Decoupling.Sparse 6s
+OK Garbling.Blind.Eve.Unguessable 7s
+OK Garbling.Blind.Decoupling.Pinning 5s
+OK Garbling.Blind.World 4s
+OK Garbling.Blind.Decoupling.Continuation 4s
+OK Garbling.Blind.Decoupling.Targets 4s
+OK Garbling.Blind.Decoupling.Decoys 4s
+OK Garbling.Blind.Touching 5s
+OK Garbling.Blind.Tracking 4s
+OK Garbling.Blind.Decoupling.Frequent 5s
+OK Garbling.Blind.Potentials 5s
+OK Garbling.Blind.Leads 5s
+OK Garbling.Blind.Runs 8s
+OK Garbling.Blind.Truth 5s
+OK Garbling.Blind.Decoupling.Detours 5s
+OK Garbling.Blind.Session 4s
+OK Garbling.Common.RandomTable 4s
+OK Garbling.Blind.Decoupling.OffTrack 4s
+OK Garbling.Blind.Decoupling.Follow 5s
+OK Garbling.Blind.Programming.Updates 6s
+OK Garbling.Rejecting.Invariants 4s
+OK Garbling.Blind.Decoupling.Resampling 5s
+OK Garbling.Blind.Decoupling.Count 6s
+OK Garbling.Blind.Ties 5s
+OK Garbling.Blind.Values 4s
+OK Garbling.Blind.Message.Announcement 4s
+OK Garbling.Separation.Redrawing 3s
+OK Garbling.Blind.Decoupling.Transfer 6s
+OK Garbling.Separation.Collisions 5s
+OK Garbling.Blind.Parameters 4s
+OK Garbling.Blind.Eve.Closure 7s
+OK Garbling.Blind.Decoupling.Shrinking 6s
+OK Garbling.Rejecting.Product 6s
+OK Garbling.Blind.Decoupling.Cleanup 6s
+OK Garbling.Blind.Programming.Shrinking 6s
+OK Garbling.Separation.Seeds 6s
+OK Garbling.Separation.Format 6s
+OK Garbling.Blind.Programming.Slack 7s
+OK Garbling.Blind.Message.Examination 8s
+OK Garbling.Blind.Powers 9s
+OK Garbling.Blind.Eve.Algorithm 8s
+OK Garbling.Blind.Programming.Reserving 8s
+OK Garbling.Separation.Privacy 7s
+OK Garbling.Blind.Decoupling.Drift 7s
+OK Garbling.Blind.Programming.Poised 6s
+OK Garbling.Blind.Decoupling.Learning 6s
+OK Garbling.Blind.Decoupling.Outcome 5s
+OK Garbling.Rejecting.Guess 5s
+OK Garbling.Rejecting.Light 6s
+OK Garbling.Blind.Programming.Posting 4s
+OK Garbling.Blind.Message.Turn 7s
+OK Garbling.Separation.OneWay 5s
+OK Garbling.Separation.Rare 3s
+OK Garbling.Blind.Eve.Serving 7s
+OK Garbling.Blind.Programming.Deferring 7s
+OK Garbling.Blind.Programming.HeavyQueries 4s
+OK Garbling.Blind.Message.Learning 4s
+OK Garbling.Rejecting.BadEvents 3s
+OK Garbling.Blind.Decoupling.Numbers 6s
+OK Garbling.Rejecting.Real 4s
+OK Garbling.Blind.Programming.Running 5s
+OK Garbling.Blind.Eve.Coins 4s
+OK Garbling.Blind.Eve.Iterations 4s
+OK Garbling.Separation.Games 8s
+OK Garbling.Blind.Programming.Preparing 6s
+OK Garbling.Separation.Few 5s
+OK Garbling.Rejecting.Eve 8s
+OK Garbling.Blind.Eve.Averaging 7s
+OK Garbling.Common.NormalForm 5s
+OK Garbling.Blind.Message.Step 5s
+OK Garbling.Blind.Decoupling.Step 4s
+OK Garbling.Blind.Programming.Step 3s
+OK Garbling.Blind.Rate 4s
+OK Garbling.Separation.Security 5s
+OK Garbling.Separation.FixedTable 5s
+OK Garbling.Blind.Ends 5s
+OK Garbling.Blind.Eve 3s
+OK Garbling.Rejecting.Failure 4s
+OK Garbling.Blind.Epoch 7s
+OK Garbling.Common.Reduction 5s
+OK Garbling.Blind.SmallShapes 4s
+OK Garbling.Separation.Joining 5s
+OK Garbling.Corollaries.Providing 5s
+OK Garbling.Corollaries.Usual 5s
+OK Garbling.Rejecting.Main 5s
+OK Garbling.Blind.Main 4s
+OK Garbling.Sanity.Encryption 6s
+OK Garbling.Corollaries.Weaker 6s
+OK Garbling.Corollaries.Statements 4s
+OK Garbling.Separation.Main 5s
+OK Garbling.Sanity.Games 4s
+OK Garbling.Sanity.Circuits 5s
+OK Garbling.Sanity.Attack 5s
+OK Garbling.Main 4s
+OK Garbling.Sanity.Oracle 6s
+OK Garbling.Sanity.Cipher 6s
+OK Garbling.Corollaries.Main 5s
+built 177 of 177 modules
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.Probability.Measure.Definitions 3s
+OK Shared.Cryptography.Definitions.Protocols 4s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Cryptography.Definitions.OracleProtocols 5s
+OK Garbling.Definitions.Basic 4s
+OK Garbling.Definitions.BlackBox 4s
+OK Garbling.Definitions.Oracle 5s
+OK Garbling.Definitions.Scheme 4s
+OK Garbling.Definitions.Attack 4s
+OK Garbling.Corollaries.Definitions 3s
+OK Garbling.Statements 3s
+OK Garbling.Corollaries.Statements 2s
+built 14 of 14 modules
+TRUSTED 8 files, 582 lines
+LIBRARY 6 files, 457 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS Garbling.noKeyAgreementFromGarbling : Garbling.NoKeyAgreementFromGarbling (1790 declarations replayed)
+PASS Garbling.noKeyAgreementFromBlindGarbling : Garbling.NoKeyAgreementFromBlindGarbling (2042 declarations replayed)
+PASS Garbling.attackOnRejectingOracle : Garbling.AttackOnRejectingOracle (0 declarations replayed)
+PASS Garbling.attackOnBlindOracle : Garbling.AttackOnBlindOracle (0 declarations replayed)
+PASS Garbling.noUsualConstruction : Garbling.NoUsualConstruction (39 declarations replayed)
+PASS Garbling.noUsualBlindConstruction : Garbling.NoUsualBlindConstruction (3 declarations replayed)
+PASS Garbling.noUnpredictableConstruction : Garbling.NoUnpredictableConstruction (90 declarations replayed)
+PASS Garbling.noUnpredictableBlindConstruction : Garbling.NoUnpredictableBlindConstruction (2 declarations replayed)
+PASS Garbling.noKeyAgreementFromPlainGarbling : Garbling.NoKeyAgreementFromPlainGarbling (2 declarations replayed)
+PASS Garbling.noKeyAgreementFromOneWayFunctions : Garbling.NoKeyAgreementFromOneWayFunctions (6 declarations replayed)
+PROOF-ONLY Garbling.first_eq_none (0 declarations replayed)
+PROOF-ONLY Garbling.of_first_eq_some (0 declarations replayed)
+PROOF-ONLY Garbling.first_congr (0 declarations replayed)
+PROOF-ONLY Garbling.oracle_eval (0 declarations replayed)
+PROOF-ONLY Garbling.breaksWithLoss_iff [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Rejecting.Board.credit_perform [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Rejecting.sum_hits_le [98 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Rejecting.State.Sound.product [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Rejecting.State.Sound.nearly_independent [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Rejecting.State.Sound.plain_light [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Rejecting.pr_bad_le [115 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Rejecting.Truthful.run_carryOut [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Separation.implementation_ofTable [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Separation.often_collisionFree [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Separation.secure_against_reveal [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Separation.attack_on_fixed_table [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Blind.message [119 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Blind.decouple [143 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Blind.program [144 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Blind.close [124 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Blind.broken_of_requests [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Garbling.Sanity.construction_from_encryption [9 declarations outside the trusted modules] (32 declarations replayed)
+PROOF-ONLY Garbling.Sanity.construction_from_oneWayEncryption [10 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Garbling.Sanity.construction_has_content [9 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Garbling.Sanity.secure_implementation_of_no_construction (1 declarations replayed)
+PROOF-ONLY Garbling.Sanity.circuits_form_a_language [13 declarations outside the trusted modules] (42 declarations replayed)
+PROOF-ONLY Garbling.Sanity.circuits_form_a_plainLanguage [13 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Garbling.Sanity.garbledCipher_is_a_protocol [5 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY Garbling.Sanity.identity_is_broken (1 declarations replayed)
+PROOF-ONLY Garbling.Sanity.leak_is_caught (1 declarations replayed)
+PROOF-ONLY Garbling.Sanity.clear_circuit_is_broken (4 declarations replayed)
+PROOF-ONLY Garbling.Sanity.validity_test_is_caught (2 declarations replayed)
+PROOF-ONLY Garbling.Sanity.marked_pair_is_broken (4 declarations replayed)
+PROOF-ONLY Garbling.Sanity.oracle_garbles (1 declarations replayed)
+PROOF-ONLY Garbling.Sanity.one_pair_reveals_nothing (1 declarations replayed)
+PROOF-ONLY Garbling.Sanity.entries_independent (1 declarations replayed)
+PROOF-ONLY Garbling.Sanity.integrals_exist (1 declarations replayed)
+PROOF-ONLY Garbling.Sanity.breaking_finds_the_key (2 declarations replayed)
+PROOF-ONLY Garbling.Sanity.queries_are_needed (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 6a7258a861048664 passed

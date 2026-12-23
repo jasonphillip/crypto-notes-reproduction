@@ -1,0 +1,154 @@
+# lean exit status 0
+# theorems asked: 19
+'PlainMinRank.one_point_gives_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.OnePointGivesRegion : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth) (x y : ℝ),
+  PlainMinRank.FewMatrices x y →
+    PlainMinRank.Hard 𝒞 level (PlainMinRank.minRankAt x y) → PlainMinRank.RegionIsHard 𝒞 level
+'PlainMinRank.region_gives_support_learning' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.RegionGivesSupportLearning : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  PlainMinRank.RegionIsHard 𝒞 level →
+    ∀ (x y z : ℝ),
+      PlainMinRank.InRegion x y →
+        0 ≤ z → z < x + y - 1 → PlainMinRank.Hard 𝒞 level (PlainMinRank.supportLearningAt x y z)
+'PlainMinRank.region_gives_hard_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.RegionGivesHardKeys : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  PlainMinRank.RegionIsHard 𝒞 level →
+    ∀ (y : ℝ),
+      0 < y →
+        y < 1 →
+          PlainMinRank.Hard 𝒞 level fun n =>
+            PlainMinRank.supportLearning n n ((n ^ 2 - 8 * PlainMinRank.power n y ^ 2) / 2) (PlainMinRank.power n y)
+              (8 * PlainMinRank.power n y ^ 2)
+'PlainMinRank.scheme_is_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.SchemeIsCorrect : Prop :=
+∀ (n r : ℕ), (PlainMinRank.scheme n r).Correct (4 / 2 ^ (49 * r ^ 4))
+'PlainMinRank.region_gives_secure_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.RegionGivesSecureScheme : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  PlainMinRank.RegionIsHard 𝒞 level →
+    ∀ (y : ℝ), 0 < y → y < 1 → level.holds fun n => 𝒞.Secure (PlainMinRank.scheme n (PlainMinRank.power n y))
+'PlainMinRank.scheme_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.SchemeIsEfficient : Prop :=
+∀ (y : ℚ), 0 < y → y < 1 → Cryptography.Encryption.IsEfficient fun n => PlainMinRank.scheme n (PlainMinRank.power n ↑y)
+'PlainMinRank.region_gives_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.RegionGivesEncryption : Prop :=
+∀ (level : PlainMinRank.Growth),
+  PlainMinRank.RegionIsHard PlainMinRank.Circuits.classical level → Cryptography.EncryptionExists level.holds
+'PlainMinRank.region_is_one_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.RegionIsOneAssumption : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth) (y ε : ℝ),
+  4 / 5 ≤ y →
+    y < 1 →
+      0 < ε →
+        ε ≤ 1 / 2 ^ 1330 →
+          (PlainMinRank.Hard 𝒞 level (PlainMinRank.minRankAt ((2 + ε) * (1 - y)) y) ↔ PlainMinRank.RegionIsHard 𝒞 level)
+'PlainMinRank.search_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.SearchSuffices : Prop :=
+∀ (level : PlainMinRank.Growth) (x y : ℝ),
+  PlainMinRank.SecretIsHardToFind level x y →
+    PlainMinRank.Hard PlainMinRank.Circuits.classical level (PlainMinRank.minRankAt x y)
+'PlainMinRank.encryption_at_any_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.EncryptionAtAnyRank : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth) (x y : ℝ),
+  PlainMinRank.FewMatrices x y →
+    PlainMinRank.Hard 𝒞 level (PlainMinRank.minRankAt x y) →
+      ∀ (y' : ℝ), 0 < y' → y' < 1 → level.holds fun n => 𝒞.Secure (PlainMinRank.scheme n (PlainMinRank.power n y'))
+'PlainMinRank.encryption_from_plain_minRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.EncryptionFromPlainMinRank : Prop :=
+∀ (level : PlainMinRank.Growth) (x y : ℝ),
+  PlainMinRank.FewMatrices x y → PlainMinRank.SecretIsHardToFind level x y → Cryptography.EncryptionExists level.holds
+'PlainMinRank.designed_to_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.DesignedToUniform : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (κ : PlainMinRank.Constants) (C : ℕ) (e : ℝ),
+  0 < e →
+    ∃ B C₀,
+      0 < B ∧
+        ∀ᶠ (t : ℕ) in Filter.atTop,
+          ∀ (S : ℕ) (ε : ℝ),
+            0 < S →
+              1 / 2 ^ 2 ^ (Nat.log 2 t / B) ≤ ε →
+                𝒞.HasPrimitives κ B (Nat.log 2 t) (t ^ C₀ * S) ε → 𝒞.AllShapesAreHard C e t S (↑t ^ C₀ * ε)
+'PlainMinRank.small_pads_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.SmallPadsSuffice : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (κ : PlainMinRank.Constants) (C : ℕ) (e : ℝ),
+  0 < C →
+    0 < e →
+      ∃ B C₀,
+        0 < B ∧
+          ∀ᶠ (t : ℕ) in Filter.atTop,
+            ∀ (S : ℕ) (ε : ℝ),
+              have N := Nat.log 2 t;
+              0 < S →
+                1 / 2 ^ 2 ^ (N / B) ≤ ε →
+                  𝒞.HasCommonSupportPads κ.ρ κ.lam N (N / B) (15 * C * N) (t ^ C₀ * S) ε →
+                    (∀ (l : ℕ), N / B ≤ l → l ≤ N → 𝒞.HasPlantedSystem κ.μ κ.γ l (t ^ C₀ * S) ε) →
+                      (∃ M ≤ 2 ^ (N / B), 𝒞.HasHintingCircuits κ.c M N (t ^ C₀ * S) ε) →
+                        𝒞.AllShapesAreHard (3 * C) e t S (↑t ^ C₀ * ε)
+'PlainMinRank.equivalences' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.Equivalences : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  (PlainMinRank.PrimitivesExist 𝒞 level ↔
+      ∃ x y z,
+        0 < x ∧ x < 1 ∧ 0 < y ∧ y < 1 ∧ x / 2 < z ∧ PlainMinRank.Hard 𝒞 level (PlainMinRank.supportLearningAt x y z)) ∧
+    (PlainMinRank.PrimitivesExist 𝒞 level ↔
+        ∀ (x y z : ℝ),
+          PlainMinRank.InRegion x y →
+            0 ≤ z → z < x + y - 1 → PlainMinRank.Hard 𝒞 level (PlainMinRank.supportLearningAt x y z)) ∧
+      (PlainMinRank.PrimitivesExist 𝒞 level ↔ ∀ (C : ℕ) (e : ℝ), 0 < e → level.holds (𝒞.AllShapesAreHard C e)) ∧
+        (PlainMinRank.PrimitivesExist 𝒞 level ↔ PlainMinRank.RegionIsHard 𝒞 level)
+'PlainMinRank.powers_of_two_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.PowersOfTwoSuffice : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  (∀ (x y z : ℝ),
+      0 < x →
+        x < 1 →
+          0 < y →
+            y < 1 →
+              x / 2 < z →
+                PlainMinRank.HardAtPowersOfTwo 𝒞 level (PlainMinRank.supportLearningAt x y z) →
+                  PlainMinRank.PrimitivesExist 𝒞 level) ∧
+    (∀ (x y : ℝ),
+        PlainMinRank.FewMatrices x y →
+          PlainMinRank.HardAtPowersOfTwo 𝒞 level (PlainMinRank.minRankAt x y) → PlainMinRank.PrimitivesExist 𝒞 level) ∧
+      ∀ (y ε : ℝ),
+        4 / 5 ≤ y →
+          y < 1 →
+            0 < ε →
+              ε ≤ 1 / 2 ^ 1330 →
+                PlainMinRank.HardAtPowersOfTwo 𝒞 level (PlainMinRank.minRankAt ((2 + ε) * (1 - y)) y) →
+                  PlainMinRank.PrimitivesExist 𝒞 level
+'PlainMinRank.region_extends_to_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.RegionExtendsToRectangles : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  PlainMinRank.PrimitivesExist 𝒞 level ↔ PlainMinRank.RectangularRegionIsHard 𝒞 level
+'PlainMinRank.three_rectangular_problems' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.ThreeRectangularProblems : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  PlainMinRank.PrimitivesExist 𝒞 level ↔
+    (PlainMinRank.HardAtPowersOfTwo 𝒞 level fun n => PlainMinRank.minRank (n ^ 100) (n ^ 300) (n ^ 350) (n ^ 26)) ∧
+      (PlainMinRank.HardAtPowersOfTwo 𝒞 level fun n =>
+          PlainMinRank.minRank (n ^ 329 / 4) (3 * n ^ 294 / 32) (n ^ 36) (n ^ 294 / 32)) ∧
+        PlainMinRank.HardAtPowersOfTwo 𝒞 level fun n => PlainMinRank.minRank (n ^ 300) (n ^ 365) (n ^ 75) (n ^ 297)
+'PlainMinRank.single_matrices_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.SingleMatricesSuffice : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (level : PlainMinRank.Growth),
+  PlainMinRank.PrimitivesExist 𝒞 level ↔ PlainMinRank.SingleMatrixPrimitivesExist 𝒞 level
+'PlainMinRank.generator_replaces_planted_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlainMinRank.GeneratorReplacesPlantedSystems : Prop :=
+∀ (𝒞 : PlainMinRank.Circuits) (c C : ℕ) (e : ℝ),
+  2 ≤ c →
+    0 < e →
+      ∃ B C₀,
+        0 < B ∧
+          ∀ᶠ (t : ℕ) in Filter.atTop,
+            ∀ (S : ℕ) (ε : ℝ) (ξ dmin M L d : ℕ),
+              0 < S →
+                1 / 2 ^ 2 ^ (Nat.log 2 t / B) ≤ ε →
+                  2 ≤ ξ →
+                    3 ≤ L →
+                      B * (ξ ^ 48 * L ^ 4 * d) ≤ Nat.log 2 t →
+                        𝒞.HasPadsAndHints ξ c (Nat.log 2 t) dmin M (t ^ C₀ * S) ε →
+                          𝒞.HasProgramGenerator dmin L d (t ^ C₀ * S) ε → 𝒞.AllShapesAreHard C e t S (↑t ^ C₀ * ε)

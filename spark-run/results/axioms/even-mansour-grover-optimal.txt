@@ -1,0 +1,108 @@
+# lean exit status 0
+# theorems asked: 12
+'QuantumEvenMansour.eleven_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.ElevenRounds : Prop :=
+∃ c > 0,
+  ∀ (n q : ℕ),
+    1 ≤ n →
+      1 ≤ q →
+        ↑q ≤ c * √(2 ^ n) / √(↑n ^ 3) →
+          QuantumEvenMansour.AdvantageAtMost QuantumEvenMansour.Model.Q2 (fun K x => K) q (1 / 3)
+'QuantumEvenMansour.five_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.FiveRounds : Prop :=
+∃ c > 0,
+  ∀ (n q : ℕ),
+    1 ≤ n →
+      1 ≤ q →
+        ↑q ≤ c * √(2 ^ n) / √(↑n ^ 3) →
+          QuantumEvenMansour.AdvantageAtMost QuantumEvenMansour.Model.Q1 (fun K x => K) q (1 / 3)
+'QuantumEvenMansour.single_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.SingleKey : Prop :=
+∃ C,
+  ∀ (model : QuantumEvenMansour.Model) (n r q : ℕ) (Key : Type) [inst : Fintype Key] [Nonempty Key]
+    (k : Key → Fin (r + 1) → QuantumEvenMansour.Block n),
+    1 ≤ n →
+      1 ≤ q →
+        QuantumEvenMansour.Model.rounds 5 11 13 model ≤ r →
+          (∀ (i : Fin (r + 1)), Function.Injective fun x => k x i) →
+            QuantumEvenMansour.AdvantageAtMost model k q (C * (√(↑n ^ 3) * ↑q / √↑(Fintype.card Key))) ∧
+              QuantumEvenMansour.KeyRecoveryAtMost model k q (C * (↑n ^ 3 * ↑q ^ 2 / ↑(Fintype.card Key)))
+'QuantumEvenMansour.grover_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.GroverSearch : Prop :=
+∀ r ≥ 1,
+  ∃ c > 0,
+    ∀ (model : QuantumEvenMansour.Model) (n q : ℕ) (Key : Type) [inst : Fintype Key] [Nonempty Key]
+      (k : Key → Fin (r + 1) → QuantumEvenMansour.Block n),
+      (∀ (i : Fin (r + 1)), Function.Injective fun x => k x i) →
+        1 ≤ q → q ^ 2 ≤ Fintype.card Key → ∃ A, c * (↑q ^ 2 / ↑(Fintype.card Key)) ≤ QuantumEvenMansour.keyRecovery k A
+'QuantumEvenMansour.grover_breaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.GroverBreaks : Prop :=
+∀ (model : QuantumEvenMansour.Model) (n r q : ℕ) (Key : Type) [inst : Fintype Key] [Nonempty Key]
+  (k : Key → Fin (r + 1) → QuantumEvenMansour.Block n),
+  1 ≤ r →
+    (∀ (i : Fin (r + 1)), Function.Injective fun x => k x i) →
+      64 ≤ Fintype.card Key →
+        2 * ↑r * √↑(Fintype.card Key) ≤ ↑q →
+          ¬QuantumEvenMansour.KeyRecoveryAtMost model k q (1 / 3) ∧
+            ¬QuantumEvenMansour.AdvantageAtMost model k q (1 / 3)
+'QuantumEvenMansour.independent_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.IndependentKeys : Prop :=
+∀ (model : QuantumEvenMansour.Model) (n r q s : ℕ) (Key : Type) [inst : Fintype Key] [inst_1 : Nonempty Key]
+  (k : Key → Fin (r + 1) → QuantumEvenMansour.Block n),
+  1 ≤ s →
+    QuantumEvenMansour.Model.rounds (4 * s - 1) (4 * s - 1) (4 * s + 1) model ≤ r →
+      QuantumEvenMansour.IsUniform k → QuantumEvenMansour.AdvantageAtMost model k q (30 * ↑q * √(12 * ↑q / 2 ^ n) ^ s)
+'QuantumEvenMansour.independent_keys_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.IndependentKeysExponent : Prop :=
+∀ (n r q s : ℕ),
+  1 ≤ s →
+    4 * s - 1 ≤ r →
+      ↑q ≤ (2 ^ n) ^ (↑s / (↑s + 2)) / 90 →
+        QuantumEvenMansour.AdvantageAtMost QuantumEvenMansour.Model.Q2 (fun k => k) q (1 / 3)
+'QuantumEvenMansour.independent_keys_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.IndependentKeys128 : Prop :=
+QuantumEvenMansour.AdvantageAtMost QuantumEvenMansour.Model.Q2 (fun k => k) (2 ^ 72) 0.31
+'QuantumEvenMansour.adjacent_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.AdjacentKeys : Prop :=
+∃ C,
+  ∀ (model : QuantumEvenMansour.Model) (n r q : ℕ) (Key : Type) [inst : Fintype Key] [inst_1 : Nonempty Key]
+    (k : Key → Fin (r + 1) → QuantumEvenMansour.Block n),
+    1 ≤ q →
+      QuantumEvenMansour.Model.rounds 3 7 9 model ≤ r →
+        (∀ (i : Fin r), QuantumEvenMansour.IsUniform fun K => (k K i.castSucc, k K i.succ)) →
+          (model = QuantumEvenMansour.Model.Q1 → QuantumEvenMansour.IsUniform fun K => (k K (Fin.last r), k K 0)) →
+            QuantumEvenMansour.AdvantageAtMost model k q (C * (↑q / √(2 ^ n)))
+'QuantumEvenMansour.single_key_more_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.SingleKeyMoreRounds : Prop :=
+∃ C,
+  ∀ (model : QuantumEvenMansour.Model) (n r q : ℕ) (Key : Type) [inst : Fintype Key] [Nonempty Key]
+    (k : Key → Fin (r + 1) → QuantumEvenMansour.Block n),
+    1 ≤ q →
+      QuantumEvenMansour.Model.rounds 9 19 21 model ≤ r →
+        (∀ (i : Fin (r + 1)), Function.Injective fun x => k x i) →
+          have δ := ↑q / √↑(Fintype.card Key) * (1 + √(↑n ^ 3) * ↑q / √(2 ^ n));
+          QuantumEvenMansour.AdvantageAtMost model k q (C * δ) ∧
+            QuantumEvenMansour.KeyRecoveryAtMost model k q (C * δ ^ 2)
+'QuantumEvenMansour.full_length_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.FullLengthKeys : Prop :=
+∀ ε > 0,
+  ∃ c > 0,
+    ∀ (model : QuantumEvenMansour.Model) (n r q : ℕ)
+      (k : QuantumEvenMansour.Block n → Fin (r + 1) → QuantumEvenMansour.Block n),
+      1 ≤ n →
+        1 ≤ q →
+          QuantumEvenMansour.Model.rounds 9 19 21 model ≤ r →
+            (∀ (i : Fin (r + 1)), Function.Injective fun x => k x i) →
+              ↑q ≤ c * √(2 ^ n) / √√(↑n ^ 3) →
+                QuantumEvenMansour.AdvantageAtMost model k q ε ∧ QuantumEvenMansour.KeyRecoveryAtMost model k q ε
+'QuantumEvenMansour.short_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumEvenMansour.ShortKeys : Prop :=
+∃ C,
+  ∀ (model : QuantumEvenMansour.Model) (n r q : ℕ) (Key : Type) [inst : Fintype Key] [Nonempty Key]
+    (k : Key → Fin (r + 1) → QuantumEvenMansour.Block n),
+    1 ≤ q →
+      QuantumEvenMansour.Model.rounds 9 19 21 model ≤ r →
+        (∀ (i : Fin (r + 1)), Function.Injective fun x => k x i) →
+          n ^ 3 * Fintype.card Key ≤ 2 ^ n →
+            QuantumEvenMansour.AdvantageAtMost model k q (C * (↑q / √↑(Fintype.card Key))) ∧
+              QuantumEvenMansour.KeyRecoveryAtMost model k q (C * (↑q ^ 2 / ↑(Fintype.card Key)))

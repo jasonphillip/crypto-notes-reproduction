@@ -1,0 +1,176 @@
+# lean exit status 0
+# theorems asked: 25
+'RefutingSat.encryption_from_dense_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.EncryptionFromDenseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  (∀ (c : ℕ), RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => n ^ c) →
+    Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'RefutingSat.obfuscation_from_dense_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.ObfuscationFromDenseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  ∀ δ > 0,
+    (RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => 2 ^ n ^ δ) →
+      Cryptography.ObfuscationExists (Cryptography.AtSize fun x => 2 ^ x) ∧
+        Cryptography.CCAEncryptionExists (Cryptography.AtSize fun x => 2 ^ x)
+'RefutingSat.lpn_from_sparse_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.LPNFromSparseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  ∀ a > 1 / 2,
+    ∀ σ > 1 / 2,
+      (RefutingSat.RefutationIsHard model 3 (RefutingSat.sparse a) fun n => 2 ^ n ^ σ) →
+        RefutingSat.ConstantNoiseLPNIsHard ∧ Cryptography.EncryptionExists Cryptography.Polynomially
+'RefutingSat.subexponential_from_dense_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.SubexponentialFromDenseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  ∀ δ > 0,
+    (RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => 2 ^ n ^ δ) → RefutingSat.SubexponentialConclusion
+'RefutingSat.hypothesis_from_dense_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.HypothesisFromDenseFormulas : Prop :=
+∀ κ > 0,
+  ∀ (c₀ : ℕ),
+    ∃ s,
+      ∀ (model : RefutingSat.Model),
+        ((∀ (c : ℕ), RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => n ^ c) →
+            ∀ (q : ℕ), ∀ᶠ (z : ℕ) in Filter.atTop, s.Hypothesis z (2 ^ (q * z))) ∧
+          ∀ δ > 0,
+            (RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => 2 ^ n ^ δ) →
+              ∃ r > 0, ∀ᶠ (z : ℕ) in Filter.atTop, s.Hypothesis z (2 ^ 2 ^ (z / r))
+'RefutingSat.scheme_from_dense_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.SchemeFromDenseFormulas : Prop :=
+∀ κ > 0,
+  ∀ (c₀ a₀ a : ℕ) (E : (p : ThreeXors.Paper.Parameters κ c₀) → ThreeXors.Paper.EncryptionMaps (p.length a₀)),
+    ThreeXors.Paper.EncryptionWorks κ c₀ a₀ a E →
+      ∃ s,
+        ∀ (model : RefutingSat.Model),
+          (∀ (c : ℕ), RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => n ^ c) →
+            ∀ (q : ℕ),
+              ∀ᶠ (m : ℕ) in Filter.atTop,
+                ∃ (h : c₀ ≤ m), (E { toSetting := s, m := m, isScale := h }).scheme.CCA (2 ^ (q * m)) (1 / 2 ^ (q * m))
+'RefutingSat.forger_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.ForgerExists : Prop :=
+∃ c,
+  ∀ (k n m S : ℕ) [inst : NeZero n],
+    0 < S →
+      (RefutingSat.PartiteHardToRefute k n m ((S + k * n * m + 2) ^ c) →
+          ∃ forged,
+            1 / 2 ≤ forged.pr RefutingSat.PartiteSatisfiable ∧
+              Cryptography.Indist S (1 / ↑S) forged (unif (RefutingSat.Formula k n m))) ∧
+        ∀ (model : RefutingSat.Model),
+          RefutingSat.HardToRefute model k n m ((S + k * n * m + 2) ^ c) →
+            ∃ forged,
+              1 / 2 ≤ forged.pr RefutingSat.Satisfiable ∧
+                Cryptography.Indist S (1 / ↑S) forged (RefutingSat.randomFormula model k n m)
+'RefutingSat.hints_from_dense_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.HintsFromDenseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  ((∀ (c : ℕ), RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => n ^ c) →
+      RefutingSat.HintsArePolynomiallyHard) ∧
+    ∀ δ > 0,
+      (RefutingSat.RefutationIsHard model 3 RefutingSat.dense fun n => 2 ^ n ^ δ) →
+        RefutingSat.HintsAreSubexponentiallyHard
+'RefutingSat.hints_at_each_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.HintsAtEachLength : Prop :=
+∃ C > 0,
+  ∃ C' > 0,
+    ∀ (model : RefutingSat.Model),
+      ∀ᶠ (v : ℕ) in Filter.atTop,
+        ∀ (u L : ℕ),
+          C * v ≤ u →
+            u ≤ 2 * C * v →
+              L ^ 400 ≤ 2 ^ v →
+                RefutingSat.HardToRefute model 3 (2 ^ v) ⌊RefutingSat.dense (2 ^ v)⌋₊ (2 ^ (C' * (L + v))) →
+                  RefutingSat.HintIsHard u L
+'RefutingSat.hints_from_sparse_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.HintsFromSparseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  ∀ a > 1 / 2,
+    ∀ σ > 1 / 2,
+      (RefutingSat.RefutationIsHard model 3 (RefutingSat.sparse a) fun n => 2 ^ n ^ σ) →
+        ∀ γ < 2 * σ, RefutingSat.HintsAreHardAtExponent γ
+'RefutingSat.encryption_from_refutation_and_hints' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.EncryptionFromRefutationAndHints : Prop :=
+∀ (k : ℕ),
+  ∀ ε > 0,
+    ((∀ (c : ℕ), RefutingSat.HardInSomeModel k (fun x => x ^ (1 + ε)) fun n => n ^ c) →
+        RefutingSat.HintsArePolynomiallyHard → Cryptography.CCAEncryptionExists Cryptography.Polynomially) ∧
+      ∀ δ > 0,
+        (RefutingSat.HardInSomeModel k (fun x => x ^ (1 + ε)) fun n => 2 ^ n ^ δ) →
+          (RefutingSat.HintsAreSubexponentiallyHard → RefutingSat.SubexponentialConclusion) ∧
+            ∀ γ > 1,
+              RefutingSat.HintsAreHardAtExponent γ →
+                ∀ β < γ, Cryptography.CCAEncryptionExists (RefutingSat.AtExponent β)
+'RefutingSat.encryption_from_any_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.EncryptionFromAnyWidth : Prop :=
+∀ (k : ℕ),
+  ∀ ε > 0,
+    ∀ σ > 1 / 2,
+      (RefutingSat.HardInSomeModel k (fun x => x ^ (1 + ε)) fun n => 2 ^ n ^ σ) →
+        ∀ β < 2 * σ, Cryptography.CCAEncryptionExists (RefutingSat.AtExponent β)
+'RefutingSat.minRank_from_sparse_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.MinRankFromSparseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  ∀ a > 1 / 2,
+    ∀ β > 1,
+      (∃ σ > β / 2, RefutingSat.RefutationIsHard model 3 (RefutingSat.sparse a) fun n => 2 ^ n ^ σ) ∨
+          (∀ (c : ℕ), RefutingSat.RefutationIsHard model 3 (RefutingSat.sparse a) fun n => 2 ^ Real.logb 2 n ^ c) ∧
+            ((∃ σ > β / 2, RefutingSat.SatIsHard 3 σ) ∨ ∃ γ > β, RefutingSat.HintsAreHardAtExponent γ) →
+        RefutingSat.MinRankIsHard (RefutingSat.AtExponent β) ∧ RefutingSat.ConstantNoiseLPNIsHard
+'RefutingSat.scheme_from_sparse_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.SchemeFromSparseFormulas : Prop :=
+∀ (model : RefutingSat.Model),
+  ∀ a > 1 / 2,
+    ∀ σ > 1 / 2,
+      (RefutingSat.RefutationIsHard model 3 (RefutingSat.sparse a) fun n => 2 ^ n ^ σ) →
+        ∀ (y : ℝ),
+          0 < y → y < 1 → Cryptography.Polynomially fun t => (PlainMinRank.scheme t (PlainMinRank.power t y)).Hides
+'RefutingSat.rarely_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.RarelySatisfiable : Prop :=
+∀ (model : RefutingSat.Model) (k n m : ℕ) [inst : NeZero n],
+  (RefutingSat.randomFormula model k n m).pr RefutingSat.Satisfiable ≤ 2 ^ n * (1 - 1 / 2 ^ k) ^ m
+'RefutingSat.exhaustive_search_refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.ExhaustiveSearchRefutes : Prop :=
+∃ c,
+  ∀ (model : RefutingSat.Model) (n m : ℕ) [inst : NeZero n],
+    6 * (n + 1) ≤ m → ¬RefutingSat.HardToRefute model 3 n m ((2 ^ n + m + 2) ^ c)
+'RefutingSat.tiny_circuits_do_not_refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.TinyCircuitsDoNotRefute : Prop :=
+∀ (model : RefutingSat.Model) (n m S : ℕ) [inst : NeZero n],
+  18 * (S + 1) ^ 2 ≤ n → RefutingSat.HardToRefute model 3 n m S
+'RefutingSat.hardness_is_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.HardnessIsMonotone : Prop :=
+∀ (model : RefutingSat.Model) (k n m S : ℕ) [inst : NeZero n],
+  RefutingSat.HardToRefute model k n m S → ∀ m' ≤ m, ∀ S' ≤ S, RefutingSat.HardToRefute model k n m' S'
+'RefutingSat.planting_implies_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.PlantingImpliesHardness : Prop :=
+∀ (model : RefutingSat.Model) (k n m S : ℕ) [inst : NeZero n] (planted : Law (RefutingSat.Formula k n m)),
+  ∀ ε < 1 / 2,
+    (∀ Φ ∈ planted.support, RefutingSat.Satisfiable Φ) →
+      Cryptography.Indist S ε planted (RefutingSat.randomFormula model k n m) → RefutingSat.HardToRefute model k n m S
+'RefutingSat.partite_hardness_is_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.PartiteHardnessIsWeaker : Prop :=
+∀ (k : ℕ) (clauses size : ℝ → ℝ),
+  RefutingSat.RefutationIsHard RefutingSat.Model.uniform k clauses size →
+    RefutingSat.PartiteRefutationIsHard k clauses size
+'RefutingSat.rounding_is_harmless' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.RoundingIsHarmless : Prop :=
+∀ (k : ℕ) (clauses clauses' size size' : ℝ → ℝ),
+  (∀ᶠ (v : ℕ) in Filter.atTop, clauses' (2 ^ v) ≤ clauses (2 ^ v) ∧ size' (2 ^ v) ≤ size (2 ^ v)) →
+    (RefutingSat.PartiteRefutationIsHard k clauses size → RefutingSat.PartiteRefutationIsHard k clauses' size') ∧
+      ∀ (model : RefutingSat.Model),
+        RefutingSat.RefutationIsHard model k clauses size → RefutingSat.RefutationIsHard model k clauses' size'
+'RefutingSat.exhaustive_search_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.ExhaustiveSearchDecides : Prop :=
+∀ (k : ℕ),
+  ∀ σ > 1,
+    ¬RefutingSat.SatIsHard k σ ∧ ∀ ε > 0, ¬RefutingSat.HardInSomeModel k (fun x => x ^ (1 + ε)) fun n => 2 ^ n ^ σ
+'RefutingSat.large_circuits_solve_hints' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.LargeCircuitsSolveHints : Prop :=
+∃ c, ∀ᶠ (u : ℕ) in Filter.atTop, ¬RefutingSat.HintIsHard u (c * 2 ^ u)
+'RefutingSat.tiny_circuits_do_not_solve_hints' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.TinyCircuitsDoNotSolveHints : Prop :=
+∀ (u L : ℕ), L + 1 ≤ 3 * u → RefutingSat.HintIsHard u L
+'RefutingSat.exponent_above_one_is_superpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RefutingSat.ExponentAboveOneIsSuperpolynomial : Prop :=
+∀ β > 1,
+  Cryptography.CCAEncryptionExists (RefutingSat.AtExponent β) →
+    Cryptography.CCAEncryptionExists Cryptography.Polynomially

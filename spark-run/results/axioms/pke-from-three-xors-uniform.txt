@@ -1,0 +1,45 @@
+# lean exit status 0
+# theorems asked: 5
+'NoAdvice.Paper.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoAdvice.Paper.MainTheorem : Prop :=
+∀ (k : ℕ) (P : Cryptography.Str k → Complexity.F2) (distinct : Bool) (m : ℕ → ℕ) (c : ℕ),
+  NoAdvice.Paper.PolynomialStretch m → NoAdvice.Paper.GivesPublicKeys (NoAdvice.Paper.HardToInvert P distinct m c)
+'NoAdvice.Paper.noisy_predicates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoAdvice.Paper.NoisyPredicates : Prop :=
+∀ (k : ℕ) (P : Cryptography.Str k → ℚ) (distinct : Bool) (m : ℕ → ℕ) (c : ℕ),
+  (∀ (z : Cryptography.Str k), P z ∈ Set.Icc 0 1) →
+    (∃ z z', P z ≠ P z') →
+      NoAdvice.Paper.PolynomialStretch m →
+        NoAdvice.Paper.GivesPublicKeys (NoAdvice.Paper.KeyHidden (fun x z => bernoulliBit ↑(P z)) distinct m c) ∧
+          ∀ p ∈ Set.Icc 0 1,
+            NoAdvice.Paper.GivesPublicKeys
+              (NoAdvice.Paper.OutputsHidden (fun x z => bernoulliBit ↑(P z)) (↑p) distinct m c)
+'NoAdvice.Paper.noisy_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoAdvice.Paper.NoisyOutputs : Prop :=
+∀ (k : ℕ) (P : Cryptography.Str k → Complexity.F2) (η : ℕ → ℝ) (distinct : Bool) (m : ℕ → ℕ) (c : ℕ),
+  (∃ z z', P z ≠ P z') →
+    (∃ μ < 1 / 2, ∀ (n : ℕ), η n ∈ Set.Icc 0 μ) →
+      NoAdvice.Paper.PolynomialStretch m →
+        NoAdvice.Paper.GivesPublicKeys
+            (NoAdvice.Paper.KeyHidden (fun n => NoAdvice.Paper.flipped P (η n)) distinct m c) ∧
+          NoAdvice.Paper.GivesPublicKeys
+            (NoAdvice.Paper.OutputsHidden (fun n => NoAdvice.Paper.flipped P (η n)) (1 / 2) distinct m c)
+'NoAdvice.Paper.sparse_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoAdvice.Paper.SparseLpn : Prop :=
+∀ (k : ℕ) (η : ℕ → ℝ) (distinct : Bool) (m : ℕ → ℕ) (c : ℕ),
+  0 < k →
+    (∃ μ < 1 / 2, ∀ (n : ℕ), η n ∈ Set.Icc 0 μ) →
+      NoAdvice.Paper.PolynomialStretch m →
+        NoAdvice.Paper.GivesPublicKeys (NoAdvice.Paper.KeyHidden (fun n => Cryptography.noisyXor (η n)) distinct m c) ∧
+          NoAdvice.Paper.GivesPublicKeys
+            (NoAdvice.Paper.OutputsHidden (fun n => Cryptography.noisyXor (η n)) (1 / 2) distinct m c)
+'NoAdvice.Paper.standard_lpn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoAdvice.Paper.StandardLpn : Prop :=
+∀ (q : ℕ),
+  0 < q →
+    ∃ C,
+      ∀ (a b : ℕ → ℕ),
+        Complexity.PolyTime a →
+          Complexity.PolyTime b →
+            (∀ (n : ℕ), 0 < n → 0 < b n ∧ a n * n ≤ b n) →
+              NoAdvice.Paper.GivesPublicKeys (NoAdvice.Paper.LpnHard q C fun n => ↑(a n) / ↑(b n))

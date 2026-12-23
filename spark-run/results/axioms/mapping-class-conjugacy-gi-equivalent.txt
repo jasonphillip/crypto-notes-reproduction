@@ -1,0 +1,72 @@
+# lean exit status 0
+# theorems asked: 9
+'MappingClasses.equivalent_to_graph_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.EquivalentToGraphIsomorphism : Prop :=
+MappingClasses.ReducesToGraphIsomorphism ∧ ∀ (closed : Bool), MappingClasses.GraphIsomorphismReduces closed
+'MappingClasses.bounded_genus' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.BoundedGenus : Prop :=
+∃ test,
+  Complexity.TimesPoly
+      (fun x =>
+        match x with
+        | ((T, snd), snd_1) => (6 * T.genus).factorial)
+      test ∧
+    ∀ (f f' : MappingClasses.MappingClass), test (f.input, f'.input) = true ↔ MappingClasses.Conjugate f f'
+'MappingClasses.periodic_or_pseudoAnosov' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.PeriodicOrPseudoAnosov : Prop :=
+∃ test,
+  Complexity.PolyTime test ∧
+    ∀ (f f' : MappingClasses.MappingClass),
+      f.IsPeriodic ∨ f.IsPseudoAnosov → (test (f.input, f'.input) = true ↔ MappingClasses.Conjugate f f')
+'MappingClasses.quasipolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.Quasipolynomial : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.Cameron →
+    ∃ test,
+      Complexity.PolyTimeIn (fun I => Complexity.codeLength I ^ Nat.log 2 (Complexity.codeLength I)) test ∧
+        ∀ (f f' : MappingClasses.MappingClass), test (f.input, f'.input) = true ↔ MappingClasses.Conjugate f f'
+'MappingClasses.words_to_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.WordsToCoordinates : Prop :=
+∃ convert,
+  Complexity.PolyTime convert ∧
+    ∀ (T : MappingClasses.Triangulation) (w : MappingClasses.TwistWord) (φ : Equiv.Perm MappingClasses.Cusp),
+      T.Spells w φ → MappingClasses.IsLift T T φ ∧ convert (T, w) = MappingClasses.classCode T T φ
+'MappingClasses.products_to_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.ProductsToCoordinates : Prop :=
+∃ multiply,
+  Complexity.PolyTime multiply ∧
+    ∀ (T : MappingClasses.Triangulation) (w : List (Equiv.Perm MappingClasses.Cusp × Bool)),
+      (∀ letter ∈ w, MappingClasses.IsLift T T letter.1) →
+        multiply
+            (T,
+              List.map
+                (fun x =>
+                  match x with
+                  | (φ, inverted) => (MappingClasses.classCode T T φ, inverted))
+                w) =
+          MappingClasses.classCode T T
+            (List.map
+                (fun x =>
+                  match x with
+                  | (φ, inverted) => if inverted = true then φ⁻¹ else φ)
+                w).prod
+'MappingClasses.hard_for_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.HardForWords : Prop :=
+∀ (closed : Bool),
+  ∃ reduce,
+    Complexity.PolyTime reduce ∧
+      ∀ (G H : MappingClasses.GraphCode),
+        ∃ f f' w w',
+          reduce (G, H) = (f.S.T, w, w') ∧
+            f.S = f'.S ∧
+              f.S.closed = closed ∧
+                f.S.T.Spells w f.lift ∧
+                  f.S.T.Spells w' f'.lift ∧
+                    (∀ letter ∈ w ++ w', letter.2.val.natAbs ≤ 8 ∧ ∀ n ∈ letter.1, n.val ≤ f.S.T.size ^ 4) ∧
+                      (MappingClasses.Isomorphic G H ↔ MappingClasses.Conjugate f f')
+'MappingClasses.closed_surfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.ClosedSurfaces : Prop :=
+MappingClasses.Decomposing true ∧ MappingClasses.ConjugatingPseudoAnosov true
+'MappingClasses.punctured_surfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MappingClasses.PuncturedSurfaces : Prop :=
+MappingClasses.Decomposing false ∧ MappingClasses.ConjugatingPseudoAnosov false

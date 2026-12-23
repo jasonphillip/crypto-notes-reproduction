@@ -1,17 +1,17 @@
 # Re-checking the Lean proofs in Anthropic's crypto-notes
 
-**I'm re-running the proof checker for the 204 Lean theory notes in Anthropic's crypto-notes on three NVIDIA DGX Sparks, using Claude Code. The run started about six hours after the release. 177 are checked so far and all 177 pass.**
+**I'm re-running the proof checker for the 204 Lean theory notes in Anthropic's crypto-notes on three NVIDIA DGX Sparks, using Claude Code. The run started about six hours after the release. 199 are checked so far and all 199 pass.**
 
 Anthropic released [crypto-notes](https://github.com/anthropics/crypto-notes) on 22 December 2026. It holds 222 research notes written by Claude, and all but 18 are theory papers with proofs in Lean 4. Its index of the complexity notes starts with a problem in P that has no circuits of linear size, a proof of the Aaronson-Ambainis conjecture, one simple algorithm for every tractable constraint satisfaction problem, and a proof that no algorithm recognizes the 4-sphere.
 
 I'm interested in what kinds of evidence let a person trust AI work that is beyond their own expertise, and this release is a large public example of one answer. The checks run from source in a container with no network, against a read-only copy of the repository at commit `a9d52cd`.
 
-| Measure | As of 23 December 2026 02:17 UTC |
+| Measure | As of 23 December 2026 02:27 UTC |
 |---|---|
-| Theorems that pass, several per note | 2,737 |
-| Planted faults rejected, three per check | 531 of 531 |
-| Elapsed time, with several notes checked at once | 1 h 28 min |
-| Processor time | 33.3 hours |
+| Theorems that pass, several per note | 3,022 |
+| Planted faults rejected, three per check | 597 of 597 |
+| Elapsed time, with several notes checked at once | 1 h 38 min |
+| Processor time | 41.6 hours |
 
 ## The circuit result, as Lean prints it
 
@@ -24,7 +24,7 @@ def Superlinear.NoLinearCircuits : Prop :=
 'Superlinear.no_linear_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-Those are Lean's three standard axioms, the same ones Mathlib relies on. That output comes from [`scripts/axioms.py`](scripts/axioms.py), a separate script in this repository that uses only Lean's own commands. It imports the modules that the run compiled, runs Lean's `#print axioms` on each main theorem and prints the proposition the theorem proves. Across the 177 notes that pass so far, the 2,737 main theorems use no axiom beyond those three. The printed statements are in [`spark-run/results/axioms/`](spark-run/results/axioms), one file per note.
+Those are Lean's three standard axioms, the same ones Mathlib relies on. That output comes from [`scripts/axioms.py`](scripts/axioms.py), a separate script in this repository that uses only Lean's own commands. It imports the modules that the run compiled, runs Lean's `#print axioms` on each main theorem and prints the proposition the theorem proves. Across the 199 notes that pass so far, the 3,022 main theorems use no axiom beyond those three. The printed statements are in [`spark-run/results/axioms/`](spark-run/results/axioms), one file per note.
 
 ## How Anthropic's checker works
 
@@ -53,7 +53,7 @@ Anthropic's checker also comes with a self-test that plants 61 more faults in a 
 | [141](https://github.com/anthropics/crypto-notes/tree/main/notes/000141-simple-tractable-csp-algorithm) | 13 | 2.6 | A simple algorithm for all tractable finite-domain constraint satisfaction problems |
 | [142](https://github.com/anthropics/crypto-notes/tree/main/notes/000142-four-sphere-recognition-undecidable) | 13 | 4.2 | No algorithm recognizes the 4-sphere |
 
-Every checked note has a row in [RESULTS.md](RESULTS.md), and its complete checker output is in [`spark-run/logs/papers/`](spark-run/logs/papers). The median check took 3.0 minutes across all of them.
+Every checked note has a row in [RESULTS.md](RESULTS.md), and its complete checker output is in [`spark-run/logs/papers/`](spark-run/logs/papers). The median check took 3.2 minutes across all of them.
 
 The other 18 notes are the index and the applied work, such as the ML-KEM and ML-DSA code and the reviews of Bitcoin and Zcash designs. Each of those has its own `check.sh` and toolchain, and this run covers the theory notes.
 
@@ -61,7 +61,7 @@ The other 18 notes are the index and the applied work, such as the ML-KEM and ML
 
 A pass means that Lean's kernel accepted a proof of the statement as the note wrote it. It is evidence about the proofs. Whether each statement says what the paper's prose says is for a person to judge by reading it, and the statements are in [`spark-run/results/axioms/`](spark-run/results/axioms) for that. The README in each note's `lean` folder says how much of its paper the Lean proofs cover.
 
-The part a person has to read is small next to the proofs. Each note names the few files that hold its definitions and the statements of its theorems. Everything else is proof, and the kernel checks that. For the circuit note above that comes to 5 files and 353 lines, with 1,375 more lines in the shared library, while the note's own Lean files run to 23,571 lines. Across the notes checked so far, the files to read come to 68,789 lines out of 1,487,938 lines of Lean.
+The part a person has to read is small next to the proofs. Each note names the few files that hold its definitions and the statements of its theorems. Everything else is proof, and the kernel checks that. For the circuit note above that comes to 5 files and 353 lines, with 1,375 more lines in the shared library, while the note's own Lean files run to 23,571 lines. Across the notes checked so far, the files to read come to 82,522 lines out of 1,961,845 lines of Lean.
 
 ## How to run it
 

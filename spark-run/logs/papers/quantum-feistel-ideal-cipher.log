@@ -1,0 +1,357 @@
+# 2026-12-23T02:11:40Z  check.py quantum-feistel-ideal-cipher  JOBS=4
+OK QuantumIdealCipher.Definitions.Ciphers 4s
+OK QuantumIdealCipher.Background.Parts 4s
+OK QuantumIdealCipher.Composition.Experiments 4s
+OK QuantumIdealCipher.Background.ActsOn 4s
+OK QuantumIdealCipher.Definitions.Indifferentiability 3s
+OK QuantumIdealCipher.Background.EvenStates 4s
+OK QuantumIdealCipher.Definitions.TestCircuits 4s
+OK QuantumIdealCipher.SymbolicExecution.Balance 4s
+OK QuantumIdealCipher.Definitions.Efficiency 3s
+OK QuantumIdealCipher.Oracles.Entries 3s
+OK QuantumIdealCipher.Background.Forms 4s
+OK QuantumIdealCipher.Background.DecisionTrees 4s
+OK QuantumIdealCipher.Oracles.Families 5s
+OK QuantumIdealCipher.Gates.Growth 11s
+OK QuantumIdealCipher.Oracles.Held 5s
+OK QuantumIdealCipher.Oracles.Extension 3s
+OK QuantumIdealCipher.TestCircuits.Basic 5s
+OK QuantumIdealCipher.Oracles.Tables 4s
+OK QuantumIdealCipher.Chains.Network 5s
+OK QuantumIdealCipher.TestCircuits.Operators 5s
+OK QuantumIdealCipher.TestCircuits.Sketches 7s
+OK QuantumIdealCipher.Oracles.Query.Spots 5s
+OK QuantumIdealCipher.Chains.Cycles 6s
+OK QuantumIdealCipher.Oracles.Soundness.Embedding 7s
+OK QuantumIdealCipher.SymbolicExecution.Patterns 6s
+OK QuantumIdealCipher.Chains.Arcs 5s
+OK QuantumIdealCipher.Oracles.Query.Insertion 7s
+OK QuantumIdealCipher.TestCircuits.Costs 5s
+OK QuantumIdealCipher.TestCircuits.OracleCircuits 8s
+OK QuantumIdealCipher.Chains.Subspaces 8s
+OK QuantumIdealCipher.Programs.Language 10s
+OK QuantumIdealCipher.SymbolicExecution.ExactVectors 8s
+OK QuantumIdealCipher.Chains.Presentations 5s
+OK QuantumIdealCipher.Oracles.Soundness.Blocks 11s
+OK QuantumIdealCipher.TestCircuits.Placement 8s
+OK QuantumIdealCipher.Chains.Freeness.Chains 6s
+OK QuantumIdealCipher.Oracles.Query.Circuit 11s
+OK QuantumIdealCipher.Programs.Rules 9s
+OK QuantumIdealCipher.Chains.Freeness.Model 9s
+OK QuantumIdealCipher.SymbolicExecution.Halves 9s
+OK QuantumIdealCipher.Oracles.Soundness.Lengths 9s
+OK QuantumIdealCipher.SymbolicExecution.Sparse 8s
+OK QuantumIdealCipher.Oracles.Query.Costs 8s
+OK QuantumIdealCipher.Chains.Freeness 9s
+OK QuantumIdealCipher.SymbolicExecution.Errors 8s
+OK QuantumIdealCipher.Chains.Unravel 8s
+OK QuantumIdealCipher.Programs.Registers 7s
+OK QuantumIdealCipher.Chains.Windows 8s
+OK QuantumIdealCipher.TestCircuits.Frame 11s
+OK QuantumIdealCipher.Programs.Slots 13s
+OK QuantumIdealCipher.Chains.Extensions 6s
+OK QuantumIdealCipher.Oracles.Soundness.Decompression 13s
+OK QuantumIdealCipher.Oracles.Query.Sketches 5s
+OK QuantumIdealCipher.SymbolicExecution.TrueTests 6s
+OK QuantumIdealCipher.SymbolicExecution.Branches 10s
+OK QuantumIdealCipher.Oracles.Query.Averaging 9s
+OK QuantumIdealCipher.Chains.FreeCoordinates 10s
+OK QuantumIdealCipher.Programs.Shuffle 11s
+OK QuantumIdealCipher.Programs.Walk 10s
+OK QuantumIdealCipher.Definitions.Models 5s
+OK QuantumIdealCipher.Oracles.Query.Quantum 8s
+OK QuantumIdealCipher.Oracles.Query.Naming 8s
+OK QuantumIdealCipher.Programs.Cells 7s
+OK QuantumIdealCipher.Oracles.Soundness.OneQuery 8s
+OK QuantumIdealCipher.Statements 6s
+OK QuantumIdealCipher.SymbolicExecution.AlmostFixed 8s
+OK QuantumIdealCipher.Simulator.Windows 7s
+OK QuantumIdealCipher.SymbolicExecution.RandomSubspaces 6s
+OK QuantumIdealCipher.Chains.Descent 6s
+OK QuantumIdealCipher.Oracles.Query.Symbolic 7s
+OK QuantumIdealCipher.Oracles.Soundness.Tracking 7s
+OK QuantumIdealCipher.SymbolicExecution 9s
+OK QuantumIdealCipher.TestCircuits.Worlds 8s
+OK QuantumIdealCipher.Chains.Reductions 8s
+OK QuantumIdealCipher.TestCircuits.PlacedOperators 12s
+OK QuantumIdealCipher.Background.Renaming 7s
+OK QuantumIdealCipher.Oracles.Compress 9s
+OK QuantumIdealCipher.Oracles.Soundness.Computations 5s
+OK QuantumIdealCipher.Simulator.Search 7s
+OK QuantumIdealCipher.Hybrid.Calls 6s
+OK QuantumIdealCipher.SymbolicExecution.Guards 7s
+OK QuantumIdealCipher.Oracles.Soundness.Circuits 7s
+OK QuantumIdealCipher.Simulator.Closure 8s
+OK QuantumIdealCipher.TestCircuits.Memories 6s
+OK QuantumIdealCipher.Chains.Closure 8s
+OK QuantumIdealCipher.Chains.Stripping 6s
+OK QuantumIdealCipher.Square.Requests 5s
+OK QuantumIdealCipher.Worlds.Computing 8s
+OK QuantumIdealCipher.Simulator.ListCycles 6s
+OK QuantumIdealCipher.Chains.LeastMembers 6s
+OK QuantumIdealCipher.Programs.Store 10s
+OK QuantumIdealCipher.Worlds.Servers 9s
+OK QuantumIdealCipher.TestCircuits 4s
+OK QuantumIdealCipher.Gates.Codes 7s
+OK QuantumIdealCipher.Square.OneCall 8s
+OK QuantumIdealCipher.Convert.Memory 6s
+OK QuantumIdealCipher.Chains.Fresh 7s
+OK QuantumIdealCipher.Square.Describing 7s
+OK QuantumIdealCipher.Compiler.Machine 5s
+OK QuantumIdealCipher.Convert.Views 5s
+OK QuantumIdealCipher.Square.Views 6s
+OK QuantumIdealCipher.Square.Pools 4s
+OK QuantumIdealCipher.Square.Tables 5s
+OK QuantumIdealCipher.Gates.Flips 18s
+OK QuantumIdealCipher.Convert.Fill 7s
+OK QuantumIdealCipher.Chains.Good 6s
+OK QuantumIdealCipher.Chains.Probes 7s
+OK QuantumIdealCipher.Square.Memory 9s
+OK QuantumIdealCipher.Gates.Formats 6s
+OK QuantumIdealCipher.Square.Recognizing 6s
+OK QuantumIdealCipher.Gates.Bennett 8s
+OK QuantumIdealCipher.Convert.Seeds 6s
+OK QuantumIdealCipher.Chains.Leaves 6s
+OK QuantumIdealCipher.Square.Check 6s
+OK QuantumIdealCipher.Simulator.Complete 10s
+OK QuantumIdealCipher.Gates.Written 5s
+OK QuantumIdealCipher.Worlds.Evaluation 7s
+OK QuantumIdealCipher.Simulator.Memory 8s
+OK QuantumIdealCipher.Oracles.Soundness 4s
+OK QuantumIdealCipher.Convert.Stage 5s
+OK QuantumIdealCipher.Chains.Detaching 9s
+OK QuantumIdealCipher.Square.Accepted 6s
+OK QuantumIdealCipher.Compiler.Involutions 6s
+OK QuantumIdealCipher.Chains.Universe 10s
+OK QuantumIdealCipher.Chains.Waves 4s
+OK QuantumIdealCipher.Chains.Counting 8s
+OK QuantumIdealCipher.Square.Transfer 5s
+OK QuantumIdealCipher.Simulator.Explore 4s
+OK QuantumIdealCipher.Gates.EfficientOperators 9s
+OK QuantumIdealCipher.Worlds.IdealWorld 3s
+OK QuantumIdealCipher.Worlds.Calls 4s
+OK QuantumIdealCipher.Background.Blocks 8s
+OK QuantumIdealCipher.Worlds.RealWorld 6s
+OK QuantumIdealCipher.Convert.Progress 4s
+OK QuantumIdealCipher.Convert.Tests 5s
+OK QuantumIdealCipher.Compiler.Instructions 5s
+OK QuantumIdealCipher.Square.Entering 7s
+OK QuantumIdealCipher.Chains.Size 5s
+OK QuantumIdealCipher.Worlds.Soundness 6s
+OK QuantumIdealCipher.Background.MeasuredRuns 9s
+OK QuantumIdealCipher.Simulator.Detach 11s
+OK QuantumIdealCipher.Convert.Undoing 6s
+OK QuantumIdealCipher.Gates.Steps 5s
+OK QuantumIdealCipher.Chains.Recovery 8s
+OK QuantumIdealCipher.Convert.Close 5s
+OK QuantumIdealCipher.Square.Around 6s
+OK QuantumIdealCipher.Square.Storage 7s
+OK QuantumIdealCipher.Gates.Calls 7s
+OK QuantumIdealCipher.Composition.Strategies 7s
+OK QuantumIdealCipher.Gates.Instructions 10s
+OK QuantumIdealCipher.Gates.Dice 10s
+OK QuantumIdealCipher.Compiler.Effects 10s
+OK QuantumIdealCipher.Simulator.ExploreRuns 8s
+OK QuantumIdealCipher.Simulator.Recover 9s
+OK QuantumIdealCipher.Square.Setting 6s
+OK QuantumIdealCipher.Convert.Flags 9s
+OK QuantumIdealCipher.Convert.Marks 8s
+OK QuantumIdealCipher.Square.Starting 6s
+OK QuantumIdealCipher.Composition.Inlining 6s
+OK QuantumIdealCipher.Composition.Codes 10s
+OK QuantumIdealCipher.Gates.Programs 7s
+OK QuantumIdealCipher.Convert.Forget 7s
+OK QuantumIdealCipher.Gates.CircuitSimulators 11s
+OK QuantumIdealCipher.Square.Embedding 9s
+OK QuantumIdealCipher.Compiler.Soundness 12s
+OK QuantumIdealCipher.Hybrid.Families 6s
+OK QuantumIdealCipher.Gates.Traces 11s
+OK QuantumIdealCipher.Composition.RunningCircuits 6s
+OK QuantumIdealCipher.Programs.Growth 5s
+OK QuantumIdealCipher.Square.Answering 6s
+OK QuantumIdealCipher.Simulator 11s
+OK QuantumIdealCipher.Gates.UniversalSimulators 10s
+OK QuantumIdealCipher.Hybrid.Experiments 5s
+OK QuantumIdealCipher.Square.Symmetric 7s
+OK QuantumIdealCipher.Gates.Compiling 17s
+OK QuantumIdealCipher.Hybrid.Leaks 5s
+OK QuantumIdealCipher.Composition.Substitution 8s
+OK QuantumIdealCipher.Convert 4s
+OK QuantumIdealCipher.Compiler 6s
+OK QuantumIdealCipher.Worlds.Interfaces 7s
+OK QuantumIdealCipher.Gates.Routines 13s
+OK QuantumIdealCipher.Composition.Memories 7s
+OK QuantumIdealCipher.Square.Draining 7s
+OK QuantumIdealCipher.Square.OneQuery 7s
+OK QuantumIdealCipher.Chains.Rank 8s
+OK QuantumIdealCipher.Hybrid 7s
+OK QuantumIdealCipher.Gates.Registers 5s
+OK QuantumIdealCipher.Worlds.Measured 8s
+OK QuantumIdealCipher.Composition.Reachable 9s
+OK QuantumIdealCipher.Equivalence.PrivateCipher.FirstCells 9s
+OK QuantumIdealCipher.Composition.Stacking 8s
+OK QuantumIdealCipher.Simulator.Cost 11s
+OK QuantumIdealCipher.Square.Map 15s
+OK QuantumIdealCipher.Gates.Circuits 11s
+OK QuantumIdealCipher.Worlds.Realizations 8s
+OK QuantumIdealCipher.Square.AllQueries 8s
+OK QuantumIdealCipher.Equivalence.Words 8s
+OK QuantumIdealCipher.Equivalence.PrivateCipher.GrowingTable 9s
+OK QuantumIdealCipher.Gates.Recovering 20s
+OK QuantumIdealCipher.Square.SimulatorCircuit 8s
+OK QuantumIdealCipher.Composition.GameAndAttacker 4s
+OK QuantumIdealCipher.Gates.Exploring 13s
+OK QuantumIdealCipher.Gates.Reserve 11s
+OK QuantumIdealCipher.Worlds.LastKey 6s
+OK QuantumIdealCipher.Convert.RankTest 7s
+OK QuantumIdealCipher.Composition.Games 6s
+OK QuantumIdealCipher.MerkleDamgard.Compression 10s
+OK QuantumIdealCipher.MerkleDamgard.SparseTables 8s
+OK QuantumIdealCipher.Gates.Simulator 7s
+OK QuantumIdealCipher.Universal.Sharing 8s
+OK QuantumIdealCipher.Worlds.Permutations 7s
+OK QuantumIdealCipher.Gates.SimulatorCalls 10s
+OK QuantumIdealCipher.Background.Feistel 6s
+OK QuantumIdealCipher.Square.Counting 12s
+OK QuantumIdealCipher.Universal.RankGuard 7s
+OK QuantumIdealCipher.Composition.AttackerAndSimulator 6s
+OK QuantumIdealCipher.Composition.Transitivity 5s
+OK QuantumIdealCipher.Universal.Measuring 6s
+OK QuantumIdealCipher.Worlds.Sizes 5s
+OK QuantumIdealCipher.Equivalence.PrivateCipher.QueryGates 14s
+OK QuantumIdealCipher.MerkleDamgard.Tree 7s
+OK QuantumIdealCipher.Worlds.Ciphers 7s
+OK QuantumIdealCipher.Square.Growth 4s
+OK QuantumIdealCipher.Universal.Growing 5s
+OK QuantumIdealCipher.Equivalence.PrivateCipher.NewCells 6s
+OK QuantumIdealCipher.MerkleDamgard.Cells 6s
+OK QuantumIdealCipher.Universal.Worlds 5s
+OK QuantumIdealCipher.Equivalence.PlainModels 4s
+OK QuantumIdealCipher.Composition 4s
+OK QuantumIdealCipher.Universal.Close 6s
+OK QuantumIdealCipher.Universal.Sizes 6s
+OK QuantumIdealCipher.MerkleDamgard.OneCell 12s
+OK QuantumIdealCipher.Equivalence.Evaluating 15s
+OK QuantumIdealCipher.Equivalence.PrivateCipher 20s
+OK QuantumIdealCipher.Universal 12s
+OK QuantumIdealCipher.Gates.SimulatorMemory 33s
+OK QuantumIdealCipher.Equivalence.Stateless 13s
+OK QuantumIdealCipher.Equivalence.Adaptive 7s
+OK QuantumIdealCipher.MerkleDamgard.Calls 10s
+OK QuantumIdealCipher.Gates.SharedMemory 8s
+OK QuantumIdealCipher.Square 7s
+OK QuantumIdealCipher.Oracles 5s
+OK QuantumIdealCipher.Gates.Ciphers 7s
+OK QuantumIdealCipher.Equivalence.Rewriting 8s
+OK QuantumIdealCipher.Worlds 7s
+OK QuantumIdealCipher.Sanity 44s
+OK QuantumIdealCipher.MerkleDamgard.Distinguishers 6s
+OK QuantumIdealCipher.Indifferentiability 7s
+OK QuantumIdealCipher.MerkleDamgard.Circuits 14s
+OK QuantumIdealCipher.Gates.Universal 8s
+OK QuantumIdealCipher.Chains 3s
+OK QuantumIdealCipher.Equivalence.Restrictions 7s
+OK QuantumIdealCipher.Programs 5s
+OK QuantumIdealCipher.Gates 8s
+OK QuantumIdealCipher.MerkleDamgard.SmallFunctions 35s
+OK QuantumIdealCipher.Equivalence.Feistel 11s
+OK QuantumIdealCipher.MerkleDamgard 9s
+OK QuantumIdealCipher.Equivalence 4s
+OK QuantumIdealCipher.Main 3s
+built 449 of 449 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Probability.Definitions 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 5s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Cryptography.Definitions.Feistel 5s
+OK Shared.Quantum.Definitions.Mixed 4s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Quantum.Definitions.Adversaries 5s
+OK Shared.Cryptography.Definitions.Algorithms 5s
+OK Shared.Quantum.Definitions.Queries 6s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Complexity.Definitions.Promise 4s
+OK QuantumIdealCipher.Definitions.Ciphers 3s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK QuantumIdealCipher.Definitions.Indifferentiability 5s
+OK QuantumIdealCipher.Definitions.TestCircuits 5s
+OK QuantumIdealCipher.Definitions.Efficiency 4s
+OK QuantumIdealCipher.Definitions.Models 3s
+OK QuantumIdealCipher.Statements 3s
+built 27 of 27 modules
+TRUSTED 6 files, 545 lines
+LIBRARY 21 files, 1822 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS QuantumIdealCipher.symbolic_execution : QuantumIdealCipher.SymbolicExecution (496 declarations replayed)
+PASS QuantumIdealCipher.feistel_indifferentiable : QuantumIdealCipher.FeistelIndifferentiable (5237 declarations replayed)
+PASS QuantumIdealCipher.feistel_efficient : QuantumIdealCipher.FeistelEfficient (2125 declarations replayed)
+PASS QuantumIdealCipher.feistel_universal : QuantumIdealCipher.FeistelUniversal (466 declarations replayed)
+PASS QuantumIdealCipher.feistel_strongly_indifferentiable : QuantumIdealCipher.FeistelStronglyIndifferentiable (674 declarations replayed)
+PASS QuantumIdealCipher.feistel_preserves_security : QuantumIdealCipher.FeistelPreservesSecurity (16 declarations replayed)
+PASS QuantumIdealCipher.efficient_composition : QuantumIdealCipher.EfficientComposition (2 declarations replayed)
+PASS QuantumIdealCipher.composition : QuantumIdealCipher.Composition (57 declarations replayed)
+PASS QuantumIdealCipher.models_equivalent : QuantumIdealCipher.ModelsEquivalent (1377 declarations replayed)
+PASS QuantumIdealCipher.equivalent_in_games : QuantumIdealCipher.EquivalentInGames (4 declarations replayed)
+PASS QuantumIdealCipher.even_mansour_indifferentiable : QuantumIdealCipher.EvenMansourIndifferentiable (39 declarations replayed)
+PASS QuantumIdealCipher.even_mansour_efficient : QuantumIdealCipher.EvenMansourEfficient (11 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.TestCircuit.Restores.close [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Query.circuit_closed [84 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Compressed.Compresses.sound [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Query.circuit_moves [88 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Arc.Pinned.unravel [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Generic.exists_ideal [93 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Generic.recover [112 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Generic.fitsIn [87 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Generic.rank_of_learn [92 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sim.simulator_takes [251 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Convert.convert_takes [243 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.compressed_worlds_close [394 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.real_close_to_ideal [321 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.growing_simulator_close [330 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.oracle_yields_cipher (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.cipher_yields_permutation (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.permutation_yields_oracle (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.UniversalSimulator.isValid_withOracle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.UniversalSimulator.acceptance_eq_of_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.feistel_two_rounds (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.feistel_decrypts (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.evenMansour_two_rounds (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.evenMansour_decrypts (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.one_query_wins [4 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.models_onStrings (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.measuredAcceptance_always (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.stays_secure (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.one_round_differentiable (9 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.evenMansour_one_round_differentiable (5 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.one_round_fails (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.one_round_loses_security (7 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.one_round_strongly_differentiable (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.short_oracle_fails (3 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.short_oracle_yields_no_cipher (2 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.lap_advantage (18 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.evenMansour_lap_advantage (6 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.simulator_must_query (2 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.relay_perfect (4 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.recorder_caught [3 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.caller_caught [3 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.op_of_no_queries (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.t_gate (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.twice_trivial [3 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.once_not_trivial [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.exchange_trivial [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.twice_cost [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.twice_close [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumIdealCipher.Sanity.twice_not_identity [3 declarations outside the trusted modules] (15 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 24cf41b00d61116c passed

@@ -1,0 +1,288 @@
+# 2026-12-23T02:12:00Z  check.py pke-from-three-xors-uniform  JOBS=4
+OK NoAdvice.Method.Constructor 4s
+OK NoAdvice.Method.Clock 5s
+OK NoAdvice.Method.FastTime 8s
+OK NoAdvice.Method.Private 4s
+OK NoAdvice.Method.Coins 5s
+OK NoAdvice.Shifts.AnyRoute 13s
+OK NoAdvice.Shifts.Polynomials 6s
+OK NoAdvice.Method.Findable 6s
+OK NoAdvice.Method.Levin 9s
+OK NoAdvice.Shifts.Realizations 8s
+OK NoAdvice.Shifts.Routing 7s
+OK NoAdvice.Method.Acyclic 5s
+OK NoAdvice.Method.Negligible 7s
+OK NoAdvice.Method.Advantage 6s
+OK NoAdvice.Pads.MergeFormulas 9s
+OK NoAdvice.Compression.Flooding 11s
+OK NoAdvice.Circuits.GarbledInstance 12s
+OK NoAdvice.Method.Secure 7s
+OK NoAdvice.Method.Budget 6s
+OK NoAdvice.Method.Words 6s
+OK NoAdvice.Method.Hybrids 7s
+OK NoAdvice.Method.Experiment 7s
+OK NoAdvice.Method.XorLemma 9s
+OK NoAdvice.Compression.Proportions 12s
+OK NoAdvice.Objects.Notions 6s
+OK NoAdvice.Method.Fair 6s
+OK NoAdvice.PublicKeys.Rounds 7s
+OK NoAdvice.PublicKeys.Reduction 8s
+OK NoAdvice.Pads.Notions 9s
+OK NoAdvice.Pads.BlindSums 8s
+OK NoAdvice.PublicKeys.PathHiding.Games 7s
+OK NoAdvice.PublicKeys.Generators 13s
+OK NoAdvice.Tools.Notions 10s
+OK NoAdvice.PublicKeys.PathHiding.Components 14s
+OK NoAdvice.PublicKeys.KeyTrees 9s
+OK NoAdvice.Shifts.Notions 6s
+OK NoAdvice.Pads.Choices 15s
+OK NoAdvice.Shifts.Rules 6s
+OK NoAdvice.Tools.Masks 8s
+OK NoAdvice.Shifts.Indices 9s
+OK NoAdvice.PublicKeys.PathHiding.Puncturing 14s
+OK NoAdvice.Tools.GeneratorWords 10s
+OK NoAdvice.Tools.SinglePads 8s
+OK NoAdvice.Shifts.SharingNotions 7s
+OK NoAdvice.Shifts.LaneIndices 15s
+OK NoAdvice.Tools.ShareTables 8s
+OK NoAdvice.Shifts.Forest 10s
+OK NoAdvice.Shifts.LaneBoards 11s
+OK NoAdvice.Tools.RowFactors 8s
+OK NoAdvice.Shifts.KeyedRows 15s
+OK NoAdvice.Shifts.NormalForms 13s
+OK NoAdvice.Shifts.BothParts 14s
+OK NoAdvice.Shifts.Wires 12s
+OK NoAdvice.Tools.Layers 15s
+OK NoAdvice.Shifts.Masks 6s
+OK NoAdvice.Tools.CopyTables 8s
+OK NoAdvice.Shifts.Owners 8s
+OK NoAdvice.Tools.SecretMatrix 12s
+OK NoAdvice.Shifts.Batches 25s
+OK NoAdvice.Shifts.Blocks 9s
+OK NoAdvice.Shifts.Entries 10s
+OK NoAdvice.Shifts.LaneTables 30s
+OK NoAdvice.PublicKeys.PathHiding.Views 15s
+OK NoAdvice.Pads.Tilings 10s
+OK NoAdvice.Method.ContextFirst 7s
+OK NoAdvice.PublicKeys.PathHiding.OneGate 13s
+OK NoAdvice.Shifts.TwinRows 12s
+OK NoAdvice.Shifts.Sums 8s
+OK NoAdvice.Shifts.ErrorTerms 17s
+OK NoAdvice.Shifts.SharingParts 8s
+OK NoAdvice.PublicKeys.Garbling 10s
+OK NoAdvice.Tools.Copy 12s
+OK NoAdvice.Shifts.Parts 12s
+OK NoAdvice.PublicKeys.Notions 5s
+OK NoAdvice.Compression.PublicSet 8s
+OK NoAdvice.Pads.Halving 5s
+OK NoAdvice.Tools.SharingStep 23s
+OK NoAdvice.Tools.Runs 7s
+OK NoAdvice.Parities.BalancedChange 8s
+OK NoAdvice.Pads.Masks 10s
+OK NoAdvice.Shifts.LaneHybrid 14s
+OK NoAdvice.Tools.OpenTables 6s
+OK NoAdvice.PublicKeys.PathHiding.AllGates 8s
+OK NoAdvice.Shifts.Sharing 19s
+OK NoAdvice.Shifts.MaskStep 13s
+OK NoAdvice.PublicKeys.Encapsulation.Simulation 9s
+OK NoAdvice.Shifts.Tables 19s
+OK NoAdvice.Compression.Absorption 7s
+OK NoAdvice.Tools.GlueTables 6s
+OK NoAdvice.Pads.FewerFactors 7s
+OK NoAdvice.Pads.Stages 8s
+OK NoAdvice.Tools.TwoFamilies 7s
+OK NoAdvice.Tools.GeneratorTables 20s
+OK NoAdvice.PublicKeys.Compressing.LocalEncoding 10s
+OK NoAdvice.Tools.Open 18s
+OK NoAdvice.Tools.Share 9s
+OK NoAdvice.PublicKeys.Compressing.Rows 16s
+OK NoAdvice.PublicKeys.PathHiding.OneLevel 19s
+OK NoAdvice.Pads.Referee 6s
+OK NoAdvice.Parities.Walk 9s
+OK NoAdvice.Circuits.Hardness 9s
+OK NoAdvice.Parities.Generator 12s
+OK NoAdvice.Compression.RowCoins 17s
+OK NoAdvice.Tools.Glue 20s
+OK NoAdvice.Circuits.GarbledRows 8s
+OK NoAdvice.Inverter.Votes 5s
+OK NoAdvice.Shifts.OnePart 11s
+OK NoAdvice.PublicKeys.Encapsulation.Blocks 14s
+OK NoAdvice.Tools.GeneratorPosts 14s
+OK NoAdvice.Compression.Encoding 17s
+OK NoAdvice.Pads.Chart 9s
+OK NoAdvice.Pads.Splitting 9s
+OK NoAdvice.PublicKeys.PathHiding.FromGenerators 15s
+OK NoAdvice.Shifts.Stairs 23s
+OK NoAdvice.Parities.Level 9s
+OK NoAdvice.Shifts.LaneTools 13s
+OK NoAdvice.PublicKeys.Setup 7s
+OK NoAdvice.Shifts.Views 12s
+OK NoAdvice.Inverter.Projection 11s
+OK NoAdvice.PublicKeys.PathHiding.Levels 12s
+OK NoAdvice.Circuits.GarbledHint 9s
+OK NoAdvice.Pads.Merge 11s
+OK NoAdvice.PublicKeys.Compressing.Obfuscator 18s
+OK NoAdvice.Pads.TwoParts 8s
+OK NoAdvice.Shifts.Hybrid 10s
+OK NoAdvice.Shifts.Unselected 12s
+OK NoAdvice.Circuits.Shallow 5s
+OK NoAdvice.Shifts.Gadgets 7s
+OK NoAdvice.Compression.NoiseSystem 9s
+OK NoAdvice.Tools.RowColumns 16s
+OK NoAdvice.Shifts.Output 18s
+OK NoAdvice.PublicKeys.Obfuscation.PublicString 6s
+OK NoAdvice.PublicKeys.Encapsulation.Puncturable 8s
+OK NoAdvice.Parities.Words 11s
+OK NoAdvice.PublicKeys.Encapsulation.HiddenBranch 21s
+OK NoAdvice.Pads.PadsAtNode 9s
+OK NoAdvice.Circuits.Layered 7s
+OK NoAdvice.Pads.Errors 10s
+OK NoAdvice.PublicKeys.PathHiding 19s
+OK NoAdvice.Pads.NewFactors 6s
+OK NoAdvice.Shifts.Reduction 11s
+OK NoAdvice.Tools.GeneratorView 32s
+OK NoAdvice.Inverter.Score 7s
+OK NoAdvice.Circuits.Labels 10s
+OK NoAdvice.Circuits.Programs 7s
+OK NoAdvice.Compression.FromShifts 6s
+OK NoAdvice.Tools.RowsShown 13s
+OK NoAdvice.PublicKeys.Games 6s
+OK NoAdvice.Pads.ManyLookups 16s
+OK NoAdvice.PublicKeys.Compressing 10s
+OK NoAdvice.Parities.Lookups 7s
+OK NoAdvice.PublicKeys.Encapsulation.Chain 9s
+OK NoAdvice.Pads.Node 7s
+OK NoAdvice.Method.FairBits 14s
+OK NoAdvice.Tools.GeneratorWindows 27s
+OK NoAdvice.Pads.Absorbing 25s
+OK NoAdvice.Circuits.Towers 18s
+OK NoAdvice.Tools.SharedKey 16s
+OK NoAdvice.Shifts.Invariance 14s
+OK NoAdvice.General.SameCode 10s
+OK NoAdvice.Tools.Generator 18s
+OK NoAdvice.General.Sizes 5s
+OK NoAdvice.PublicKeys.Encapsulation.FromObfuscator 8s
+OK NoAdvice.Circuits.Carry 11s
+OK NoAdvice.Inverter.Solvers 7s
+OK NoAdvice.Parities.Formulas 7s
+OK NoAdvice.PublicKeys.Encryption.IdealGame 5s
+OK NoAdvice.Compression.FromTools 8s
+OK NoAdvice.Circuits.HardGates 10s
+OK NoAdvice.Tools.Rows 14s
+OK NoAdvice.General.TestedString 4s
+OK NoAdvice.Inverter.Candidates 5s
+OK NoAdvice.Compression.Tables 15s
+OK NoAdvice.General.Assumption 4s
+OK NoAdvice.Parities.Delegation 10s
+OK NoAdvice.Inverter.HardParities 6s
+OK NoAdvice.Tools.GeneratorAtCut 9s
+OK NoAdvice.Pads.Tree 7s
+OK NoAdvice.General.Family 6s
+OK NoAdvice.Hint.Labels 4s
+OK NoAdvice.PublicKeys.Encapsulation 6s
+OK NoAdvice.General.OneBit 11s
+OK NoAdvice.Inverter.MoreNoise 5s
+OK NoAdvice.Parities.Votes 6s
+OK NoAdvice.PublicKeys.Obfuscation 5s
+OK NoAdvice.Inverter.RunningTime 11s
+OK NoAdvice.Parities.Round 9s
+OK NoAdvice.Tools.Laws 7s
+OK NoAdvice.Lpn.Assumption 8s
+OK NoAdvice.Hint.LongLabels 6s
+OK NoAdvice.General.Pairs 5s
+OK NoAdvice.General.Tables 5s
+OK NoAdvice.General.Constants 5s
+OK NoAdvice.PublicKeys.Encryption 7s
+OK NoAdvice.General.Generator 6s
+OK NoAdvice.Hint.Puzzles 6s
+OK NoAdvice.Inverter.UnknownNoise 8s
+OK NoAdvice.Inverter.Decision 9s
+OK NoAdvice.Hint.Writing 7s
+OK NoAdvice.Inverter.Training 7s
+OK NoAdvice.Lpn.Samples 7s
+OK NoAdvice.Hint.EveryBit 8s
+OK NoAdvice.Parities.Function 12s
+OK NoAdvice.PublicKeys.SecurityParameter 6s
+OK NoAdvice.General.TwoScales 4s
+OK NoAdvice.General.OneScale 6s
+OK NoAdvice.Hint.KeyHidden 5s
+OK NoAdvice.Parities.Pads 8s
+OK NoAdvice.Definitions 4s
+OK NoAdvice.Translation.Libraries 4s
+OK NoAdvice.General.Regimes 5s
+OK NoAdvice.Inverter.Assumptions 6s
+OK NoAdvice.Hint.FromParities 8s
+OK NoAdvice.General.PublicKeys 5s
+OK NoAdvice.Lpn.Hint 8s
+OK NoAdvice.Inverter.Generator 6s
+OK NoAdvice.Translation.Attacks 4s
+OK NoAdvice.Parities.TwoObjects 6s
+OK NoAdvice.Sanity.Games 5s
+OK NoAdvice.Lpn.TwoObjects 6s
+OK NoAdvice.Sanity.Assumptions 7s
+OK NoAdvice.Translation.LocalFunctions 5s
+OK NoAdvice.Translation.Encryption 4s
+OK NoAdvice.Translation.Obfuscation 4s
+OK NoAdvice.Statements 3s
+OK NoAdvice.Objects.FromParities 5s
+OK NoAdvice.Objects.FromLpn 5s
+OK NoAdvice.Translation.Lpn 4s
+OK NoAdvice.Sanity.Objects 4s
+OK NoAdvice.Translation.Conclusions 5s
+OK NoAdvice.Sanity.Eavesdroppers 7s
+OK NoAdvice.Main 3s
+built 1181 of 1181 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 6s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Cryptography.Definitions.LocalFunctions 2s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK NoAdvice.Definitions 3s
+OK NoAdvice.Statements 3s
+built 16 of 16 modules
+TRUSTED 2 files, 193 lines
+LIBRARY 14 files, 1134 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS NoAdvice.Paper.main_theorem : NoAdvice.Paper.MainTheorem (22682 declarations replayed)
+PASS NoAdvice.Paper.noisy_predicates : NoAdvice.Paper.NoisyPredicates (6 declarations replayed)
+PASS NoAdvice.Paper.noisy_outputs : NoAdvice.Paper.NoisyOutputs (0 declarations replayed)
+PASS NoAdvice.Paper.sparse_lpn : NoAdvice.Paper.SparseLpn (3 declarations replayed)
+PASS NoAdvice.Paper.standard_lpn : NoAdvice.Paper.StandardLpn (122 declarations replayed)
+PROOF-ONLY NoAdvice.general_theorem [291 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoAdvice.Encryption.negligible_advantage [138 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoAdvice.public_keys_of_three_objects [292 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoAdvice.exists_tests_and_trees [99 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.lengths_of_efficient (6 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.malleable_schemes_lose (15 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.plain_messages_lose [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.silence_resists [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.ResistsChosenCiphertexts.eavesdropper (18 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.indistinguishable_of_resists (18 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.known_keys_lose (20 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.plain_circuits_lose (3 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.functions_are_hidden (1 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.HidesWhichCircuit.every_pair (2 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.hardToInvert_of_negligible (5 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.lpnHard_of_indistinguishable (1 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.HardToInvert.varies (0 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.not_hardToInvert_exponential (17 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.not_hardToInvert_projection (6 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.not_keyHidden_projection (14 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.not_lpnHard_without_noise (55 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.not_outputsHidden_without_noise (8 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.outputsHidden_of_constant (2 declarations replayed)
+PROOF-ONLY NoAdvice.Paper.keyHidden_of_constant (4 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main c5aff310057dedcc passed

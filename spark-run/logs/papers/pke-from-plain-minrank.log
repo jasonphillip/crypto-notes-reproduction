@@ -1,0 +1,164 @@
+# 2026-12-23T02:23:15Z  check.py pke-from-plain-minrank  JOBS=4
+OK PlainMinRank.Region.Draw 4s
+OK PlainMinRank.Attackers.Levels 4s
+OK PlainMinRank.Cipher.Syndromes 4s
+OK PlainMinRank.Cipher.AndGates 6s
+OK PlainMinRank.Region.PublicPart 4s
+OK PlainMinRank.OnePoint 5s
+OK PlainMinRank.Cipher.Planted 6s
+OK PlainMinRank.Cipher.Elimination 5s
+OK PlainMinRank.Region.PublicPad 5s
+OK PlainMinRank.Cipher.Ciphers 4s
+OK PlainMinRank.Primitives.Hardness 4s
+OK PlainMinRank.Scheme.ParityChecks 5s
+OK PlainMinRank.Region.Forms 5s
+OK PlainMinRank.Cipher.Hint 6s
+OK PlainMinRank.Cipher.FromMinRank 7s
+OK PlainMinRank.Region.Nest 10s
+OK PlainMinRank.Shapes 5s
+OK PlainMinRank.Statements 5s
+OK PlainMinRank.Cipher 6s
+OK PlainMinRank.Region.Arrow 11s
+OK PlainMinRank.Region.Round 10s
+OK PlainMinRank.Region.RightFactor 13s
+OK PlainMinRank.Primitives.PlantedAndHints 9s
+OK PlainMinRank.Primitives.Pads 6s
+OK PlainMinRank.Scheme.Hybrids 6s
+OK PlainMinRank.Region.Powers 10s
+OK PlainMinRank.Region.Substitution 8s
+OK PlainMinRank.Primitives 4s
+OK PlainMinRank.Region.TallInstance 6s
+OK PlainMinRank.SingleMatrices.Equivalence 7s
+OK PlainMinRank.Rectangular.Problems 8s
+OK PlainMinRank.Attackers.Matrices 5s
+OK PlainMinRank.Scheme.Correctness 5s
+OK PlainMinRank.Scheme.Duality 7s
+OK PlainMinRank.Region.Thin 16s
+OK PlainMinRank.Sanity.Noise 7s
+OK PlainMinRank.Sanity.Easy 6s
+OK PlainMinRank.Sanity.Statistics 6s
+OK PlainMinRank.Region.Chains 9s
+OK PlainMinRank.Scheme.Security 6s
+OK PlainMinRank.Scheme.Efficiency 8s
+OK PlainMinRank.Rectangular.Pads 9s
+OK PlainMinRank.Sanity.Broken 7s
+OK PlainMinRank.Sanity.Search 6s
+OK PlainMinRank.Sanity.Support 10s
+OK PlainMinRank.Scheme 7s
+OK PlainMinRank.SmallPads 5s
+OK PlainMinRank.Region.FiveStages 19s
+OK PlainMinRank.Rectangular 4s
+OK PlainMinRank.Search 6s
+OK PlainMinRank.Decomposition.Regime 5s
+OK PlainMinRank.Region.Decrease 9s
+OK PlainMinRank.Region 6s
+OK PlainMinRank.Equivalences 4s
+OK PlainMinRank.Main 5s
+OK PlainMinRank.Sanity.Primitives 7s
+OK PlainMinRank.Sanity 3s
+built 315 of 315 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 5s
+OK Shared.Probability.Definitions 7s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.LinearAlgebra.Definitions.Matrices 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Quantum.Definitions.Circuits 6s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Quantum.Definitions.Adversaries 5s
+OK Shared.Complexity.Definitions.Promise 4s
+OK Shared.Cryptography.Definitions.Encryption 5s
+OK Shared.Quantum.Definitions.Efficient 5s
+OK PlainMinRank.Definitions 4s
+OK PlainMinRank.Statements 4s
+OK PlainMinRank.Definitions.Primitives 5s
+OK PlainMinRank.Statements.Primitives 4s
+built 22 of 22 modules
+TRUSTED 4 files, 445 lines
+LIBRARY 18 files, 1559 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS PlainMinRank.one_point_gives_region : PlainMinRank.OnePointGivesRegion (2303 declarations replayed)
+PASS PlainMinRank.region_gives_support_learning : PlainMinRank.RegionGivesSupportLearning (587 declarations replayed)
+PASS PlainMinRank.region_gives_hard_keys : PlainMinRank.RegionGivesHardKeys (13 declarations replayed)
+PASS PlainMinRank.scheme_is_correct : PlainMinRank.SchemeIsCorrect (43 declarations replayed)
+PASS PlainMinRank.region_gives_secure_scheme : PlainMinRank.RegionGivesSecureScheme (963 declarations replayed)
+PASS PlainMinRank.scheme_is_efficient : PlainMinRank.SchemeIsEfficient (325 declarations replayed)
+PASS PlainMinRank.region_gives_encryption : PlainMinRank.RegionGivesEncryption (73 declarations replayed)
+PASS PlainMinRank.region_is_one_assumption : PlainMinRank.RegionIsOneAssumption (6 declarations replayed)
+PASS PlainMinRank.search_suffices : PlainMinRank.SearchSuffices (144 declarations replayed)
+PASS PlainMinRank.encryption_at_any_rank : PlainMinRank.EncryptionAtAnyRank (2 declarations replayed)
+PASS PlainMinRank.encryption_from_plain_minRank : PlainMinRank.EncryptionFromPlainMinRank (2 declarations replayed)
+PASS PlainMinRank.designed_to_uniform : PlainMinRank.DesignedToUniform (0 declarations replayed)
+PASS PlainMinRank.small_pads_suffice : PlainMinRank.SmallPadsSuffice (307 declarations replayed)
+PASS PlainMinRank.equivalences : PlainMinRank.Equivalences (21 declarations replayed)
+PASS PlainMinRank.powers_of_two_suffice : PlainMinRank.PowersOfTwoSuffice (9 declarations replayed)
+PASS PlainMinRank.region_extends_to_rectangles : PlainMinRank.RegionExtendsToRectangles (120 declarations replayed)
+PASS PlainMinRank.three_rectangular_problems : PlainMinRank.ThreeRectangularProblems (16 declarations replayed)
+PASS PlainMinRank.single_matrices_suffice : PlainMinRank.SingleMatricesSuffice (9 declarations replayed)
+PASS PlainMinRank.generator_replaces_planted_systems : PlainMinRank.GeneratorReplacesPlantedSystems (407 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.example_points (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.hardness_spreads (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.easy_with_very_few_matrices (26 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.hard_with_many_matrices (8 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.instances_are_rare (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.parities_are_unbiased (3 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.search_has_the_same_instances (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.secret_is_hard_to_find (15 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.hard_iff_hard_in_ball [1 declarations outside the trusted modules] (46 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.hard_iff_hard_on_subspace [3 declarations outside the trusted modules] (65 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.key_is_an_instance (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.easy_with_many_codewords (16 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.insecure_without_public_matrices (11 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.constants_exist (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.two_gates_multiply_three_bits (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.circuit_is_shown [3 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.pad_of_full_dimension (2 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.no_pad_from_nothing (4 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.no_planted_system_of_rank_zero (2 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.hint_without_labels (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.no_hint_without_key (2 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.generator_of_long_seed (1 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.no_generator_without_seed (3 declarations replayed)
+PROOF-ONLY PlainMinRank.Sanity.only_the_generator_is_left (11 declarations replayed)
+PROOF-ONLY PlainMinRank.Hard.atPowersOfTwo (0 declarations replayed)
+PROOF-ONLY PlainMinRank.HasPadsOfAllShapes.decomposition [23 declarations outside the trusted modules] (25 declarations replayed)
+PROOF-ONLY PlainMinRank.schemeWith_correct (0 declarations replayed)
+PROOF-ONLY PlainMinRank.hasTiling_two_pow [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.blowUp [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Garbling.Samples.gate_sum [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Garbling.Samples.coefficients_pseudorandom [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.garbling [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.FamilyPad.step [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.familyPad_of_instances [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.CanDecompose.decomposition [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Relations.contraction [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Relations.absorb [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Relations.flood [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Uniform.Standing.ladder [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Uniform.near_of_systematic [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.allShapesAreHard_of_standing [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Scheme.secure_of_supportLearning [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.Near.exists_planted [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.Near.hasKDMCipher [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.HasKDMCipher.hint [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.UniformRightPad.substitute [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.HighPoint.five_stages [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.HighPoint.decrease [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.pads_of_high_point [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.pads_of_three_problems [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Swap.rank_high_terms_le [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Anticommutation.exists_square_relation (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.PadsAndHints.restrictedRange [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Tests.PlantedRelation.plantedSystem [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.Program.Supplies.plantedRelation [17 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 000bdc533a9d29c8 passed

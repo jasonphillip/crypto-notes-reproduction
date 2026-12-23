@@ -1,0 +1,80 @@
+# lean exit status 0
+# theorems asked: 10
+'ConstantNoise.compression_adds_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.CompressionAddsNoise : Prop :=
+∀ (Z : ConstantNoise.Body),
+  statDist (ConstantNoise.compressed Z)
+      (ConstantNoise.noiseMatrix.bind fun E =>
+        (ConstantNoise.sim (Z + E)).map fun x =>
+          match x with
+          | (ω, y) => (ω, some y)) <
+    2 ^ (-131.4)
+'ConstantNoise.compression_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.CompressionCoupling : Prop :=
+∀ (Z : ConstantNoise.Body),
+  ∃ π,
+    π.IsCoupling (ConstantNoise.compressed Z) ConstantNoise.noiseMatrix ∧
+      (π.pr fun x =>
+          match x with
+          | ((ω, result), E) => ¬∃ y, result = some y ∧ ConstantNoise.expand ω y = Z + E) <
+        2 ^ (-131.4)
+'ConstantNoise.failures_are_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.FailuresAreRare : Prop :=
+ConstantNoise.uniformSets.ex ConstantNoise.worstFailure < 2 ^ (-117.7)
+'ConstantNoise.security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.Security : Prop :=
+∀ (U c N : ℕ),
+  N = U * c →
+    0 < N →
+      U ≤ 2 ^ 7 →
+        N ≤ 2 ^ 64 →
+          ConstantNoise.Assumptions U →
+            ∀
+              (decaps :
+                ConstantNoise.Hash →
+                  ConstantNoise.SecretKey → ConstantNoise.Ciphertext → Option ConstantNoise.SharedKey),
+              ConstantNoise.IsDecaps decaps →
+                ∀ (T qD : ℕ) (A : ConstantNoise.Attacker U),
+                  A.Within T qD N →
+                    ∃ B₀,
+                      ∀ B ≥ B₀,
+                        ConstantNoise.advantage decaps A c (ConstantNoise.randomOracle B) ≤
+                          (↑T + 2 ^ 26.9 * ↑qD + 2 ^ 36 * ↑N + 2 ^ 38 * ↑U) / 2 ^ 143
+'ConstantNoise.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.MainTheorem : Prop :=
+ConstantNoise.Assumptions 1 →
+  ∀ (decaps : ConstantNoise.Hash → ConstantNoise.SecretKey → ConstantNoise.Ciphertext → Option ConstantNoise.SharedKey),
+    ConstantNoise.IsDecaps decaps →
+      ∀ (T : ℕ) (A : ConstantNoise.Attacker 1),
+        A.Within T (2 ^ 64) (2 ^ 64) →
+          ∃ B₀,
+            ∀ B ≥ B₀,
+              ConstantNoise.advantage decaps A (2 ^ 64) (ConstantNoise.randomOracle B) ≤ (↑T + 2 ^ 100.1) / 2 ^ 143
+'ConstantNoise.correctness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.Correctness : Prop :=
+∀ (decaps : ConstantNoise.Hash → ConstantNoise.SecretKey → ConstantNoise.Ciphertext → Option ConstantNoise.SharedKey),
+  ConstantNoise.IsDecaps decaps →
+    ∃ B₀, ∀ B ≥ B₀, ConstantNoise.exchangeError decaps (ConstantNoise.randomOracle B) < 2 ^ (-117.7)
+'ConstantNoise.list_is_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.ListIsShort : Prop :=
+∀ (ℓ : ConstantNoise.InnerCode) (z : Fin ConstantNoise.Parameters.L → Cryptography.Str 64),
+  Nat.card ↑(ConstantNoise.decode ℓ z) ≤ 737568
+'ConstantNoise.sim_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.SimIsExact : Prop :=
+(∀ (Y : ConstantNoise.Body), ∀ p ∈ (ConstantNoise.sim Y).support, ConstantNoise.expand p.1 p.2 = Y) ∧
+  (unif ConstantNoise.Body).bind ConstantNoise.sim = unif (ConstantNoise.PublicString × ConstantNoise.Compressed)
+'ConstantNoise.faint_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.FaintChannel : Prop :=
+∀ (A : Fin ConstantNoise.Parameters.n → Cryptography.Str ConstantNoise.Parameters.k) (x : ConstantNoise.SecretSets)
+  (S : ConstantNoise.Secrets) (ℓ : ConstantNoise.InnerCode) (m : ConstantNoise.Message)
+  (j : Fin ConstantNoise.Parameters.L) (r : Fin 64),
+  (x j).card = ConstantNoise.Parameters.w →
+    (ConstantNoise.noiseMatrix.pr fun E =>
+        ConstantNoise.addSecretRows x
+            (ConstantNoise.parities (ConstantNoise.withSyndromes A x) S + ConstantNoise.codeword ℓ m + E) j r =
+          ConstantNoise.back (ConstantNoise.codeword ℓ m) j r) =
+      1 / 2 + (7 / 8) ^ 28 / 2
+'ConstantNoise.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantNoise.Sizes : Prop :=
+ConstantNoise.bitLength ConstantNoise.PublicKey = 8 * 10450984 ∧
+  ConstantNoise.bitLength ConstantNoise.Ciphertext = 8 * 7718836

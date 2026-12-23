@@ -1,0 +1,252 @@
+# 2026-12-23T02:12:43Z  check.py lossy-tdf-from-io-szk  JOBS=4
+OK Shared.Cryptography.Definitions.Puncturing 3s
+OK LossyFunctions.Hybrids.Attribute 4s
+OK LossyFunctions.Definitions 5s
+OK Shared.Cryptography.Pseudorandom.LazyCircuits 6s
+OK LossyFunctions.Permutable.Midpoint 4s
+OK LossyFunctions.Hybrids.Scales 4s
+OK LossyFunctions.Background 3s
+OK LossyFunctions.Hybrids.Data 3s
+OK LossyFunctions.Permutable.Paths 5s
+OK Shared.Cryptography.Pseudorandom.Tree 7s
+OK LossyFunctions.Hybrids.Errors 6s
+OK LossyFunctions.Hybrids.Small 4s
+OK LossyFunctions.Meter.Buses 5s
+OK Shared.Cryptography.Pseudorandom.Puncturing 6s
+OK LossyFunctions.Construction 5s
+OK LossyFunctions.Hybrids.Strings 5s
+OK Shared.Complexity.PolyTime.Bits.Renaming 6s
+OK Shared.Cryptography.Pseudorandom.AnyTests 7s
+OK LossyFunctions.Permutable.Dealing 10s
+OK LossyFunctions.Hybrids.Numbers 8s
+OK Shared.Cryptography.Pseudorandom.Stream 5s
+OK Shared.Cryptography.PublicKey.Padding 6s
+OK LossyFunctions.Meter.Classes 9s
+OK LossyFunctions.Hybrids.Tactic 8s
+OK Shared.Quantum.Entropy.Weights 5s
+OK LossyFunctions.Permutable.Keys 5s
+OK Shared.Cryptography.Pseudorandom.Generators 9s
+OK LossyFunctions.Hybrids.Attackers 6s
+OK LossyFunctions.Sorting.Numbering 6s
+OK LossyFunctions.Hybrids.Instances 7s
+OK LossyFunctions.Setting.Passage 7s
+OK LossyFunctions.Sorting.Order 4s
+OK LossyFunctions.Hybrids.Observers 7s
+OK LossyFunctions.Meter.Loops 5s
+OK LossyFunctions.Setting.Efficient 5s
+OK LossyFunctions.Meter.Thinning 4s
+OK LossyFunctions.Hybrids.Blind 5s
+OK LossyFunctions.Meter.Samplers 6s
+OK LossyFunctions.Hybrids.Pseudorandom 9s
+OK LossyFunctions.Hybrids.Hardness 9s
+OK LossyFunctions.Sorting.Involutions 7s
+OK LossyFunctions.Sorting.Recoding 5s
+OK LossyFunctions.Sorting.Renaming 6s
+OK LossyFunctions.Sorting.Sort 6s
+OK LossyFunctions.Meter.Layers 7s
+OK LossyFunctions.Sorting.BlankRows 7s
+OK LossyFunctions.Sorting.Scrambled 7s
+OK LossyFunctions.Counts.Move 3s
+OK LossyFunctions.Meter.Tools 7s
+OK LossyFunctions.Meter.Mixture 7s
+OK LossyFunctions.Sorting.Regular 4s
+OK LossyFunctions.Setting.Permutations 4s
+OK LossyFunctions.Search.Finders 6s
+OK Shared.Cryptography.Definitions.ProgramObfuscation 3s
+OK LossyFunctions.Meter.Pairwise 4s
+OK LossyFunctions.Meter.Reweighted 5s
+OK LossyFunctions.Sorting.Reduction 6s
+OK LossyFunctions.Counts.Correct 6s
+OK LossyFunctions.Meter.Labels 8s
+OK Shared.Cryptography.PublicKey.Hardwiring 3s
+OK LossyFunctions.Permutable.Symmetry 5s
+OK Shared.Quantum.Entropy.Monotonicity 7s
+OK Shared.Cryptography.Pseudorandom.Functions 7s
+OK LossyFunctions.Search.Problems 6s
+OK LossyFunctions.Meter.Coins 10s
+OK LossyFunctions.Meter.Histogram 4s
+OK LossyFunctions.Permutable.Sampler.Missing 10s
+OK Shared.Quantum.Entropy.Basic 9s
+OK LossyFunctions.Permutable.Correctness 7s
+OK LossyFunctions.Search.Planting 5s
+OK LossyFunctions.Setting.Obfuscation 7s
+OK LossyFunctions.Sorting.Pairs 6s
+OK LossyFunctions.Counts.Close 6s
+OK LossyFunctions.OneShot.Definitions 3s
+OK LossyFunctions.Hybrids.OneTest 4s
+OK LossyFunctions.Cycle.WorstCase 5s
+OK LossyFunctions.Statements 3s
+OK LossyFunctions.Permutable.Sampler.Rejection 6s
+OK LossyFunctions.Meter.Retry 5s
+OK LossyFunctions.Permutable.Sampler.Shape 7s
+OK Shared.Quantum.Entropy.DataProcessing 6s
+OK LossyFunctions.Meter.Weights 5s
+OK LossyFunctions.Permutable.Time 11s
+OK LossyFunctions.OneShot.Programs 4s
+OK LossyFunctions.Meter.Program 3s
+OK LossyFunctions.Meter.Ladder 6s
+OK LossyFunctions.Search.Aiming 6s
+OK LossyFunctions.OneShot.Circuits.Gates 3s
+OK LossyFunctions.Cycle.Compile 5s
+OK LossyFunctions.Meter.Ends 6s
+OK LossyFunctions.Permutable.Security 4s
+OK LossyFunctions.OneShot.Partners 4s
+OK LossyFunctions.OneShot.Simulation 4s
+OK LossyFunctions.Cycle.Necessity 4s
+OK LossyFunctions.OneShot.Span 6s
+OK LossyFunctions.Search.UniformOutputs 5s
+OK Shared.Cryptography.OneWay.Flatten 5s
+OK LossyFunctions.Meter.Assembly 3s
+OK LossyFunctions.Meter.Halves 6s
+OK LossyFunctions.Permutable.Sampler 10s
+OK LossyFunctions.Search.Keeping 9s
+OK LossyFunctions.Meter.Polarized 5s
+OK LossyFunctions.Setting.Classical 7s
+OK LossyFunctions.OneShot.Planting 10s
+OK LossyFunctions.Search.Claws 5s
+OK Shared.Quantum.Entropy.Concavity 8s
+OK Shared.Cryptography.OneWay.Stretch 6s
+OK LossyFunctions.OneShot.Circuits.Reversible 8s
+OK LossyFunctions.OneShot.Bloating 6s
+OK LossyFunctions.Search.TwoToOne 5s
+OK LossyFunctions.OneShot.Shifting 5s
+OK LossyFunctions.Cycle.ClawFree 9s
+OK LossyFunctions.Meter.ClawFree 6s
+OK LossyFunctions.OneShot.Circuits.Hadamard 6s
+OK LossyFunctions.Cycle.Lossy 6s
+OK LossyFunctions.Permutable.Family 10s
+OK Shared.Cryptography.OneWay.Generator 6s
+OK LossyFunctions.Search.Instances 4s
+OK LossyFunctions.Search.Security 4s
+OK Shared.Quantum.Entropy.Holevo 7s
+OK LossyFunctions.OneShot.Primitives 3s
+OK LossyFunctions.Cycle.Security 4s
+OK LossyFunctions.Permutable 4s
+OK LossyFunctions.OneShot.Signing 9s
+OK LossyFunctions.OneShot.Security 15s
+OK LossyFunctions.OneShot.Quantum 6s
+OK Shared.Complexity.Bits.Blocks 4s
+OK LossyFunctions.OneShot.OneWay.GoldreichLevin 7s
+OK LossyFunctions.Main 5s
+OK LossyFunctions.Hashing.LossyKeys 4s
+OK LossyFunctions.Search.Main 5s
+OK Shared.Quantum.Circuits.Universal 8s
+OK LossyFunctions.OneShot.HardProblem 9s
+OK LossyFunctions.OneShot.OneWay.Staircase 7s
+OK LossyFunctions.OneShot.Scheme 4s
+OK Shared.Cryptography.OneWay.LinearHash 7s
+OK LossyFunctions.OneShot.Circuits.Parallel 5s
+OK LossyFunctions.Sanity 7s
+OK LossyFunctions.OneShot.Statements 4s
+OK LossyFunctions.OneShot.Signer 9s
+OK LossyFunctions.OneShot.OneWay.Generator 5s
+OK LossyFunctions.Hashing.Shortening 6s
+OK LossyFunctions.OneShot.LongMessages 5s
+OK LossyFunctions.OneShot.Necessity 5s
+OK LossyFunctions.OneShot.Sanity 4s
+OK LossyFunctions.Sorting.Obfuscated 6s
+OK LossyFunctions.OneShot.OneBit 8s
+OK LossyFunctions.Permutable.Quantum 5s
+OK LossyFunctions.Hashing.Main 3s
+OK LossyFunctions.OneShot.Main 4s
+built 376 of 376 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.Complexity.Definitions.Encoding 7s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 7s
+OK Shared.Cryptography.Definitions.Queries 6s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Cryptography.Definitions.Algorithms 6s
+OK Shared.Complexity.Definitions.Oracle 6s
+OK Shared.Complexity.Definitions.Netlist 7s
+OK Shared.Quantum.Definitions.States 8s
+OK Shared.Cryptography.Definitions.Obfuscation 6s
+OK Shared.Complexity.Definitions.Classes 6s
+OK Shared.Cryptography.Definitions.Pseudorandomness 7s
+OK Shared.Quantum.Definitions.Circuits 6s
+OK Shared.Complexity.Definitions.Promise 4s
+OK Shared.Quantum.Definitions.Adversaries 5s
+OK LossyFunctions.Definitions 4s
+OK Shared.Cryptography.Definitions.ZeroKnowledge 6s
+OK Shared.Quantum.Definitions.Efficient 5s
+OK LossyFunctions.Construction 4s
+OK LossyFunctions.OneShot.Definitions 4s
+OK LossyFunctions.Statements 4s
+OK LossyFunctions.OneShot.Statements 2s
+built 26 of 26 modules
+TRUSTED 5 files, 473 lines
+LIBRARY 21 files, 1812 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS LossyFunctions.main : LossyFunctions.Main (3844 declarations replayed)
+PASS LossyFunctions.permutable_family_exists : LossyFunctions.PermutableFamilyExists (660 declarations replayed)
+PASS LossyFunctions.parameters_exist : LossyFunctions.ParametersExist (14 declarations replayed)
+PASS LossyFunctions.hardness_is_necessary : LossyFunctions.HardnessIsNecessary (0 declarations replayed)
+PASS LossyFunctions.six_equivalent_statements : LossyFunctions.SixEquivalentStatements (16 declarations replayed)
+PASS LossyFunctions.worst_case_to_average_case : LossyFunctions.WorstCaseToAverageCase (5 declarations replayed)
+PASS LossyFunctions.hashing : LossyFunctions.Hashing (208 declarations replayed)
+PASS LossyFunctions.search_problems : LossyFunctions.SearchProblems (61 declarations replayed)
+PROOF-ONLY LossyFunctions.solved_by_large_circuit (2 declarations replayed)
+PROOF-ONLY LossyFunctions.not_hard_of_inP (11 declarations replayed)
+PROOF-ONLY LossyFunctions.exists_hard_problem (92 declarations replayed)
+PROOF-ONLY LossyFunctions.SZKHard_iff [10 declarations outside the trusted modules] (40 declarations replayed)
+PROOF-ONLY LossyFunctions.exists_efficient_obfuscator (5 declarations replayed)
+PROOF-ONLY LossyFunctions.exists_secure_obfuscator (1 declarations replayed)
+PROOF-ONLY LossyFunctions.perfectObfuscationExists_iff (0 declarations replayed)
+PROOF-ONLY LossyFunctions.found_by_large_circuit (1 declarations replayed)
+PROOF-ONLY LossyFunctions.regular_has_collision (2 declarations replayed)
+PROOF-ONLY LossyFunctions.permutations_have_claw [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY LossyFunctions.not_collisionsHard_constant (2 declarations replayed)
+PROOF-ONLY LossyFunctions.identity_loses_nothing [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY LossyFunctions.identity_not_lossy [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY LossyFunctions.not_lossy_of_marked (3 declarations replayed)
+PROOF-ONLY LossyFunctions.IsDualModeClawFree.claws_hard (6 declarations replayed)
+PROOF-ONLY LossyFunctions.PermutableFamily.not_secure_of_fixed (3 declarations replayed)
+PROOF-ONLY LossyFunctions.PermutableFamily.identity_not_secure [4 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY LossyFunctions.construction_identity_not_lossy [4 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY LossyFunctions.exists_compiled (3 declarations replayed)
+PROOF-ONLY LossyFunctions.regularCollisionsHard_of_SZKHard (3 declarations replayed)
+PROOF-ONLY LossyFunctions.exists_setting [13 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LossyFunctions.small_halfSorted [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.near_sortedRows [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.blind_scrambled [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Near.chain [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.near_of_blank_rows [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Blind.near_of_regular [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.regular_passes_for_key [9 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY LossyFunctions.scrambled_fits [8 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LossyFunctions.keeping_alike [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.IsPermutable.blindToNames [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.near_of_close_count [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.near_of_close_rows [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.modes_alike [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.clawProgram_confuses [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.halves_similar [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.exists_test [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.onCoins_close [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.IsSamplerTest.mixture [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.IsWeighting.close [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.IsWeighting.sort [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.IsWeighting.few [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.Meter.IsWeighting.many [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LossyFunctions.near_of_nestedRegular [40 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 42a45ae0590f00c6 passed
+PASS LossyFunctions.one_shot_signatures : LossyFunctions.OneShotSignatures (4980 declarations replayed)
+PASS LossyFunctions.any_lossy_function_suffices : LossyFunctions.AnyLossyFunctionSuffices (112 declarations replayed)
+PROOF-ONLY LossyFunctions.QuantumModel.HardInWorstCase.classical (7 declarations replayed)
+PROOF-ONLY LossyFunctions.QuantumModel.exists_hard_problem (303 declarations replayed)
+PROOF-ONLY LossyFunctions.OneShotScheme.acceptance_le_one (40 declarations replayed)
+PROOF-ONLY LossyFunctions.OneShotScheme.exists_forgery (3 declarations replayed)
+PROOF-ONLY LossyFunctions.OneShotScheme.SignsOnlyOnce.classical (2 declarations replayed)
+PROOF-ONLY LossyFunctions.IsOneShotSignature.secure_against_qpt (124 declarations replayed)
+PROOF-ONLY LossyFunctions.OneShotScheme.acceptance_accepting [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY LossyFunctions.OneShotScheme.not_signsOnlyOnce_accepting [1 declarations outside the trusted modules] (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP one-shot 8b0d3ed74cf0ac70 passed

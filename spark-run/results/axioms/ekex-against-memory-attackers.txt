@@ -1,0 +1,175 @@
+# lean exit status 0
+# theorems asked: 21
+'EkexMemory.correctness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.Correctness : Prop :=
+∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+  I.Admissible →
+    (I.randomSession.pr fun R => R.aliceKey = none ∧ R.bobKey = none) < 1 / 2 ^ 64 ∧
+      (I.randomSession.pr fun R => R.aliceKey ≠ R.bobKey) < 1 / 2 ^ 219
+'EkexMemory.classicalProcessorSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.ClassicalProcessorSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ (E : EKEX.ClassicalProcessor 260 (I.Transcript × Option EKEX.Key)),
+          ∀ T ≥ 1, ∀ n ≤ 2 ^ 32, EKEX.sessionAdvantage I (E.strategy T n) ≤ (↑T + ↑E.table.used) / 2 ^ 132
+'EkexMemory.quantumProcessorSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QuantumProcessorSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ (E : EKEX.QuantumProcessor G 260 (I.Transcript × Option EKEX.Key)),
+          ∀ T ≥ 1,
+            ∀ n ≤ 2 ^ 32,
+              EKEX.sessionAdvantage I (E.strategy EKEX.Addressing.classical T n) ≤ (↑T + ↑E.table.used) / 2 ^ 128
+'EkexMemory.quantumAddressSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QuantumAddressSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ (E : EKEX.QuantumProcessor G 130 (I.Transcript × Option EKEX.Key)),
+          ∀ T ≥ 1, ∀ n ≤ 2 ^ 32, EKEX.sessionAdvantage I (E.strategy EKEX.Addressing.quantum T n) ≤ ↑T / 2 ^ 128
+'EkexMemory.classicalCircuitSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.ClassicalCircuitSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ n ≤ 2 ^ 32,
+          ∀ (eve : EKEX.ClassicalEve (Fin n → I.Transcript) n), I.advantage eve.strategy ≤ ↑eve.gates / 2 ^ 143
+'EkexMemory.quantumCircuitSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QuantumCircuitSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ n ≤ 2 ^ 32,
+          ∀ (eve : EKEX.QuantumEve G (Fin n → I.Transcript) n), I.advantage eve.strategy ≤ ↑eve.gates / 2 ^ 128
+'EkexMemory.classicalMachineSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.ClassicalMachineSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ T ≥ 1,
+          ∀ (n : ℕ) (M : EKEX.ClassicalMachine 260 (Fin n → I.Transcript) n),
+            EkexMemory.WithinSteps T (M.accesses + M.table.used) M.queries (EKEX.Machine.size M) n →
+              I.advantage M.strategy ≤ ↑T / 2 ^ 132
+'EkexMemory.quantumMachineSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QuantumMachineSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ T ≥ 1,
+          ∀ (n : ℕ) (M : EKEX.QuantumMachine G 260 (Fin n → I.Transcript) n),
+            EkexMemory.WithinSteps T (M.accesses + M.table.used) M.queries (EKEX.Machine.size M) n →
+              I.advantage (M.strategy EKEX.Addressing.classical) ≤ ↑T / 2 ^ 128
+'EkexMemory.quantumAddressMachineSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QuantumAddressMachineSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ T ≥ 1,
+          ∀ (n : ℕ) (M : EKEX.QuantumMachine G 130 (Fin n → I.Transcript) n),
+            EkexMemory.WithinSteps T M.accesses M.queries (EKEX.Machine.size M) n →
+              I.advantage (M.strategy EKEX.Addressing.quantum) ≤ ↑T / 2 ^ 128
+'EkexMemory.programExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.ProgramExists : Prop :=
+∃ I, I.Admissible ∧ I.TwoParty 834 (2 ^ 97) ∧ I.FewQueries (2 ^ 87) ∧ I.Decodable (2 ^ 87) ∧ I.meanBytes ≤ 402 * 10 ^ 9
+'EkexMemory.classicalMemoryIsSquared' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.ClassicalMemoryIsSquared : Prop :=
+∀ (In : Type) [inst : Complexity.Bits In] (n T : ℕ) (M : EKEX.ClassicalMachine 260 In n),
+  M.accesses + M.table.used ≤ T →
+    ∃ E,
+      E.strategy = M.strategy ∧
+        EkexMemory.classicalQueries E = M.queries ∧ E.gates ≤ 324 * T ^ 2 + 2 ^ 13 * EKEX.Machine.size M
+'EkexMemory.quantumMemoryIsSquared' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QuantumMemoryIsSquared : Prop :=
+∀ (G : EKEX.GateSet) (In : Type) [inst : Complexity.Bits In] (n T : ℕ) (M : EKEX.QuantumMachine G 260 In n),
+  M.accesses + M.table.used ≤ T →
+    ∃ E,
+      E.strategy = M.strategy EKEX.Addressing.classical ∧
+        EkexMemory.quantumQueries E = M.queries ∧ E.gates ≤ 423 * T ^ 2 + 2 ^ 22 * T + 2 ^ 11 * EKEX.Machine.size M
+'EkexMemory.quantumAddressCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QuantumAddressCost : Prop :=
+∀ (G : EKEX.GateSet) (In : Type) [inst : Complexity.Bits In] (n : ℕ) (M : EKEX.QuantumMachine G 130 In n),
+  ∃ E,
+    E.strategy = M.strategy EKEX.Addressing.quantum ∧
+      EkexMemory.quantumQueries E = M.queries ∧ E.gates ≤ 2 ^ 137 * (M.accesses + 1) + 2 ^ 13 * EKEX.Machine.size M
+'EkexMemory.queriesSetTheAdvantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.QueriesSetTheAdvantage : Prop :=
+∀ (G : EKEX.GateSet),
+  EkexMemory.Assumption G →
+    ∀ (I : EKEX.Implementation EkexMemory.eKEX402.protocol),
+      I.Admissible →
+        ∀ T ≥ 1,
+          ∀ n ≤ min T (2 ^ 32),
+            ∀ (eve : EKEX.QuantumEve G (Fin n → I.Transcript) n),
+              2 ^ 10 * EkexMemory.quantumQueries eve ≤ T →
+                eve.gates ≤ 2 ^ 132 * T → I.advantage eve.strategy ≤ ↑T / 2 ^ 128
+'EkexMemory.fingerprintsWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.FingerprintsWork : Prop :=
+∀ (G : EKEX.GateSet) (A : EKEX.Solver G 53 9335) (good : EKEX.Code 53 (Fin 9335) → Prop),
+  EkexMemory.IsInverter A 4618 (9335 - 221) good → A.gates ≤ 2 ^ 341 → ¬EKEX.PCE G 53 9335 4618 920
+'EkexMemory.dialoguesWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.DialoguesWork : Prop :=
+∀ (M : ℕ),
+  have run := EkexMemory.valuesOfRun (ZMod 53) EkexMemory.strategy M;
+  (∀ (a : Bool), 0.73 < (run a).pr fun x => x.2 = some a) ∧
+    (∀ (a : Bool), ((run a).pr fun x => x.2 = some !a) < ((run a).pr fun x => x.2 ≠ none) / 1000) ∧
+      ∀ (overheard : EkexMemory.Overheard (ZMod 53)),
+        (run false).mass (overheard, some false) = (run true).mass (overheard, some true)
+'EkexMemory.keptRunsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.KeptRunsAgree : Prop :=
+∀ (i : Fin EkexMemory.eKEX402.protocol.runs),
+  (0.73 < EkexMemory.eKEX402.protocol.batch.pr fun x => x.kept i = true) ∧
+    (EkexMemory.eKEX402.protocol.batch.pr fun B => B.kept i = true ∧ B.alice i ≠ B.bob i) <
+      (EkexMemory.eKEX402.protocol.batch.pr fun x => x.kept i = true) / 1000
+'EkexMemory.commitmentsHoldValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.CommitmentsHoldValues : Prop :=
+∀ (alice : Fin EkexMemory.eKEX402.runs → EkexMemory.AliceSecrets EkexMemory.eKEX402.last)
+  (bob : Fin EkexMemory.eKEX402.runs → EkexMemory.BobSecrets EkexMemory.eKEX402.last) (decoded : Fin 4 → EkexMemory.𝔽),
+  have M := EkexMemory.eKEX402.last + 1;
+  have rounds :=
+    EkexMemory.eKEX402.schedule.rounds EkexMemory.eKEX402.degree (fun i => (alice i).script) fun i => (bob i).script;
+  have x := fun i k => (EkexMemory.form M k).value (alice i).bit ((alice i).knows decoded k).drew ((bob i).knows k);
+  have y := fun i k t => ((bob i).knows k).answer t (x i k t);
+  have Holds := fun v r value =>
+    ∀ (k : Fin 8),
+      r < (EkexMemory.form M k).T → (EkexMemory.forms 8).mulVec v k = value k ((EkexMemory.form M k).T - r);
+  (∀ r < M,
+      ∀ s ∈ (rounds r).support,
+        ∀ (i : Fin EkexMemory.eKEX402.runs),
+          ¬(r = 0 ∧ (alice i).script.relays 0 = true) →
+            (∃ v w, EKEX.opening v w ∈ (s i).offer.2.coset ∧ Holds v r (x i)) ∧
+              (r + 1 < M →
+                ∀ m ∈ (EkexMemory.eKEX402.schedule.reply r (bob i).script (s i).offer.2).support,
+                  ∃ z ∈ m.commitment.coset,
+                    Holds (fun l => z (Sum.inr (Sum.inl l))) r (y i) ∧
+                      ∀ (j : Fin (EkexMemory.eKEX402.schedule.n (r + 1))),
+                        EkexMemory.eKEX402.schedule.joined r ≤ ↑j → ∃ b, z (Sum.inr (Sum.inr j)) = EKEX.sign b)) ∧
+    ∀ s ∈ (rounds EkexMemory.eKEX402.last).support,
+      ∀ (i : Fin EkexMemory.eKEX402.runs),
+        ∀ answer ∈ (EkexMemory.lastAnswer (bob i) (s i).offer.2).support,
+          (∃ v w, EKEX.opening v w ∈ answer.coset ∧ Holds v EkexMemory.eKEX402.last (y i)) ∧
+            ∀ c ∈ (EkexMemory.aliceCosets (alice i) answer).support,
+              ∀ (j : Bool),
+                ∃ v u w,
+                  c.1.member j = EKEX.representative c.1.code (EKEX.opening (EkexMemory.threeBlocks j v 0 u) w) ∧
+                    (EkexMemory.forms 4).mulVec v = EkexMemory.block j fun k => x i k 0
+'EkexMemory.plainEncodingAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.PlainEncodingAdmissible : Prop :=
+∃ I order,
+  I.Admissible ∧ ∀ (messages : EkexMemory.eKEX402.protocol.Messages), I.encode messages = EKEX.wiresOf messages ∘ ⇑order
+'EkexMemory.instancesExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.InstancesExist : Prop :=
+∀ (N k P : ℕ), (N, k, P) ∈ EkexMemory.triples → ∀ X ∈ (EKEX.randomCode 53 (Fin N) k).support, EKEX.SelfOrthogonal k X
+'EkexMemory.echelonIsCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EkexMemory.EchelonIsCanonical : Prop :=
+∀ (I : Type) [inst : EKEX.Coordinates I] (C : EKEX.Code 53 I) (E : Matrix I I (ZMod 53)),
+  EKEX.IsEchelon E ∧ LinearCode.ofGenerator E = C ↔ E = EKEX.echelon C

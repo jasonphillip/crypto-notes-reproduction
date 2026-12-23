@@ -1,0 +1,378 @@
+# 2026-12-23T02:12:20Z  check.py key-agreement-from-planted-clique  JOBS=4
+OK PlantedClique.Gaussians.Experiments 5s
+OK CliqueToHypergraph.Circuits.Threshold 8s
+OK CliqueToHypergraph.Definitions 9s
+OK PlantedClique.Gaussians.Measurability 9s
+OK PlantedClique.Definitions.Tensors 6s
+OK PlantedClique.Gaussians.Random 10s
+OK PlantedClique.Gaussians.Isometries 7s
+OK CliqueToHypergraph.Signs.Basic 9s
+OK PlantedClique.Gaussians.Averages 7s
+OK PlantedClique.Gaussians.Mixture 6s
+OK CliqueToHypergraph.Circuits.Easy 5s
+OK PlantedClique.Gaussians.Polar 11s
+OK CliqueToHypergraph.Ladder.Inner 5s
+OK CliqueToHypergraph.Circuits.Random 7s
+OK PlantedClique.Basic 8s
+OK PlantedClique.Gaussians.Spheres 10s
+OK PlantedClique.Signs.Definitions 4s
+OK CliqueToHypergraph.Ladder.Odd 9s
+OK CliqueToHypergraph.Circuits.Tactic 9s
+OK CliqueToHypergraph.Signs.Clipping 5s
+OK PlantedClique.Signs.Noise 8s
+OK CliqueToHypergraph.Forgery.Mirror 8s
+OK CliqueToHypergraph.Ladder.NextScore 6s
+OK CliqueToHypergraph.Tensor.Digits 8s
+OK CliqueToHypergraph.Forgery.Construction 5s
+OK PlantedClique.Gaussians.Frames 8s
+OK CliqueToHypergraph.Ladder.Crowd 7s
+OK PlantedClique.Signs.Tails 15s
+OK PlantedClique.TensorPca.Numerals 12s
+OK PlantedClique.Contiguity.Tests 5s
+OK CliqueToHypergraph.Circuits.Predictor 5s
+OK PlantedClique.TensorPca.Affine 7s
+OK CliqueToHypergraph.Forgery.Weights 10s
+OK PlantedClique.Signs.OperatorNorm 10s
+OK PlantedClique.TensorPca.RandomMeans 6s
+OK PlantedClique.Turns 6s
+OK PlantedClique.Contiguity.Sampling 8s
+OK PlantedClique.TensorPca.Solvers 12s
+OK CliqueToHypergraph.Ladder.Costs 6s
+OK PlantedClique.TensorPca.Tame 11s
+OK PlantedClique.Gaussians.SingularValues 10s
+OK CliqueToHypergraph.Signs.LikelihoodRatio 5s
+OK PlantedClique.TensorPca.Tests 10s
+OK PlantedClique.TensorPca.Turns.Definitions 7s
+OK PlantedClique.Gaussians.RareEvents 4s
+OK PlantedClique.Contiguity.Definitions 8s
+OK CliqueToHypergraph.Signs.Uncorrelated 7s
+OK CliqueToHypergraph.Ladder.StandIn 8s
+OK PlantedClique.Gaussians.Substitution 7s
+OK PlantedClique.TensorPca.LowDegrees.Ratios 7s
+OK CliqueToHypergraph.Forgery.Products 8s
+OK CliqueToHypergraph.Prediction.StoredScores 5s
+OK PlantedClique.Signals.Scrambling 5s
+OK PlantedClique.Signs.Completion 9s
+OK PlantedClique.TensorPca.LowDegrees.FixedSample 8s
+OK CliqueToHypergraph.Forgery.Reflection 6s
+OK PlantedClique.Contiguity.Fourier 6s
+OK CliqueToHypergraph.Learning.Predictors 8s
+OK CliqueToHypergraph.Prediction.Rows 4s
+OK PlantedClique.TensorPca.Turns.Announcing 10s
+OK PlantedClique.TensorPca.Turns.Blocks 8s
+OK PlantedClique.TensorPca.LowDegrees.Tossing 8s
+OK PlantedClique.TensorPca.LowDegrees.Recovery 8s
+OK CliqueToHypergraph.Clique.Rich 6s
+OK PlantedClique.Contiguity.ReverseHypercontractivity 7s
+OK CliqueToHypergraph.Prediction.Pushing 9s
+OK CliqueToHypergraph.Ladder.Progress 5s
+OK PlantedClique.TensorPca.Networks 6s
+OK PlantedClique.Filter 8s
+OK CliqueToHypergraph.Learning.Sampling 5s
+OK PlantedClique.Gaussians.Concentration 8s
+OK CliqueToHypergraph.Clique.Adjacency 6s
+OK CliqueToHypergraph.Forgery.Rows 5s
+OK CliqueToHypergraph.Table.Cloning 6s
+OK CliqueToHypergraph.Statements 4s
+OK CliqueToHypergraph.Signs.Correlation 6s
+OK PlantedClique.TensorPca.LowDegrees.Maps 7s
+OK CliqueToHypergraph.Table.Problem 3s
+OK CliqueToHypergraph.Clique.Subsets 5s
+OK PlantedClique.TensorPca.LowDegrees.Detection 10s
+OK PlantedClique.TensorPca.Protocol 6s
+OK CliqueToHypergraph.Ladder.Stage 9s
+OK CliqueToHypergraph.Clique.Sieve 6s
+OK PlantedClique.TensorPca.Turns.Backward 7s
+OK PlantedClique.TensorPca.Turns.Typical 11s
+OK CliqueToHypergraph.Reduction.Sizes 7s
+OK CliqueToHypergraph.Learning.Levin 8s
+OK CliqueToHypergraph.Prediction.NisanWigderson 11s
+OK CliqueToHypergraph.Table.Guessing 6s
+OK CliqueToHypergraph.Learning.Selection 8s
+OK CliqueToHypergraph.Forgery.Ideal 6s
+OK PlantedClique.TensorPca.LowDegrees.RareEvents 6s
+OK CliqueToHypergraph.Reduction.Parameters 7s
+OK PlantedClique.TensorPca.Signals 7s
+OK PlantedClique.Signs.LikelihoodRatio 9s
+OK PlantedClique.Contiguity.Weakening 8s
+OK CliqueToHypergraph.Clique.Rounds 7s
+OK CliqueToHypergraph.Learning.Step 11s
+OK PlantedClique.TensorPca.LowDegrees.Moments 6s
+OK PlantedClique.TensorPca.Turns.Alignment 13s
+OK PlantedClique.TensorPca.Turns.Lengths 5s
+OK CliqueToHypergraph.Reduction.Parts 8s
+OK CliqueToHypergraph.Ladder.Climb 6s
+OK CliqueToHypergraph.Ladder.Top 5s
+OK PlantedClique.TensorPca.Turns.Line 7s
+OK PlantedClique.Definitions.Graphs 4s
+OK CliqueToHypergraph.Forgery.Dichotomy 5s
+OK CliqueToHypergraph.Table.Sums 6s
+OK CliqueToHypergraph.Clique.Unique 6s
+OK CliqueToHypergraph.Tensor.Smoothing 9s
+OK PlantedClique.Contiguity.Remainder 8s
+OK PlantedClique.TensorPca.LowDegrees.Faint 7s
+OK PlantedClique.Gaussians.HermitePolynomials 9s
+OK PlantedClique.Signs.Lindeberg 9s
+OK PlantedClique.Patterns 5s
+OK CliqueToHypergraph.Clique.Recover 7s
+OK PlantedClique.TensorPca.Turns 5s
+OK PlantedClique.Machines.Reals 12s
+OK CliqueToHypergraph.Reduction.Attempts 11s
+OK CliqueToHypergraph.Table.Robust 6s
+OK CliqueToHypergraph.Tensor.CentralLimit 6s
+OK PlantedClique.TensorPca.OneRun.Sizes 7s
+OK PlantedClique.Parameters 8s
+OK PlantedClique.TensorPca.LowDegrees.Series 8s
+OK PlantedClique.Gaussians.SignOfCoordinate 8s
+OK PlantedClique.Gaussians.Hermite 7s
+OK PlantedClique.Signs.Covariance 8s
+OK PlantedClique.TensorPca.Precision.Coupling 5s
+OK PlantedClique.Signals.UniformSigns 8s
+OK PlantedClique.TensorPca.OneRun.NullRun 7s
+OK PlantedClique.Signs.Message 5s
+OK PlantedClique.Parameters.Crude 7s
+OK CliqueToHypergraph.Reduction.CliqueToTable 14s
+OK PlantedClique.Machines.Probabilities 9s
+OK PlantedClique.Gaussians.Density 6s
+OK PlantedClique.TensorPca.LowDegrees.Smoothing 12s
+OK CliqueToHypergraph.Reduction.Asymptotics 8s
+OK PlantedClique.Definitions.Time 5s
+OK CliqueToHypergraph.Table.Hypergraphs 5s
+OK PlantedClique.Signals 11s
+OK PlantedClique.Signs.LinearMap 9s
+OK PlantedClique.TensorPca.Precision.Rounding 7s
+OK PlantedClique.Signs.Resampling 5s
+OK PlantedClique.Protocol.Edge 5s
+OK PlantedClique.TensorPca.OneRun.RealRun 7s
+OK PlantedClique.Parameters.Overwhelming 6s
+OK CliqueToHypergraph.Theorems.Hypergraphs 7s
+OK PlantedClique.Statements 8s
+OK PlantedClique.Signs 6s
+OK PlantedClique.Parameters.Overlap 6s
+OK PlantedClique.TensorPca.LowDegrees.Extrapolation 9s
+OK PlantedClique.Companion.Hypergraphs 5s
+OK PlantedClique.Protocol.Estimates 5s
+OK PlantedClique.TensorPca.Precision.Sampler 15s
+OK PlantedClique.Protocol.Run 8s
+OK PlantedClique.TensorPca.OneRun.Weight 6s
+OK PlantedClique.Parameters.Large 6s
+OK PlantedClique.TensorPca.LowDegrees 5s
+OK PlantedClique.TensorPca.OneRun.Parity 8s
+OK PlantedClique.Hardness.Vertices 9s
+OK PlantedClique.TensorPca.Spikes 7s
+OK PlantedClique.Machines.Parties 5s
+OK PlantedClique.TensorPca.OneRun.Tilt 9s
+OK PlantedClique.Security.Sizes 12s
+OK PlantedClique.Contiguity.Filtering 11s
+OK PlantedClique.TensorPca.Security.HiddenSpikes 10s
+OK PlantedClique.TensorPca.HardNetwork.OpenNetworks 10s
+OK PlantedClique.Hardness.Links 9s
+OK PlantedClique.TensorPca.HardNetwork.Secrets 10s
+OK PlantedClique.TensorPca.HardNetwork.Gaussians 8s
+OK PlantedClique.TensorPca.Precision.Run 5s
+OK PlantedClique.TensorPca.OneRun 7s
+OK PlantedClique.Security.Readouts 12s
+OK PlantedClique.Hardness.Estimator 12s
+OK PlantedClique.TensorPca.HardNetwork.Terms 10s
+OK PlantedClique.Machines.Feasible 12s
+OK PlantedClique.TensorPca.Security.Eavesdropper 6s
+OK PlantedClique.Hardness.RareEvents 10s
+OK PlantedClique.TensorPca.Security.Redrawing 9s
+OK PlantedClique.Security.Tame 9s
+OK PlantedClique.TensorPca.Precision.Errors 11s
+OK PlantedClique.TensorPca.HardNetwork.FaintSpikes 10s
+OK PlantedClique.Protocol.Reflection 9s
+OK PlantedClique.TensorPca.Security.HighTerms 7s
+OK PlantedClique.TensorPca.HardNetwork.Average 6s
+OK PlantedClique.TensorPca.HardNetwork.Estimate 7s
+OK PlantedClique.Security.Reduction 12s
+OK PlantedClique.TensorPca.HardNetwork.Closing 6s
+OK PlantedClique.Machines.Scripts 6s
+OK PlantedClique.Protocol.Reversal 7s
+OK PlantedClique.TensorPca.Precision.Messages 6s
+OK PlantedClique.Contiguity 5s
+OK PlantedClique.TensorPca.Precision.Draws 7s
+OK PlantedClique.Security.TameVectors 14s
+OK PlantedClique.TensorPca.HardNetwork.PartialEstimate 7s
+OK PlantedClique.TensorPca.Security.AliceSign 5s
+OK PlantedClique.Machines.Coins 6s
+OK PlantedClique.Security.NearlyTame 6s
+OK PlantedClique.Security.Contiguity 7s
+OK PlantedClique.Hardness.HardPattern.Matrices 8s
+OK PlantedClique.TensorPca.Precision.Stability 12s
+OK PlantedClique.TensorPca.Security.LastLine 6s
+OK PlantedClique.Security.Definitions 6s
+OK PlantedClique.Machines.Protocol 7s
+OK PlantedClique.Security.Given 10s
+OK PlantedClique.TensorPca.HardNetwork.WarmStart 21s
+OK PlantedClique.TensorPca.HardNetwork.AffineSigns 25s
+OK PlantedClique.Hardness.HardPattern.Thinning 11s
+OK PlantedClique.TensorPca.HardNetwork.PowerIteration 25s
+OK PlantedClique.Security.Spikes 8s
+OK PlantedClique.Security.Posterior 5s
+OK PlantedClique.Key.Xor 6s
+OK PlantedClique.Hardness.HardPattern.MeanCount 17s
+OK PlantedClique.Tradeoff.Definitions 4s
+OK PlantedClique.TensorPca.Security.Separation 8s
+OK PlantedClique.Machines.Matrices 5s
+OK PlantedClique.Hardness.HardPattern.Counting 8s
+OK PlantedClique.TensorPca.Security.ReplyLast 10s
+OK PlantedClique.Security.Transcripts 6s
+OK PlantedClique.Protocol.Blind 10s
+OK PlantedClique.Protocol.Correctness.OneRound 7s
+OK PlantedClique.TensorPca.HardNetwork.Copies 7s
+OK PlantedClique.TensorPca.Precision.Turns 7s
+OK PlantedClique.Machines 5s
+OK PlantedClique.TensorPca.HardNetwork.Finish 6s
+OK CliqueToHypergraph.Tensor.Rotations 7s
+OK PlantedClique.Tradeoff.Roots 6s
+OK PlantedClique.Machines.Powers 8s
+OK PlantedClique.Security.Simulators 9s
+OK PlantedClique.Key.Decoys 7s
+OK PlantedClique.Hardness.HardPattern.Detecting 9s
+OK PlantedClique.Key.Amplification 8s
+OK CliqueToHypergraph.Tensor.WorstCase 7s
+OK PlantedClique.TensorPca.Security.BobSign 7s
+OK PlantedClique.Protocol.Correctness.AllRounds 9s
+OK PlantedClique.TensorPca.HardNetwork.Solver 6s
+OK PlantedClique.Machines.Roots 8s
+OK PlantedClique.TensorPca.Precision.Node 7s
+OK PlantedClique.Protocol.Correctness.Opening 6s
+OK PlantedClique.Security.BobsReply 6s
+OK PlantedClique.Hardness.HardPattern.Classifying 6s
+OK PlantedClique.Machines.TakingTurns 7s
+OK CliqueToHypergraph.Tensor.Overlap 5s
+OK PlantedClique.Security.LinearForms 7s
+OK PlantedClique.Machines.Simulation 3s
+OK PlantedClique.TensorPca.HardNetwork 5s
+OK PlantedClique.Machines.Filter 6s
+OK PlantedClique.TensorPca.Precision.Steps 6s
+OK PlantedClique.Protocol.Correctness.OneEdge 8s
+OK CliqueToHypergraph.Tensor.FromTable 8s
+OK PlantedClique.Key.Sizes 7s
+OK PlantedClique.TensorPca.Key.Bit 10s
+OK PlantedClique.TensorPca.Precision.AllNodes 5s
+OK PlantedClique.TensorPca.Security 8s
+OK PlantedClique.TensorPca.Correctness 7s
+OK PlantedClique.Security.NullRuns 6s
+OK PlantedClique.Hardness.HardPattern.Finding 7s
+OK PlantedClique.Security.RealRuns 6s
+OK CliqueToHypergraph.Tensor.Reduction 8s
+OK PlantedClique.TensorPca.Precision.Feasibility 10s
+OK PlantedClique.Protocol.Correctness 10s
+OK PlantedClique.TensorPca.Precision.Attackers 4s
+OK PlantedClique.TensorPca.Key.OneNetwork 4s
+OK PlantedClique.Key.Steps 8s
+OK PlantedClique.Tradeoff.LinearTime 3s
+OK PlantedClique.NearThreshold 4s
+OK PlantedClique.TensorPca.Key.AllNetworks 6s
+OK CliqueToHypergraph.Reduction.CliqueToTensor 4s
+OK PlantedClique.TensorPca.Precision 5s
+OK CliqueToHypergraph.Sanity.Hypergraphs 8s
+OK PlantedClique.Hardness.HardPattern 3s
+OK PlantedClique.Examples.Sums 5s
+OK PlantedClique.Security 4s
+OK PlantedClique.Protocol 3s
+OK PlantedClique.Key.AllPatterns 3s
+OK PlantedClique.Tradeoff.RunningTime 5s
+OK PlantedClique.Companion.Numerals 6s
+OK PlantedClique.Key.Feasibility 10s
+OK CliqueToHypergraph.Sanity.Numerals 5s
+OK CliqueToHypergraph.Theorems.TensorPca 7s
+OK PlantedClique.Hardness 3s
+OK PlantedClique.Key.OnePattern 4s
+OK CliqueToHypergraph.Sanity.Cliques 4s
+OK PlantedClique.Gaussians 3s
+OK PlantedClique.TensorPca.Key 5s
+OK PlantedClique.Examples.Counting 7s
+OK CliqueToHypergraph.Sanity.Graphs 3s
+OK PlantedClique.Tradeoff 4s
+OK PlantedClique.Key 4s
+OK PlantedClique.LongerKeys 3s
+OK PlantedClique.Companion.TensorPca 4s
+OK PlantedClique.Examples.Protocols 6s
+OK PlantedClique.Examples.TensorPca 6s
+OK PlantedClique.TensorPca 3s
+OK PlantedClique.Examples.Cliques 5s
+OK PlantedClique.Main 3s
+OK PlantedClique 3s
+built 548 of 548 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Probability.Measure.Definitions 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK PlantedClique.Definitions.Graphs 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Probability.Gaussian.Definitions 3s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK PlantedClique.Definitions.Tensors 4s
+OK PlantedClique.Definitions.Time 5s
+OK PlantedClique.Statements 4s
+built 16 of 16 modules
+TRUSTED 4 files, 298 lines
+LIBRARY 12 files, 930 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS PlantedClique.key_agreement_from_planted_clique : PlantedClique.KeyAgreementFromPlantedClique (5764 declarations replayed)
+PASS PlantedClique.longer_keys : PlantedClique.LongerKeys (69 declarations replayed)
+PASS PlantedClique.any_polynomial_gap : PlantedClique.AnyPolynomialGap (332 declarations replayed)
+PASS PlantedClique.subhypergraphs_are_hard : PlantedClique.SubhypergraphsAreHard (0 declarations replayed)
+PASS PlantedClique.assumption_iff_near_threshold : PlantedClique.AssumptionIffNearThreshold (0 declarations replayed)
+PASS PlantedClique.some_pattern_is_hard : PlantedClique.SomePatternIsHard (0 declarations replayed)
+PASS PlantedClique.key_agreement_from_tensor_pca : PlantedClique.KeyAgreementFromTensorPca (3150 declarations replayed)
+PASS PlantedClique.timed_key_agreement_from_planted_clique : PlantedClique.TimedKeyAgreementFromPlantedClique (162 declarations replayed)
+PASS PlantedClique.two_consequences : PlantedClique.TwoConsequences (0 declarations replayed)
+PASS PlantedClique.some_contraction_is_hard : PlantedClique.SomeContractionIsHard (7 declarations replayed)
+PASS PlantedClique.tensor_pca_from_planted_clique : PlantedClique.TensorPcaFromPlantedClique (0 declarations replayed)
+PROOF-ONLY PlantedClique.second_proof (1 declarations replayed)
+PROOF-ONLY PlantedClique.law_legBits [4 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY PlantedClique.Pattern.ex_signal_prod [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Params.run_correlated [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Params.real_runs [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Params.null_runs [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Params.patternBit_correct [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Params.patternBit_hidden [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Params.feasible_run [116 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.xor_lemma [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Pca.low_degrees [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Pca.realTest_of_circuit [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Pca.outputs_correlate [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Pca.sign_is_hidden [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Pca.run_is_rounding [92 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.Pca.tradeoff [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedClique.aeval_hermite [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PlantedClique.value_digits (0 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.graph_is_binomial (14 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.success_le (6 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.constant_cliques_are_hidden (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.large_cliques_are_found (13 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.cliques_are_found_by_search (27 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.full_bias_is_clique (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.large_subhypergraphs_are_found (24 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.log_is_message_bound (3 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.admissible_parameters_exist [7 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.no_silent_agreement (4 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.unbounded_eve_wins (10 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.one_way_functions_follow [2 declarations outside the trusted modules] (364 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.bobs_key_is_hard_to_guess [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.key_in_the_clear (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.keyAgreementIn_of_time [1 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.no_silent_agreement_in_time (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.count_mean_square (4 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.edge_is_not_hard (4 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.counting_is_possible (3 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.correlation_is_integrable [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.contraction_mean_square (2 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.contracting_is_possible (48 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.success_is_a_probability (1 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.no_signal_is_unsolvable (3 declarations replayed)
+PROOF-ONLY PlantedClique.Examples.strong_signal_is_solvable (9 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 64160962f600fb13 passed

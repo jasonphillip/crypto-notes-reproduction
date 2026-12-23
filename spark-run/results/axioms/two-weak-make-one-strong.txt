@@ -1,0 +1,312 @@
+# lean exit status 0
+# theorems asked: 32
+'TwoWeak.two_weak_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.TwoWeakPermutations : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (μ₁ μ₂ : Law (Equiv.Perm V)) (Q : ℕ) (ε : ℝ),
+  TwoWeak.SecureNonAdaptively Shared.Quantum.inPlaceOracle Q ε μ₁ →
+    TwoWeak.SecureNonAdaptively Shared.Quantum.inPlaceOracle Q ε μ₂ →
+      TwoWeak.Secure (fun π => TwoWeak.withInverse (Shared.Quantum.inPlaceOracle π)) Q (9 * ↑Q * √ε)
+        (TwoWeak.cascade μ₁ μ₂)
+'TwoWeak.two_weak_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.TwoWeakFunctions : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (ℓ : ℕ) (μ₁ μ₂ : Law (V → TwoWeak.Block ℓ)) (Q : ℕ) (ε : ℝ),
+  TwoWeak.SecureNonAdaptively Shared.Quantum.standardOracle Q ε μ₁ →
+    TwoWeak.SecureNonAdaptively Shared.Quantum.standardOracle Q ε μ₂ →
+      TwoWeak.Secure Shared.Quantum.standardOracle Q (9 * ↑Q * √ε) ((μ₁.prod μ₂).map fun f => f.1 + f.2)
+'TwoWeak.two_weak_unitaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.TwoWeakUnitaries : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (μ₁ μ₂ : MeasureTheory.Measure ↥(Matrix.unitaryGroup V ℂ))
+  (Q : ℕ) (ε : ℝ),
+  MeasureTheory.IsProbabilityMeasure μ₁ →
+    MeasureTheory.IsProbabilityMeasure μ₂ →
+      TwoWeak.Compact.SecureNonAdaptively (fun U => TwoWeak.withConjugate ↑U) Q ε μ₁ →
+        TwoWeak.Compact.SecureNonAdaptively (fun U => TwoWeak.withConjugate ↑U) Q ε μ₂ →
+          TwoWeak.Compact.Secure
+            (fun U => Shared.Quantum.controlled ![1, ↑U, (↑U).conjTranspose, (↑U).map star, (↑U).transpose]) Q
+            (9 * ↑Q * √ε) (μ₁.prod μ₂) fun x =>
+            match x with
+            | (U₁, U₂) => U₁⁻¹ * U₂
+'TwoWeak.two_weak_in_compact_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.TwoWeakInCompactGroups : Prop :=
+∀ (G X : Type) [inst : Group G] [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G]
+  [inst_4 : MeasurableSpace G] [inst_5 : BorelSpace G] [inst_6 : Fintype X] [inst_7 : DecidableEq X]
+  (ρ : UnitaryRep G X) (μ₁ μ₂ : MeasureTheory.Measure G) (Q : ℕ) (ε₁ ε₂ : ℝ),
+  Continuous ⇑ρ →
+    MeasureTheory.IsProbabilityMeasure μ₁ →
+      MeasureTheory.IsProbabilityMeasure μ₂ →
+        TwoWeak.Compact.SecureNonAdaptively (fun g => TwoWeak.withConjugate (ρ g)) Q ε₁ μ₁ →
+          TwoWeak.Compact.SecureNonAdaptively (fun g => TwoWeak.withConjugate (ρ g)) Q ε₂ μ₂ →
+            TwoWeak.Compact.Secure (fun g => TwoWeak.withInverse (TwoWeak.withConjugate (ρ g))) Q
+              ((2 * ↑Q + 1) * (√(2 * ε₁) + √(2 * ε₂))) (μ₁.prod μ₂) fun x =>
+              match x with
+              | (g₁, g₂) => g₁⁻¹ * g₂
+'TwoWeak.many_weak_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ManyWeakFactors : Prop :=
+∀ (G X : Type) [inst : Group G] [inst_1 : TopologicalSpace G] [inst_2 : IsTopologicalGroup G] [inst_3 : CompactSpace G]
+  [inst_4 : MeasurableSpace G] [inst_5 : BorelSpace G] [inst_6 : Fintype X] [inst_7 : DecidableEq X]
+  (ρ : UnitaryRep G X) (μ : MeasureTheory.Measure G) (Q m : ℕ) (ε : ℝ),
+  Continuous ⇑ρ →
+    MeasureTheory.IsProbabilityMeasure μ →
+      TwoWeak.Compact.SecureNonAdaptively (fun g => TwoWeak.withConjugate (ρ g)) Q ε μ →
+        have copies := MeasureTheory.Measure.pi fun x => μ;
+        TwoWeak.Compact.Secure (fun g => TwoWeak.withInverse (TwoWeak.withConjugate (ρ g))) Q
+          ((4 * ↑Q + 2) * √(2 * ε) ^ m) (copies.prod copies) fun x =>
+          match x with
+          | (g, h) => (List.ofFn g).prod⁻¹ * (List.ofFn h).prod
+'TwoWeak.many_weak_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ManyWeakPermutations : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (μ : Law (Equiv.Perm V)) (Q m : ℕ) (ε : ℝ),
+  TwoWeak.SecureNonAdaptively Shared.Quantum.inPlaceOracle Q ε μ →
+    TwoWeak.Secure (fun π => TwoWeak.withInverse (Shared.Quantum.inPlaceOracle π)) Q ((4 * ↑Q + 2) * √(2 * ε) ^ m)
+      (TwoWeak.cascade (TwoWeak.power μ m) (TwoWeak.power μ m))
+'TwoWeak.cascade_resists_standard_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.CascadeResistsStandardQueries : Prop :=
+∀ (n : ℕ) (μ₁ μ₂ : Law (Equiv.Perm (TwoWeak.Block n))) (Q : ℕ) (ε : ℝ),
+  TwoWeak.SecureNonAdaptively Shared.Quantum.inPlaceOracle Q ε μ₁ →
+    TwoWeak.SecureNonAdaptively Shared.Quantum.inPlaceOracle Q ε μ₂ →
+      TwoWeak.Secure (fun π => Shared.Quantum.standardOracle (Shared.Quantum.bothWays π)) (Q / 2) (9 * ↑Q * √ε)
+        (TwoWeak.cascade μ₁ μ₂)
+'TwoWeak.non_adaptivity_is_a_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.NonAdaptivityIsASymmetry : Prop :=
+∀ (V X : Type) [inst : Fintype V] [inst_1 : DecidableEq V] [Nonempty V] [inst_3 : Fintype X] [inst_4 : DecidableEq X]
+  (O : Equiv.Perm V → Shared.Quantum.Op X) (D : Shared.Quantum.QueryAlgorithm X Bool) (Q : ℕ),
+  Shared.Quantum.DegreeIn (fun π => ⇑π) 1 O →
+    ((TwoWeak.Equivariant fun π => D.state (O π) Q) ↔
+      TwoWeak.MadeNonAdaptively Shared.Quantum.inPlaceOracle Q fun π => D.state (O π) Q)
+'TwoWeak.feedback_fails_the_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.FeedbackFailsTheTest : Prop :=
+∀ (n : ℕ), 2 ≤ n → ¬TwoWeak.Equivariant fun π => Shared.Quantum.ket (π 0, π (π 0))
+'TwoWeak.attacks_on_the_cascade_pass_the_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.AttacksOnTheCascadePassTheTest : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] [Nonempty V] (D : Shared.Quantum.QueryAlgorithm (V ⊕ V) Bool)
+  (Q : ℕ),
+  have φ := fun π₁ x =>
+    match x with
+    | (π₂, z) =>
+      Shared.Quantum.uniformKet (Equiv.Perm V) π₂ *
+        D.state (TwoWeak.withInverse (Shared.Quantum.inPlaceOracle (π₁⁻¹ * π₂))) Q z;
+  TwoWeak.Equivariant φ ∧ TwoWeak.MadeNonAdaptively Shared.Quantum.inPlaceOracle Q φ
+'TwoWeak.classical_security_is_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ClassicalSecurityIsNotEnough : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    (∀ (x : TwoWeak.Block n),
+        ((TwoWeak.oneTimePad n).map fun π => π x) = (unif (Equiv.Perm (TwoWeak.Block n))).map fun π => π x) ∧
+      TwoWeak.Distinguishable Shared.Quantum.inPlaceOracle 1 (1 - 1 / (2 ^ n - 1))
+        (TwoWeak.cascade (TwoWeak.oneTimePad n) (TwoWeak.oneTimePad n))
+'TwoWeak.one_factor_is_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.OneFactorIsNotEnough : Prop :=
+∃ C,
+  ∀ (n Q : ℕ),
+    1 ≤ n →
+      TwoWeak.SecureNonAdaptively Shared.Quantum.inPlaceOracle Q (C * √(↑Q / 2 ^ n)) (TwoWeak.swapsZero n) ∧
+        TwoWeak.SecureNonAdaptively TwoWeak.forwardOracle Q (C * √(↑Q / 2 ^ n)) (TwoWeak.swapsZero n) ∧
+          TwoWeak.Distinguishable Shared.Quantum.inPlaceOracle 2 (1 - 2 / 2 ^ n) (TwoWeak.swapsZero n) ∧
+            TwoWeak.Distinguishable TwoWeak.forwardOracle 2 (1 - 2 / 2 ^ n) (TwoWeak.swapsZero n)
+'TwoWeak.standard_queries_are_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.StandardQueriesAreNotEnough : Prop :=
+∃ C β,
+  Filter.Tendsto β Filter.atTop (nhds 1) ∧
+    ∀ (t : ℕ),
+      ∃ μ,
+        (∀ (Q : ℕ), TwoWeak.SecureNonAdaptively TwoWeak.forwardOracle Q (C * ↑Q ^ 3 / 2 ^ t) μ) ∧
+          TwoWeak.Distinguishable TwoWeak.forwardOracle (t + 1) (β t) (TwoWeak.cascade μ μ)
+'TwoWeak.in_place_queries_are_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.InPlaceQueriesAreNeeded : Prop :=
+¬∀ (n : ℕ) (μ : Law (Equiv.Perm (TwoWeak.Block n))) (Q : ℕ) (ε : ℝ),
+    TwoWeak.SecureNonAdaptively TwoWeak.forwardOracle Q ε μ →
+      TwoWeak.Secure (fun π => TwoWeak.withInverse (Shared.Quantum.inPlaceOracle π)) Q (9 * ↑Q * √ε)
+        (TwoWeak.cascade μ μ)
+'TwoWeak.product_of_unitaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ProductOfUnitaries : Prop :=
+∀ (setting : TwoWeak.Setting) (S : Set TwoWeak.UnitaryOracle) (n m : ℕ → ℕ) (ε : ℕ → ℝ)
+  (U : TwoWeak.Family fun κ => TwoWeak.Unitary (n κ)),
+  TwoWeak.Parameters n m ε →
+    U.IsPseudorandom (TwoWeak.unitaries S n) setting ε →
+      (U.product m).IsPseudorandom (TwoWeak.unitaries S n) setting fun κ => ε κ ^ m κ
+'TwoWeak.weak_unitaries_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.WeakUnitariesSuffice : Prop :=
+∀ (setting : TwoWeak.Setting) (S : Set TwoWeak.UnitaryOracle) (n : ℕ → ℕ) (c : ℕ)
+  (U : TwoWeak.Family fun κ => TwoWeak.Unitary (n κ)),
+  TwoWeak.IsBlockLength n →
+    (U.IsPseudorandom (TwoWeak.unitaries S n) setting fun κ => 1 - 1 / (↑κ ^ c + ↑c)) →
+      ∃ m, Complexity.PolyTime m ∧ (U.product m).IsPseudorandom (TwoWeak.unitaries S n) setting 0
+'TwoWeak.whitened_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.WhitenedXor : Prop :=
+∀ (setting : TwoWeak.Setting) (n ℓ m : ℕ → ℕ) (ε : ℕ → ℝ)
+  (f : TwoWeak.Family fun κ => TwoWeak.Block (n κ) → TwoWeak.Block (ℓ κ)),
+  TwoWeak.Parameters n m ε →
+    Complexity.PolyTime ℓ →
+      f.IsPseudorandom (TwoWeak.functions n ℓ) setting ε →
+        (f.xor m).whitenInput.IsPseudorandom (TwoWeak.functions n ℓ) setting fun κ => ε κ ^ m κ
+'TwoWeak.whitened_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.WhitenedCascade : Prop :=
+∀ (setting : TwoWeak.Setting) (sides : TwoWeak.Sides) (n m : ℕ → ℕ) (ε : ℕ → ℝ)
+  (π : TwoWeak.Family fun κ => Equiv.Perm (TwoWeak.Block (n κ))),
+  TwoWeak.Parameters n m ε →
+    π.IsPseudorandom (TwoWeak.ciphers sides n) setting ε →
+      (π.product m).whitenEnds.IsPseudorandom (TwoWeak.ciphers sides n) setting fun κ => ε κ ^ m κ
+'TwoWeak.plain_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.PlainCascade : Prop :=
+∀ (sides : TwoWeak.Sides) (n m : ℕ → ℕ) (ε : ℕ → ℝ) (π : TwoWeak.Family fun κ => Equiv.Perm (TwoWeak.Block (n κ))),
+  TwoWeak.Parameters n m ε →
+    π.IsPseudorandom (TwoWeak.ciphers sides n) TwoWeak.Setting.nonUniform ε →
+      (π.product m).IsPseudorandom (TwoWeak.ciphers sides n) TwoWeak.Setting.nonUniform fun κ =>
+        TwoWeak.cascadeBound (m κ) (ε κ)
+'TwoWeak.advantages_multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.AdvantagesMultiply : Prop :=
+∀ (setting : TwoWeak.Setting) (n m : ℕ → ℕ) (ε : ℕ → ℝ),
+  TwoWeak.Parameters n m ε →
+    (∀ (ℓ : ℕ → ℕ) (f : TwoWeak.Family fun κ => TwoWeak.Block (n κ) → TwoWeak.Block (ℓ κ))
+        (p : (κ : ℕ) → (TwoWeak.Block (n κ) → TwoWeak.Block (ℓ κ)) → ℝ),
+        Complexity.PolyTime ℓ →
+          f.IsPseudorandom (TwoWeak.functions n ℓ) setting ε →
+            TwoWeak.IsEfficientTest (TwoWeak.functions n ℓ) setting p →
+              TwoWeak.IsConcentrated (TwoWeak.functions n ℓ) p →
+                TwoWeak.AtMostUpToNegligible ((f.xor m).advantage (TwoWeak.functions n ℓ) p) fun κ => ε κ ^ m κ) ∧
+      (∀ (sides : TwoWeak.Sides) (π : TwoWeak.Family fun κ => Equiv.Perm (TwoWeak.Block (n κ)))
+          (p : (κ : ℕ) → Equiv.Perm (TwoWeak.Block (n κ)) → ℝ),
+          π.IsPseudorandom (TwoWeak.ciphers sides n) setting ε →
+            TwoWeak.IsEfficientTest (TwoWeak.ciphers sides n) setting p →
+              TwoWeak.IsConcentrated (TwoWeak.ciphers sides n) p →
+                TwoWeak.AtMostUpToNegligible ((π.product m).advantage (TwoWeak.ciphers sides n) p) fun κ => ε κ ^ m κ) ∧
+        ∀ (S : Set TwoWeak.UnitaryOracle) (U : TwoWeak.Family fun κ => TwoWeak.Unitary (n κ))
+          (p : (κ : ℕ) → TwoWeak.Unitary (n κ) → ℝ),
+          U.IsPseudorandom (TwoWeak.unitaries S n) setting ε →
+            TwoWeak.IsEfficientTest (TwoWeak.unitaries S n) setting p →
+              TwoWeak.IsConcentrated (TwoWeak.unitaries S n) p →
+                TwoWeak.AtMostUpToNegligible ((U.product m).advantage (TwoWeak.unitaries S n) p) fun κ => ε κ ^ m κ
+'TwoWeak.product_of_unitaries_is_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ProductOfUnitariesIsTight : Prop :=
+∀ (setting : TwoWeak.Setting) (S : Set TwoWeak.UnitaryOracle) (n m : ℕ → ℕ) (ε : ℕ → ℝ),
+  TwoWeak.Parameters n m ε →
+    TwoWeak.HasComputableDigits n ε →
+      S.Nonempty →
+        (∃ U, U.IsPseudorandom (TwoWeak.unitaries S n) setting 0) →
+          ∃ U,
+            U.IsPseudorandom (TwoWeak.unitaries S n) setting ε ∧
+              ∃ p, (U.product m).IsDistinguishedBy (TwoWeak.unitaries S n) setting p fun κ => ε κ ^ m κ
+'TwoWeak.whitened_xor_is_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.WhitenedXorIsTight : Prop :=
+∀ (setting : TwoWeak.Setting) (n ℓ m : ℕ → ℕ) (ε : ℕ → ℝ),
+  TwoWeak.Parameters n m ε →
+    TwoWeak.HasComputableDigits n ε →
+      Complexity.PolyTime ℓ →
+        (∀ (κ : ℕ), 1 ≤ ℓ κ) →
+          (∃ f, f.IsPseudorandom (TwoWeak.functions n ℓ) setting 0) →
+            ∃ f,
+              f.IsPseudorandom (TwoWeak.functions n ℓ) setting ε ∧
+                ∃ p,
+                  TwoWeak.IsClassicalTest n ℓ p ∧
+                    (f.xor m).whitenInput.IsDistinguishedBy (TwoWeak.functions n ℓ) setting p fun κ => ε κ ^ m κ
+'TwoWeak.whitened_cascade_is_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.WhitenedCascadeIsTight : Prop :=
+∀ (setting : TwoWeak.Setting) (sides : TwoWeak.Sides) (n m : ℕ → ℕ) (ε : ℕ → ℝ),
+  TwoWeak.Parameters n m ε →
+    TwoWeak.HasComputableDigits n ε →
+      (∃ π, π.IsPseudorandom (TwoWeak.ciphers sides n) setting 0) →
+        ∃ π,
+          π.IsPseudorandom (TwoWeak.ciphers sides n) setting ε ∧
+            ∃ p,
+              TwoWeak.IsClassicalTest n n p ∧
+                (π.product m).whitenEnds.IsDistinguishedBy (TwoWeak.ciphers sides n) setting (fun κ π => p κ ⇑π)
+                  fun κ => ε κ ^ m κ
+'TwoWeak.plain_cascade_is_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.PlainCascadeIsTight : Prop :=
+∀ (sides : TwoWeak.Sides) (n m : ℕ → ℕ) (ε : ℕ → ℝ),
+  TwoWeak.Parameters n m ε →
+    TwoWeak.HasComputableDigits n ε →
+      (∃ π, π.IsPseudorandom (TwoWeak.ciphers sides n) TwoWeak.Setting.nonUniform 0) →
+        ∃ π,
+          π.IsPseudorandom (TwoWeak.ciphers sides n) TwoWeak.Setting.nonUniform ε ∧
+            ∃ p,
+              TwoWeak.IsClassicalTest n n p ∧
+                (π.product m).IsDistinguishedBy (TwoWeak.ciphers sides n) TwoWeak.Setting.nonUniform (fun κ π => p κ ⇑π)
+                  fun κ => TwoWeak.cascadeBound (m κ) (ε κ)
+'TwoWeak.product_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ProductTheorem : Prop :=
+(∀ (n ℓ : ℕ), TwoWeak.ProductBound (10 ^ 8) (TwoWeak.functionAccess n ℓ) List.sum) ∧
+  (∀ (sides : TwoWeak.Sides) (n : ℕ), TwoWeak.ProductBound (10 ^ 8) (TwoWeak.permutationAccess sides n) List.prod) ∧
+    ∀ (S : Set TwoWeak.UnitaryOracle) (n : ℕ), TwoWeak.ProductBound (10 ^ 8) (TwoWeak.unitaryAccess S n) List.prod
+'TwoWeak.concentration_for_unitaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ConcentrationForUnitaries : Prop :=
+∀ (S : Set TwoWeak.UnitaryOracle) (n s Q : ℕ) (p : TwoWeak.Unitary n → ℝ),
+  2 ≤ n → (TwoWeak.unitaryAccess S n).IsTest s Q p → (TwoWeak.unitaryAccess S n).deviation p ≤ 4.4 * ↑Q / √(2 ^ n - 2)
+'TwoWeak.concrete_product_of_unitaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ConcreteProductOfUnitaries : Prop :=
+∀ (S : Set TwoWeak.UnitaryOracle) (n s Q m c k : ℕ) (μ : ℕ → Law (TwoWeak.Unitary n)) (ε : ℝ)
+  (p : TwoWeak.Unitary n → ℝ),
+  2 ≤ n →
+    0 < s →
+      0 < Q →
+        0 < m →
+          0 < c →
+            0 < k →
+              0 ≤ ε →
+                ε < 1 →
+                  have A := TwoWeak.unitaryAccess S n;
+                  (∀ j < m, A.HasCircuitSize c (μ j)) →
+                    (∀ j < m, A.Pseudorandom (10 ^ 8 * k * (s + Q * m * c)) (2 * k * Q) ε (μ j)) →
+                      A.IsTest s Q p →
+                        A.advantage ((TwoWeak.factors μ m).map List.prod) p ≤
+                          ε ^ m + 1 / (1 - ε) * (1 / √↑k + 4.4 * ↑Q / √(2 ^ n - 2))
+'TwoWeak.concentration_for_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ConcentrationForFunctions : Prop :=
+∀ (n ℓ s Q : ℕ) (p : (TwoWeak.Block n → TwoWeak.Block ℓ) → ℝ),
+  (TwoWeak.functionAccess n ℓ).IsTest s Q p →
+    ((TwoWeak.functionAccess n ℓ).deviation fun f => (unif (TwoWeak.Block n)).ex fun u => p (TwoWeak.withOffset u f)) ≤
+      28 * ↑Q ^ 2 * ↑ℓ ^ 2 / (2 ^ n) ^ (1 / 3)
+'TwoWeak.concentration_for_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ConcentrationForPermutations : Prop :=
+∀ (sides : TwoWeak.Sides) (n s Q : ℕ) (p : Equiv.Perm (TwoWeak.Block n) → ℝ),
+  2 ≤ n →
+    (TwoWeak.permutationAccess sides n).IsTest s Q p →
+      ((TwoWeak.permutationAccess sides n).deviation fun π =>
+          (unif (TwoWeak.Block n × TwoWeak.Block n)).ex fun u => p (TwoWeak.withOffsets u.1 u.2 π)) ≤
+        60000 * ↑Q ^ 2 * ↑n ^ 4 / (2 ^ n) ^ (1 / 3)
+'TwoWeak.concrete_plain_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.ConcretePlainCascade : Prop :=
+∀ (sides : TwoWeak.Sides) (n s Q m c k : ℕ) (μ : ℕ → Law (Equiv.Perm (TwoWeak.Block n))) (ε : ℝ)
+  (p : Equiv.Perm (TwoWeak.Block n) → ℝ),
+  3 ≤ n →
+    0 < s →
+      0 < Q →
+        2 * Q < 2 ^ n →
+          0 < m →
+            0 < c →
+              0 < k →
+                0 ≤ ε →
+                  ε < 1 →
+                    have A := TwoWeak.permutationAccess sides n;
+                    have Q' := 2 * k * Q;
+                    (∀ j < m, A.HasCircuitSize c (μ j)) →
+                      (∀ j < m, A.Pseudorandom (10 ^ 9 * k * (s + Q * m * c + 10 ^ 9 * Q * Q' * n ^ 7)) Q' ε (μ j)) →
+                        A.IsTest s Q p →
+                          A.advantage ((TwoWeak.factors μ m).map List.prod) p ≤
+                            TwoWeak.cascadeBound m ε + 2 / (1 - ε) * (1 / √↑k + 1 / √(2 ^ n))
+'TwoWeak.statistical_plain_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.StatisticalPlainCascade : Prop :=
+∀ (sides : TwoWeak.Sides) (n Q m k : ℕ) (μ : ℕ → Law (Equiv.Perm (TwoWeak.Block n))) (ε : ℝ),
+  3 ≤ n →
+    0 < Q →
+      2 * Q < 2 ^ n →
+        0 < m →
+          0 < k →
+            0 ≤ ε →
+              ε < 1 →
+                have O := fun π => (TwoWeak.permutationAccess sides n).oracle π ();
+                (∀ j < m, TwoWeak.Secure O (2 * k * Q) ε (μ j)) →
+                  TwoWeak.Secure O Q (TwoWeak.cascadeBound m ε + 2 / (1 - ε) * (1 / √↑k + 1 / √(2 ^ n)))
+                    ((TwoWeak.factors μ m).map List.prod)
+'TwoWeak.one_classical_query_attains_the_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TwoWeak.OneClassicalQueryAttainsTheBound : Prop :=
+∀ (n : ℕ) (ε : ℝ),
+  1 ≤ n →
+    ε < 1 →
+      (∃ i, ε = ↑i / 2 ^ n) →
+        ∃ μ T,
+          statDist μ (unif (Equiv.Perm (TwoWeak.Block n))) = ε ∧
+            ∀ (m : ℕ),
+              1 ≤ m →
+                TwoWeak.cascadeBound m ε - 1 / (2 ^ n - 1) ≤
+                  ((TwoWeak.power μ m).pr fun π => π 0 ∈ T) - (unif (Equiv.Perm (TwoWeak.Block n))).pr fun π => π 0 ∈ T

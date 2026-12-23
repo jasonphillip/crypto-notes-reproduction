@@ -1,0 +1,75 @@
+# lean exit status 0
+# theorems asked: 6
+'EKEM.quantum_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEM.QuantumSecurity : Prop :=
+EKEM.Assumption EKEM.Computer.quantum 350 → EKEM.eKEM.Secure EKEM.Computer.quantum 128
+'EKEM.classical_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEM.ClassicalSecurity : Prop :=
+EKEM.Assumption EKEM.Computer.classical 262 → EKEM.eKEM.Secure EKEM.Computer.classical 128
+'EKEM.general_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEM.GeneralBound : Prop :=
+∀ (c : EKEM.Computer),
+  ∀ P ≤ 1000,
+    EKEM.Assumption c P →
+      ∀ (A : EKEM.Program EKEM.Query) (U T Q q : ℕ),
+        c.Runs A →
+          A.QueriesFit EKEM.maxQuery →
+            U ≤ 2 ^ 32 →
+              A.CostsAtMost (fun x => 1) T →
+                A.CostsAtMost EKEM.queries Q →
+                  A.CostsAtMost EKEM.superposedQueries q →
+                    ∀ (m : ℕ) (δ : ℝ),
+                      1 ≤ m →
+                        0 < δ →
+                          δ ≤ 1 / 2 ^ 10 →
+                            1 / 2 ^ 181 ≤ δ ^ 2 →
+                              ↑m * ↑Q ^ 2 / 2 ^ 461 ≤ δ ^ 2 →
+                                ↑EKEM.N₀ * (↑m * (↑T + ↑Q * ↑EKEM.T₀) + ↑U * ↑EKEM.T₀ + 2 ^ 59) / 2 ^ P ≤ δ ^ 2 →
+                                  EKEM.eKEM.advantage A U ≤
+                                    ↑U * δ ^ 2 + 2 * δ * √(↑q * ↑U / ↑m) + ↑Q / 2 ^ 166 + 1 / 2 ^ 190
+'EKEM.correctness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEM.Correctness : Prop :=
+1 - 1 / 2 ^ 370 ≤ EKEM.eKEM.success
+'EKEM.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEM.Sizes : Prop :=
+(∀ (H : EKEM.Hash) (seed : List Bool) (g : EKEM.Mask EKEM.n) (sk : EKEM.SecretKey),
+    EKEM.keyGenWith H seed g = some sk → sk.pk.encode.length = 8 * 26764026) ∧
+  ∀ (H : EKEM.Hash) (pk : List Bool) (K : EKEM.Message) (ct key : List Bool),
+    EKEM.encapsWith H pk K = some (ct, key) → ct.length = 8 * 10248940 ∧ key.length = 8 * 64
+'EKEM.efficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEM.Efficiency : Prop :=
+(EKEM.Fast
+    (fun x =>
+      match x with
+      | (seed, snd) => seed.length = 512)
+    (fun x =>
+      match x with
+      | (seed, g) => seed ++ EKEM.describeMask g)
+    fun H x =>
+    match x with
+    | (seed, g) => Option.map EKEM.SecretKey.encode (EKEM.keyGenWith H seed g)) ∧
+  (EKEM.Fast
+      (fun x =>
+        match x with
+        | (pk, snd) => pk.length = 8 * 26764026)
+      (fun x =>
+        match x with
+        | (pk, K) => pk ++ EKEM.encodeMessage K)
+      fun H x =>
+      match x with
+      | (pk, K) =>
+        Option.map
+          (fun x =>
+            match x with
+            | (ct, key) => ct ++ key)
+          (EKEM.encapsWith H pk K)) ∧
+    EKEM.Fast
+      (fun x =>
+        match x with
+        | (sk, ct) => sk.Valid ∧ ct.length = 8 * 10248940)
+      (fun x =>
+        match x with
+        | (sk, ct) => sk.encode ++ ct)
+      fun H x =>
+      match x with
+      | (sk, ct) => EKEM.decaps H sk ct

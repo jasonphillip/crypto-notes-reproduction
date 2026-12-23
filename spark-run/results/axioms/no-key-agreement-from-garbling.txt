@@ -1,0 +1,36 @@
+# lean exit status 0
+# theorems asked: 10
+'Garbling.noKeyAgreementFromGarbling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoKeyAgreementFromGarbling : Prop :=
+∃ ℓ, ∀ (L : Garbling.Language ℓ), IsEmpty (Garbling.Construction (Garbling.withGarbling L false))
+'Garbling.noKeyAgreementFromBlindGarbling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoKeyAgreementFromBlindGarbling : Prop :=
+∃ ℓ, ∀ (L : Garbling.Language ℓ), L.EvaluationFree → IsEmpty (Garbling.Construction (Garbling.withGarbling L true))
+'Garbling.attackOnRejectingOracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.AttackOnRejectingOracle : Prop :=
+∃ c, ∀ (F : Garbling.Format), Garbling.AllProtocolsBroken Garbling.Mode.rejecting F fun n => c * n ^ 7
+'Garbling.attackOnBlindOracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.AttackOnBlindOracle : Prop :=
+∃ c, ∀ (F : Garbling.Format), F.EvaluationFree → Garbling.AllProtocolsBroken Garbling.Mode.blind F fun n => c * n ^ 835
+'Garbling.noUsualConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoUsualConstruction : Prop :=
+∃ ℓ, ∀ (L : Garbling.Language ℓ), IsEmpty (Garbling.UsualConstruction (Garbling.withGarbling L false))
+'Garbling.noUsualBlindConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoUsualBlindConstruction : Prop :=
+∃ ℓ, ∀ (L : Garbling.Language ℓ), L.EvaluationFree → IsEmpty (Garbling.UsualConstruction (Garbling.withGarbling L true))
+'Garbling.noUnpredictableConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoUnpredictableConstruction : Prop :=
+∃ ℓ,
+  (∀ (L : Garbling.Language ℓ), IsEmpty (Garbling.UnpredictableConstruction (Garbling.withGarbling L false))) ∧
+    ∀ (L : Garbling.PlainLanguage), IsEmpty (Garbling.UnpredictableConstruction (Garbling.plainGarbling ℓ L))
+'Garbling.noUnpredictableBlindConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoUnpredictableBlindConstruction : Prop :=
+∃ ℓ,
+  ∀ (L : Garbling.Language ℓ),
+    L.EvaluationFree → IsEmpty (Garbling.UnpredictableConstruction (Garbling.withGarbling L true))
+'Garbling.noKeyAgreementFromPlainGarbling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoKeyAgreementFromPlainGarbling : Prop :=
+∃ ℓ, ∀ (L : Garbling.PlainLanguage), IsEmpty (Garbling.Construction (Garbling.plainGarbling ℓ L))
+'Garbling.noKeyAgreementFromOneWayFunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Garbling.NoKeyAgreementFromOneWayFunctions : Prop :=
+IsEmpty (Garbling.Construction Garbling.oneWayFunction)

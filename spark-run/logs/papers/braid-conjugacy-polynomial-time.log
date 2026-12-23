@@ -1,0 +1,174 @@
+# 2026-12-23T02:17:04Z  check.py braid-conjugacy-polynomial-time  JOBS=4
+OK BraidConjugacy.Algorithms.Clock 4s
+OK BraidConjugacy.Circle.Chords 5s
+OK Shared.Algebra.Groups.ReducedWords 6s
+OK BraidConjugacy.Definitions 6s
+OK BraidConjugacy.Tubes.Auction 8s
+OK BraidConjugacy.Circle.Crossings 7s
+OK BraidConjugacy.Braids.Action 7s
+OK BraidConjugacy.Circle.Tactic 8s
+OK BraidConjugacy.Loops.Sides 6s
+OK BraidConjugacy.Circle.FirstCrossing 8s
+OK BraidConjugacy.Tubes.Congruences 10s
+OK BraidConjugacy.Braids.Intervals 8s
+OK BraidConjugacy.Loops.Order 7s
+OK BraidConjugacy.Braids.Frame 4s
+OK BraidConjugacy.Braids.Permutation 7s
+OK BraidConjugacy.Loops.Basic 6s
+OK BraidConjugacy.Circle.Returns 12s
+OK BraidConjugacy.Circle.Basins 8s
+OK BraidConjugacy.Braids.Cable 9s
+OK BraidConjugacy.Loops.Tree 7s
+OK BraidConjugacy.Braids.Delete 10s
+OK BraidConjugacy.Braids.Artin 8s
+OK BraidConjugacy.Circle.Wide 7s
+OK BraidConjugacy.Loops.Truncation 4s
+OK BraidConjugacy.Loops.Size 6s
+OK BraidConjugacy.Braids.Faithful 9s
+OK BraidConjugacy.Braids.Tubes 8s
+OK BraidConjugacy.Algorithms.Move 6s
+OK BraidConjugacy.Loops.Disjoint 20s
+OK BraidConjugacy.Braids.ExponentSum 8s
+OK BraidConjugacy.Rotation.Spine 9s
+OK BraidConjugacy.Circle.Mirror 10s
+OK BraidConjugacy.Loops.Invariance 6s
+OK BraidConjugacy.Counting.Itinerary 7s
+OK BraidConjugacy.Counting.Subloop 6s
+OK BraidConjugacy.Loops.Boundary 6s
+OK BraidConjugacy.Braids.Time 7s
+OK BraidConjugacy.Counting.Forks 6s
+OK BraidConjugacy.Counting.NorthWest 7s
+OK BraidConjugacy.Algorithms.Step 6s
+OK BraidConjugacy.Counting.Stirring 8s
+OK BraidConjugacy.Counting.Positions 6s
+OK BraidConjugacy.Circle.Axis 9s
+OK BraidConjugacy.Algorithms.Relax 7s
+OK BraidConjugacy.Counting.Tables 6s
+OK BraidConjugacy.Algorithms.Syllables 5s
+OK BraidConjugacy.Counting.Spirals 7s
+OK BraidConjugacy.Circle.NextBasin 9s
+OK BraidConjugacy.Loops.Surface 4s
+OK BraidConjugacy.Counting.Factors 11s
+OK BraidConjugacy.Braids.CompareFrames 5s
+OK BraidConjugacy.Counting.Records 6s
+OK BraidConjugacy.Rotation.Face 8s
+OK BraidConjugacy.Counting.Compare 5s
+OK BraidConjugacy.Counting.Lassos 5s
+OK BraidConjugacy.Rotation.Quotient 7s
+OK BraidConjugacy.Outer.Spec 4s
+OK BraidConjugacy.Rotation.Lasso 8s
+OK BraidConjugacy.Algorithms.RelaxTime 6s
+OK BraidConjugacy.Tubes.Orbits 6s
+OK BraidConjugacy.Algorithms.Normalise 4s
+OK BraidConjugacy.Rotation.Ring 9s
+OK BraidConjugacy.Rotation.DisjointOrbit 8s
+OK BraidConjugacy.Algorithms.Cut 6s
+OK BraidConjugacy.Algorithms.LeastSyllable 7s
+OK BraidConjugacy.Leaf.Disc 8s
+OK BraidConjugacy.Counting.FewReturns 5s
+OK BraidConjugacy.Algorithms.FirstReturn 8s
+OK BraidConjugacy.Algorithms.Grow 7s
+OK BraidConjugacy.Leaf.Steady 5s
+OK BraidConjugacy.Rotation.Planar 4s
+OK BraidConjugacy.Algorithms.Returns 6s
+OK BraidConjugacy.Tubes.Contents 5s
+OK BraidConjugacy.Algorithms.GrowSize 5s
+OK BraidConjugacy.Leaf.Walk 8s
+OK BraidConjugacy.Rotation.Petal 7s
+OK BraidConjugacy.Braids.Presentation 6s
+OK BraidConjugacy.Algorithms.Frames 6s
+OK BraidConjugacy.Leaf.Stations 7s
+OK BraidConjugacy.LowerBound.Norm 5s
+OK BraidConjugacy.Algorithms.Orbit 6s
+OK BraidConjugacy.Tubes.Assemble 7s
+OK BraidConjugacy.LowerBound.Linking 4s
+OK BraidConjugacy.Rotation.FindRing 6s
+OK BraidConjugacy.Leaf.Core 5s
+OK BraidConjugacy.LowerBound.Penner 7s
+OK BraidConjugacy.Tubes.Matching 5s
+OK BraidConjugacy.Loops.Veering 6s
+OK BraidConjugacy.Leaf.Survey 5s
+OK BraidConjugacy.Leaf.Growth 7s
+OK BraidConjugacy.LowerBound.Chain 6s
+OK BraidConjugacy.Tubes.Exponent 5s
+OK BraidConjugacy.Outer.Split 6s
+OK BraidConjugacy.Rotation.Match 5s
+OK BraidConjugacy.Leaf.Gap 5s
+OK BraidConjugacy.Tubes.Solve 5s
+OK BraidConjugacy.Outer.CommonLoops 4s
+OK BraidConjugacy.Tubes.Recursion 3s
+OK BraidConjugacy.Outer.NextFixed 5s
+OK BraidConjugacy.LowerBound.Pairs 8s
+OK BraidConjugacy.Rotation.Tubular 8s
+OK BraidConjugacy.Outer.RigidFrame 7s
+OK BraidConjugacy.Rotation.Generator 6s
+OK BraidConjugacy.Outer.Periodic 4s
+OK BraidConjugacy.Tubes.Complete 4s
+OK BraidConjugacy.Tubes.StepTime 7s
+OK BraidConjugacy.Outer.Corners 5s
+OK BraidConjugacy.LowerBound.Centralizer 5s
+OK BraidConjugacy.LowerBound.Markings 4s
+OK BraidConjugacy.Rotation.Realize 5s
+OK BraidConjugacy.Outer.Rigid 9s
+OK BraidConjugacy.Tubes.Time 8s
+OK BraidConjugacy.Statements 4s
+OK BraidConjugacy.Outer.Filling 5s
+OK BraidConjugacy.LowerBound.Primes 7s
+OK BraidConjugacy.Tubes.Program 5s
+OK BraidConjugacy.Length.Landau 6s
+OK BraidConjugacy.Outer.Algorithm 4s
+OK BraidConjugacy.LowerBound.LongConjugators 4s
+OK BraidConjugacy.Length.Output 10s
+OK BraidConjugacy.Tubes.Theorems 6s
+OK BraidConjugacy.Examples 4s
+OK BraidConjugacy.Main 2s
+built 188 of 188 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Groups.Defs 2s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Algebra.Groups.PresentationDefs 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK BraidConjugacy.Definitions 5s
+OK BraidConjugacy.Statements 4s
+built 7 of 7 modules
+TRUSTED 2 files, 174 lines
+LIBRARY 5 files, 381 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS BraidConjugacy.conjugacy_in_polynomial_time : BraidConjugacy.ConjugacyInPolynomialTime (5035 declarations replayed)
+PASS BraidConjugacy.short_conjugators : BraidConjugacy.ShortConjugators (15 declarations replayed)
+PASS BraidConjugacy.simultaneous_conjugacy_in_polynomial_time : BraidConjugacy.SimultaneousConjugacyInPolynomialTime (80 declarations replayed)
+PASS BraidConjugacy.pairs_with_only_long_conjugators : BraidConjugacy.PairsWithOnlyLongConjugators (410 declarations replayed)
+PASS BraidConjugacy.time_polynomial_in_shortest_conjugator : BraidConjugacy.TimePolynomialInShortestConjugator (28 declarations replayed)
+PASS BraidConjugacy.time_polynomial_in_largest_order : BraidConjugacy.TimePolynomialInLargestOrder (9 declarations replayed)
+PASS BraidConjugacy.landau_bound : BraidConjugacy.LandauBound (8 declarations replayed)
+PASS BraidConjugacy.no_longer_conjugators : BraidConjugacy.NoLongerConjugators (13 declarations replayed)
+PROOF-ONLY BraidConjugacy.compression_is_necessary (8 declarations replayed)
+PROOF-ONLY BraidConjugacy.card_le_of_apart [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.Surface.exists_wide [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.onAxis_of_wide [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.exists_steady_power [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.exists_onAxis_of_braid [28 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Stretches.exists_onAxis [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.BraidWord.value_surjective (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.BraidWord.exists_extendedWord (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.BraidWord.codeLength_pair (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.TuplePair.codeLength_le (0 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.generators_are_conjugate [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.not_conjugate_to_inverse [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.not_simultaneously_conjugate [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.length_word_le (5 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.repeated_squaring (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.thousand_twists [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.twist_last_two [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.shortestConjugator_generators [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.permutation_eq_of_value_eq (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.isGreatest_largestOrder (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.largestOrder_generators [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.simple_and_not_simple [14 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.exists_braid_with_axis [39 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY BraidConjugacy.Examples.not_onAxis_zero [21 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main c03e89a335a01836 passed

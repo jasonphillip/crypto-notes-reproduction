@@ -1,0 +1,251 @@
+# 2026-12-23T02:20:19Z  check.py kem-from-constant-noise-lpn  JOBS=4
+OK ConstantNoise.Coins.Steps 4s
+OK ConstantNoise.Definitions.TreeFile 4s
+OK ConstantNoise.Definitions.Strings 4s
+OK Shared.Probability.MarkovChain 5s
+OK ConstantNoise.Failure.Fluctuation 3s
+OK ConstantNoise.Coins.Credit 4s
+OK ConstantNoise.Definitions.Machine 3s
+OK ConstantNoise.Background.Strings 5s
+OK ConstantNoise.Definitions.Problems 2s
+OK ConstantNoise.Definitions.Field 4s
+OK ConstantNoise.Coins.Arithmetic 4s
+OK ConstantNoise.Background.Strategies 3s
+OK ConstantNoise.Definitions.Code 3s
+OK ConstantNoise.Programming.Execution 6s
+OK ConstantNoise.Simulation.Traces 4s
+OK ConstantNoise.Definitions.Compression 3s
+OK ConstantNoise.Programming.Routine 3s
+OK ConstantNoise.Background.Elimination 7s
+OK ConstantNoise.Definitions.Scheme 3s
+OK ConstantNoise.Coins.Search 6s
+OK ConstantNoise.Definitions.Failure 2s
+OK ConstantNoise.Programming.Composition 5s
+OK ConstantNoise.Definitions.Game 3s
+OK ConstantNoise.RunCost.BandElimination 7s
+OK ConstantNoise.Background.Parameters 4s
+OK ConstantNoise.Statements 4s
+OK ConstantNoise.Background.Halves 3s
+OK ConstantNoise.Programming.Branching 6s
+OK ConstantNoise.Simulation.Uses 5s
+OK ConstantNoise.Experiments 5s
+OK ConstantNoise.Programming.Addresses 5s
+OK ConstantNoise.Programming.Loops 7s
+OK ConstantNoise.Compression.ParsedTree 9s
+OK ConstantNoise.Programming.Scopes 5s
+OK ConstantNoise.Programming.Wiring 3s
+OK ConstantNoise.Programming.Rules 5s
+OK ConstantNoise.Simulation.Simulator 6s
+OK ConstantNoise.Simulation.Inputs 6s
+OK ConstantNoise.Simulation.Reprogramming 5s
+OK ConstantNoise.Programming.Tables 9s
+OK ConstantNoise.Programming.Sampling 8s
+OK ConstantNoise.Simulation.Chains 5s
+OK ConstantNoise.Simulation.Messages 4s
+OK ConstantNoise.Programming.Shuffling 4s
+OK ConstantNoise.Simulation.Books 3s
+OK ConstantNoise.RunCost.Circuits 3s
+OK ConstantNoise.Compression.Sim 22s
+OK ConstantNoise.Decoding.Shuffle 4s
+OK ConstantNoise.RunCost.Programs 5s
+OK ConstantNoise.Compression.Uniform 5s
+OK ConstantNoise.Simulation.QueryBounds 12s
+OK ConstantNoise.Programming.Relocation 5s
+OK ConstantNoise.Simulation.Intermediate 3s
+OK ConstantNoise.RunCost.BandProgram 6s
+OK ConstantNoise.RunCost.Digits 6s
+OK ConstantNoise.Compression.Biases 7s
+OK ConstantNoise.Compression.Solving 4s
+OK ConstantNoise.Decoding.Hybrids 4s
+OK ConstantNoise.Simulation.FreshBlocks 3s
+OK ConstantNoise.RunCost.Visit 7s
+OK ConstantNoise.RunCost.HashTable 4s
+OK ConstantNoise.Decoding.Guessing 5s
+OK ConstantNoise.Compression.Exact 4s
+OK ConstantNoise.Decoding.Variance 3s
+OK ConstantNoise.Coins.Reading 7s
+OK ConstantNoise.Simulation.Guesses 5s
+OK ConstantNoise.Simulation.SecretSets 5s
+OK ConstantNoise.Decoding.Merging 4s
+OK ConstantNoise.Simulation.Ends 3s
+OK ConstantNoise.RunCost.Archive 3s
+OK ConstantNoise.Compression.Risk 3s
+OK ConstantNoise.Failure.RowTransform 10s
+OK ConstantNoise.Coins.Loops 4s
+OK ConstantNoise.RunCost.Compress 14s
+OK ConstantNoise.Failure.Ranks 3s
+OK ConstantNoise.Decoding.Step 8s
+OK ConstantNoise.Simulation.LazySampling 4s
+OK ConstantNoise.Programming.Attacker 5s
+OK ConstantNoise.Coins.Best 4s
+OK ConstantNoise.Decoding.Collision 3s
+OK ConstantNoise.RunCost.Encryption 5s
+OK ConstantNoise.Failure.Inversion 6s
+OK ConstantNoise.Decoding.Arrays 3s
+OK ConstantNoise.Failure.Rounding 4s
+OK ConstantNoise.Decoding.Partitions 6s
+OK ConstantNoise.Coins.Reuse 4s
+OK ConstantNoise.Simulation.Planting 4s
+OK ConstantNoise.Decoding.Patterns 5s
+OK ConstantNoise.Coins.ReadingProgram 6s
+OK Shared.Probability.Computing.Digits 4s
+OK ConstantNoise.RunCost.Books 5s
+OK ConstantNoise.Compression.Transitions 7s
+OK ConstantNoise.LPN.Samples 3s
+OK ConstantNoise.Failure.Candidates 4s
+OK ConstantNoise.Programming.Solvers 6s
+OK ConstantNoise.Decoding.Stern 4s
+OK ConstantNoise.Failure.Profiles 4s
+OK ConstantNoise.RunCost.Hashing 5s
+OK ConstantNoise.Failure.Scores 6s
+OK ConstantNoise.Failure.TypicalNoise 10s
+OK ConstantNoise.Failure.Rivals 5s
+OK ConstantNoise.Failure.Krawtchouk 5s
+OK ConstantNoise.Compression.Rank 7s
+OK ConstantNoise.Simulation.FixedOracle 4s
+OK ConstantNoise.LPN.Gap 9s
+OK ConstantNoise.Simulation.FailureShare 4s
+OK ConstantNoise.Decoding.FirstPhase 4s
+OK ConstantNoise.LPN.Coins 3s
+OK ConstantNoise.Compression.Recursion 4s
+OK ConstantNoise.Simulation.Agreement 4s
+OK ConstantNoise.LPN.Sieve 3s
+OK ConstantNoise.Compression.Registers 5s
+OK ConstantNoise.RunCost.Answers 4s
+OK ConstantNoise.Decoding.Lightest 4s
+OK ConstantNoise.Simulation.Honest 5s
+OK ConstantNoise.LPN.Column 4s
+OK ConstantNoise.Failure.Tables 3s
+OK ConstantNoise.Failure.Biases 8s
+OK ConstantNoise.LPN.Buckets 4s
+OK ConstantNoise.LPN.Batches 3s
+OK ConstantNoise.Simulation.FailureSearch 4s
+OK ConstantNoise.Failure.Block 3s
+OK ConstantNoise.Failure.Choices 4s
+OK ConstantNoise.Simulation.BadEvents 3s
+OK ConstantNoise.Compression.Numbers 5s
+OK ConstantNoise.Compression.Coins 4s
+OK ConstantNoise.Failure.SortedBlocks 3s
+OK ConstantNoise.Decoding.SecondPhase 4s
+OK ConstantNoise.Failure.Levels 5s
+OK ConstantNoise.Decoding.TossProgram 4s
+OK ConstantNoise.LPN.Solver 4s
+OK ConstantNoise.RunCost.Setup 4s
+OK ConstantNoise.Coins.SearchProgram 4s
+OK ConstantNoise.Failure.Classes 3s
+OK ConstantNoise.Failure.OuterCode 3s
+OK ConstantNoise.Simulation.Hybrids 4s
+OK ConstantNoise.LPN.TossProgram 3s
+OK ConstantNoise.Simulation.Advantage 4s
+OK ConstantNoise.Failure.Certificates 3s
+OK ConstantNoise.Compression.Visit 3s
+OK ConstantNoise.Failure.SixBlocks 4s
+OK ConstantNoise.Decoding.Solver 5s
+OK ConstantNoise.Failure.ChoiceCount 19s
+OK ConstantNoise.Failure.ListLength 4s
+OK ConstantNoise.RunCost.Run 3s
+OK ConstantNoise.Background.Powers 2s
+OK ConstantNoise.Compression.Certificate.Second 25s
+OK ConstantNoise.Failure.Channel 3s
+OK ConstantNoise.Compression.Certificate.First 34s
+OK ConstantNoise.LPN.Program 3s
+OK ConstantNoise.Compression.Certificate.Third 21s
+OK ConstantNoise.Failure.Numbers.Three 5s
+OK ConstantNoise.Compression.Certificate.Fourth 8s
+OK ConstantNoise.Simulation 6s
+OK ConstantNoise.Failure.Numbers.None 6s
+OK ConstantNoise.Compression.Certificate 3s
+OK ConstantNoise.Decoding 4s
+OK ConstantNoise.Failure.Numbers.One 6s
+OK ConstantNoise.RunCost 3s
+OK ConstantNoise.Simulation.Correctness 3s
+OK ConstantNoise.Failure.Numbers.Two 11s
+OK ConstantNoise.Examples.Machine 3s
+OK ConstantNoise.LPN 3s
+OK ConstantNoise.Compression 5s
+OK ConstantNoise.Programming 2s
+OK ConstantNoise.Failure.Numbers 2s
+OK ConstantNoise.Coins 2s
+OK ConstantNoise.Examples.Problems 3s
+OK ConstantNoise.Failure 2s
+OK ConstantNoise.Examples.Solvable 3s
+OK ConstantNoise.Main 2s
+OK ConstantNoise.Examples.Game 8s
+OK ConstantNoise.Examples.Specification 17s
+OK ConstantNoise.Examples.Decaps 12s
+built 261 of 261 modules
+OK Shared.Cryptography.Definitions.Levels 2s
+OK Shared.Complexity.Definitions.Bits 2s
+OK ConstantNoise.Definitions.TreeFile 2s
+OK Shared.Probability.Definitions 2s
+OK Shared.Cryptography.Definitions.Attackers 2s
+OK Shared.Complexity.Math.F2 3s
+OK Shared.Complexity.Bits.Binary 2s
+OK ConstantNoise.Definitions.Strings 2s
+OK ConstantNoise.Definitions.Machine 2s
+OK ConstantNoise.Definitions.Field 3s
+OK ConstantNoise.Definitions.Problems 2s
+OK ConstantNoise.Definitions.Code 2s
+OK ConstantNoise.Definitions.Compression 2s
+OK ConstantNoise.Definitions.Scheme 2s
+OK ConstantNoise.Definitions.Failure 2s
+OK ConstantNoise.Definitions.Game 2s
+OK ConstantNoise.Statements 2s
+built 17 of 17 modules
+TRUSTED 11 files, 936 lines
+LIBRARY 6 files, 545 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS ConstantNoise.compression_adds_noise : ConstantNoise.CompressionAddsNoise (1220 declarations replayed)
+PASS ConstantNoise.compression_coupling : ConstantNoise.CompressionCoupling (43 declarations replayed)
+PASS ConstantNoise.failures_are_rare : ConstantNoise.FailuresAreRare (923 declarations replayed)
+PASS ConstantNoise.security : ConstantNoise.Security (4018 declarations replayed)
+PASS ConstantNoise.main_theorem : ConstantNoise.MainTheorem (4 declarations replayed)
+PASS ConstantNoise.correctness : ConstantNoise.Correctness (18 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.brute_force_wins (81 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.rejecting_is_not_decaps (1 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.lenient_loses [2 declarations outside the trusted modules] (41 declarations replayed)
+PROOF-ONLY ConstantNoise.advantage_le_ask [89 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.ask_is_rare [142 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.experiments_are_cheap [135 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.computes_compress [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.reading [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.sequential_search [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.reusing_an_instance [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.LPN.solver_succeeds [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.columns_stay_rare [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Decoding.idealCoin_right [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Decoding.idealCoin_wrong [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.keys_stay_rare [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Compression.exactVisit_density [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Compression.dependent_rows [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Compression.meanRisk_tree [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Failure.Defeats.causes [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Failure.pr_defeats [15 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 97426d741f8d39e8 passed
+PASS ConstantNoise.list_is_short : ConstantNoise.ListIsShort (289 declarations replayed)
+PASS ConstantNoise.sim_is_exact : ConstantNoise.SimIsExact (191 declarations replayed)
+PASS ConstantNoise.faint_channel : ConstantNoise.FaintChannel (95 declarations replayed)
+PASS ConstantNoise.sizes : ConstantNoise.Sizes (5 declarations replayed)
+PROOF-ONLY ConstantNoise.sim_eq [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantNoise.reedSolomon_first (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Failure.admissible_of_le (0 declarations replayed)
+PROOF-ONLY ConstantNoise.Failure.Accepted.delete_zero [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.behaviour_is_determined (67 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.every_tree_has_a_program [5 declarations outside the trusted modules] (46 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.lpn_is_hard_at_small_cost (36 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.sd_is_hard_at_small_cost (76 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.decaps_exists (63 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.attackers_exist [1 declarations outside the trusted modules] (47 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.lpn_is_solvable (502 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.sd_is_solvable (31 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.tree_is_the_file [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.tree_counts [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.classOf_isLeast (4 declarations replayed)
+PROOF-ONLY ConstantNoise.Examples.label_is_ascii (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP rest 189bcd6fe6932f56 passed

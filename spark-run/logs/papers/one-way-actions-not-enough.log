@@ -1,0 +1,256 @@
+# 2026-12-23T02:13:03Z  check.py one-way-actions-not-enough  JOBS=4
+OK OneWayActions.Background.Bonferroni 4s
+OK OneWayActions.Background.Queries 5s
+OK OneWayActions.Background.Masses 5s
+OK OneWayActions.Towers.Basic 6s
+OK OneWayActions.Definitions.Oracles 4s
+OK OneWayActions.Towers.Fair 4s
+OK OneWayActions.Tables.Basic 6s
+OK OneWayActions.Definitions.KeyAgreement 6s
+OK OneWayActions.Eve.Parameters 9s
+OK Shared.Cryptography.Ideal.Feistel 7s
+OK OneWayActions.Votes.Oracle 6s
+OK OneWayActions.Tables.Overwriting 6s
+OK OneWayActions.Tables.Luck 7s
+OK OneWayActions.Towers.ShortLists 5s
+OK OneWayActions.Votes.Histories 7s
+OK OneWayActions.Tables.Paste 5s
+OK OneWayActions.LinearGroups.RandomMatrices 9s
+OK OneWayActions.Attack.Twins 5s
+OK OneWayActions.Votes.Finite 6s
+OK OneWayActions.Votes.Quotient 6s
+OK OneWayActions.Votes.Sparse 7s
+OK OneWayActions.Models.QueryProtocols 5s
+OK OneWayActions.Background.Conditioning 4s
+OK OneWayActions.Votes.Conditioning 5s
+OK Shared.Probability.Concentration.Bernstein 5s
+OK OneWayActions.Attack.Executions 6s
+OK OneWayActions.Votes.Arrays 5s
+OK Shared.Probability.Concentration.Azuma 6s
+OK OneWayActions.LinearGroups.Kernels 7s
+OK OneWayActions.Towers.Printed.Definition 5s
+OK OneWayActions.Towers.Nested 4s
+OK OneWayActions.Eve.MadeUpTables 6s
+OK OneWayActions.Votes.QuotientLemma 7s
+OK OneWayActions.Tables.Unlikely 6s
+OK OneWayActions.Towers.Voters 6s
+OK OneWayActions.Eve.Programs 6s
+OK OneWayActions.Attack.Exchange 5s
+OK OneWayActions.Eve.Growth 5s
+OK OneWayActions.Towers.Linear.RandomRows 4s
+OK OneWayActions.Towers.Printed.Subspaces 9s
+OK OneWayActions.Eve.PopularEntries 4s
+OK OneWayActions.Towers.Linear.Hash 3s
+OK OneWayActions.Votes.Rehearsals 6s
+OK OneWayActions.LinearGroups.GramPatterns 17s
+OK OneWayActions.Machines.Calculus 4s
+OK OneWayActions.Votes.AlmostSurely 4s
+OK OneWayActions.Definitions.LinearGroups 4s
+OK OneWayActions.Background.Codes 4s
+OK OneWayActions.Towers.Linear.Fair 5s
+OK OneWayActions.Towers.Linear.FourthMoment 7s
+OK OneWayActions.LinearGroups.Elementary 8s
+OK OneWayActions.Machines.BitLists 6s
+OK OneWayActions.Towers.Product 7s
+OK OneWayActions.Towers.Predictors 7s
+OK OneWayActions.Attack.Messages 5s
+OK OneWayActions.Eve.OneTrial 6s
+OK OneWayActions.OneOracle.Strings 6s
+OK OneWayActions.Votes.Games 7s
+OK OneWayActions.Towers.OneVote 6s
+OK OneWayActions.Machines.Programs 7s
+OK OneWayActions.OneOracle.Circuits 7s
+OK OneWayActions.LinearGroups.Thin 8s
+OK OneWayActions.Attack.Intersections 5s
+OK OneWayActions.Towers.Printed.OnePiece 12s
+OK OneWayActions.Attack.Learning 5s
+OK OneWayActions.Towers.AllParameters 5s
+OK OneWayActions.OneOracle.Encodings 6s
+OK OneWayActions.LinearGroups.Copies 6s
+OK OneWayActions.OneOracle.Hardness 3s
+OK OneWayActions.Models.Assembly 4s
+OK OneWayActions.Towers.Linear.ShortLists 8s
+OK OneWayActions.Definitions.Actions 3s
+OK OneWayActions.Machines.Compile 5s
+OK OneWayActions.Eve.Rehearsing 4s
+OK OneWayActions.OneOracle.Operations 6s
+OK OneWayActions.Attack.HeavyQueries 6s
+OK OneWayActions.Towers.Printed.Gaps 3s
+OK OneWayActions.Machines.Lengths 3s
+OK OneWayActions.LinearGroups.EasySubgroups 7s
+OK OneWayActions.Towers.Constructions 6s
+OK OneWayActions.Actions.Induced 8s
+OK OneWayActions.ZeroKnowledge.ThreeMessages 4s
+OK OneWayActions.Actions.Basic 5s
+OK OneWayActions.OneOracle.Games 9s
+OK OneWayActions.Actions.InQuotients 5s
+OK OneWayActions.Models.MachineProtocols 8s
+OK OneWayActions.Towers.Linear 9s
+OK OneWayActions.Towers.Printed.Flags 11s
+OK OneWayActions.Definitions.BlackBox 5s
+OK OneWayActions.LinearGroups.TwoSidedHash 10s
+OK OneWayActions.LinearGroups.Misses 9s
+OK OneWayActions.Definitions.ZeroKnowledge 4s
+OK OneWayActions.Models.CircuitProtocols 6s
+OK OneWayActions.Actions.Encoded 6s
+OK OneWayActions.Towers.Printed.Tuples 9s
+OK OneWayActions.Eve.Main 7s
+OK OneWayActions.OneOracle.Distinguishing 5s
+OK OneWayActions.Background.Symmetry 4s
+OK OneWayActions.Statements 5s
+OK OneWayActions.ZeroKnowledge.Commitments 6s
+OK OneWayActions.Machines.Circuits 5s
+OK OneWayActions.Vectors.Translations 7s
+OK OneWayActions.ZeroKnowledge.HonestVerifier 5s
+OK OneWayActions.Models.NoPublicKeys 5s
+OK Shared.Complexity.Circuit.Universal 3s
+OK OneWayActions.BlackBox.Boxes 4s
+OK OneWayActions.LinearGroups.RowTower 7s
+OK OneWayActions.Actions.Pseudorandom 5s
+OK OneWayActions.OneOracle.Eavesdropper 5s
+OK OneWayActions.BlackBox.Reductions 4s
+OK OneWayActions.Actions.OneWay 5s
+OK OneWayActions.Sanity.Circuits 5s
+OK OneWayActions.Actions.Transporter 7s
+OK OneWayActions.ZeroKnowledge.Orbits 6s
+OK OneWayActions.Towers.Printed.TwoSided 14s
+OK OneWayActions.Vectors.Hardness 6s
+OK OneWayActions.LinearGroups.Sizes 5s
+OK OneWayActions.LinearGroups.TwoSidedTower 6s
+OK OneWayActions.Sanity.SomeOracle 8s
+OK OneWayActions.BlackBox.Relativizes 7s
+OK OneWayActions.Vectors.Homomorphic 5s
+OK OneWayActions.Vectors.Permutations 5s
+OK OneWayActions.Actions.Separation 5s
+OK OneWayActions.Sanity.Machines 4s
+OK OneWayActions.Towers.Printed.Link 7s
+OK OneWayActions.Sanity.BlackBoxes 5s
+OK OneWayActions.Sanity.Inverters 7s
+OK OneWayActions.Main 5s
+OK OneWayActions.LinearGroups.Parameters 6s
+OK OneWayActions.Sanity.Reduction 6s
+OK OneWayActions.Sanity.Actions 9s
+OK OneWayActions.Sanity.Protocols 5s
+OK OneWayActions.Sanity.Structures 4s
+OK OneWayActions.Towers.Printed.Linear 9s
+OK OneWayActions.Sanity 3s
+OK OneWayActions.LinearGroups.Main 7s
+OK OneWayActions.LinearGroups.ManySamples 7s
+built 319 of 319 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Bits 6s
+OK Shared.Probability.Definitions 6s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Cryptography.Definitions.Protocols 6s
+OK Shared.Complexity.Definitions.Oracle 9s
+OK Shared.Cryptography.Definitions.Algorithms 7s
+OK Shared.Cryptography.Definitions.Encodings 8s
+OK OneWayActions.Definitions.Oracles 4s
+OK Shared.Complexity.Definitions.Classes 5s
+OK Shared.Cryptography.Definitions.Encryption 6s
+OK OneWayActions.Definitions.LinearGroups 5s
+OK OneWayActions.Definitions.Actions 6s
+OK Shared.Complexity.Definitions.Promise 5s
+OK OneWayActions.Definitions.KeyAgreement 5s
+OK Shared.Cryptography.Definitions.ZeroKnowledge 5s
+OK OneWayActions.Definitions.ZeroKnowledge 5s
+OK OneWayActions.Definitions.BlackBox 5s
+OK OneWayActions.Statements 2s
+built 23 of 23 modules
+TRUSTED 7 files, 578 lines
+LIBRARY 16 files, 1377 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS OneWayActions.main : OneWayActions.Statements.Main (3797 declarations replayed)
+PASS OneWayActions.no_relativizing_proof : OneWayActions.Statements.NoRelativizingProof (424 declarations replayed)
+PASS OneWayActions.no_black_box_construction : OneWayActions.Statements.NoBlackBoxConstruction (136 declarations replayed)
+PASS OneWayActions.symmetric_groups : OneWayActions.Statements.SymmetricGroups (8 declarations replayed)
+PASS OneWayActions.linear_groups : OneWayActions.Statements.LinearGroups (475 declarations replayed)
+PASS OneWayActions.many_samples : OneWayActions.Statements.ManySamples (58 declarations replayed)
+PROOF-ONLY OneWayActions.Towers.predictable [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Hashing.close_to_quotient [80 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Hashing.quotient_lemma [82 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.exists_attack [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Hashing.Plan.Before.ex_failure_le [156 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Hashing.exists_eavesdropper [76 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Hashing.eventually_serves [99 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Blueprints.separation [136 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Towers.Resists.eventually_hard [122 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.isFair_combineRows [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.hasShortLists_linearHash [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.RandomHash.NoFalseWinner.tuples [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.IsTower.invariant_toTower [29 declarations outside the trusted modules] (54 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.IsTower.misses_toTower [30 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.IsTower.valueAtMost_toTower [40 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.isTower_unit [9 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.resists [37 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.exists_oracle [159 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.correlation_matrices [2 declarations outside the trusted modules] (62 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.correlation_flags [3 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.Piece.exists_list [11 declarations outside the trusted modules] (45 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.tuples [14 declarations outside the trusted modules] (21 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.pow_sum_gap_le [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.isTower_translation [14 declarations outside the trusted modules] (56 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.isTower_rightMultiplication [14 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.isTower_twoSided [22 declarations outside the trusted modules] (115 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.le_card_special [5 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY OneWayActions.Printed.pr_lacks_determinant_le [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayActions.Vectors.eventually_hasHomomorphicOneWayFunction [108 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.HasHardAction.hasHardLanguage (0 declarations replayed)
+PROOF-ONLY OneWayActions.LinearGroups.Copy.isThin_of_isEasy_of_le [10 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY OneWayActions.LinearGroups.hasElementary_of_pattern [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.LinearGroups.exists_pattern [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.LinearGroups.IsThin.pr_subspaces_meet_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.LinearGroups.IsThin.pr_meets_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.LinearGroups.isSolvable_lastColumn [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayActions.LinearGroups.exists_mem_lastColumn [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayActions.corollaries (1 declarations replayed)
+PROOF-ONLY OneWayActions.GivesPublicKeys.relativizes [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.computes_self (1 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.computes_iff_polyTime (4 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.draws_iff_samplable (6 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.InSZK.ordinary (19 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.Checks.mem_NP (62 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.Checks.ordinary (9 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.hasCircuit_of_cost (1 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.HardToSolve.with_coins (3 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.HardToDistinguish.with_coins (1 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.Efficient.hasCircuit (1 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.Efficient.not_hardToSolve (1 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.Efficient.not_hardToDistinguish (1 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.BreaksEveryProtocol.exists_circuit (3 declarations replayed)
+PROOF-ONLY OneWayActions.Action.OneWay.pr_fixes_le (1 declarations replayed)
+PROOF-ONLY OneWayActions.Action.not_oneWay_of_fixed (1 declarations replayed)
+PROOF-ONLY OneWayActions.Action.pseudorandom_of_one_orbit (2 declarations replayed)
+PROOF-ONLY OneWayActions.Action.not_pseudorandom_of_kept_bit (9 declarations replayed)
+PROOF-ONLY OneWayActions.Action.pseudorandom_flip [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY OneWayActions.Action.not_pseudorandomOn_flip [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY OneWayActions.isMonomial_permutations (2 declarations replayed)
+PROOF-ONLY OneWayActions.keepsMiddleSubspace_of_block (5 declarations replayed)
+PROOF-ONLY OneWayActions.not_isEasy_top (8 declarations replayed)
+PROOF-ONLY OneWayActions.Action.not_oneWay_of_inverter (14 declarations replayed)
+PROOF-ONLY OneWayActions.Action.InvertsWithin.not_oneWay_generalLinear (28 declarations replayed)
+PROOF-ONLY OneWayActions.run_of_a_shared_query (1 declarations replayed)
+PROOF-ONLY OneWayActions.coins_are_private (1 declarations replayed)
+PROOF-ONLY OneWayActions.transcript_hides_coins (2 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.BreaksEveryProtocol.not_hasKeyAgreement (0 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.BreaksEveryProtocol.not_hasEncryption (0 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.hasKeyAgreement_of_ordinary [5 declarations outside the trusted modules] (82 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.hasEncryption_of_ordinary (14 declarations replayed)
+PROOF-ONLY OneWayActions.exists_hasKeyAgreement (79 declarations replayed)
+PROOF-ONLY OneWayActions.exists_not_breaksEveryProtocol (1 declarations replayed)
+PROOF-ONLY OneWayActions.efficient_boxOf [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.join_computes (1 declarations replayed)
+PROOF-ONLY OneWayActions.Action.isEfficient_boxes (3 declarations replayed)
+PROOF-ONLY OneWayActions.Oracle.draws_guess (1 declarations replayed)
+PROOF-ONLY OneWayActions.givesPublicKeys_of_encryption (4 declarations replayed)
+PROOF-ONLY OneWayActions.exists_proofSystem_of_hard (1 declarations replayed)
+PROOF-ONLY OneWayActions.exists_plan_before [168 declarations outside the trusted modules] (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main d1cde34b997b485e passed

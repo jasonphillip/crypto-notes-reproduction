@@ -1,0 +1,142 @@
+# 2026-12-23T02:09:09Z  check.py cubic-bisection-tree-bound  JOBS=4
+OK Bisection.Rule.Messages 0s
+OK Bisection.Certificate.Kernel 0s
+OK Bisection.Certificate.Packed 0s
+OK Bisection.Background.Normal 3s
+OK Bisection.Definitions 4s
+OK Bisection.Certificate.Loops 0s
+OK Bisection.Background.Independence 4s
+OK Bisection.Certificate.Weights 0s
+OK Bisection.Certificate.Digits 4s
+OK Bisection.Background.Gaussians 3s
+OK Bisection.Background.GaussianValues 3s
+OK Bisection.Background.Tree 5s
+OK Bisection.Certificate.Masks 6s
+OK Bisection.Rule.Definition 3s
+OK Shared.Probability.Gaussian.Vector 5s
+OK Bisection.Rule.Variables 3s
+OK Bisection.Rule.Branch 3s
+OK Bisection.Rule.Grid 2s
+OK Bisection.Rule.Local 3s
+OK Bisection.Certificate.Moves 5s
+OK Bisection.Rule.Smoothing 3s
+OK Bisection.Rule.Field 4s
+OK Bisection.Certificate.WeightTables 18s
+OK Bisection.Certificate.Tables 0s
+OK Bisection.Rule.Mixtures 7s
+OK Bisection.Rule.Densities 6s
+OK Bisection.Certificate.Entries 4s
+OK Bisection.Certificate.WeightBounds 12s
+OK Bisection.Clusters.Free 4s
+OK Bisection.Background.FiniteSums 5s
+OK Bisection.Rule.Sums 7s
+OK Shared.Probability.Gaussian.Linear 7s
+OK Bisection.Rule.GridSums 4s
+OK Bisection.Background.Domination 6s
+OK Bisection.Rule.Monotone 10s
+OK Bisection.Clusters.Patterns 5s
+OK Bisection.Statements 5s
+OK Bisection.Certificate.Values 6s
+OK Bisection.Rule.Rounds 6s
+OK Bisection.Transfer.Cover 5s
+OK Bisection.Transfer.Threshold 5s
+OK Bisection.Certificate.Program 4s
+OK Bisection.Certificate.TableBounds 6s
+OK Bisection.Background.LocalRules 3s
+OK Bisection.Background.Balls 7s
+OK Bisection.Wave.Sheppard 7s
+OK Bisection.Clusters.Edges 8s
+OK Bisection.Transfer.Trade 4s
+OK Bisection.Certificate.RoundBounds 5s
+OK Bisection.Transfer.Balance 5s
+OK Bisection.Clusters.Shows 5s
+OK Bisection.Clusters.Selection 5s
+OK Bisection.Rule.LastStep 4s
+OK Bisection.Certificate.LastStep 0s
+OK Bisection.Run.Schedule 0s
+OK Bisection.Transfer.Rebalancing 6s
+OK Bisection.Rule.Truncation 6s
+OK Bisection.Certificate.LastStepBounds 4s
+OK Bisection.Clusters.Program 0s
+OK Bisection.Wave.Field 7s
+OK Bisection.Transfer 7s
+OK Bisection.Certificate.Comparison 5s
+OK Bisection.Rule.Segments 9s
+OK Bisection.Clusters.Probability 4s
+OK Bisection.Background.Acyclic 3s
+OK Bisection.Certificate.Soundness 3s
+OK Bisection.Wave.Arccos 5s
+OK Bisection.Clusters.Soundness 4s
+OK Bisection.Wave 4s
+OK Bisection.Transfer.SimpleGraphs 4s
+OK Bisection.Sanity 5s
+OK Bisection.Run.RedStates 276s
+OK Bisection.Run.BlueStates 289s
+OK Bisection.Run.Final 0s
+OK Bisection.Run.Checks 0s
+OK Bisection.Run.Segments 0s
+OK Bisection.Run.Leaves 29s
+OK Bisection.Run.Numbers 39s
+OK Bisection.Run.BlueSegments 93s
+OK Bisection.Run.RedClusters 32s
+OK Bisection.Run.RedSegments 98s
+OK Bisection.Run.BlueClusters 22s
+OK Bisection.Run.BlueRounds 261s
+OK Bisection.Run.RedRounds 251s
+OK Bisection.Run 3s
+OK Bisection.Clusters 3s
+OK Bisection.Rule 4s
+OK Bisection.Main 2s
+built 121 of 121 modules
+OK Shared.Algebra.Graphs.Defs 4s
+OK Shared.Algebra.Graphs.MultigraphDefs 4s
+OK Bisection.Definitions 4s
+OK Bisection.Statements 3s
+built 4 of 4 modules
+TRUSTED 2 files, 228 lines
+LIBRARY 2 files, 124 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS Bisection.transfer : Bisection.Transfer (174 declarations replayed)
+PASS Bisection.rebalancing : Bisection.Rebalancing (30 declarations replayed)
+PASS Bisection.bisection_from_rule : Bisection.BisectionFromRule (127 declarations replayed)
+PASS Bisection.tree_is_worst_case : Bisection.TreeIsWorstCase (3 declarations replayed)
+PASS Bisection.lyons_bound : Bisection.LyonsBound (116 declarations replayed)
+PASS Bisection.majority_bound : Bisection.MajorityBound (28 declarations replayed)
+PASS Bisection.bisections_by_hand : Bisection.BisectionsByHand (2 declarations replayed)
+PASS Bisection.tree_is_cubic_tree : Bisection.TreeIsCubicTree (8 declarations replayed)
+PASS Bisection.same_everywhere : Bisection.SameEverywhere (0 declarations replayed)
+PASS Bisection.wide_graphs_exist : Bisection.WideGraphsExist (159 declarations replayed)
+PASS Bisection.no_free_rule : Bisection.NoFreeRule (2 declarations replayed)
+PROOF-ONLY Bisection.eventually_cutProbability_majorityRule_lt (0 declarations replayed)
+PROOF-ONLY Bisection.edge_formula [38 declarations outside the trusted modules] (175 declarations replayed)
+PROOF-ONLY Bisection.vertex_formula [29 declarations outside the trusted modules] (35 declarations replayed)
+PROOF-ONLY abs_tsum_gaussianWeight_div_sub_one_le [1 declarations outside the trusted modules] (24 declarations replayed)
+PROOF-ONLY Bisection.sum_φ_le [4 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY Bisection.sum_le_gridP [30 declarations outside the trusted modules] (44 declarations replayed)
+PROOF-ONLY Bisection.sum_le_gridD [35 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY Bisection.sum_le_edge [41 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Bisection.isBelow_leastMasses [41 declarations outside the trusted modules] (32 declarations replayed)
+PROOF-ONLY Bisection.IsBelow.next [60 declarations outside the trusted modules] (69 declarations replayed)
+PROOF-ONLY Bisection.IsBelow.sum_le_probability [78 declarations outside the trusted modules] (38 declarations replayed)
+PROOF-ONLY Bisection.small_widths [3 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY Bisection.constant_rule (1 declarations replayed)
+PROOF-ONLY Bisection.symmetry_is_needed [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Bisection.radius_is_needed (3 declarations replayed)
+PROOF-ONLY Bisection.IsCluster.half_cut (11 declarations replayed)
+PROOF-ONLY Bisection.not_isCluster_const (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP by-hand 99db6b1ecc120e3c passed
+PASS Bisection.good_rule_exists : Bisection.GoodRuleExists (1452 declarations replayed)
+PASS Bisection.small_bisections : Bisection.SmallBisections (200 declarations replayed)
+PASS Bisection.small_bisections_of_simple_graphs : Bisection.SmallBisectionsOfSimpleGraphs (11 declarations replayed)
+PASS Bisection.stars_and_pairs : Bisection.StarsAndPairs (356 declarations replayed)
+PROOF-ONLY Bisection.isGoodRule_minSumRule [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Bisection.Certificate.one_end [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Bisection.Certificate.both_ends [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Bisection.exists_selection_minSumRule [21 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP by-computer 89b23d3321ec36d7 passed

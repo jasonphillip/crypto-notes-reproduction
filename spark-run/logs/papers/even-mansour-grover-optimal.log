@@ -1,0 +1,185 @@
+# 2026-12-23T02:15:49Z  check.py even-mansour-grover-optimal  JOBS=4
+OK QuantumEvenMansour.BadKeys.Overflow 4s
+OK QuantumEvenMansour.Majority.Pairs 4s
+OK QuantumEvenMansour.Definitions 5s
+OK QuantumEvenMansour.Basic.Lengths 5s
+OK QuantumEvenMansour.TwoSegments.Involutions 3s
+OK QuantumEvenMansour.BadKeys.Stash 4s
+OK QuantumEvenMansour.Basic.Points 3s
+OK QuantumEvenMansour.Reductions.Outcomes 5s
+OK QuantumEvenMansour.Basic.Compression 2s
+OK QuantumEvenMansour.Majority.Vote 6s
+OK QuantumEvenMansour.Embedding.Definition 5s
+OK QuantumEvenMansour.Embedding.Geometry 8s
+OK QuantumEvenMansour.Basic.Blocks 5s
+OK QuantumEvenMansour.Ties.Indicator 3s
+OK QuantumEvenMansour.Basic.Paths 4s
+OK QuantumEvenMansour.Embedding.Domination 4s
+OK QuantumEvenMansour.Ties.Hops 3s
+OK QuantumEvenMansour.Embedding.Tables 5s
+OK QuantumEvenMansour.Basic.Chains 4s
+OK QuantumEvenMansour.BadKeys.Capture 5s
+OK QuantumEvenMansour.Ties.Walk 6s
+OK QuantumEvenMansour.Embedding.Harmonic 3s
+OK QuantumEvenMansour.Embedding.Wave 6s
+OK QuantumEvenMansour.Majority.Swaps 4s
+OK QuantumEvenMansour.Majority.Operator 5s
+OK QuantumEvenMansour.Embedding.Gram 6s
+OK QuantumEvenMansour.BadKeys.FewChains 8s
+OK QuantumEvenMansour.Basic.Reachable 3s
+OK QuantumEvenMansour.Embedding.GramEstimate 5s
+OK QuantumEvenMansour.Majority.Average 4s
+OK QuantumEvenMansour.Ties.Marks 14s
+OK QuantumEvenMansour.BadKeys.Items 5s
+OK QuantumEvenMansour.Embedding.Homogeneous 6s
+OK QuantumEvenMansour.BadKeys.Commutator 6s
+OK QuantumEvenMansour.Majority.Query 5s
+OK QuantumEvenMansour.Majority.Laplacian 5s
+OK QuantumEvenMansour.Embedding.Bounded 4s
+OK QuantumEvenMansour.BadKeys.Properties 4s
+OK QuantumEvenMansour.Ties.Line 6s
+OK QuantumEvenMansour.BadKeys.Growth 4s
+OK QuantumEvenMansour.Embedding.Decompression 8s
+OK QuantumEvenMansour.Majority.Ties 7s
+OK QuantumEvenMansour.BadKeys.Sparse 9s
+OK QuantumEvenMansour.Embedding.Rounds 7s
+OK QuantumEvenMansour.Embedding.Restriction 15s
+OK QuantumEvenMansour.Ties.Bundle 6s
+OK QuantumEvenMansour.Cycle.Coupling 6s
+OK QuantumEvenMansour.BadKeys.Rule 4s
+OK QuantumEvenMansour.Embedding 4s
+OK QuantumEvenMansour.Basic.Computable 5s
+OK QuantumEvenMansour.BadKeys.Cuckoo 5s
+OK QuantumEvenMansour.TwoSegments.Shuffle 7s
+OK QuantumEvenMansour.Cycle.ClassicalQuery 7s
+OK QuantumEvenMansour.Ties.Restriction 8s
+OK QuantumEvenMansour.Reductions.Contractions 5s
+OK QuantumEvenMansour.TwoSegments.OnSegment 5s
+OK QuantumEvenMansour.Cycle.QuantumQuery 5s
+OK QuantumEvenMansour.BadKeys.ThreeRounds 7s
+OK QuantumEvenMansour.TwoSegments.Approximation 4s
+OK QuantumEvenMansour.Ties.Seen 5s
+OK QuantumEvenMansour.Reductions.Lookups 5s
+OK QuantumEvenMansour.Dependent.Compressed 6s
+OK QuantumEvenMansour.TwoSegments.Coupling 6s
+OK QuantumEvenMansour.Cycle.Transcripts 7s
+OK QuantumEvenMansour.Dependent.Keys 5s
+OK QuantumEvenMansour.BadKeys 6s
+OK QuantumEvenMansour.Reductions.Fourier 6s
+OK QuantumEvenMansour.Ties 4s
+OK QuantumEvenMansour.Cycle.Gap 7s
+OK QuantumEvenMansour.Reductions.Segments 6s
+OK QuantumEvenMansour.Dependent.Setting 6s
+OK QuantumEvenMansour.TwoSegments.Worlds 6s
+OK QuantumEvenMansour.Reductions.Transcripts 9s
+OK QuantumEvenMansour.Dependent.CycleTies 7s
+OK QuantumEvenMansour.Cycle 8s
+OK QuantumEvenMansour.Reductions.ClassicalStep 5s
+OK QuantumEvenMansour.Independent.Frame 7s
+OK QuantumEvenMansour.Independent.Sweep 5s
+OK QuantumEvenMansour.Reductions.Prepared 6s
+OK QuantumEvenMansour.Dependent.Expansion 7s
+OK QuantumEvenMansour.Reductions.Cut 5s
+OK QuantumEvenMansour.TwoSegments 5s
+OK QuantumEvenMansour.Dependent.SegmentTies 6s
+OK QuantumEvenMansour.Reductions.Cyclic 6s
+OK QuantumEvenMansour.Reductions.Gap 4s
+OK QuantumEvenMansour.Hierarchy 6s
+OK QuantumEvenMansour.Independent.OneRound 5s
+OK QuantumEvenMansour.Dependent.Cycle 6s
+OK QuantumEvenMansour.Reductions.Simulation 7s
+OK QuantumEvenMansour.Reductions.Cipher 3s
+OK QuantumEvenMansour.Grover.AskFirst 5s
+OK QuantumEvenMansour.Independent.Degree 9s
+OK QuantumEvenMansour.Dependent.TwoSegments 6s
+OK QuantumEvenMansour.Grover.Rotation 8s
+OK QuantumEvenMansour.Reductions 7s
+OK QuantumEvenMansour.Statements 4s
+OK QuantumEvenMansour.Grover.Attackers 5s
+OK QuantumEvenMansour.Grover.FalseKeys 6s
+OK QuantumEvenMansour.Independent.Influence 9s
+OK QuantumEvenMansour.Grover.Search 4s
+OK QuantumEvenMansour.Dependent 6s
+OK QuantumEvenMansour.Independent 6s
+OK QuantumEvenMansour.Measuring 9s
+OK QuantumEvenMansour.Idle 7s
+OK QuantumEvenMansour.Bounds 6s
+OK QuantumEvenMansour.Grover 11s
+OK QuantumEvenMansour.Main 7s
+OK QuantumEvenMansour.Examples 10s
+built 172 of 172 modules
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Quantum.Definitions.Mixed 5s
+OK Shared.Quantum.Definitions.Queries 5s
+OK QuantumEvenMansour.Definitions 6s
+OK QuantumEvenMansour.Statements 2s
+built 6 of 6 modules
+TRUSTED 2 files, 242 lines
+LIBRARY 4 files, 420 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS QuantumEvenMansour.eleven_rounds : QuantumEvenMansour.ElevenRounds (2214 declarations replayed)
+PASS QuantumEvenMansour.five_rounds : QuantumEvenMansour.FiveRounds (2 declarations replayed)
+PASS QuantumEvenMansour.single_key : QuantumEvenMansour.SingleKey (0 declarations replayed)
+PASS QuantumEvenMansour.grover_search : QuantumEvenMansour.GroverSearch (220 declarations replayed)
+PASS QuantumEvenMansour.grover_breaks : QuantumEvenMansour.GroverBreaks (7 declarations replayed)
+PASS QuantumEvenMansour.independent_keys : QuantumEvenMansour.IndependentKeys (511 declarations replayed)
+PASS QuantumEvenMansour.independent_keys_exponent : QuantumEvenMansour.IndependentKeysExponent (3 declarations replayed)
+PASS QuantumEvenMansour.independent_keys_128 : QuantumEvenMansour.IndependentKeys128 (2 declarations replayed)
+PASS QuantumEvenMansour.adjacent_keys : QuantumEvenMansour.AdjacentKeys (4 declarations replayed)
+PASS QuantumEvenMansour.single_key_more_rounds : QuantumEvenMansour.SingleKeyMoreRounds (2 declarations replayed)
+PASS QuantumEvenMansour.full_length_keys : QuantumEvenMansour.FullLengthKeys (2 declarations replayed)
+PASS QuantumEvenMansour.short_keys : QuantumEvenMansour.ShortKeys (2 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.cipher_two_rounds (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.cipher_last_round (3 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.output_has_distribution (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.attackers_exist (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.one_query_reads_cipher (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.known_key_distinguished (2 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.ignored_key_fails (3 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.questions_adapt (8 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.deutsch_on_cipher (22 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.one_round_fails (7 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.codebook_is_free (2 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.short_key_exists (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.repeated_key_fails (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.repeated_not_adjacent (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.alternating_adjacent [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.q1_le_q2 (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.q2_le_fullCodebook (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.idle_symbol_not_needed (17 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.idle_symbol_not_needed_q1 (4 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.measuring_not_needed [11 declarations outside the trusted modules] (35 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.measuring_not_needed_q2 [11 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.q1_is_measuring [11 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.GapAtMost.advantage [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.GapAtMost.keyRecovery [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.gapAtMost_of_twoSegments [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Majority.vote_three [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Majority.vote_three_of_alike [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Majority.expect_majorities_sq [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Majority.majorities_mul_ends [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Majority.commutator_eq_zero_of_unseen [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Majority.expect_density_mul_commutator_sq_le [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Approximation.secure [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Independent.IsFrame.roundBound_laplacian [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Independent.expect_influence_le [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.expand_bounded [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.expand_query [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.expand_restrict [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.exists_goodRule [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.BadKeys.weight_dense_le [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.BadKeys.card_linked_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.BadKeys.nullity_growth [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Ties.expect_component_sq_le [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Ties.expect_risk_le [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Cycle.Tracking.secure [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.gap_of_dependent [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Dependent.segments_follow [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Dependent.cycle_classicalError [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY QuantumEvenMansour.Dependent.cycle_queryError [69 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main d36509454f3210bf passed

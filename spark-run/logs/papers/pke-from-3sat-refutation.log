@@ -1,0 +1,395 @@
+# 2026-12-23T02:07:47Z  check.py pke-from-3sat-refutation  JOBS=4
+OK BlockCiphers.ShortWitnesses.Summation.CiphertextsSharesAndSummation 5s
+OK BlockCiphers.ShortWitnesses.Summation.ReplacingUnselectedKeys 3s
+OK ThreeXors.ThreeObjects.HintProblem.GuessingAnyHiddenBit 4s
+OK BlockCiphers.SchemeSecurity.Background.Circuits.PointAndPermuteGarbling 7s
+OK BlockCiphers.ShortWitnesses.Summation.MixturesOfPlantedMatrices 6s
+OK RefutingSat.Circuits.Budget 4s
+OK RefutingSat.Circuits.Easy 4s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.SimulatingPointAndPermute 5s
+OK BlockCiphers.ShortWitnesses.Summation.GarbledCiphertexts 4s
+OK BlockCiphers.ShortWitnesses.Summation.PseudorandomOneTimePads 3s
+OK RefutingSat.Circuits.Counting 4s
+OK BlockCiphers.ShortWitnesses.Summation.AnswersAsHiddenBits 9s
+OK RefutingSat.Circuits.Sampling 4s
+OK BlockCiphers.ShortWitnesses.Summation.BlindGarblingOfCircuits 4s
+OK BlockCiphers.ShortWitnesses.Summation.ConditionalEncapsulation 3s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.PotentialAndRounding 6s
+OK ThreeXors.ThreeObjects.HintProblem.HiddenBitsOfKey 3s
+OK ThreeXors.Background.Translation.CircuitsSchemesAndMachines 4s
+OK RefutingSat.Dense.System 3s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.PadsWithHeaders 5s
+OK ThreeXors.Paper.Definitions 5s
+OK RefutingSat.Dense.Walks.Equations 5s
+OK ThreeXors.Pads.TwoPartDecomposition.WhatTheRefereeKnows 5s
+OK BlockCiphers.ShortWitnesses.Summation.NodeOfStage 7s
+OK ThreeXors.Paper.StatementsInFull 4s
+OK Bridges.ThreeXors.Probability 7s
+OK CircuitMinimization.Basic 4s
+OK RefutingSat.Dense.Walks.Absorbing 5s
+OK CircuitMinimization.Sums.Cipher 4s
+OK Bridges.ThreeXors.Descriptions 10s
+OK RefutingSat.Definitions 4s
+OK BlockCiphers.ShortWitnesses.KeysWithoutSampler.HidingUnselectedEntries 10s
+OK RefutingSat.Circuits.Bitwise 6s
+OK ThreeXors.Background.Probability.ChernoffForUnequalProbabilities 5s
+OK RefutingSat.Definitions.PartTwo 4s
+OK CircuitMinimization.Sums.Defs 5s
+OK RefutingSat.Dense.Walks.Operators 6s
+OK RefutingSat.Hints.Encoding 4s
+OK ThreeXors.Pads.TwoPartDecomposition.LookupsOnMovingWindows 5s
+OK ThreeXors.Pads.Tree.LookupsGivePads 6s
+OK RefutingSat.Forger.Minimax 6s
+OK RefutingSat.Dense.Walks.Powers 5s
+OK RefutingSat.Forger.Models 5s
+OK RefutingSat.Encryption.Hybrids 6s
+OK RefutingSat.Forger.Retransmission 5s
+OK CircuitMinimization.Sums.Locks.Envelope 5s
+OK BlockCiphers.ShortWitnesses.Summation.CellsSharingsAndGrids 6s
+OK RefutingSat.Dense.Walks.Assignments 7s
+OK RefutingSat.Hints.Problem 8s
+OK BlockCiphers.ShortWitnesses.Summation.DataOfLastStage 6s
+OK CircuitMinimization.Sums.Locks.Splitting 5s
+OK CircuitMinimization.Sums.Garbling.Tools 6s
+OK RefutingSat.Forger.Cipher 7s
+OK RefutingSat.Dense.Walks.Pieces 8s
+OK RefutingSat.Encryption.Juntas 7s
+OK BlockCiphers.ShortWitnesses.Summation.DataOfAddedStage 6s
+OK BlockCiphers.ShortWitnesses.Summation.DistributionOfShares 12s
+OK PlainMinRank.Generator.Program.Operators 8s
+OK CircuitMinimization.Sums.LocalSums.Planted 5s
+OK CircuitMinimization.Sums.Locks.PublicPoint 8s
+OK RefutingSat.Encryption.Tables 5s
+OK RefutingSat.Dense.Walks.FewSolutions 7s
+OK RefutingSat.Spectral.Trace 7s
+OK RefutingSat.Encryption.Chain 11s
+OK CircuitMinimization.Sums.Garbling.Boxes 4s
+OK PlainMinRank.Generator.Program.Ingredients 5s
+OK BlockCiphers.SchemeSecurity.HintProblem.DealerWithHelpers 11s
+OK CircuitMinimization.Sums.LocalSums.Shares 7s
+OK RefutingSat.Dense.Tests.Layers 5s
+OK BlockCiphers.ShortWitnesses.Summation.WalksOnMultilinearExtensions 4s
+OK CircuitMinimization.Sums.Plantings.Basic 5s
+OK CircuitMinimization.Sums.LocalSums.ShortWords 6s
+OK RefutingSat.Encryption.Garbling 5s
+OK PlainMinRank.Generator.Program.Masks 14s
+OK RefutingSat.Encryption.LowDegree 6s
+OK RefutingSat.Dense.Walks.LongWalks 11s
+OK CircuitMinimization.Sums.Locks.HiddenIndex 7s
+OK PlainMinRank.Generator.Program.ReadOnce 9s
+OK CircuitMinimization.Sums.Garbling.Delivery 7s
+OK CircuitMinimization.Basic.Averages 5s
+OK RefutingSat.Dense.Tests.Trees 4s
+OK BlockCiphers.ShortWitnesses.Summation.RemovingOneSidedCoordinates 6s
+OK RefutingSat.Spectral.NormTest 7s
+OK RefutingSat.Encryption.Shares 4s
+OK CircuitMinimization.Sums.Solver.LongerLabels 5s
+OK PlainMinRank.SingleMatrices.Swap 5s
+OK BlockCiphers.ShortWitnesses.Summation.CombiningSolvers 4s
+OK CircuitMinimization.Sums.LocalSums.Stage 9s
+OK BlockCiphers.ShortWitnesses.Summation.RepetitionsOfSolver 9s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.RecoveryFromOneBlock 7s
+OK BlockCiphers.ShortWitnesses.Summation.FunctionSpacesOfGrid 5s
+OK CircuitMinimization.Basic.Reads 4s
+OK CircuitMinimization.Sums.Garbling.Wires 8s
+OK RefutingSat.Dense.Walks.LinearityTest 6s
+OK CircuitMinimization.Sums.Locks.BothSummands 6s
+OK RefutingSat.Dense.Tests.TreeErrors 7s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.KeyFromVotes 12s
+OK RefutingSat.Spectral.Parities 9s
+OK PlainMinRank.Generator.Program.Rounds 8s
+OK PlainMinRank.Rules.FirstPart 5s
+OK RefutingSat.Dense.Tests.Drawing 7s
+OK RefutingSat.Encryption.Masks 7s
+OK BlockCiphers.SchemeSecurity.HintProblem.DealerHidesKeys 37s
+OK CircuitMinimization.Sums.Solver.TwoSided 9s
+OK CircuitMinimization.Sums.Plantings.OneSum 10s
+OK CircuitMinimization.Sums.Solver.OneSided 7s
+OK CircuitMinimization.Sums.Plantings.Composition 8s
+OK BlockCiphers.ShortWitnesses.Summation.MultilinearGrid 9s
+OK RefutingSat.Dense.Walks.Isolation 12s
+OK PlainMinRank.SingleMatrices.Zones 11s
+OK BlockCiphers.ShortWitnesses.Summation.FieldSizesAlongStages 4s
+OK RefutingSat.Dense.Walks.Forgetting 5s
+OK PlainMinRank.SingleMatrices.Anticommutation 9s
+OK RefutingSat.Translation.Formulas 7s
+OK ThreeXors.ThreeObjects.HintProblem.HardnessOfHiddenBits 8s
+OK ThreeXors.Paper.General.Pads 6s
+OK RefutingSat.Dense.Tests.TreeMoments 7s
+OK RefutingSat.Dense.Tests.Steps 7s
+OK CircuitMinimization.Sums.LocalSums.Message 6s
+OK RefutingSat.Dense.Walks.Rigidity 6s
+OK RefutingSat.Dense.Tests.Expansion 5s
+OK CircuitMinimization.Sums.Garbling 4s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.SearchToDecisionParameters 8s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.SumsArePseudorandom 7s
+OK ShallowCiphers.Definitions 6s
+OK ThreeXors.ThreeObjects.HintProblem.HardnessAtFixedSizes 7s
+OK CircuitMinimization.Sums.LocalSums.ReadAll 4s
+OK RefutingSat.Forger.Imitation 4s
+OK PlainMinRank.SingleMatrices.Independence 4s
+OK RefutingSat.Dense.Locks.Pads 5s
+OK PlainMinRank.Generator.Program.Tower 5s
+OK CircuitMinimization.Sums.Solver 12s
+OK CircuitMinimization.Sums.Locks 6s
+OK RefutingSat.Translation.Programs 6s
+OK BlockCiphers.SchemeSecurity.HintProblem.BlocksFromDealer 9s
+OK PlainMinRank.Generator.Program.Relation 8s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.HypergraphsAsStrings 4s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.CircuitForCandidateKey 8s
+OK RefutingSat.Dense.Votes.Ballots 7s
+OK ThreeXors.ThreeObjects.HintProblem.GeneratorForLongLabels 7s
+OK CircuitMinimization.Sums.LocalSums.StageSize 9s
+OK RefutingSat.Encryption.Rekey 8s
+OK ThreeXors.Paper.General.Hypothesis 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.BalanceAndKeyTest 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.BiasOfKey 5s
+OK CircuitMinimization.Sums.Plantings 7s
+OK RefutingSat.Dense.Tests.StepCircuits 7s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.GoldreichAsLocalGenerator 5s
+OK RefutingSat.Translation.Coins 5s
+OK PlainMinRank.SingleMatrices.TwoSided 11s
+OK RefutingSat.Dense.Walks.Hiding 6s
+OK RefutingSat.Dense.Tests.Failures 7s
+OK RefutingSat.Sparse.Systems 7s
+OK PlainMinRank.SingleMatrices.Halving 9s
+OK RefutingSat.Dense.Locks.Repetition 4s
+OK PlainMinRank.Generator.Program.Parameters 11s
+OK ThreeXors.Paper.General.Segments 5s
+OK RefutingSat.Dense.Walks.Circuits 7s
+OK ShallowCiphers.Definitions.Networks 5s
+OK RefutingSat.Translation.Layers 5s
+OK BlockCiphers.ShortWitnesses.Summation.EncodingsOfDegreeThree 5s
+OK RefutingSat.Spectral.Feige 10s
+OK RefutingSat.Dense.Votes.Round 6s
+OK ThreeXors.Paper.General.Translation.Basic 10s
+OK CircuitMinimization.Sums.Descent 6s
+OK ThreeXors.Paper.General.Translation.Tree 5s
+OK RefutingSat.Encryption.Lookup 7s
+OK PlainMinRank.SingleMatrices.Hypothesis 7s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.GeneratorAndHintProblem 6s
+OK ThreeXors.Paper.General.Statements 6s
+OK BlockCiphers.ShortWitnesses.Summation.PartialSumsOfPolynomials 7s
+OK ShallowCiphers.Background.Basic 5s
+OK PlainMinRank.Generator.Lengthen 8s
+OK RefutingSat.Dense.Tests.RandomSystems 8s
+OK RefutingSat.Dense.Locks.FromWalks 7s
+OK CircuitMinimization.Sums.Generator 6s
+OK CircuitMinimization.Sums.LocalSums.Iteration 5s
+OK ShallowCiphers.Statements 4s
+OK ThreeXors.Paper.General.PadStatements 7s
+OK ThreeXors.Paper.General.Translation.Probability 6s
+OK ShallowCiphers.Definitions.BranchingPrograms 5s
+OK CircuitMinimization.Sums.LocalSums.Schedule 4s
+OK CircuitMinimization.Sums.FromGenerator 6s
+OK RefutingSat.Statements 5s
+OK ThreeXors.ThreeObjects.InvertingToDistinguishing.AnyStretch 5s
+OK ShallowCiphers.Background.Depth 3s
+OK RefutingSat.Encryption.Shallow 6s
+OK RefutingSat.Sparse.Iteration 9s
+OK RefutingSat.Dense.Tests.Selection 4s
+OK RefutingSat.Dense.Walks.Drawing 5s
+OK RefutingSat.Hints.Finding 9s
+OK RefutingSat.Forger.Tree 8s
+OK PlainMinRank.Generator.Program 13s
+OK RefutingSat.Encryption.Matrix 12s
+OK RefutingSat.Sparse.LongLabels 6s
+OK ShallowCiphers.Imported.Programs 6s
+OK RefutingSat.Sparse.Packing 8s
+OK CircuitMinimization.Sums.LocalSums 5s
+OK ThreeXors.Paper.General.Translation.Pads 5s
+OK PlainMinRank.SingleMatrices 14s
+OK RefutingSat.Dense.Votes 5s
+OK ShallowCiphers.Statements.BranchingPrograms 4s
+OK CircuitMinimization.Sums.Parameters 5s
+OK RefutingSat.Statements.PartTwo 4s
+OK PlainMinRank.Scheme.ParityChecks 6s
+OK RefutingSat.Dense.Walks 4s
+OK ShallowCiphers.CircularSecurity.Solvers 5s
+OK RefutingSat.Dense.Locks.Circuits 5s
+OK ThreeXors.Paper.OtherAssumptions 8s
+OK PlainMinRank.Generator.Planted 4s
+OK ShallowCiphers.Definitions.UniversalHints 5s
+OK ThreeXors.ThreeObjects 5s
+OK ShallowCiphers.Definitions.Generators 4s
+OK ThreeXors.Paper.General.Translation.Keys 4s
+OK ShallowCiphers.Formulas.Universal 6s
+OK ShallowCiphers.CircularSecurity.Verifiers 6s
+OK ThreeXors.Paper.General.Translation.Machines 4s
+OK RefutingSat.Sparse.Pads 8s
+OK ThreeXors.Paper.General.Translation.Shallow 6s
+OK PlainMinRank.Rectangular.Problems 8s
+OK ThreeXors.ThinTables 6s
+OK BlockCiphers.SchemeSecurity.Background.Translation.SumsOfArithmeticCircuits 8s
+OK RefutingSat.Sparse.Parities 11s
+OK RefutingSat.Dense.Tests.Refuter 9s
+OK CircuitMinimization.Sums 17s
+OK ShallowCiphers.Statements.Generators 6s
+OK RefutingSat.Encryption.Parameters 22s
+OK PlainMinRank.Scheme.Duality 7s
+OK ShallowCiphers.Imported.Hints 6s
+OK RefutingSat.Sparse.HintingCircuits 9s
+OK PlainMinRank.Generator.Standing 7s
+OK RefutingSat.Dense.Locks 11s
+OK ThreeXors.Paper.General.MakingPads 7s
+OK RefutingSat.Sparse.Programs 8s
+OK RefutingSat.Forger.Generators 13s
+OK ThreeXors.ThreeObjects.MatrixAndFunction.NarrowWeakFunction 12s
+OK ShallowCiphers.CircularSecurity.GeneralizedHints 4s
+OK PlainMinRank.Scheme.Hybrids 4s
+OK RefutingSat.Encryption.QuasiPolynomial 7s
+OK ThreeXors.Paper.General.Translation.Generators 6s
+OK ThreeXors.Pads 4s
+OK ShallowCiphers.CircularSecurity.Generators 6s
+OK ThreeXors.Paper.General.Translation.Schemes 6s
+OK ThreeXors.Paper.General.Translation.Loss 6s
+OK PlainMinRank.Generator.Hypothesis 4s
+OK PlainMinRank.SingleMatrices.Equivalence 10s
+OK RefutingSat.Hints.Witnesses 9s
+OK RefutingSat.Translation.Hints 4s
+OK RefutingSat.Dense.Tests 7s
+OK PlainMinRank.Scheme.Security 6s
+OK RefutingSat.Statements.Sanity 3s
+OK RefutingSat.Dense.Solver 6s
+OK ShallowCiphers.Imported.Sums 4s
+OK ShallowCiphers.Imported.Isolation 4s
+OK ShallowCiphers.CircularSecurity.UniversalHints 5s
+OK PlainMinRank.Scheme.Correctness 6s
+OK RefutingSat.Circuits.Reading 4s
+OK ThreeXors.Paper.General.Translation.HypothesisOnStrings 5s
+OK PlainMinRank.Scheme.Efficiency 8s
+OK PlainMinRank.Rectangular.Pads 10s
+OK RefutingSat.Sparse.Parameters 6s
+OK ThreeXors.Paper.General.FromTheFunction 5s
+OK PlainMinRank.Generator 3s
+OK RefutingSat.Encryption 9s
+OK RefutingSat.Hints.StructuredSeed 5s
+OK ThreeXors.Paper.General.Decompositions 8s
+OK ShallowCiphers.CircularSecurity.Isolation 10s
+OK ThreeXors.Paper.General.Construction 4s
+OK PlainMinRank.Scheme 6s
+OK PlainMinRank.SmallPads 5s
+OK RefutingSat.Sanity 12s
+OK ShallowCiphers.CircularSecurity.Sums 8s
+OK RefutingSat.Sparse.MinRank 8s
+OK PlainMinRank.Rectangular 4s
+OK RefutingSat.Dense.Votes.Falling 11s
+OK RefutingSat.Dense 17s
+OK ThreeXors.Paper.General.Main 4s
+OK PlainMinRank.Main 4s
+OK RefutingSat.Hints.FromHardness 8s
+OK RefutingSat.Main 4s
+OK RefutingSat.Forger 5s
+OK RefutingSat.AnyWidth 5s
+OK RefutingSat.Scheme 6s
+OK RefutingSat.Sparse 8s
+built 1587 of 1587 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 7s
+OK Shared.Complexity.Definitions.Encoding 7s
+OK Shared.Algebra.MvPolynomial.Defs 4s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 8s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Cryptography.Definitions.LocalFunctions 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK Shared.Complexity.Definitions.Oracle 6s
+OK Shared.Quantum.Definitions.Adversaries 4s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK Shared.Cryptography.Definitions.Obfuscation 4s
+OK Shared.Complexity.Definitions.Classes 5s
+OK ThreeXors.Paper.Definitions 3s
+OK Shared.LinearAlgebra.Definitions.Matrices 3s
+OK RefutingSat.Definitions 5s
+OK Shared.Complexity.Definitions.Promise 5s
+OK ThreeXors.Paper.StatementsInFull 5s
+OK ThreeXors.Paper.General.Pads 5s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 5s
+OK RefutingSat.Definitions.PartTwo 3s
+OK ThreeXors.Paper.General.Hypothesis 4s
+OK RefutingSat.Statements 3s
+OK PlainMinRank.Definitions 5s
+OK ThreeXors.Paper.General.Statements 4s
+OK RefutingSat.Statements.PartTwo 4s
+OK RefutingSat.Statements.Sanity 2s
+built 37 of 37 modules
+TRUSTED 11 files, 1095 lines
+LIBRARY 26 files, 2055 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS RefutingSat.encryption_from_dense_formulas : RefutingSat.EncryptionFromDenseFormulas (23624 declarations replayed)
+PASS RefutingSat.obfuscation_from_dense_formulas : RefutingSat.ObfuscationFromDenseFormulas (13 declarations replayed)
+PASS RefutingSat.lpn_from_sparse_formulas : RefutingSat.LPNFromSparseFormulas (6997 declarations replayed)
+PASS RefutingSat.subexponential_from_dense_formulas : RefutingSat.SubexponentialFromDenseFormulas (0 declarations replayed)
+PASS RefutingSat.hypothesis_from_dense_formulas : RefutingSat.HypothesisFromDenseFormulas (173 declarations replayed)
+PASS RefutingSat.scheme_from_dense_formulas : RefutingSat.SchemeFromDenseFormulas (39 declarations replayed)
+PASS RefutingSat.forger_exists : RefutingSat.ForgerExists (10 declarations replayed)
+PASS RefutingSat.hints_from_dense_formulas : RefutingSat.HintsFromDenseFormulas (0 declarations replayed)
+PASS RefutingSat.hints_at_each_length : RefutingSat.HintsAtEachLength (5 declarations replayed)
+PASS RefutingSat.hints_from_sparse_formulas : RefutingSat.HintsFromSparseFormulas (0 declarations replayed)
+PASS RefutingSat.encryption_from_refutation_and_hints : RefutingSat.EncryptionFromRefutationAndHints (0 declarations replayed)
+PASS RefutingSat.encryption_from_any_width : RefutingSat.EncryptionFromAnyWidth (3 declarations replayed)
+PASS RefutingSat.minRank_from_sparse_formulas : RefutingSat.MinRankFromSparseFormulas (0 declarations replayed)
+PASS RefutingSat.scheme_from_sparse_formulas : RefutingSat.SchemeFromSparseFormulas (8 declarations replayed)
+PASS RefutingSat.rarely_satisfiable : RefutingSat.RarelySatisfiable (8 declarations replayed)
+PASS RefutingSat.exhaustive_search_refutes : RefutingSat.ExhaustiveSearchRefutes (5 declarations replayed)
+PASS RefutingSat.tiny_circuits_do_not_refute : RefutingSat.TinyCircuitsDoNotRefute (3 declarations replayed)
+PASS RefutingSat.hardness_is_monotone : RefutingSat.HardnessIsMonotone (3 declarations replayed)
+PASS RefutingSat.planting_implies_hardness : RefutingSat.PlantingImpliesHardness (3 declarations replayed)
+PASS RefutingSat.partite_hardness_is_weaker : RefutingSat.PartiteHardnessIsWeaker (4 declarations replayed)
+PASS RefutingSat.rounding_is_harmless : RefutingSat.RoundingIsHarmless (4 declarations replayed)
+PASS RefutingSat.exhaustive_search_decides : RefutingSat.ExhaustiveSearchDecides (2 declarations replayed)
+PASS RefutingSat.large_circuits_solve_hints : RefutingSat.LargeCircuitsSolveHints (5 declarations replayed)
+PASS RefutingSat.tiny_circuits_do_not_solve_hints : RefutingSat.TinyCircuitsDoNotSolveHints (11 declarations replayed)
+PASS RefutingSat.exponent_above_one_is_superpolynomial : RefutingSat.ExponentAboveOneIsSuperpolynomial (7 declarations replayed)
+PROOF-ONLY RefutingSat.PartiteHard.isCipher [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.hasGenerator_of_cipher [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.hasJuntaCipher_chain [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.JuntaCipher.shallowWeakPrf [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.High.mask_deal [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.High.monomCoeff_mask [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.JuntaCipher.lookupMatrix [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.exists_setting [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Spectral.Scattered.ex_trace_pow_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.exists_parity_test [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.exists_certifiable [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.Walks.exists_solutionSpace [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.Walks.Near.exists_better [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.Walks.added_isolates [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.Walks.Isolates.walk_correct [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.Walks.Isolates.walk_hides [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.ballots_force_in_eighty_rounds [18 declarations outside the trusted modules] (19 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.wrong_ballots_fall [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.System.Quasirandom.mixes [12 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.ballots_force [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.lock_opens [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.lock_hides [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.exists_locks [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.exists_finder [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.hintIsHard_of_hardToTell [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Dense.Certifiable.hardToTell [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Sparse.hasParities_of_hard [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Sparse.exists_systems [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Sparse.exists_packing [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Sparse.exists_pads [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Sparse.exists_hintingCircuits [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.Stretches.hints [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.satIsHard_of_hard [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.hintIsHard_iff [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RefutingSat.exists_description [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXors.Paper.general_construction (146 declarations replayed)
+PROOF-ONLY PlainMinRank.scheme_is_correct [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlainMinRank.scheme_is_efficient [1 declarations outside the trusted modules] (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 583b7680305e3619 passed

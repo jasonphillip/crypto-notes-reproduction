@@ -1,0 +1,222 @@
+# 2026-12-23T02:16:03Z  check.py code-equivalence-search-to-decision  JOBS=4
+OK SearchToDecision.Definitions 5s
+OK SearchToDecision.Circuits.Counting 6s
+OK SearchToDecision.Analysis.Mean 6s
+OK SearchToDecision.Statements 5s
+OK SearchToDecision.Circuits.Machine 5s
+OK SearchToDecision.Codes.Monomial 7s
+OK SearchToDecision.Analysis.Fourier 8s
+OK SearchToDecision.Codes.FullRank 5s
+OK SearchToDecision.Circuits.Composition 6s
+OK SearchToDecision.Codes.LowWeight 5s
+OK SearchToDecision.Solvers.Finds 4s
+OK SearchToDecision.Analysis.Noise 8s
+OK SearchToDecision.Circuits.Samples 5s
+OK SearchToDecision.Codes.Generators 5s
+OK SearchToDecision.Circuits.Polynomial 6s
+OK SearchToDecision.Counting.Indices 5s
+OK SearchToDecision.Circuits.Estimates 5s
+OK SearchToDecision.Circuits.Matrices 5s
+OK SearchToDecision.Labels.RandomEquations 7s
+OK SearchToDecision.Codes.Echelon 5s
+OK SearchToDecision.Codes.RowReduction 3s
+OK SearchToDecision.Circuits.Tests 5s
+OK SearchToDecision.Solvers.Basic 5s
+OK SearchToDecision.Circuits.Threshold 13s
+OK SearchToDecision.Circuits.Elimination 4s
+OK SearchToDecision.Labels.SmallRank 5s
+OK SearchToDecision.Labels.LargeRank 4s
+OK SearchToDecision.Invariants.Basic 3s
+OK SearchToDecision.Cancellation.Shear 6s
+OK SearchToDecision.Codes.Shortening 7s
+OK SearchToDecision.Invariants.Setting 5s
+OK SearchToDecision.Circuits.Echelon 9s
+OK SearchToDecision.Counting.Families 7s
+OK SearchToDecision.Analysis.Resampling 7s
+OK SearchToDecision.Invariants.Eventually 10s
+OK SearchToDecision.Cancellation.Steady 9s
+OK SearchToDecision.Counting.Terms 7s
+OK SearchToDecision.Labels.Correlation 10s
+OK SearchToDecision.Analysis.Gowers 7s
+OK SearchToDecision.Labels.Rigid 10s
+OK SearchToDecision.Circuits.RowReduction 8s
+OK SearchToDecision.Codes.ExtraColumns 5s
+OK SearchToDecision.Analysis.NoiseSpectrum 9s
+OK SearchToDecision.Uniformity.HeavyFrequency 7s
+OK SearchToDecision.Labels.Shortlist 7s
+OK SearchToDecision.Counting.SignedShifts 7s
+OK SearchToDecision.Cancellation.LevelInequality 7s
+OK SearchToDecision.Labels.Subtraction 6s
+OK SearchToDecision.Uniformity.GowersNorm 7s
+OK SearchToDecision.Labels.Guessing 3s
+OK SearchToDecision.Uniformity.Isolation 5s
+OK SearchToDecision.Short.Subcodes 7s
+OK SearchToDecision.RareSets.MiddlePoints 5s
+OK SearchToDecision.Uniformity.Correlogram 5s
+OK SearchToDecision.RareSets.Mass 5s
+OK SearchToDecision.Cancellation.Rescaling 4s
+OK SearchToDecision.Labels.Solver 6s
+OK SearchToDecision.Uniformity.GoldreichLevin 7s
+OK SearchToDecision.RareSets.Regular 7s
+OK SearchToDecision.Cancellation.Form 8s
+OK SearchToDecision.Labels.Labeling 9s
+OK SearchToDecision.Uniformity.Agreement 5s
+OK SearchToDecision.Analysis.Quantile 5s
+OK SearchToDecision.Labels.Comparing 5s
+OK SearchToDecision.Cancellation.ColumnSums 6s
+OK SearchToDecision.Labels.Separation 4s
+OK SearchToDecision.Uniformity.Separating 4s
+OK SearchToDecision.RareSets.Doubling 7s
+OK SearchToDecision.RareSets.Reaches 7s
+OK SearchToDecision.Labels.Common 7s
+OK SearchToDecision.Cancellation.Domination 5s
+OK SearchToDecision.Cancellation.Conditioning 7s
+OK SearchToDecision.Invariants.Concentrated 6s
+OK SearchToDecision.RareSets.FirstStep 8s
+OK SearchToDecision.RareSets.Escape 8s
+OK SearchToDecision.Uniformity.Typical 4s
+OK SearchToDecision.Counting.LongerCodes 9s
+OK SearchToDecision.Uniformity.Matching 9s
+OK SearchToDecision.Counting.Moments 8s
+OK SearchToDecision.Uniformity.Concentration 3s
+OK SearchToDecision.Cancellation.Bound 9s
+OK SearchToDecision.Counting.Lists 5s
+OK SearchToDecision.Uniformity.Gowers 10s
+OK SearchToDecision.Counting.Count 7s
+OK SearchToDecision.RareSets.NotUniform 13s
+OK SearchToDecision.Counting.AsSubtraction 11s
+OK SearchToDecision.Cancellation.OneColumn 7s
+OK SearchToDecision.Invariants.ColumnOperations 6s
+OK SearchToDecision.Counting.NeighborVariance 9s
+OK SearchToDecision.LargeNorm.IdleColumns 8s
+OK SearchToDecision.RareSets.Symmetrized 8s
+OK SearchToDecision.LargeNorm.Cutoffs 8s
+OK SearchToDecision.FirstInvariant.ColumnMean 6s
+OK SearchToDecision.Counting.FarIndices 8s
+OK SearchToDecision.Codes.RandomCodes 7s
+OK SearchToDecision.FirstInvariant.Influence 10s
+OK SearchToDecision.RareSets.Boundary 11s
+OK SearchToDecision.Counting.EqualIndices 9s
+OK SearchToDecision.LargeNorm.PowerSaving 9s
+OK SearchToDecision.LargeNorm.Chain 7s
+OK SearchToDecision.Rounds.Cases 5s
+OK SearchToDecision.LargeNorm.Unmarking 8s
+OK SearchToDecision.Short.PairTest 6s
+OK SearchToDecision.FirstInvariant.SpectralGap 8s
+OK SearchToDecision.Counting.Noticeable 7s
+OK SearchToDecision.LargeNorm.Unrepeated 8s
+OK SearchToDecision.RareSets.Spreading 13s
+OK SearchToDecision.LargeNorm.Moments 7s
+OK SearchToDecision.Uniformity.Subtracted 4s
+OK SearchToDecision.Uniformity.SomeSubtraction 9s
+OK SearchToDecision.RareSets.OneThreshold 13s
+OK SearchToDecision.Short.Hybrid 8s
+OK SearchToDecision.FirstInvariant.Mixing 5s
+OK SearchToDecision.LargeNorm.Count 7s
+OK SearchToDecision.Short.ColumnTest 7s
+OK SearchToDecision.Rounds.NotUniform 11s
+OK SearchToDecision.Rounds.LargeNorm 4s
+OK SearchToDecision.Rounds.TwoOutcomes 8s
+OK SearchToDecision.Solvers.Scalars 5s
+OK SearchToDecision.FirstInvariant.Hybrid 5s
+OK SearchToDecision.Rounds.Iteration 4s
+OK SearchToDecision.Solvers.Guessing 5s
+OK SearchToDecision.Labels.Exponential 3s
+OK SearchToDecision.FirstInvariant.Amplify 10s
+OK SearchToDecision.Solvers.Repetition 4s
+OK SearchToDecision.Solvers.BlackBox 5s
+OK SearchToDecision.Solvers.Amplification 4s
+OK SearchToDecision.Sanity.BlindSolver 4s
+OK SearchToDecision.Short.Duality 5s
+OK SearchToDecision.WeakSolver 9s
+OK SearchToDecision.Sanity.AnyOutput 4s
+OK SearchToDecision.Solvers.Distinguisher 8s
+OK SearchToDecision.Short.AllSubspaces 4s
+OK SearchToDecision.Short.Reduction 7s
+OK SearchToDecision.Sanity 6s
+OK SearchToDecision.LongReduction 9s
+OK SearchToDecision.Main 6s
+OK SearchToDecision.Short.Theorems 9s
+OK SearchToDecision.Sanity.Example 5s
+built 232 of 232 modules
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Complexity.Math.F2 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Bits.Basic 3s
+OK SearchToDecision.Definitions 4s
+OK SearchToDecision.Statements 3s
+built 10 of 10 modules
+TRUSTED 2 files, 225 lines
+LIBRARY 8 files, 825 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS SearchToDecision.recognizing_is_as_hard_as_finding : SearchToDecision.RecognizingIsAsHardAsFinding (2890 declarations replayed)
+PASS SearchToDecision.polynomial_loss : SearchToDecision.PolynomialLoss (7 declarations replayed)
+PASS SearchToDecision.polynomial_loss_is_black_box : SearchToDecision.PolynomialLossIsBlackBox (0 declarations replayed)
+PASS SearchToDecision.same_assumption : SearchToDecision.SameAssumption (24 declarations replayed)
+PASS SearchToDecision.short_reduction : SearchToDecision.ShortReduction (71 declarations replayed)
+PASS SearchToDecision.short_reduction_is_black_box : SearchToDecision.ShortReductionIsBlackBox (0 declarations replayed)
+PASS SearchToDecision.polynomial_for_large_fields : SearchToDecision.PolynomialForLargeFields (12 declarations replayed)
+PASS SearchToDecision.averaging_over_subcodes : SearchToDecision.AveragingOverSubcodes (13 declarations replayed)
+PROOF-ONLY SearchToDecision.eq_echelon_iff (1 declarations replayed)
+PROOF-ONLY SearchToDecision.monomialEquivalent_iff (2 declarations replayed)
+PROOF-ONLY SearchToDecision.monomialMap_bits (5 declarations replayed)
+PROOF-ONLY SearchToDecision.mass_randomCode (0 declarations replayed)
+PROOF-ONLY SearchToDecision.exists_faithful_bits (2 declarations replayed)
+PROOF-ONLY SearchToDecision.advantage_of_first_code (1 declarations replayed)
+PROOF-ONLY SearchToDecision.advantage_of_second_code (2 declarations replayed)
+PROOF-ONLY SearchToDecision.Distinguishable.of_no_gates (2 declarations replayed)
+PROOF-ONLY SearchToDecision.success_of_first_code_le (4 declarations replayed)
+PROOF-ONLY SearchToDecision.solvable_of_any_output (3 declarations replayed)
+PROOF-ONLY SearchToDecision.Distinguishable.of_randomized (1 declarations replayed)
+PROOF-ONLY SearchToDecision.Solvable.of_randomized (1 declarations replayed)
+PROOF-ONLY SearchToDecision.Solvable.distinguishable [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.BlackBoxReduction.solvable (0 declarations replayed)
+PROOF-ONLY SearchToDecision.oneWay_iff_success_le [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SearchToDecision.decisionIsHard_iff_indistinguishable (8 declarations replayed)
+PROOF-ONLY SearchToDecision.exists_solvable (1 declarations replayed)
+PROOF-ONLY SearchToDecision.exists_distinguishable (1 declarations replayed)
+PROOF-ONLY SearchToDecision.same_assumption_mod_127 (6 declarations replayed)
+PROOF-ONLY SearchToDecision.searchIsStronglyHard_iff_oneWay [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SearchToDecision.BlackBoxReduction.solvable_of_no_advantage (1 declarations replayed)
+PROOF-ONLY SearchToDecision.short_reduction_one_exponent (2 declarations replayed)
+PROOF-ONLY SearchToDecision.shortSuccess_mod_127 (3 declarations replayed)
+PROOF-ONLY SearchToDecision.short_hypotheses_mod_127 (1 declarations replayed)
+PROOF-ONLY SearchToDecision.solver_or_invariant [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.ColumnGap.variance_columnMean_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.amplify_variance [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.large_rigid [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.finds_of_shortlists [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.no_common_invariant [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.sq_mean_shortened_mul_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.finds_by_guessing [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.no_noticeable_invariant [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.Machine.Finds.amplify [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.pow_four_le_gowers [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.gowers_le_add_const [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.gowers_surjective [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.gowers_injective_le [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.localGowers_unit_mul [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.localGowers_mul_unit [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.subtracted_localGowers_le [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.concentration [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.gowers_uniformity [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.RareSets.large_values_escape [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.RareSets.not_uniform_near_rare_set [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.sym_is_small [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.Cancellation.shear_left [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.Cancellation.domination [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.Cancellation.smallGiven_largeSum [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.Cancellation.mean_formNorm_le [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.two_outcomes [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.stable_of_not_uniform [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.stable_of_large_norm [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SearchToDecision.all_fragile [40 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main a8e08a0cafae95e1 passed

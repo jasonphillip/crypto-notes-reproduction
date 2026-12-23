@@ -1,0 +1,121 @@
+# lean exit status 0
+# theorems asked: 8
+'SearchToDecision.recognizing_is_as_hard_as_finding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.RecognizingIsAsHardAsFinding : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    ∀ (R p : ℝ),
+      0 < R →
+        R < 1 →
+          p < 1 →
+            ∃ z,
+              ∀ (d : ℕ),
+                ∃ c,
+                  ∀ᶠ (n : ℕ) in Filter.atTop,
+                    SearchToDecision.Distinguishable F n ⌊R * ↑n⌋₊ (↑n ^ d) (1 / ↑n ^ d) →
+                      SearchToDecision.Solvable F (n + z) ⌊R * (↑n + ↑z)⌋₊ (↑n ^ c) p
+'SearchToDecision.polynomial_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.PolynomialLoss : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    ∀ (R : ℝ),
+      0 < R →
+        R < 1 →
+          ∃ c y₀ n₀,
+            ∀ n ≥ n₀,
+              ∀ (S r : ℕ) (ε : ℝ),
+                0 < ε →
+                  1 ≤ r →
+                    r ^ 2 ≤ n →
+                      have q := ↑(Fintype.card F);
+                      have k := ⌊R * ↑n⌋₊;
+                      have y := y₀ + r;
+                      SearchToDecision.Distinguishable F n k (↑S) ε →
+                        SearchToDecision.Solvable F (n + 2 * y) (k + y) ((↑S + ↑n) * (↑n / ε) ^ c * (q * ↑n) ^ (3 * r))
+                          (1 - 200 / q ^ r)
+'SearchToDecision.polynomial_loss_is_black_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.PolynomialLossIsBlackBox : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    ∀ (R : ℝ),
+      0 < R →
+        R < 1 →
+          ∃ c y₀ n₀,
+            ∀ n ≥ n₀,
+              ∀ (r : ℕ) (ε : ℝ),
+                0 < ε →
+                  1 ≤ r →
+                    r ^ 2 ≤ n →
+                      have q := ↑(Fintype.card F);
+                      have k := ⌊R * ↑n⌋₊;
+                      have y := y₀ + r;
+                      SearchToDecision.BlackBoxReduction F n k ε (n + 2 * y) (k + y) ((↑n / ε) ^ c * (q * ↑n) ^ (3 * r))
+                        (1 - 200 / q ^ r)
+'SearchToDecision.same_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.SameAssumption : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    ∀ (R p : ℝ),
+      0 < R →
+        R < 1 →
+          0 < p →
+            p < 1 →
+              (SearchToDecision.SearchIsHard F R p ↔ SearchToDecision.DecisionIsHard F R) ∧
+                (SearchToDecision.SearchIsStronglyHard F R ↔ SearchToDecision.DecisionIsHard F R)
+'SearchToDecision.short_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.ShortReduction : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+  5 ≤ Fintype.card F →
+    ∃ c,
+      ∀ (n t S : ℕ) (ε : ℝ),
+        have q := ↑(Fintype.card F);
+        have k' := (n + 1) / 2;
+        have n' := n + 2 * t + 1;
+        3 ≤ n →
+          1 ≤ t →
+            t < k' →
+              8 / q ^ (k' / 2) ≤ ε →
+                ε ≤ 1 →
+                  SearchToDecision.Distinguishable F n (n / 2) (↑S) ε →
+                    SearchToDecision.Solvable F n' (n' / 2) ((2 * q * ↑n) ^ (2 * t) / ε ^ 2 * ↑n ^ c * (↑S + 1))
+                      (SearchToDecision.shortSuccess q n t ε)
+'SearchToDecision.short_reduction_is_black_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.ShortReductionIsBlackBox : Prop :=
+∃ c,
+  ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+    5 ≤ Fintype.card F →
+      ∀ (n t : ℕ) (ε : ℝ),
+        have q := ↑(Fintype.card F);
+        have k' := (n + 1) / 2;
+        have n' := n + 2 * t + 1;
+        3 ≤ n →
+          1 ≤ t →
+            t < k' →
+              8 / q ^ (k' / 2) ≤ ε →
+                ε ≤ 1 →
+                  SearchToDecision.BlackBoxReduction F n (n / 2) ε n' (n' / 2)
+                    ((2 * q * ↑n) ^ (2 * t) / ε ^ 2 * (↑n + q + ↑(Complexity.len F)) ^ c)
+                    (SearchToDecision.shortSuccess q n t ε)
+'SearchToDecision.polynomial_for_large_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.PolynomialForLargeFields : Prop :=
+∀ (d : ℕ),
+  ∃ c t,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F],
+        n ≤ Fintype.card F ^ d →
+          Fintype.card F ≤ n ^ d →
+            Complexity.len F ≤ n ^ d →
+              SearchToDecision.Distinguishable F n (n / 2) (↑n ^ d) (1 / ↑n ^ d) →
+                SearchToDecision.Solvable F (n + 2 * t + 1) ((n + 2 * t + 1) / 2) (↑n ^ c) (99 / 100)
+'SearchToDecision.averaging_over_subcodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SearchToDecision.AveragingOverSubcodes : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (t a m : ℕ) (φ : Matrix (Fin t ⊕ Fin a) (Fin m) F → ℝ),
+  (∀ (S : Matrix (Fin t ⊕ Fin a) (Fin t ⊕ Fin a) F) (Y : Matrix (Fin t ⊕ Fin a) (Fin m) F),
+      IsUnit S → φ (S * Y) = φ Y) →
+    have Φ := fun x =>
+      match x with
+      | (A, B) => ((unif (Matrix (Fin t) (Fin (2 * t)) F)).cond fun Q => Q.rank = t).ex fun Q => φ ((Q * B).fromRows A);
+    (unif (Matrix (Fin a) (Fin m) F × Matrix (Fin (2 * t)) (Fin m) F)).ex Φ =
+        (unif (Matrix (Fin t ⊕ Fin a) (Fin m) F)).ex φ ∧
+      (unif (Matrix (Fin a) (Fin m) F × Matrix (Fin (2 * t)) (Fin m) F)).variance Φ ≤
+        2 / ↑(Fintype.card F) ^ t * (unif (Matrix (Fin t ⊕ Fin a) (Fin m) F)).variance φ

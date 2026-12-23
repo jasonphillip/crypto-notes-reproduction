@@ -5,27 +5,37 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 21	shannonkem-from-random-codes	ShannonKEM: key encapsulation from decoding a random code	pass	41	44	596	2153	29.9	93.2	2026-12-23T01:00:29Z	A
 22	io-from-lpn	Obfuscation from LPN alone	pass	6	35	1205	240	4.2	8.5	2026-12-23T01:39:45Z	A
 23	pke-from-shallow-ciphers	Public-key encryption from shallow block ciphers	pass	37	42	1304	996	8.3	27.4	2026-12-23T01:49:30Z	A
+25	kem-from-constant-noise-lpn	Key encapsulation from constant-noise LPN and syndrome decoding	pass	10	36	261	936	6.5	24.7	2026-12-23T02:20:19Z	C
+26	ekex-from-code-equivalence	eKEX: key exchange from plain code equivalence	pass	14	59	397	1443	11.6	33.2	2026-12-23T02:11:20Z	A
+27	ekex-against-memory-attackers	eKEX against attackers with memory	pass	21	46	474	2878	12.7	40.3	2026-12-23T02:09:42Z	B
+28	ekem-from-code-equivalence	eKEM: key encapsulation from code equivalence with fixed coordinates	pass	6	41	256	805	4.8	15.3	2026-12-23T02:17:43Z	B
 29	pke-from-noisy-3xor	Public-key encryption from noisy 3-XOR at constant noise	pass	13	37	1290	591	8.7	22.7	2026-12-23T02:03:29Z	C
 30	fhe-from-sparse-lpn	Leveled fully homomorphic encryption from sparse LPN	pass	6	36	190	169	2.2	5.1	2026-12-23T01:30:44Z	A
 31	pke-from-near-linear-goldreich	Public-key encryption from Goldreich's function without polynomial stretch	pass	4	45	1030	161	13.8	37.7	2026-12-23T02:01:27Z	B
 32	pke-from-linearly-many-equations	Encryption from linearly many noisy three-term equations	pass	18	26	353	713	4.7	15.0	2026-12-23T01:53:44Z	C
 33	pke-from-small-obfuscator	Public-key encryption from an obfuscator smaller than the truth table	pass	20	27	242	709	3.2	8.6	2026-12-23T02:01:34Z	C
+34	pke-from-three-xors-uniform	Three XORs without advice	pass	5	24	1181	193	11.3	33.5	2026-12-23T02:12:00Z	A
 35	sparse-lpn-search-to-decision	One-way means pseudorandom for sparse LPN and Goldreich's function	pass	29	48	213	566	1.0	1.7	2026-12-23T01:48:30Z	A
 36	goldreich-from-sparse-lpn	Goldreich's generator from sparse LPN	pass	18	31	300	296	4.1	11.7	2026-12-23T01:32:14Z	A
 37	dual-distance-not-sufficient	Neither dual distance nor expansion makes noisy 3-XOR hard	pass	13	34	211	238	2.2	6.8	2026-12-23T01:50:32Z	B
+38	pke-from-spn-key-recovery	Public-key encryption from key recovery for an ordinary cipher	pass	7	51	1404	416	5.1	13.9	2026-12-23T02:16:39Z	C
 39	pke-from-circular-shallow-cipher	A shallow cipher that can encrypt its own key gives public-key encryption	pass	15	49	1242	413	17.6	52.1	2026-12-23T01:50:14Z	C
 40	pke-from-secret-sbox-cbc-mac	Public-key encryption from CBC-MAC with a secret S-box	pass	17	56	1238	448	19.5	55.5	2026-12-23T01:58:12Z	B
 41	pke-from-many-sbox-rounds	Public-key encryption from any number of rounds of secret S-boxes	pass	11	21	1095	487	12.9	28.8	2026-12-23T02:03:07Z	B
 42	pke-from-mod2-mod3-prf	Public-key encryption from the mod-2/mod-3 function	pass	10	39	1356	496	8.3	27.9	2026-12-23T01:47:35Z	A
 43	pke-from-variable-density-lpn	Variable-density LPN implies public-key encryption	pass	13	36	217	275	1.8	5.1	2026-12-23T01:38:00Z	A
+44	decoding-hardness-from-a-cipher	A block cipher whose security makes random codes hard to decode	pass	19	31	317	356	3.5	11.8	2026-12-23T02:19:44Z	C
 45	pke-from-white-box-key-hiding	White-box key hiding under leakage implies public-key encryption	pass	35	50	310	964	4.0	13.0	2026-12-23T02:03:47Z	B
+46	code-equivalence-search-to-decision	Recognizing equivalent codes is as hard as finding the equivalence	pass	8	54	232	225	5.0	14.4	2026-12-23T02:16:03Z	B
 47	key-agreement-from-any-code	Key agreement from any one hard code	pass	9	46	498	430	8.4	26.9	2026-12-23T02:00:55Z	A
 48	key-agreement-from-tensor-isomorphism	Key agreement from tensor isomorphism	pass	17	31	225	1042	6.0	18.8	2026-12-23T01:47:24Z	C
 49	pke-from-code-equivalence	Public-key encryption from code equivalence over large fields	pass	30	9	270	591	4.3	12.2	2026-12-23T01:53:52Z	B
 50	key-agreement-from-composable-keys	Key agreement from a cipher whose keys compose like permutations	pass	17	49	300	431	4.3	13.5	2026-12-23T01:57:50Z	A
 51	key-agreement-from-symmetric-actions	Key agreement from any exponentially quantum-hard action of the symmetric group	pass	11	26	336	284	4.0	12.1	2026-12-23T01:56:55Z	A
+52	one-way-actions-not-enough	A one-way group action is not enough for key agreement	pass	6	79	319	578	5.0	13.4	2026-12-23T02:13:03Z	B
 53	pke-from-lpn-beyond-alekhnovich	Public-key encryption from LPN beyond Alekhnovich's barrier	pass	11	51	367	166	5.2	16.7	2026-12-23T02:07:49Z	C
 54	nash-hardness-from-lpn	Finding a Nash equilibrium is hard if LPN is	pass	13	50	1300	401	20.1	54.3	2026-12-23T01:48:04Z	C
+55	lpn-to-lwe	LPN implies LWE with a small modulus	pass	8	45	474	190	7.3	23.2	2026-12-23T02:13:59Z	C
 57	one-hard-code-suffices	One very hard code makes random codes hard	pass	6	43	446	118	8.7	26.1	2026-12-23T01:59:20Z	A
 58	minrank-to-lpn	MinRank implies LPN	pass	8	39	455	517	7.3	25.6	2026-12-23T02:00:02Z	B
 59	lwe-kem-from-one-instance	Making one LWE instance look like many	pass	14	22	153	511	3.4	10.7	2026-12-23T01:46:22Z	B
@@ -33,14 +43,17 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 61	ring-lpn-search-to-decision	Search to decision for low-noise ring-LPN	pass	13	49	204	306	3.2	8.8	2026-12-23T01:47:02Z	B
 62	lwr-from-lwe	Rounding costs one unknown	pass	20	23	114	422	2.1	4.3	2026-12-23T01:28:39Z	A
 63	lpn-lwe-reduction-toolkit	A toolkit of reductions from LPN and LWE	pass	48	36	152	1044	3.7	10.4	2026-12-23T02:12:09Z	C
+64	key-agreement-from-planted-clique	Key agreement from planted clique	pass	11	43	548	298	10.9	30.8	2026-12-23T02:12:20Z	A
 65	pke-from-planted-xor	Public-key encryption from planted XOR	pass	16	47	274	317	3.9	11.8	2026-12-23T01:56:35Z	A
 66	pke-from-number-partitioning	Public-key encryption from number partitioning	pass	12	31	273	440	3.2	9.7	2026-12-23T02:09:29Z	C
 67	pke-from-oil-and-vinegar	Oil and vinegar implies public-key encryption	pass	20	30	246	532	3.2	9.1	2026-12-23T01:58:24Z	C
+68	pke-from-plain-minrank	Encryption from plain MinRank, at any rank	pass	19	55	315	445	3.4	8.4	2026-12-23T02:23:15Z	A
 69	lpn-from-worst-case-decoding	LPN from decoding a worst-case code	pass	12	35	296	223	3.4	9.8	2026-12-23T01:36:20Z	A
 70	pke-from-worst-case-sparse-lpn	Public-key encryption from sparse LPN with a worst-case matrix	pass	11	39	1181	463	14.4	32.7	2026-12-23T01:53:24Z	C
 71	pke-from-sublinear-gap-bdd	Public-key encryption from worst-case lattice decoding with a sublinear gap	pass	10	33	248	389	2.9	9.0	2026-12-23T02:08:09Z	C
 72	pke-from-worst-case-equivalence	Public-key encryption from worst-case code equivalence	pass	10	41	282	372	4.0	11.0	2026-12-23T01:58:49Z	C
 73	pke-from-dnf-learning-hardness	Public-key encryption if DNF is hard to learn	pass	9	39	1210	163	4.5	10.8	2026-12-23T01:51:05Z	A
+74	pke-from-3sat-refutation	Public-key encryption if random 3-SAT is hard to refute	pass	25	38	1587	1095	13.1	32.8	2026-12-23T02:07:47Z	B
 75	pke-from-worst-case-mcsp	Public keys from worst-case circuit minimization	pass	11	37	1202	221	4.9	14.8	2026-12-23T02:11:24Z	C
 76	merkle-puzzles-from-3sum-apsp	Merkle's puzzles from worst-case 3SUM and shortest paths	pass	15	57	228	733	2.7	6.1	2026-12-23T02:10:02Z	B
 77	key-agreement-from-triangle-detection	Key agreement from finding a triangle	pass	20	39	280	605	4.0	10.7	2026-12-23T02:12:39Z	C
@@ -51,6 +64,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 82	key-agreement-vs-small-memory	Key agreement from a hash, if the eavesdropper has no room to sort	pass	12	27	240	480	2.9	8.2	2026-12-23T01:55:54Z	C
 83	merkle-optimal-ideal-cipher	Merkle's puzzles are optimal for ideal ciphers too	pass	18	31	67	251	2.4	4.5	2026-12-23T01:33:35Z	A
 84	merkle-public-key-near-optimal	Merkle's public key is nearly as short as possible	pass	14	32	66	243	2.1	3.5	2026-12-23T01:20:34Z	A
+85	no-key-agreement-from-garbling	No black-box key agreement from garbled circuits	pass	10	39	177	582	4.3	11.4	2026-12-23T02:15:13Z	B
 86	impagliazzo-rudich-one-quantum-party	Impagliazzo–Rudich holds with one quantum party	pass	8	18	148	381	3.3	6.2	2026-12-23T01:41:40Z	A
 87	pke-from-ro-needs-quantum-key	Public-key encryption from a random oracle needs a quantum public key	pass	11	58	312	528	3.5	10.2	2026-12-23T01:56:52Z	B
 89	unconditional-pke-constant-depth	Unconditional public-key encryption in constant depth	pass	14	54	261	279	3.3	10.6	2026-12-23T01:56:14Z	C
@@ -73,12 +87,15 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 106	single-key-alternating-cipher	One key suffices for key-alternating ciphers	pass	18	50	126	263	2.8	7.7	2026-12-23T02:05:44Z	C
 107	tweakable-spn-half-rounds	Tweakable ciphers in half the rounds	pass	15	41	94	355	2.5	5.5	2026-12-23T01:48:24Z	C
 108	short-proof-mirror-theorem	A short proof of Patarin's mirror theorem	pass	22	20	94	342	2.0	4.5	2026-12-23T01:35:10Z	A
+109	quantum-feistel-ideal-cipher	Random oracles and ideal ciphers are equivalent against quantum attackers	pass	12	48	449	545	10.8	29.2	2026-12-23T02:11:40Z	A
 110	quantum-secure-luby-rackoff	One more round makes Luby–Rackoff and Even–Mansour quantum-secure	pass	22	45	256	342	3.7	10.3	2026-12-23T02:04:29Z	C
+111	even-mansour-grover-optimal	Grover's search is almost optimal against iterated Even–Mansour	pass	12	48	172	242	3.9	10.1	2026-12-23T02:15:49Z	C
 112	quantum-feistel-beyond-birthday	Feistel networks resist quantum queries far beyond the birthday bound	pass	10	42	124	200	2.8	7.1	2026-12-23T01:48:02Z	B
 113	aes-like-t-wise-independence	AES with independent round keys is almost *t*-wise independent	pass	17	16	149	362	2.0	5.7	2026-12-23T02:07:22Z	B
 114	t-wise-independence-linear-rounds	*t*-wise independence in *O*(*t*) rounds	pass	23	33	226	533	4.2	13.7	2026-12-23T02:05:27Z	B
 115	reversible-circuits-spectral-gap	Random reversible circuits have spectral gap Θ(1/*n*)	pass	14	51	89	262	3.8	6.4	2026-12-23T01:03:34Z	A
 116	spn-prp-from-lpn	A substitution-permutation network with a security proof from LPN	pass	4	42	228	155	2.9	7.7	2026-12-23T02:02:49Z	C
+117	two-weak-make-one-strong	Two weak make one strong, against quantum queries	pass	32	35	392	725	5.1	16.0	2026-12-23T02:15:14Z	C
 118	secret-sharing-superlinear-shares	Secret sharing needs superlinear shares	pass	18	26	117	336	1.8	3.9	2026-12-23T01:26:14Z	A
 119	low-degree-dealers-exponential-shares	Low-degree dealers need exponential shares	pass	19	19	79	335	2.5	4.3	2026-12-23T01:15:04Z	A
 120	long-secrets-cheap-sharing	Almost every access structure is cheap for long secrets	pass	19	37	59	285	4.8	8.3	2026-12-23T01:07:04Z	A
@@ -89,6 +106,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 125	sfe-without-ot-oracle	Nontrivial secure function evaluation need not imply oblivious transfer, relative to an oracle	pass	11	27	202	369	3.8	10.9	2026-12-23T01:58:55Z	A
 126	random-oracle-two-party-computation	When does a random oracle help two-party computation?	pass	24	29	117	627	2.9	8.2	2026-12-23T02:11:04Z	C
 127	permutable-prp-from-owf	A block cipher whose key can hide any swap	pass	9	44	279	342	2.4	7.5	2026-12-23T01:44:40Z	A
+128	lossy-tdf-from-io-szk	Lossy trapdoor functions from obfuscation and worst-case hardness	pass	10	52	376	473	5.3	15.0	2026-12-23T02:12:43Z	B
 129	deniable-encryption-from-io	To lie, add one: fully deniable encryption with a short proof	pass	2	38	173	157	6.8	12.0	2026-12-23T01:04:09Z	A
 130	no-approximate-vbb-obfuscation	One-way functions rule out approximate obfuscation	pass	8	34	214	313	2.8	8.4	2026-12-23T01:48:44Z	C
 131	black-box-hypothesis-false	The black-box hypothesis is false under standard assumptions	pass	12	33	278	221	4.6	9.8	2026-12-23T01:15:59Z	A
@@ -138,6 +156,9 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 176	lovasz-schrijver-exponential-length	Lovász–Schrijver proofs need exponential length	pass	7	53	183	349	2.6	7.1	2026-12-23T01:51:29Z	C
 177	cutting-planes-need-large-coefficients	Cutting planes need large coefficients	pass	7	39	126	298	1.8	3.9	2026-12-23T01:27:59Z	A
 178	graph-isomorphism-n-log-n	Graph isomorphism in time *n*<sup>O(log *n*)</sup>	pass	8	40	209	206	4.1	10.6	2026-12-23T02:12:59Z	C
+179	braid-conjugacy-polynomial-time	Braid conjugacy in polynomial time	pass	8	25	188	174	4.3	13.0	2026-12-23T02:17:04Z	C
+180	mapping-class-conjugacy-gi-equivalent	Conjugacy of mapping classes is equivalent to graph isomorphism	pass	9	69	668	513	16.1	49.7	2026-12-23T02:11:00Z	A
+181	shift-conjugacy-decidable	Conjugacy of shifts of finite type is decidable	pass	18	59	242	393	4.7	15.3	2026-12-23T02:18:03Z	B
 183	clique-counting-beats-matrix-product	Counting cliques faster than one matrix product, if ω > 2	pass	11	29	84	167	3.0	5.7	2026-12-23T01:25:19Z	A
 184	pcp-by-determinants	The PCP theorem by determinants	pass	13	50	181	250	2.8	7.8	2026-12-23T01:47:22Z	B
 185	minimum-bisection-no-ptas	Minimum Bisection has no approximation scheme unless P = NP	pass	6	38	204	143	3.1	8.5	2026-12-23T01:19:54Z	A
@@ -171,6 +192,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 213	additive-basis-conjecture-proof	A proof of the additive basis conjecture	pass	21	24	26	210	2.6	5.1	2026-12-23T01:04:29Z	A
 214	list-1-2-3-conjecture	Nonzero permanents and the List 1-2-3 Conjecture	pass	28	27	55	299	1.1	2.2	2026-12-23T01:30:04Z	A
 215	modulo-orientations-from-networks	Flows and orientations from electrical networks	pass	31	29	63	346	2.0	4.6	2026-12-23T01:36:00Z	A
+216	cubic-bisection-tree-bound	The tree is the worst case: bisecting cubic graphs	pass	15	21	121	228	15.2	39.5	2026-12-23T02:09:09Z	C
 217	hypercube-slicing-lower-bound	Slicing every edge of the hypercube takes nearly n hyperplanes	pass	13	36	49	168	1.6	2.4	2026-12-23T01:02:54Z	A
 218	cube-essential-cover-size	The smallest essential cover of the cube	pass	15	16	55	205	1.8	3.6	2026-12-23T00:58:24Z	A
 219	polyhedron-diameter-bound	Polyhedra have diameter *n*<sup>O(√log *d*)</sup>	pass	14	48	36	226	2.3	3.1	2026-12-23T01:17:34Z	A

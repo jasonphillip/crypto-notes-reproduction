@@ -1,0 +1,77 @@
+# lean exit status 0
+# theorems asked: 10
+'LossyFunctions.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.Main : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Subexponentially →
+  ∀ (O : LossyFunctions.PerfectObfuscator) (P : LossyFunctions.PermutableFamily),
+    O.Secure →
+      P.Secure →
+        ∃ d,
+          ∀ (S : LossyFunctions.Sizes),
+            S.Exceed d →
+              ∀ (r : ℕ → ℕ),
+                LossyFunctions.MayKeep r →
+                  ∀ (all : LossyFunctions.Compiled S (LossyFunctions.keeping P fun n => n))
+                    (few : LossyFunctions.Compiled S (LossyFunctions.keeping P r)),
+                    have Secure :=
+                      LossyFunctions.IsLossyTrapdoorFunction (LossyFunctions.construction O all few) fun n => ↑(r n);
+                    (Secure ↔ LossyFunctions.SZKHard) ∧ (Secure ↔ LossyFunctions.LossyFunctionExists)
+'LossyFunctions.permutable_family_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.PermutableFamilyExists : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Subexponentially → ∃ P, P.Secure
+'LossyFunctions.parameters_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.ParametersExist : Prop :=
+(∀ (ε : ℚ), 0 < ε → ε < 1 → LossyFunctions.MayKeep (LossyFunctions.kept ε)) ∧
+  (∀ (d : ℕ), ∃ S, S.Exceed d) ∧
+    ∀ (P : LossyFunctions.PermutableFamily),
+      ∃ d,
+        ∀ (S : LossyFunctions.Sizes),
+          S.Exceed d →
+            (∀ (r : ℕ → ℕ), Complexity.PolyTime r → Nonempty (LossyFunctions.Compiled S (LossyFunctions.keeping P r))) ∧
+              Nonempty (LossyFunctions.Compiled S (LossyFunctions.droppingLastBit P)) ∧
+                Nonempty (LossyFunctions.Compiled S (LossyFunctions.pairOfPermutations P))
+'LossyFunctions.hardness_is_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.HardnessIsNecessary : Prop :=
+LossyFunctions.LossyFunctionExists → LossyFunctions.SZKHard
+'LossyFunctions.six_equivalent_statements' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.SixEquivalentStatements : Prop :=
+LossyFunctions.Assumption →
+  [LossyFunctions.SZKHard, ∃ F, LossyFunctions.IsDualModeClawFree F,
+      LossyFunctions.HardOnAverage LossyFunctions.collisionProblem,
+      LossyFunctions.HardInWorstCase LossyFunctions.collisionProblem,
+      ∀ (ε : ℝ), 0 < ε → ∃ F, LossyFunctions.IsLossyTrapdoorFunction F fun n => ↑n ^ ε,
+      LossyFunctions.LossyFunctionExists].TFAE
+'LossyFunctions.worst_case_to_average_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.WorstCaseToAverageCase : Prop :=
+LossyFunctions.collisionProblem.InSZK ∧
+  (LossyFunctions.Assumption → LossyFunctions.SZKHard → LossyFunctions.HardOnAverage LossyFunctions.collisionProblem)
+'LossyFunctions.hashing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.Hashing : Prop :=
+LossyFunctions.Assumption →
+  LossyFunctions.RegularCollisionsHard ∨ LossyFunctions.SZKHard →
+    Cryptography.CollisionResistantHashExists Cryptography.Polynomially
+'LossyFunctions.search_problems' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.SearchProblems : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Subexponentially →
+  ∀ (O : LossyFunctions.PerfectObfuscator) (P : LossyFunctions.PermutableFamily),
+    O.Secure →
+      P.Secure →
+        ∃ d,
+          ∀ (S : LossyFunctions.Sizes),
+            S.Exceed d →
+              (∀ (ε : ℚ),
+                  0 < ε →
+                    ε < 1 →
+                      ∀ (C : LossyFunctions.Compiled S (LossyFunctions.keeping P (LossyFunctions.kept ε))),
+                        LossyFunctions.ResistsCollisions O C ↔ LossyFunctions.RegularCollisionsHard) ∧
+                (∀ (C : LossyFunctions.Compiled S (LossyFunctions.droppingLastBit P)),
+                    LossyFunctions.ResistsCollisions O C ↔
+                      LossyFunctions.CollisionsHard fun f => LossyFunctions.Regular 2 f.run ∧ f.fst = f.snd.fst + 1) ∧
+                  ∀ (C : LossyFunctions.Compiled S (LossyFunctions.pairOfPermutations P)),
+                    LossyFunctions.ResistsCollisions O C ↔ LossyFunctions.ClawsHard
+'LossyFunctions.one_shot_signatures' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.OneShotSignatures : Prop :=
+∀ (M : LossyFunctions.QuantumModel), M.Assumption → M.SZKHard → M.OneShotSignaturesExist
+'LossyFunctions.any_lossy_function_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LossyFunctions.AnyLossyFunctionSuffices : Prop :=
+∀ (M : LossyFunctions.QuantumModel), M.Assumption → M.LossyFunctionExists → M.OneShotSignaturesExist

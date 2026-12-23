@@ -1,0 +1,208 @@
+# 2026-12-23T02:19:44Z  check.py decoding-hardness-from-a-cipher  JOBS=4
+OK CipherToDecoding.RandomMatrices 4s
+OK CipherToDecoding.Definitions 5s
+OK CipherToDecoding.Search.Correlation 5s
+OK CipherToDecoding.Scale.Sizes 7s
+OK CipherToDecoding.Programs.Weights 4s
+OK CipherToDecoding.Cipher.Ensemble 4s
+OK CipherToDecoding.Scale.Easy 3s
+OK CipherToDecoding.Cipher.Chains 6s
+OK CipherToDecoding.Search.Hashing 3s
+OK CipherToDecoding.Search.Estimate 4s
+OK CipherToDecoding.Scale.Alike 4s
+OK CipherToDecoding.Programs.Defs 3s
+OK CipherToDecoding.Cipher.Basic 4s
+OK CipherToDecoding.Programs.Nodes 4s
+OK CipherToDecoding.Search.Guess 4s
+OK CipherToDecoding.Scale.Hidden 6s
+OK CipherToDecoding.Lock.Fold 9s
+OK CipherToDecoding.Cipher.Inverse 4s
+OK CipherToDecoding.Search.Redraw 4s
+OK CipherToDecoding.Scale.Leak 4s
+OK CipherToDecoding.Reduction.Setting 4s
+OK CipherToDecoding.Cipher.Circuits 5s
+OK CipherToDecoding.Reduction.Steps 3s
+OK CipherToDecoding.Rates.Basic 5s
+OK CipherToDecoding.Search.Site 6s
+OK CipherToDecoding.Scale.SharedInput 3s
+OK CipherToDecoding.Programs.Calls 3s
+OK CipherToDecoding.Rates.Equations 4s
+OK CipherToDecoding.Rates.Packing 5s
+OK CipherToDecoding.Cipher.Polynomials 4s
+OK CipherToDecoding.Search.Trial 4s
+OK CipherToDecoding.Rates.Shapes 4s
+OK CipherToDecoding.Rates.Elimination 6s
+OK CipherToDecoding.Rates.PackedNoise 5s
+OK CipherToDecoding.Programs.Rules 5s
+OK CipherToDecoding.Rates.Expand 6s
+OK CipherToDecoding.Garbling.Wires 4s
+OK CipherToDecoding.Search.Differential 4s
+OK CipherToDecoding.Rates.LowRank 5s
+OK CipherToDecoding.Search.View 3s
+OK CipherToDecoding.Rates.Noise 6s
+OK CipherToDecoding.Rates.LowRankNoise 5s
+OK CipherToDecoding.Cipher.Degree 3s
+OK CipherToDecoding.Search.TrueGuess 7s
+OK CipherToDecoding.LowerBound.Steps 3s
+OK CipherToDecoding.Rates.Regular 4s
+OK CipherToDecoding.Lock.Labels 3s
+OK CipherToDecoding.Search.Unique 4s
+OK CipherToDecoding.Search.Statistic 7s
+OK CipherToDecoding.Search.WrongGuess 5s
+OK CipherToDecoding.Rates.Filling 8s
+OK CipherToDecoding.LowerBound.Order 7s
+OK CipherToDecoding.Programs.Determinant 5s
+OK CipherToDecoding.Garbling.Columns 7s
+OK CipherToDecoding.Cipher.Groups 5s
+OK CipherToDecoding.Programs.Cipher 6s
+OK CipherToDecoding.Rates.Support 7s
+OK Shared.Complexity.Circuit.Select 2s
+OK CipherToDecoding.Cycle.Oblivious 7s
+OK CipherToDecoding.Attacks.Elimination 3s
+OK CipherToDecoding.LowerBound.Patterns 7s
+OK CipherToDecoding.Cipher.Windows 4s
+OK CipherToDecoding.Cycle.Stack 5s
+OK CipherToDecoding.Cycle.Defs 4s
+OK CipherToDecoding.Programs.Span 5s
+OK CipherToDecoding.LowerBound.LeadingTerms 5s
+OK CipherToDecoding.Lock.Reading 6s
+OK CipherToDecoding.Search.Lists 5s
+OK CipherToDecoding.Seeds.Stretch 6s
+OK CipherToDecoding.Search.BitTest 6s
+OK CipherToDecoding.LowerBound.Balanced 4s
+OK CipherToDecoding.Garbling.Hiding 4s
+OK CipherToDecoding.Cycle.Sweeps 5s
+OK CipherToDecoding.Attacks.Cubes 8s
+OK CipherToDecoding.Rates.Step 5s
+OK CipherToDecoding.Lock.Defs 3s
+OK CipherToDecoding.Lock.Key 3s
+OK CipherToDecoding.Statements 4s
+OK CipherToDecoding.Rates.FixedWeight 4s
+OK CipherToDecoding.Seeds.HardCore 4s
+OK CipherToDecoding.Attacks.KnownPairs 6s
+OK CipherToDecoding.Seeds.SpanTest 4s
+OK CipherToDecoding.Cycle.Matrix 3s
+OK CipherToDecoding.LowerBound.LastStep 5s
+OK CipherToDecoding.Cipher.Relation 6s
+OK CipherToDecoding.Search.Decode 4s
+OK CipherToDecoding.LowerBound.Rounds 4s
+OK CipherToDecoding.Lock 5s
+OK CipherToDecoding.Search.Parameters 4s
+OK CipherToDecoding.LowerBound.Fit 5s
+OK CipherToDecoding.Cipher.Family 4s
+OK CipherToDecoding.Programs.Descriptions 3s
+OK Shared.Cryptography.Noise.Alekhnovich 4s
+OK CipherToDecoding.Cycle.Closing 5s
+OK CipherToDecoding.Garbling.Problem 4s
+OK CipherToDecoding.Seeds.Generator 6s
+OK CipherToDecoding.Rates.Samples 3s
+OK CipherToDecoding.Encryption.Codewords 4s
+OK CipherToDecoding.Cycle.Masked 4s
+OK CipherToDecoding.Cycle.Compress 3s
+OK CipherToDecoding.Reduction.Tables 4s
+OK CipherToDecoding.Attacks 6s
+OK CipherToDecoding.Cycle.Seal 6s
+OK CipherToDecoding.Rates.LPN 5s
+OK CipherToDecoding.Search.Recover 5s
+OK CipherToDecoding.Seeds.MarkedText 4s
+OK CipherToDecoding.Reduction.Masks 5s
+OK CipherToDecoding.Reduction.Scales 4s
+OK CipherToDecoding.Programs.Sequences 3s
+OK CipherToDecoding.LowerBound.OneLength 5s
+OK CipherToDecoding.Programs.Circuits 4s
+OK CipherToDecoding.Rates.Iterate 3s
+OK CipherToDecoding.Encryption.Hiding 4s
+OK Shared.Cryptography.Noise.Encryption 4s
+OK CipherToDecoding.Search.Costs 4s
+OK CipherToDecoding.Cycle 4s
+OK CipherToDecoding.Encryption.Decryption 3s
+OK CipherToDecoding.Garbling 3s
+OK CipherToDecoding.Rates 4s
+OK CipherToDecoding.Seeds.FewPairs 4s
+OK CipherToDecoding.LowerBound.Tight 6s
+OK CipherToDecoding.Search 4s
+OK CipherToDecoding.Sanity 7s
+OK CipherToDecoding.Encryption 5s
+OK CipherToDecoding.Seeds.Marked 5s
+OK CipherToDecoding.FixedMatrices 4s
+OK CipherToDecoding.Reduction 3s
+OK CipherToDecoding.LowerBound 4s
+OK CipherToDecoding.NoisyCode 3s
+OK CipherToDecoding.Main 3s
+built 317 of 317 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Probability.Measure.Definitions 2s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK CipherToDecoding.Definitions 3s
+OK CipherToDecoding.Statements 3s
+built 17 of 17 modules
+TRUSTED 2 files, 356 lines
+LIBRARY 15 files, 1333 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS CipherToDecoding.simple_cipher_makes_decoding_hard : CipherToDecoding.SimpleCipherMakesDecodingHard (4825 declarations replayed)
+PASS CipherToDecoding.key_recovery_makes_decoding_hard : CipherToDecoding.KeyRecoveryMakesDecodingHard (0 declarations replayed)
+PASS CipherToDecoding.two_amounts_of_data_make_decoding_hard : CipherToDecoding.TwoAmountsOfDataMakeDecodingHard (224 declarations replayed)
+PASS CipherToDecoding.almost_all_fixed_matrices_serve : CipherToDecoding.AlmostAllFixedMatricesServe (19 declarations replayed)
+PASS CipherToDecoding.one_random_matrix_is_enough : CipherToDecoding.OneRandomMatrixIsEnough (4 declarations replayed)
+PASS CipherToDecoding.codewords_are_hard_to_decode : CipherToDecoding.CodewordsAreHardToDecode (3 declarations replayed)
+PASS CipherToDecoding.decoding_gives_encryption : CipherToDecoding.DecodingGivesEncryption (0 declarations replayed)
+PASS CipherToDecoding.cipher_is_noisy_code : CipherToDecoding.CipherIsNoisyCode (6 declarations replayed)
+PASS CipherToDecoding.known_pairs_can_be_distinguished : CipherToDecoding.KnownPairsCanBeDistinguished (0 declarations replayed)
+PASS CipherToDecoding.key_can_be_recovered : CipherToDecoding.KeyCanBeRecovered (4 declarations replayed)
+PASS CipherToDecoding.chosen_ciphertexts_distinguish : CipherToDecoding.ChosenCiphertextsDistinguish (78 declarations replayed)
+PASS CipherToDecoding.fixed_bit_cannot_be_interpolated : CipherToDecoding.FixedBitCannotBeInterpolated (295 declarations replayed)
+PASS CipherToDecoding.encryption_is_permutation : CipherToDecoding.EncryptionIsPermutation (2 declarations replayed)
+PASS CipherToDecoding.cipher_is_efficient : CipherToDecoding.CipherIsEfficient (3 declarations replayed)
+PASS CipherToDecoding.simple_cipher_is_family : CipherToDecoding.SimpleCipherIsFamily (2 declarations replayed)
+PASS CipherToDecoding.key_is_hidden_without_pairs : CipherToDecoding.KeyIsHiddenWithoutPairs (6 declarations replayed)
+PASS CipherToDecoding.few_pairs_determine_key : CipherToDecoding.FewPairsDetermineKey (4 declarations replayed)
+PASS CipherToDecoding.alekhnovich_decrypts : CipherToDecoding.AlekhnovichDecrypts (10 declarations replayed)
+PASS CipherToDecoding.fixed_bit_can_be_interpolated : CipherToDecoding.FixedBitCanBeInterpolated (20 declarations replayed)
+PROOF-ONLY CipherToDecoding.chi_chain (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Cipher.exists_noisy_relation (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.exists_eq_win_dotProduct [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Search.pr_ambiguous_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Search.Distinguisher.exists_list [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Family.eventually_dense [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Family.pseudorandomOnDense [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Hidden.of_two_samples [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Hidden.compress [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.programSize_of_depth [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.programSize_mem_span [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.exists_description [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Setting.lowNoiseDecodingHard [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Secure.exists_masks [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Setting.masks [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Setting.planted [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Lock.exists_reader [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Lock.pr_not_readable [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Lock.close_honest [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Secure.lock [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Setting.fewChecks [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.FewChecks.lowNoiseDecodingHard [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Family.seed_of_marked_bits [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Family.seed_of_few_pairs [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Family.not_keyRecoveryHard [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.Family.drawMatrices_real_eval (0 declarations replayed)
+PROOF-ONLY CipherToDecoding.encrypt_example [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY CipherToDecoding.nonempty_family (3 declarations replayed)
+PROOF-ONLY CipherToDecoding.exponents_are_compatible (2 declarations replayed)
+PROOF-ONLY CipherToDecoding.decoding_without_errors (2 declarations replayed)
+PROOF-ONLY CipherToDecoding.alekhnovich_without_errors (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main e73db2b7c9fd3350 passed

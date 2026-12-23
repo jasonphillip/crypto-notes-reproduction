@@ -1,0 +1,48 @@
+# lean exit status 0
+# theorems asked: 6
+'OneWayActions.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayActions.Statements.Main : Prop :=
+∃ O, O.BreaksEveryProtocol ∧ O.HasAllThree
+'OneWayActions.no_relativizing_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayActions.Statements.NoRelativizingProof : Prop :=
+¬∀ (O : OneWayActions.Oracle), O.HasAllThree → O.HasKeyAgreement ∨ O.HasEncryption
+'OneWayActions.no_black_box_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayActions.Statements.NoBlackBoxConstruction : Prop :=
+¬OneWayActions.Statements.BlackBoxFromActions ∧
+  ¬OneWayActions.Statements.BlackBoxFromHomomorphisms ∧ ¬OneWayActions.Statements.BlackBoxFromLanguages
+'OneWayActions.symmetric_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayActions.Statements.SymmetricGroups : Prop :=
+∀ (r : ℕ → ℕ),
+  (∀ n ≥ 2, 1 ≤ r n ∧ 2 * r n ≤ n) →
+    OneWayActions.Statements.Separation (fun n => Equiv.Perm (Fin n)) fun O A =>
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        (A n).Free ∧
+          (∀ x ∈ (A n).points.support, (A n).orbitMass x = 1 / 2 ^ r n) ∧
+            (A n).OneWay O (2 ^ (↑n / 300)) ∧ (A n).Pseudorandom O (2 ^ (↑n / 300))
+'OneWayActions.linear_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayActions.Statements.LinearGroups : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F],
+      Function.Injective OneWayActions.bitsOf →
+        have S := fun n => ↑(Fintype.card F) ^ (↑n / c);
+        (OneWayActions.Statements.SeparationWithEasySubgroups (fun n => Matrix.SpecialLinearGroup (Fin n) F) S
+            fun x H => OneWayActions.IsEasy (Subgroup.map Matrix.SpecialLinearGroup.toGL H)) ∧
+          (OneWayActions.Statements.SeparationWithEasySubgroups (fun n => GL (Fin n) F) S fun x H =>
+              OneWayActions.IsEasy H) ∧
+            OneWayActions.Statements.SeparationWithEasySubgroups (fun n => Fin 3 → GL (Fin n) F) S fun x H =>
+              ∃ i, OneWayActions.IsEasy (Subgroup.map (Pi.evalMonoidHom (fun i => GL (Fin x) F) i) H)
+'OneWayActions.many_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayActions.Statements.ManySamples : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F],
+  Function.Injective OneWayActions.bitsOf →
+    ∀ (e : ℝ),
+      0 < e →
+        e < 1 →
+          ∃ c,
+            0 < c ∧
+              OneWayActions.Statements.Separation (fun n => GL (Fin n) F) fun O A =>
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  (A n).Free ∧
+                    (∃ x, (A n).points = law fun g => ((A n).act g) x) ∧
+                      (A n).OneWay O (2 ^ (c * ↑n ^ e)) ∧ (A n).PseudorandomOn O (2 ^ (c * ↑n ^ e)) ⌊↑n ^ (1 - e)⌋₊

@@ -1,0 +1,246 @@
+# 2026-12-23T02:17:43Z  check.py ekem-from-code-equivalence  JOBS=4
+OK EKEM.Definitions.Strings 5s
+OK EKEM.Background.Domination 5s
+OK EKEM.Straight.PutSizes 6s
+OK EKEM.Definitions.Codes 6s
+OK EKEM.Definitions.Programs 4s
+OK EKEM.Straight.Definition 5s
+OK EKEM.Background.Strings 5s
+OK EKEM.Background.Echelon 5s
+OK EKEM.Definitions.Scheme 4s
+OK EKEM.Straight.Basic 5s
+OK EKEM.Definitions.Security 4s
+OK EKEM.Hashing.Oracle 5s
+OK EKEM.Definitions.Assumption 3s
+OK EKEM.Straight.Tables 3s
+OK EKEM.Background.Parameters 5s
+OK EKEM.Definitions.Encodings 3s
+OK EKEM.Machine.Charts 4s
+OK EKEM.Straight.Matrices 4s
+OK EKEM.Scheme.Coordinates 6s
+OK EKEM.Background.Forms 6s
+OK EKEM.Machine.Blocks 3s
+OK EKEM.Straight.Elimination 6s
+OK EKEM.Scheme.Words 4s
+OK EKEM.Scheme.Lists 5s
+OK EKEM.Machine.Computes 5s
+OK EKEM.Scheme.Graph 6s
+OK EKEM.Machine.Cells 4s
+OK EKEM.Straight.Filter 5s
+OK EKEM.Straight.Coordinates 9s
+OK EKEM.Straight.Strings 4s
+OK EKEM.Definitions.KEM 5s
+OK EKEM.Scheme.FirstObject 7s
+OK EKEM.ChosenCiphertexts.Worlds 6s
+OK EKEM.Scheme.Join 7s
+OK EKEM.Straight.Subspaces 13s
+OK EKEM.Machine.Classical 7s
+OK EKEM.Costs.Data 4s
+OK EKEM.ChosenCiphertexts.Trees.Process 6s
+OK EKEM.Straight.Duals 6s
+OK EKEM.Scheme.KeyEncoding 6s
+OK EKEM.Hashing.Reprogramming 3s
+OK EKEM.Scheme.Regular 7s
+OK EKEM.Straight.Options 5s
+OK EKEM.Straight.Enumeration 8s
+OK EKEM.ChosenCiphertexts.Trees.OneWayToHiding 6s
+OK EKEM.Scheme.NormalForm 7s
+OK EKEM.Scheme.Laws 4s
+OK EKEM.ChosenCiphertexts.Trees.Search 6s
+OK EKEM.Costs.Instance 5s
+OK EKEM.Scheme.CiphertextEncoding 7s
+OK EKEM.Machine.Samples 4s
+OK EKEM.Hashing.Headers 5s
+OK EKEM.Costs.Symbols 5s
+OK EKEM.Machine.Qubits 4s
+OK EKEM.Hashing.Numbers 5s
+OK EKEM.Correctness.Halves 6s
+OK EKEM.ChosenCiphertexts.Trees.Attacker 6s
+OK EKEM.ChosenCiphertexts.Simulation 4s
+OK EKEM.Hashing.Halves 5s
+OK EKEM.Hashing.Symbols 7s
+OK EKEM.Scheme.Keys 5s
+OK EKEM.Hashing.Pages 7s
+OK EKEM.Correctness.Rows 6s
+OK EKEM.ChosenCiphertexts.Trees.Unfolding 6s
+OK EKEM.ChosenCiphertexts.Runs 5s
+OK EKEM.Costs.Encodings 11s
+OK EKEM.ChosenCiphertexts.Games.Basic 5s
+OK EKEM.Background.Isotropic 8s
+OK EKEM.Machine.Reversible 5s
+OK EKEM.Machine.Oracles 5s
+OK EKEM.Hashing.Reading 5s
+OK EKEM.Correctness.Equations 7s
+OK EKEM.Hashing.Matrix 7s
+OK EKEM.Background.Frames 8s
+OK EKEM.Background.Symmetry 5s
+OK EKEM.FourCodes.Square 3s
+OK EKEM.ChosenCiphertexts.Games.Advance 4s
+OK EKEM.Machine.Asking 5s
+OK EKEM.Costs.KeyGeneration 5s
+OK EKEM.Costs.Encryption 5s
+OK EKEM.Correctness.Spread 7s
+OK EKEM.Background.RandomCodes 9s
+OK EKEM.Machine.Attacker.Measuring 4s
+OK EKEM.Machine.Probability 6s
+OK EKEM.Costs.Sampling 8s
+OK EKEM.Correctness.Isotropic 4s
+OK EKEM.Correctness.Quadruple 6s
+OK EKEM.ChosenCiphertexts.Games.Ideal 6s
+OK EKEM.Machine.Attacker.Host 3s
+OK EKEM.Correctness.Zeros 5s
+OK EKEM.FourCodes.Flag.Chain 4s
+OK EKEM.Costs.Hashing 6s
+OK EKEM.Machine.Attacker.Lines 6s
+OK EKEM.Correctness.Extension 7s
+OK EKEM.Correctness.Independence 4s
+OK EKEM.Costs.Routines 4s
+OK EKEM.ChosenCiphertexts.Games.Late 3s
+OK EKEM.FourCodes.Search.RatioTest 4s
+OK EKEM.Costs.Test.Keys 5s
+OK EKEM.FourCodes.Flag.Line 10s
+OK EKEM.Correctness.Counting 6s
+OK EKEM.FourCodes.Experiment 7s
+OK EKEM.ChosenCiphertexts.Repetition 4s
+OK EKEM.Correctness.Aborts 6s
+OK EKEM.Hashing.Revealing 4s
+OK EKEM.Efficiency.Reading 4s
+OK EKEM.Hashing.Expand 4s
+OK EKEM.Statements 4s
+OK EKEM.Machine.Attacker.Queries 6s
+OK EKEM.FourCodes.Rates.Scrambling 3s
+OK EKEM.Costs.Test.Answers 4s
+OK EKEM.ChosenCiphertexts.Embedding.Definition 6s
+OK EKEM.ChosenCiphertexts.Challenges 5s
+OK EKEM.FourCodes.Search.Rounds 4s
+OK EKEM.Machine.Programs 5s
+OK EKEM.ChosenCiphertexts.Games.Hiding 3s
+OK EKEM.FourCodes.Search.Cases 7s
+OK EKEM.FourCodes.Flag 3s
+OK EKEM.ChosenCiphertexts.Embedding.Straighten 6s
+OK EKEM.Costs.Test.Marks 3s
+OK EKEM.FourCodes.Rates.Kinds 6s
+OK EKEM.Efficiency.Ciphertexts 9s
+OK EKEM.Correctness.Failure 4s
+OK EKEM.ChosenCiphertexts.Trees 3s
+OK EKEM.Hashing.Failure 4s
+OK EKEM.ChosenCiphertexts.Embedding.FirstCode 5s
+OK EKEM.ChosenCiphertexts.Games 6s
+OK EKEM.FourCodes.Finish.Pairs 7s
+OK EKEM.FourCodes.Pool 7s
+OK EKEM.Machine.Feasible 3s
+OK EKEM.Costs.Test.Host 5s
+OK EKEM.Efficiency.Keys 8s
+OK EKEM.FourCodes.Search 5s
+OK EKEM.Machine.Attacker 4s
+OK EKEM.Correctness 3s
+OK EKEM.FourCodes.Rates.Opposite 5s
+OK EKEM.FourCodes.Rates.Correct 5s
+OK EKEM.Hashing.Identifiers 3s
+OK EKEM.Efficiency.Candidates 5s
+OK EKEM.ChosenCiphertexts.Aborts 3s
+OK EKEM.Scheme.Sizes 3s
+OK EKEM.FourCodes.Extension.Vectors 3s
+OK EKEM.ChosenCiphertexts.RandomKeys 5s
+OK EKEM.FourCodes.Gap 7s
+OK EKEM.Costs.Test.Embedding 5s
+OK EKEM.ChosenCiphertexts.Embedding 5s
+OK EKEM.FourCodes.Solver 3s
+OK EKEM.ChosenCiphertexts.Test 2s
+OK EKEM.Costs.Experiment 3s
+OK EKEM.FourCodes.Rates 5s
+OK EKEM.Efficiency.Algorithms 4s
+OK EKEM.Costs.Test.Runs 4s
+OK EKEM.ChosenCiphertexts.Acceptance 3s
+OK EKEM.FourCodes.Finish 4s
+OK EKEM.Security.Prices 4s
+OK EKEM.FourCodes.Extension 7s
+OK EKEM.Costs.Search 4s
+OK EKEM.ChosenCiphertexts.RealPads 3s
+OK EKEM.ChosenCiphertexts.UnrelatedPads 3s
+OK EKEM.Sanity.Exhaustive 5s
+OK EKEM.Sanity.Machine 4s
+OK EKEM.FourCodes 4s
+OK EKEM.Efficiency 4s
+OK EKEM.Costs.Test 3s
+OK EKEM.ChosenCiphertexts 3s
+OK EKEM.Sanity.Assumption 3s
+OK EKEM.Security.Numbers 5s
+OK EKEM.Sanity.Limits 3s
+OK EKEM.Sanity.Game 4s
+OK EKEM.Security 3s
+OK EKEM.Main 2s
+built 256 of 256 modules
+OK Shared.Probability.Definitions 3s
+OK Shared.Algebra.Hamming 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Algebra.Counting.Independent 5s
+OK EKEM.Definitions.Strings 2s
+OK Shared.Algebra.Codes.Defs 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Algebra.Counting.Subspaces 4s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK EKEM.Definitions.Codes 3s
+OK EKEM.Definitions.Programs 3s
+OK EKEM.Definitions.Scheme 3s
+OK EKEM.Definitions.Security 2s
+OK EKEM.Definitions.Encodings 3s
+OK EKEM.Definitions.Assumption 2s
+OK EKEM.Definitions.KEM 3s
+OK EKEM.Statements 3s
+built 17 of 17 modules
+TRUSTED 9 files, 805 lines
+LIBRARY 8 files, 950 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS EKEM.quantum_security : EKEM.QuantumSecurity (5004 declarations replayed)
+PASS EKEM.classical_security : EKEM.ClassicalSecurity (12 declarations replayed)
+PASS EKEM.general_bound : EKEM.GeneralBound (0 declarations replayed)
+PASS EKEM.correctness : EKEM.Correctness (14 declarations replayed)
+PASS EKEM.sizes : EKEM.Sizes (5 declarations replayed)
+PASS EKEM.efficiency : EKEM.Efficiency (186 declarations replayed)
+PROOF-ONLY EKEM.quantum_security_unit (4 declarations replayed)
+PROOF-ONLY EKEM.regular_iff [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.Regular.compl [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.join_orthogonal [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.FirstObject.mem_Vperp [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.exists_isometry_of_same_part [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.pr_le_matrixCode [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.pr_fails [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.pr_aborts [4 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY EKEM.rarely_accepts [86 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.Flag.variance_grow_le [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.resampling_concentrates [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.Rates.table [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.Attacker.close [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.advantage_le [94 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.test_hybrid_two [94 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.feasible_checkedTest [154 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.instances_exist (2 declarations replayed)
+PROOF-ONLY EKEM.blind_solver_fails (16 declarations replayed)
+PROOF-ONLY EKEM.assumption_zero (2 declarations replayed)
+PROOF-ONLY EKEM.exists_not_assumption (25 declarations replayed)
+PROOF-ONLY EKEM.constantKEM_insecure [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY EKEM.advantage_compareKeys [2 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY EKEM.search_wins (116 declarations replayed)
+PROOF-ONLY EKEM.ex_read (0 declarations replayed)
+PROOF-ONLY EKEM.Program.exists_law (0 declarations replayed)
+PROOF-ONLY EKEM.Program.CostsAtMost.probFrom_eq_probIn (7 declarations replayed)
+PROOF-ONLY EKEM.one_le_steps (1 declarations replayed)
+PROOF-ONLY EKEM.expand_eq_none (2 declarations replayed)
+PROOF-ONLY EKEM.pr_expand_aborts (3 declarations replayed)
+PROOF-ONLY EKEM.deutsch_correct [2 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY EKEM.makeKey_eq_some [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.readMatrix_eq_some [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.decodeKey_eq_some (0 declarations replayed)
+PROOF-ONLY EKEM.decodeCiphertext_eq_some (0 declarations replayed)
+PROOF-ONLY EKEM.FirstObject.basis_spec [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.FirstObject.θ_spec [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.SecondObject.basis_spec [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEM.span_echelonBasis (1 declarations replayed)
+PROOF-ONLY EKEM.length_echelonBasis (0 declarations replayed)
+PROOF-ONLY EKEM.isReducedRowEchelon (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 173d80cd737f9e32 passed

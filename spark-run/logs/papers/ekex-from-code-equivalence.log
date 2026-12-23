@@ -1,0 +1,395 @@
+# 2026-12-23T02:11:20Z  check.py ekex-from-code-equivalence  JOBS=4
+OK EKEX.Cost.Attribute 0s
+OK EKEX.Cost.Tactic 2s
+OK EKEX.Definitions.Codes 3s
+OK EKEX.Quantum.SmallRegisters 4s
+OK EKEX.Quantum.Math.SeekNumbers 6s
+OK EKEX.Quantum.Math.Chebyshev 4s
+OK EKEX.Basic 4s
+OK EKEX.Definitions.Commitments 3s
+OK EKEX.Definitions.Session 3s
+OK EKEX.Cost.Samples 2s
+OK EKEX.Quantum.Math.ZeroAmplitude 5s
+OK EKEX.Geometry.Spaces 5s
+OK EKEX.Geometry.Uniform 3s
+OK EKEX.Cost.Sizes 4s
+OK EKEX.Definitions.Rounds 3s
+OK EKEX.Cost.Echelon 4s
+OK EKEX.Cost.Circuits 4s
+OK EKEX.Geometry.Isometries 5s
+OK EKEX.Definitions.HalfBatch 3s
+OK EKEX.Geometry.Counting 4s
+OK EKEX.Cost.Counting 4s
+OK EKEX.Geometry.Witt 5s
+OK EKEX.Geometry.Averaging 5s
+OK EKEX.Definitions.Attackers 4s
+OK EKEX.Definitions.Run 5s
+OK EKEX.Cost.Field 4s
+OK EKEX.Observers 3s
+OK EKEX.Cost.Samplers 6s
+OK EKEX.Cost.Codes 5s
+OK EKEX.Quantum.Models 4s
+OK EKEX.Hiding 4s
+OK EKEX.Geometry.TwoVectors 8s
+OK EKEX.Geometry.RandomCodes 4s
+OK EKEX.Quantum.Draws 5s
+OK EKEX.Cost.Choices 6s
+OK EKEX.Geometry.Containment 6s
+OK EKEX.Quantum.Basic 7s
+OK EKEX.Geometry.Planes 11s
+OK EKEX.Quantum.Interference 4s
+OK EKEX.Cost.Frames 11s
+OK EKEX.Quantum.FilterCircuit 4s
+OK EKEX.Quantum.Prefix 9s
+OK EKEX.Geometry.Forgetting 10s
+OK EKEX.Geometry.Minors 7s
+OK EKEX.Quantum.SeekCircuit 6s
+OK EKEX.Quantum.Math.Sinc 8s
+OK EKEX.Cost.RandomCodes 12s
+OK EKEX.Geometry.Frames 9s
+OK EKEX.Quantum.Coins 14s
+OK EKEX.Masks.Distinguishers 8s
+OK EKEX.Cost 12s
+OK EKEX.Quantum.Search 11s
+OK EKEX.Geometry.Resampling 11s
+OK EKEX.Quantum.Entry 12s
+OK EKEX.Masks.Shuffles 8s
+OK EKEX.Masks.GateCounts 10s
+OK EKEX.Quantum.Solver 6s
+OK EKEX.Quantum.Fourier 8s
+OK EKEX.Quantum.Eve 6s
+OK EKEX.Geometry.Growth 10s
+OK EKEX.Masks.Refutation 5s
+OK EKEX.Masks.Preparations 10s
+OK EKEX.Quantum.Rules 7s
+OK EKEX.Masks.Layers 7s
+OK EKEX.Masks.Walk.Steps 11s
+OK EKEX.Inverter.State 5s
+OK EKEX.Geometry.Typical 8s
+OK EKEX.Masks.Resampling 11s
+OK EKEX.Masks.Unmarking 5s
+OK EKEX.Masks.Core.Frames 10s
+OK EKEX.Inverter.Rounds 9s
+OK EKEX.Inverter.BadPairs 7s
+OK EKEX.Inverter.Amplification 9s
+OK EKEX.Masks.Walk.Smoothing 10s
+OK EKEX.Masks.Core.Spread 11s
+OK EKEX.Inverter.Coin 10s
+OK EKEX.Geometry.Shortenings 9s
+OK EKEX.Masks.Core.Spans 7s
+OK EKEX.Masks.Walk.Renewal 8s
+OK EKEX.Masks.Walk.WrongCoordinate 13s
+OK EKEX.Inverter.Affordable 6s
+OK EKEX.Inverter.Guess 11s
+OK EKEX.Masks.Core.Second 7s
+OK EKEX.Inverter.Pass 13s
+OK EKEX.Definitions.Program 4s
+OK EKEX.Definitions.Parameters 12s
+OK EKEX.Masks.Walk.Telescoping 8s
+OK EKEX.Masks.Core.Minorant 10s
+OK EKEX.Masks.Walk.Mixing 9s
+OK EKEX.Masks.Walk.Sampling 6s
+OK EKEX.Inverter 7s
+OK EKEX.Statements 5s
+OK EKEX.Masks.Core.Mixing 12s
+OK EKEX.Masks.Core 9s
+OK EKEX.Masks.Negation 7s
+OK EKEX.Masks.Origin 13s
+OK EKEX.Numbers.Inverters 11s
+OK EKEX.Run.Moves 6s
+OK EKEX.Run.Uniform 4s
+OK EKEX.Run.HybridRules 5s
+OK EKEX.Masks.Core.Cases 7s
+OK EKEX.Run.Interpolation 5s
+OK EKEX.Masks 5s
+OK EKEX.Run.Hyperbolic 11s
+OK EKEX.Run.Signs 8s
+OK EKEX.Definitions.Memory 4s
+OK EKEX.Run.RandomCodes 6s
+OK EKEX.Numbers.Checks 10s
+OK EKEX.DirectProduct.Runs 5s
+OK EKEX.Geometry.DualContainment 12s
+OK EKEX.Run.Lifts 5s
+OK EKEX.Definitions.Machines 7s
+OK EKEX.Run.Lengthening 9s
+OK EKEX.Run.Answer 12s
+OK EKEX.Run.Chart 7s
+OK EKEX.Run.Together 5s
+OK EKEX.DirectProduct.Clipping 5s
+OK EKEX.Run.Assembly 4s
+OK EKEX.Ends.Reflections 8s
+OK EKEX.Memory.Storage 10s
+OK EKEX.Numbers.Certificate.Inverters 28s
+OK EKEX.Definitions.Processor 5s
+OK EKEX.Run.Bodies 5s
+OK EKEX.Ends.Augmenting 8s
+OK EKEX.Run.Wide 15s
+OK EKEX.DirectProduct.OneFlip 7s
+OK EKEX.Processor.Banks 8s
+OK EKEX.Run.Shown 5s
+OK EKEX.Memory.Access 6s
+OK EKEX.Ends.Listener 10s
+OK EKEX.DirectProduct.Experiments 4s
+OK EKEX.Ends.Posing 6s
+OK EKEX.DirectProduct.Height 11s
+OK EKEX.DirectProduct.Amplifies 5s
+OK EKEX.Ends.Listing 6s
+OK EKEX.Sessions.HashInputs 7s
+OK EKEX.Run.Ending 13s
+OK EKEX.Run.Values 7s
+OK EKEX.Ends.Tools 5s
+OK EKEX.Sessions.Quantum.Programs 5s
+OK EKEX.Processor.Selector 6s
+OK EKEX.DirectProduct.Potential 7s
+OK EKEX.Sessions.Accepted 4s
+OK EKEX.Ends.Families 9s
+OK EKEX.Run.Openings 5s
+OK EKEX.Processor.Plays 11s
+OK EKEX.Ends.Attempt 7s
+OK EKEX.Ends.Matching 8s
+OK EKEX.Run.Plans 5s
+OK EKEX.Sessions.Strategies 6s
+OK EKEX.DirectProduct.Wave 11s
+OK EKEX.Memory.Examples 6s
+OK EKEX.Sessions.Requests 4s
+OK EKEX.Sessions.Quantum.Deferred 7s
+OK EKEX.Processor.Control 7s
+OK EKEX.Sessions.KeyBits 6s
+OK EKEX.DirectProduct.Inputs 6s
+OK EKEX.Ends.Audible 8s
+OK EKEX.DirectProduct.Unamplify 9s
+OK EKEX.Ends.Separation 7s
+OK EKEX.Sessions.Quantum.OneQuery 5s
+OK EKEX.Ends.GateCounts 9s
+OK EKEX.Processor.Decides 11s
+OK EKEX.Sessions.Settled 7s
+OK EKEX.Run.Circuits 9s
+OK EKEX.DirectProduct.RatioCoin 12s
+OK EKEX.Sessions.Quantum.Compile 7s
+OK EKEX.DirectProduct.Circuits 8s
+OK EKEX.DirectProduct.Replacement 10s
+OK EKEX.Processor.Banked 10s
+OK EKEX.Processor.Stages 9s
+OK EKEX.Run.Stories 9s
+OK EKEX.DirectProduct.RareAnswers 10s
+OK EKEX.Sessions.Quantum.OneWayToHiding 8s
+OK EKEX.Sessions.Quantum.Unnoticed 8s
+OK EKEX.Ends.Solver 12s
+OK EKEX.Sessions.Classical.HashCirc 8s
+OK EKEX.Processor.Classical 8s
+OK EKEX.Run.Verdicts 14s
+OK EKEX.Run.RoundCircuits 15s
+OK EKEX.Sessions.OneSession 7s
+OK EKEX.Sessions.Seeds 7s
+OK EKEX.Sessions.Quantum.Watcher 6s
+OK EKEX.DirectProduct.ViewCircuits 8s
+OK EKEX.Size.Packs 8s
+OK EKEX.Sessions.ModifiedGame 9s
+OK EKEX.Ends.Success 8s
+OK EKEX.Sessions.Quantum.Gain 12s
+OK EKEX.Processor.Quantum 10s
+OK EKEX.Sessions.Classical.Reversible 7s
+OK EKEX.Ends.Shapes 9s
+OK EKEX.Run.AssemblyCircuits 6s
+OK EKEX.Size.Turns 7s
+OK EKEX.Sessions.Classical.Queries 8s
+OK EKEX.Run.Model 8s
+OK EKEX.Processor.Access 10s
+OK EKEX.Memory.ClassicalSteps 7s
+OK EKEX.Sessions.ViewCircuits 8s
+OK EKEX.Processor.Archive 9s
+OK EKEX.Program.Dialogue 8s
+OK EKEX.Sessions.Quantum.Detector 6s
+OK EKEX.Sessions.AllSessions 6s
+OK EKEX.DirectProduct.PotentialRecursion 8s
+OK EKEX.Run.Simulations 8s
+OK EKEX.DirectProduct.Table 8s
+OK EKEX.DirectProduct.Patterns 6s
+OK EKEX.Size.Streams 10s
+OK EKEX.DirectProduct.Tails 6s
+OK EKEX.Ends.Plans 11s
+OK EKEX.Size.Typical 7s
+OK EKEX.Sessions.Classical.Test 4s
+OK EKEX.Sessions.Quantum.Test 7s
+OK EKEX.Sessions.Levels 7s
+OK EKEX.Run.RoundHybrids 8s
+OK EKEX.Numbers.Certificate.Rounds3 18s
+OK EKEX.Memory.Quantum 6s
+OK EKEX.Run.PlanCircuits 14s
+OK EKEX.Sessions.RoundingDown 5s
+OK EKEX.Processor.OnWires 7s
+OK EKEX.Memory.Classical 8s
+OK EKEX.Run.Gated 5s
+OK EKEX.Processor.Examples 7s
+OK EKEX.DirectProduct.Bounds 8s
+OK EKEX.Processor.Pool 6s
+OK EKEX.Numbers.Certificate.Rounds2 16s
+OK EKEX.Sessions.Security 8s
+OK EKEX.DirectProduct.Verdicts 7s
+OK EKEX.Sessions.Correctness 4s
+OK EKEX.Program.Transmission 6s
+OK EKEX.DirectProduct.Noise 6s
+OK EKEX.Numbers.Certificate.Rounds0 17s
+OK EKEX.Run.HonestMoves 14s
+OK EKEX.Run.FinalSimulations 11s
+OK EKEX.Ends.Deafness 20s
+OK EKEX.Sessions.Existence 16s
+OK EKEX.Processor.ArchiveAccess 13s
+OK EKEX.Processor.PoolCircuits 13s
+OK EKEX.Memory.Security 15s
+OK EKEX.Numbers.Certificate.Rounds1 22s
+OK EKEX.Processor.Security 6s
+OK EKEX.Size.Messages 22s
+OK EKEX.Run.FinalHybrids 5s
+OK EKEX.Sanity.ClassicalInside 5s
+OK EKEX.Memory.LongSessions 6s
+OK EKEX.Size.TypicalBatch 7s
+OK EKEX.DirectProduct.QuantumLevel 7s
+OK EKEX.DirectProduct.Threshold 6s
+OK EKEX.Statements.Processors 3s
+OK EKEX.Sanity.Leaky 9s
+OK EKEX.Run.Parameters 5s
+OK EKEX.Program.Batch 10s
+OK EKEX.Program.Implementation 6s
+OK EKEX.Ends 10s
+OK EKEX.Run.Negation 14s
+OK EKEX.Statements.Stories 5s
+OK EKEX.Run.Numbers 5s
+OK EKEX.DirectProduct.TableNumbers 25s
+OK EKEX.Memory.Compact 6s
+OK EKEX.Run.OneRun 7s
+OK EKEX.Size.Encoding 7s
+OK EKEX.Sessions.MeanBytes 5s
+OK EKEX.DirectProduct.ClassicalLevel 11s
+OK EKEX.Stories 7s
+OK EKEX.Processor.Interference 7s
+OK EKEX.Sanity.Admissible 5s
+OK EKEX.Sanity.ProcessorGame 7s
+OK EKEX.Sanity.BlindSolver 4s
+OK EKEX.Statements.Sanity 3s
+OK EKEX.Sanity.Unbounded 4s
+OK EKEX.Program 3s
+OK EKEX.Sanity.Game 4s
+OK EKEX.Numbers.Ends 14s
+OK EKEX.Memory.Levels 13s
+OK EKEX.Sanity.Observers 5s
+OK EKEX.Sanity.Draws 6s
+OK EKEX.Numbers.OneRun 6s
+OK EKEX.DirectProduct 5s
+OK EKEX.Sanity.Telepathy 4s
+OK EKEX.Sanity.Codes 4s
+OK EKEX.Sanity.CompactFormat 7s
+OK EKEX.Sanity.ShortCodes 5s
+OK EKEX.Sessions 4s
+OK EKEX.Geometry 4s
+OK EKEX.Run 4s
+OK EKEX.Sanity.AnyOrder 6s
+OK EKEX.Sanity.PlainEncoding 5s
+OK EKEX.Main 3s
+built 397 of 397 modules
+OK Shared.Algebra.Hamming 3s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Algebra.Codes.Defs 3s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Quantum.Definitions.States 4s
+OK EKEX.Definitions.Codes 4s
+OK EKEX.Definitions.Commitments 4s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK EKEX.Definitions.Session 4s
+OK EKEX.Definitions.Attackers 3s
+OK EKEX.Definitions.Program 4s
+OK EKEX.Definitions.Rounds 5s
+OK EKEX.Definitions.Memory 3s
+OK EKEX.Definitions.HalfBatch 4s
+OK EKEX.Definitions.Processor 5s
+OK EKEX.Definitions.Run 4s
+OK EKEX.Definitions.Parameters 4s
+OK EKEX.Statements.Sanity 3s
+OK EKEX.Statements 4s
+OK EKEX.Statements.Stories 4s
+OK EKEX.Statements.Processors 3s
+built 24 of 24 modules
+TRUSTED 15 files, 1443 lines
+LIBRARY 9 files, 879 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS EKEX.quantumSecurity : EKEX.QuantumSecurity (8919 declarations replayed)
+PASS EKEX.classicalSecurity : EKEX.ClassicalSecurity (99 declarations replayed)
+PASS EKEX.correctness : EKEX.Correctness (16 declarations replayed)
+PASS EKEX.programExists : EKEX.ProgramExists (397 declarations replayed)
+PASS EKEX.quantumProcessorSecurity : EKEX.QuantumProcessorSecurity (765 declarations replayed)
+PASS EKEX.classicalProcessorSecurity : EKEX.ClassicalProcessorSecurity (200 declarations replayed)
+PASS EKEX.compactShowsAll : EKEX.CompactShowsAll (15 declarations replayed)
+PASS EKEX.plainEncodingAdmissible : EKEX.PlainEncodingAdmissible (71 declarations replayed)
+PASS EKEX.storiesAgree : EKEX.StoriesAgree (18 declarations replayed)
+PASS EKEX.boxesHoldNumbers : EKEX.BoxesHoldNumbers (5 declarations replayed)
+PASS EKEX.keptRunsAgree : EKEX.KeptRunsAgree (4 declarations replayed)
+PASS EKEX.echelonIsCanonical : EKEX.EchelonIsCanonical (3 declarations replayed)
+PASS EKEX.instancesExist : EKEX.InstancesExist (3 declarations replayed)
+PASS EKEX.movesActOnOpenings : EKEX.MovesActOnOpenings (2 declarations replayed)
+PROOF-ONLY EKEX.Geometry.Forgets.variance_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Geometry.variance_resample_le [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Geometry.Decays.variance_le [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Schedule.Sized.close_decode [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Schedule.assemble_isolate [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Parameters.Valid.one_run [155 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Quantum.filter [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Quantum.search [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Quantum.seek [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Inverter.exists_pass [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Inverter.refutes [87 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Observers.unmatchable_of_layers [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Masks.weak_of_refutes [36 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Masks.hidesOrigin [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Masks.smallIfMixed [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Masks.hidesNegation [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Ends.hidesBlank [106 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Ends.hidesNoise [107 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Numbers.hides [1210 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Numbers.one_run [188 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.sound_batch [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.position_fin (0 declarations replayed)
+PROOF-ONLY EKEX.position_sum (0 declarations replayed)
+PROOF-ONLY EKEX.isEchelon_iff (2 declarations replayed)
+PROOF-ONLY EKEX.exists_gateSet (16 declarations replayed)
+PROOF-ONLY EKEX.QuantumEve.strategy_is_probability (3 declarations replayed)
+PROOF-ONLY EKEX.ClassicalEve.strategy_is_probability (2 declarations replayed)
+PROOF-ONLY EKEX.Leaky.admissible [4 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY EKEX.classical_eve_breaks_leaky [4 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY EKEX.quantum_eve_breaks_leaky [4 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY EKEX.blind_solver_fails [1 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY EKEX.processor_breaks_leaky [4 declarations outside the trusted modules] (54 declarations replayed)
+PROOF-ONLY EKEX.Telepathy.admissible [5 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY EKEX.Telepathy.not_twoParty [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY EKEX.Telepathy.not_decodable [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY EKEX.Implementation.TwoParty.exists_guess (6 declarations replayed)
+PROOF-ONLY EKEX.messages_determine_bits (5 declarations replayed)
+PROOF-ONLY EKEX.Parameters.faithful_messages [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.Unrolling.quantum_chance (0 declarations replayed)
+PROOF-ONLY EKEX.Unrolling.quantum_reads_session (19 declarations replayed)
+PROOF-ONLY EKEX.Unrolling.queries_in_superposition (31 declarations replayed)
+PROOF-ONLY EKEX.Unrolling.shows_session (2 declarations replayed)
+PROOF-ONLY EKEX.quantum_processor_breaks_leaky [4 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY EKEX.ClassicalProcessor.Plain.exists_quantum [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EKEX.short_codes_are_easy (3 declarations replayed)
+PROOF-ONLY EKEX.exists_blind_solver [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EKEX.frames_exist (3 declarations replayed)
+PROOF-ONLY EKEX.last_frame_exists (3 declarations replayed)
+PROOF-ONLY EKEX.draws_exist (2 declarations replayed)
+PROOF-ONLY EKEX.bodies_exist (1 declarations replayed)
+PROOF-ONLY EKEX.few_relay (3 declarations replayed)
+PROOF-ONLY EKEX.tested_coset_holds (1 declarations replayed)
+PROOF-ONLY EKEX.tested_coset_differs (2 declarations replayed)
+PROOF-ONLY EKEX.Implementation.Admissible.plays (0 declarations replayed)
+PROOF-ONLY EKEX.Implementation.not_admissible_of_stops (2 declarations replayed)
+PROOF-ONLY EKEX.Leaky.fixed_not_admissible [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EKEX.programExists_any_order (7 declarations replayed)
+PROOF-ONLY EKEX.bias_of_circuit [55 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EKEX.unmasked_code_is_recognised [58 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main e359c54f5a6bd2e3 passed

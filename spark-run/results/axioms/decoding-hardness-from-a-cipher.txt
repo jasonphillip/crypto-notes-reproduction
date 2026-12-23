@@ -1,0 +1,162 @@
+# lean exit status 0
+# theorems asked: 19
+'CipherToDecoding.simple_cipher_makes_decoding_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.SimpleCipherMakesDecodingHard : Prop :=
+(∀ᶠ (i : ℕ) in Filter.atTop,
+    let E := CipherToDecoding.simpleCipher i;
+    Cryptography.Unpredictable (E.keyRecovery (unif E.Matrices) (CipherToDecoding.subexp 0.61 E.n))
+      (CipherToDecoding.subexp 0.61 E.n) (9 / 10)) →
+  CipherToDecoding.LowNoiseDecodingHard ∧
+    CipherToDecoding.AlekhnovichIsSecure ∧ Cryptography.EncryptionExists Cryptography.Polynomially
+'CipherToDecoding.key_recovery_makes_decoding_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.KeyRecoveryMakesDecodingHard : Prop :=
+∀ (y : ℝ) (E : CipherToDecoding.Family y),
+  (E.HardAtOneExponent fun x => unif (E.member x).Matrices) → CipherToDecoding.LowNoiseDecodingHard
+'CipherToDecoding.two_amounts_of_data_make_decoding_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.TwoAmountsOfDataMakeDecodingHard : Prop :=
+∀ (y : ℝ) (E : CipherToDecoding.Family y),
+  (E.HardAtTwoExponents fun x => unif (E.member x).Matrices) → CipherToDecoding.LowNoiseDecodingHard
+'CipherToDecoding.almost_all_fixed_matrices_serve' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.AlmostAllFixedMatricesServe : Prop :=
+∀ (y : ℝ) (E : CipherToDecoding.Family y),
+  ∀ᵐ (L : (i : ℕ) → (E.member i).Matrices) ∂E.drawMatrices,
+    ((E.HardAtOneExponent fun i => Law.pure (L i)) ∨ E.HardAtTwoExponents fun i => Law.pure (L i)) →
+      CipherToDecoding.LowNoiseDecodingHard
+'CipherToDecoding.one_random_matrix_is_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.OneRandomMatrixIsEnough : Prop :=
+∀ (y : ℝ) (E : CipherToDecoding.Family y) (others : (i : ℕ) → Law (E.member i).Matrices),
+  have matrices := fun i => (E.member i).withRandomLast (others i);
+  E.HardAtOneExponent matrices ∨ E.HardAtTwoExponents matrices → CipherToDecoding.LowNoiseDecodingHard
+'CipherToDecoding.codewords_are_hard_to_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.CodewordsAreHardToDecode : Prop :=
+CipherToDecoding.LowNoiseDecodingHard →
+  ∀ c ∈ Set.Ioo 0 1,
+    ∀ θ ∈ Set.Ioo 0 1, Cryptography.Polynomially fun N => (Cryptography.decoding N ⌊c * ↑N⌋₊ ⌊↑N ^ θ⌋₊).SearchHard
+'CipherToDecoding.decoding_gives_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.DecodingGivesEncryption : Prop :=
+CipherToDecoding.LowNoiseDecodingHard →
+  CipherToDecoding.AlekhnovichIsSecure ∧ Cryptography.EncryptionExists Cryptography.Polynomially
+'CipherToDecoding.cipher_is_noisy_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.CipherIsNoisyCode : Prop :=
+∀ (E : CipherToDecoding.Cipher) (R₁ R₂ : ℕ),
+  R₁ + R₂ = E.rounds →
+    have W := E.n ^ (3 * 2 ^ R₂);
+    ∃ ψ,
+      (∀ (ω : E.Instance),
+          ((unif (CipherToDecoding.Block E.n)).pr fun P => CipherToDecoding.mon (2 ^ R₁) P ⬝ᵥ ψ ω = 1) = 1 / 2) ∧
+        ∀ (T : ℕ),
+          2 * T + 4 ≤ E.n →
+            ∃ M ≤ W * 2 ^ T,
+              ∃ feat,
+                Complexity.HasCirc feat (M * (3 * E.n)) ∧
+                  ∀ (ω : E.Instance),
+                    ∃ σ,
+                      hammingNorm σ ≤ W ∧
+                        ((unif (CipherToDecoding.Block E.n)).pr fun P =>
+                            CipherToDecoding.mon (2 ^ R₁) P ⬝ᵥ ψ ω ≠ feat (E.encrypt ω P) ⬝ᵥ σ) ≤
+                          ↑W / 2 ^ T
+'CipherToDecoding.known_pairs_can_be_distinguished' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.KnownPairsCanBeDistinguished : Prop :=
+∀ (y α β : ℝ) (E : CipherToDecoding.Family y),
+  0 < α →
+    α ≤ β →
+      β < 1 →
+        y < max α (2 * α + β - 1) →
+          ∀ᶠ (i : ℕ) in Filter.atTop,
+            let E_1 := E.member i;
+            ∃ D,
+              Complexity.HasCirc D (CipherToDecoding.subexp β E_1.n) ∧
+                (∀ (ω : E_1.Instance), ((E_1.knownPairs ω (CipherToDecoding.subexp α E_1.n)).pr fun x => D x = 1) = 1) ∧
+                  ((unif (E_1.Pairs (CipherToDecoding.subexp α E_1.n))).pr fun x => D x = 1) ≤ 1 / 100
+'CipherToDecoding.key_can_be_recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.KeyCanBeRecovered : Prop :=
+∀ (y γ δ : ℝ) (E : CipherToDecoding.Family y),
+  0 < y →
+    γ ∈ Set.Ioo (min y ((1 + y) / 3)) 1 →
+      0 < δ →
+        ∀ᶠ (i : ℕ) in Filter.atTop,
+          let E_1 := E.member i;
+          ¬Cryptography.Unpredictable (E_1.keyRecovery (unif E_1.Matrices) (CipherToDecoding.subexp γ E_1.n))
+              (CipherToDecoding.subexp γ E_1.n) (1 - δ)
+'CipherToDecoding.chosen_ciphertexts_distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.ChosenCiphertextsDistinguish : Prop :=
+∀ (y : ℝ) (E : CipherToDecoding.Family y),
+  y ∈ Set.Ioo 0 2 →
+    ∃ c,
+      ∀ᶠ (i : ℕ) in Filter.atTop,
+        let E_1 := E.member i;
+        ∃ q C D size,
+          Complexity.HasCirc D size ∧
+            ↑q + ↑size ≤ 2 ^ (c * ↑E_1.n ^ (y / 2) * Real.logb 2 ↑E_1.n) ∧
+              1 / 2 <
+                ((unif E_1.Instance).pr fun ω => D (Function.invFun (E_1.encrypt ω) ∘ C) = 1) -
+                  (unif (Equiv.Perm (CipherToDecoding.Block E_1.n))).pr fun π => D (⇑π ∘ C) = 1
+'CipherToDecoding.fixed_bit_cannot_be_interpolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.FixedBitCannotBeInterpolated : Prop :=
+∀ (y α β : ℝ) (E : CipherToDecoding.Family y),
+  α ∈ Set.Ioo 0 1 →
+    β ∈ Set.Ioo 0 1 →
+      α < y →
+        3 * α < 1 + y →
+          β < 1 + y - 2 * α →
+            ∀ᶠ (i : ℕ) in Filter.atTop,
+              have E := E.member i;
+              have q := 2 ^ ⌊↑E.n ^ α⌋₊;
+              ∀ (b : E.InnerBit)
+                (fromPlain fromCipher : (Fin q → CipherToDecoding.Block E.n) → List (CipherToDecoding.LinearModel q)),
+                E.FewModels β fromPlain → E.FewModels β fromCipher → b.prFitted fromPlain fromCipher ≤ 1 / 2 ^ ↑E.n ^ β
+'CipherToDecoding.encryption_is_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.EncryptionIsPermutation : Prop :=
+∀ (E : CipherToDecoding.Cipher) (ω : E.Instance), Function.Bijective (E.encrypt ω)
+'CipherToDecoding.cipher_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.CipherIsEfficient : Prop :=
+∀ (y : ℝ) (E : CipherToDecoding.Family y),
+  ∃ c,
+    ∀ (i : ℕ),
+      let E_1 := E.member i;
+      ∀ (L : (E.member i).Matrices),
+        Complexity.HasCirc
+            (fun x =>
+              match x with
+              | (K, P) => E_1.encrypt (K, L) P)
+            (E_1.n ^ c) ∧
+          Complexity.HasCirc
+            (fun x =>
+              match x with
+              | (K, C) => Function.invFun (E_1.encrypt (K, L)) C)
+            (E_1.n ^ c)
+'CipherToDecoding.simple_cipher_is_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.SimpleCipherIsFamily : Prop :=
+∃ E, E.member = CipherToDecoding.simpleCipher
+'CipherToDecoding.key_is_hidden_without_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.KeyIsHiddenWithoutPairs : Prop :=
+∀ (E : ℕ → CipherToDecoding.Cipher) (B : ℕ → ℕ),
+  CipherToDecoding.KeyRecoveryHard E (fun x => 0) B fun x => unif (E x).Matrices
+'CipherToDecoding.few_pairs_determine_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.FewPairsDetermineKey : Prop :=
+∀ (y : ℝ) (E : CipherToDecoding.Family y),
+  ∃ B,
+    ∀ (δ : ℝ),
+      0 < δ →
+        ∀ᶠ (i : ℕ) in Filter.atTop,
+          let E_1 := E.member i;
+          ¬Cryptography.Unpredictable (E_1.keyRecovery (unif E_1.Matrices) (E_1.n / 4)) (B E_1.n) (1 - δ)
+'CipherToDecoding.alekhnovich_decrypts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.AlekhnovichDecrypts : Prop :=
+∀ (n w : ℕ),
+  0 < w →
+    w ≤ 2 * n →
+      have E := CipherToDecoding.alekhnovichScheme n w;
+      ∀ keys ∈ E.gen.support, E.error keys 0 ≤ ↑w ^ 2 / (2 * ↑n) ∧ E.error keys 1 = 1 / 2
+'CipherToDecoding.fixed_bit_can_be_interpolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CipherToDecoding.FixedBitCanBeInterpolated : Prop :=
+∀ (y α β : ℝ) (E : CipherToDecoding.Family y),
+  α ∈ Set.Ioo 0 1 →
+    β ∈ Set.Ioo 0 1 →
+      α ≤ y →
+        1 + y - 2 * α < β →
+          ∀ᶠ (i : ℕ) in Filter.atTop,
+            have E := E.member i;
+            have q := 2 ^ ⌊↑E.n ^ α⌋₊;
+            ∃ b fromPlain fromCipher,
+              E.FewModels β fromPlain ∧ E.FewModels β fromCipher ∧ 1 / 3 ≤ b.prFitted fromPlain fromCipher

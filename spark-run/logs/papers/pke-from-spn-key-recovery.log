@@ -1,0 +1,200 @@
+# 2026-12-23T02:16:39Z  check.py pke-from-spn-key-recovery  JOBS=4
+OK RandomWiring.Definitions.Basic 4s
+OK RandomWiring.Algorithms.Majority 5s
+OK RandomWiring.Wiring.Rare 5s
+OK RandomWiring.Comparison.EvenPermutations 7s
+OK RandomWiring.Definitions.Admissible 5s
+OK RandomWiring.Definitions.Network 6s
+OK RandomWiring.Definitions.RandomMatrix 5s
+OK RandomWiring.Words 6s
+OK RandomWiring.ImaginaryFault.Candidates 6s
+OK RandomWiring.Network.Paths 5s
+OK RandomWiring.Codewords 5s
+OK RandomWiring.Depth 6s
+OK RandomWiring.Algorithms.Defs 5s
+OK RandomWiring.Wiring.Controls 5s
+OK RandomWiring.Comparison.Pairs 6s
+OK RandomWiring.Network.Locality 7s
+OK RandomWiring.Gadget.Defs 7s
+OK RandomWiring.Plaintexts.Colouring 8s
+OK RandomWiring.Comparison.SignClasses 9s
+OK RandomWiring.Plaintexts.Collisions 8s
+OK RandomWiring.Fault.Defs 6s
+OK RandomWiring.Comparison.OnePath 5s
+OK RandomWiring.Wiring.LazySampling 10s
+OK RandomWiring.Plaintexts.KeyWords 7s
+OK RandomWiring.Plaintexts.Steering 5s
+OK RandomWiring.Comparison.Nodes 7s
+OK RandomWiring.Plaintexts.Layout 5s
+OK RandomWiring.Wiring.Addresses 8s
+OK RandomWiring.Trees.Rules 10s
+OK RandomWiring.Network.Injection 6s
+OK RandomWiring.Comparison 6s
+OK RandomWiring.Wiring.Searches 7s
+OK RandomWiring.Trees 5s
+OK RandomWiring.Plaintexts.SecondFamily 7s
+OK RandomWiring.Fault.Geometry 7s
+OK RandomWiring.Wiring.Forests 7s
+OK RandomWiring.Wiring.DoublePath 7s
+OK RandomWiring.Plaintexts.FirstFamily 7s
+OK RandomWiring.Fault.Filling 7s
+OK RandomWiring.Wiring.Setting 8s
+OK RandomWiring.Algorithms.Solver 6s
+OK RandomWiring.Fault.Trail 5s
+OK RandomWiring.Plaintexts.Sizes 8s
+OK RandomWiring.Fault.Entry 5s
+OK RandomWiring.ImaginaryFault.Guessing 5s
+OK RandomWiring.Wiring.SideWires 7s
+OK RandomWiring.Plaintexts 4s
+OK RandomWiring.RandomMatrix.Cipher 8s
+OK RandomWiring.Fault.TwoRuns 8s
+OK RandomWiring.Algorithms.Parities 4s
+OK RandomWiring.Wiring.Injection 9s
+OK RandomWiring.ImaginaryFault 7s
+OK RandomWiring.Wiring.Outlines 8s
+OK RandomWiring.Wiring.Gadgets 7s
+OK RandomWiring.Wiring.Upward 7s
+OK RandomWiring.Fault.Collision 6s
+OK RandomWiring.Algorithms.Hashing 6s
+OK RandomWiring.RandomMatrix.Moves 14s
+OK RandomWiring.Algorithms.Predictor 8s
+OK RandomWiring.Fault.Universal 5s
+OK RandomWiring.Wiring.Covering 8s
+OK RandomWiring.Recovery.Circuits 5s
+OK RandomWiring.RandomMatrix.Combinations 3s
+OK RandomWiring.Wiring.SecondMoment 7s
+OK RandomWiring.Wiring.Parameters 8s
+OK RandomWiring.Algorithms.WithSolver 8s
+OK RandomWiring.Fault 7s
+OK RandomWiring.Obstruction.Levels 9s
+OK RandomWiring.RandomMatrix.ShortHints 5s
+OK RandomWiring.RandomMatrix.Tables 6s
+OK RandomWiring.Algorithms.WithPredictor 5s
+OK RandomWiring.Algorithms.PseudorandomFormulas 6s
+OK RandomWiring.Wiring 5s
+OK RandomWiring.Recovery 7s
+OK RandomWiring.Obstruction.Defs 4s
+OK RandomWiring.Obstruction.LargeBlocks 6s
+OK RandomWiring.RandomMatrix.Shares 9s
+OK RandomWiring.GoodNetworks 4s
+OK RandomWiring.Algorithms 5s
+OK RandomWiring.Scheme.Pads 4s
+OK RandomWiring.FiniteTest.Extendable 5s
+OK RandomWiring.Scheme.OneScheme 4s
+OK RandomWiring.Sanity.ChosenPlaintexts 4s
+OK RandomWiring.Obstruction.Ready 4s
+OK RandomWiring.RandomMatrix.Tournament 8s
+OK RandomWiring.Scheme.Translation 5s
+OK RandomWiring.RandomMatrix.LostShares 6s
+OK RandomWiring.Statements 5s
+OK RandomWiring.Asymptotics 5s
+OK RandomWiring.Scheme.Settings 3s
+OK RandomWiring.Hardness.Parameters 5s
+OK RandomWiring.Obstruction 4s
+OK RandomWiring.Sanity.Conditions 7s
+OK RandomWiring.FiniteTest.Criteria 7s
+OK RandomWiring.NetworkTheorem.Parameters 6s
+OK RandomWiring.RandomMatrix.Assumption 6s
+OK RandomWiring.Scheme.Assembly 6s
+OK RandomWiring.Obstruction.Heights 4s
+OK RandomWiring.FiniteTest 6s
+OK RandomWiring.RandomMatrix.KeyedFormula 6s
+OK RandomWiring.Sanity.HardKey 6s
+OK RandomWiring.Sanity.BlindGuess 6s
+OK RandomWiring.Sanity.LaterRounds 4s
+OK RandomWiring.Hardness 6s
+OK RandomWiring.Hardness.BlockLengths 3s
+OK RandomWiring.RandomMatrix.Hardness 6s
+OK RandomWiring.Sanity.Objects 4s
+OK RandomWiring.Scheme 4s
+OK RandomWiring.Sanity.MatrixCipher 5s
+OK RandomWiring.FiniteTest.SixteenWords 10s
+OK RandomWiring.Sanity.Depth 4s
+OK RandomWiring.NetworkTheorem 4s
+OK RandomWiring.RandomMatrix.Inversion 5s
+OK RandomWiring.Sanity 4s
+OK RandomWiring.RandomMatrix 3s
+OK RandomWiring.FiniteTest.Example 20s
+OK RandomWiring 3s
+built 1404 of 1404 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK RandomWiring.Definitions.Basic 3s
+OK RandomWiring.Definitions.Network 3s
+OK RandomWiring.Definitions.Admissible 4s
+OK RandomWiring.Definitions.RandomMatrix 5s
+OK RandomWiring.Statements 3s
+built 14 of 14 modules
+TRUSTED 5 files, 416 lines
+LIBRARY 9 files, 850 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS RandomWiring.headline : RandomWiring.Statements.Headline (24984 declarations replayed)
+PASS RandomWiring.encryption_from_key_recovery : RandomWiring.Statements.EncryptionFromKeyRecovery (0 declarations replayed)
+PASS RandomWiring.encryption_from_any_key_schedule : RandomWiring.Statements.EncryptionFromAnyKeySchedule (0 declarations replayed)
+PASS RandomWiring.finite_test : RandomWiring.Statements.FiniteTest (44 declarations replayed)
+PASS RandomWiring.examples_are_admissible : RandomWiring.Statements.ExamplesAreAdmissible (138 declarations replayed)
+PASS RandomWiring.encryption_from_random_matrix : RandomWiring.Statements.EncryptionFromRandomMatrix (363 declarations replayed)
+PASS RandomWiring.encryption_from_random_columns : RandomWiring.Statements.EncryptionFromRandomColumns (0 declarations replayed)
+PROOF-ONLY RandomWiring.FaultAttack.rarely_hard [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.pseudorandom_formulas [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.RandomMatrix.nonempty_keyedFormula [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.scheme_secure_unless_easy [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.trees_evaluate_formulas [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.double_path_compares [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.gadget_carries_faults [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.most_wirings_are_good [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.exists_plan [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.recovery_of_natural_property [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.recovery_of_solver [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.faultAttack_of_two_gadgets [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.faultAttack_of_one_gadget [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.exists_good_without_attack [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.noTallPair [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.noShortPair [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.noShortOne [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.no_natural_properties [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.not_both_easy [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.not_easy [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.RandomMatrix.inversion_movesDiffer (0 declarations replayed)
+PROOF-ONLY RandomWiring.RandomMatrix.broken_of_natural_property [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.RandomMatrix.Code.broken_of_searchSolver [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.RandomMatrix.hasSearchSolver [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.RandomMatrix.broken_of_solver [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.exists_words (3 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.hasDepth_iff_inDepth [27 declarations outside the trusted modules] (104 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.few_chosen_plaintexts (7 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_hard_without_rounds (2 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.blind_guess_fails (19 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.keyRecoveryHard_of_oneWay [6 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.oneWay_of_keyRecoveryHard [6 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.exists_keyRecoveryHard (59 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_hardAtExponent_of_one_lt (6 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.mem_support_invertibleMatrix (1 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.rounds_are_shallow_and_invertible (12 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.rounds_are_later_rounds (1 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_hidesKey_without_later_rounds (4 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.pr_blind_guess (2 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_quartets_of_linear (6 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_zeroSum_of_linear (1 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_movesDiffer_of_linear (1 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.naturalProperty_depth_zero (1 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_naturalProperty_of_deep (1 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.hidesKey_point_function (3 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_secure_of_plain (3 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.not_correct_of_rejecting (4 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.plainScheme_correct_not_secure [1 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.exists_gadget [41 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.faultAttack_without_rounds [7 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY RandomWiring.Sanity.nonempty_keyedFormula_table [2 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3941f60b550898bc passed

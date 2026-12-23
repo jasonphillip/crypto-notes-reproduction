@@ -1,0 +1,74 @@
+# lean exit status 0
+# theorems asked: 7
+'RandomWiring.headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomWiring.Statements.Headline : Prop :=
+∀ (F : Type) [inst : RandomWiring.Words F] (a : ℕ) (S : Equiv.Perm F) (M : Matrix (Fin a) (Fin a) F),
+  RandomWiring.Admissible S M →
+    RandomWiring.HardAtExponent S M (fun h => ⌈8 * Real.logb 2 ↑(RandomWiring.blockLength F a h)⌉₊) 0.51 →
+      Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'RandomWiring.encryption_from_key_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomWiring.Statements.EncryptionFromKeyRecovery : Prop :=
+∀ (F : Type) [inst : RandomWiring.Words F] (a : ℕ) (S : Equiv.Perm F) (M : Matrix (Fin a) (Fin a) F) (r : ℕ → ℕ)
+  (C s : ℝ),
+  RandomWiring.Admissible S M →
+    (∀ᶠ (h : ℕ) in Filter.atTop,
+        2 * RandomWiring.diffusion a h ≤ ↑(r h) ∧ ↑(r h) ≤ C * Real.logb 2 ↑(RandomWiring.blockLength F a h)) →
+      0 < s →
+        RandomWiring.HardAtExponent S M r s →
+          ∀ (β : ℝ),
+            ∃ E,
+              (∀ᶠ (t : ℕ) in Filter.atTop, E.Correct t (RandomWiring.quasiPoly β t)) ∧
+                (∃ᶠ (t : ℕ) in Filter.atTop, E.Secure t (RandomWiring.quasiPoly β t)) ∧
+                  (1 / 2 < s → ∀ᶠ (t : ℕ) in Filter.atTop, E.Secure t (RandomWiring.quasiPoly β t))
+'RandomWiring.encryption_from_any_key_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomWiring.Statements.EncryptionFromAnyKeySchedule : Prop :=
+∀ (F : Type) [inst : RandomWiring.Words F] (a : ℕ) (S : Equiv.Perm F) (M : Matrix (Fin a) (Fin a) F) (s ε : ℝ) (C₀ : ℕ),
+  RandomWiring.Admissible S M →
+    0 < s →
+      s < 1 →
+        0 < ε →
+          RandomWiring.HasPolynomialGaps {h | RandomWiring.SomeCipherIsHard S M s ε C₀ h} →
+            ∀ (β : ℝ),
+              1 ≤ β →
+                ∃ E C,
+                  ∀ᶠ (t : ℕ) in Filter.atTop,
+                    E.Correct t (RandomWiring.quasiPoly β t) ∧
+                      (¬E.Secure t (RandomWiring.quasiPoly β t) →
+                          ∀ (t' : ℕ),
+                            Real.logb 2 ↑t ^ C ≤ Real.logb 2 ↑t' →
+                              Real.logb 2 ↑t' ≤ 2 ^ √(Real.logb 2 ↑t) → E.Secure t' (RandomWiring.quasiPoly β t')) ∧
+                        (1 / 2 < s → E.Secure t (RandomWiring.quasiPoly β t))
+'RandomWiring.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomWiring.Statements.FiniteTest : Prop :=
+∀ (F : Type) [inst : RandomWiring.Words F] (a : ℕ) (S : Equiv.Perm F) (M : Matrix (Fin a) (Fin a) F),
+  3 ≤ a → RandomWiring.IsMDS M → RandomWiring.Planes S M → RandomWiring.ZeroSum S M → RandomWiring.Quartets S M
+'RandomWiring.examples_are_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomWiring.Statements.ExamplesAreAdmissible : Prop :=
+∃ F x x_1 S,
+  RandomWiring.width F = 4 ∧
+    x_1 ^ 4 + x_1 + 1 = 0 ∧
+      have word := fun digit => ∑ i, if digit.testBit ↑i = true then x_1 ^ ↑i else 0;
+      have Passes := fun S M => RandomWiring.Admissible S M ∧ RandomWiring.Planes S M ∧ RandomWiring.ZeroSum S M;
+      (∀ (d : Fin 16), S (word ↑d) = word (![1, 8, 6, 5, 15, 7, 10, 3, 4, 12, 2, 13, 11, 14, 9, 0] d)) ∧
+        Passes S (!![4, 8, 9; 5, 7, 4; 4, 7, 15].map word) ∧
+          Passes (Equiv.inv F) (!![1, 2, 10; 10, 1, 2; 2, 10, 1].map word)
+'RandomWiring.encryption_from_random_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomWiring.Statements.EncryptionFromRandomMatrix : Prop :=
+∀ (F : Type) [inst : RandomWiring.Words F] (G : (m : ℕ) → (Fin m → F) → Equiv.Perm (Fin m → F)) (c : ℕ) (s : ℝ),
+  3 ≤ RandomWiring.width F →
+    0 < s →
+      (∀ᶠ (m : ℕ) in Filter.atTop,
+          RandomWiring.Shallow (G m) c ∧
+            RandomWiring.EasyToInvert (G m) c ∧
+              RandomWiring.HidesKey (RandomWiring.matrixCipher (Equiv.inv F) (G m)) (RandomWiring.invertibleMatrix F m)
+                (unif (Fin m → F)) (RandomWiring.subexp s (m * RandomWiring.width F))) →
+        ∀ (β : ℝ), Cryptography.CCAEncryptionExists (Cryptography.AtSize (RandomWiring.quasiPoly β))
+'RandomWiring.encryption_from_random_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomWiring.Statements.EncryptionFromRandomColumns : Prop :=
+∀ (F : Type) [inst : RandomWiring.Words F] (S : Equiv.Perm F) (c : ℕ) (s ε : ℝ),
+  3 ≤ RandomWiring.width F →
+    RandomWiring.MovesDiffer S →
+      0 < s →
+        0 < ε →
+          RandomWiring.HasPolynomialGaps (RandomWiring.hardLengths S c s ε) →
+            ∀ (β : ℝ), Cryptography.CCAEncryptionExists (Cryptography.AtSize (RandomWiring.quasiPoly β))

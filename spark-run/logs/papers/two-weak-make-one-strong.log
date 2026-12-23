@@ -1,0 +1,260 @@
+# 2026-12-23T02:15:14Z  check.py two-weak-make-one-strong  JOBS=4
+OK TwoWeak.Definitions.Groups 3s
+OK Shared.Quantum.Circuits.Uniform 4s
+OK Shared.Algebra.Representations.Young.Defs 5s
+OK Shared.Algebra.Representations.Defs 6s
+OK TwoWeak.Definitions.Circuits 5s
+OK TwoWeak.Programs.Code 7s
+OK Shared.Algebra.Representations.Young.Diagrams 7s
+OK TwoWeak.Definitions.Families 6s
+OK Shared.Algebra.Representations.Basic 8s
+OK Shared.Algebra.Representations.Young.Tableaux 5s
+OK TwoWeak.Circuits.Qubits 6s
+OK Shared.Algebra.Representations.Young.Coxeter 5s
+OK Shared.Quantum.Definitions.Information 4s
+OK Shared.Algebra.Representations.ToRepresentation 7s
+OK TwoWeak.Circuits.Approximation 6s
+OK TwoWeak.Definitions.Statistical 4s
+OK Shared.Quantum.Mixed.TraceDistance 5s
+OK Shared.Algebra.Representations.Schur 6s
+OK AaronsonAmbainis.Definitions.ProductSpaces 5s
+OK TwoWeak.Programs.Runs 6s
+OK TwoWeak.Adaptive.Polynomials 3s
+OK Shared.Algebra.Representations.Young.OrthogonalForm 5s
+OK Shared.Algebra.Representations.Orthogonality 6s
+OK TwoWeak.Background.Mean 4s
+OK TwoWeak.Programs.Loops 5s
+OK AaronsonAmbainis.Statements.ProductSpaces 3s
+OK Shared.Quantum.Mixed.Purification 5s
+OK Shared.Algebra.Representations.Decomposition 4s
+OK TwoWeak.Programs.Computes 7s
+OK TwoWeak.Circuits.Access 4s
+OK Shared.Algebra.Representations.Plancherel 5s
+OK TwoWeak.Unitaries.Derivatives 6s
+OK Shared.Quantum.Mixed.Fidelity 4s
+OK Shared.Algebra.Representations.Young.SumOfSquares 4s
+OK TwoWeak.Adaptive.Equivariance 4s
+OK Shared.Algebra.Representations.Young.JucysMurphy 3s
+OK TwoWeak.Programs.Uncompute 4s
+OK AaronsonAmbainis.Determinant.Order 3s
+OK TwoWeak.Circuits.Tests 5s
+OK TwoWeak.Adaptive.Distinguishers 3s
+OK AaronsonAmbainis.Determinant.Matrix 7s
+OK TwoWeak.Adaptive.Purification 5s
+OK TwoWeak.Unitaries.Weights 6s
+OK TwoWeak.Background.Minimax 4s
+OK AaronsonAmbainis.Basics.Redrawing 4s
+OK AaronsonAmbainis.Determinant.InnerEdges 4s
+OK TwoWeak.Shuffle.Degree 3s
+OK AaronsonAmbainis.Determinant.Shortcuts 4s
+OK Shared.Algebra.Representations.Young.Specht 4s
+OK TwoWeak.Adaptive.Isometry 5s
+OK Shared.Algebra.Representations.Young.FirstRow 6s
+OK TwoWeak.Background.Haar 8s
+OK TwoWeak.Programs.Classical 6s
+OK TwoWeak.Uniform.Outcomes 3s
+OK TwoWeak.Shuffle.SwapOrNot 3s
+OK TwoWeak.Circuits.Substitution 7s
+OK AaronsonAmbainis.Concentration.Setting 6s
+OK TwoWeak.Background.Factors 3s
+OK AaronsonAmbainis.Determinant 5s
+OK AaronsonAmbainis.Concentration.OneLevel 4s
+OK TwoWeak.Unitaries.Poincare 9s
+OK TwoWeak.Uniform.Algorithms 10s
+OK TwoWeak.Shuffle.Spreading 10s
+OK TwoWeak.Circuits.Reversible 4s
+OK Shared.Algebra.Representations.Young.Tuples 6s
+OK Shared.Algebra.Representations.Young.Dimensions 4s
+OK TwoWeak.Programs.Simulates 7s
+OK TwoWeak.Adaptive.Hybrid 8s
+OK Shared.Algebra.Codes.BCH 7s
+OK AaronsonAmbainis.Certificates.Sensitivity 6s
+OK TwoWeak.Uniform.Sampling 6s
+OK AaronsonAmbainis.Basics.Degree 5s
+OK TwoWeak.Circuits.Wiring 5s
+OK TwoWeak.Circuits.Parallel 5s
+OK TwoWeak.Programs.Products 6s
+OK AaronsonAmbainis.Certificates.Switches 6s
+OK TwoWeak.Uniform.Coins 9s
+OK AaronsonAmbainis.Concentration.AllLevels 8s
+OK TwoWeak.Models.Universality 13s
+OK Shared.Algebra.Codes.Independence 6s
+OK Shared.Algebra.Representations.Young.LeastDimension 6s
+OK AaronsonAmbainis.Basics.Trees 5s
+OK TwoWeak.Circuits.Repetition 5s
+OK TwoWeak.Programs.Efficient 6s
+OK TwoWeak.Statements.Amplification 5s
+OK TwoWeak.Shuffle.WholeDeck 13s
+OK TwoWeak.Examples.Attacks 5s
+OK TwoWeak.Shuffle.Coins 6s
+OK TwoWeak.Cascade.Quasirandom 6s
+OK TwoWeak.Uniform.Gap 14s
+OK Shared.Probability.Duality.Caratheodory 7s
+OK TwoWeak.Adaptive.ManyFactors 7s
+OK TwoWeak.Examples.Signs 5s
+OK AaronsonAmbainis.Basics.Uniform 5s
+OK AaronsonAmbainis.Certificates 8s
+OK TwoWeak.Cascade.Dense 5s
+OK AaronsonAmbainis.Concentration.Variance 24s
+OK TwoWeak.Statements.Adaptive 6s
+OK TwoWeak.Cascade.Bound 5s
+OK AaronsonAmbainis.Statements.Introduction 4s
+OK AaronsonAmbainis.Statements.Conjecture 4s
+OK TwoWeak.Uniform.Distinguishers 5s
+OK TwoWeak.Models.UniformTests 6s
+OK TwoWeak.Shuffle.Simulation 8s
+OK TwoWeak.Background.Negligible 6s
+OK TwoWeak.Tightness.BadBlocks 5s
+OK TwoWeak.Product.Stability 8s
+OK TwoWeak.Background.Cubature 6s
+OK TwoWeak.Circuits.Ciphers 5s
+OK TwoWeak.Cascade.TwoFactors 7s
+OK TwoWeak.Cascade.HardCore 9s
+OK TwoWeak.Models.Unbounded 7s
+OK AaronsonAmbainis.InfluentialVariable 5s
+OK TwoWeak.Adaptive.Oracles 7s
+OK TwoWeak.Cascade.Mixing 7s
+OK TwoWeak.Programs.Constructions 4s
+OK TwoWeak.Statements.Concrete 6s
+OK TwoWeak.Examples.Decoherence 7s
+OK TwoWeak.Tightness.Spoiling 6s
+OK Shared.Quantum.Queries.Indicators 4s
+OK TwoWeak.Uniform.ClassicalQueries 6s
+OK TwoWeak.Adaptive.Compact 8s
+OK TwoWeak.Uniform.Estimable 6s
+OK TwoWeak.Circuits.UnitaryAccess 4s
+OK TwoWeak.Product.Scores 5s
+OK TwoWeak.Models.DiamondNorm 4s
+OK TwoWeak.Concentration.Symmetric 5s
+OK TwoWeak.Cascade.Concrete 7s
+OK TwoWeak.Programs.ClassicalFamilies 5s
+OK TwoWeak.Tightness.Whitening 6s
+OK TwoWeak.Adaptive.Finite 4s
+OK TwoWeak.Tightness.Unitaries 6s
+OK TwoWeak.Circuits.Asymptotics 5s
+OK TwoWeak.Statements 3s
+OK TwoWeak.Product.Uniform 5s
+OK TwoWeak.Concentration.Offsets 5s
+OK TwoWeak.Sanity 6s
+OK TwoWeak.Unitaries.Concentration 8s
+OK TwoWeak.Examples.Blocks 9s
+OK TwoWeak.Cascade.Asymptotic 4s
+OK TwoWeak.Product.NonUniform 4s
+OK TwoWeak.Cascade.Example 9s
+OK TwoWeak.Uniform.Offsets 3s
+OK TwoWeak.Circuits.Offsets 4s
+OK TwoWeak.Examples.FourierSampling 6s
+OK TwoWeak.Amplification 6s
+OK TwoWeak.Examples.OneTimePad 7s
+OK TwoWeak.Examples.SwapsZero 8s
+OK TwoWeak.Tightness.Plain 10s
+OK TwoWeak.Adaptive.Symmetry 5s
+OK TwoWeak.Product.Concrete 5s
+OK TwoWeak.Examples.StandardQueries 7s
+OK TwoWeak.Main 3s
+built 392 of 392 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 8s
+OK Shared.Probability.Measure.Definitions 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK TwoWeak.Definitions.Groups 4s
+OK Shared.Quantum.Definitions.States 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Quantum.Definitions.Mixed 3s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Quantum.Definitions.Queries 5s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Complexity.Definitions.Promise 3s
+OK Shared.Algebra.Representations.Defs 4s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK TwoWeak.Definitions.Statistical 4s
+OK TwoWeak.Definitions.Circuits 5s
+OK Shared.Quantum.Definitions.Degree 4s
+OK TwoWeak.Definitions.Families 4s
+OK TwoWeak.Statements.Concrete 4s
+OK TwoWeak.Statements.Adaptive 3s
+OK TwoWeak.Statements.Amplification 3s
+built 29 of 29 modules
+TRUSTED 7 files, 725 lines
+LIBRARY 22 files, 1922 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS TwoWeak.two_weak_permutations : TwoWeak.TwoWeakPermutations (633 declarations replayed)
+PASS TwoWeak.two_weak_functions : TwoWeak.TwoWeakFunctions (38 declarations replayed)
+PASS TwoWeak.two_weak_unitaries : TwoWeak.TwoWeakUnitaries (67 declarations replayed)
+PASS TwoWeak.two_weak_in_compact_groups : TwoWeak.TwoWeakInCompactGroups (0 declarations replayed)
+PASS TwoWeak.many_weak_factors : TwoWeak.ManyWeakFactors (63 declarations replayed)
+PASS TwoWeak.many_weak_permutations : TwoWeak.ManyWeakPermutations (2 declarations replayed)
+PASS TwoWeak.cascade_resists_standard_queries : TwoWeak.CascadeResistsStandardQueries (8 declarations replayed)
+PASS TwoWeak.non_adaptivity_is_a_symmetry : TwoWeak.NonAdaptivityIsASymmetry (26 declarations replayed)
+PASS TwoWeak.feedback_fails_the_test : TwoWeak.FeedbackFailsTheTest (3 declarations replayed)
+PASS TwoWeak.attacks_on_the_cascade_pass_the_test : TwoWeak.AttacksOnTheCascadePassTheTest (5 declarations replayed)
+PASS TwoWeak.classical_security_is_not_enough : TwoWeak.ClassicalSecurityIsNotEnough (258 declarations replayed)
+PASS TwoWeak.one_factor_is_not_enough : TwoWeak.OneFactorIsNotEnough (126 declarations replayed)
+PASS TwoWeak.standard_queries_are_not_enough : TwoWeak.StandardQueriesAreNotEnough (309 declarations replayed)
+PASS TwoWeak.in_place_queries_are_needed : TwoWeak.InPlaceQueriesAreNeeded (14 declarations replayed)
+PASS TwoWeak.product_of_unitaries : TwoWeak.ProductOfUnitaries (2541 declarations replayed)
+PASS TwoWeak.weak_unitaries_suffice : TwoWeak.WeakUnitariesSuffice (16 declarations replayed)
+PASS TwoWeak.whitened_xor : TwoWeak.WhitenedXor (359 declarations replayed)
+PASS TwoWeak.whitened_cascade : TwoWeak.WhitenedCascade (172 declarations replayed)
+PASS TwoWeak.plain_cascade : TwoWeak.PlainCascade (808 declarations replayed)
+PASS TwoWeak.advantages_multiply : TwoWeak.AdvantagesMultiply (2 declarations replayed)
+PASS TwoWeak.product_of_unitaries_is_tight : TwoWeak.ProductOfUnitariesIsTight (119 declarations replayed)
+PASS TwoWeak.whitened_xor_is_tight : TwoWeak.WhitenedXorIsTight (17 declarations replayed)
+PASS TwoWeak.whitened_cascade_is_tight : TwoWeak.WhitenedCascadeIsTight (9 declarations replayed)
+PASS TwoWeak.plain_cascade_is_tight : TwoWeak.PlainCascadeIsTight (41 declarations replayed)
+PASS TwoWeak.product_theorem : TwoWeak.ProductTheorem (4 declarations replayed)
+PASS TwoWeak.concentration_for_unitaries : TwoWeak.ConcentrationForUnitaries (0 declarations replayed)
+PASS TwoWeak.concrete_product_of_unitaries : TwoWeak.ConcreteProductOfUnitaries (2 declarations replayed)
+PASS TwoWeak.concentration_for_functions : TwoWeak.ConcentrationForFunctions (0 declarations replayed)
+PASS TwoWeak.concentration_for_permutations : TwoWeak.ConcentrationForPermutations (0 declarations replayed)
+PASS TwoWeak.concrete_plain_cascade : TwoWeak.ConcretePlainCascade (2 declarations replayed)
+PASS TwoWeak.statistical_plain_cascade : TwoWeak.StatisticalPlainCascade (70 declarations replayed)
+PASS TwoWeak.one_classical_query_attains_the_bound : TwoWeak.OneClassicalQueryAttainsTheBound (9 declarations replayed)
+PROOF-ONLY TwoWeak.exists_commonRegister [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.distance_call_le [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.Access.IsTest.wire [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.allowsWiring_functionGroupAccess [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.allowsWiring_permutationAccess [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.allowsWiring_unitaryAccess [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.Access.IsNearTest.exists_truncation [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.Shuffle.exists_mixing_directions [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.exists_foolsDegree [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY TwoWeak.Concentration.aaronson_ambainis [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.Concentration.sqrt_variance_le_of_symmetric (0 declarations replayed)
+PROOF-ONLY TwoWeak.Cascade.hard_core_lemma [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.Cascade.dense_product_mixes [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.haar_is_uniform (1 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.acceptance_is_integrable (3 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.acceptance_is_integrable_for_products (2 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.sum_is_xor (1 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.every_query_has_degree_one (4 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.error_is_diamond_norm [3 declarations outside the trusted modules] (89 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.classical_functions_are_efficient (3 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.classical_ciphers_are_efficient [1 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.bit_strings_are_keys (1 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.uniform_tests_are_nonUniform (1 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.classical_tests_are_uniform (1 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.adaptive_tests_are_uniform [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.unbounded_circuits_are_query_algorithms (1 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.weak_function_exists (5 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.parameters_exist (6 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.concrete_families_exist (2 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.concrete_functions_exist [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.concrete_unitaries_exist (3 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.unitary_designs_exist (6 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.structures_exist [11 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.identity_is_not_secure (4 declarations replayed)
+PROOF-ONLY TwoWeak.Sanity.trivial_families_fail [1 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 50ebf65a722e72e0 passed

@@ -1,0 +1,632 @@
+# 2026-12-23T02:11:00Z  check.py mapping-class-conjugacy-gi-equivalent  JOBS=4
+OK GraphIsomorphism.Definitions 2s
+OK MappingClasses.Definitions 3s
+OK GraphIsomorphism.Groups.PartialHom 3s
+OK MappingClasses.Words.Programs 4s
+OK MappingClasses.Words.Defs 3s
+OK MappingClasses.Words.Runs 3s
+OK MappingClasses.Circle.Tactic 4s
+OK MappingClasses.Compute.Promise 3s
+OK MappingClasses.Words.Cheap 3s
+OK MappingClasses.Circle.Defs 2s
+OK MappingClasses.TwistWords 2s
+OK MappingClasses.Words.Rounds 4s
+OK GraphIsomorphism.Classification 3s
+OK MappingClasses.Circle.Order 3s
+OK MappingClasses.Cover.Defs 2s
+OK MappingClasses.Circle.Translation 4s
+OK MappingClasses.Compute.Triangulations 3s
+OK MappingClasses.Cover.Farey 3s
+OK MappingClasses.Words.Recompression 4s
+OK MappingClasses.Arcs.Defs 2s
+OK GraphIsomorphism.Oracles.Definitions 3s
+OK MappingClasses.Words.Code 4s
+OK MappingClasses.Cover.Tree 4s
+OK MappingClasses.Curves.Defs 3s
+OK GraphIsomorphism.Groups.Definitions 3s
+OK MappingClasses.Closed.Pushing.Defs 3s
+OK MappingClasses.Words.Size 4s
+OK MappingClasses.Cover.Modular 4s
+OK GraphIsomorphism.Oracles.Attempts 3s
+OK MappingClasses.Words.Recursion 3s
+OK GraphIsomorphism.Groups.Sections 3s
+OK MappingClasses.Cover.Deck 4s
+OK MappingClasses.Cover.Weight 5s
+OK MappingClasses.Pieces.Defs 3s
+OK MappingClasses.Words.Transducers 3s
+OK MappingClasses.Cover.Loops 4s
+OK MappingClasses.Pieces.Collapse 3s
+OK MappingClasses.Tracing.Positions 4s
+OK MappingClasses.Words.Operations 5s
+OK MappingClasses.Cover.Lifts 4s
+OK MappingClasses.Tracing.Small 3s
+OK GraphIsomorphism.Oracles.Rules 4s
+OK MappingClasses.Words.Reduction 3s
+OK MappingClasses.Curves.Ladder 3s
+OK MappingClasses.Arcs.Basic 5s
+OK MappingClasses.Groups.Punctures 5s
+OK MappingClasses.Curves.Axes 5s
+OK MappingClasses.Compute.Spelling 6s
+OK MappingClasses.Groups.Holonomy 4s
+OK MappingClasses.Arcs.Crossings 5s
+OK MappingClasses.Cover.Recognition 4s
+OK MappingClasses.Groups.Domain 5s
+OK MappingClasses.Compute.CuspCode 7s
+OK MappingClasses.Curves.Stabilizer 4s
+OK MappingClasses.Arcs.Systems 6s
+OK MappingClasses.Groups.Stokes 4s
+OK MappingClasses.Curves.Systems 5s
+OK MappingClasses.Compute.Chords 7s
+OK MappingClasses.Groups.Degree 5s
+OK MappingClasses.Curves.Finite 4s
+OK MappingClasses.Closed.Pushing.Flags 7s
+OK MappingClasses.Arcs.Surgery 4s
+OK MappingClasses.Curves.PushOff 6s
+OK MappingClasses.Curves.Regions 7s
+OK MappingClasses.Groups.DehnNielsenBaer 8s
+OK MappingClasses.Arcs.Frames 6s
+OK MappingClasses.Compute.Transversal 3s
+OK MappingClasses.Curves.Beside 5s
+OK MappingClasses.Closed.Pushing.Circle 7s
+OK MappingClasses.Compute.Cusps 8s
+OK MappingClasses.Gluing.Twists 10s
+OK MappingClasses.Closed.Pushing.Chains 8s
+OK MappingClasses.Cover.CommonCover 10s
+OK MappingClasses.Compute.Sequences 7s
+OK MappingClasses.Compute.Presented 8s
+OK MappingClasses.Closed.Pushing.PushOffs 9s
+OK MappingClasses.Compute.Tables 9s
+OK MappingClasses.Compute.Searching 11s
+OK MappingClasses.Tracing.Rauzy 16s
+OK MappingClasses.Closed.Pushing.Slides 10s
+OK MappingClasses.Tracing.Sides 8s
+OK MappingClasses.Compute.LiftCode 10s
+OK MappingClasses.Closed.Pushing.Triangles 9s
+OK MappingClasses.Arcs.Coordinates 9s
+OK MappingClasses.Compute.ValidTables 11s
+OK MappingClasses.Tracing.Orbit 19s
+OK MappingClasses.Closed.Pushing.Birman 8s
+OK MappingClasses.Frames.Intervals 8s
+OK MappingClasses.Closed.Pushing.Facing 5s
+OK MappingClasses.Compute.Generators 8s
+OK MappingClasses.Closed.Pushing.Walls 5s
+OK MappingClasses.Tracing.Exchange 13s
+OK MappingClasses.Pieces.Region 6s
+OK MappingClasses.Closed.Pushing.Regions 8s
+OK GraphIsomorphism.Configurations.Definitions 4s
+OK MappingClasses.Compute.Lifts 11s
+OK GraphIsomorphism.Groups.Thickness 7s
+OK MappingClasses.Closed.Pushing.Tree 7s
+OK MappingClasses.Frames.Combing 7s
+OK MappingClasses.Returns.Layers 7s
+OK GraphIsomorphism.Configurations.Basic 10s
+OK MappingClasses.Pieces.Basic 6s
+OK GraphIsomorphism.Oracles.Loops 8s
+OK MappingClasses.Tracing.Follow 15s
+OK MappingClasses.Periodic.Moves.Dessin 5s
+OK GraphIsomorphism.Groups.Copies 8s
+OK GraphIsomorphism.Deduction.Cycles 9s
+OK MappingClasses.Tracing.Ends 6s
+OK MappingClasses.Tracing.Count 10s
+OK GraphIsomorphism.Configurations.Tuples 5s
+OK MappingClasses.Returns.Defs 5s
+OK MappingClasses.Periodic.Moves.Marks 7s
+OK MappingClasses.Tracing.Arcs 7s
+OK MappingClasses.Cover.Norm 7s
+OK MappingClasses.Closed.Pushing.Embedded 7s
+OK GraphIsomorphism.Configurations.Homogeneity 6s
+OK MappingClasses.Tracing.Strands 5s
+OK MappingClasses.Frames.Segments 6s
+OK GraphIsomorphism.Strings.Instances 8s
+OK MappingClasses.Returns.Crossings 8s
+OK MappingClasses.Frames.Order 8s
+OK MappingClasses.Pieces.Tight 5s
+OK GraphIsomorphism.Groups.CopiesSplit 7s
+OK GraphIsomorphism.Deduction.Parts 7s
+OK MappingClasses.Periodic.Darts 7s
+OK GraphIsomorphism.Configurations.Parts.Fisher 7s
+OK GraphIsomorphism.Deduction.Readable 6s
+OK MappingClasses.Periodic.Moves.Exchange 8s
+OK MappingClasses.Tracing.Classes 9s
+OK MappingClasses.Periodic.Moves.Basis 8s
+OK GraphIsomorphism.Strings.Basic 6s
+OK MappingClasses.Frames.Complete 7s
+OK GraphIsomorphism.Groups.Socle 8s
+OK GraphIsomorphism.Configurations.Base.Moments 8s
+OK MappingClasses.Returns.FirstCrossing 9s
+OK MappingClasses.Pieces.Existence 7s
+OK GraphIsomorphism.Deduction.Patterns 6s
+OK GraphIsomorphism.Deduction.Complement 9s
+OK GraphIsomorphism.Configurations.Base.RandomDigraph 5s
+OK GraphIsomorphism.Groups.Affine 9s
+OK MappingClasses.Circle.Rotation 5s
+OK GraphIsomorphism.Configurations.Parts.Exceptional 7s
+OK GraphIsomorphism.Deduction.Setting 6s
+OK MappingClasses.Periodic.Sides 5s
+OK MappingClasses.Leaf.Basins 7s
+OK MappingClasses.Closed.Pushing.Curves 5s
+OK MappingClasses.Tracing.Axes 8s
+OK MappingClasses.Periodic.Moves.Blocks 7s
+OK MappingClasses.Leaf.Wide 7s
+OK MappingClasses.Returns.Chain 5s
+OK GraphIsomorphism.Deduction.Update 7s
+OK MappingClasses.Periodic.Moves.Components 12s
+OK GraphIsomorphism.Groups.Chains 7s
+OK MappingClasses.Periodic.Defs 4s
+OK MappingClasses.Periodic.Polygons 5s
+OK MappingClasses.Frames.Retriangulate 6s
+OK GraphIsomorphism.Configurations.Base.Separation 10s
+OK MappingClasses.Closed.Realization.Defs 6s
+OK MappingClasses.Curves.Orbits 8s
+OK MappingClasses.Closed.Words.Routes 6s
+OK MappingClasses.Periodic.Moves.Orbifold 8s
+OK MappingClasses.Pieces.Curves 6s
+OK GraphIsomorphism.Configurations.Parts.Main 6s
+OK MappingClasses.Pieces.Cut 5s
+OK MappingClasses.Leaf.Stretches 5s
+OK GraphIsomorphism.Configurations.Base.Digraphs 10s
+OK MappingClasses.Periodic.Order 7s
+OK GraphIsomorphism.Deduction.Tools 6s
+OK MappingClasses.Returns.Spirals 5s
+OK GraphIsomorphism.Configurations.WeisfeilerLeman 7s
+OK GraphIsomorphism.Deduction.Trials 7s
+OK MappingClasses.Closed.Realization.Pictures.Cancellation 10s
+OK MappingClasses.Tracing.Curves 7s
+OK MappingClasses.Periodic.Orbifold 6s
+OK MappingClasses.Periodic.Realization 6s
+OK MappingClasses.Pieces.Restrict 5s
+OK GraphIsomorphism.Groups.Height 5s
+OK GraphIsomorphism.Configurations.Base.Main 7s
+OK MappingClasses.Periodic.Moves.Exploring 10s
+OK MappingClasses.Leaf.Axis 7s
+OK MappingClasses.Returns.Lowest 6s
+OK MappingClasses.Frames.Crossings 7s
+OK MappingClasses.Periodic.Counting.Sides 6s
+OK MappingClasses.Gluing.Atlas 6s
+OK GraphIsomorphism.Matching.Arrays 8s
+OK MappingClasses.Closed.Words.Rooms 6s
+OK MappingClasses.Pieces.ReturnMaps 7s
+OK GraphIsomorphism.Luks.Johnson 6s
+OK GraphIsomorphism.Groups.CameronGroups 6s
+OK GraphIsomorphism.Configurations.Computing 5s
+OK MappingClasses.Cover.Turns 4s
+OK MappingClasses.Growth.Monogon 8s
+OK GraphIsomorphism.Deduction.Calls 7s
+OK MappingClasses.Closed.Periodic.Defs 7s
+OK MappingClasses.Periodic.ConePoints 8s
+OK GraphIsomorphism.Configurations.Queries 5s
+OK MappingClasses.Tracing.FirstAxis 8s
+OK GraphIsomorphism.Luks.Partitions 5s
+OK MappingClasses.Returns.Positions 6s
+OK MappingClasses.Closed.Realization.Pictures.Faces 7s
+OK GraphIsomorphism.Deduction.SixPins 10s
+OK MappingClasses.Groups.Fan 12s
+OK MappingClasses.Periodic.Invariance 9s
+OK MappingClasses.Closed.Words.Strips 11s
+OK GraphIsomorphism.Matching.OnePart 8s
+OK GraphIsomorphism.Luks.Naming 11s
+OK MappingClasses.Periodic.Counting.Flow 7s
+OK MappingClasses.Closed.Periodic.Sliding 11s
+OK MappingClasses.Frames.Curves 9s
+OK MappingClasses.Leaf.NextBasin 9s
+OK MappingClasses.Statements 5s
+OK GraphIsomorphism.Matching.Setting 6s
+OK MappingClasses.Closed.Realization.Pictures.Quasimorphism 8s
+OK MappingClasses.Pieces.Untwisted 7s
+OK MappingClasses.Groups.Polygon 14s
+OK GraphIsomorphism.Deduction.Reading 8s
+OK MappingClasses.Gluing.Charts 14s
+OK MappingClasses.Closed.Words.Passages 8s
+OK GraphIsomorphism.Deduction.NormalIntersection 4s
+OK GraphIsomorphism.Luks.Nodes 8s
+OK MappingClasses.Periodic.Counting.Goals 10s
+OK MappingClasses.Growth.Sprout 6s
+OK MappingClasses.Closed.Realization.Presentations 10s
+OK MappingClasses.Returns.FirstOccurrences 6s
+OK MappingClasses.Returns.Bridges 8s
+OK MappingClasses.Cutting.Sieve 9s
+OK MappingClasses.Returns.LastShared 8s
+OK GraphIsomorphism.Deduction.Progress 9s
+OK MappingClasses.Leaf.Steady 7s
+OK GraphIsomorphism.Matching.StructuredPart 8s
+OK MappingClasses.Closed.Pieces.Systems 8s
+OK MappingClasses.Frames.Twists 13s
+OK GraphIsomorphism.Matching.MatchedParts 13s
+OK MappingClasses.Cutting.Gaps 7s
+OK GraphIsomorphism.Luks.Frames 7s
+OK MappingClasses.Closed.Realization.Pictures.Degree 8s
+OK GraphIsomorphism.Deduction.Meet 8s
+OK GraphIsomorphism.Deduction.Search 8s
+OK GraphIsomorphism.Groups.Blocks 14s
+OK GraphIsomorphism.Deduction.Relation 8s
+OK MappingClasses.Growth.Bounds 9s
+OK MappingClasses.Closed.Realization.Folded 12s
+OK MappingClasses.Pieces.Canonical 7s
+OK MappingClasses.Returns.Algorithms 14s
+OK MappingClasses.Closed.Periodic.Small 9s
+OK MappingClasses.Groups.Pants 8s
+OK MappingClasses.Periodic.Counting.Formula 5s
+OK MappingClasses.Closed.Singular.Basins 9s
+OK GraphIsomorphism.Luks.Forks 7s
+OK MappingClasses.Leaf.Walk 7s
+OK MappingClasses.Periodic.Rank 6s
+OK MappingClasses.Closed.Words.Normal 8s
+OK MappingClasses.Closed.Pushing.Bridge 5s
+OK GraphIsomorphism.Luks.Steps 5s
+OK MappingClasses.Cutting.Strips 11s
+OK MappingClasses.Periodic.Counting.Angle 9s
+OK MappingClasses.Returns.Ostrowski 5s
+OK MappingClasses.Cutting.Collapse 7s
+OK GraphIsomorphism.Groups.GiantTest 4s
+OK MappingClasses.Closed.Periodic.Branched.HalfTwists 8s
+OK GraphIsomorphism.Matching.Main 6s
+OK MappingClasses.Closed.Realization.Pictures.Drilling 11s
+OK MappingClasses.Closed.Words.Powers 7s
+OK MappingClasses.Cutting.Component 6s
+OK GraphIsomorphism.Deduction.Narrowing 6s
+OK MappingClasses.Growth.Grown 5s
+OK MappingClasses.Closed.Pieces.Rims 7s
+OK MappingClasses.Closed.Realization.Standard 6s
+OK GraphIsomorphism.Luks.Recognition 9s
+OK MappingClasses.Closed.Singular.Tiling 5s
+OK MappingClasses.Leaf.Survey 12s
+OK MappingClasses.Leaf.Marks 10s
+OK MappingClasses.Closed.Pieces.Canonical 9s
+OK MappingClasses.Closed.Periodic.Border 16s
+OK MappingClasses.Closed.Periodic.Branched.Filling 11s
+OK MappingClasses.Closed.Words.Product 20s
+OK GraphIsomorphism.Strings.Division 20s
+OK MappingClasses.Periodic.Punctures 10s
+OK MappingClasses.Cutting.Piece 13s
+OK MappingClasses.Growth.Search 12s
+OK GraphIsomorphism.Deduction.Main 6s
+OK MappingClasses.Cutting.Expand 6s
+OK MappingClasses.Closed.Singular.Thurston.Limits 7s
+OK MappingClasses.Closed.Words.Stock 7s
+OK MappingClasses.Periodic.Counting.Paths 9s
+OK GraphIsomorphism.Luks.Choice 5s
+OK GraphIsomorphism.Halving.LargeThreshold 6s
+OK MappingClasses.Leaf.Turning 4s
+OK MappingClasses.Closed.Words.Tame 9s
+OK MappingClasses.Leaf.Reducing 4s
+OK MappingClasses.Closed.Singular.Spinning 7s
+OK MappingClasses.Closed.Realization.Mirror 7s
+OK MappingClasses.Closed.Realization.Kneser 7s
+OK MappingClasses.Closed.Periodic.Branched.Cover 10s
+OK GraphIsomorphism.Groups.Gamma 7s
+OK MappingClasses.Closed.Periodic.Branched.Linking 7s
+OK MappingClasses.Growth.Algorithm 7s
+OK GraphIsomorphism.Halving.LargeBlocks 6s
+OK MappingClasses.Closed.Singular.Levels 5s
+OK MappingClasses.Closed.Pieces.Cut 4s
+OK MappingClasses.Cutting.Cut 9s
+OK MappingClasses.Leaf.Landmarks 7s
+OK MappingClasses.Periodic.Counting.Centres 10s
+OK MappingClasses.Closed.Singular.Thurston.CommonEnd 6s
+OK MappingClasses.Closed.Periodic.Boundary 5s
+OK GraphIsomorphism.Oracles.Recursion 5s
+OK GraphIsomorphism.Luks.OneNode 9s
+OK MappingClasses.Cutting.Search 5s
+OK MappingClasses.Closed.Pieces.Action 5s
+OK MappingClasses.Closed.Realization.FillIn 6s
+OK MappingClasses.Closed.Words.Straighten 9s
+OK MappingClasses.Closed.Words.Shades 4s
+OK GraphIsomorphism.Halving.LargeMerge 6s
+OK MappingClasses.Closed.Words.Rays 8s
+OK GraphIsomorphism.Groups.Tame 6s
+OK MappingClasses.Cutting.Restrict 7s
+OK MappingClasses.Closed.Singular.Sperner 6s
+OK MappingClasses.Periodic.Algorithm 5s
+OK MappingClasses.Growth.Main 6s
+OK MappingClasses.Closed.Periodic.Branched.Vertices 6s
+OK MappingClasses.Closed.Pieces.Existence 5s
+OK MappingClasses.Closed.Words.Tiles 7s
+OK MappingClasses.Closed.Pieces.Restrict 8s
+OK MappingClasses.Closed.Singular.Stabilization 5s
+OK MappingClasses.Closed.Realization.Model 8s
+OK MappingClasses.Closed.Periodic.Orbit 4s
+OK MappingClasses.Closed.Singular.Thurston.Gaps 7s
+OK MappingClasses.Periodic.Moves.Monodromy 6s
+OK MappingClasses.Closed.Realization.RegularCovers 4s
+OK GraphIsomorphism.Luks.Main 5s
+OK MappingClasses.Closed.Words.Minimal 5s
+OK MappingClasses.Cutting.Refine 4s
+OK MappingClasses.Closed.Singular.Thurston.Lamination 4s
+OK MappingClasses.Closed.Singular.Spun 5s
+OK GraphIsomorphism.Halving.LargeFormula 5s
+OK GraphIsomorphism.Luks.Sorting 7s
+OK MappingClasses.Closed.Singular.Thurston.Completion 5s
+OK MappingClasses.Curves.Length 3s
+OK MappingClasses.Closed.Realization.Covering 6s
+OK MappingClasses.Closed.Words.Views 7s
+OK MappingClasses.Closed.Periodic.Cut.Cells 3s
+OK MappingClasses.Closed.Periodic.Cut.WallOrder 3s
+OK MappingClasses.Gluing.Coefficient 5s
+OK MappingClasses.Closed.Singular.Powers 4s
+OK MappingClasses.Gluing.Seams 4s
+OK MappingClasses.Periodic.Moves.Comparison 8s
+OK MappingClasses.Closed.Realization.Systole.Flows 5s
+OK MappingClasses.Gluing.Turning 4s
+OK GraphIsomorphism.Luks.Matrices 5s
+OK GraphIsomorphism.Halving.Budget 4s
+OK MappingClasses.Cutting.Repeat 4s
+OK MappingClasses.Pieces.Dissection 4s
+OK MappingClasses.Closed.Realization.Systole.Tracks 4s
+OK GraphIsomorphism.Strings.Intersection 5s
+OK MappingClasses.Closed.Periodic.Cut.Centres 5s
+OK GraphIsomorphism.Halving.Large 4s
+OK MappingClasses.Cutting.Screws 4s
+OK MappingClasses.Closed.Periodic.Bicorns 5s
+OK GraphIsomorphism.Halving.Pairs 4s
+OK MappingClasses.Closed.Singular.Thurston.Main 4s
+OK MappingClasses.Closed.Realization.Systole.Shortest 4s
+OK MappingClasses.Closed.Realization.Descent.Quotient 6s
+OK MappingClasses.Closed.Realization.Descent.Folding 6s
+OK MappingClasses.Closed.Twists 4s
+OK MappingClasses.Closed.Periodic.Branched.Area 8s
+OK GraphIsomorphism.Halving.LargeFirst 7s
+OK MappingClasses.Periodic.Centres 6s
+OK MappingClasses.Pieces.Iterate 4s
+OK MappingClasses.Closed.Words.Crossings 4s
+OK MappingClasses.Closed.Words.Homotopy 4s
+OK MappingClasses.Gluing.Screws 4s
+OK MappingClasses.Closed.Realization.Amalgam.Roots 3s
+OK MappingClasses.Closed.Realization.Amalgam.Handles 4s
+OK MappingClasses.Cutting.Canonical 4s
+OK GraphIsomorphism.Halving.ThreeCases 4s
+OK MappingClasses.Periodic.Moves.Main 4s
+OK MappingClasses.Graphs.Diagram 4s
+OK MappingClasses.Gluing.Glue 6s
+OK MappingClasses.Graphs.Dials 3s
+OK MappingClasses.Closed.Periodic.Intersections 4s
+OK MappingClasses.Gluing.Betti 5s
+OK MappingClasses.Closed.Realization.Amalgam.Regions 5s
+OK MappingClasses.Closed.Periodic.Shorten.Probes 9s
+OK MappingClasses.Closed.Realization.Systole.HalfPlanes 4s
+OK MappingClasses.Gluing.Orbits 4s
+OK MappingClasses.Trees.Orbits 4s
+OK MappingClasses.Periodic.Classification 5s
+OK MappingClasses.Closed.Periodic.Walk 5s
+OK MappingClasses.Graphs.Iso 4s
+OK MappingClasses.Closed.Realization.Amalgam.Tree 3s
+OK MappingClasses.Closed.Periodic.Cut.System 4s
+OK MappingClasses.Groups.Dual 5s
+OK GraphIsomorphism.Halving.ThinCosets 4s
+OK MappingClasses.Closed.Realization.Systole.Completed 4s
+OK MappingClasses.Closed.Periodic.Shorten.Pinches 3s
+OK MappingClasses.Closed.Words.Britton 4s
+OK MappingClasses.Closed.Realization.Descent.Lifting 6s
+OK MappingClasses.Closed.Periodic.Calculus 7s
+OK MappingClasses.Gluing.Dissects 4s
+OK MappingClasses.Closed.Realization.Descent.Faithful 6s
+OK MappingClasses.Closed.Pieces.Glue 7s
+OK MappingClasses.Groups.Marking 5s
+OK MappingClasses.Gluing.Criterion 6s
+OK MappingClasses.Closed.Realization.Amalgam 5s
+OK MappingClasses.Closed.Periodic.Shorten.Central 4s
+OK GraphIsomorphism.Halving.Guesses 6s
+OK MappingClasses.Trees.Core 6s
+OK MappingClasses.Closed.Words.Before 9s
+OK GraphIsomorphism.Halving.Tables 5s
+OK MappingClasses.Closed.Periodic.Branched.Counting 6s
+OK MappingClasses.Closed.Pieces.FindRestriction 5s
+OK MappingClasses.Closed.Words.Colours 6s
+OK MappingClasses.Closed.Realization.SimpleAxis 4s
+OK MappingClasses.Closed.Realization.Descent 4s
+OK MappingClasses.Groups.Induced 4s
+OK MappingClasses.Closed.Pieces.Criterion 4s
+OK MappingClasses.Cutting.Dissect 6s
+OK MappingClasses.Closed.Periodic.Search 7s
+OK GraphIsomorphism.Halving.Recurrence 4s
+OK MappingClasses.Hardness.Tubes 5s
+OK MappingClasses.Closed.Words.Median 7s
+OK MappingClasses.Closed.Realization.Main 3s
+OK MappingClasses.Trees.Refinement 4s
+OK MappingClasses.Gluing.Recognize 6s
+OK MappingClasses.Graphs.Ends 4s
+OK MappingClasses.Closed.Pieces.Dissect 8s
+OK MappingClasses.Closed.Pieces.Periods 4s
+OK MappingClasses.Closed.Periodic.Shorten 4s
+OK MappingClasses.Closed.Periodic.Order 6s
+OK GraphIsomorphism.Algorithms 4s
+OK MappingClasses.Hardness.Homology 5s
+OK MappingClasses.Closed.Periodic.Cut.Count 5s
+OK MappingClasses.Closed.Pieces.FindCanonical 5s
+OK GraphIsomorphism.Degree.Layers 4s
+OK MappingClasses.Closed.Periodic.SameCentre 6s
+OK MappingClasses.Periodic.Identity 5s
+OK MappingClasses.Closed.Singular.Search 6s
+OK MappingClasses.Closed.Periodic.Rotations 7s
+OK MappingClasses.Closed.Periodic.FewCrossings 6s
+OK MappingClasses.Closed.Singular.Reducible 6s
+OK MappingClasses.Hardness.Reorder 7s
+OK MappingClasses.Closed.Periodic.Periodicity 7s
+OK MappingClasses.Trees.Outward 7s
+OK MappingClasses.Hardness.Twists 6s
+OK MappingClasses.Hardness.Matrix 6s
+OK MappingClasses.Graphs.Leaves 7s
+OK MappingClasses.Examples.Ends 7s
+OK MappingClasses.Examples.Sphere 10s
+OK MappingClasses.Hardness.Words 8s
+OK MappingClasses.Closed.Periodic.Classification 6s
+OK MappingClasses.Hardness.Graphs 5s
+OK GraphIsomorphism.InputOutput 7s
+OK MappingClasses.Hardness.Classes 6s
+OK MappingClasses.Graphs.Union 7s
+OK MappingClasses.Closed.Periodic.Reducible 5s
+OK MappingClasses.Trees.Search 6s
+OK GraphIsomorphism.Degree.Algorithm 7s
+OK MappingClasses.Hardness.Reduction 5s
+OK MappingClasses.Closed.Singular.Main 6s
+OK MappingClasses.Graphs.Structures 8s
+OK GraphIsomorphism.Statements 4s
+OK GraphIsomorphism.Codes 5s
+OK MappingClasses.Curves.Punctured 6s
+OK GraphIsomorphism.Reductions 5s
+OK MappingClasses.Closed.Periodic.Main 7s
+OK MappingClasses.Graphs.OfDissections 8s
+OK MappingClasses.Sanity.Surfaces 7s
+OK MappingClasses.Cutting.Main 5s
+OK MappingClasses.Trees.Guess 7s
+OK MappingClasses.Closed.Pieces.Main 5s
+OK MappingClasses.Hardness.Weight 7s
+OK GraphIsomorphism.Main 6s
+OK MappingClasses.Graphs.Colourings 6s
+OK MappingClasses.Gluing.Main 6s
+OK MappingClasses.Closed.Conjugates 5s
+OK MappingClasses.Groups.MarkingTime 8s
+OK MappingClasses.Examples.Stretch 8s
+OK MappingClasses.Sanity.Group 6s
+OK MappingClasses.Examples.FourTubes 8s
+OK MappingClasses.Examples.Multitwists 6s
+OK MappingClasses.Comparison 6s
+OK MappingClasses.Sanity.Nielsen 7s
+OK MappingClasses.Closed.Singular.Coordinates 6s
+OK MappingClasses.Sanity.Unimodular 6s
+OK MappingClasses.Graphs.Quasipolynomial 5s
+OK MappingClasses.Hardness.Main 7s
+OK MappingClasses.Sanity.Splitting 6s
+OK MappingClasses.Growth.Coordinates 4s
+OK MappingClasses.Examples.RigidPieces 4s
+OK MappingClasses.Trees.Main 4s
+OK MappingClasses.Sanity.Closed 7s
+OK MappingClasses.Graphs.Main 4s
+OK MappingClasses.Sanity.Homology 4s
+OK MappingClasses.Sanity.Irreducible 5s
+OK MappingClasses.Sanity.Coordinates 4s
+OK MappingClasses.Main 4s
+OK MappingClasses.Sanity.Torus 8s
+OK MappingClasses.Examples.TwoGluings 6s
+OK MappingClasses.Examples.Tubes 5s
+OK MappingClasses.Sanity.Languages 4s
+OK MappingClasses.Sanity.PseudoAnosov 10s
+OK MappingClasses.Sanity.Twists 5s
+OK MappingClasses.Sanity.Moebius 7s
+OK MappingClasses.Periodic 3s
+OK MappingClasses.Closed.Singular.Thurston 4s
+OK MappingClasses.Sanity 4s
+OK MappingClasses.Closed.Periodic 6s
+OK MappingClasses.Closed.Singular 3s
+OK MappingClasses.Closed.Words 5s
+OK MappingClasses.Compute 3s
+OK MappingClasses.Closed.Realization 3s
+OK MappingClasses.Words 5s
+OK MappingClasses.Tracing 4s
+OK MappingClasses.Leaf 5s
+OK MappingClasses.Returns 5s
+OK MappingClasses.Closed.Pieces 4s
+OK MappingClasses.Pieces 4s
+OK MappingClasses.Groups 3s
+OK MappingClasses.Closed.Pushing 4s
+OK MappingClasses.Cover 4s
+OK MappingClasses.Cutting 4s
+OK MappingClasses.Gluing 3s
+OK MappingClasses.Curves 4s
+OK MappingClasses.Hardness 3s
+OK MappingClasses.Frames 3s
+OK MappingClasses.Growth 4s
+OK MappingClasses.Graphs 3s
+OK MappingClasses.Trees 3s
+OK MappingClasses.Arcs 4s
+OK MappingClasses.Circle 3s
+OK MappingClasses.Examples 3s
+OK MappingClasses.Guide 3s
+built 668 of 668 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Groups.Defs 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Algebra.Codes.Defs 4s
+OK MappingClasses.Definitions 3s
+OK GraphIsomorphism.Definitions 3s
+OK MappingClasses.TwistWords 3s
+OK GraphIsomorphism.Classification 3s
+OK MappingClasses.Statements 3s
+built 11 of 11 modules
+TRUSTED 5 files, 513 lines
+LIBRARY 6 files, 539 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS MappingClasses.equivalent_to_graph_isomorphism : MappingClasses.EquivalentToGraphIsomorphism (13306 declarations replayed)
+PASS MappingClasses.bounded_genus : MappingClasses.BoundedGenus (611 declarations replayed)
+PASS MappingClasses.periodic_or_pseudoAnosov : MappingClasses.PeriodicOrPseudoAnosov (5 declarations replayed)
+PASS MappingClasses.quasipolynomial : MappingClasses.Quasipolynomial (3020 declarations replayed)
+PASS MappingClasses.words_to_coordinates : MappingClasses.WordsToCoordinates (1 declarations replayed)
+PASS MappingClasses.products_to_coordinates : MappingClasses.ProductsToCoordinates (5 declarations replayed)
+PASS MappingClasses.hard_for_words : MappingClasses.HardForWords (1 declarations replayed)
+PASS MappingClasses.closed_surfaces : MappingClasses.ClosedSurfaces (31 declarations replayed)
+PASS MappingClasses.punctured_surfaces : MappingClasses.PuncturedSurfaces (7 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.range_moebius [2 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.deck_le_range_moebius [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.dehn_nielsen_baer [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.classification_of_surfaces (6 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.fundamental_group [2 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.euler_formula (2 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.standard_presentation [20 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.exists_triangulation (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.pair_of_pants [3 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.not_isCurve_pillow [2 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.exists_figure_eight [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.conjugate_iff_isConj [4 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.isPeriodic_iff_isOfFinOrder [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.birman_exact_sequence [5 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.exists_push [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.fundamental_group_closed [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.dehn_nielsen [3 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.mod_closed [7 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.torus_type [52 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.mod_torus [55 declarations outside the trusted modules] (128 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.braid_relation [57 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.exists_not_conjugate_inv [52 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.exists_isCurve (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.exists_twist (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.crs_twist (3 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.crs_eq_empty_iff (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.exists_isPseudoAnosov (39 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.finite_crossings (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.finite_axes (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.isotopic_of_input_eq (3 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.input_eq_iff (1 declarations replayed)
+PROOF-ONLY MappingClasses.classCode_eq_iff (0 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.eq_of_systemCode_eq (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.polyDecidable_input (3 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.karp_equivalent [4 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.words_reduce_to_graph_isomorphism (1 declarations replayed)
+PROOF-ONLY MappingClasses.Sanity.polyTime_of_genus_le (1 declarations replayed)
+PROOF-ONLY Complexity.polyTime_iff_tm2 (106 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.tori_and_tubes [54 declarations outside the trusted modules] (65 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.exists_cut_into_tori [48 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.exists_twisted_tori [53 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.covers_stretch [33 declarations outside the trusted modules] (84 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.endOf_stretch [33 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.isPseudoAnosov_stretch [32 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.symmetry_is_even [35 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.same_labelled_graph [42 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY MappingClasses.Examples.two_gluings [112 declarations outside the trusted modules] (79 declarations replayed)
+PROOF-ONLY MappingClasses.exists_traceClass [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.ptime_codeOfClass [88 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.IsLift.codeOfClass_eq [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.exists_conjugates_iff_of_isPeriodic [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.canFind_invariants [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.canFind_rotationType [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.canFind_twistsBy [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.exists_conjugates_iff_matches [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.exists_closedConjugates_iff_matches [93 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.exists_pow_of_pairwise (0 declarations replayed)
+PROOF-ONLY MappingClasses.canFind_graphs [89 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.exists_timesPoly_test [88 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.canFind_closedDissects [139 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.canFind_closedDissection [151 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.Lines.HasPeriod.crossesAtMost_shortCurve [118 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.Lines.ptime_shortCurve [144 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.canFind_closedInvariants [87 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.Triangulation.isReduction_crs [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.Triangulation.crs_eq_empty_iff [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.Triangulation.IsPeriodic.nonempty_cellulation [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.Triangulation.ClosedPeriodic.nonempty_cover [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MappingClasses.exists_closedConjugates_iff_of_periodic [32 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main b30a4e4b6fae9cec passed

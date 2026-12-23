@@ -1,0 +1,270 @@
+# 2026-12-23T02:18:03Z  check.py shift-conjugacy-decidable  JOBS=4
+OK ShiftConjugacy.Obstruction.Numbering 4s
+OK ShiftConjugacy.Definitions 5s
+OK ShiftConjugacy.Arithmetic.NormedLattices 6s
+OK ShiftConjugacy.Background.PowerSeries 7s
+OK ShiftConjugacy.Arithmetic.Pigeonhole 5s
+OK ShiftConjugacy.Periods.LeastPeriods 5s
+OK ShiftConjugacy.ObstructionGroup 5s
+OK ShiftConjugacy.Background.Norm 7s
+OK ShiftConjugacy.Obstruction.Necklaces 5s
+OK ShiftConjugacy.Equivalences 8s
+OK ShiftConjugacy.EdgeShifts 6s
+OK ShiftConjugacy.Obstruction.Readings 6s
+OK ShiftConjugacy.Periods.ClosedPaths 6s
+OK ShiftConjugacy.Background.Letters 9s
+OK ShiftConjugacy.Obstruction.RowSpans 6s
+OK ShiftConjugacy.Obstruction.Graphs 5s
+OK ShiftConjugacy.PolynomialGraphs.Presentations 5s
+OK ShiftConjugacy.Obstruction.Involutions 7s
+OK ShiftConjugacy.Obstruction.Swap 5s
+OK ShiftConjugacy.Words.RelativeGroups.Shears 11s
+OK ShiftConjugacy.PolynomialGraphs.IsolatedVertices 6s
+OK ShiftConjugacy.Obstruction.Wagoner 8s
+OK ShiftConjugacy.Obstruction.Recodings 5s
+OK ShiftConjugacy.PolynomialGraphs.Markings 7s
+OK ShiftConjugacy.Words.RelativeGroups.Quotients 5s
+OK ShiftConjugacy.Words.Sequences 8s
+OK ShiftConjugacy.Obstruction.Regrouping 5s
+OK ShiftConjugacy.Words.Weights 4s
+OK ShiftConjugacy.PolynomialGraphs.Chains 6s
+OK ShiftConjugacy.PolynomialGraphs.IntegerMatrices 6s
+OK ShiftConjugacy.Obstruction.PositiveSteps 5s
+OK ShiftConjugacy.NegativeCoefficients.Hubs.Bordered 5s
+OK ShiftConjugacy.Words.Rounding.SmallWords 7s
+OK ShiftConjugacy.Periods 7s
+OK ShiftConjugacy.Obstruction.Periodicity 6s
+OK ShiftConjugacy.NegativeCoefficients.Hubs.Operations 6s
+OK ShiftConjugacy.NegativeCoefficients.SafeSteps 6s
+OK ShiftConjugacy.Words.RelativeGroups.Commutation 6s
+OK ShiftConjugacy.Obstruction.SignedSteps 6s
+OK ShiftConjugacy.PolynomialGraphs.WithoutPositivity 5s
+OK ShiftConjugacy.PolynomialGraphs.Moves.MatrixClasses 5s
+OK ShiftConjugacy.NegativeCoefficients.Hubs.RichHubs 8s
+OK ShiftConjugacy.Winding.Locality 6s
+OK ShiftConjugacy.PolynomialGraphs.Moves.Recodings 6s
+OK ShiftConjugacy.Words.Rounding.Contraction 5s
+OK ShiftConjugacy.CommonLimit.Walk.Cutting 9s
+OK ShiftConjugacy.Obstruction 4s
+OK ShiftConjugacy.Arithmetic.Weighted 9s
+OK ShiftConjugacy.PolynomialGraphs.PeriodicPoints 8s
+OK ShiftConjugacy.Words.RelativeGroups.Symbols 5s
+OK ShiftConjugacy.PolynomialGraphs.Linearization 4s
+OK ShiftConjugacy.NegativeCoefficients.Doubling 7s
+OK ShiftConjugacy.Words.Rounding.RealMatrices 6s
+OK ShiftConjugacy.PolynomialGraphs.Moves.UnitEdges 7s
+OK ShiftConjugacy.CommonLimit.Walk.DiagonalForm 4s
+OK ShiftConjugacy.Winding.Triangular 7s
+OK ShiftConjugacy.Words.Rotations 6s
+OK ShiftConjugacy.Winding.Companion 5s
+OK ShiftConjugacy.Arithmetic.Minima 5s
+OK ShiftConjugacy.NegativeCoefficients.Room 6s
+OK ShiftConjugacy.Arithmetic.Patterns 3s
+OK ShiftConjugacy.Words.Rounding.Grid 6s
+OK ShiftConjugacy.PolynomialGraphs.Moves.Invariance 6s
+OK ShiftConjugacy.DimensionModules.Vectors 4s
+OK ShiftConjugacy.Arithmetic.Nilpotent 3s
+OK ShiftConjugacy.CommonLimit.Walk.ShortOrbits 4s
+OK ShiftConjugacy.Words.RelativeGroups.OneLevel 12s
+OK ShiftConjugacy.CommonLimit.FirstHub 9s
+OK ShiftConjugacy.CommonLimit.MatchedHubs.Matched 5s
+OK ShiftConjugacy.Arithmetic.SmallSolutions 4s
+OK ShiftConjugacy.PolynomialGraphs.PositiveCone 5s
+OK ShiftConjugacy.Arithmetic.Reduced 5s
+OK ShiftConjugacy.ClosedWords.Openness 5s
+OK ShiftConjugacy.Winding.Multiplication 6s
+OK ShiftConjugacy.CommonLimit.MatchedHubs.Vectors 3s
+OK ShiftConjugacy.NegativeCoefficients.Class.WellDefined 8s
+OK ShiftConjugacy.CommonLimit.MatchedHubs.NewHub 5s
+OK ShiftConjugacy.DimensionModules 4s
+OK ShiftConjugacy.Winding.Cycles 4s
+OK ShiftConjugacy.PolynomialGraphs.Moves.Steps 3s
+OK ShiftConjugacy.Words 5s
+OK ShiftConjugacy.ClosedWords.Preserving 3s
+OK ShiftConjugacy.Arithmetic.Radical 7s
+OK ShiftConjugacy.CommonLimit.Walk.SingleLoops 5s
+OK ShiftConjugacy.Arithmetic.Casimir 4s
+OK ShiftConjugacy.Reducible.Triangular 7s
+OK ShiftConjugacy.Winding.Words 4s
+OK ShiftConjugacy.Reducible.Blocks 6s
+OK ShiftConjugacy.CommonLimit.Walk.Meeting 4s
+OK ShiftConjugacy.ClosedWords 4s
+OK ShiftConjugacy.PolynomialGraphs 6s
+OK ShiftConjugacy.CommonLimit.MatchedHubs.LongPaths 9s
+OK ShiftConjugacy.CommonLimit.Radius 6s
+OK ShiftConjugacy.Winding.Loops 6s
+OK ShiftConjugacy.Williams.Rays 6s
+OK ShiftConjugacy.Arithmetic.RegularRepresentation 7s
+OK ShiftConjugacy.NegativeCoefficients.Class.OnGraphs 5s
+OK ShiftConjugacy.Arithmetic.Paths 6s
+OK ShiftConjugacy.Reducible.Lowering 5s
+OK ShiftConjugacy.NegativeCoefficients.Class.SafeLetters 5s
+OK ShiftConjugacy.Signs.Decay 7s
+OK ShiftConjugacy.Arithmetic.Neighbours 3s
+OK ShiftConjugacy.Arithmetic.Shapes 3s
+OK ShiftConjugacy.CommonLimit 4s
+OK ShiftConjugacy.Arithmetic.FiniteIndex 4s
+OK ShiftConjugacy.Reduction.Stabilizer 5s
+OK ShiftConjugacy.Williams.MarkovCodings 4s
+OK ShiftConjugacy.Winding.Transfer 7s
+OK ShiftConjugacy.Arithmetic.SmallBasis 4s
+OK ShiftConjugacy.Winding.UnitEdges 3s
+OK ShiftConjugacy.Arithmetic.Semisimple 4s
+OK ShiftConjugacy.Reducible.Towers 6s
+OK ShiftConjugacy.NegativeCoefficients 4s
+OK ShiftConjugacy.Williams.EssentialVertices 3s
+OK Shared.Complexity.Classes.RecognizedNumbers 3s
+OK ShiftConjugacy.Signs.Definitions 3s
+OK ShiftConjugacy.Arithmetic.Lifts 4s
+OK ShiftConjugacy.Obstruction.Enumeration 4s
+OK ShiftConjugacy.Winding 5s
+OK ShiftConjugacy.Reducible.Partners 4s
+OK ShiftConjugacy.Reduction.RelatedHubs 5s
+OK ShiftConjugacy.Signs.Primitive 4s
+OK Shared.Complexity.Computability.PartrecTypes 4s
+OK ShiftConjugacy.Reducible.Cycles 3s
+OK Shared.Complexity.Computability.Search 3s
+OK ShiftConjugacy.Reducible.TwoBlocks 3s
+OK ShiftConjugacy.Williams.EdgeCodings 5s
+OK ShiftConjugacy.Arithmetic.ModuloRadical 5s
+OK ShiftConjugacy.Williams.Step 4s
+OK ShiftConjugacy.Completeness.ResidueMaps 3s
+OK ShiftConjugacy.Arithmetic.SmallLifts 6s
+OK ShiftConjugacy.Obstruction.ModTwo 13s
+OK ShiftConjugacy.Reduction 3s
+OK ShiftConjugacy.Obstruction.Polynomial 4s
+OK ShiftConjugacy.Completeness.Unwinding 3s
+OK ShiftConjugacy.Signs.Pieces 3s
+OK ShiftConjugacy.Algorithm.Semidecidable 3s
+OK ShiftConjugacy.Completeness.Residues 4s
+OK ShiftConjugacy.Completeness.NearIdentity 3s
+OK ShiftConjugacy.Williams.NumberedSteps 3s
+OK ShiftConjugacy.Obstruction.Computation 4s
+OK ShiftConjugacy.Reducible.JointGraph 3s
+OK ShiftConjugacy.Williams 3s
+OK ShiftConjugacy.Invariants 3s
+OK ShiftConjugacy.Completeness 3s
+OK ShiftConjugacy.Arithmetic.Orders 4s
+OK ShiftConjugacy.Algorithm.ListsOfSteps 4s
+OK ShiftConjugacy.Signs 3s
+OK ShiftConjugacy.NamedClass.StepNumbers 5s
+OK ShiftConjugacy.Reducible 3s
+OK ShiftConjugacy.Periods.Determinant 6s
+OK ShiftConjugacy.Arithmetic.BlockMatrices 6s
+OK ShiftConjugacy.SmallConjugacies.Obstructed 2s
+OK ShiftConjugacy.Statements 3s
+OK ShiftConjugacy.Corollaries.FirstReturns 3s
+OK ShiftConjugacy.SmallConjugacies.Patterns 4s
+OK ShiftConjugacy.SmallConjugacies.OnePiece 3s
+OK ShiftConjugacy.Algorithm.ComputingClasses 3s
+OK ShiftConjugacy.SmallConjugacies.AllPieces 3s
+OK ShiftConjugacy.Corollaries.FullShift 3s
+OK ShiftConjugacy.Arithmetic.Bounds 3s
+OK ShiftConjugacy.SmallConjugacies.FiniteIndex 3s
+OK ShiftConjugacy.Criterion 3s
+OK ShiftConjugacy.Arithmetic 2s
+OK ShiftConjugacy.Corollaries 5s
+OK ShiftConjugacy.SmallConjugacies.Bounds 3s
+OK ShiftConjugacy.NamedClass 4s
+OK ShiftConjugacy.Algorithm.NonzeroClass 4s
+OK ShiftConjugacy.SmallConjugacies 4s
+OK ShiftConjugacy.Completeness.ClosedWordResidues 3s
+OK ShiftConjugacy.Subshifts 5s
+OK ShiftConjugacy.Obstruction.KimRoush 9s
+OK ShiftConjugacy.Algorithm.ForbiddenWords 5s
+OK ShiftConjugacy.Algorithm 6s
+OK ShiftConjugacy.Periods.ProductFormula 4s
+OK ShiftConjugacy.FinitelyManyClasses 2s
+OK ShiftConjugacy.Examples 4s
+OK ShiftConjugacy.Main 2s
+built 242 of 242 modules
+OK Shared.Complexity.Definitions.Partrec 2s
+OK ShiftConjugacy.Definitions 2s
+OK ShiftConjugacy.Invariants 2s
+OK ShiftConjugacy.Statements 2s
+built 4 of 4 modules
+TRUSTED 3 files, 393 lines
+LIBRARY 1 files, 45 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS ShiftConjugacy.conjugacy_decidable : ShiftConjugacy.ConjugacyDecidable (5239 declarations replayed)
+PASS ShiftConjugacy.conjugacy_decidable_from_words : ShiftConjugacy.ConjugacyDecidableFromWords (29 declarations replayed)
+PASS ShiftConjugacy.all_periods : ShiftConjugacy.AllPeriods (28 declarations replayed)
+PASS ShiftConjugacy.full_shift : ShiftConjugacy.FullShift (70 declarations replayed)
+PASS ShiftConjugacy.two_by_two_or_positive : ShiftConjugacy.TwoByTwoOrPositive (14 declarations replayed)
+PASS ShiftConjugacy.baker_pairs : ShiftConjugacy.BakerPairs (5 declarations replayed)
+PASS ShiftConjugacy.product_formula : ShiftConjugacy.ProductFormula (18 declarations replayed)
+PASS ShiftConjugacy.obstruction_group_finite : ShiftConjugacy.ObstructionGroupFinite (5 declarations replayed)
+PASS ShiftConjugacy.orbit_counts_invariant : ShiftConjugacy.OrbitCountsInvariant (21 declarations replayed)
+PASS ShiftConjugacy.criterion : ShiftConjugacy.Criterion (174 declarations replayed)
+PASS ShiftConjugacy.finite_index : ShiftConjugacy.FiniteIndex (27 declarations replayed)
+PASS ShiftConjugacy.finitely_many_classes : ShiftConjugacy.FinitelyManyClasses (5 declarations replayed)
+PASS ShiftConjugacy.kim_roush_bit : ShiftConjugacy.KimRoushBit (68 declarations replayed)
+PASS ShiftConjugacy.harmless_missing_period : ShiftConjugacy.HarmlessMissingPeriod (17 declarations replayed)
+PASS ShiftConjugacy.curtis_hedlund_lyndon : ShiftConjugacy.CurtisHedlundLyndon (17 declarations replayed)
+PASS ShiftConjugacy.williams : ShiftConjugacy.Williams (9 declarations replayed)
+PASS ShiftConjugacy.krieger : ShiftConjugacy.Krieger (5 declarations replayed)
+PASS ShiftConjugacy.conjugacy_induces_iso : ShiftConjugacy.ConjugacyInducesIso (3 declarations replayed)
+PROOF-ONLY ShiftConjugacy.exists_represents (1 declarations replayed)
+PROOF-ONLY ShiftConjugacy.mem_avoiding_one_one (3 declarations replayed)
+PROOF-ONLY ShiftConjugacy.isConjugacy_avoiding_iff [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY ShiftConjugacy.full_shifts_conjugate_iff (2 declarations replayed)
+PROOF-ONLY ShiftConjugacy.card_leastPeriod (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.realizable_iff_components [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.exists_small_conjugacy [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.all_periods_of_loop (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.realizable_iff_ob_eq_zero [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.residue_step [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.obstructed_iff [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.ker_obHom [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.relIndex_realizable_dvd [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.encode_matrix (1 declarations replayed)
+PROOF-ONLY ShiftConjugacy.Primitive.eq_one (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.sgc_shift [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShiftConjugacy.exists_isStepConjugacy (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.IsStepConjugacy.induces (1 declarations replayed)
+PROOF-ONLY ShiftConjugacy.hasInvariant_iff [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.mk_invariants [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.IsStepNumber.eq_two [1 declarations outside the trusted modules] (40 declarations replayed)
+PROOF-ONLY ShiftConjugacy.SignGyration.exists_polynomial [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.IsConjugacy.decompose [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.HasMatrix.realizable_iff [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.move_from_recodings [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.realizable_of_chain [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.IsEquivalence.related [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.class_kept [80 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.Signed.exists_room [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.WordGroups.suslin [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.WordGroups.WordHom.central [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.level_with_trivial_rotation [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.Rounding.small_word [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.loops_can_be_filled [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.WordGroups.WordHom.symbol_pow [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.matched_hubs [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.satellites_joined [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.small_loops_preserve [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.rotation_preserves [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.ContainsSmallLoops.level [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.exists_closedRoute [119 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.realizable_of_all_periods [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.SignGyration.signGyration_renaming [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.SignGyration.stepClass_triangle [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.residue_mul [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.ob_eq_zero_of_realizable [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.Companion.turn_congr [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.turn_conj_letter_mul [76 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ShiftConjugacy.Companion.turn_of_congruent [77 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.winding_rotation [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.winding_exchange [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.ResidueMap.inLevel_iff [42 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY ShiftConjugacy.closed_words_modulo_level [102 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY ShiftConjugacy.commutator_pow_inLevel_iff [28 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY ShiftConjugacy.ContainsSmallLoops.of_class_zero [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.realizableOn_component_of_piece [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.PositiveSigns.eventuallyNonneg [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.exists_small_equivalence [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShiftConjugacy.Algorithm.computablePred_conjugate (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP all 638482e33386b5c7 passed

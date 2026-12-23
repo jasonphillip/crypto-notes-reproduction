@@ -1,0 +1,148 @@
+# lean exit status 0
+# theorems asked: 12
+'QuantumIdealCipher.symbolic_execution' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.SymbolicExecution : Prop :=
+∀ (C W : Type) [inst : Fintype C] [inst_1 : DecidableEq C] [inst_2 : Fintype W] [inst_3 : DecidableEq W]
+  (T : QuantumIdealCipher.TestCircuit C W) (C₀ : Set C) (G : Set (QuantumIdealCipher.Symmetry C W)) (cE cU : ℝ),
+  T.SymbolicallyTrivial C₀ G →
+    1 ≤ cE →
+      T.CostAtMost C₀ QuantumIdealCipher.TestKind.equality cE →
+        1 ≤ cU →
+          T.CostAtMost C₀ QuantumIdealCipher.TestKind.uniformity cU →
+            ∀ (n : ℕ) (ψ : Shared.Quantum.Ket (C × (W → QuantumIdealCipher.Word n))),
+              (∀ (z : C × (W → QuantumIdealCipher.Word n)), z.1 ∉ C₀ → ψ z = 0) →
+                (∀ σ ∈ G, ∀ (z : C × (W → QuantumIdealCipher.Word n)), ψ (σ.apply z) = ψ z) →
+                  Matrix.l2Norm (Matrix.mulVec (QuantumIdealCipher.TestCircuit.op n T) ψ - ψ) ≤
+                    23 * √(cE * cU) / 2 ^ (↑n / 4) * Matrix.l2Norm ψ
+'QuantumIdealCipher.feistel_indifferentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.FeistelIndifferentiable : Prop :=
+∀ r ≥ 13,
+  ∃ C,
+    ∀ (n κ q : ℕ),
+      (QuantumIdealCipher.feistelNetwork r n κ).Indifferentiable q (C * q ^ 2) (↑C * ↑q ^ (7 / 2) / 2 ^ (↑n / 4))
+'QuantumIdealCipher.feistel_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.FeistelEfficient : Prop :=
+∀ r ≥ 13,
+  ∃ C S,
+    QuantumIdealCipher.CircuitSimulator.Generated S ∧
+      ∀ (n κ q : ℕ),
+        have simulator := (S (n, κ, q)).withOracle;
+        ((S (n, κ, q)).prepare.Uses 4 ∧ (S (n, κ, q)).call.Uses 4) ∧
+          (S (n, κ, q)).prepare.queries = 0 ∧
+            (S (n, κ, q)).call.queries ≤ C * q ^ 2 ∧
+              (∀
+                  (E :
+                    Bool × QuantumIdealCipher.Word κ × QuantumIdealCipher.Word n × QuantumIdealCipher.Word n →
+                      QuantumIdealCipher.Word n × QuantumIdealCipher.Word n),
+                  (simulator E).IsValid) ∧
+                ∀
+                  (D :
+                    Shared.Quantum.QueryAlgorithm
+                      ((Fin r × QuantumIdealCipher.Word κ × QuantumIdealCipher.Word n) × QuantumIdealCipher.Word n ⊕
+                        (Bool × QuantumIdealCipher.Word κ × QuantumIdealCipher.Word n × QuantumIdealCipher.Word n) ×
+                          QuantumIdealCipher.Word n × QuantumIdealCipher.Word n)
+                      Bool),
+                  D.queries ≤ q →
+                    (QuantumIdealCipher.feistelNetwork r n κ).advantage simulator D ≤ ↑C * ↑q ^ (7 / 2) / 2 ^ (↑n / 4)
+'QuantumIdealCipher.feistel_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.FeistelUniversal : Prop :=
+∀ r ≥ 13,
+  ∃ C S,
+    QuantumIdealCipher.UniversalSimulator.Generated S ∧
+      ∀ (n κ q : ℕ),
+        have simulator := (S (n, κ)).withOracle q;
+        (∀ (j : ℕ), ((S (n, κ)).call j).Uses 4 ∧ ((S (n, κ)).call j).queries ≤ C * (j + 1) ^ 2) ∧
+          (∀
+              (E :
+                Bool × QuantumIdealCipher.Word κ × QuantumIdealCipher.Word n × QuantumIdealCipher.Word n →
+                  QuantumIdealCipher.Word n × QuantumIdealCipher.Word n),
+              (simulator E).IsValid) ∧
+            ∀
+              (D :
+                Shared.Quantum.QueryAlgorithm
+                  ((Fin r × QuantumIdealCipher.Word κ × QuantumIdealCipher.Word n) × QuantumIdealCipher.Word n ⊕
+                    (Bool × QuantumIdealCipher.Word κ × QuantumIdealCipher.Word n × QuantumIdealCipher.Word n) ×
+                      QuantumIdealCipher.Word n × QuantumIdealCipher.Word n)
+                  Bool),
+              D.queries ≤ q →
+                (QuantumIdealCipher.feistelNetwork r n κ).measuredAdvantage simulator D ≤ ↑C * ↑q ^ 4 / 2 ^ (↑n / 4)
+'QuantumIdealCipher.feistel_strongly_indifferentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.FeistelStronglyIndifferentiable : Prop :=
+∀ r ≥ 13,
+  ∀ (k : ℕ) (name : Fin r ↪ QuantumIdealCipher.Word k) (κ : Polynomial ℕ),
+    (QuantumIdealCipher.roundsModel k κ).Computed (QuantumIdealCipher.cipherModel κ)
+        (QuantumIdealCipher.namedFeistel κ ⇑name) ∧
+      (QuantumIdealCipher.roundsModel k κ).StronglyIndifferentiable (QuantumIdealCipher.cipherModel κ)
+        (QuantumIdealCipher.namedFeistel κ ⇑name)
+'QuantumIdealCipher.feistel_preserves_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.FeistelPreservesSecurity : Prop :=
+∀ r ≥ 13,
+  ∀ (k : ℕ) (name : Fin r ↪ QuantumIdealCipher.Word k) (κ : Polynomial ℕ),
+    (QuantumIdealCipher.roundsModel k κ).PreservesSecurity (QuantumIdealCipher.cipherModel κ)
+      (QuantumIdealCipher.namedFeistel κ ⇑name)
+'QuantumIdealCipher.efficient_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.EfficientComposition : Prop :=
+∀ (A B : QuantumIdealCipher.IdealModel) [A.OnStrings] [B.OnStrings] (build : A.Map B),
+  A.StronglyIndifferentiable B build → A.PreservesSecurity B build
+'QuantumIdealCipher.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.Composition : Prop :=
+∀ (Q X Y X' Y' : Type) [inst : Fintype Q] [inst_1 : DecidableEq Q] [inst_2 : Fintype X] [inst_3 : DecidableEq X]
+  [inst_4 : Fintype Y] [inst_5 : DecidableEq Y] [inst_6 : AddCommGroup Y] [inst_7 : Fintype X']
+  [inst_8 : DecidableEq X'] [Nonempty X'] [inst_10 : Fintype Y'] [inst_11 : DecidableEq Y'] [inst_12 : AddCommGroup Y']
+  (con : QuantumIdealCipher.Construction X Y X' Y') (q perCall : ℕ) (ε : ℝ),
+  con.Indifferentiable q perCall ε →
+    ∀ (A : Shared.Quantum.Simulator Q (X × Y)),
+      ∃ B,
+        B.queries ≤ A.queries * perCall ∧
+          ∀ (game : Shared.Quantum.QueryAlgorithm (Q ⊕ X' × Y') Bool),
+            game.queries * (A.queries + 1) ≤ q →
+              |(con.primitive.ex fun F =>
+                      game.probAgainst
+                        ((A.withOracle (Shared.Quantum.standardOracle F)).beside
+                          (Shared.Quantum.standardOracle (con.build F)))
+                        fun x => x = true) -
+                    con.target.ex fun E =>
+                      game.probAgainst
+                        ((B.withOracle (Shared.Quantum.standardOracle E)).beside (Shared.Quantum.standardOracle E))
+                        fun x => x = true| ≤
+                ε
+'QuantumIdealCipher.models_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.ModelsEquivalent : Prop :=
+∀ (κ ℓ : Polynomial ℕ),
+  (∀ᶠ (n : ℕ) in Filter.atTop, Polynomial.eval n κ + n + 4 ≤ Polynomial.eval n ℓ) →
+    have models :=
+      [QuantumIdealCipher.oracleModel ℓ, QuantumIdealCipher.cipherModel κ, QuantumIdealCipher.permutationModel];
+    ∀ A ∈ models, ∀ B ∈ models, A.Yields B
+'QuantumIdealCipher.equivalent_in_games' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.EquivalentInGames : Prop :=
+∀ (κ ℓ : Polynomial ℕ),
+  (∀ᶠ (n : ℕ) in Filter.atTop, Polynomial.eval n κ + n + 4 ≤ Polynomial.eval n ℓ) →
+    have models :=
+      [QuantumIdealCipher.oracleModel ℓ, QuantumIdealCipher.cipherModel κ, QuantumIdealCipher.permutationModel];
+    ∀ A ∈ models, ∀ B ∈ models, ∃ build, A.Computed B build ∧ A.PreservesSecurity B build
+'QuantumIdealCipher.even_mansour_indifferentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.EvenMansourIndifferentiable : Prop :=
+∀ r ≥ 9,
+  ∃ C,
+    ∀ (n q : ℕ),
+      (QuantumIdealCipher.evenMansourCipher r n).Indifferentiable q (C * q ^ 6) (↑C * ↑q ^ (17 / 2) / 2 ^ (↑n / 4))
+'QuantumIdealCipher.even_mansour_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuantumIdealCipher.EvenMansourEfficient : Prop :=
+∀ r ≥ 9,
+  ∃ C S,
+    QuantumIdealCipher.CircuitSimulator.Generated S ∧
+      ∀ (n q : ℕ),
+        have simulator := (S (n, q)).withOracle;
+        ((S (n, q)).prepare.Uses 4 ∧ (S (n, q)).call.Uses 4) ∧
+          (S (n, q)).prepare.queries = 0 ∧
+            (S (n, q)).call.queries ≤ C * q ^ 6 ∧
+              (∀ (E : Bool × QuantumIdealCipher.Word n × QuantumIdealCipher.Word n → QuantumIdealCipher.Word n),
+                  (simulator E).IsValid) ∧
+                ∀
+                  (D :
+                    Shared.Quantum.QueryAlgorithm
+                      ((Bool × Fin r × QuantumIdealCipher.Word n) × QuantumIdealCipher.Word n ⊕
+                        (Bool × QuantumIdealCipher.Word n × QuantumIdealCipher.Word n) × QuantumIdealCipher.Word n)
+                      Bool),
+                  D.queries ≤ q →
+                    (QuantumIdealCipher.evenMansourCipher r n).advantage simulator D ≤ ↑C * ↑q ^ (17 / 2) / 2 ^ (↑n / 4)

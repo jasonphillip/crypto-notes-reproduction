@@ -1,0 +1,124 @@
+# lean exit status 0
+# theorems asked: 14
+'EKEX.quantumSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.QuantumSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EKEX.Assumption G →
+    ∀ (swap : Bool) (I : EKEX.Implementation (EKEX.eKEX.protocol swap)),
+      I.Admissible →
+        ∀ n ≤ 2 ^ 32,
+          ∀ (eve : EKEX.QuantumEve G (Fin n → I.Transcript) n), I.advantage eve.strategy ≤ ↑eve.gates / 2 ^ 128
+'EKEX.classicalSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.ClassicalSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EKEX.Assumption G →
+    ∀ (swap : Bool) (I : EKEX.Implementation (EKEX.eKEX.protocol swap)),
+      I.Admissible →
+        ∀ n ≤ 2 ^ 32,
+          ∀ (eve : EKEX.ClassicalEve (Fin n → I.Transcript) n), I.advantage eve.strategy ≤ ↑eve.gates / 2 ^ 143
+'EKEX.correctness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.Correctness : Prop :=
+∀ (swap : Bool) (I : EKEX.Implementation (EKEX.eKEX.protocol swap)),
+  I.Admissible →
+    (I.randomSession.pr fun R => R.aliceKey = none ∧ R.bobKey = none) < 1 / 2 ^ 64 ∧
+      (I.randomSession.pr fun R => R.aliceKey ≠ R.bobKey) < 1 / 2 ^ 219
+'EKEX.programExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.ProgramExists : Prop :=
+∀ (swap : Bool),
+  ∃ I,
+    I.Admissible ∧
+      I.TwoParty (244 + swap.toNat) (2 ^ 90) ∧ I.FewQueries (2 ^ 80) ∧ I.Decodable (2 ^ 86) ∧ I.meanBytes ≤ 321 * 10 ^ 9
+'EKEX.quantumProcessorSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.QuantumProcessorSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EKEX.Assumption G →
+    ∀ (swap : Bool) (I : EKEX.Implementation (EKEX.eKEX.protocol swap)),
+      I.Admissible →
+        ∀ (E : EKEX.QuantumProcessor G 260 (I.Transcript × Option EKEX.Key)),
+          I.Compact E.format →
+            ∀ T ≥ 1,
+              ∀ n ≤ 2 ^ 32,
+                EKEX.sessionAdvantage I (E.strategy EKEX.Addressing.classical T n) ≤ (↑T + ↑E.table.used) / 2 ^ 62
+'EKEX.classicalProcessorSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.ClassicalProcessorSecurity : Prop :=
+∀ (G : EKEX.GateSet),
+  EKEX.Assumption G →
+    ∀ (swap : Bool) (I : EKEX.Implementation (EKEX.eKEX.protocol swap)),
+      I.Admissible →
+        ∀ (E : EKEX.ClassicalProcessor 260 (I.Transcript × Option EKEX.Key)),
+          I.Compact E.format →
+            ∀ T ≥ 1, ∀ n ≤ 2 ^ 32, EKEX.sessionAdvantage I (E.strategy T n) ≤ (↑T + ↑E.table.used) / 2 ^ 67
+'EKEX.compactShowsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.CompactShowsAll : Prop :=
+∀ (P : EKEX.Protocol) (I : EKEX.Implementation P),
+  I.meanBytes ≤ 321 * 10 ^ 9 →
+    ∃ cells ≤ 2 ^ 57,
+      ∃ format,
+        Complexity.HasCirc format (2 ^ 80) ∧
+          I.Compact format ∧
+            ∀ (j : Complexity.Idx (I.Transcript × Option EKEX.Key)),
+              ∃ i b,
+                ∀ (R : I.Result) (key : Option EKEX.Key),
+                  ((format (R.transcript, key) i).elim false fun x => x b) = EKEX.wiresOf (R.transcript, key) j
+'EKEX.plainEncodingAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.PlainEncodingAdmissible : Prop :=
+∀ (swap : Bool),
+  ∃ I order,
+    I.Admissible ∧ ∀ (messages : (EKEX.eKEX.protocol swap).Messages), I.encode messages = EKEX.wiresOf messages ∘ ⇑order
+'EKEX.storiesAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.StoriesAgree : Prop :=
+(law fun drawn => EKEX.numbersInBoxes (false, drawn.1) (false, drawn.2)) =
+  law fun drawn => EKEX.numbersInBoxes (true, drawn.1) (true, drawn.2)
+'EKEX.boxesHoldNumbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.BoxesHoldNumbers : Prop :=
+(∀ (alice bob : Fin EKEX.eKEX.V → EKEX.Secrets EKEX.eKEX.last),
+    ∀ r ≤ EKEX.eKEX.last,
+      ∀
+        s ∈
+          (EKEX.eKEX.schedule.rounds EKEX.eKEX.degree (fun i => (alice i).aliceScript) (fun i => (bob i).bobScript)
+              r).support,
+        ∀ (i : Fin EKEX.eKEX.V),
+          ¬(r = 0 ∧ (alice i).aliceScript.relays 0 = true) →
+            ∃ w, EKEX.opening (EKEX.committed (alice i) (bob i) r) w ∈ (s i).offer.2.coset) ∧
+  (∀ (bob : EKEX.Secrets EKEX.eKEX.last) (r : ℕ)
+      (B : EKEX.Commitment 37 (Fin EKEX.eKEX.schedule.marked ⊕ Fin (EKEX.eKEX.schedule.n r)))
+      (v : Fin EKEX.eKEX.schedule.marked → ZMod 37) (w : Fin (EKEX.eKEX.schedule.n r) → Bool),
+      EKEX.opening v w ∈ B.coset →
+        ∀ m ∈ (EKEX.eKEX.schedule.reply r bob.bobScript B).support,
+          ∃ z ∈ m.commitment.coset,
+            (∀ (k : Fin EKEX.eKEX.schedule.marked), z (Sum.inr (Sum.inl k)) = EKEX.answered bob r v k) ∧
+              ∀ (j : Fin (EKEX.eKEX.schedule.n (r + 1))),
+                EKEX.eKEX.schedule.joined r ≤ ↑j → ∃ b, z (Sum.inr (Sum.inr j)) = EKEX.sign b) ∧
+    ∀ (bob : EKEX.Secrets EKEX.eKEX.last) (B : EKEX.Commitment 37 (EKEX.eKEX.schedule.Coord EKEX.eKEX.last))
+      (v : Fin EKEX.eKEX.schedule.marked → ZMod 37) (w : Fin (EKEX.eKEX.schedule.n EKEX.eKEX.last) → Bool),
+      EKEX.opening v w ∈ B.coset →
+        ∀ (c : EKEX.Cosets (EKEX.eKEX.schedule.n EKEX.eKEX.last))
+          (own : Fin 6 ⊕ Fin (EKEX.eKEX.schedule.n EKEX.eKEX.last) → EKEX.F),
+          (c, own) ∈ (EKEX.bobCosets bob B).support →
+            (∃ u w',
+                EKEX.representative c.code (EKEX.opening (EKEX.threePairs (EKEX.inCosets bob v).1 0 u) w') =
+                  c.member false) ∧
+              ∃ u w',
+                EKEX.representative c.code (EKEX.opening (EKEX.threePairs 0 (EKEX.inCosets bob v).2 u) w') =
+                  c.member true
+'EKEX.keptRunsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.KeptRunsAgree : Prop :=
+∀ (swap : Bool) (i : Fin (EKEX.eKEX.protocol swap).runs),
+  (0.498 ≤ (EKEX.eKEX.protocol swap).batch.pr fun B => B.kept i = true ∧ B.alice i = B.bob i) ∧
+    ((EKEX.eKEX.protocol swap).batch.pr fun B => B.kept i = true ∧ B.alice i ≠ B.bob i) ≤ 12e-4
+'EKEX.echelonIsCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.EchelonIsCanonical : Prop :=
+∀ (I : Type) [inst : EKEX.Coordinates I] (C : EKEX.Code 37 I) (E : Matrix I I (ZMod 37)),
+  EKEX.IsEchelon E ∧ LinearCode.ofGenerator E = C ↔ E = EKEX.echelon C
+'EKEX.instancesExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.InstancesExist : Prop :=
+∀ (N k P : ℕ), (N, k, P) ∈ EKEX.triples → ∀ X ∈ (EKEX.randomCode 37 (Fin N) k).support, EKEX.SelfOrthogonal k X
+'EKEX.movesActOnOpenings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EKEX.MovesActOnOpenings : Prop :=
+∀ (I J : Type) [inst : EKEX.Coordinates I] [inst_1 : EKEX.Coordinates J] (z : I → EKEX.F) (t : J → EKEX.F),
+  (∀ (C : EKEX.Code 37 I) (L : (I → EKEX.F) →ₗ[EKEX.F] J → EKEX.F),
+      (EKEX.Commitment.map (fun x => L x + t) (EKEX.commit C z)).coset =
+        (fun x => L x + t) '' (EKEX.commit C z).coset) ∧
+    ∀ (C : EKEX.Code 37 (J ⊕ I)),
+      (EKEX.Commitment.delete t (EKEX.commit C (Sum.elim t z))).coset =
+        {y | Sum.elim t y ∈ (EKEX.commit C (Sum.elim t z)).coset}

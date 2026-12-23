@@ -1,0 +1,106 @@
+# lean exit status 0
+# theorems asked: 15
+'Bisection.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.Transfer : Prop :=
+∀ (R : ℕ) (col : Bisection.Rule),
+  Bisection.IsLocalRule R col →
+    ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E),
+      G.IsRegularOfDegree 3 →
+        ∃ col',
+          Measurable col' ∧
+            (∀ (w : V), (Bisection.uniforms V).real {U | col' U w = true} = Bisection.redProbability col) ∧
+              (∀ (e : E),
+                  (Bisection.uniforms V).real {U | col' U (G.tail e) ≠ col' U (G.head e)} ≤
+                    Bisection.cutProbability col) ∧
+                ∀ (w : V), DependsOn (fun x => col' x w) {w' | G.toSimpleGraph.edist w w' ≤ ↑R}
+'Bisection.rebalancing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.Rebalancing : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E),
+  G.IsRegularOfDegree 3 →
+    ∀ (W : Finset V), Bisection.HasBisection G (↑(G.cut W).card + |↑W.card - ↑(Fintype.card V) / 2| + 2)
+'Bisection.bisection_from_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.BisectionFromRule : Prop :=
+∀ (R : ℕ) (col : Bisection.Rule),
+  Bisection.IsLocalRule R col →
+    ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E),
+      G.IsRegularOfDegree 3 →
+        Bisection.HasBisection G
+          ((3 / 2 * Bisection.cutProbability col + Bisection.bias col) * ↑(Fintype.card V) +
+              2 ^ R * √↑(Fintype.card V) +
+            2)
+'Bisection.tree_is_worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.TreeIsWorstCase : Prop :=
+∀ (R : ℕ) (col : Bisection.Rule),
+  Bisection.IsLocalRule R col →
+    ∀ (c : ℝ),
+      3 / 2 * Bisection.cutProbability col + Bisection.bias col < c →
+        ∃ N₀,
+          ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E),
+            G.IsRegularOfDegree 3 → N₀ ≤ Fintype.card V → Bisection.HasBisection G (c * ↑(Fintype.card V))
+'Bisection.lyons_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.LyonsBound : Prop :=
+(∀ (R : ℕ), Bisection.IsLocalRule R (Bisection.lyonsRule R) ∧ Bisection.bias (Bisection.lyonsRule R) = 0) ∧
+  Filter.Tendsto (fun R => 3 / 2 * Bisection.cutProbability (Bisection.lyonsRule R)) Filter.atTop
+      (nhds (3 / (2 * Real.pi) * Real.arccos (2 * √2 / 3))) ∧
+    3 / (2 * Real.pi) * Real.arccos (2 * √2 / 3) < 0.1623
+'Bisection.majority_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.MajorityBound : Prop :=
+(∀ (R : ℕ), Bisection.IsLocalRule (R + 1) (Bisection.majorityRule R) ∧ Bisection.bias (Bisection.majorityRule R) = 0) ∧
+  ∃ R₀, ∀ R ≥ R₀, 3 / 2 * Bisection.cutProbability (Bisection.majorityRule R) < 0.1404
+'Bisection.bisections_by_hand' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.BisectionsByHand : Prop :=
+∃ N₀,
+  ∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E),
+    G.IsRegularOfDegree 3 → N₀ ≤ Fintype.card V → Bisection.HasBisection G (0.1404 * ↑(Fintype.card V))
+'Bisection.tree_is_cubic_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.TreeIsCubicTree : Prop :=
+Bisection.tree.IsTree ∧
+  (∀ (v : Bisection.Vertex), (Bisection.tree.neighborSet v).ncard = 3) ∧
+    Bisection.tree.Adj Bisection.root Bisection.root'
+'Bisection.same_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.SameEverywhere : Prop :=
+∀ (R : ℕ) (col : Bisection.Rule),
+  Bisection.IsLocalRule R col →
+    (∀ (v : Bisection.Vertex),
+        (Bisection.gaussians Bisection.Site).real {Z | col Z v = true} = Bisection.redProbability col) ∧
+      ∀ (u v : Bisection.Vertex),
+        Bisection.tree.Adj u v →
+          (Bisection.gaussians Bisection.Site).real {Z | col Z u ≠ col Z v} = Bisection.cutProbability col
+'Bisection.wide_graphs_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.WideGraphsExist : Prop :=
+∃ c > 0, ∀ (N₀ : ℕ), ∃ N M G, N₀ ≤ N ∧ G.IsSimple ∧ G.IsRegularOfDegree 3 ∧ ¬Bisection.HasBisection G (c * ↑N)
+'Bisection.no_free_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.NoFreeRule : Prop :=
+∃ c > 0,
+  ∀ (R : ℕ) (col : Bisection.Rule),
+    Bisection.IsLocalRule R col → c ≤ 3 / 2 * Bisection.cutProbability col + Bisection.bias col
+'Bisection.good_rule_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.GoodRuleExists : Prop :=
+∃ col, Bisection.IsGoodRule col
+'Bisection.small_bisections' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.SmallBisections : Prop :=
+∀ (V E : Type) [inst : Fintype V] [inst_1 : Fintype E] (G : Multigraph V E),
+  G.IsRegularOfDegree 3 → 2 ^ 525000 ≤ Fintype.card V → Bisection.HasBisection G (0.1202 * ↑(Fintype.card V))
+'Bisection.small_bisections_of_simple_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.SmallBisectionsOfSimpleGraphs : Prop :=
+∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],
+  G.IsRegularOfDegree 3 →
+    2 ^ 525000 ≤ Fintype.card V →
+      ∃ S, 2 * S.card = Fintype.card V ∧ ↑(G.interedges S Sᶜ).card ≤ 0.1202 * ↑(Fintype.card V)
+'Bisection.stars_and_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Bisection.StarsAndPairs : Prop :=
+∃ col Selected,
+  Bisection.IsGoodRule col ∧
+    Bisection.IsSelection (2 ^ 18 + 250) col Selected ∧
+      (∀ (v : Bisection.Vertex) (c : Bool),
+          (Bisection.gaussians (Bisection.Site ⊕ Bisection.Vertex)).real
+              {Z | Selected Z (Bisection.starAt v) ∧ col (Z ∘ Sum.inl) v = c} =
+            if c = true then 94e-5 else 75e-5) ∧
+        (∀ (u v : Bisection.Vertex) (c : Bool),
+            Bisection.tree.Adj u v →
+              (Bisection.gaussians (Bisection.Site ⊕ Bisection.Vertex)).real
+                  {Z | Selected Z {u, v} ∧ col (Z ∘ Sum.inl) v = c} =
+                169e-5) ∧
+          ∀ (Z : Bisection.Site ⊕ Bisection.Vertex → ℝ) (K K' : Set Bisection.Vertex),
+            Selected Z K →
+              Selected Z K' → ∀ u ∈ K, ∀ v ∈ K', Bisection.tree.Adj u v → col (Z ∘ Sum.inl) u = col (Z ∘ Sum.inl) v

@@ -1,0 +1,53 @@
+# lean exit status 0
+# theorems asked: 8
+'BraidConjugacy.conjugacy_in_polynomial_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.ConjugacyInPolynomialTime : Prop :=
+∃ solve,
+  Complexity.PolyTime solve ∧
+    ∀ (n : ℕ) (f f' : BraidConjugacy.BraidWord n),
+      match solve ⟨n, (f, f')⟩ with
+      | some φ => φ.value * f.value * φ.value⁻¹ = f'.value
+      | none => ¬IsConj f.value f'.value
+'BraidConjugacy.short_conjugators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.ShortConjugators : Prop :=
+∃ c,
+  ∀ (n : ℕ) (f f' : BraidConjugacy.BraidWord n),
+    IsConj f.value f'.value →
+      ∃ φ, φ.value * f.value * φ.value⁻¹ = f'.value ∧ List.length φ ≤ (n + List.length f + List.length f') ^ c
+'BraidConjugacy.simultaneous_conjugacy_in_polynomial_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.SimultaneousConjugacyInPolynomialTime : Prop :=
+∃ solve,
+  Complexity.PolyTime solve ∧
+    ∀ (n : ℕ) (L : BraidConjugacy.TuplePair n),
+      match solve ⟨n, L⟩ with
+      | some φ => BraidConjugacy.IsConjugator (BraidConjugacy.BraidWord.value φ.word) L
+      | none => ∀ (φ : BraidGroup n), ¬BraidConjugacy.IsConjugator φ L
+'BraidConjugacy.pairs_with_only_long_conjugators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.PairsWithOnlyLongConjugators : Prop :=
+∃ c,
+  0 < c ∧
+    ∃ C n₀,
+      ∀ n ≥ n₀,
+        ∃ f h h',
+          List.length f + List.length h + List.length h' ≤ C * n ∧
+            (∃ φ, BraidConjugacy.IsConjugator φ [(f, f), (h, h')]) ∧
+              ∀ (φ : BraidConjugacy.ExtendedWord n),
+                BraidConjugacy.IsConjugator φ.value [(f, f), (h, h')] → Real.exp (c * √(↑n * Real.log ↑n)) ≤ ↑φ.size
+'BraidConjugacy.time_polynomial_in_shortest_conjugator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.TimePolynomialInShortestConjugator : Prop :=
+BraidConjugacy.WordsInTimePolynomialIn fun {n} => BraidConjugacy.shortestConjugator
+'BraidConjugacy.time_polynomial_in_largest_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.TimePolynomialInLargestOrder : Prop :=
+BraidConjugacy.WordsInTimePolynomialIn fun {n} => BraidConjugacy.largestOrder
+'BraidConjugacy.landau_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.LandauBound : Prop :=
+∃ C, ∀ (n : ℕ) (L : BraidConjugacy.TuplePair n), ↑(BraidConjugacy.largestOrder L) ≤ Real.exp (C * √(↑n * Real.log ↑n))
+'BraidConjugacy.no_longer_conjugators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def BraidConjugacy.NoLongerConjugators : Prop :=
+∃ C c,
+  ∀ (n ℓ : ℕ) (L : BraidConjugacy.TuplePair n),
+    (∀ f ∈ L, List.length f.1 ≤ ℓ ∧ List.length f.2 ≤ ℓ) →
+      (∃ φ, BraidConjugacy.IsConjugator φ L) →
+        ∃ φ,
+          BraidConjugacy.IsConjugator φ.value L ∧
+            ↑(List.length φ) ≤ (↑n + ↑(List.length L) + ↑ℓ + 2) ^ c * Real.exp (C * √(↑n * Real.log ↑n))
