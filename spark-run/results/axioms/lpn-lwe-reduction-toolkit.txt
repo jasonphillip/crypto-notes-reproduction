@@ -1,0 +1,493 @@
+# lean exit status 0
+# theorems asked: 48
+'Toolkit.hardness_transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.HardnessTransfers : Prop :=
+∀ (B : Toolkit.Operations) (X Y X' Y' : Type) [inst : Toolkit.Layout X] [inst_1 : Toolkit.Layout Y]
+  [inst_2 : Toolkit.Layout X'] [inst_3 : Toolkit.Layout Y'] (source : (X' → Law Y') → ℝ) (target : (X → Law Y) → ℝ)
+  (N k c T : ℕ) (bound : ℝ → ℝ) (ε : ℝ),
+  Toolkit.Reduces B source target N k c bound → Toolkit.Hard B source (k * T + c) ε → Toolkit.Hard B target T (bound ε)
+'Toolkit.reductions_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ReductionsCompose : Prop :=
+∀ (B : Toolkit.Operations) (X Y X' Y' X'' Y'' : Type) [inst : Toolkit.Layout X] [inst_1 : Toolkit.Layout Y]
+  [inst_2 : Toolkit.Layout X'] [inst_3 : Toolkit.Layout Y'] [inst_4 : Toolkit.Layout X''] [inst_5 : Toolkit.Layout Y'']
+  (P : (X → Law Y) → ℝ) (P' : (X' → Law Y') → ℝ) (P'' : (X'' → Law Y'') → ℝ) (N k c N' k' c' : ℕ) (f f' : ℝ → ℝ),
+  Toolkit.Reduces B P P' N k c f →
+    Toolkit.Reduces B P' P'' N' k' c' f' → Toolkit.Reduces B P P'' (N * N') (k * k') (k * c' + c) fun ε => f' (f ε)
+'Toolkit.local_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.LocalRings : Prop :=
+(∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], Toolkit.LocalWithResidue F (Fintype.card F)) ∧
+  ∀ (q ρ : ℕ), Toolkit.PrimePower q ρ → Toolkit.LocalWithResidue (ZMod q) ρ
+'Toolkit.span_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SpanProbability : Prop :=
+∀ (R : Type) [inst : CommRing R] [inst_1 : Finite R] (ρ n g : ℕ),
+  Toolkit.LocalWithResidue R ρ →
+    ((unif (Fin (n + g) → Fin n → R)).pr fun v => Submodule.span R (Set.range v) = ⊤) = Toolkit.spanProbability ρ n g ∧
+      max (2 / 7) (1 - (↑ρ)⁻¹ ^ g / (↑ρ - 1)) ≤ Toolkit.spanProbability ρ n g
+'Toolkit.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.NormalForm : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (ρ n g m c : ℕ)
+  (ψ : Law R),
+  Toolkit.LocalWithResidue R ρ →
+    1 ≤ n →
+      Toolkit.Inverts B R c →
+        Toolkit.ReducesBoth B (Toolkit.Plain R n (n + g + m) (ψ.iid (Fin (n + g + m))))
+          (have __src := Toolkit.Plain R n m (ψ.iid (Fin m));
+          { matrix := __src.matrix, secret := ψ.iid (Fin n), error := __src.error })
+          (40 * (n + g + m + 1) ^ 2 * (n + c + 5)) fun ε => ε / Toolkit.spanProbability ρ n g
+'Toolkit.normal_form_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.NormalForm.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 15))],
+  Toolkit.ReducesBoth B (Toolkit.LWE 640 1298 (2 ^ 15) (Toolkit.Bin 16))
+    (have __src := Toolkit.LWE 640 648 (2 ^ 15) (Toolkit.Bin 16);
+    { matrix := __src.matrix, secret := (Toolkit.inRing (ZMod (2 ^ 15)) (Toolkit.Bin 16)).iid (Fin 640),
+      error := __src.error })
+    (2 ^ 42) fun ε => 1.001 * ε
+'Toolkit.systematic_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SystematicForm : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (ρ n m c : ℕ)
+  (χ : Law (Fin (n + m) → R)),
+  Toolkit.LocalWithResidue R ρ →
+    1 ≤ n →
+      Toolkit.Inverts B R c →
+        Toolkit.Reduces B (Toolkit.Plain R n (n + m) χ).adv (Toolkit.vsUniform (Toolkit.systematicSyndrome R n m χ)).adv
+          1 1 (40 * (n + m + 1) ^ 2 * (n + c + 5)) fun ε => 7 / 2 * ε
+'Toolkit.many_secrets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ManySecrets : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : Ring R] [inst_1 : Finite R] [Toolkit.Arith B R] (n m ℓ c c' : ℕ)
+  (σ : Law (Fin n → R)) (χ : Law (Fin m → R)),
+  1 ≤ ℓ →
+    Toolkit.Draws B σ c →
+      Toolkit.Draws B χ c' →
+        have P :=
+          have __src := Toolkit.Plain R n m χ;
+          { matrix := __src.matrix, secret := σ, error := __src.error };
+        (Toolkit.Reduces B P.adv (Toolkit.vsUniform (P.manySecrets ℓ)).adv ℓ 1 (ℓ * (2 * (m + 1) * (n + 3) + c + c'))
+            fun ε => ↑ℓ * ε) ∧
+          Toolkit.Reduces B (Toolkit.vsUniform (P.manySecrets ℓ)).adv P.adv 1 1 m fun ε => ε
+'Toolkit.many_secrets_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ManySecrets.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod 2)],
+  Toolkit.Draws B (Toolkit.lpnError (ZMod 2) (1 / 16)) 8 →
+    have P := Toolkit.LPN (ZMod 2) 2048 4096 (1 / 16);
+    Toolkit.Reduces B P.adv (Toolkit.vsUniform (P.manySecrets 256)).adv 256 1 (2 ^ 33) fun ε => 256 * ε
+'Toolkit.syndrome_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SyndromeForm : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (ρ n r m c : ℕ)
+  (χ : Law (Fin m → R)),
+  Toolkit.LocalWithResidue R ρ →
+    11 ≤ n →
+      11 ≤ r →
+        m = n + r →
+          Toolkit.Inverts B R c →
+            have steps := 400 * (m + 1) ^ 2 * (m + c + 5);
+            (Toolkit.ReducesBoth B (Toolkit.Plain R n m χ) (Toolkit.Syn R r m χ) steps fun ε =>
+                1.001 * ε + (↑ρ)⁻¹ ^ n) ∧
+              Toolkit.ReducesBoth B (Toolkit.Syn R r m χ) (Toolkit.Plain R n m χ) steps fun ε => 1.001 * ε + (↑ρ)⁻¹ ^ r
+'Toolkit.syndrome_form_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SyndromeForm.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod 2)],
+  Toolkit.ReducesBoth B (Toolkit.Dec (ZMod 2) 640 1280 132)
+    (Toolkit.Syn (ZMod 2) 640 1280 (Toolkit.exactWeight (ZMod 2) (Fin 1280) 132)) (2 ^ 40) fun ε =>
+    1.001 * ε + 2⁻¹ ^ 640
+'Toolkit.exact_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ExactEquations : Prop :=
+∀ (B : Toolkit.Operations) (q n m k : ℕ) [inst : NeZero q] [Toolkit.Arith B (ZMod q)] (χ : Law (Fin m → ZMod q))
+  (H : Matrix (Fin k) (Fin (n + k)) (ZMod q)),
+  Toolkit.Reduces B (Toolkit.Plain (ZMod q) n m χ).adv
+    ((Toolkit.Plain (ZMod q) (n + k) m χ).withHint fun s x => H.mulVec s).adv 1 1 (4 * (m + k + 2) * (n + k + 3) ^ 2)
+    fun ε => ε
+'Toolkit.exact_equations_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ExactEquations.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 15))] (H : Matrix (Fin 64) (Fin 704) (ZMod (2 ^ 15))),
+  Toolkit.Reduces B (Toolkit.LWE 640 1024 (2 ^ 15) (Toolkit.Bin 16)).adv
+    ((Toolkit.LWE 704 1024 (2 ^ 15) (Toolkit.Bin 16)).withHint fun s x => H.mulVec s).adv 1 1 (2 ^ 32) fun ε => ε
+'Toolkit.noise_hints' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.NoiseHints : Prop :=
+∀ (B : Toolkit.Operations) (F : Type) [inst : Field F] [inst_1 : Fintype F] [Toolkit.Arith B F] (n m k : ℕ)
+  (χ : Law (Fin m → F)) (Z : Matrix (Fin k) (Fin m) F) (S : Finset (Fin k → F)),
+  k ≤ n →
+    Toolkit.Reduces B (Toolkit.Plain F n m χ).adv ((Toolkit.Plain F n m χ).withHint fun x e => Z.mulVec e).adv S.card 1
+      (4 * (m + 1) * (k + 1) * (n + k + 4)) fun ε =>
+      ↑S.card * (ε + (↑(Fintype.card F))⁻¹ ^ (n - k)) + χ.pr fun x => Z.mulVec x ∉ S
+'Toolkit.noise_hints_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.NoiseHints.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod 2)] (Z : Matrix (Fin 16) (Fin 32768) (ZMod 2)),
+  have P := Toolkit.Dec (ZMod 2) 16384 32768 160;
+  Toolkit.Reduces B P.adv (P.withHint fun x e => Z.mulVec e).adv (2 ^ 16) 1 (2 ^ 36) fun ε => 2 ^ 16 * ε + 2⁻¹ ^ 256
+'Toolkit.bit_secret' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.BitSecret : Prop :=
+∀ (B : Toolkit.Operations) (q ρ k g n m η c c' : ℕ) [inst : NeZero q] [Toolkit.Arith B (ZMod q)]
+  (σ : Law (Fin n → ZMod q)) (γ : ℝ),
+  Toolkit.PrimePower q ρ →
+    1 ≤ k →
+      1 ≤ n →
+        1 ≤ η →
+          (∀ s ∈ σ.support, ∀ (j : Fin n), s j = 0 ∨ s j = 1) →
+            (∀ (s : Fin n → ZMod q), σ.mass s ≤ γ) →
+              Toolkit.Inverts B (ZMod q) c →
+                Toolkit.Draws B (Toolkit.inRing (ZMod q) (Toolkit.Bin η)) c →
+                  Toolkit.Draws B σ c' →
+                    Toolkit.Reduces B (Toolkit.LWE k (k + g + m) q (Toolkit.Bin η)).adv
+                      (have __src := Toolkit.LWE n m q (Toolkit.Bin (η * n));
+                        { matrix := __src.matrix, secret := σ, error := __src.error }).adv
+                      (2 * n) 1 (c' + 30 * (m + k + g + n + 1) * (k + g + n + c + 3) ^ 2) fun ε =>
+                      2 * ↑n * ε / Toolkit.spanProbability ρ k g + √(↑q * (1 + 2 * √(↑η * ↑n)) ^ k * γ)
+'Toolkit.bit_secret_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.BitSecret.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 15))],
+  Toolkit.Inverts B (ZMod (2 ^ 15)) 40 →
+    Toolkit.Draws B (Toolkit.inRing (ZMod (2 ^ 15)) (Toolkit.Bin 16)) 40 →
+      Toolkit.Draws B (Toolkit.inRing (ZMod (2 ^ 15)) Toolkit.fairBit) 1 →
+        Toolkit.Reduces B (Toolkit.LWE 640 8842 (2 ^ 15) (Toolkit.Bin 16)).adv
+          (have __src := Toolkit.LWE 6272 8192 (2 ^ 15) (Toolkit.Bin 100352);
+            { matrix := __src.matrix, secret := (Toolkit.inRing (ZMod (2 ^ 15)) Toolkit.fairBit).iid (Fin 6272),
+              error := __src.error }).adv
+          12544 1 (2 ^ 45) fun ε => 2 ^ 14 * ε + 2⁻¹ ^ 128
+'Toolkit.ternary_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.TernaryWeight : Prop :=
+∀ (B : Toolkit.Operations) (q ρ k g n m h c c' : ℕ) [inst : NeZero q] [inst_1 : NeZero n] [Toolkit.Arith B (ZMod q)]
+  (φ : Law ℤ),
+  Toolkit.PrimePower q ρ →
+    Odd ρ →
+      1 ≤ h →
+        h ≤ k →
+          k ≤ min n (2 * h) →
+            Toolkit.Inverts B (ZMod q) c →
+              Toolkit.Draws B (Toolkit.inRing (ZMod q) φ) c →
+                Toolkit.Draws B (Toolkit.signedShuffle q n) c' →
+                  Toolkit.Reduces B (Toolkit.LWE k (k + g + m) q Toolkit.fairBit).adv
+                    (have __src := Toolkit.LWE n m q (Toolkit.conv Toolkit.fairBit φ);
+                      { matrix := __src.matrix, secret := Toolkit.ternary q n h, error := __src.error }).adv
+                    1 1 (c' + 30 * (m + n + g + 1) * (n + g + c + 3) ^ 2) fun ε => ε / Toolkit.spanProbability ρ k g
+'Toolkit.ternary_weight_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.TernaryWeight.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod 12289)],
+  Toolkit.Inverts B (ZMod 12289) 40 →
+    Toolkit.Draws B (Toolkit.inRing (ZMod 12289) (Toolkit.interval (-1) 2)) 1 →
+      Toolkit.Draws B (Toolkit.signedShuffle 12289 1024) (2 ^ 20) →
+        Toolkit.Reduces B (Toolkit.LWE 1024 2048 12289 Toolkit.fairBit).adv
+          (have __src := Toolkit.LWE 1024 1024 12289 (Toolkit.Bin 1);
+            { matrix := __src.matrix, secret := Toolkit.ternary 12289 1024 512, error := __src.error }).adv
+          1 1 (2 ^ 37) fun ε => 1.001 * ε
+'Toolkit.small_plus_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SmallPlusSparse : Prop :=
+∀ (B : Toolkit.Operations) (n m q w k c : ℕ) [inst : NeZero q] [inst_1 : NeZero w] [Toolkit.Arith B (ZMod q)] (a : ℤ)
+  (τ : ℝ),
+  q = 2 ^ k * w →
+    1 ≤ k →
+      Toolkit.ReadsBits B q →
+        Toolkit.Draws B (Toolkit.inRing (ZMod q) (Toolkit.interval a w)) 1 →
+          Toolkit.Draws B (Toolkit.lpnError (ZMod 2) τ) c →
+            have target := Toolkit.LWE n m q (Toolkit.smallPlusSparseError a w k τ);
+            (Toolkit.Reduces B (Toolkit.LWE n m q (Toolkit.interval a w)).adv target.adv 1 1 (k * (m + 1) * (c + 8))
+                fun ε => ε) ∧
+              Toolkit.Reduces B (Toolkit.LPN (ZMod 2) n m τ).adv target.adv k 1 ((m + 1) * (10 * n + k * (c + 8) + 22))
+                fun ε => ↑k * ε
+'Toolkit.small_plus_sparse_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SmallPlusSparse.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 16))],
+  Toolkit.ReadsBits B (2 ^ 16) →
+    Toolkit.Draws B (Toolkit.inRing (ZMod (2 ^ 16)) (Toolkit.interval (-8) 16)) 1 →
+      Toolkit.Draws B (Toolkit.lpnError (ZMod 2) (1 / 256)) 16 →
+        have target := Toolkit.LWE (2 ^ 15) (2 ^ 16) (2 ^ 16) (Toolkit.smallPlusSparseError (-8) 16 12 (1 / 256));
+        (Toolkit.Reduces B (Toolkit.LWE (2 ^ 15) (2 ^ 16) (2 ^ 16) (Toolkit.interval (-8) 16)).adv target.adv 1 1
+            (2 ^ 25) fun ε => ε) ∧
+          Toolkit.Reduces B (Toolkit.LPN (ZMod 2) (2 ^ 15) (2 ^ 16) (1 / 256)).adv target.adv 12 1 (2 ^ 35) fun ε =>
+            12 * ε
+'Toolkit.error_free_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ErrorFreeSamples : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (n m J : ℕ)
+  (χ : Law (Fin m → R)),
+  have target := Toolkit.Plain R (n + J) (m + J) (Toolkit.withZeros χ J);
+  (∀ (ρ c : ℕ),
+      Toolkit.LocalWithResidue R ρ →
+        Toolkit.Draws B (Toolkit.uniformGL R (Fin (n + J))) c →
+          Toolkit.ReducesBoth B (Toolkit.Plain R n m χ) target (c + 2 * (m + J + 1) * (n + J + 2) ^ 2) fun ε =>
+            ε + (↑ρ)⁻¹ ^ n / (↑ρ - 1)) ∧
+    (J ≤ n →
+      Toolkit.ReducesBoth B (Toolkit.Plain R n m χ) target ((m + J + 3) * (4 * J + 8) * (n + J + 4)) fun ε =>
+        ε + 2 * ↑J * Toolkit.nonUnits R ^ (n - J + 1))
+'Toolkit.mean_square_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.MeanSquareGap : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (n m c : ℕ),
+  Toolkit.Draws B (unif Bool) c →
+    ∃ W,
+      Toolkit.Calls B W 2 (2 * c + 12 * (m + 4) * (n + 3)) ∧
+        ∀ (σ : Law (Fin n → R)) (χ : Law (Fin m → R)) (D : Toolkit.Samples R (Fin m) (Fin n) → Law Bool),
+          (σ.ex fun s => χ.ex fun e => Toolkit.gap D s e ^ 2) / 2 ≤
+            (have __src := Toolkit.Plain R n (m + 2) (Toolkit.withZeros χ 2);
+                { matrix := __src.matrix, secret := σ, error := __src.error }).adv
+              (W D)
+'Toolkit.other_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.OtherLaw : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (ρ n m c c' : ℕ)
+  (χ χ' : Law (Fin m → R)) (σ : Law (Fin (n + 2) → R)) (K L : ℝ),
+  Toolkit.LocalWithResidue R ρ →
+    Toolkit.Renyi₂ χ' χ K →
+      Toolkit.Renyi₂ σ (unif (Fin (n + 2) → R)) L →
+        Toolkit.Draws B (unif Bool) c →
+          Toolkit.Draws B (Toolkit.uniformGL R (Fin (n + 2))) c' →
+            Toolkit.Reduces B (Toolkit.Plain R n m χ).adv
+              (have __src := Toolkit.Plain R (n + 2) m χ';
+                { matrix := __src.matrix, secret := σ, error := __src.error }).adv
+              1 2 (2 * c + c' + 2 * (m + 3) * (n + 8) ^ 2) fun ε => √(2 * K * L * (ε + (↑ρ)⁻¹ ^ n / (↑ρ - 1)))
+'Toolkit.other_law_conditioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.OtherLaw.Conditioned : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (ρ n m c c' : ℕ)
+  (χ : Law (Fin m → R)) (E : (Fin m → R) → Prop) (K : ℝ),
+  Toolkit.LocalWithResidue R ρ →
+    0 < K →
+      1 / K ≤ χ.pr E →
+        Toolkit.Draws B (unif Bool) c →
+          Toolkit.Draws B (Toolkit.uniformGL R (Fin (n + 2))) c' →
+            Toolkit.Reduces B (Toolkit.Plain R n m χ).adv (Toolkit.Plain R (n + 2) m (χ.cond E)).adv 1 2
+              (2 * c + c' + 2 * (m + 3) * (n + 8) ^ 2) fun ε => √(2 * K * (ε + (↑ρ)⁻¹ ^ n / (↑ρ - 1)))
+'Toolkit.other_law_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.OtherLaw.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 16))] (E : (Fin 2048 → ZMod (2 ^ 16)) → Prop),
+  have source := Toolkit.LWE 1022 2048 (2 ^ 16) (Toolkit.Bin 8);
+  1 / 2 ≤ source.error.pr E →
+    Toolkit.Draws B (unif Bool) 1 →
+      Toolkit.Draws B (Toolkit.uniformGL (ZMod (2 ^ 16)) (Fin 1024)) (2 ^ 34) →
+        Toolkit.Reduces B source.adv (Toolkit.Plain (ZMod (2 ^ 16)) 1024 2048 (source.error.cond E)).adv 1 2 (2 ^ 35)
+          fun ε => 2 * √(ε + 2⁻¹ ^ 1022)
+'Toolkit.cheap_sampler' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.CheapSampler : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Fintype R] [Toolkit.Arith B R] (n m J c : ℕ)
+  (ψ ψ' : Law R) (μ : R → ℝ) (β L θ : ℝ),
+  ∑ x, |ψ'.mass x - ∑ t, μ t * ψ.mass (x - t)| ≤ β →
+    ∑ t, |μ t| + β ≤ L →
+      J ≤ n →
+        1 ≤ θ →
+          (∀ (p : ℝ), Toolkit.Draws B (coin p) c) →
+            Toolkit.ReducesBoth B (Toolkit.Plain R n m (ψ.iid (Fin m))) (Toolkit.Plain R (n + J) m (ψ'.iid (Fin m)))
+              (2 * m * Fintype.card R * (c + 17) + (m + J + 3) * (4 * J + 17) * (n + J + 7)) fun ε =>
+              L ^ m * (ε + 2 * ↑J * Toolkit.nonUnits R ^ (n - J + 1)) + (L + β * (θ - 1)) ^ m / θ ^ (J + 1)
+'Toolkit.cheap_sampler_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.CheapSampler.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 16))] (ψ : Law (ZMod (2 ^ 16))),
+  Toolkit.TrueGaussian ψ →
+    (∀ (p : ℝ), Toolkit.Draws B (coin p) 1) →
+      (Toolkit.ReducesBoth B (Toolkit.Plain (ZMod (2 ^ 16)) 1024 2048 (ψ.iid (Fin 2048)))
+          (Toolkit.LWE (1024 + 18) 2048 (2 ^ 16) (Toolkit.gaussian 13)) (2 ^ 33) fun ε => 1.14 * ε + 2⁻¹ ^ 128) ∧
+        Toolkit.ReducesBoth B (Toolkit.Plain (ZMod (2 ^ 16)) 1024 2048 (ψ.iid (Fin 2048)))
+          (Toolkit.LWE (1024 + 106) 2048 (2 ^ 16) (Toolkit.Bin 21)) (2 ^ 33) fun ε => 2.48 * ε + 2⁻¹ ^ 128
+'Toolkit.gaussian_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.GaussianTails : Prop :=
+have ψ := Toolkit.gaussian 46;
+|√(ψ.ex fun x => ↑x ^ 2) - 3.2| ≤ 5e-3 ∧ |((ψ.iid (Fin 2048)).pr fun e => ∃ i, 13 < |e i|) - 46e-3| ≤ 5e-4
+'Toolkit.gadget_trapdoor' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.GadgetTrapdoor : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (ρ n r m ℓ c c' : ℕ)
+  (χ : Law (Fin m → R)) (G : Matrix (Fin r) (Fin ℓ) R),
+  Toolkit.LocalWithResidue R ρ →
+    11 ≤ r →
+      m = n + r →
+        Toolkit.Inverts B R c →
+          Toolkit.Draws B χ c' →
+            Toolkit.Reduces B (Toolkit.Plain R n m χ).adv (Toolkit.vsUniform (Toolkit.trapdoorKey χ G)).adv ℓ 1
+              (ℓ * (c' + 2 * (m + 2) ^ 2) + 400 * (m + c + 6) ^ 3) fun ε => ↑ℓ * (1.001 * ε + (↑ρ)⁻¹ ^ n / (↑ρ - 1))
+'Toolkit.gadget_trapdoor_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.GadgetTrapdoor.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 24))] (G : Matrix (Fin 1024) (Fin 24576) (ZMod (2 ^ 24))),
+  Toolkit.Inverts B (ZMod (2 ^ 24)) 64 →
+    Toolkit.Draws B (Toolkit.inRing (ZMod (2 ^ 24)) (Toolkit.Bin 21)) 64 →
+      have source := Toolkit.LWE 1024 2048 (2 ^ 24) (Toolkit.Bin 21);
+      Toolkit.Reduces B source.adv (Toolkit.vsUniform (Toolkit.trapdoorKey source.error G)).adv 24576 1 (2 ^ 42)
+        fun ε => 24601 * ε + 2⁻¹ ^ 1000
+'Toolkit.half_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.HalfKey : Prop :=
+∀ (B : Toolkit.Operations) (q r k β m : ℕ) [inst : NeZero q] [Toolkit.Arith B (ZMod q)],
+  (∀ (ρ n c c' : ℕ) (χ : Law (Fin m → ZMod q)),
+      Toolkit.PrimePower q ρ →
+        11 ≤ r →
+          m = n + r →
+            Toolkit.Inverts B (ZMod q) c →
+              Toolkit.Draws B χ c' →
+                Toolkit.Reduces B (Toolkit.Plain (ZMod q) n m χ).adv (Toolkit.vsUniform (Toolkit.halfKey r k β χ)).adv
+                  (r * k) 1 (r * k * (c' + 3 * (m + 2) ^ 2) + 401 * (m + c + 6) ^ 3) fun ε =>
+                  ↑r * ↑k * (1.001 * ε + (↑ρ)⁻¹ ^ n / (↑ρ - 1))) ∧
+    ∀ (c : ℕ),
+      q ≤ β ^ k → Toolkit.ExtractsDigits B q β c → Toolkit.FindsPreimages B q r k β m (r * (k * (3 * r + c + 2) + 2))
+'Toolkit.half_key_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.HalfKey.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 16))],
+  have source := Toolkit.LWE 848 1584 (2 ^ 16) (Toolkit.Bin 1);
+  (Toolkit.Inverts B (ZMod (2 ^ 16)) 64 →
+      Toolkit.Draws B (Toolkit.inRing (ZMod (2 ^ 16)) (Toolkit.Bin 1)) 8 →
+        Toolkit.Reduces B source.adv (Toolkit.vsUniform (Toolkit.halfKey 736 8 4 source.error)).adv 5888 1 (2 ^ 41)
+          fun ε => 5894 * ε + 2⁻¹ ^ 800) ∧
+    (Toolkit.ExtractsDigits B (2 ^ 16) 4 64 → Toolkit.FindsPreimages B (2 ^ 16) 736 8 4 1584 (2 ^ 24))
+'Toolkit.fast_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.FastProduct : Prop :=
+∀ (B : Toolkit.Operations) (F : Type) [inst : Field F] [inst_1 : Fintype F] [Toolkit.Arith B F] (n L c c' c'' : ℕ)
+  (p t : ℕ → ℕ) [inst_3 : ∀ (i : ℕ), NeZero (p i)],
+  Monotone p →
+    (∀ i < L, t i ≤ p i + n) →
+      Toolkit.Inverts B F c →
+        (∀ i < L, Toolkit.Draws B (Toolkit.exactWeight F (Fin (p i + n)) (t i)) c') →
+          (∀ i < L, Toolkit.Draws B (Toolkit.sparseList F (p i + n) (t i)) (c'' * t i)) →
+            have T := ∑ i ∈ Finset.range L, (p (i + 1) - p i) * t i;
+            Toolkit.cells (Toolkit.FastProduct.Key F n p t L) = p 0 * n + 2 * T ∧
+              Toolkit.Draws B (Toolkit.FastProduct.key F n p t L) (3 * n * p 0 + c'' * T + p L) ∧
+                Toolkit.FastProduct.Multiplies F n p t B L (2 * n * p 0 + 4 * T + (3 * L + 2) * (p L + n)) ∧
+                  Toolkit.ReducesFrom B (fun i => (Toolkit.Dec F (p ↑i) (p ↑i + n) (t ↑i)).adv)
+                    (Toolkit.vsUniform
+                        ((Toolkit.FastProduct.key F n p t L).map (Toolkit.FastProduct.matrix F n p t L))).adv
+                    (p L - p 0) (p L * c' + 30 * L * (p L + n + c + 5) ^ 3) fun ε =>
+                    7 / 2 * ∑ i, (↑(p (↑i + 1)) - ↑(p ↑i)) * ε i
+'Toolkit.fast_product_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.FastProduct.Sized : Prop :=
+∀ (B : Toolkit.Operations) (F : Type) [inst : Field F] [inst_1 : Fintype F] [Toolkit.Arith B F],
+  let n := 2 ^ 15;
+  let p := fun i => 2 ^ (7 + i);
+  let t := fun i => [18760, 11376, 6336, 3387, 1790, 920, 485, 268].getD i 0;
+  Toolkit.Inverts B F 256 →
+    (∀ i < 8, Toolkit.Draws B (Toolkit.exactWeight F (Fin (p i + n)) (t i)) (2 ^ 30)) →
+      (∀ i < 8, Toolkit.Draws B (Toolkit.sparseList F (p i + n) (t i)) (64 * t i)) →
+        Toolkit.cells (Toolkit.FastProduct.Key F n p t 8) ≤ 2 ^ 26 ∧
+          Toolkit.Draws B (Toolkit.FastProduct.key F n p t 8) (2 ^ 31) ∧
+            Toolkit.FastProduct.Multiplies F n p t B 8 (3720 * n) ∧
+              Toolkit.ReducesFrom B (fun i => (Toolkit.Dec F (p ↑i) (p ↑i + n) (t ↑i)).adv)
+                (Toolkit.vsUniform ((Toolkit.FastProduct.key F n p t 8).map (Toolkit.FastProduct.matrix F n p t 8))).adv
+                32640 (2 ^ 57) fun ε => ∑ i, 448 * 2 ^ ↑i * ε i
+'Toolkit.digit_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.DigitMatrix : Prop :=
+∀ (B : Toolkit.Operations) (q β ℓ n m b c : ℕ) [inst : NeZero q] [inst_1 : NeZero β] [Toolkit.Arith B (ZMod q)]
+  (χ : Law (Fin m → ZMod q)),
+  q = β ^ ℓ →
+    Toolkit.ExtractsDigits B q β c →
+      have 𝒜 := Toolkit.digitMatrix q β m (n * ℓ);
+      have steps := (m + n + 1) * (n + 1) * (ℓ + 1) * (c + 11);
+      (Toolkit.ReducesBoth B (Toolkit.Plain (ZMod q) n m χ)
+          (have __src := Toolkit.Plain (ZMod q) (n * ℓ) m χ;
+          { matrix := 𝒜, secret := __src.secret, error := __src.error })
+          steps fun ε => ε) ∧
+        Toolkit.Reduces B (Toolkit.SIS (unif (Matrix (Fin m) (Fin n) (ZMod q))) b).adv (Toolkit.SIS 𝒜 b).adv 1 1 steps
+          fun ε => ε
+'Toolkit.digit_matrix_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.DigitMatrix.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 15))],
+  Toolkit.ReducesBoth B (Toolkit.LWE 640 19200 (2 ^ 15) (Toolkit.Bin 16))
+    (have __src := Toolkit.LWE 9600 19200 (2 ^ 15) (Toolkit.Bin 16);
+    { matrix := Toolkit.digitMatrix (2 ^ 15) 2 19200 9600, secret := __src.secret, error := __src.error })
+    (2 ^ 43) fun ε => ε
+'Toolkit.symmetric_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SymmetricBlocks : Prop :=
+∀ (B : Toolkit.Operations) (R : Type) [inst : CommRing R] [inst_1 : Finite R] [Toolkit.Arith B R] (ρ n t g c : ℕ)
+  (χ : Law (Fin (2 * n + t) → R)),
+  Toolkit.LocalWithResidue R ρ →
+    2 ≤ g →
+      g < n →
+        Toolkit.Inverts B R c →
+          have blocks :=
+            have __src := Toolkit.Plain R n (2 * n + t) χ;
+            { matrix := Toolkit.symmetricBlocks R n t, secret := __src.secret, error := __src.error };
+          (Toolkit.ReducesBoth B (Toolkit.Plain R (n - g) (2 * n + t) χ) blocks
+              (1000 * (n + 1) ^ 4 * (n ^ 2 + t + c + 1)) fun ε =>
+              (ε + 8 * (↑ρ)⁻¹ ^ (2 * g + 2)) / Toolkit.spanProbability ρ (n - g) g) ∧
+            Toolkit.Reduces B blocks.adv (Toolkit.Plain R (n + g) (2 * n + t) χ).adv 1 1
+              (600 * (n + 1) ^ 2 * (n + t + c + 1)) fun ε => ε + 2 * (↑ρ)⁻¹ ^ g
+'Toolkit.symmetric_blocks_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SymmetricBlocks.Sized : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod 65521)],
+  Toolkit.ReducesBoth B (Toolkit.LWE 1020 2056 65521 (Toolkit.Bin 16))
+    (have __src := Toolkit.LWE 1024 2056 65521 (Toolkit.Bin 16);
+    { matrix := Toolkit.symmetricBlocks (ZMod 65521) 1024 8, secret := __src.secret, error := __src.error })
+    (2 ^ 71) fun ε => 1.001 * ε + 2⁻¹ ^ 156
+'Toolkit.symmetric_blocks_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.SymmetricBlocks.Fast : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod 65521)],
+  Toolkit.Inverts B (ZMod 65521) 32 →
+    Toolkit.ReducesBoth B (Toolkit.LWE 1014 2056 65521 (Toolkit.Bin 16))
+      (have __src := Toolkit.LWE 1024 2056 65521 (Toolkit.Bin 16);
+      { matrix := Toolkit.symmetricBlocks (ZMod 65521) 1024 8, secret := __src.secret, error := __src.error })
+      (2 ^ 40) fun ε => 1.001 * ε + 2⁻¹ ^ 140
+'Toolkit.description_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.DescriptionCount : Prop :=
+∀ (R : Type) [inst : CommRing R] [inst_1 : Fintype R] (m m' n r K w : ℕ) (H : Fin K → Matrix (Fin r) (Fin m') R),
+  1 ≤ m →
+    ((unif (Matrix (Fin m) (Fin n) R)).pr fun A => ∃ i T, Toolkit.SparseEmbeds w A (H i) T) ≤
+      ↑K * (↑m * ↑(Fintype.card R)) ^ (w * m') / ↑(Fintype.card R) ^ (n * r)
+'Toolkit.description_count_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.DescriptionCount.Sized : Prop :=
+∀ (H : (Fin 16384 → Bool) → Matrix (Fin 16384) (Fin 32768) (ZMod 2)),
+  ((unif (Matrix (Fin (2 ^ 20)) (Fin 674) (ZMod 2))).pr fun A => ∃ i T, Toolkit.SparseEmbeds 16 A (H i) T) ≤ 2⁻¹ ^ 128
+'Toolkit.public_key_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.PublicKeyExample : Prop :=
+∀ (B : Toolkit.Operations) [Toolkit.Arith B (ZMod (2 ^ 16))] (ψ : Law (ZMod (2 ^ 16))),
+  have source := Toolkit.Plain (ZMod (2 ^ 16)) 1024 2048 (ψ.iid (Fin 2048));
+  have cut := Toolkit.inRing (ZMod (2 ^ 16)) (Toolkit.gaussian 13);
+  have short :=
+    have __src := Toolkit.Plain (ZMod (2 ^ 16)) 1042 996 (cut.iid (Fin 996));
+    { matrix := __src.matrix, secret := cut.iid (Fin 1042), error := __src.error };
+  Toolkit.TrueGaussian ψ →
+    (∀ (p : ℝ), Toolkit.Draws B (coin p) 1) →
+      Toolkit.Inverts B (ZMod (2 ^ 16)) 64 →
+        Toolkit.Draws B cut 64 →
+          (Toolkit.Reduces B source.adv short.adv 1 1 (2 ^ 38) fun ε => 1.15 * ε + 2⁻¹ ^ 127) ∧
+            Toolkit.Reduces B source.adv (Toolkit.vsUniform (short.manySecrets 8)).adv 8 1 (2 ^ 38) fun ε =>
+              9.2 * ε + 2⁻¹ ^ 124
+'Toolkit.prices_are_met' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.PricesAreMet : Prop :=
+∀ (q : ℕ) [inst : NeZero q],
+  Toolkit.Arith (Toolkit.ordinary q) (ZMod q) ∧
+    (∀ (β : ℕ), Toolkit.ExtractsDigits (Toolkit.ordinary q) q β 1) ∧
+      Toolkit.Computes (Toolkit.ordinary q) (fun x => ↑x.val) 1 ∧
+        (∀ (Y : Type) [inst : Toolkit.Layout Y] (μ : Law Y), Toolkit.Draws (Toolkit.ordinary q) μ (Toolkit.cells Y)) ∧
+          ∀ (ρ bits : ℕ),
+            Toolkit.PrimePower q ρ → q ≤ 2 ^ bits → Toolkit.Inverts (Toolkit.ordinary q) (ZMod q) (2 * bits)
+'Toolkit.circuits_are_programs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.CircuitsArePrograms : Prop :=
+∀ (B : Toolkit.Operations) (q n S c : ℕ) [inst : NeZero q] [Toolkit.Arith B (ZMod q)] (X : Type)
+  [inst_2 : Toolkit.Layout X] [inst_3 : Complexity.Bits X],
+  Toolkit.InBinary q X →
+    Toolkit.ExtractsDigits B q 2 c →
+      (∀ (D : X → Bool), Complexity.HasCirc D S → Toolkit.Computes B D ((S + 1) * (2 * c + 20))) ∧
+        ∀ (A : X → Fin n → ZMod q),
+          Complexity.HasCirc A S → Toolkit.Computes B A ((S + n * (Nat.clog 2 q + 1)) * (2 * c + 20))
+'Toolkit.programs_run_on_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ProgramsRunOnRAM : Prop :=
+∀ (q c w : ℕ) [NeZero q] (X Y : Type) [inst : Toolkit.Layout X] [inst_1 : Toolkit.Layout Y] (input : X → List ℕ)
+  (output : Y → List ℕ) (f : X → Law Y),
+  have time := 15 * (c + Toolkit.cells X + Toolkit.cells Y);
+  Toolkit.Written q X input →
+    Toolkit.Written q Y output →
+      Toolkit.Program (Toolkit.ordinary q) f c →
+        2 * q ^ 2 + time < 2 ^ w →
+          ∃ machine advice,
+            List.length machine ≤ time ∧
+              ∀ (x : X) (y : List ℕ),
+                (advice.pr fun stream => machine.Outputs w (input x) stream y time) = (f x).pr fun x => output x = y
+'Toolkit.reductions_run_on_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.ReductionsRunOnRAM : Prop :=
+∀ (q k c w : ℕ) [NeZero q] (X Y X' Y' : Type) [inst : Toolkit.Layout X] [inst_1 : Toolkit.Layout Y]
+  [inst_2 : Toolkit.Layout X'] [inst_3 : Toolkit.Layout Y'] (query : X → List ℕ) (answer : Y → List ℕ)
+  (input : X' → List ℕ) (output : Y' → List ℕ) (W : (X → Law Y) → X' → Law Y'),
+  have time := (7 * k + 15) * (c + Toolkit.cells X' + Toolkit.cells X + k * Toolkit.cells Y + Toolkit.cells Y');
+  Toolkit.Written q X query →
+    Toolkit.Written q Y answer →
+      Toolkit.Written q X' input →
+        Toolkit.Written q Y' output →
+          Toolkit.Calls (Toolkit.ordinary q) W k c →
+            2 * q ^ 2 + time < 2 ^ w →
+              ∃ M,
+                Toolkit.CallsOnRAM w (Toolkit.cells X) M k time ∧
+                  ∀ (D : X → Law Y) (solver : List ℕ → Law (List ℕ)),
+                    (∀ (x : X), solver (query x) = (D x).map answer) →
+                      ∀ (x : X'), M solver (input x) = (W D x).map output
+'Toolkit.public_key_on_machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Toolkit.PublicKeyOnMachines : Prop :=
+∀ (ψ : Law (ZMod (2 ^ 16))) (input : Toolkit.Samples (ZMod (2 ^ 16)) (Fin 2048) (Fin 1024) → List ℕ) (S w : ℕ) (ε : ℝ),
+  have source := Toolkit.Plain (ZMod (2 ^ 16)) 1024 2048 (ψ.iid (Fin 2048));
+  have cut := Toolkit.inRing (ZMod (2 ^ 16)) (Toolkit.gaussian 13);
+  have short :=
+    have __src := Toolkit.Plain (ZMod (2 ^ 16)) 1042 996 (cut.iid (Fin 996));
+    { matrix := __src.matrix, secret := cut.iid (Fin 1042), error := __src.error };
+  have time := 15 * (22 * S + 2 ^ 38 + 2 ^ 22);
+  Toolkit.TrueGaussian ψ →
+    Toolkit.Written (2 ^ 16) (Toolkit.Samples (ZMod (2 ^ 16)) (Fin 2048) (Fin 1024)) input →
+      2 ^ 33 + time < 2 ^ w →
+        Toolkit.HardForRAM source.decision input w time ε →
+          Cryptography.Indist S (9.2 * ε + 2⁻¹ ^ 124) (short.manySecrets 8)
+            (unif (Matrix (Fin 996) (Fin 1042) (ZMod (2 ^ 16)) × Matrix (Fin 996) (Fin 8) (ZMod (2 ^ 16))))

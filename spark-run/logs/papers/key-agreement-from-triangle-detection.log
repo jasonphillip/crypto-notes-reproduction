@@ -1,0 +1,197 @@
+# 2026-12-23T02:12:39Z  check.py key-agreement-from-triangle-detection  JOBS=4
+OK Shared.Algebra.Fields.Cyclotomic 4s
+OK TriangleKeys.Definitions.Algorithms 4s
+OK TriangleKeys.Cost.Attribute 4s
+OK Shared.Probability.RandomSubsets 5s
+OK TriangleKeys.Appendix.Directions 5s
+OK TriangleKeys.Cost.Writing 5s
+OK TriangleKeys.Cost.Growth 5s
+OK TriangleKeys.Definitions.Problems 5s
+OK TriangleKeys.Cost.Numbers 3s
+OK TriangleKeys.Appendix.Behrend 4s
+OK TriangleKeys.Definitions.Security 3s
+OK TriangleKeys.Models.Circuits.Wires 5s
+OK TriangleKeys.Definitions.Bilinear 3s
+OK TriangleKeys.Cost.Formula 4s
+OK TriangleKeys.Definitions.Construction 5s
+OK TriangleKeys.Appendix.BorderRank 7s
+OK TriangleKeys.Cost.Known 5s
+OK TriangleKeys.Appendix.Hashing 6s
+OK TriangleKeys.Cost.Sizes 5s
+OK TriangleKeys.Models.Counts 4s
+OK TriangleKeys.Definitions.Layouts 4s
+OK TriangleKeys.Cost.Local 5s
+OK TriangleKeys.Models.Circuits.Size 4s
+OK TriangleKeys.Models.Programs.Arithmetic 8s
+OK TriangleKeys.Reduction.Isolation 6s
+OK TriangleKeys.Cost.Tables 4s
+OK TriangleKeys.Models.Programs.Formulas 4s
+OK TriangleKeys.Models.Circuits.Words 6s
+OK TriangleKeys.Cost.Tactic 4s
+OK TriangleKeys.Models.Circuits.Coins 5s
+OK TriangleKeys.Models.Programs.Machines 5s
+OK TriangleKeys.Models.Circuits.Formulas 5s
+OK TriangleKeys.Cost.Sums 4s
+OK TriangleKeys.Appendix.Exponent 5s
+OK TriangleKeys.Models.Programs 6s
+OK TriangleKeys.Models.Circuits 5s
+OK TriangleKeys.Appendix.Blocks 4s
+OK TriangleKeys.Appendix.Laser 6s
+OK TriangleKeys.Models 4s
+OK TriangleKeys.Reduction.Decoding 5s
+OK TriangleKeys.Models.LowerBounds.Reading 5s
+OK TriangleKeys.Appendix.Winograd 10s
+OK TriangleKeys.Appendix.SumInequality 7s
+OK TriangleKeys.Cost.Samples 6s
+OK TriangleKeys.Protocol.Hybrid 5s
+OK TriangleKeys.Appendix.Square 5s
+OK TriangleKeys.Appendix.TwoSteps 6s
+OK TriangleKeys.Protocol.Field 7s
+OK TriangleKeys.Appendix.Formula 4s
+OK TriangleKeys.Cost.Solving 4s
+OK TriangleKeys.Products.Shapes 5s
+OK TriangleKeys.Reduction.Masking 4s
+OK TriangleKeys.Protocol.Matching 6s
+OK TriangleKeys.Protocol.Withstanding 4s
+OK TriangleKeys.Cost.Tuples 3s
+OK TriangleKeys.Layouts.Sizes 8s
+OK TriangleKeys.Protocol.Indices 4s
+OK TriangleKeys.Statements 4s
+OK TriangleKeys.Appendix.Distributions 5s
+OK TriangleKeys.Models.LowerBounds.Problems 6s
+OK TriangleKeys.Protocol.Ideal 7s
+OK TriangleKeys.Products.Cutting 6s
+OK TriangleKeys.Models.LowerBounds 6s
+OK TriangleKeys.Products.Kronecker 7s
+OK TriangleKeys.Reduction.Simulation 5s
+OK TriangleKeys.Reduction.Algorithm 4s
+OK TriangleKeys.Protocol.Drawing 8s
+OK TriangleKeys.Products.Recursion 7s
+OK TriangleKeys.Protocol.Parties 5s
+OK TriangleKeys.Products.Omega 6s
+OK TriangleKeys.Protocol.ManyBits 5s
+OK TriangleKeys.Appendix.Table 15s
+OK TriangleKeys.Cost.Graphs 3s
+OK TriangleKeys.Appendix 5s
+OK TriangleKeys.Products.Field 6s
+OK TriangleKeys.Protocol.Inverters 6s
+OK TriangleKeys.Layouts.Matrices 3s
+OK TriangleKeys.Products 4s
+OK TriangleKeys.Sanity.Parties 3s
+OK TriangleKeys.Reduction.Cost 15s
+OK TriangleKeys.Triangles.Values 5s
+OK TriangleKeys.Protocol.Attacks 7s
+OK TriangleKeys.Triangles.Detection 5s
+OK TriangleKeys.Reduction 5s
+OK TriangleKeys.Triangles.Limits 3s
+OK TriangleKeys.Sanity.Powers 5s
+OK TriangleKeys.Sanity.Writing 3s
+OK TriangleKeys.Models.Circuits.Comparison 3s
+OK TriangleKeys.Layouts.Cliques 6s
+OK TriangleKeys.Sanity.Games 6s
+OK TriangleKeys.Sanity.Field 5s
+OK TriangleKeys.FourCliques.Detection 4s
+OK TriangleKeys.FourCliques.Layout 7s
+OK TriangleKeys.Triangles.Costs 9s
+OK TriangleKeys.FourCliques.Sums 3s
+OK TriangleKeys.Triangles.UnequalBlocks 5s
+OK TriangleKeys.Triangles.SquareBlocks 7s
+OK TriangleKeys.Sanity 3s
+OK TriangleKeys.FourCliques.Costs 7s
+OK TriangleKeys.Triangles 5s
+OK TriangleKeys.FourCliques 3s
+OK TriangleKeys.Main 3s
+built 280 of 280 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Polynomial.Roots 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Algebra.Fields.Basic 3s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Complexity.Definitions.WordMachine 5s
+OK Shared.Algebra.Fields.Existence 6s
+OK Shared.LinearAlgebra.Definitions.Tensors 4s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Cryptography.Definitions.Attackers 6s
+OK Shared.Algebra.Fields.Defs 5s
+OK TriangleKeys.Definitions.Bilinear 5s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Algebra.Fields.Subfields 4s
+OK TriangleKeys.Definitions.Algorithms 4s
+OK Shared.Algebra.Fields.Cyclotomic 5s
+OK TriangleKeys.Definitions.Problems 4s
+OK TriangleKeys.Definitions.Security 3s
+OK TriangleKeys.Definitions.Construction 4s
+OK TriangleKeys.Definitions.Layouts 3s
+OK TriangleKeys.Statements 3s
+built 25 of 25 modules
+TRUSTED 7 files, 605 lines
+LIBRARY 18 files, 1497 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS TriangleKeys.trichotomy : TriangleKeys.Trichotomy (5331 declarations replayed)
+PASS TriangleKeys.main_theorem : TriangleKeys.MainTheorem (0 declarations replayed)
+PASS TriangleKeys.cost_of_the_parties : TriangleKeys.CostOfTheParties (0 declarations replayed)
+PASS TriangleKeys.explicit_parties : TriangleKeys.ExplicitParties (2 declarations replayed)
+PASS TriangleKeys.explicit_trichotomy : TriangleKeys.ExplicitTrichotomy (3 declarations replayed)
+PASS TriangleKeys.public_key : TriangleKeys.PublicKey (2 declarations replayed)
+PASS TriangleKeys.one_way_function : TriangleKeys.OneWayFunction (5 declarations replayed)
+PASS TriangleKeys.fixed_hardness : TriangleKeys.FixedHardness (9 declarations replayed)
+PASS TriangleKeys.threshold : TriangleKeys.Threshold (2 declarations replayed)
+PASS TriangleKeys.exponent_from_hardness : TriangleKeys.ExponentFromHardness (2 declarations replayed)
+PASS TriangleKeys.exponents_of_products : TriangleKeys.ExponentsOfProducts (0 declarations replayed)
+PASS TriangleKeys.triangles_from_products : TriangleKeys.TrianglesFromProducts (0 declarations replayed)
+PASS TriangleKeys.attacks : TriangleKeys.Attacks (20 declarations replayed)
+PASS TriangleKeys.gap_is_small : TriangleKeys.GapIsSmall (11 declarations replayed)
+PASS TriangleKeys.reduction : TriangleKeys.Reduction (0 declarations replayed)
+PASS TriangleKeys.any_pattern : TriangleKeys.AnyPattern (4 declarations replayed)
+PASS TriangleKeys.unequal_blocks : TriangleKeys.UnequalBlocks (9 declarations replayed)
+PASS TriangleKeys.four_cliques : TriangleKeys.FourCliques (110 declarations replayed)
+PASS TriangleKeys.four_cliques_from_products : TriangleKeys.FourCliquesFromProducts (19 declarations replayed)
+PASS TriangleKeys.rectangular_products : TriangleKeys.RectangularProducts (0 declarations replayed)
+PROOF-ONLY TriangleKeys.field_of_values (3 declarations replayed)
+PROOF-ONLY TriangleKeys.number_fin (0 declarations replayed)
+PROOF-ONLY TriangleKeys.inOrder_fin (0 declarations replayed)
+PROOF-ONLY TriangleKeys.problems_written_faithfully [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TriangleKeys.tables_written_faithfully [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TriangleKeys.addresses_written_faithfully [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TriangleKeys.protocols_written_faithfully [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TriangleKeys.Works.exact_protocol (4 declarations replayed)
+PROOF-ONLY TriangleKeys.Withstands.powers_of_two (4 declarations replayed)
+PROOF-ONLY TriangleKeys.OneWay.powers_of_two (1 declarations replayed)
+PROOF-ONLY TriangleKeys.needs_triangles (17 declarations replayed)
+PROOF-ONLY TriangleKeys.le_of_implemented [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Needs.le_ω (0 declarations replayed)
+PROOF-ONLY TriangleKeys.sendsKey_works [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY TriangleKeys.sendsKey_not_withstands [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TriangleKeys.sendsKey_not_encryptsManyBits [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY TriangleKeys.keepsKey_withstands [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY TriangleKeys.keepsKey_not_works [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TriangleKeys.not_oneWay (4 declarations replayed)
+PROOF-ONLY TriangleKeys.unequalBlocks_hasExponents [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.add_le_bilinearExponent (0 declarations replayed)
+PROOF-ONLY TriangleKeys.bilinearExponent_one (0 declarations replayed)
+PROOF-ONLY TriangleKeys.hasCost_circuits_iff [2 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY TriangleKeys.HasCost.of_explicit (1 declarations replayed)
+PROOF-ONLY TriangleKeys.close_idealSession [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.negligible_slack [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Evaluates.works [44 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Evaluates.exists_eve [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Layout.isolation [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Layout.OnlySolution.value_hide [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Layout.OnlySolution.law_hide [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.HasExponents.computes_hide [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Layout.Breaks.algorithm_right [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.HasExponents.samples_algorithm [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.BlockSizes.hasExponents [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Appendix.sum_inequality [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Appendix.laser [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Appendix.Parameters.bilinearExponent_le_bound [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TriangleKeys.Four.hasExponents [4 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 599fd272ec09f366 passed

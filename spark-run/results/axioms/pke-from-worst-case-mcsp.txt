@@ -1,0 +1,120 @@
+# lean exit status 0
+# theorems asked: 11
+'CircuitMinimization.encryption_from_minimization' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.EncryptionFromMinimization : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    γ < 1 / 2 →
+      ∃ E,
+        ∀ (c δ : ℝ),
+          0 < c →
+            0 < δ → CircuitMinimization.SecureUnder E γ fun n => CircuitMinimization.MinimizationIsHard n (c * ↑n) δ
+'CircuitMinimization.encryption_against_every_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.EncryptionAgainstEveryPolynomial : Prop :=
+∀ (c δ : ℝ),
+  0 < c →
+    0 < δ →
+      ((∀ᶠ (n : ℕ) in Filter.atTop, CircuitMinimization.MinimizationIsHard n (c * ↑n) δ) →
+          Cryptography.CCAEncryptionExists Cryptography.Polynomially) ∧
+        ((∃ᶠ (n : ℕ) in Filter.atTop, CircuitMinimization.MinimizationIsHard n (c * ↑n) δ) →
+          Cryptography.CCAEncryptionExists Cryptography.InfinitelyOften)
+'CircuitMinimization.encryption_at_each_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.EncryptionAtEachLength : Prop :=
+∀ (γ ε : ℝ),
+  0 < γ →
+    γ < ε →
+      ε < 1 / 2 →
+        ∃ E,
+          ∀ (c δ : ℝ),
+            0 < c →
+              0 < δ →
+                ∀ᶠ (t : ℕ) in Filter.atTop,
+                  ∀ (n : ℕ),
+                    have ℓ := ↑(Nat.log 2 t);
+                    have σ := ℓ * Real.logb 2 ℓ ^ (1 / 2 - 3 * (ε - γ) / 5);
+                    σ ≤ ↑⌊c * ↑n⌋₊ →
+                      ↑⌊c * ↑n⌋₊ ≤ 2 * σ →
+                        CircuitMinimization.MinimizationIsHard n (c * ↑n) δ → CircuitMinimization.IsSecure E γ t
+'CircuitMinimization.minimization_makes_learning_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.MinimizationMakesLearningHard : Prop :=
+∀ (c δ : ℝ),
+  0 < c →
+    0 < δ →
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        CircuitMinimization.MinimizationIsHard n (c * ↑n) δ → CircuitMinimization.LearningIsHard n (c * ↑n) (δ / 18)
+'CircuitMinimization.learning_or_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.LearningOrEncryption : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    γ < 1 / 2 →
+      ∃ E,
+        (∀ (c δ : ℝ),
+            0 < c → 0 < δ → ∀ᶠ (n : ℕ) in Filter.atTop, CircuitMinimization.Learnable n ⌊c * ↑n⌋₊ ⌊2 ^ (δ * ↑n)⌋₊) ∨
+          ∃ᶠ (t : ℕ) in Filter.atTop, CircuitMinimization.IsSecure E γ t
+'CircuitMinimization.encryption_from_learning' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.EncryptionFromLearning : Prop :=
+∀ (γ ε : ℝ),
+  0 < γ →
+    γ < ε →
+      ε < 1 / 2 →
+        ∃ E,
+          ∀ (c : ℕ),
+            ∀ᶠ (t : ℕ) in Filter.atTop,
+              ∀ (n s : ℕ),
+                have ℓ := ↑(Nat.log 2 t);
+                have σ := ℓ * Real.logb 2 ℓ ^ (1 / 2 - 3 * (ε - γ) / 5);
+                σ ≤ ↑s →
+                  ↑s ≤ 2 * σ →
+                    n ≤ s ^ c →
+                      ¬CircuitMinimization.Learnable n s (2 ^ ⌊↑s / Real.logb 2 ↑s ^ (1 / 2 - ε)⌋₊) →
+                        CircuitMinimization.IsSecure E γ t
+'CircuitMinimization.encryption_from_weak_prf' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.EncryptionFromWeakPrf : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    γ < 1 / 2 →
+      ∃ E,
+        ∀ (c δ : ℝ),
+          0 < c → 0 < δ → CircuitMinimization.SecureUnder E γ fun n => CircuitMinimization.WeakPrfExists n (c * ↑n) δ
+'CircuitMinimization.encryption_from_no_natural_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.EncryptionFromNoNaturalProofs : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    γ < 1 / 2 →
+      ∃ E,
+        ∀ (c : ℝ),
+          0 < c → CircuitMinimization.SecureUnder E γ fun n => ¬CircuitMinimization.NaturalPropertyExists n (c * ↑n)
+'CircuitMinimization.encryption_beyond_linear_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.EncryptionBeyondLinearSize : Prop :=
+∀ (γ a : ℝ),
+  0 < γ →
+    0 ≤ a →
+      a + γ < 1 / 2 →
+        ∃ E,
+          ∀ (c δ : ℝ),
+            0 < c →
+              0 < δ →
+                have s := fun n => c * ↑n * Real.logb 2 ↑n ^ a;
+                (CircuitMinimization.SecureUnder E γ fun n => CircuitMinimization.MinimizationIsHard n (s n) δ) ∧
+                  (CircuitMinimization.SecureUnder E γ fun n => CircuitMinimization.WeakPrfExists n (s n) δ) ∧
+                    (CircuitMinimization.SecureUnder E γ fun n => ¬CircuitMinimization.NaturalPropertyExists n (s n)) ∧
+                      CircuitMinimization.SecureUnder E γ fun n => CircuitMinimization.LearningIsHard n (s n) δ
+'CircuitMinimization.refutation_gives_natural_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.RefutationGivesNaturalProofs : Prop :=
+((∀ (c δ : ℝ), 0 < c → 0 < δ → ∃ᶠ (n : ℕ) in Filter.atTop, ¬CircuitMinimization.MinimizationIsHard n (c * ↑n) δ) →
+    ∀ (c : ℝ), 0 < c → ∃ᶠ (n : ℕ) in Filter.atTop, CircuitMinimization.NaturalPropertyExists n (c * ↑n)) ∧
+  ((∀ (c δ : ℝ), 0 < c → 0 < δ → ∀ᶠ (n : ℕ) in Filter.atTop, ¬CircuitMinimization.MinimizationIsHard n (c * ↑n) δ) →
+    ∀ (c : ℝ), 0 < c → ∀ᶠ (n : ℕ) in Filter.atTop, CircuitMinimization.NaturalPropertyExists n (c * ↑n))
+'CircuitMinimization.circuits_are_short_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CircuitMinimization.CircuitsAreShortSums : Prop :=
+∀ (c : ℕ),
+  1 ≤ c →
+    ∀ᶠ (s : ℕ) in Filter.atTop,
+      ∀ n ≤ s ^ c,
+        have K := 4 ^ ⌈Real.logb 2 (Real.logb 2 ↑s)⌉₊;
+        have g := ⌊↑s * Real.logb 2 (Real.logb 2 ↑s) ^ 3 / √(Real.logb 2 ↑s)⌋₊;
+        ∃ v ν F,
+          ↑v ≤ 80 * ↑c * ↑s * Real.logb 2 ↑s ∧
+            ν ≤ 2 ^ g ∧
+              (∀ (i : Fin ν) (k : Fin K) (p : Fin g → ZMod 2), Complexity.HasCirc (F.entry i k p) (2 ^ g)) ∧
+                ∀ (f : CircuitMinimization.TruthTable n), Complexity.HasCirc f s → ∃ d, F.value d = f

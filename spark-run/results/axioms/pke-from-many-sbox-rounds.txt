@@ -1,0 +1,95 @@
+# lean exit status 0
+# theorems asked: 11
+'ManyRounds.encryption_from_any_number_of_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.EncryptionFromAnyNumberOfRounds : Prop :=
+∀ r ≥ 2,
+  ∀ (θ : ℝ),
+    0 < θ →
+      θ ≤ 1 / 4 →
+        ∀ᶠ (D : ℕ) in Filter.atTop,
+          Odd D →
+            ManyRounds.ImpliesPublicKeys fun u Z =>
+              ∃ K M,
+                (∀ (j : ℕ) (c : Fin D) (s : Fin 2), ManyRounds.IsSuitable (M j c s)) ∧
+                  ManyRounds.KPA (ManyRounds.cipher r M) (ManyRounds.plaintexts θ D u) Z
+'ManyRounds.encryption_from_any_latin_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.EncryptionFromAnyLatinSquares : Prop :=
+∀ r ≥ 2,
+  ∀ (θ : ℝ),
+    0 < θ →
+      θ ≤ 1 / 4 →
+        ∀ᶠ (D : ℕ) in Filter.atTop,
+          ManyRounds.ImpliesPublicKeys fun u Z => ∃ C, ManyRounds.KPA (C.cipher r) (ManyRounds.plaintexts θ D u) Z
+'ManyRounds.shifts_form_a_latin_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.ShiftsFormALatinSquare : Prop :=
+∀ (D u : ℕ),
+  Odd D →
+    ∀ (K : ManyRounds.BinaryField u) (M : ℕ → Fin D → Fin 2 → Matrix (Fin D) (Fin D) K.carrier),
+      (∀ (j : ℕ) (c : Fin D) (s : Fin 2), ManyRounds.IsSuitable (M j c s)) →
+        ∃ column,
+          ∃ (latin : ∀ (j : ℕ) (s : Fin 2), Function.Bijective fun β => (β s, column j β)),
+            ∃ matrix,
+              ∃ (suitable : ∀ (j : ℕ) (c : Fin D) (s : Fin 2), ManyRounds.IsSuitable (matrix j c s)),
+                ∃ name,
+                  let C := { K := K, column := column, latin := latin, matrix := matrix, suitable := suitable };
+                  ∀ (r : ℕ) (key : Fin r → ManyRounds.Cell D → Equiv.Perm (ManyRounds.Word C.K.carrier))
+                    (x : ManyRounds.Cell D → ManyRounds.Word K.carrier),
+                    ManyRounds.cipher r M (fun j => key j ∘ ⇑name) (x ∘ ⇑name) = C.cipher r key x ∘ ⇑name
+'ManyRounds.cipher_is_a_short_sum_of_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.CipherIsAShortSumOfProducts : Prop :=
+∀ J ≥ 1,
+  ∀ (γ : ℝ),
+    0 < γ →
+      γ < 1 / 2 →
+        ∀ᶠ (D : ℕ) in Filter.atTop,
+          ∀ r ≥ 1,
+            ∀ᶠ (u : ℕ) in Filter.atTop,
+              ∀ (C : ManyRounds.Design D u) (o : Complexity.Idx (ManyRounds.State D C.K.carrier)),
+                have n := 2 * u * D ^ 2;
+                ∃ m ≤ 2 ^ ⌊↑(r * n) / Real.log ↑D ^ γ⌋₊,
+                  ManyRounds.IsSumOfProducts (fun key p => Complexity.bit o (C.cipher r key p)) m (2 ^ J)
+                    (2 * n / 2 ^ J)
+'ManyRounds.hint_problem_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.HintProblemIsHard : Prop :=
+∀ r ≥ 2,
+  ∀ D ≥ 300 * r,
+    ∃ F > 0,
+      ∀ᶠ (y : ℕ) in Filter.atTop,
+        ∀ (L : ℕ),
+          F * (L + y) ≤ 2 ^ (y / F) →
+            (∀ (u : ℕ),
+                y ≤ F * u → u ≤ y → ∃ C, ManyRounds.KPA (C.cipher r) ((4 ^ u) ^ (5 * D * r)) (2 ^ (F * (L + y)))) →
+              ManyRounds.HintIsHard y L
+'ManyRounds.random_matrices_are_suitable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.RandomMatricesAreSuitable : Prop :=
+∀ (D : ℕ),
+  ∃ c,
+    ∀ (u : ℕ) (K : ManyRounds.BinaryField u),
+      ((unif (Matrix (Fin D) (Fin D) K.carrier)).pr fun M => ¬ManyRounds.IsSuitable M) ≤ c / 2 ^ (u / 2)
+'ManyRounds.four_rounds_are_broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.FourRoundsAreBroken : Prop :=
+∀ r ≤ 4,
+  ∀ (θ : ℝ),
+    0 < θ →
+      ∀ᶠ (D : ℕ) in Filter.atTop,
+        ∃ J,
+          ∀ᶠ (u : ℕ) in Filter.atTop,
+            ∀ (C : ManyRounds.Design D u) (Seed : Type) [inst : Finite Seed] [inst_1 : Nonempty Seed]
+              (key : Seed → Fin r → ManyRounds.Cell D → Equiv.Perm (ManyRounds.Word C.K.carrier)),
+              ¬ManyRounds.KPA (fun s => C.cipher r (key s)) (ManyRounds.plaintexts θ D u) ((4 ^ u) ^ J)
+'ManyRounds.another_round_is_safer' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.AnotherRoundIsSafer : Prop :=
+∀ (D : ℕ),
+  ∃ c,
+    ∀ (u : ℕ) (C : ManyRounds.Design D u) (r q Z : ℕ),
+      ManyRounds.KPA (C.cipher r) q (Z + q * (4 ^ u) ^ c) → ManyRounds.KPA (C.cipher (r + 1)) q Z
+'ManyRounds.designs_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.DesignsExist : Prop :=
+∀ (D : ℕ), ∀ᶠ (u : ℕ) in Filter.atTop, Nonempty (ManyRounds.Design D u)
+'ManyRounds.cipher_is_a_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.CipherIsAPermutation : Prop :=
+∀ (D u : ℕ) (C : ManyRounds.Design D u) (r : ℕ)
+  (key : Fin r → ManyRounds.Cell D → Equiv.Perm (ManyRounds.Word C.K.carrier)), Function.Bijective (C.cipher r key)
+'ManyRounds.one_pair_reveals_nothing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ManyRounds.Statements.OnePairRevealsNothing : Prop :=
+∀ (D u : ℕ) (C : ManyRounds.Design D u), ∀ r ≥ 1, ∀ (Z : ℕ), ManyRounds.KPA (C.cipher r) 1 Z

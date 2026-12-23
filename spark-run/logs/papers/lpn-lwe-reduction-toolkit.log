@@ -1,0 +1,214 @@
+# 2026-12-23T02:12:09Z  check.py lpn-lwe-reduction-toolkit  JOBS=4
+OK Toolkit.Background.Probability.HammingWeight 4s
+OK Toolkit.Definitions.Problems 5s
+OK Toolkit.ModelTests.WordRAM.StraightLine 6s
+OK Toolkit.Background.Matrices.CountingRank 6s
+OK Toolkit.Background.Probability.Expectation 4s
+OK Toolkit.HintsAndSecrets.ExactEquations.LargeKernel 4s
+OK Toolkit.VisibleStructure.DigitMatrix.Digits 3s
+OK Toolkit.Definitions.Programs 4s
+OK Toolkit.Background.Probability.Uniform 3s
+OK Toolkit.Statements.CompressionLimits 3s
+OK Toolkit.Definitions.Reductions 3s
+OK Toolkit.Background.Probability.Independence 3s
+OK Toolkit.Background.Probability.Conditioning 5s
+OK Toolkit.CompressionLimits 6s
+OK Toolkit.Statements.ErrorDistributions 6s
+OK Toolkit.Background.Matrices.LocalRings 5s
+OK Toolkit.Background.Reductions.Advantage 5s
+OK Toolkit.Background.Programs.Rules 8s
+OK Toolkit.Background.Probability.IntegerErrors 5s
+OK Toolkit.Statements.StandardForms 4s
+OK Toolkit.Background.Programs.Tactics 5s
+OK Toolkit.Background.Programs.Sampling 4s
+OK Toolkit.Background.Matrices.Completion 9s
+OK Toolkit.ModelTests.WordRAM.Storage 4s
+OK Toolkit.Background.Programs.Calls 6s
+OK Toolkit.Background.Programs.Wiring 4s
+OK Toolkit.Background.Matrices.Elimination 5s
+OK Toolkit.ErrorDistributions.ErrorFreeSamples.RightInverse 5s
+OK Toolkit.Background.Reductions.Composition 3s
+OK Toolkit.Statements.Example 4s
+OK Toolkit.Statements.HintsAndSecrets 4s
+OK Toolkit.ModelTests.WordRAM.Simulation 7s
+OK Toolkit.Statements.ModelTests 4s
+OK Toolkit.Background.Reductions.NoisyEquations 6s
+OK Toolkit.ErrorDistributions.OtherLaw.Divergence 4s
+OK Toolkit.Statements.HiddenStructure 5s
+OK Toolkit.Statements.Reductions 4s
+OK Toolkit.Background 4s
+OK Toolkit.ModelTests.Circuits 5s
+OK Toolkit.ModelTests.Inversion 4s
+OK Toolkit.ErrorDistributions.ErrorFreeSamples.FurtherSamples 6s
+OK Toolkit.VisibleStructure.Indicators 5s
+OK Toolkit.ModelTests.WordRAM.Machine 14s
+OK Toolkit.ErrorDistributions.CheapSampler.Slots 4s
+OK Toolkit.ErrorDistributions.CheapSampler.SignedMixtures 4s
+OK Toolkit.ErrorDistributions.CheapSampler.Tables 4s
+OK Toolkit.VisibleStructure.SymmetricBlocks.UniformSolutions 6s
+OK Toolkit.ErrorDistributions.ErrorFreeSamples.InventedUnknowns 6s
+OK Toolkit.ErrorDistributions.SmallPlusSparse.OneBitAtATime 5s
+OK Toolkit.VisibleStructure.SymmetricBlocks.LeftInverses 6s
+OK Toolkit.VisibleStructure.SymmetricBlocks.Blocks 6s
+OK Toolkit.ErrorDistributions.CheapSampler.NegativeWeights 9s
+OK Toolkit.StandardForms.SyndromeForm.DualCode 9s
+OK Toolkit.ErrorDistributions.OtherLaw.TwoQuestions 5s
+OK Toolkit.ErrorDistributions.CheapSampler.NumericalCase 6s
+OK Toolkit.ErrorDistributions.ErrorFreeSamples.ChangesOfBasis 7s
+OK Toolkit.ErrorDistributions.CheapSampler.Tails 6s
+OK Toolkit.HintsAndSecrets.FairBits 3s
+OK Toolkit.StandardForms.NormalForm.ErrorAsSecret 9s
+OK Toolkit.VisibleStructure.SymmetricBlocks.LinearSystem 4s
+OK Toolkit.HintsAndSecrets.BitSecret.HidingInstance 5s
+OK Toolkit.ErrorDistributions 5s
+OK Toolkit.StandardForms.SyndromeForm.BothDirections 12s
+OK Toolkit.StandardForms.ManySecrets.Columns 3s
+OK Toolkit.VisibleStructure.FastReduction.Sylvester 7s
+OK Toolkit.VisibleStructure.SymmetricBlocks.IdealExperiment 5s
+OK Toolkit.VisibleStructure.Factoring 9s
+OK Toolkit.StandardForms 8s
+OK Toolkit.HintsAndSecrets.BitSecret.LeftoverHash 4s
+OK Toolkit.HintsAndSecrets.BitSecret.OneInnerProduct 6s
+OK Toolkit.HintsAndSecrets.TernaryWeight.SignedShuffle 3s
+OK Toolkit.VisibleStructure.FastReduction.RowsSpan 5s
+OK Toolkit.VisibleStructure.SymmetricBlocks.DrawFactors 9s
+OK Toolkit.ModelTests.WordRAM.Calls 5s
+OK Toolkit.HintsAndSecrets.NoiseHints.Kernel 6s
+OK Toolkit.Reductions 5s
+OK Toolkit.VisibleStructure.SymmetricBlocks.Relations 7s
+OK Toolkit.HiddenStructure.FastProduct.OneRound 5s
+OK Toolkit.Example 4s
+OK Toolkit.Statements.VisibleStructure 5s
+OK Toolkit.HiddenStructure.FastProduct.SparseLists 6s
+OK Toolkit.HintsAndSecrets.BitSecret.SmallLeakage 7s
+OK Toolkit.HintsAndSecrets.NoiseHints.TestGuess 7s
+OK Toolkit.VisibleStructure.FastReduction.DrawSolution 10s
+OK Toolkit.HintsAndSecrets.TernaryWeight.Rotation 8s
+OK Toolkit.VisibleStructure.SymmetricBlocks.CountRelations 9s
+OK Toolkit.ModelTests 5s
+OK Toolkit.HintsAndSecrets.MoveSecret 4s
+OK Toolkit.HiddenStructure.HalfKey.TriangularKey 5s
+OK Toolkit.HiddenStructure.FastProduct.Construction 4s
+OK Toolkit.HiddenStructure.FastProduct.SeveralSources 5s
+OK Toolkit.VisibleStructure.SymmetricBlocks.FurtherRows 7s
+OK Toolkit.VisibleStructure.SymmetricBlocks.Converse 8s
+OK Toolkit.HintsAndSecrets 8s
+OK Toolkit.Sanity 6s
+OK Toolkit.VisibleStructure 7s
+OK Toolkit.HiddenStructure 12s
+OK Toolkit 3s
+built 152 of 152 modules
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Measure.Definitions 3s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Probability.Gaussian.Definitions 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Toolkit.Definitions.Problems 3s
+OK Toolkit.Definitions.Programs 3s
+OK Toolkit.Statements.CompressionLimits 3s
+OK Toolkit.Definitions.Reductions 2s
+OK Toolkit.Statements.ErrorDistributions 3s
+OK Toolkit.Statements.HiddenStructure 4s
+OK Toolkit.Statements.StandardForms 4s
+OK Toolkit.Statements.HintsAndSecrets 4s
+OK Toolkit.Statements.VisibleStructure 3s
+OK Toolkit.Statements.Reductions 3s
+OK Toolkit.Statements.Example 3s
+OK Toolkit.Statements.ModelTests 3s
+built 21 of 21 modules
+TRUSTED 12 files, 1044 lines
+LIBRARY 9 files, 713 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS Toolkit.hardness_transfers : Toolkit.HardnessTransfers (66 declarations replayed)
+PASS Toolkit.reductions_compose : Toolkit.ReductionsCompose (24 declarations replayed)
+PASS Toolkit.local_rings : Toolkit.LocalRings (9 declarations replayed)
+PASS Toolkit.span_probability : Toolkit.SpanProbability (121 declarations replayed)
+PASS Toolkit.normal_form : Toolkit.NormalForm (252 declarations replayed)
+PASS Toolkit.normal_form_sized : Toolkit.NormalForm.Sized (15 declarations replayed)
+PASS Toolkit.systematic_form : Toolkit.SystematicForm (39 declarations replayed)
+PASS Toolkit.many_secrets : Toolkit.ManySecrets (49 declarations replayed)
+PASS Toolkit.many_secrets_sized : Toolkit.ManySecrets.Sized (19 declarations replayed)
+PASS Toolkit.syndrome_form : Toolkit.SyndromeForm (109 declarations replayed)
+PASS Toolkit.syndrome_form_sized : Toolkit.SyndromeForm.Sized (6 declarations replayed)
+PASS Toolkit.exact_equations : Toolkit.ExactEquations (28 declarations replayed)
+PASS Toolkit.exact_equations_sized : Toolkit.ExactEquations.Sized (8 declarations replayed)
+PASS Toolkit.noise_hints : Toolkit.NoiseHints (77 declarations replayed)
+PASS Toolkit.noise_hints_sized : Toolkit.NoiseHints.Sized (10 declarations replayed)
+PASS Toolkit.bit_secret : Toolkit.BitSecret (142 declarations replayed)
+PASS Toolkit.bit_secret_sized : Toolkit.BitSecret.Sized (16 declarations replayed)
+PASS Toolkit.ternary_weight : Toolkit.TernaryWeight (66 declarations replayed)
+PASS Toolkit.ternary_weight_sized : Toolkit.TernaryWeight.Sized (7 declarations replayed)
+PASS Toolkit.small_plus_sparse : Toolkit.SmallPlusSparse (58 declarations replayed)
+PASS Toolkit.small_plus_sparse_sized : Toolkit.SmallPlusSparse.Sized (9 declarations replayed)
+PASS Toolkit.error_free_samples : Toolkit.ErrorFreeSamples (86 declarations replayed)
+PASS Toolkit.mean_square_gap : Toolkit.MeanSquareGap (32 declarations replayed)
+PASS Toolkit.other_law : Toolkit.OtherLaw (17 declarations replayed)
+PASS Toolkit.other_law_conditioned : Toolkit.OtherLaw.Conditioned (7 declarations replayed)
+PASS Toolkit.other_law_sized : Toolkit.OtherLaw.Sized (5 declarations replayed)
+PASS Toolkit.cheap_sampler : Toolkit.CheapSampler (112 declarations replayed)
+PASS Toolkit.cheap_sampler_sized : Toolkit.CheapSampler.Sized (144 declarations replayed)
+PASS Toolkit.gaussian_tails : Toolkit.GaussianTails (10 declarations replayed)
+PASS Toolkit.gadget_trapdoor : Toolkit.GadgetTrapdoor (20 declarations replayed)
+PASS Toolkit.gadget_trapdoor_sized : Toolkit.GadgetTrapdoor.Sized (14 declarations replayed)
+PASS Toolkit.half_key : Toolkit.HalfKey (46 declarations replayed)
+PASS Toolkit.half_key_sized : Toolkit.HalfKey.Sized (13 declarations replayed)
+PASS Toolkit.fast_product : Toolkit.FastProduct (95 declarations replayed)
+PASS Toolkit.fast_product_sized : Toolkit.FastProduct.Sized (20 declarations replayed)
+PASS Toolkit.digit_matrix : Toolkit.DigitMatrix (50 declarations replayed)
+PASS Toolkit.digit_matrix_sized : Toolkit.DigitMatrix.Sized (5 declarations replayed)
+PASS Toolkit.symmetric_blocks : Toolkit.SymmetricBlocks (248 declarations replayed)
+PASS Toolkit.symmetric_blocks_sized : Toolkit.SymmetricBlocks.Sized (7 declarations replayed)
+PASS Toolkit.symmetric_blocks_fast : Toolkit.SymmetricBlocks.Fast (66 declarations replayed)
+PASS Toolkit.description_count : Toolkit.DescriptionCount (14 declarations replayed)
+PASS Toolkit.description_count_sized : Toolkit.DescriptionCount.Sized (6 declarations replayed)
+PASS Toolkit.public_key_example : Toolkit.PublicKeyExample (11 declarations replayed)
+PASS Toolkit.prices_are_met : Toolkit.PricesAreMet (28 declarations replayed)
+PASS Toolkit.circuits_are_programs : Toolkit.CircuitsArePrograms (46 declarations replayed)
+PASS Toolkit.programs_run_on_ram : Toolkit.ProgramsRunOnRAM (232 declarations replayed)
+PASS Toolkit.reductions_run_on_ram : Toolkit.ReductionsRunOnRAM (37 declarations replayed)
+PASS Toolkit.public_key_on_machines : Toolkit.PublicKeyOnMachines (22 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.exact_weight [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.ternary_vectors [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.signed_shuffle [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.sparse_list [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.invertible_matrices [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.symmetric_matrices [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.error_rate (3 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.binomial_moments (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.samples_cells (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.samples_written (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.triangular_written (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.key_written (3 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.no_reduction (3 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.hard_or_not (3 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.hard_for_ram_or_not (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.hint_matters (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.zero_trapdoor (6 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.too_few_digits (1 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.embeds_or_not (6 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.lwe_eq (7 declarations replayed)
+PROOF-ONLY Toolkit.Sanity.lpn_eq (9 declarations replayed)
+PROOF-ONLY Toolkit.localWithResidue_iff (0 declarations replayed)
+PROOF-ONLY Toolkit.gaussianWeight_gaussianWidth (0 declarations replayed)
+PROOF-ONLY Toolkit.mass_gaussian (0 declarations replayed)
+PROOF-ONLY Toolkit.mass_wholeGaussian (2 declarations replayed)
+PROOF-ONLY Toolkit.Renyi₂.cond (0 declarations replayed)
+PROOF-ONLY Toolkit.Renyi₂.one_le (0 declarations replayed)
+PROOF-ONLY Toolkit.SymmetricBlocks.converse (0 declarations replayed)
+PROOF-ONLY Toolkit.ReducesFrom.hard (2 declarations replayed)
+PROOF-ONLY Toolkit.hard_of_ram (0 declarations replayed)
+PROOF-ONLY Toolkit.search_hard_of_ram (1 declarations replayed)
+PROOF-ONLY Toolkit.Reduces.on_ram (1 declarations replayed)
+PROOF-ONLY Toolkit.indist_of_hard (0 declarations replayed)
+PROOF-ONLY Toolkit.searchHard_of_hard (3 declarations replayed)
+PROOF-ONLY Law.toPMF_injective [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Law.exists_toPMF_eq [1 declarations outside the trusted modules] (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 0f35aa100b4bb1a2 passed

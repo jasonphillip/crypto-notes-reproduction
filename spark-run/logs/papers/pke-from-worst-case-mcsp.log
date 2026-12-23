@@ -1,0 +1,207 @@
+# 2026-12-23T02:11:24Z  check.py pke-from-worst-case-mcsp  JOBS=4
+OK LearningDnf.Background.Basic 4s
+OK CircuitMinimization.Basic.Averages 4s
+OK CircuitMinimization.Identity.Differences 4s
+OK CircuitMinimization.Basic 4s
+OK CircuitMinimization.Sums.Cipher 4s
+OK LearningDnf.LookupGenerator 5s
+OK LearningDnf.ManyKeys.Levels 6s
+OK LearningDnf.Background.Cylinders 8s
+OK CircuitMinimization.Sums.Defs 5s
+OK LearningDnf.ManyKeys.Instances 3s
+OK LearningDnf.ManyKeys.Spaces 4s
+OK LearningDnf.Identity.Defs 3s
+OK CircuitMinimization.Sums.Locks.Splitting 4s
+OK CircuitMinimization.Sums.Locks.Envelope 4s
+OK CircuitMinimization.Sums.Garbling.Tools 4s
+OK LearningDnf.ManyKeys.SplitGenerator 5s
+OK LearningDnf.ManyKeys.Blur 4s
+OK CircuitMinimization.Sums.LocalSums.Planted 4s
+OK CircuitMinimization.Sums.Garbling.Boxes 4s
+OK LearningDnf.ManyKeys.GarbledCircuit 6s
+OK CircuitMinimization.Sums.Locks.PublicPoint 12s
+OK CircuitMinimization.Sums.LocalSums.Shares 7s
+OK CircuitMinimization.Sums.Plantings.Basic 4s
+OK LearningDnf.ManyKeys.GarblingHides 7s
+OK CircuitMinimization.Sums.Locks.HiddenIndex 4s
+OK CircuitMinimization.Sums.Garbling.Delivery 5s
+OK CircuitMinimization.Sums.LocalSums.ShortWords 7s
+OK LearningDnf.Identity.Tools 4s
+OK CircuitMinimization.Identity.ShortSums 5s
+OK LearningDnf.ManyKeys.Shares 5s
+OK CircuitMinimization.Sums.Solver.LongerLabels 6s
+OK CircuitMinimization.Identity.Shift 6s
+OK CircuitMinimization.Sums.LocalSums.Stage 8s
+OK LearningDnf.Identity.Merge 7s
+OK LearningDnf.Identity.Teams 7s
+OK CircuitMinimization.Sums.Garbling.Wires 4s
+OK LearningDnf.ManyKeys.Garbling 6s
+OK CircuitMinimization.Basic.Reads 5s
+OK CircuitMinimization.Identity.Grouping 4s
+OK CircuitMinimization.Identity.FanOut 5s
+OK CircuitMinimization.Sums.Locks.BothSummands 7s
+OK LearningDnf.ManyKeys.Masks 6s
+OK CircuitMinimization.Identity.Placement 5s
+OK CircuitMinimization.Identity.Grid 4s
+OK CircuitMinimization.Sums.Plantings.OneSum 5s
+OK CircuitMinimization.Sums.Solver.TwoSided 4s
+OK CircuitMinimization.Sums.Solver.OneSided 6s
+OK CircuitMinimization.Sums.Plantings.Composition 7s
+OK LearningDnf.Identity.Serving 8s
+OK LearningDnf.Background.Minimax 7s
+OK LearningDnf.Identity.OneLevel 10s
+OK CircuitMinimization.Identity.Wires 7s
+OK LearningDnf.Identity.Halving 5s
+OK LearningDnf.ManyKeys.Defs 4s
+OK CircuitMinimization.Sums.LocalSums.Message 7s
+OK CircuitMinimization.Sums.Garbling 6s
+OK LearningDnf.ManyKeys.IndependentKey 4s
+OK CircuitMinimization.Identity.Layout 4s
+OK CircuitMinimization.Sums.LocalSums.ReadAll 3s
+OK CircuitMinimization.Definitions.Lookups 4s
+OK LearningDnf.ManyKeys.TwoParts 4s
+OK CircuitMinimization.Sums.Locks 5s
+OK CircuitMinimization.Identity.Formula 5s
+OK CircuitMinimization.Sums.Solver 9s
+OK LearningDnf.Identity.Game 5s
+OK LearningDnf.Identity.Masks 5s
+OK CircuitMinimization.Sums.Plantings 5s
+OK CircuitMinimization.Sums.LocalSums.StageSize 9s
+OK LearningDnf.ManyKeys.HardInstances 10s
+OK LearningDnf.Identity.Tower 4s
+OK LearningDnf.ManyKeys.Array 7s
+OK CircuitMinimization.Count.Logarithms 5s
+OK CircuitMinimization.Identity.Tables 6s
+OK LearningDnf.Identity.TiledReferees 7s
+OK LearningDnf.Identity.Parameters 6s
+OK CircuitMinimization.Labels.Minimax 4s
+OK LearningDnf.Encryption.Translation 5s
+OK CircuitMinimization.Sums.Descent 8s
+OK LearningDnf.Identity.ExactReferees 5s
+OK LearningDnf.Encryption.PadsFromArray 4s
+OK CircuitMinimization.Basic.Learner 3s
+OK CircuitMinimization.Sums.Generator 5s
+OK CircuitMinimization.Sums.LocalSums.Iteration 5s
+OK LearningDnf.ManyKeys 8s
+OK CircuitMinimization.Sums.LocalSums.Schedule 4s
+OK BlockCiphers.Standard.Learning 4s
+OK CircuitMinimization.Hints.Evaluation.Registers 7s
+OK CircuitMinimization.Learning.Lottery 5s
+OK CircuitMinimization.Identity.Parameters 15s
+OK CircuitMinimization.Sums.FromGenerator 8s
+OK CircuitMinimization.Labels.XorLemma 4s
+OK CircuitMinimization.Labels.HardDistribution 6s
+OK CircuitMinimization.Hints.Evaluation.Instructions 6s
+OK LearningDnf.Identity 6s
+OK CircuitMinimization.Definitions 4s
+OK CircuitMinimization.Sums.LocalSums 4s
+OK CircuitMinimization.Sums.Parameters 4s
+OK LearningDnf.Encryption.Shallow 6s
+OK BlockCiphers.Standard.Translation.Foundations 3s
+OK CircuitMinimization.Hints.Polynomial 6s
+OK LearningDnf.Encryption.Pads 7s
+OK BlockCiphers.Standard.Translation.Learning 6s
+OK CircuitMinimization.Learning.Sampler 5s
+OK CircuitMinimization.Hints.Occam 6s
+OK CircuitMinimization.Labels 5s
+OK CircuitMinimization.Learning.Counting 6s
+OK CircuitMinimization.Hints.Evaluation 7s
+OK CircuitMinimization.Identity 5s
+OK CircuitMinimization.Hints.Counting 8s
+OK CircuitMinimization.Sums 12s
+OK LearningDnf.Encryption.FewLookups 6s
+OK CircuitMinimization.Translation 5s
+OK CircuitMinimization.Scheme.Parameters 4s
+OK CircuitMinimization.Learning.Boosting 7s
+OK CircuitMinimization.Hints.Generator 5s
+OK CircuitMinimization.Scheme 5s
+OK CircuitMinimization.Statements 4s
+OK CircuitMinimization.Hints 8s
+OK CircuitMinimization.Learning.Distinguisher 5s
+OK CircuitMinimization.Lookups 5s
+OK CircuitMinimization.Count.Estimates 14s
+OK CircuitMinimization.Learning.Basic 3s
+OK CircuitMinimization.Examples.Tools 4s
+OK CircuitMinimization.Count 5s
+OK CircuitMinimization.Learning 5s
+OK CircuitMinimization.Examples.Learning 4s
+OK CircuitMinimization.Count.Lengths 9s
+OK CircuitMinimization.Examples.Lookups 4s
+OK CircuitMinimization.Examples.WeakPrf 6s
+OK CircuitMinimization.Main 7s
+OK CircuitMinimization.Examples.Encryption 4s
+OK CircuitMinimization.Examples.Minimization 10s
+OK CircuitMinimization.NaturalProofs 6s
+OK CircuitMinimization.Examples.Steps 5s
+OK CircuitMinimization.Examples 4s
+built 1202 of 1202 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK CircuitMinimization.Definitions.Lookups 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK BlockCiphers.Standard.Learning 2s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK CircuitMinimization.Definitions 4s
+OK CircuitMinimization.Statements 3s
+built 13 of 13 modules
+TRUSTED 4 files, 221 lines
+LIBRARY 9 files, 850 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS CircuitMinimization.encryption_from_minimization : CircuitMinimization.EncryptionFromMinimization (23336 declarations replayed)
+PASS CircuitMinimization.encryption_against_every_polynomial : CircuitMinimization.EncryptionAgainstEveryPolynomial (11 declarations replayed)
+PASS CircuitMinimization.encryption_at_each_length : CircuitMinimization.EncryptionAtEachLength (2 declarations replayed)
+PASS CircuitMinimization.minimization_makes_learning_hard : CircuitMinimization.MinimizationMakesLearningHard (6 declarations replayed)
+PASS CircuitMinimization.learning_or_encryption : CircuitMinimization.LearningOrEncryption (3 declarations replayed)
+PASS CircuitMinimization.encryption_from_learning : CircuitMinimization.EncryptionFromLearning (0 declarations replayed)
+PASS CircuitMinimization.encryption_from_weak_prf : CircuitMinimization.EncryptionFromWeakPrf (16 declarations replayed)
+PASS CircuitMinimization.encryption_from_no_natural_proofs : CircuitMinimization.EncryptionFromNoNaturalProofs (35 declarations replayed)
+PASS CircuitMinimization.encryption_beyond_linear_size : CircuitMinimization.EncryptionBeyondLinearSize (3 declarations replayed)
+PASS CircuitMinimization.refutation_gives_natural_proofs : CircuitMinimization.RefutationGivesNaturalProofs (19 declarations replayed)
+PASS CircuitMinimization.circuits_are_short_sums : CircuitMinimization.CircuitsAreShortSums (4 declarations replayed)
+PROOF-ONLY CircuitMinimization.Learnable.boost [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.minimax [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.xor_lemma [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.pseudorandom_labels [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.Identity.wires_are_short_sum [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.Identity.exists_even_placement (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.width_is_small [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.PseudorandomLabels.lookup_generator [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.hints_compute_sums [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.evaluation_in_small_space [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.LookupFormula.learnable_of_easy_sums [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.hints_are_hard [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.the_scheme [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.the_count [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.above_every_polynomial (0 declarations replayed)
+PROOF-ONLY Pke.GeneralProof.eng [246 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.Encryption.shallow_of_generator [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.Encryption.pads_of_generator [88 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LearningDnf.identities_for_few_lookups [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.gap_solved_by_search (9 declarations replayed)
+PROOF-ONLY CircuitMinimization.gap_needs_linear_size (19 declarations replayed)
+PROOF-ONLY CircuitMinimization.both_cases_occur (1 declarations replayed)
+PROOF-ONLY CircuitMinimization.not_hard_for_large_exponent (8 declarations replayed)
+PROOF-ONLY CircuitMinimization.learnable_by_memorizing (14 declarations replayed)
+PROOF-ONLY CircuitMinimization.not_learnable_from_few_examples (13 declarations replayed)
+PROOF-ONLY CircuitMinimization.random_function_is_weak_prf (35 declarations replayed)
+PROOF-ONLY CircuitMinimization.natural_property_against_few_gates (3 declarations replayed)
+PROOF-ONLY CircuitMinimization.not_secure_if_message_shows (14 declarations replayed)
+PROOF-ONLY CircuitMinimization.cases_are_disjoint (1 declarations replayed)
+PROOF-ONLY CircuitMinimization.weak_prf_of_usual [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CircuitMinimization.no_weak_prf_for_large_exponent (2 declarations replayed)
+PROOF-ONLY CircuitMinimization.learning_all_functions_is_hard (2 declarations replayed)
+PROOF-ONLY CircuitMinimization.no_natural_property_against_all_functions (3 declarations replayed)
+PROOF-ONLY CircuitMinimization.not_secure_if_nothing_decrypts (5 declarations replayed)
+PROOF-ONLY CircuitMinimization.LookupFormula.one_lookup_is_not_enough (1 declarations replayed)
+PROOF-ONLY CircuitMinimization.polyTimeScheme_exists (1 declarations replayed)
+PROOF-ONLY CircuitMinimization.labels_and_generators_exist [38 declarations outside the trusted modules] (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 8c412327f9825b33 passed

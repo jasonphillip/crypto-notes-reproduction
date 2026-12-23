@@ -1,0 +1,72 @@
+# lean exit status 0
+# theorems asked: 8
+'GraphIsomorphism.string_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.StringIsomorphism : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.Cameron →
+    ∃ solve,
+      Complexity.PolyTimeIn (fun I => I.n ^ Nat.log 2 I.n) solve ∧
+        ∀ (I : GraphIsomorphism.StringInput), GraphIsomorphism.described (solve I) = I.isomorphisms
+'GraphIsomorphism.isomorphism_of_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.IsomorphismOfGraphs : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.Cameron →
+    ∃ test,
+      Complexity.PolyTimeIn (fun I => I.fst ^ Nat.log 2 I.fst) test ∧
+        ∀ (n : ℕ) (X Y : SimpleGraph (Fin n)), test ⟨n, (X, Y)⟩ = true ↔ Nonempty (X ≃g Y)
+'GraphIsomorphism.automorphism_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.AutomorphismGroup : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.Cameron →
+    ∃ solve,
+      Complexity.PolyTimeIn (fun I => I.fst ^ Nat.log 2 I.fst) solve ∧
+        ∀ (n : ℕ) (X : SimpleGraph (Fin n)) (g : Equiv.Perm (Fin ⟨n, X⟩.fst)),
+          g ∈ GraphIsomorphism.generated (solve ⟨n, X⟩) ↔ ∀ (v w : Fin ⟨n, X⟩.fst), X.Adj (g v) (g w) ↔ X.Adj v w
+'GraphIsomorphism.coset_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.CosetIntersection : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.Cameron →
+    ∃ solve,
+      Complexity.PolyTimeIn (fun I => I.fst ^ Nat.log 2 I.fst) solve ∧
+        ∀ (n : ℕ) (C D : GraphIsomorphism.Description n),
+          GraphIsomorphism.described (solve ⟨n, (C, D)⟩) = GraphIsomorphism.described C ∩ GraphIsomorphism.described D
+'GraphIsomorphism.restricted_string_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.RestrictedStringIsomorphism : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.GroheNeuenSchweitzer →
+    ∃ solve,
+      Complexity.PolyTimeIn
+          (fun x =>
+            match x with
+            | ⟨(d, I), property⟩ => I.n ^ Nat.log 2 d)
+          solve ∧
+        ∀ (d : ℕ) (I : GraphIsomorphism.StringInput)
+          (h : 2 ≤ (d, I).1 ∧ GraphIsomorphism.InGamma (d, I).1 ↥(GraphIsomorphism.generated (d, I).2.generators)),
+          GraphIsomorphism.described (solve ⟨(d, I), h⟩) = I.isomorphisms
+'GraphIsomorphism.bounded_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.BoundedDegree : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.GroheNeuenSchweitzer →
+    ∃ test,
+      Complexity.PolyTimeIn (fun I => I.fst ^ Nat.log 2 (max 2 I.snd.1.maxDegree)) test ∧
+        ∀ (n : ℕ) (X Y : SimpleGraph (Fin n)), test ⟨n, (X, Y)⟩ = true ↔ Nonempty (X ≃g Y)
+'GraphIsomorphism.reducible_problems' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.ReducibleProblems : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.Cameron →
+    ∀ (α : Type) [inst : Complexity.Coded α] (A : Set α),
+      Complexity.CookReduces A {I | Nonempty (I.snd.1 ≃g I.snd.2)} →
+        ∃ test,
+          Complexity.PolyTimeIn (fun a => Complexity.codeLength a ^ Nat.log 2 (Complexity.codeLength a)) test ∧
+            ∀ (a : α), test a = true ↔ a ∈ A
+'GraphIsomorphism.code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GraphIsomorphism.CodeEquivalence : Prop :=
+GraphIsomorphism.Schreier →
+  GraphIsomorphism.Cameron →
+    ∀ (F : Type) [inst : Field F] [Finite F] [inst_2 : Complexity.Coded F],
+      ∃ test,
+        Complexity.PolyTimeIn (fun I => I.fst ^ Nat.log 2 I.fst) test ∧
+          ∀ (n k : ℕ) (G H : Matrix (Fin k) (Fin n) F),
+            GraphIsomorphism.HasTrivialHull (LinearCode.ofGenerator G) →
+              GraphIsomorphism.HasTrivialHull (LinearCode.ofGenerator H) →
+                (test ⟨n, ⟨k, (G, H)⟩⟩ = true ↔ (LinearCode.ofGenerator G).PermEquivalent (LinearCode.ofGenerator H))

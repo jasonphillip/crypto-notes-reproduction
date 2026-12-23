@@ -1,6 +1,6 @@
 # Results for each note
 
-Checked 171 of 204 notes as of 23 December 2026 02:15 UTC. 171 pass.
+Checked 177 of 204 notes as of 23 December 2026 02:17 UTC. 177 pass.
 
 | Note | Result | Theorems | Minutes | Title |
 |---:|:---|---:|---:|:---|
@@ -19,6 +19,8 @@ Checked 171 of 204 notes as of 23 December 2026 02:15 UTC. 171 pass.
 | [36](https://github.com/anthropics/crypto-notes/tree/main/notes/000036-goldreich-from-sparse-lpn) | pass | 18 | 4.1 | Goldreich's generator from sparse LPN |
 | [37](https://github.com/anthropics/crypto-notes/tree/main/notes/000037-dual-distance-not-sufficient) | pass | 13 | 2.2 | Neither dual distance nor expansion makes noisy 3-XOR hard |
 | [39](https://github.com/anthropics/crypto-notes/tree/main/notes/000039-pke-from-circular-shallow-cipher) | pass | 15 | 17.6 | A shallow cipher that can encrypt its own key gives public-key encryption |
+| [40](https://github.com/anthropics/crypto-notes/tree/main/notes/000040-pke-from-secret-sbox-cbc-mac) | pass | 17 | 19.5 | Public-key encryption from CBC-MAC with a secret S-box |
+| [41](https://github.com/anthropics/crypto-notes/tree/main/notes/000041-pke-from-many-sbox-rounds) | pass | 11 | 12.9 | Public-key encryption from any number of rounds of secret S-boxes |
 | [42](https://github.com/anthropics/crypto-notes/tree/main/notes/000042-pke-from-mod2-mod3-prf) | pass | 10 | 8.3 | Public-key encryption from the mod-2/mod-3 function |
 | [43](https://github.com/anthropics/crypto-notes/tree/main/notes/000043-pke-from-variable-density-lpn) | pass | 13 | 1.8 | Variable-density LPN implies public-key encryption |
 | [45](https://github.com/anthropics/crypto-notes/tree/main/notes/000045-pke-from-white-box-key-hiding) | pass | 35 | 4.0 | White-box key hiding under leakage implies public-key encryption |
@@ -35,6 +37,7 @@ Checked 171 of 204 notes as of 23 December 2026 02:15 UTC. 171 pass.
 | [60](https://github.com/anthropics/crypto-notes/tree/main/notes/000060-quantum-decoding-search-to-decision) | pass | 5 | 2.1 | A quantum search-to-decision reduction for decoding without the quadratic loss |
 | [61](https://github.com/anthropics/crypto-notes/tree/main/notes/000061-ring-lpn-search-to-decision) | pass | 13 | 3.2 | Search to decision for low-noise ring-LPN |
 | [62](https://github.com/anthropics/crypto-notes/tree/main/notes/000062-lwr-from-lwe) | pass | 20 | 2.1 | Rounding costs one unknown |
+| [63](https://github.com/anthropics/crypto-notes/tree/main/notes/000063-lpn-lwe-reduction-toolkit) | pass | 48 | 3.7 | A toolkit of reductions from LPN and LWE |
 | [65](https://github.com/anthropics/crypto-notes/tree/main/notes/000065-pke-from-planted-xor) | pass | 16 | 3.9 | Public-key encryption from planted XOR |
 | [66](https://github.com/anthropics/crypto-notes/tree/main/notes/000066-pke-from-number-partitioning) | pass | 12 | 3.2 | Public-key encryption from number partitioning |
 | [67](https://github.com/anthropics/crypto-notes/tree/main/notes/000067-pke-from-oil-and-vinegar) | pass | 20 | 3.2 | Oil and vinegar implies public-key encryption |
@@ -43,7 +46,9 @@ Checked 171 of 204 notes as of 23 December 2026 02:15 UTC. 171 pass.
 | [71](https://github.com/anthropics/crypto-notes/tree/main/notes/000071-pke-from-sublinear-gap-bdd) | pass | 10 | 2.9 | Public-key encryption from worst-case lattice decoding with a sublinear gap |
 | [72](https://github.com/anthropics/crypto-notes/tree/main/notes/000072-pke-from-worst-case-equivalence) | pass | 10 | 4.0 | Public-key encryption from worst-case code equivalence |
 | [73](https://github.com/anthropics/crypto-notes/tree/main/notes/000073-pke-from-dnf-learning-hardness) | pass | 9 | 4.5 | Public-key encryption if DNF is hard to learn |
+| [75](https://github.com/anthropics/crypto-notes/tree/main/notes/000075-pke-from-worst-case-mcsp) | pass | 11 | 4.9 | Public keys from worst-case circuit minimization |
 | [76](https://github.com/anthropics/crypto-notes/tree/main/notes/000076-merkle-puzzles-from-3sum-apsp) | pass | 15 | 2.7 | Merkle's puzzles from worst-case 3SUM and shortest paths |
+| [77](https://github.com/anthropics/crypto-notes/tree/main/notes/000077-key-agreement-from-triangle-detection) | pass | 20 | 4.0 | Key agreement from finding a triangle |
 | [78](https://github.com/anthropics/crypto-notes/tree/main/notes/000078-key-agreement-against-log-depth) | pass | 16 | 4.7 | Key agreement against logarithmic depth, from NC ≠ NC¹ |
 | [79](https://github.com/anthropics/crypto-notes/tree/main/notes/000079-owf-from-worst-case-max-cut) | pass | 14 | 4.9 | A one-way function from worst-case Max-Cut |
 | [80](https://github.com/anthropics/crypto-notes/tree/main/notes/000080-shortened-codes-become-random) | pass | 21 | 3.2 | Shorten any balanced code and it becomes random |
@@ -137,6 +142,7 @@ Checked 171 of 204 notes as of 23 December 2026 02:15 UTC. 171 pass.
 | [175](https://github.com/anthropics/crypto-notes/tree/main/notes/000175-res-parity-interpolation) | pass | 6 | 1.7 | Resolution over parities has quasipolynomial interpolation |
 | [176](https://github.com/anthropics/crypto-notes/tree/main/notes/000176-lovasz-schrijver-exponential-length) | pass | 7 | 2.6 | Lovász-Schrijver proofs need exponential length |
 | [177](https://github.com/anthropics/crypto-notes/tree/main/notes/000177-cutting-planes-need-large-coefficients) | pass | 7 | 1.8 | Cutting planes need large coefficients |
+| [178](https://github.com/anthropics/crypto-notes/tree/main/notes/000178-graph-isomorphism-n-log-n) | pass | 8 | 4.1 | Graph isomorphism in time *n*<sup>O(log *n*)</sup> |
 | [183](https://github.com/anthropics/crypto-notes/tree/main/notes/000183-clique-counting-beats-matrix-product) | pass | 11 | 3.0 | Counting cliques faster than one matrix product, if ω > 2 |
 | [184](https://github.com/anthropics/crypto-notes/tree/main/notes/000184-pcp-by-determinants) | pass | 13 | 2.8 | The PCP theorem by determinants |
 | [185](https://github.com/anthropics/crypto-notes/tree/main/notes/000185-minimum-bisection-no-ptas) | pass | 6 | 3.1 | Minimum Bisection has no approximation scheme unless P = NP |

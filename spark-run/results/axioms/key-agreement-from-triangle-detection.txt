@@ -1,0 +1,179 @@
+# lean exit status 0
+# theorems asked: 20
+'TriangleKeys.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.Trichotomy : Prop :=
+∀ (m : TriangleKeys.Model),
+  ∀ w ∈ [TriangleKeys.ω m, Shared.matMulExponent Complexity.F2],
+    w = 2 ∨
+      (∃ τ < w, TriangleKeys.Solvable m τ (TriangleKeys.HasClique 3)) ∨
+        ∃ E > 1, TriangleKeys.HasSecurityExponent m TriangleKeys.Sizes.infinitelyMany TriangleKeys.triangleProtocol E
+'TriangleKeys.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.MainTheorem : Prop :=
+∀ (m : TriangleKeys.Model) (sizes : TriangleKeys.Sizes),
+  2 < TriangleKeys.ω m →
+    (∀ τ < TriangleKeys.ω m, TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3)) →
+      (∀ β < TriangleKeys.ω m, TriangleKeys.Withstands m sizes TriangleKeys.triangleProtocol β) ∧
+        (∀ E < TriangleKeys.ω m / TriangleKeys.ω' m,
+            TriangleKeys.HasSecurityExponent m sizes TriangleKeys.triangleProtocol E) ∧
+          1 < TriangleKeys.ω m / TriangleKeys.ω' m
+'TriangleKeys.cost_of_the_parties' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.CostOfTheParties : Prop :=
+∀ (m : TriangleKeys.Model), ∀ w > TriangleKeys.ω' m, TriangleKeys.Works m TriangleKeys.triangleProtocol w
+'TriangleKeys.explicit_parties' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.ExplicitParties : Prop :=
+∀ (m m' : TriangleKeys.Model) (sizes : TriangleKeys.Sizes),
+  2 < TriangleKeys.ω m →
+    (∀ τ < TriangleKeys.ω m, TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3)) →
+      (∀ E < TriangleKeys.ω m / TriangleKeys.ω' m',
+          ∃ ν > 0,
+            TriangleKeys.Works m' TriangleKeys.triangleProtocol ν ∧
+              TriangleKeys.Withstands m sizes TriangleKeys.triangleProtocol (ν * E)) ∧
+        (TriangleKeys.ω m = Shared.matMulExponent Complexity.F2 → 1 < TriangleKeys.ω m / TriangleKeys.ω' m')
+'TriangleKeys.explicit_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.ExplicitTrichotomy : Prop :=
+∀ (m m' : TriangleKeys.Model),
+  have w := Shared.matMulExponent Complexity.F2;
+  w = 2 ∨
+    (∃ τ < w, TriangleKeys.Solvable m τ (TriangleKeys.HasClique 3)) ∨
+      ∃ E > 1,
+        ∃ ν > 0,
+          TriangleKeys.Works m' TriangleKeys.triangleProtocol ν ∧
+            TriangleKeys.Withstands m TriangleKeys.Sizes.infinitelyMany TriangleKeys.triangleProtocol (ν * E)
+'TriangleKeys.public_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.PublicKey : Prop :=
+∀ (m : TriangleKeys.Model) (sizes : TriangleKeys.Sizes),
+  2 < TriangleKeys.ω m →
+    (∀ τ < TriangleKeys.ω m, TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3)) →
+      ∀ β < TriangleKeys.ω m, TriangleKeys.EncryptsManyBits m sizes TriangleKeys.triangleProtocol β
+'TriangleKeys.one_way_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.OneWayFunction : Prop :=
+(∀ (m : TriangleKeys.Model),
+    TriangleKeys.HasExponent m 2 fun s p => Law.pure (p.1, TriangleKeys.value (TriangleKeys.triangleSum s) p.1 p.2)) ∧
+  ∀ (m : TriangleKeys.Model) (sizes : TriangleKeys.Sizes),
+    2 < TriangleKeys.ω m →
+      (∀ τ < TriangleKeys.ω m, TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3)) →
+        ∀ β < TriangleKeys.ω m, TriangleKeys.OneWay m sizes TriangleKeys.triangleSum β
+'TriangleKeys.fixed_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.FixedHardness : Prop :=
+∀ (m : TriangleKeys.Model) (sizes : TriangleKeys.Sizes) (τ β : ℝ),
+  2 < τ →
+    TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3) →
+      TriangleKeys.ω' m < β →
+        β < TriangleKeys.eveExponent m τ →
+          TriangleKeys.Withstands m sizes TriangleKeys.triangleProtocol β ∧
+            TriangleKeys.OneWay m sizes TriangleKeys.triangleSum β ∧
+              TriangleKeys.EncryptsManyBits m sizes TriangleKeys.triangleProtocol β
+'TriangleKeys.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.Threshold : Prop :=
+∀ (m : TriangleKeys.Model),
+  4 - 4 / TriangleKeys.ω m < 2.317 ∧
+    ∀ (sizes : TriangleKeys.Sizes),
+      ∀ τ > 4 - 4 / TriangleKeys.ω m,
+        TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3) →
+          ∃ E > 1, TriangleKeys.HasSecurityExponent m sizes TriangleKeys.triangleProtocol E
+'TriangleKeys.exponent_from_hardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.ExponentFromHardness : Prop :=
+∀ (m : TriangleKeys.Model),
+  have threshold := (3 * TriangleKeys.ω m - 2 * TriangleKeys.ω' m) / (1 + TriangleKeys.ω m - TriangleKeys.ω' m);
+  threshold ≤ 4 - 4 / TriangleKeys.ω m ∧
+    ∀ (sizes : TriangleKeys.Sizes),
+      ∀ τ > threshold,
+        TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3) →
+          1 < TriangleKeys.eveExponent m τ / TriangleKeys.ω' m ∧
+            ∀ E < TriangleKeys.eveExponent m τ / TriangleKeys.ω' m,
+              TriangleKeys.HasSecurityExponent m sizes TriangleKeys.triangleProtocol E
+'TriangleKeys.exponents_of_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.ExponentsOfProducts : Prop :=
+∀ (m : TriangleKeys.Model),
+  2 ≤ TriangleKeys.ω' m ∧
+    TriangleKeys.ω' m ≤ 1 + TriangleKeys.ω m / 2 ∧
+      TriangleKeys.ω' m ≤ TriangleKeys.bilinearExponent 1 1 0.5 ∧
+        TriangleKeys.ω m ≤ Shared.matMulExponent Complexity.F2 ∧ Shared.matMulExponent Complexity.F2 < 2.376
+'TriangleKeys.triangles_from_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.TrianglesFromProducts : Prop :=
+∀ (m : TriangleKeys.Model), ∀ w > TriangleKeys.ω m, TriangleKeys.Solvable m w (TriangleKeys.HasClique 3)
+'TriangleKeys.attacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.Attacks : Prop :=
+let Eavesdropper :=
+  (s : ℕ) → TriangleKeys.Transcript (TriangleKeys.Matrices (Nat.clog 2 s)) (Nat.clog 2 s) → Law Complexity.F2;
+∀ (m : TriangleKeys.Model),
+  (∀ β > TriangleKeys.ω m,
+      ∃ eve,
+        TriangleKeys.HasCost m (fun x => ↑x ^ β) eve ∧
+          Cryptography.Negligible fun s => 1 / 2 - (TriangleKeys.triangleProtocol s).advantage (eve s)) ∧
+    ∀ β > TriangleKeys.ω' m,
+      ∃ eve,
+        TriangleKeys.HasCost m (fun x => ↑x ^ β) eve ∧
+          ∀ᶠ (s : ℕ) in Filter.atTop, 1 / √↑s ≤ (TriangleKeys.triangleProtocol s).advantage (eve s)
+'TriangleKeys.gap_is_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.GapIsSmall : Prop :=
+∀ (m : TriangleKeys.Model) (sizes : TriangleKeys.Sizes) (E : ℝ),
+  TriangleKeys.HasSecurityExponent m sizes TriangleKeys.triangleProtocol E → E ≤ TriangleKeys.ω m / 2 ∧ E < 1.19
+'TriangleKeys.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.Reduction : Prop :=
+∀ (m : TriangleKeys.Model) (P : TriangleKeys.Pattern) (Λ : ℕ → TriangleKeys.Layout P) (q ν γ : ℝ),
+  TriangleKeys.HasExponents m Λ q ν γ →
+    ∀ (D : ℕ → ℕ) (ξ : ℝ),
+      (∀ (n : ℕ), 0 < D n) →
+        (Complexity.PolyTime fun n => { val := D n.val }) →
+          (TriangleKeys.SoftO ξ fun x => ↑(D x)) →
+            ∀
+              (eve :
+                (n : ℕ) →
+                  TriangleKeys.Transcript ((f : Fin (P.h + 1)) → (Λ n).Table f) (Λ n).indexBits → Law Complexity.F2)
+              (σ : ℝ),
+              TriangleKeys.HasExponent m σ eve →
+                ∃ A,
+                  TriangleKeys.HasExponent m (max (q + max σ ν) γ + 2 * ξ) A ∧
+                    ∀ᶠ (n : ℕ) in Filter.atTop,
+                      have ε := 1 / ↑(D n);
+                      4 * ↑(TriangleKeys.listLength (Λ n).indexBits) / 2 ^ (Λ n).indexBits ≤ ε →
+                        ε ≤ |(Λ n).protocol.advantage (eve n)| → TriangleKeys.Solves (A n) (Λ n).HasSolution
+'TriangleKeys.any_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.AnyPattern : Prop :=
+∀ (m : TriangleKeys.Model) (P : TriangleKeys.Pattern) (Λ : ℕ → TriangleKeys.Layout P) (q ν γ : ℝ),
+  TriangleKeys.HasExponents m Λ q ν γ →
+    have protocol := fun n => (Λ n).protocol;
+    TriangleKeys.Works m protocol ν ∧
+      ∀ (sizes : TriangleKeys.Sizes),
+        ∀ τ > max γ (q + ν),
+          (TriangleKeys.Needs m sizes τ fun n => (Λ n).HasSolution) →
+            ∀ E < (τ - q) / ν,
+              TriangleKeys.Withstands m sizes protocol (ν * E) ∧ TriangleKeys.EncryptsManyBits m sizes protocol (ν * E)
+'TriangleKeys.unequal_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.UnequalBlocks : Prop :=
+∃ P Λ,
+  ∀ (m : TriangleKeys.Model),
+    have protocol := fun n => (Λ n).protocol;
+    TriangleKeys.Works m protocol 1.8322 ∧
+      ∀ (sizes : TriangleKeys.Sizes),
+        ∀ τ > 2.2323,
+          TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 3) →
+            ∀ E < (τ - 0.4) / 1.8322, TriangleKeys.Withstands m sizes protocol (1.8322 * E)
+'TriangleKeys.four_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.FourCliques : Prop :=
+∃ P Λ,
+  ∀ (m : TriangleKeys.Model),
+    have protocol := fun n => (Λ n).protocol;
+    TriangleKeys.Works m protocol (195 / 106) ∧
+      ∀ (sizes : TriangleKeys.Sizes),
+        ∀ τ > 3,
+          TriangleKeys.Needs m sizes τ (TriangleKeys.HasClique 4) →
+            ∀ E < 1 + (τ - 3) / 1.84, TriangleKeys.Withstands m sizes protocol (195 / 106 * E)
+'TriangleKeys.four_cliques_from_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.FourCliquesFromProducts : Prop :=
+∀ (m : TriangleKeys.Model),
+  ∀ w > min (1 + TriangleKeys.ω m) (TriangleKeys.bilinearExponent 2 1 1),
+    TriangleKeys.Solvable m w (TriangleKeys.HasClique 4)
+'TriangleKeys.rectangular_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TriangleKeys.RectangularProducts : Prop :=
+TriangleKeys.bilinearExponent 1 1 1 < 2.37598 ∧
+  TriangleKeys.bilinearExponent 1 1 0.5 < 2.04730 ∧
+    TriangleKeys.bilinearExponent 1 1 0.81 < 2.23209 ∧
+      TriangleKeys.bilinearExponent 1.19 0.81 0.79 < 2.23223 ∧
+        TriangleKeys.bilinearExponent 1 0.81 0.395 < 1.83192 ∧
+          TriangleKeys.bilinearExponent 1.65 1.06 1 < 2.97927 ∧
+            TriangleKeys.bilinearExponent 1.41 1.3 0.65 < 2.76300 ∧
+              TriangleKeys.bilinearExponent 1 0.35 0.1 < 1.35050 ∧
+                TriangleKeys.bilinearExponent 1.27 1.06 0.35 < 2.33132 ∧
+                  TriangleKeys.bilinearExponent 1.06 0.69 0.65 < 1.92638

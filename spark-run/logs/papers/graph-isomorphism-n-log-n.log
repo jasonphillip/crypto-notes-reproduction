@@ -1,0 +1,181 @@
+# 2026-12-23T02:12:59Z  check.py graph-isomorphism-n-log-n  JOBS=4
+OK GraphIsomorphism.Oracles.Definitions 4s
+OK GraphIsomorphism.Definitions 4s
+OK GraphIsomorphism.Configurations.Definitions 5s
+OK GraphIsomorphism.Groups.PartialHom 6s
+OK GraphIsomorphism.Classification 5s
+OK GraphIsomorphism.Oracles.Attempts 6s
+OK GraphIsomorphism.Configurations.Basic 5s
+OK Shared.Complexity.PermGroups.Restriction 4s
+OK GraphIsomorphism.Configurations.Tuples 3s
+OK GraphIsomorphism.Oracles.Rules 5s
+OK GraphIsomorphism.Groups.Definitions 5s
+OK Shared.Algebra.Groups.Sylow 5s
+OK GraphIsomorphism.Configurations.Homogeneity 5s
+OK GraphIsomorphism.Groups.Sections 4s
+OK GraphIsomorphism.Groups.Socle 5s
+OK GraphIsomorphism.Oracles.Loops 6s
+OK GraphIsomorphism.Configurations.Parts.Fisher 6s
+OK GraphIsomorphism.Groups.Thickness 5s
+OK GraphIsomorphism.Groups.Copies 5s
+OK GraphIsomorphism.Strings.Instances 5s
+OK GraphIsomorphism.Deduction.Cycles 5s
+OK GraphIsomorphism.Groups.CopiesSplit 5s
+OK GraphIsomorphism.Configurations.Base.Moments 7s
+OK GraphIsomorphism.Deduction.Readable 5s
+OK GraphIsomorphism.Deduction.Parts 5s
+OK GraphIsomorphism.Strings.Basic 5s
+OK Shared.Complexity.PermGroups.Stabilizers 5s
+OK GraphIsomorphism.Groups.Affine 7s
+OK GraphIsomorphism.Deduction.Patterns 3s
+OK GraphIsomorphism.Deduction.Complement 6s
+OK GraphIsomorphism.Configurations.Base.RandomDigraph 7s
+OK GraphIsomorphism.Configurations.Parts.Exceptional 7s
+OK Shared.Complexity.PermGroups.Homomorphisms 5s
+OK GraphIsomorphism.Deduction.Setting 6s
+OK GraphIsomorphism.Groups.Chains 6s
+OK Shared.Complexity.PermGroups.Components 4s
+OK GraphIsomorphism.Deduction.Update 4s
+OK GraphIsomorphism.Configurations.Base.Separation 8s
+OK GraphIsomorphism.Configurations.Parts.Main 6s
+OK GraphIsomorphism.Deduction.Tools 6s
+OK GraphIsomorphism.Configurations.Base.Digraphs 7s
+OK GraphIsomorphism.Deduction.Trials 4s
+OK GraphIsomorphism.Configurations.WeisfeilerLeman 8s
+OK GraphIsomorphism.Groups.Height 5s
+OK Shared.Complexity.PermGroups.DisjointUnions 6s
+OK GraphIsomorphism.Configurations.Base.Main 6s
+OK Shared.Complexity.PermGroups.Young 6s
+OK GraphIsomorphism.Luks.Johnson 7s
+OK GraphIsomorphism.Matching.Arrays 8s
+OK GraphIsomorphism.Groups.CameronGroups 6s
+OK GraphIsomorphism.Configurations.Computing 6s
+OK GraphIsomorphism.Deduction.Calls 5s
+OK Shared.Complexity.PermGroups.Colorings 6s
+OK GraphIsomorphism.Configurations.Queries 5s
+OK GraphIsomorphism.Luks.Partitions 5s
+OK GraphIsomorphism.Deduction.SixPins 6s
+OK GraphIsomorphism.Luks.Naming 6s
+OK GraphIsomorphism.Matching.Setting 4s
+OK GraphIsomorphism.Matching.OnePart 7s
+OK GraphIsomorphism.Deduction.Reading 7s
+OK GraphIsomorphism.Deduction.NormalIntersection 5s
+OK GraphIsomorphism.Luks.Nodes 6s
+OK GraphIsomorphism.Deduction.Progress 6s
+OK GraphIsomorphism.Luks.Frames 5s
+OK GraphIsomorphism.Matching.StructuredPart 6s
+OK GraphIsomorphism.Matching.MatchedParts 7s
+OK GraphIsomorphism.Deduction.Meet 3s
+OK GraphIsomorphism.Groups.Blocks 9s
+OK GraphIsomorphism.Deduction.Relation 4s
+OK GraphIsomorphism.Deduction.Search 6s
+OK GraphIsomorphism.Luks.Forks 5s
+OK GraphIsomorphism.Groups.GiantTest 3s
+OK GraphIsomorphism.Luks.Steps 6s
+OK GraphIsomorphism.Deduction.Narrowing 3s
+OK Shared.Complexity.PermGroups.Blocks 4s
+OK GraphIsomorphism.Luks.Recognition 3s
+OK GraphIsomorphism.Matching.Main 8s
+OK GraphIsomorphism.Halving.LargeThreshold 4s
+OK GraphIsomorphism.Deduction.Main 6s
+OK GraphIsomorphism.Strings.Division 9s
+OK GraphIsomorphism.Luks.Choice 7s
+OK Shared.Algebra.Groups.AlternatingAut 7s
+OK GraphIsomorphism.Halving.LargeBlocks 4s
+OK GraphIsomorphism.Groups.Gamma 5s
+OK Shared.Algebra.Groups.SimpleProducts 4s
+OK GraphIsomorphism.Luks.OneNode 7s
+OK GraphIsomorphism.Oracles.Recursion 4s
+OK GraphIsomorphism.Groups.Tame 4s
+OK GraphIsomorphism.Halving.LargeMerge 5s
+OK GraphIsomorphism.Luks.Sorting 5s
+OK GraphIsomorphism.Halving.Budget 4s
+OK GraphIsomorphism.Luks.Main 4s
+OK GraphIsomorphism.Halving.Pairs 3s
+OK GraphIsomorphism.Halving.LargeFormula 5s
+OK GraphIsomorphism.Strings.Intersection 7s
+OK GraphIsomorphism.Luks.Matrices 7s
+OK GraphIsomorphism.Halving.ThreeCases 5s
+OK GraphIsomorphism.Halving.Large 6s
+OK GraphIsomorphism.Halving.ThinCosets 5s
+OK GraphIsomorphism.Degree.Layers 6s
+OK GraphIsomorphism.Halving.Tables 7s
+OK GraphIsomorphism.Codes 5s
+OK GraphIsomorphism.Statements 5s
+OK GraphIsomorphism.Groups.CompositionFactors 6s
+OK GraphIsomorphism.Halving.LargeFirst 9s
+OK GraphIsomorphism.Halving.Guesses 9s
+OK GraphIsomorphism.Halving.Recurrence 4s
+OK GraphIsomorphism.Algorithms 3s
+OK GraphIsomorphism.Degree.Algorithm 5s
+OK GraphIsomorphism.InputOutput 6s
+OK GraphIsomorphism.Reductions 3s
+OK GraphIsomorphism.Main 3s
+OK GraphIsomorphism.Sanity 10s
+built 209 of 209 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Algebra.Codes.Defs 5s
+OK Shared.Complexity.Definitions.Oracle 2s
+OK GraphIsomorphism.Definitions 5s
+OK GraphIsomorphism.Classification 3s
+OK GraphIsomorphism.Statements 4s
+built 9 of 9 modules
+TRUSTED 3 files, 206 lines
+LIBRARY 6 files, 571 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS GraphIsomorphism.string_isomorphism : GraphIsomorphism.StringIsomorphism (3860 declarations replayed)
+PASS GraphIsomorphism.isomorphism_of_graphs : GraphIsomorphism.IsomorphismOfGraphs (15 declarations replayed)
+PASS GraphIsomorphism.automorphism_group : GraphIsomorphism.AutomorphismGroup (3 declarations replayed)
+PASS GraphIsomorphism.coset_intersection : GraphIsomorphism.CosetIntersection (8 declarations replayed)
+PASS GraphIsomorphism.restricted_string_isomorphism : GraphIsomorphism.RestrictedStringIsomorphism (37 declarations replayed)
+PASS GraphIsomorphism.bounded_degree : GraphIsomorphism.BoundedDegree (53 declarations replayed)
+PASS GraphIsomorphism.reducible_problems : GraphIsomorphism.ReducibleProblems (33 declarations replayed)
+PASS GraphIsomorphism.code_equivalence : GraphIsomorphism.CodeEquivalence (107 declarations replayed)
+PROOF-ONLY GraphIsomorphism.turing_machine_for_graphs (2 declarations replayed)
+PROOF-ONLY GraphIsomorphism.turing_machine_for_bounded_degree (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.reducible_functions (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.inGamma_iff_compositionFactors (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.GroheNeuenSchweitzer.cameron (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.order_bounds_in_small_degree (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.isCameron_of_between [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY GraphIsomorphism.isCameron_of_giant (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.cameron_of_maroti (10 declarations replayed)
+PROOF-ONLY GraphIsomorphism.not_isCameron_bot (7 declarations replayed)
+PROOF-ONLY GraphIsomorphism.inGamma_top (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.not_inGamma_alternatingGroup (2 declarations replayed)
+PROOF-ONLY GraphIsomorphism.copies_diagonal [4 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY GraphIsomorphism.copies_regular [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.isQuery_triangle [6 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY GraphIsomorphism.hasTrivialHull_repetition (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.not_hasTrivialHull_repetition (1 declarations replayed)
+PROOF-ONLY GraphIsomorphism.cookReduces_of_karpReduces (4 declarations replayed)
+PROOF-ONLY GraphIsomorphism.two_pow_copies_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Deduction.Admissible.exists_choice [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.GiantCase.round [109 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.GiantCase.exists_pattern [105 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.exists_base [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Featureless.isArrays [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Featureless.color_map_swap [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.matching [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.deduction [91 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Luks.strings [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Luks.matrices [76 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Luks.Running.branching [100 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Luks.Running.at_giant [107 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Computes.recursion [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.PrimitiveBound.order [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Cameron.tame [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.GroheNeuenSchweitzer.tame [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.eventually_sizes [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.exists_largeGroups [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Halving.large_first [81 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.Halving.five_guesses [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY GraphIsomorphism.answers [52 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 9e8127666d3feee9 passed

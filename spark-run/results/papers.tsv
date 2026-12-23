@@ -14,6 +14,8 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 36	goldreich-from-sparse-lpn	Goldreich's generator from sparse LPN	pass	18	31	300	296	4.1	11.7	2026-12-23T01:32:14Z	A
 37	dual-distance-not-sufficient	Neither dual distance nor expansion makes noisy 3-XOR hard	pass	13	34	211	238	2.2	6.8	2026-12-23T01:50:32Z	B
 39	pke-from-circular-shallow-cipher	A shallow cipher that can encrypt its own key gives public-key encryption	pass	15	49	1242	413	17.6	52.1	2026-12-23T01:50:14Z	C
+40	pke-from-secret-sbox-cbc-mac	Public-key encryption from CBC-MAC with a secret S-box	pass	17	56	1238	448	19.5	55.5	2026-12-23T01:58:12Z	B
+41	pke-from-many-sbox-rounds	Public-key encryption from any number of rounds of secret S-boxes	pass	11	21	1095	487	12.9	28.8	2026-12-23T02:03:07Z	B
 42	pke-from-mod2-mod3-prf	Public-key encryption from the mod-2/mod-3 function	pass	10	39	1356	496	8.3	27.9	2026-12-23T01:47:35Z	A
 43	pke-from-variable-density-lpn	Variable-density LPN implies public-key encryption	pass	13	36	217	275	1.8	5.1	2026-12-23T01:38:00Z	A
 45	pke-from-white-box-key-hiding	White-box key hiding under leakage implies public-key encryption	pass	35	50	310	964	4.0	13.0	2026-12-23T02:03:47Z	B
@@ -30,6 +32,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 60	quantum-decoding-search-to-decision	A quantum search-to-decision reduction for decoding without the quadratic loss	pass	5	26	131	308	2.1	4.6	2026-12-23T01:31:09Z	A
 61	ring-lpn-search-to-decision	Search to decision for low-noise ring-LPN	pass	13	49	204	306	3.2	8.8	2026-12-23T01:47:02Z	B
 62	lwr-from-lwe	Rounding costs one unknown	pass	20	23	114	422	2.1	4.3	2026-12-23T01:28:39Z	A
+63	lpn-lwe-reduction-toolkit	A toolkit of reductions from LPN and LWE	pass	48	36	152	1044	3.7	10.4	2026-12-23T02:12:09Z	C
 65	pke-from-planted-xor	Public-key encryption from planted XOR	pass	16	47	274	317	3.9	11.8	2026-12-23T01:56:35Z	A
 66	pke-from-number-partitioning	Public-key encryption from number partitioning	pass	12	31	273	440	3.2	9.7	2026-12-23T02:09:29Z	C
 67	pke-from-oil-and-vinegar	Oil and vinegar implies public-key encryption	pass	20	30	246	532	3.2	9.1	2026-12-23T01:58:24Z	C
@@ -38,7 +41,9 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 71	pke-from-sublinear-gap-bdd	Public-key encryption from worst-case lattice decoding with a sublinear gap	pass	10	33	248	389	2.9	9.0	2026-12-23T02:08:09Z	C
 72	pke-from-worst-case-equivalence	Public-key encryption from worst-case code equivalence	pass	10	41	282	372	4.0	11.0	2026-12-23T01:58:49Z	C
 73	pke-from-dnf-learning-hardness	Public-key encryption if DNF is hard to learn	pass	9	39	1210	163	4.5	10.8	2026-12-23T01:51:05Z	A
+75	pke-from-worst-case-mcsp	Public keys from worst-case circuit minimization	pass	11	37	1202	221	4.9	14.8	2026-12-23T02:11:24Z	C
 76	merkle-puzzles-from-3sum-apsp	Merkle's puzzles from worst-case 3SUM and shortest paths	pass	15	57	228	733	2.7	6.1	2026-12-23T02:10:02Z	B
+77	key-agreement-from-triangle-detection	Key agreement from finding a triangle	pass	20	39	280	605	4.0	10.7	2026-12-23T02:12:39Z	C
 78	key-agreement-against-log-depth	Key agreement against logarithmic depth, from NC ≠ NC¹	pass	16	53	225	593	4.7	13.4	2026-12-23T01:57:32Z	B
 79	owf-from-worst-case-max-cut	A one-way function from worst-case Max-Cut	pass	14	34	339	587	4.9	14.1	2026-12-23T01:59:34Z	C
 80	shortened-codes-become-random	Shorten any balanced code and it becomes random	pass	21	32	166	296	3.2	8.2	2026-12-23T01:47:55Z	A
@@ -132,6 +137,7 @@ note	name	title	result	theorems	lemmas_proof_only	modules	trusted_lines	wall_min
 175	res-parity-interpolation	Resolution over parities has quasipolynomial interpolation	pass	6	36	146	179	1.7	3.3	2026-12-23T01:02:29Z	A
 176	lovasz-schrijver-exponential-length	Lovász–Schrijver proofs need exponential length	pass	7	53	183	349	2.6	7.1	2026-12-23T01:51:29Z	C
 177	cutting-planes-need-large-coefficients	Cutting planes need large coefficients	pass	7	39	126	298	1.8	3.9	2026-12-23T01:27:59Z	A
+178	graph-isomorphism-n-log-n	Graph isomorphism in time *n*<sup>O(log *n*)</sup>	pass	8	40	209	206	4.1	10.6	2026-12-23T02:12:59Z	C
 183	clique-counting-beats-matrix-product	Counting cliques faster than one matrix product, if ω > 2	pass	11	29	84	167	3.0	5.7	2026-12-23T01:25:19Z	A
 184	pcp-by-determinants	The PCP theorem by determinants	pass	13	50	181	250	2.8	7.8	2026-12-23T01:47:22Z	B
 185	minimum-bisection-no-ptas	Minimum Bisection has no approximation scheme unless P = NP	pass	6	38	204	143	3.1	8.5	2026-12-23T01:19:54Z	A
