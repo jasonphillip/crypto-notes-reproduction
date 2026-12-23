@@ -1,0 +1,255 @@
+# 2026-12-23T01:57:32Z  check.py key-agreement-against-log-depth  JOBS=4
+OK LogDepthKeys.Definitions 3s
+OK RandomizedEncodings.Stacking.Design 4s
+OK RandomizedEncodings.Definitions 5s
+OK Shared.Complexity.Boolean.Depth 5s
+OK LogDepthKeys.Classes.Definitions 3s
+OK RandomizedEncodings.Labels.Definitions 3s
+OK RandomizedEncodings.Stacking.Sharing 3s
+OK RandomizedEncodings.Stacking.Layout 5s
+OK LogDepthKeys.Circuits.Depth 3s
+OK RandomizedEncodings.Calls.Depth 3s
+OK RandomizedEncodings.Junk.Vote 3s
+OK RandomizedEncodings.Junk.Typical 3s
+OK LogDepthKeys.Programs.Basic 3s
+OK RandomizedEncodings.Calls.Encoding 3s
+OK RandomizedEncodings.Junk.Computes 4s
+OK LogDepthKeys.Circuits.Computes 3s
+OK LogDepthKeys.Affine.Replacement 5s
+OK RandomizedEncodings.Calls.Kinds 3s
+OK RandomizedEncodings.Calls.Coefficients 3s
+OK LogDepthKeys.Programs.Determinant 4s
+OK RandomizedEncodings.Junk.Shrinking 4s
+OK RandomizedEncodings.Stacking.Cells 5s
+OK RandomizedEncodings.Calls.Rules 3s
+OK LogDepthKeys.Programs.Paths 3s
+OK LogDepthKeys.Programs.Rank 5s
+OK RandomizedEncodings.Stacking.Public 4s
+OK RandomizedEncodings.Junk.Encoding 4s
+OK LogDepthKeys.Programs.LinearSystems 4s
+OK RandomizedEncodings.Stacking.Runs 6s
+OK RandomizedEncodings.Stacking.Swaps 5s
+OK LogDepthKeys.Affine.Encoder 3s
+OK RandomizedEncodings.Sums.Functionals 4s
+OK RandomizedEncodings.Junk.Polynomials 6s
+OK LogDepthKeys.Programs.Evaluation 3s
+OK RandomizedEncodings.Stacking.Linear 4s
+OK RandomizedEncodings.Labels.FromCalls 3s
+OK RandomizedEncodings.Labels.Statements 3s
+OK LogDepthKeys.Basic 3s
+OK RandomizedEncodings.Stacking.LinearMask 4s
+OK RandomizedEncodings.Fourier.Pair 4s
+OK LogDepthKeys.Protocol.Statement 4s
+OK RandomizedEncodings.Sums.Middle 6s
+OK LogDepthKeys.Affine.Weights 3s
+OK RandomizedEncodings.Garbling.Perfect 3s
+OK RandomizedEncodings.Stacking.LongSums 4s
+OK LogDepthKeys.Affine.Decoders 4s
+OK RandomizedEncodings.Junk.Lines 5s
+OK RandomizedEncodings.Fourier.Arithmetic 3s
+OK RandomizedEncodings.Sums.Digits 6s
+OK LogDepthKeys.Affine.Discount.Rates 5s
+OK RandomizedEncodings.Fourier.Transform 5s
+OK LogDepthKeys.Programs.Matrix 4s
+OK RandomizedEncodings.Fourier.TopBit 4s
+OK LogDepthKeys.Circuits.Bridge 4s
+OK LogDepthKeys.Affine.Codes 7s
+OK RandomizedEncodings.Stacking.Masks 6s
+OK LogDepthKeys.Companion.LongSums 5s
+OK RandomizedEncodings.Calls.Masking 6s
+OK LogDepthKeys.Affine.Formulas 6s
+OK LogDepthKeys.Companion.Polynomials 6s
+OK LogDepthKeys.Circuits.Conversation 5s
+OK LogDepthKeys.Affine.Discount.Lines 5s
+OK RandomizedEncodings.Fourier.Lookups 6s
+OK LogDepthKeys.Affine.Reader 6s
+OK LogDepthKeys.Circuits.Joint 6s
+OK LogDepthKeys.Affine.Words 5s
+OK RandomizedEncodings.Stacking.Hidden 4s
+OK RandomizedEncodings.Filter.Matching 6s
+OK LogDepthKeys.Protocol.Exchange 11s
+OK RandomizedEncodings.Filter.Coefficients 6s
+OK RandomizedEncodings.Filter.Digits 6s
+OK RandomizedEncodings.Fourier.Shifts 10s
+OK LogDepthKeys.Affine.Discount.Blocks 4s
+OK RandomizedEncodings.Calls.Tables 4s
+OK LogDepthKeys.Protocol.AffineIn 5s
+OK LogDepthKeys.Affine.Discount.Digits 6s
+OK LogDepthKeys.Affine.Statement 7s
+OK LogDepthKeys.Security.Iteration 7s
+OK LogDepthKeys.Affine.Gates 5s
+OK LogDepthKeys.Statements 3s
+OK RandomizedEncodings.Filter.Defs 5s
+OK RandomizedEncodings.Filter.Exponents 5s
+OK RandomizedEncodings.Filter.Grading 4s
+OK RandomizedEncodings.Filter.Polarization 5s
+OK RandomizedEncodings.Stacking.Arity 5s
+OK LogDepthKeys.Protocol.Coins 5s
+OK LogDepthKeys.Affine.Consequences 5s
+OK LogDepthKeys.Security.Flatten 6s
+OK LogDepthKeys.Affine.Discount.OneBlock 10s
+OK LogDepthKeys.Chain.Links 5s
+OK RandomizedEncodings.Sums.Words 3s
+OK LogDepthKeys.Classes.Statements 5s
+OK RandomizedEncodings.Calls.Chains 5s
+OK LogDepthKeys.Security.Majority 5s
+OK RandomizedEncodings.Filter.Construction 8s
+OK LogDepthKeys.Protocol.Position 4s
+OK LogDepthKeys.Affine.Rounds 5s
+OK LogDepthKeys.Affine.Sumcheck 4s
+OK LogDepthKeys.Security.Separation 4s
+OK RandomizedEncodings.Filter.Bits 4s
+OK RandomizedEncodings.Filter.Forms 6s
+OK LogDepthKeys.Security.Universal 7s
+OK RandomizedEncodings.Sums.Passes 6s
+OK RandomizedEncodings.Narrowing.Interpolation 7s
+OK LogDepthKeys.Protocol.EncodedMessages 7s
+OK RandomizedEncodings.Stacking.DegreeReduction 6s
+OK LogDepthKeys.Protocol.Votes 5s
+OK LogDepthKeys.Classes.Models 5s
+OK LogDepthKeys.Affine.Discount 4s
+OK RandomizedEncodings.Filter.Symbols 3s
+OK RandomizedEncodings.Junk.Code 5s
+OK RandomizedEncodings.Filter.Parameters 3s
+OK LogDepthKeys.Security.Hidden 4s
+OK LogDepthKeys.Affine.Messages 6s
+OK LogDepthKeys.Protocol.Encode 5s
+OK LogDepthKeys.Protocol.Transfer 4s
+OK RandomizedEncodings.Narrowing.Wires 3s
+OK RandomizedEncodings.Narrowing.Narrow 6s
+OK LogDepthKeys.Classes.NC2 4s
+OK RandomizedEncodings.SmallCircuits.Loop 9s
+OK LogDepthKeys.Security.KeyAgreement 4s
+OK LogDepthKeys.Classes.ParityPrograms 4s
+OK RandomizedEncodings.Filter.Link 5s
+OK RandomizedEncodings.Narrowing.Crossing 4s
+OK LogDepthKeys.Puzzle.Statement 5s
+OK LogDepthKeys.ModelTests 4s
+OK RandomizedEncodings.SmallCircuits 6s
+OK RandomizedEncodings.Sums.ShortSums 4s
+OK LogDepthKeys.Classes.Security 4s
+OK LogDepthKeys.Protocol.Stages 5s
+OK LogDepthKeys.Puzzle.Chain 3s
+OK LogDepthKeys.Classes.Halving 5s
+OK RandomizedEncodings.Narrowing.Scales 5s
+OK LogDepthKeys.Classes.BranchingPrograms 6s
+OK LogDepthKeys.Chain.Privacy 4s
+OK LogDepthKeys.Sanity 9s
+OK LogDepthKeys.Puzzle.Backwards 5s
+OK LogDepthKeys.Classes.Closed 3s
+OK RandomizedEncodings.Narrowing.Parameters 4s
+OK LogDepthKeys.Protocol.Reduction 9s
+OK RandomizedEncodings.Narrowing.Steps 5s
+OK LogDepthKeys.Companion.Steps 4s
+OK LogDepthKeys.Classes.Inclusions 4s
+OK LogDepthKeys.Puzzle.OneWay 7s
+OK LogDepthKeys.Classes.ContextFree 6s
+OK RandomizedEncodings.FewSteps 3s
+OK LogDepthKeys.Main 3s
+OK LogDepthKeys 4s
+built 225 of 225 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Complexity.Definitions.BranchingProgram 0s
+OK Shared.Complexity.Math.Counting 6s
+OK Shared.Complexity.Math.F2 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Bits.Binary 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Circuit.Wires 5s
+OK Shared.Complexity.Bits.Basic 6s
+OK Shared.Complexity.Definitions.Classes 3s
+OK Shared.Complexity.Bits.Projection 3s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK Shared.Complexity.Bits.Shift 3s
+OK Shared.Complexity.Bits.Affine 6s
+OK LogDepthKeys.Definitions 5s
+OK LogDepthKeys.Protocol.Statement 3s
+OK LogDepthKeys.Statements 3s
+OK LogDepthKeys.Affine.Statement 5s
+OK Shared.Complexity.Circuit.Boolean 6s
+OK LogDepthKeys.Puzzle.Statement 3s
+OK Shared.Complexity.Circuit.Majority 3s
+OK LogDepthKeys.Classes.Definitions 3s
+OK LogDepthKeys.Classes.Statements 3s
+built 27 of 27 modules
+TRUSTED 7 files, 593 lines
+LIBRARY 20 files, 2447 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS LogDepthKeys.key_agreement : LogDepthKeys.KeyAgreement (3277 declarations replayed)
+PASS LogDepthKeys.reduction : LogDepthKeys.Reduction (0 declarations replayed)
+PASS LogDepthKeys.puzzle : LogDepthKeys.Puzzle (70 declarations replayed)
+PASS LogDepthKeys.puzzle_reduction : LogDepthKeys.PuzzleReduction (0 declarations replayed)
+PASS LogDepthKeys.guess_or_ask : LogDepthKeys.GuessOrAsk (18 declarations replayed)
+PASS LogDepthKeys.affine_messages : LogDepthKeys.AffineMessages (33 declarations replayed)
+PASS LogDepthKeys.other_assumptions : LogDepthKeys.OtherAssumptions (21 declarations replayed)
+PASS LogDepthKeys.closed_classes : LogDepthKeys.ClosedClasses (178 declarations replayed)
+PASS LogDepthKeys.just_too_deep : LogDepthKeys.JustTooDeep (4 declarations replayed)
+PASS LogDepthKeys.weaker_assumption : LogDepthKeys.WeakerAssumption (13 declarations replayed)
+PASS LogDepthKeys.context_free_example : LogDepthKeys.ContextFreeExample (90 declarations replayed)
+PASS LogDepthKeys.context_free_any_alphabet : LogDepthKeys.ContextFreeAnyAlphabet (3 declarations replayed)
+PASS LogDepthKeys.broken_by_collapse : LogDepthKeys.BrokenByCollapse (4 declarations replayed)
+PASS LogDepthKeys.depth_of_joint_circuit : LogDepthKeys.DepthOfJointCircuit (3 declarations replayed)
+PASS LogDepthKeys.no_side_channel : LogDepthKeys.NoSideChannel (4 declarations replayed)
+PASS LogDepthKeys.unbounded_eavesdropper_wins : LogDepthKeys.UnboundedEavesdropperWins (19 declarations replayed)
+PROOF-ONLY LogDepthKeys.HasProgram.exists_matrix [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Key.HasValue.add_corner (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Key.HasValue.law_eq_uniform (5 declarations replayed)
+PROOF-ONLY LogDepthKeys.Key.mulVec_secret (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.HasDepth.hasProgram [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.HasProgram.trans [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.HasProgram.det [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.LinearSystem.hasProgram_solvable [8 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY LogDepthKeys.IsLink.of_encoding [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Replaceable.trans [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Replaceable.pi [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Replaceable.pad [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Replaceable.terms [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Replaceable.comap [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.short_chains [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.AffineEncoding.hides (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.AffineEncoding.affine_in_first [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.AffineEncoding.hasProgram_plain [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Exchange.ideal_eq_backwards [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Position.exists_plain [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Position.exists_final [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.exists_protocol_of_chain [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Disguises.isMajorityOf [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.exists_universal [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Collapses.all [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.separation_iff [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.PuzzleReduction.puzzle (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.DisguisesAll.infinitelyOftenSecure [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Discount.isMiddle_linear [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Discount.exists_high_digits [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Discount.middleRate_one_digit [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.exists_code_hasDiscount [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.DecodedBy.wires [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.DiscountCode.selfDecoding [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.DiscountCode.exists_suitable [20 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Family.inclusions (24 declarations replayed)
+PROOF-ONLY LogDepthKeys.mem_NC_iff [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.inTheClear_iff [1 declarations outside the trusted modules] (28 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_handlesAllCases_inTheClear [1 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.apart_hides_and_errs [1 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.disguises_apart [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.disguises_sum [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_disguises_product [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.hidden_from_coins (7 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.infinitelyOftenSecure_abs (3 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.mem_parityL_iff_det (11 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.infinitelyOftenSecure_of_hidden (4 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_infinitelyOftenSecure (1 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_separation_of_one_link (3 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_followsTable (3 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_sends_matrix (1 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_sends_plain (1 declarations replayed)
+PROOF-ONLY LogDepthKeys.Sanity.not_decodable_silent [1 declarations outside the trusted modules] (7 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main aa621f59e70f5879 passed

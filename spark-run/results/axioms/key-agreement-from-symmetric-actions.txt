@@ -1,0 +1,150 @@
+# lean exit status 0
+# theorems asked: 11
+'SymmetricActions.exponentialHardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.ExponentialHardness : Prop :=
+∀ (A : SymmetricActions.Action),
+  A.IsEfficient →
+    ∀ (c : ℝ),
+      0 < c →
+        c < 1 / 2 →
+          ∃ m P,
+            SymmetricActions.Parties.RunInPolyTime P ∧
+              ∀ (Q : SymmetricActions.QuantumModel) (K : ℝ),
+                ∀ᶠ (n : ℕ) in Filter.atTop, SymmetricActions.AgreeOnHardObjects Q c K (P n)
+'SymmetricActions.blackBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.BlackBox : Prop :=
+∀ (c : ℝ),
+  0 < c →
+    c < 1 / 2 →
+      ∃ P,
+        SymmetricActions.BlackBoxParties.RunIn (fun x => 1) P ∧
+          ∀ (A : SymmetricActions.Action),
+            A.IsEfficient →
+              ∀ (Q : SymmetricActions.QuantumModel) (K : ℝ),
+                ∀ᶠ (n : ℕ) in Filter.atTop, SymmetricActions.AgreeOnHardObjects Q c K ((P n).acting (A.Object n))
+'SymmetricActions.hardnessIsNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.HardnessIsNecessary : Prop :=
+∃ P,
+  (∀ (k : ℕ), SymmetricActions.BlackBoxParties.RunIn (fun x => 1) (P k)) ∧
+    ∀ (A : SymmetricActions.Action),
+      A.IsEfficient →
+        ∀ (Q : SymmetricActions.QuantumModel) (x : (n : ℕ) → A.Object n),
+          (∀ (k : ℕ), ∀ᶠ (n : ℕ) in Filter.atTop, (((P k n).acting (A.Object n)).on (x n)).error ≤ 2 ^ (-↑n)) ∧
+            ((∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, SymmetricActions.Hard Q (x n) (2 ^ (c * ↑n))) ↔
+              ∃ k,
+                ∃ c > 0,
+                  ∀ᶠ (n : ℕ) in Filter.atTop,
+                    ((P k n).acting (A.Object n)).Secure Q (x n) (2 ^ (c * ↑n)) (2 ^ (-(c * ↑n))))
+'SymmetricActions.noCommonInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.NoCommonInput : Prop :=
+∀ (A : SymmetricActions.Action),
+  A.IsEfficient →
+    ∀ (μ : (n : ℕ) → Law (A.Object n)),
+      Cryptography.Samplable μ →
+        ∀ (c : ℝ),
+          0 < c →
+            c < 1 / 2 →
+              ∀ (j : ℕ),
+                ∃ m P,
+                  SymmetricActions.Parties.RunInPolyTime P ∧
+                    ∀ (Q : SymmetricActions.QuantumModel) (K : ℝ),
+                      ∀ᶠ (n : ℕ) in Filter.atTop,
+                        ((P n).on ()).error ≤ 2 ^ (-(↑n / 2)) ∧
+                          (SymmetricActions.WeaklyOneWay Q (μ n) (2 ^ (c * ↑n)) (1 / ↑n ^ j) →
+                            (P n).Secure Q () (K * 2 ^ (0.9 * c * ↑n)) (2 ^ (-(c * ↑n / 50))))
+'SymmetricActions.subexponentialHardness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.SubexponentialHardness : Prop :=
+∀ (A : SymmetricActions.Action),
+  A.IsEfficient →
+    ∀ (μ : (n : ℕ) → Law (A.Object n)),
+      Cryptography.Samplable μ →
+        ∀ (e : ℝ),
+          1 / 2 < e →
+            e ≤ 1 →
+              ∃ m P,
+                SymmetricActions.Parties.RunIn (fun n => n ^ n.sqrt) P ∧
+                  ∀ (Q : SymmetricActions.QuantumModel) (K : ℝ),
+                    ∀ᶠ (n : ℕ) in Filter.atTop,
+                      ((P n).on ()).error ≤ 2 ^ (-(↑n / 2)) ∧
+                        (SymmetricActions.WeaklyOneWay Q (μ n) (2 ^ ↑n ^ e) (2 ^ (-√↑n)) →
+                          (P n).Secure Q () (K * 2 ^ (↑n ^ e / 5)) (2 ^ (-(↑n ^ e / 5))))
+'SymmetricActions.usualKeyAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.UsualKeyAgreement : Prop :=
+∀ (A : SymmetricActions.Action),
+  A.IsEfficient →
+    ∀ (μ : (n : ℕ) → Law (A.Object n)),
+      Cryptography.Samplable μ →
+        ∀ (e : ℝ),
+          1 / 2 < e →
+            e ≤ 1 →
+              ∃ m P,
+                SymmetricActions.Parties.RunInPolyTime P ∧
+                  ∀ (Q : SymmetricActions.QuantumModel),
+                    (∀ᶠ (n : ℕ) in Filter.atTop, SymmetricActions.WeaklyOneWay Q (μ n) (2 ^ ↑n ^ e) (2 ^ (-√↑n))) →
+                      Cryptography.Polynomially fun n S ε => ((P n).on ()).error ≤ ε ∧ (P n).Secure Q () (↑S) ε
+'SymmetricActions.eitherKeyOrAttack' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.EitherKeyOrAttack : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ ≤ 1 →
+      ∃ P,
+        SymmetricActions.BlackBoxParties.RunIn (fun x => 1) P ∧
+          SymmetricActions.SecureOnlyIfHard (fun x => 0) P ∧
+            ∀ (A : SymmetricActions.Action),
+              A.IsEfficient →
+                ∀ (Q : SymmetricActions.QuantumModel) (ε : ℝ),
+                  0 < ε →
+                    ∀ᶠ (n : ℕ) in Filter.atTop,
+                      SymmetricActions.KeyOrAttack Q ((P n).acting (A.Object n)) (2 ^ (ε * ↑n)) (2 ^ (δ * ↑n))
+'SymmetricActions.hardOnAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.HardOnAverage : Prop :=
+∀ (A : SymmetricActions.Action),
+  A.IsEfficient →
+    ∃ C,
+      ∀ (Q : SymmetricActions.QuantumModel) (n : ℕ),
+        2 ≤ n →
+          ∀ (x : A.Object n) (T : ℝ),
+            1 ≤ T →
+              SymmetricActions.Hard Q x (T ^ 2 * ↑n ^ C) →
+                ∀ (solver : SymmetricActions.Solver A n),
+                  Q.Computes solver T →
+                    ((unif (Equiv.Perm (Fin n))).ex fun g => SymmetricActions.success solver x (g • x)) < 1 / T
+'SymmetricActions.smallClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.SmallClasses : Prop :=
+∀ (A : SymmetricActions.Action),
+  A.IsEfficient →
+    ∀ (Q : SymmetricActions.QuantumModel),
+      ∃ C,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (m : ℕ),
+            ∃ search,
+              Q.Computes search (4 ^ m * ↑n ^ (C * n.sqrt)) ∧
+                ∀ (color : Fin n → Fin n),
+                  (∀ (i : Fin n), {p | color p = i}.card ≤ m) →
+                    ∀ (x : A.Object n) (g : Equiv.Perm (Fin n)),
+                      (∀ (p : Fin n), color (g p) = color p) →
+                        1 - 1 / 2 ^ n ^ 2 ≤ (search (color, x, g • x)).pr fun h => h • x = g • x
+'SymmetricActions.atMostExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.AtMostExponential : Prop :=
+∀ (A : SymmetricActions.Action),
+  A.IsEfficient →
+    ∀ (Q : SymmetricActions.QuantumModel) (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∃ solver,
+            Q.Computes solver (2 ^ ((2 + ε) * ↑n)) ∧
+              ∀ (x : A.Object n) (g : Equiv.Perm (Fin n)), 1 - 1 / 2 ^ n ^ 2 ≤ SymmetricActions.success solver x (g • x)
+'SymmetricActions.twoHalves' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricActions.TwoHalves : Prop :=
+∀ (A : SymmetricActions.Action) (n : ℕ) (x : A.Object n) (U V : Subgroup (Equiv.Perm (Fin n)))
+  (α β : Equiv.Perm (Fin n)) (S T : ℕ) (ε : ℝ),
+  (∀ (g : Equiv.Perm (Fin n)), Complexity.HasCirc (fun y => g • y) T) →
+    (∀ u ∈ U, ∀ v ∈ V, Commute u v ∧ Commute u β ∧ Commute α v) →
+      α • β • x ≠ β • α • x →
+        SymmetricActions.Hides U α x (S + T + 2 * A.length n) ε →
+          SymmetricActions.Hides V β x (S + T + 2 * A.length n) ε →
+            Cryptography.Unpredictable
+              (law fun x_1 =>
+                match x_1 with
+                | (u, v) => ((↑u • x, ↑v • x), ↑(↑u • ↑v • x)))
+              S (1 / 2 + 2 * ε)

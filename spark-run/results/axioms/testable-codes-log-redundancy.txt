@@ -1,0 +1,88 @@
+# lean exit status 0
+# theorems asked: 9
+'TestableCodes.logarithmic_redundancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.LogarithmicRedundancy : Prop :=
+∀ d ≥ 1, ∃ C, TestableCodes.HasTestableCodes d C
+'TestableCodes.triply_exponential_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.TriplyExponentialConstant : Prop :=
+∃ a, ∀ d ≥ 1, TestableCodes.HasTestableCodes d (2 ^ 2 ^ 2 ^ (a * d ^ 3))
+'TestableCodes.explicit_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.ExplicitConstruction : Prop :=
+∃ a,
+  ∀ d ≥ 1,
+    ∃ K algorithm,
+      Complexity.PolyTime algorithm ∧
+        ∀ n₀ ≥ 1,
+          have C := 2 ^ 2 ^ 2 ^ (a * d ^ 3);
+          match algorithm n₀ with
+          | ⟨n, ⟨fst, hashes⟩⟩ =>
+            n ∈ Finset.Icc n₀ (C * n₀) ∧
+              ↑d < (TestableCodes.bucketCode hashes).minDist ∧
+                TestableCodes.redundancy (TestableCodes.bucketCode hashes) ≤ C * n ∧
+                  TestableCodes.IsLocalTest (TestableCodes.bucketCode hashes) d
+                    (TestableCodes.bucketTest (law hashes) (2 ^ K / d))
+'TestableCodes.small_set_expanders' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.SmallSetExpanders : Prop :=
+∀ η > 0,
+  ∃ α > 0,
+    ∃ β > 0,
+      ∃ᶠ (m : ℕ) in Filter.atTop,
+        ∃ 𝒟,
+          ∃ (symmetric : (TestableCodes.cayleyWalk 𝒟).IsHermitian),
+            have M := 2 ^ m;
+            M ^ α ≤ ↑{i | 1 - η ≤ symmetric.eigenvalues i}.card ∧
+              ∀ (S : Finset (Fin m → TestableCodes.F₂)),
+                S.Nonempty → ↑S.card ≤ β * M → 1 - η ≤ TestableCodes.expansion (TestableCodes.cayleyWalk 𝒟) S
+'TestableCodes.many_odd_buckets' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.ManyOddBuckets : Prop :=
+∀ d ≥ 1,
+  ∀ γ > 0,
+    ∀ᶠ (K : ℕ) in Filter.atTop,
+      ∃ C algorithm,
+        Complexity.PolyTime algorithm ∧
+          ∀ n₀ ≥ 1,
+            match algorithm n₀ with
+            | ⟨n, ⟨fst, hashes⟩⟩ =>
+              n ∈ Finset.Icc n₀ (C * n₀) ∧ ∃ V, V.dim ≤ C * n ∧ TestableCodes.CountsErrors V (law hashes) d γ
+'TestableCodes.single_parity_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.SingleParityCheck : Prop :=
+∀ (ε : ℝ) (d κ : ℕ), 0 < ε → ε < 1 → 1 ≤ d → Real.logb 2 (↑d / ε) + 3 ≤ ↑κ → ∃ C, TestableCodes.HasSingleCheck ε d κ C
+'TestableCodes.single_check_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.SingleCheckConstant : Prop :=
+∃ a,
+  ∀ (ε : ℝ) (d κ : ℕ),
+    0 < ε →
+      ε < 1 → 1 ≤ d → Real.logb 2 (↑d / ε) + 3 ≤ ↑κ → TestableCodes.HasSingleCheck ε d κ (2 ^ 2 ^ 2 ^ (a * (d ^ 3 + κ)))
+'TestableCodes.strong_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.StrongSoundness : Prop :=
+∀ d ≥ 1,
+  ∃ C,
+    ∃ᶠ (n : ℕ) in Filter.atTop,
+      ∃ 𝒞 check,
+        ↑d < 𝒞.minDist ∧
+          TestableCodes.redundancy 𝒞 ≤ C * n ∧
+            (∀ c ∈ check.support, c ∈ 𝒞.dual ∧ ↑(hammingNorm c) ≤ 2 ^ n / ↑d) ∧
+              ∀ (x : TestableCodes.Position n → TestableCodes.F₂),
+                ↑(min (TestableCodes.distanceTo 𝒞 x) d) / (64 * ↑d) ≤ check.pr fun c => c ⬝ᵥ x = 1
+'TestableCodes.majority_is_stablest_on_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def TestableCodes.MajorityIsStablestOnChecks : Prop :=
+∀ (ρ ε : ℝ),
+  0 < ρ →
+    ρ < 1 →
+      0 < ε →
+        ∃ C,
+          ∃ τ > 0,
+            ∃ d ≥ 1,
+              ∃ᶠ (n : ℕ) in Filter.atTop,
+                ∃ V 𝒟,
+                  TestableCodes.TranslationInvariant V ∧
+                    (∀ (t : TestableCodes.Position n), (𝒟.map fun c => translate t ↑c) = 𝒟.map fun c => ↑c) ∧
+                      1 ∈ V ∧
+                        Nat.card ↥V ≤ (2 ^ n) ^ C ∧
+                          ↑(2 * d) < V.dual.minDist ∧
+                            (∀ (z : TestableCodes.Position n), (𝒟.pr fun c => ↑c z = 1) = (1 - ρ) / 2) ∧
+                              ∀ (A : ↥V → ℝ),
+                                (∀ (f : ↥V), A f ∈ Set.Icc 0 1) →
+                                  (∀ (z : TestableCodes.Position n), TestableCodes.lowInfluence d A z ≤ τ) →
+                                    ((unif ↥V).ex fun f => 𝒟.ex fun c => A f * A (f + c)) ≤
+                                      TestableCodes.gaussianStability ρ ((unif ↥V).ex A) + ε

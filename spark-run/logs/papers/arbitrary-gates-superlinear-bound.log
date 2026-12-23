@@ -1,0 +1,241 @@
+# 2026-12-23T01:55:34Z  check.py arbitrary-gates-superlinear-bound  JOBS=4
+OK Superlinear.Definitions 3s
+OK Shared.Complexity.Circuit.Numbers 3s
+OK Superlinear.Indicator 4s
+OK Superlinear.Gates.Tactic 5s
+OK Superlinear.Gates.Strings 3s
+OK Superlinear.Saving.Interpolation 4s
+OK Superlinear.Sums.ModOne 3s
+OK Superlinear.Selection.Signs 4s
+OK Superlinear.Gates.Rules 4s
+OK Superlinear.Saving.Expansion 4s
+OK Shared.Complexity.Circuit.GateGraphOps 3s
+OK Superlinear.Selection.Expander 4s
+OK Superlinear.Gates.Numbers 4s
+OK Superlinear.Sums.Sites 3s
+OK ArbitraryGates.Background.Cost 4s
+OK Superlinear.Gates.Reads 3s
+OK Superlinear.SignedSums 4s
+OK Superlinear.SignedSelection 4s
+OK Superlinear.Saving.Identity 4s
+OK ArbitraryGates.Background.Scan 4s
+OK Superlinear.Oracles.Kernels 4s
+OK Shared.Complexity.PolyTime.Circuit.GateGraphOps 5s
+OK Superlinear.Saving.Gadgets 6s
+OK Superlinear.Sums.ArraySums 7s
+OK ArbitraryGates.Sums.Kernels 4s
+OK Superlinear.Networks.Boxes 3s
+OK Superlinear.Sums.InvariantSums 4s
+OK Superlinear.Oracles.Fourier 6s
+OK Superlinear.Networks.Basic 3s
+OK ArbitraryGates.Sums.Programs 6s
+OK Superlinear.Compaction.Error 3s
+OK Superlinear.Sums.Easy 5s
+OK ArbitraryGates.Sums.Exact 4s
+OK Shared.Complexity.PolyTime.Circuit.Sized 5s
+OK ArbitraryGates.Background.Characters 5s
+OK Superlinear.Networks.Merge 9s
+OK ArbitraryGates.Moves.Tools 4s
+OK Superlinear.Halving.Powers 3s
+OK Superlinear.Selection.AtEachSite 4s
+OK Superlinear.Networks.Subgroup 6s
+OK ArbitraryGates.Moves.Ranking 5s
+OK Superlinear.Halving.Steps 4s
+OK Superlinear.Networks.Loops 4s
+OK ArbitraryGates.Moves.SendReceive 6s
+OK ArbitraryGates.Moves.SmallBias 8s
+OK Superlinear.Saving.Pairing 6s
+OK Superlinear.Saving.Pair 7s
+OK ArbitraryGates.Moves.Hops.Items 5s
+OK Superlinear.Compaction.Round 5s
+OK Superlinear.Oracles.Runs 5s
+OK Superlinear.Saving.Indexing 4s
+OK Superlinear.Sums.Counters 6s
+OK Superlinear.Saving.Bounds 4s
+OK ArbitraryGates.Moves.Hops.Deal 6s
+OK Superlinear.Balancing.Detours 5s
+OK Superlinear.Saving.Rewiring 7s
+OK ArbitraryGates.Moves.Hops.Loads 9s
+OK Superlinear.Saving.Plan 8s
+OK Superlinear.Balancing.Walks 6s
+OK Shared.Complexity.DataMovement.BigO 4s
+OK Superlinear.Saving.Choosing 5s
+OK Superlinear.Compaction 7s
+OK ArbitraryGates.Moves.Hops.Links 10s
+OK Superlinear.Oracles.Computes 3s
+OK Superlinear.Oracles.SelectedEdges 6s
+OK Shared.Complexity.Circuit.Benes 3s
+OK Shared.Complexity.DataMovement.Peeling 4s
+OK Shared.Complexity.LinearSize.FewEdges 3s
+OK Superlinear.Saving.Coloring 5s
+OK Shared.Complexity.DataMovement.Comparison 4s
+OK Superlinear.Balancing.Rerouted 5s
+OK Shared.Complexity.LinearSize.Expanders 6s
+OK Superlinear.Sums.Tseitin 5s
+OK Superlinear.Oracles.Selection 7s
+OK ArbitraryGates.Moves.Hops.Travel 7s
+OK Superlinear.Balancing.Ports 5s
+OK Superlinear.Saving.Rewriting 7s
+OK Superlinear.Universal.PermutationNetwork 5s
+OK Superlinear.Halving.Scales 4s
+OK Shared.Complexity.DataMovement.Steering 6s
+OK Superlinear.Saving.Covering 6s
+OK ArbitraryGates.Definitions 5s
+OK ArbitraryGates.Background.Columnsort 6s
+OK Superlinear.Balancing.Round 4s
+OK Superlinear.Gates.Translate 6s
+OK ArbitraryGates.Sums.FewExceptions 5s
+OK Superlinear.Balancing.Links 4s
+OK Shared.Complexity.DataMovement.Concentrator 7s
+OK ArbitraryGates.Sums.Compaction 4s
+OK Superlinear.Degree.Translating 3s
+OK ArbitraryGates.Sums.Approximate 4s
+OK ArbitraryGates.Moves.Hops.Delivery 9s
+OK Superlinear.Sums.Cells 4s
+OK Superlinear.Universal.Fetching 3s
+OK ArbitraryGates.Statements 3s
+OK ArbitraryGates.Level.NearlyUniform 4s
+OK ArbitraryGates.Moves.Columnsort 6s
+OK ArbitraryGates.Bets.Sunflowers 5s
+OK Superlinear.Saving.Step 5s
+OK Superlinear.Networks.Normalization 4s
+OK Shared.Complexity.DataMovement.Scan 7s
+OK ArbitraryGates.Moves.Gather 7s
+OK Shared.Complexity.Circuit.Sorting 6s
+OK ArbitraryGates.Level.Weighted 5s
+OK Shared.Complexity.DataMovement.UnequalSteps 4s
+OK Superlinear.Universal.Simulation 4s
+OK Superlinear.Degree.Transposition 8s
+OK Superlinear.Balancing.Nodes 4s
+OK ArbitraryGates.Moves.Butterfly 7s
+OK Shared.Complexity.DataMovement.Pratt 6s
+OK ArbitraryGates.Bets.Restriction 6s
+OK ArbitraryGates.Moves.Ranks 7s
+OK Superlinear.Balancing.Wires 5s
+OK ArbitraryGates.Sums.Amplification 7s
+OK Superlinear.Degree.Digits 3s
+OK Shared.Complexity.DataMovement.Compaction 4s
+OK ArbitraryGates.Moves.SevenHops 4s
+OK Shared.Complexity.DataMovement.Search 6s
+OK ArbitraryGates.Moves.RadixSort 4s
+OK ArbitraryGates.Level.ThreeMoves 3s
+OK ArbitraryGates.Moves.Sparse 5s
+OK ArbitraryGates.Level.Guesser 4s
+OK ArbitraryGates.Level.Masks 4s
+OK ArbitraryGates.Function.StableSort 3s
+OK Superlinear.Saving 5s
+OK Superlinear.Degree 4s
+OK Superlinear.Universal.Descriptions 4s
+OK Superlinear.Bundles.ToNetwork 5s
+OK ArbitraryGates.Sums.ErrorReduction 4s
+OK Superlinear.Balancing 3s
+OK ArbitraryGates.Bets.Sparsification 7s
+OK ArbitraryGates.Bets.Tables 4s
+OK Superlinear.Bundles.FromGates 3s
+OK ArbitraryGates.Level.Labels 7s
+OK ArbitraryGates.Bets.Luck 5s
+OK Shared.Complexity.DataMovement.Segments 6s
+OK ArbitraryGates.Level.Equipment 8s
+OK ArbitraryGates.Level.Check 3s
+OK Superlinear.Halving.Stage 6s
+OK Superlinear.Bundles.BackToGates 4s
+OK ArbitraryGates.Level.Shares 4s
+OK Shared.Complexity.Boolean.Counting 5s
+OK ArbitraryGates.Function.Parts 6s
+OK Superlinear.Universal 7s
+OK Superlinear.Halving.Pieces 6s
+OK ArbitraryGates.Bets.WideGates 4s
+OK Superlinear.Bundles.ExactLookups 4s
+OK ArbitraryGates.Bets.CommonBits 4s
+OK ArbitraryGates.Bets.Unpredictable 4s
+OK ArbitraryGates.Bets.CNFs 6s
+OK ArbitraryGates.Recursion.Oracle 6s
+OK ArbitraryGates.Level 7s
+OK ArbitraryGates.Function.Networks 6s
+OK Superlinear.Definitions.Channels 5s
+OK ArbitraryGates.Sanity.MostMaps 4s
+OK ArbitraryGates.Function.Layout 4s
+OK Superlinear.Statements 3s
+OK Superlinear.Halving.ManyStages 8s
+OK Superlinear.Diagonalization 5s
+OK ArbitraryGates.Bets.Numbers 3s
+OK ArbitraryGates.Bets.HardLevel 7s
+OK ArbitraryGates.Recursion.Overhead 4s
+OK ArbitraryGates.Recursion.AllLevels 6s
+OK Shared.Complexity.PolyTime.Bits.Compare 4s
+OK Superlinear.DataMovement 5s
+OK ArbitraryGates.Bets 7s
+OK ArbitraryGates.Sanity 11s
+OK ArbitraryGates.Function.PolynomialTime 6s
+OK ArbitraryGates.Recursion 5s
+OK ArbitraryGates.Main 3s
+built 312 of 312 modules
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.DecisionTree 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Probability.Fourier.Definitions 4s
+OK Shared.Complexity.Math.F2 6s
+OK Shared.Complexity.Bits.Binary 3s
+OK ArbitraryGates.Definitions 4s
+OK ArbitraryGates.Statements 3s
+built 13 of 13 modules
+TRUSTED 2 files, 228 lines
+LIBRARY 11 files, 1043 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS ArbitraryGates.wire_bound : ArbitraryGates.WireBound (4854 declarations replayed)
+PASS ArbitraryGates.number_sorting_bound : ArbitraryGates.NumberSortingBound (31 declarations replayed)
+PASS ArbitraryGates.common_bits_bound : ArbitraryGates.CommonBitsBound (4 declarations replayed)
+PASS ArbitraryGates.cnf_bound : ArbitraryGates.CNFBound (3 declarations replayed)
+PASS ArbitraryGates.one_exponent_for_all_widths : ArbitraryGates.OneExponentForAllWidths (4 declarations replayed)
+PASS ArbitraryGates.some_block_length_is_hard : ArbitraryGates.SomeBlockLengthIsHard (4 declarations replayed)
+PASS ArbitraryGates.no_lucky_circuits : ArbitraryGates.NoLuckyCircuits (7 declarations replayed)
+PASS ArbitraryGates.correlation_bound : ArbitraryGates.CorrelationBound (0 declarations replayed)
+PASS ArbitraryGates.explicit : ArbitraryGates.Explicit (503 declarations replayed)
+PASS ArbitraryGates.sorting_network_bound : ArbitraryGates.SortingNetworkBound (39 declarations replayed)
+PASS ArbitraryGates.block_sorting_network_bound : ArbitraryGates.BlockSortingNetworkBound (2 declarations replayed)
+PROOF-ONLY ArbitraryGates.HasWires.lucky [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.HasProbes.lucky [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.bet_on_cnf (0 declarations replayed)
+PROOF-ONLY Superlinear.no_cheap_data_movement [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.routing_is_expensive [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.all_levels [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.fourier_sampling [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.one_level [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.Router.equipment [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.few_exceptions [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.Program.error_reduction [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.seven_hops [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.sparsification [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.IsThresholdOfCNFs.discriminator [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.isSortOf_of_rounds [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.square_wires_suffice (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.one_gate_suffices (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.ordinary_gates_have_two_wires (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.wires_add_up (3 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.most_maps_need_many_wires (21 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.no_probes_with_the_output (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.probing_everything_suffices (3 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.probes_are_adaptive (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.one_probe_with_the_keys (4 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.one_wide_cnf_suffices (9 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.many_narrow_cnfs_suffice (6 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.thresholds_suffice (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.parity_fades (3 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.large_circuits_predict (2 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.sortBlock_is_the_stable_sort (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.figure_three (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.sortNumbers_sorts (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.sortingMap_sorts [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.len_blocks (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.keys_are_short (1 declarations replayed)
+PROOF-ONLY ArbitraryGates.Sanity.lucky_without_gates (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 59de4a017f6f0776 passed

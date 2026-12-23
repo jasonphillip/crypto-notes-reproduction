@@ -1,0 +1,145 @@
+# 2026-12-23T02:02:12Z  check.py delsarte-lp-limit  JOBS=4
+OK DelsarteLimit.Definitions 3s
+OK Shared.ComplexAnalysis.Definitions 3s
+OK DelsarteLimit.Curve.Integrals 3s
+OK DelsarteLimit.Excess.Uniformity 4s
+OK DelsarteLimit.Sheet.Geometry 3s
+OK DelsarteLimit.Curve.Mean 4s
+OK DelsarteLimit.Program.Basic 5s
+OK Shared.ComplexAnalysis.Derivative 5s
+OK DelsarteLimit.Sheet.Properties 4s
+OK DelsarteLimit.Sheet.SquareRoot 4s
+OK DelsarteLimit.Curve.Elliptic 6s
+OK Shared.ComplexAnalysis.Integral 4s
+OK DelsarteLimit.Contours.Definitions 3s
+OK DelsarteLimit.Curve.Average 4s
+OK DelsarteLimit.Sheet.Quarter 4s
+OK Shared.ComplexAnalysis.Goursat 3s
+OK DelsarteLimit.Ripples.Bump 9s
+OK DelsarteLimit.Sheet.Regular 3s
+OK DelsarteLimit.Sheet.TwoIntegrals 4s
+OK Shared.ComplexAnalysis.Maximum 4s
+OK DelsarteLimit.Sheet.RealAxis 4s
+OK DelsarteLimit.Contours.Paths 5s
+OK Shared.ComplexAnalysis.Estimates 4s
+OK DelsarteLimit.Sheet.Radical 8s
+OK DelsarteLimit.Excess.Identity 4s
+OK DelsarteLimit.Contours.Edges 4s
+OK DelsarteLimit.Contours.Jets 4s
+OK DelsarteLimit.Contours.Valley 3s
+OK DelsarteLimit.Sheet.Weights 6s
+OK DelsarteLimit.Excess.Terms 5s
+OK DelsarteLimit.Contours.Exponent 4s
+OK DelsarteLimit.Contours.Deep 3s
+OK DelsarteLimit.Excess.Margin 5s
+OK DelsarteLimit.Contours.Descent 5s
+OK DelsarteLimit.Contours.Residue 6s
+OK DelsarteLimit.Sheet.Falling 5s
+OK DelsarteLimit.Contours.Bounds 3s
+OK DelsarteLimit.Excess.TermBounds 5s
+OK DelsarteLimit.Sheet.Gradient 5s
+OK DelsarteLimit.Contours.Cauchy 4s
+OK DelsarteLimit.Contours.Laplace 6s
+OK DelsarteLimit.Sheet.RealGradient 4s
+OK DelsarteLimit.Excess.Light 6s
+OK DelsarteLimit.Ripples.Chart 6s
+OK DelsarteLimit.Ripples.Corner 6s
+OK DelsarteLimit.Excess.Cancellation 4s
+OK DelsarteLimit.Sheet.SaddleWeights 6s
+OK DelsarteLimit.Sheet.BoundaryValues 5s
+OK DelsarteLimit.Ripples.Profile 5s
+OK DelsarteLimit.Contours.Saddle 7s
+OK DelsarteLimit.Excess.Bulk 7s
+OK DelsarteLimit.Sheet.Primitive 5s
+OK DelsarteLimit.Sheet.Position 4s
+OK Shared.Algebra.Additive.Sumsets 4s
+OK DelsarteLimit.Curve.Potential 5s
+OK DelsarteLimit.Bias.Differences 4s
+OK DelsarteLimit.Codes.Kernels 3s
+OK DelsarteLimit.Contours.Detour 3s
+OK DelsarteLimit.Sheet.Pairs 5s
+OK Shared.Algebra.Additive.BalogSzemerediGowers 7s
+OK DelsarteLimit.Curve.Rate 5s
+OK DelsarteLimit.Codes.Delsarte 4s
+OK DelsarteLimit.Ripples.Multiplier 4s
+OK DelsarteLimit.Excess.NoExcess 5s
+OK DelsarteLimit.Bias.Dilation 4s
+OK DelsarteLimit.Statements 3s
+OK DelsarteLimit.Sheet.Edges 3s
+OK DelsarteLimit.Codes.Centres 7s
+OK DelsarteLimit.Ripples.Terms 4s
+OK DelsarteLimit.Sheet.OtherEdge 4s
+OK DelsarteLimit.Bias.Spreads 6s
+OK DelsarteLimit.Codes.LowestFrequency 6s
+OK DelsarteLimit.Curve.Elias 6s
+OK DelsarteLimit.Sheet.Construction 3s
+OK DelsarteLimit.Erasing.Maximum 6s
+OK DelsarteLimit.Codes.Rectangles 6s
+OK DelsarteLimit.Ripples.Arcs 7s
+OK DelsarteLimit.Curve.Distances 4s
+OK DelsarteLimit.Codes.Typical 4s
+OK DelsarteLimit.Erasing.Duality 5s
+OK DelsarteLimit.Erasing.NearEdges 7s
+OK DelsarteLimit.Curve.Series 8s
+OK DelsarteLimit.Curve.Shape 5s
+OK DelsarteLimit.Ripples.Windows 7s
+OK DelsarteLimit.Erasing.Forms 6s
+OK DelsarteLimit.Codes.Twisted 8s
+OK DelsarteLimit.Ripples.OnTheCurve 5s
+OK DelsarteLimit.Curve.Value 12s
+OK DelsarteLimit.Erasing.Uncertainty 6s
+OK DelsarteLimit.Ripples.OneFrequency 6s
+OK DelsarteLimit.Codes.Unbiased 7s
+OK DelsarteLimit.Ripples.UpperBound 6s
+OK DelsarteLimit.Curve.ClosedForm 7s
+OK DelsarteLimit.Ripples.Biased 6s
+OK DelsarteLimit.Erasing.LowerBound 4s
+OK DelsarteLimit.Codes.Bound 3s
+OK DelsarteLimit.Main 6s
+OK DelsarteLimit.Sanity 16s
+built 142 of 142 modules
+OK Shared.Algebra.Hamming 4s
+OK Shared.Algebra.Codes.Defs 3s
+OK DelsarteLimit.Definitions 3s
+OK DelsarteLimit.Statements 4s
+built 4 of 4 modules
+TRUSTED 2 files, 203 lines
+LIBRARY 2 files, 182 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS DelsarteLimit.delsarte_bound : DelsarteLimit.DelsarteBound (74 declarations replayed)
+PASS DelsarteLimit.branches : DelsarteLimit.Branches (266 declarations replayed)
+PASS DelsarteLimit.curve_shape : DelsarteLimit.CurveShape (16 declarations replayed)
+PASS DelsarteLimit.closed_form : DelsarteLimit.ClosedForm (28 declarations replayed)
+PASS DelsarteLimit.at_a_quarter : DelsarteLimit.AtAQuarter (41 declarations replayed)
+PASS DelsarteLimit.limit : DelsarteLimit.Limit (1209 declarations replayed)
+PASS DelsarteLimit.gap : DelsarteLimit.Gap (231 declarations replayed)
+PASS DelsarteLimit.overestimate : DelsarteLimit.Overestimate (2 declarations replayed)
+PASS DelsarteLimit.erasure : DelsarteLimit.Erasure (0 declarations replayed)
+PASS DelsarteLimit.no_excess : DelsarteLimit.NoExcess (0 declarations replayed)
+PASS DelsarteLimit.ripples : DelsarteLimit.Ripples (0 declarations replayed)
+PASS DelsarteLimit.curve_is_biased : DelsarteLimit.CurveIsBiased (0 declarations replayed)
+PASS DelsarteLimit.bias_spreads : DelsarteLimit.BiasSpreads (0 declarations replayed)
+PASS DelsarteLimit.codes_are_unbiased : DelsarteLimit.CodesAreUnbiased (0 declarations replayed)
+PROOF-ONLY DelsarteLimit.isLUB_LP (1 declarations replayed)
+PROOF-ONLY DelsarteLimit.LP_hamming (12 declarations replayed)
+PROOF-ONLY DelsarteLimit.exists_nearCurve (2 declarations replayed)
+PROOF-ONLY DelsarteLimit.ripple_binomial (2 declarations replayed)
+PROOF-ONLY DelsarteLimit.ripple_le_bias_of_remainders [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY DelsarteLimit.bias_of_remainders_le_ripples [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY DelsarteLimit.exists_without_ripples (5 declarations replayed)
+PROOF-ONLY DelsarteLimit.exists_atMostBinomial (5 declarations replayed)
+PROOF-ONLY DelsarteLimit.halfCube_ripples [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY DelsarteLimit.beyondElias_iff (1 declarations replayed)
+PROOF-ONLY DelsarteLimit.evenCode_ripples [1 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY DelsarteLimit.biasAtLeast_of_orthogonal (1 declarations replayed)
+PROOF-ONLY DelsarteLimit.bias_univ_le (10 declarations replayed)
+PROOF-ONLY DelsarteLimit.exists_sheet [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DelsarteLimit.Sheet.flux_le [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DelsarteLimit.Sheet.le_flux [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DelsarteLimit.Sheet.no_excess [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY DelsarteLimit.Sheet.ceiling_reached [36 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 696d36b1524e59ac passed

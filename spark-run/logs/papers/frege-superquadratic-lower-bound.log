@@ -1,0 +1,158 @@
+# 2026-12-23T01:58:32Z  check.py frege-superquadratic-lower-bound  JOBS=4
+OK Superquadratic.Definitions.Cylinder 4s
+OK Superquadratic.Definitions.Formulas 4s
+OK Shared.Probability.Concentration.CountingEvents 6s
+OK Superquadratic.Expressions 7s
+OK Superquadratic.Geometry 5s
+OK Superquadratic.Definitions.Tseitin 4s
+OK Superquadratic.Tautologies.Conditions 6s
+OK Superquadratic.Parameters 4s
+OK Superquadratic.Messages.Bits 3s
+OK Superquadratic.Definitions.Tautologies 4s
+OK Superquadratic.Hiding.Labelings 4s
+OK Superquadratic.Balancing.Refutations 5s
+OK Superquadratic.Messages.Sampling 6s
+OK Superquadratic.Tautologies.Meaning 5s
+OK Superquadratic.Hiding.Assignment 5s
+OK Superquadratic.Resampling 3s
+OK Superquadratic.Hiding.Potentials 7s
+OK Superquadratic.Hiding.Buckets 6s
+OK Superquadratic.Noticing.Flips 6s
+OK Superquadratic.Tautologies.Size 11s
+OK Superquadratic.Hiding.States 8s
+OK Superquadratic.Hiding.RegularLikely 8s
+OK Superquadratic.Noticing.Locality 6s
+OK Superquadratic.LocalLines.Definitions 5s
+OK Superquadratic.LocalLines.NewIndices 8s
+OK Superquadratic.LocalLines.Seams 4s
+OK Superquadratic.Hiding.Regular 7s
+OK Superquadratic.UpperBounds.Hilbert 7s
+OK Superquadratic.Noticing.Khrapchenko 4s
+OK Superquadratic.UpperBounds.Calculus 5s
+OK Superquadratic.LocalLines.Basic 5s
+OK Superquadratic.LocalLines.FirstFalse 9s
+OK Superquadratic.Hiding.Shears 4s
+OK Superquadratic.UpperBounds.Rules 6s
+OK Superquadratic.Balancing.Round 7s
+OK Superquadratic.Definitions.Denial 4s
+OK Superquadratic.Contradiction.Profiles 6s
+OK Superquadratic.Hiding.Tests 3s
+OK Superquadratic.Noticing.WholeDecoy 4s
+OK Superquadratic.Messages.Outcomes 4s
+OK Superquadratic.Contradiction.Splice 6s
+OK Superquadratic.Noticing.Leaves 4s
+OK Superquadratic.Tautologies.Parentheses 4s
+OK Superquadratic.UpperBounds.Quantifiers 6s
+OK Superquadratic.Hiding.Independence 4s
+OK Superquadratic.Messages.Elimination 3s
+OK Superquadratic.Balancing.Repeat 5s
+OK Superquadratic.Noticing.BaseValues 3s
+OK Superquadratic.Tautologies.Tseitin 6s
+OK Superquadratic.PolynomialTime.Formulas 5s
+OK Superquadratic.UpperBounds.Lookup 6s
+OK Superquadratic.Contradiction.Reports 9s
+OK Superquadratic.Contradiction.ZeroSum 4s
+OK Superquadratic.Balancing.Inferences 6s
+OK Superquadratic.Noticing 6s
+OK Superquadratic.Contradiction 4s
+OK Superquadratic.Messages 6s
+OK Superquadratic.Definitions.ExtendedFrege 3s
+OK Superquadratic.UpperBounds.Buckets 4s
+OK Superquadratic.PolynomialTime.Tseitin 5s
+OK Superquadratic.Definitions.Spelling 4s
+OK Superquadratic.Tautologies.Unsatisfiable 3s
+OK Superquadratic.UpperBounds.Imitation 4s
+OK Superquadratic.Statements 3s
+OK Superquadratic.FewNonlocalLines 4s
+OK Superquadratic.PolynomialTime 7s
+OK Superquadratic.Balancing 5s
+OK Superquadratic.ManyNonlocalLines 6s
+OK Superquadratic.Tautologies 5s
+OK Superquadratic.UpperBounds.Records 6s
+OK Superquadratic.UpperBounds.Rows 3s
+OK Superquadratic.UpperBounds.Names 6s
+OK Superquadratic.Main 4s
+OK Superquadratic.UpperBounds.Abbreviations 6s
+OK Superquadratic.UpperBounds.Encoding 8s
+OK Superquadratic.UpperBounds.Language 4s
+OK Superquadratic.UpperBounds.Refutation 10s
+OK Superquadratic.UpperBounds.ExtendedSound 3s
+OK Superquadratic.Balancing.Exhaustive 7s
+OK Superquadratic.UpperBounds 5s
+OK Superquadratic.FewerConnectives 10s
+OK Superquadratic.Sanity 7s
+built 153 of 153 modules
+OK Shared.ProofSystems.CNF 0s
+OK Shared.ProofSystems.Derivation 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.ProofSystems.Frege 0s
+OK Shared.ProofSystems.FregeComplete 0s
+OK Shared.ProofSystems.FregeDepth 0s
+OK Shared.ProofSystems.Frege.Basic 1s
+OK Superquadratic.Definitions.Cylinder 5s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Superquadratic.Definitions.Spelling 3s
+OK Superquadratic.Definitions.Denial 5s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Superquadratic.Definitions.Formulas 4s
+OK Superquadratic.Definitions.Tseitin 3s
+OK Superquadratic.Definitions.Tautologies 5s
+OK Superquadratic.Definitions.ExtendedFrege 5s
+OK Superquadratic.Statements 5s
+built 17 of 17 modules
+TRUSTED 8 files, 458 lines
+LIBRARY 9 files, 743 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS Superquadratic.superquadratic_bound : Superquadratic.SuperquadraticBound (2881 declarations replayed)
+PASS Superquadratic.family_is_hard : Superquadratic.FamilyIsHard (0 declarations replayed)
+PASS Superquadratic.explicit_exponent : Superquadratic.ExplicitExponent (2 declarations replayed)
+PASS Superquadratic.fewer_connectives : Superquadratic.FewerConnectives (57 declarations replayed)
+PASS Superquadratic.constraints_unsatisfiable : Superquadratic.ConstraintsUnsatisfiable (0 declarations replayed)
+PASS Superquadratic.exact_bound : Superquadratic.ExactBound (0 declarations replayed)
+PASS Superquadratic.exact_bound_for_any_encoding : Superquadratic.ExactBoundForAnyEncoding (2 declarations replayed)
+PROOF-ONLY Superquadratic.denies_τ [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.many_nonlocal_lines [118 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.few_nonlocal_lines [119 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.balance_proof [52 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.refutations_are_large [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.HasDeMorgan.khrapchenko [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.noticeSquare_le [98 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.short_messages [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.mem_constraints (0 declarations replayed)
+PROOF-ONLY Superquadratic.eval_siteConstraint [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.eval_tablesConstraint [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.polyTime_family (0 declarations replayed)
+PROOF-ONLY Superquadratic.likeTwoDecoys_decoy [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.likeTwoDecoys_planted [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.likeTwoDecoys_versions [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.mean_sq_sensitivity_le [82 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.pr_notices_both_le [91 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.staysFirst_likely [139 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Superquadratic.Spelling.proof_of_apply [5 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP lower-bound 3b91d6f1fb35eb3f passed
+PASS Superquadratic.polynomial_proofs : Superquadratic.PolynomialProofs (1126 declarations replayed)
+PASS Superquadratic.nearly_linear_extended_proofs : Superquadratic.NearlyLinearExtendedProofs (83 declarations replayed)
+PROOF-ONLY Superquadratic.ExtendedProof.tautology (4 declarations replayed)
+PROOF-ONLY Superquadratic.exists_complete_system (183 declarations replayed)
+PROOF-ONLY Superquadratic.not_hard_for_every_exponent (99 declarations replayed)
+PROOF-ONLY Superquadratic.denies_rewritten (28 declarations replayed)
+PROOF-ONLY Superquadratic.enormous_cylinder (7 declarations replayed)
+PROOF-ONLY Superquadratic.not_complete_nil (3 declarations replayed)
+PROOF-ONLY Superquadratic.needsMoreThan_excludedMiddle [2 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY Superquadratic.not_is3DNF [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY Superquadratic.Denies.not_tautology (1 declarations replayed)
+PROOF-ONLY Superquadratic.not_denies_excludedMiddle [2 declarations outside the trusted modules] (1353 declarations replayed)
+PROOF-ONLY Superquadratic.zone_satisfiable [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY Superquadratic.exists_refutation [49 declarations outside the trusted modules] (40 declarations replayed)
+PROOF-ONLY Superquadratic.not_proof_or (5 declarations replayed)
+PROOF-ONLY Superquadratic.exists_spelling [1 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY Superquadratic.exists_system_for_spelling [1 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY Superquadratic.exact_bound_respelled [1 declarations outside the trusted modules] (29 declarations replayed)
+PROOF-ONLY Superquadratic.few_lines_under_negations [1 declarations outside the trusted modules] (13 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP upper-bounds 3f8590a91872355b passed

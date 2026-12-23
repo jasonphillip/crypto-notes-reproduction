@@ -1,0 +1,87 @@
+# lean exit status 0
+# theorems asked: 11
+'ArbitraryGates.wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.WireBound : Prop :=
+∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, ArbitraryGates.NeedsManyWires (ArbitraryGates.sortingMap n) n c
+'ArbitraryGates.number_sorting_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.NumberSortingBound : Prop :=
+∃ c > 0,
+  ∃ C ≥ 1,
+    ∃ᶠ (l : ℕ) in Filter.atTop,
+      ArbitraryGates.NeedsManyWires (ArbitraryGates.sortNumbers (2 ^ l) (C * l)) (2 ^ l * (C * l)) c
+'ArbitraryGates.common_bits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.CommonBitsBound : Prop :=
+∃ ε > 0, ∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, ArbitraryGates.NeedsManyProbes (ArbitraryGates.sortingMap n) n ε c
+'ArbitraryGates.cnf_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.CNFBound : Prop :=
+∃ ε > 0, ∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, ArbitraryGates.NeedsManyCNFs (ArbitraryGates.sortingParity n) n ε c
+'ArbitraryGates.one_exponent_for_all_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.OneExponentForAllWidths : Prop :=
+∃ ε > 0,
+  ∀ (k : ℕ),
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (m : ℕ), ArbitraryGates.IsOrOfCNFs (ArbitraryGates.sortingParity n) k m → 2 ^ (ε * ↑n) < ↑m
+'ArbitraryGates.some_block_length_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.SomeBlockLengthIsHard : Prop :=
+∃ ε > 0,
+  ∃ c > 0,
+    ∃ L ≥ 2,
+      L.isPowerOfTwo ∧
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∃ j ≥ 1,
+            ∃ T,
+              Complexity.len (ArbitraryGates.Keys L j T × ArbitraryGates.Words L j T × ArbitraryGates.Words L j T) ≤ n ∧
+                ArbitraryGates.NeedsManyWires (ArbitraryGates.sortBlocks L j T) n c ∧
+                  ArbitraryGates.NeedsManyProbes (ArbitraryGates.sortBlocks L j T) n ε c ∧
+                    ArbitraryGates.NeedsManyCNFs (ArbitraryGates.sortingForm L j T) n ε c
+'ArbitraryGates.no_lucky_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.NoLuckyCircuits : Prop :=
+∃ ε > 0,
+  ∃ L ≥ 2,
+    L.isPowerOfTwo ∧
+      ∃ C,
+        ∀ (K : ℕ),
+          ∃ j ≥ 1,
+            ArbitraryGates.blockLength L j ≤ 2 ^ (K + 2) ^ C ∧
+              ∀ T ≥ 1,
+                have n := Complexity.len (ArbitraryGates.Keys L j T × ArbitraryGates.Words L j T);
+                ∀ (guess : ArbitraryGates.Keys L j T × ArbitraryGates.Words L j T → ArbitraryGates.Words L j T),
+                  Complexity.HasCirc guess (K * n) →
+                    ((unif (ArbitraryGates.Keys L j T × ArbitraryGates.Words L j T)).pr fun x =>
+                        guess x = ArbitraryGates.sortBlocks L j T x) <
+                      2 ^ (-(ε * ↑n))
+'ArbitraryGates.correlation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.CorrelationBound : Prop :=
+∃ c > 0,
+  ∃ L ≥ 2,
+    L.isPowerOfTwo ∧
+      ∀ᶠ (t : ℕ) in Filter.atTop,
+        ∃ j ≥ 1,
+          j ≤ t ∧
+            ∀ T ≥ 1,
+              have ν := Complexity.len (ArbitraryGates.Words L j T);
+              ∀
+                (guess :
+                  ArbitraryGates.Keys L j T × ArbitraryGates.Words L j T × ArbitraryGates.Words L j T → Complexity.F2)
+                (s : ℕ),
+                Complexity.HasCirc guess s →
+                  ↑s ≤ ↑(ArbitraryGates.addressLength L t) ^ c * ↑ν →
+                    ArbitraryGates.correlation guess (ArbitraryGates.sortingForm L j T) < 2 ^ (-(↑ν / ↑L ^ 15))
+'ArbitraryGates.explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.Explicit : Prop :=
+(Complexity.PolyTime fun x => ArbitraryGates.sortingMap x.fst x.snd) ∧
+  Complexity.PolyTime fun x => ArbitraryGates.sortingParity x.fst x.snd
+'ArbitraryGates.sorting_network_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.SortingNetworkBound : Prop :=
+∃ C,
+  ∀ (n : ℕ),
+    have s := C * n * Nat.log 2 n ^ 3;
+    Complexity.HasCirc (ArbitraryGates.sortingMap n) s ∧
+      Complexity.HasCirc (ArbitraryGates.sortingParity n) s ∧ ArbitraryGates.HasWires (ArbitraryGates.sortingMap n) s
+'ArbitraryGates.block_sorting_network_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ArbitraryGates.BlockSortingNetworkBound : Prop :=
+∃ C,
+  ∀ L ≥ 2,
+    ∀ (j T : ℕ),
+      have n := Complexity.len (ArbitraryGates.Keys L j T × ArbitraryGates.Words L j T);
+      ArbitraryGates.HasWires (ArbitraryGates.sortBlocks L j T) (C * n * Nat.log 2 n ^ 2)

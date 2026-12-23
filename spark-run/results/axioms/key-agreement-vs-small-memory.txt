@@ -1,0 +1,127 @@
+# lean exit status 0
+# theorems asked: 12
+'SmallMemory.keyAgreementFromAHash' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.KeyAgreementFromAHash : Prop :=
+∃ P,
+  (∀ (n : ℕ), (P n).CarriesOut (SmallMemory.construction n (Nat.clog 2 n))) ∧
+    SmallMemory.StreamingProtocol.IsEfficient P ∧
+      (∃ c, ∀ (n : ℕ), (P n).steps ≤ 2 ^ n * (n ^ c + c)) ∧
+        (∀ (n : ℕ), (P n).messages ≤ 2 * Nat.clog 2 n + 2) ∧
+          (∀ (n : ℕ), SmallMemory.AlwaysAgrees (P n).run) ∧
+            ∀ (c ε : ℝ),
+              0 < c →
+                0 < ε →
+                  ∀ᶠ (n : ℕ) in Filter.atTop,
+                    SmallMemory.Secure (P n).run (SmallMemory.N n ^ c) (SmallMemory.N n ^ (1 - ε))
+                      (SmallMemory.N n ^ (-↑n / 6))
+'SmallMemory.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.Agreement : Prop :=
+∀ (n h : ℕ), SmallMemory.AlwaysAgrees (SmallMemory.construction n h)
+'SmallMemory.levelOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.LevelOrder : Prop :=
+∀ (h : ℕ → ℕ),
+  Complexity.PolyTime h →
+    (Shared.PolyBounded fun n => 4 ^ h n) →
+      ∃ P c,
+        SmallMemory.StreamingProtocol.IsEfficient P ∧
+          ∀ (n : ℕ),
+            (P n).CarriesOut (SmallMemory.construction n (h n)) ∧
+              (P n).steps ≤ 2 ^ n * (n ^ c + c) ∧ (P n).messages ≤ 2 * h n + 2
+'SmallMemory.depthFirstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.DepthFirstOrder : Prop :=
+∀ (h : ℕ → ℕ),
+  Complexity.PolyTime h →
+    ∃ P c,
+      SmallMemory.StreamingProtocol.IsEfficient P ∧
+        ∀ (n : ℕ),
+          (P n).CarriesOut (SmallMemory.construction n (h n)) ∧
+            (P n).steps ≤ 4 ^ h n * 2 ^ n * (n ^ c + c) ∧ (P n).messages ≤ c * (n * 4 ^ h n + 1)
+'SmallMemory.sameSecurity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.SameSecurity : Prop :=
+∀ (n h : ℕ) (P : SmallMemory.StreamingProtocol (SmallMemory.Input n) (SmallMemory.Output n)),
+  P.CarriesOut (SmallMemory.construction n h) →
+    SmallMemory.AlwaysAgrees P.run ∧
+      ∀ (T S δ : ℝ), SmallMemory.Secure P.run T S δ ↔ SmallMemory.Secure (SmallMemory.construction n h) T S δ
+'SmallMemory.costsMultiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.CostsMultiply : Prop :=
+∀ (ε : ℝ) (n h h₀ : ℕ),
+  0 < ε →
+    ε ≤ 0.7 →
+      0.7 ≤ 1.2 ^ h₀ * ε →
+        350 + 14 * Real.logb 2 ↑n ≤ ε * ↑n →
+          h₀ ≤ h →
+            ↑h ≤ ε * ↑n / 20 →
+              SmallMemory.Secure (SmallMemory.construction n h) (SmallMemory.N n ^ (ε * (↑h - ↑h₀) / 16))
+                (SmallMemory.N n ^ (1 - ε)) (SmallMemory.N n ^ (-↑n / 6))
+'SmallMemory.threeHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.ThreeHeights : Prop :=
+∀ (c ε : ℝ) (h₀ : ℕ),
+  1 ≤ c →
+    0 < ε →
+      ε ≤ 0.7 →
+        0.7 ≤ 1.2 ^ h₀ * ε →
+          have Withstands := fun n h T =>
+            SmallMemory.Secure (SmallMemory.construction n h) T (SmallMemory.N n ^ (1 - ε))
+              (SmallMemory.N n ^ (-↑n / 6));
+          (∀ (n h : ℕ),
+              h = h₀ + ⌈16 * c / ε⌉₊ →
+                max (20 * ↑h) (350 + 14 * Real.logb 2 ↑n) ≤ ε * ↑n → Withstands n h (SmallMemory.N n ^ c)) ∧
+            (∀ (n : ℕ), 16 * c / ε + ↑h₀ ≤ Real.logb 2 ↑n → Withstands n (Nat.clog 2 n) (SmallMemory.N n ^ c)) ∧
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                Withstands n ⌊ε * ↑n / 20⌋₊ (SmallMemory.N n ^ (ε ^ 2 * ↑n / 320 - ε * (↑h₀ + 1) / 16))
+'SmallMemory.classicalIsQuantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.ClassicalIsQuantum : Prop :=
+∀ (n : ℕ) (View Out : Type)
+  (C : SmallMemory.ClassicalEavesdropper (SmallMemory.Input n) (SmallMemory.Output n) View Out),
+  ∃ E,
+    E.queries = C.queries ∧
+      E.memory = C.memory ∧
+        ∀ (H : SmallMemory.Input n → SmallMemory.Output n) (view : View), E.prob H view (C.run H view) = 1
+'SmallMemory.rereading' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.Rereading : Prop :=
+∀ (n h B : ℕ),
+  40 ≤ n →
+    20 * h ≤ n →
+      1 ≤ B →
+        B ≤ 2 ^ n →
+          ∃ E,
+            E.queries ≤ 2 * n * 2 ^ n * (4 * B) ^ h ∧
+              E.memory ≤ 30 * (↑h * ↑n ^ 2 * SmallMemory.N n / ↑B + ↑n ^ 3) ∧
+                ∀ (H : SmallMemory.Input n → SmallMemory.Output n),
+                  ∀ o ∈ (SmallMemory.construction n h H).support, E.run H o.transcript = o.aliceKey
+'SmallMemory.sorting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.Sorting : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop,
+  have h := Nat.clog 2 n;
+  2 ^ n * n ^ 5 ≤ SmallMemory.width n h 0 * SmallMemory.size n h 0 * Complexity.len (SmallMemory.Output n) ∧
+    (∃ E,
+        ↑E.queries ≤ SmallMemory.N n * ↑n ^ 4 ∧
+          E.memory ≤ SmallMemory.N n * ↑n ^ 3 ∧
+            ∀ (H : SmallMemory.Input n → SmallMemory.Output n),
+              ∀ o ∈ (SmallMemory.construction n h H).support, E.run H o.transcript = o.aliceKey) ∧
+      ¬SmallMemory.Secure (SmallMemory.construction n h) (SmallMemory.N n * ↑n ^ 4) (SmallMemory.N n * ↑n ^ 3)
+          (1 - 1 / SmallMemory.N n ^ n)
+'SmallMemory.batchedGrover' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.BatchedGrover : Prop :=
+∀ (n h B : ℕ),
+  40 ≤ n →
+    20 * h ≤ n →
+      1 ≤ B →
+        B ≤ 2 ^ n →
+          ∃ E,
+            ↑E.queries ≤ ↑n * SmallMemory.N n / ↑B * (1650 * ↑n ^ 2 * √↑B) ^ (h + 1) ∧
+              E.memory ≤ ↑n ^ 7 * SmallMemory.N n / ↑B ∧
+                ∀ (H : SmallMemory.Input n → SmallMemory.Output n),
+                  ∀ o ∈ (SmallMemory.construction n h H).support,
+                    1 - 2 ^ (-↑n ^ 2 / 10) ≤ E.prob H o.transcript o.aliceKey
+'SmallMemory.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SmallMemory.Sizes : Prop :=
+IsLeast
+  {n |
+    ∃ ε h h₀,
+      0 < ε ∧
+        ε ≤ 0.7 ∧
+          0.7 ≤ 1.2 ^ h₀ * ε ∧
+            350 + 14 * Real.logb 2 ↑n ≤ ε * ↑n ∧
+              h₀ ≤ h ∧ ↑h ≤ ε * ↑n / 20 ∧ (4 ^ h * SmallMemory.N n) ^ 2 < SmallMemory.N n ^ (ε * (↑h - ↑h₀) / 16)}
+  1400

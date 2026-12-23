@@ -1,0 +1,67 @@
+# lean exit status 0
+# theorems asked: 9
+'Superquadratic.superquadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.SuperquadraticBound : Prop :=
+∀ c < 2 + 1 / 56, ∃ A, Superquadratic.Hard c A
+'Superquadratic.family_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.FamilyIsHard : Prop :=
+∀ c < 2 + 1 / 56, ∀ᶠ (κ : ℕ) in Filter.atTop, 8 ∣ κ → Superquadratic.Hard c (Superquadratic.family κ)
+'Superquadratic.explicit_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.ExplicitExponent : Prop :=
+Superquadratic.Hard 2.017 (Superquadratic.family 1840)
+'Superquadratic.fewer_connectives' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.FewerConnectives : Prop :=
+(∀ c < 2 + 1 / 56,
+    ∀ᶠ (κ : ℕ) in Filter.atTop, 8 ∣ κ → Superquadratic.HardInOtherSpellings c (Superquadratic.family κ)) ∧
+  Superquadratic.HardInOtherSpellings 2.017 (Superquadratic.family 1840)
+'Superquadratic.constraints_unsatisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.ConstraintsUnsatisfiable : Prop :=
+∀ [inst : Superquadratic.Parameters] (v : Superquadratic.Variable → Bool),
+  ∃ C ∈ Superquadratic.constraints, ProofSystems.Frege.Formula.eval v C = false
+'Superquadratic.exact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.ExactBound : Prop :=
+∀ (κ : ℕ),
+  88 ≤ κ →
+    8 ∣ κ →
+      ∀ (F : ProofSystems.Frege.System),
+        ∀ᶠ (b : ℕ) in Filter.atTop,
+          Superquadratic.NeedsMoreThan F Superquadratic.τ
+            (↑Superquadratic.N ^ 2 * ↑Superquadratic.m ^ (1 / 8) / ↑Superquadratic.u ^ 10)
+'Superquadratic.exact_bound_for_any_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.ExactBoundForAnyEncoding : Prop :=
+∀ (κ : ℕ),
+  88 ≤ κ →
+    8 ∣ κ →
+      ∀ (F : ProofSystems.Frege.System),
+        ∀ᶠ (b : ℕ) in Filter.atTop,
+          ∀ (A : ProofSystems.Frege.Formula ℕ) (lines : List (ProofSystems.Frege.Formula ℕ)),
+            Superquadratic.Denies A Superquadratic.constraints Superquadratic.r →
+              A.size ≤ Superquadratic.N * Superquadratic.r →
+                F.Proof A lines →
+                  ↑Superquadratic.N ^ 2 * ↑Superquadratic.m ^ (1 / 8) / ↑Superquadratic.u ^ 10 <
+                    ↑(ProofSystems.Frege.proofSize lines)
+'Superquadratic.polynomial_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.PolynomialProofs : Prop :=
+∀ κ > 0,
+  ∀ (F : ProofSystems.Frege.System) (basis : List ProofSystems.Frege.Connective),
+    F.Complete basis →
+      ProofSystems.Frege.Connective.and ∈ basis →
+        ∃ d,
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∃ lines,
+              F.Proof (Superquadratic.family κ n) lines ∧
+                (∀ L ∈ lines, ProofSystems.Frege.Formula.Over basis L) ∧
+                  ProofSystems.Frege.proofSize lines ≤ (Superquadratic.family κ n).size ^ d ∧
+                    lines.length ≤ Superquadratic.nearlyLinear d (Superquadratic.family κ n)
+'Superquadratic.nearly_linear_extended_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Superquadratic.NearlyLinearExtendedProofs : Prop :=
+∀ κ > 0,
+  ∀ (F : ProofSystems.Frege.System) (basis : List ProofSystems.Frege.Connective),
+    F.Complete basis →
+      ProofSystems.Frege.Connective.and ∈ basis →
+        ∃ d,
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ∃ lines,
+              Superquadratic.ExtendedProof F (Superquadratic.family κ n) lines ∧
+                (∀ L ∈ lines, ProofSystems.Frege.Formula.Over basis L) ∧
+                  ProofSystems.Frege.proofSize lines ≤ Superquadratic.nearlyLinear d (Superquadratic.family κ n)

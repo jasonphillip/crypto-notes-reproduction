@@ -1,0 +1,156 @@
+# 2026-12-23T02:02:49Z  check.py spn-prp-from-lpn  JOBS=4
+OK SpnFromLpn.Decoder.Parities 5s
+OK SpnFromLpn.Definitions 6s
+OK SpnFromLpn.Decoder.Depth 6s
+OK SpnFromLpn.Decoder.Products 6s
+OK SpnFromLpn.Keyed.Convolution 3s
+OK SpnFromLpn.Decoder.Plan 4s
+OK SpnFromLpn.Decoder.Layers 5s
+OK SpnFromLpn.Decoder.Segments 4s
+OK SpnFromLpn.Keyed.Circuit 4s
+OK Shared.Algebra.Groups.AlternatingSimple 4s
+OK SpnFromLpn.Decoder.Shares 5s
+OK SpnFromLpn.Keyed.Wires 5s
+OK Shared.Cryptography.Noise.Rates 5s
+OK SpnFromLpn.Decoder.Programs 8s
+OK SpnFromLpn.Tree.Shuffles 4s
+OK Shared.Cryptography.Noise.Reductions 6s
+OK SpnFromLpn.Decoder.Replay 5s
+OK SpnFromLpn.Keyed.Tables 6s
+OK SpnFromLpn.Decoder.Exchanges 5s
+OK SpnFromLpn.Tree.Mixing 6s
+OK SpnFromLpn.WeakPRF.OneDeck 5s
+OK SpnFromLpn.Decoder.Syndrome 5s
+OK SpnFromLpn.Decoder.Windows 6s
+OK SpnFromLpn.Estimates 4s
+OK SpnFromLpn.Decoder.Correctors 5s
+OK SpnFromLpn.Tree.Gates 5s
+OK SpnFromLpn.Decoder.Layout 5s
+OK SpnFromLpn.WeakPRF.ManyDecks 4s
+OK Shared.Cryptography.Noise.Sanity 5s
+OK SpnFromLpn.Decoder.Hiding 5s
+OK SpnFromLpn.Decoder.Sizes 4s
+OK SpnFromLpn.Tree.Columns 8s
+OK SpnFromLpn.Statements 4s
+OK SpnFromLpn.Decoder 4s
+OK SpnFromLpn.Tree.Grid 6s
+OK SpnFromLpn.Tree.AnyShuffle 5s
+OK SpnFromLpn.Feistel.Images 3s
+OK SpnFromLpn.WeakPRF 4s
+OK SpnFromLpn.Feistel.Network 4s
+OK SpnFromLpn.Feistel.Fresh 4s
+OK SpnFromLpn.Tree.Row 5s
+OK SpnFromLpn.Tree.Construction 6s
+OK SpnFromLpn.Feistel.Cheap 6s
+OK SpnFromLpn.Belt.NormalForm 6s
+OK SpnFromLpn.Tree.Schedule 5s
+OK SpnFromLpn.Feistel.RoundFunction 3s
+OK SpnFromLpn.Belt.Reorder 4s
+OK SpnFromLpn.Tree.Ideal 5s
+OK SpnFromLpn.Feistel.Scrambling 6s
+OK SpnFromLpn.Feistel.Hash 4s
+OK SpnFromLpn.Feistel.Hybrid 5s
+OK SpnFromLpn.Tree.Streams 6s
+OK SpnFromLpn.Belt.Layout 5s
+OK SpnFromLpn.Tree.Length 4s
+OK SpnFromLpn.Belt.Schedule 3s
+OK SpnFromLpn.Feistel.TwoHalves 7s
+OK SpnFromLpn.Belt.Station 6s
+OK SpnFromLpn.Belt.Pipeline 5s
+OK SpnFromLpn.Feistel.IdealRound 5s
+OK SpnFromLpn.Feistel.Laps 6s
+OK SpnFromLpn.Tree.Level 5s
+OK SpnFromLpn.Belt.Wiring 7s
+OK SpnFromLpn.Assumption 7s
+OK Shared.Cryptography.Noise.Blocks 6s
+OK SpnFromLpn.Feistel.Losses 4s
+OK SpnFromLpn.Belt 4s
+OK SpnFromLpn.Tree 4s
+OK SpnFromLpn.Feistel 3s
+OK Shared.Cryptography.Noise.NormalForm 7s
+OK SpnFromLpn.Scales.Trees 6s
+OK SpnFromLpn.Explicit.Gates 4s
+OK SpnFromLpn.Scales.Choice 6s
+OK SpnFromLpn.Scales.Losses 6s
+OK SpnFromLpn.Cipher 6s
+OK SpnFromLpn.Explicit.Trees 6s
+OK SpnFromLpn.Explicit.Belt 6s
+OK SpnFromLpn.Explicit.RoundFunction 5s
+OK SpnFromLpn.Scales 5s
+OK SpnFromLpn.Deck 6s
+OK SpnFromLpn.Explicit 3s
+OK Shared.Cryptography.Noise.LPN 9s
+OK SpnFromLpn.Main 2s
+OK SpnFromLpn.Sanity 10s
+built 228 of 228 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Probability.Definitions 6s
+OK Shared.Algebra.Hamming 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Cryptography.Definitions.Encodings 5s
+OK Shared.Cryptography.Definitions.Pseudorandomness 5s
+OK SpnFromLpn.Definitions 4s
+OK SpnFromLpn.Statements 4s
+built 16 of 16 modules
+TRUSTED 2 files, 155 lines
+LIBRARY 14 files, 1140 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS SpnFromLpn.main : SpnFromLpn.Main (3068 declarations replayed)
+PASS SpnFromLpn.more_security : SpnFromLpn.MoreSecurity (67 declarations replayed)
+PASS SpnFromLpn.decks_look_shuffled : SpnFromLpn.DecksLookShuffled (33 declarations replayed)
+PASS SpnFromLpn.shuffleAndCut_isWeakPRF : SpnFromLpn.ShuffleAndCutIsWeakPRF (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Decks.shuffles_le_of_gates [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Decks.exists_shufflesAnyhow [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Decoder.barrington [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.noise_cancellation [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.tree_length [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Decks.node_shufflesDeck [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.tree_shufflesDeck [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Feistel.hash_spreads [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Belt.normal_form [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Belt.Pipelined.run_byRound [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.network_isStrong [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.belt_runs_network [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.secure_of_lpn [85 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.polynomial_scale [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.quasipolynomial_scale [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.subexponential_scale [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.secure_of_scales [86 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.wiring_explicit [82 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.isCut_oneCut [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Decks.isCut_cuts [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.finalOrder_invert [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.enoughRounds_square (1 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.lowNoise_inv_sqrt (2 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.constant_not_lowNoise (1 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.assumption_between (61 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.noiseless_broken (43 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.quasipolynomially_between [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.quasipolynomial_lpn (8 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.last_size_above (3 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.from_search_lpn (78 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.spn_one_round (1 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.spn_succ (3 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.rewire_moves (1 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.identity_wiring_broken (9 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.identity_sbox_broken (5 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.few_rounds_broken (5 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.key_search (15 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.not_isCut (1 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.weakPRF_of_weaklyPseudorandom (5 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.one_cut_broken (2 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.many_decks_broken (1 declarations replayed)
+PROOF-ONLY SpnFromLpn.Sanity.five_cards (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 6c8e34cff4dec191 passed

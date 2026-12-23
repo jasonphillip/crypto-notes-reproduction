@@ -1,0 +1,187 @@
+# 2026-12-23T01:58:55Z  check.py sfe-without-ot-oracle  JOBS=4
+OK EvaluationWithoutOT.Definitions.Model 4s
+OK EvaluationWithoutOT.Background.Averages 4s
+OK EvaluationWithoutOT.Background.Algorithms 4s
+OK EvaluationWithoutOT.Background.Cells 4s
+OK EvaluationWithoutOT.Background.Numbers 4s
+OK EvaluationWithoutOT.Sessions.Oracle 6s
+OK EvaluationWithoutOT.OneOracle.Machines.PolyTime 6s
+OK EvaluationWithoutOT.Background.Few 6s
+OK EvaluationWithoutOT.Learner.OneSession 3s
+OK EvaluationWithoutOT.OneOracle.Goals 6s
+OK EvaluationWithoutOT.Dealer.Oracle 5s
+OK EvaluationWithoutOT.Attacks.Dialogue 5s
+OK EvaluationWithoutOT.Sessions.Attackable 3s
+OK EvaluationWithoutOT.Learner.Eve 4s
+OK EvaluationWithoutOT.Background.Independence 4s
+OK EvaluationWithoutOT.Dealer.Knowledge 6s
+OK EvaluationWithoutOT.Learner.Marks 4s
+OK EvaluationWithoutOT.Background.Conditioning 5s
+OK EvaluationWithoutOT.OneOracle.Efficient 4s
+OK EvaluationWithoutOT.Dealer.Laws 5s
+OK EvaluationWithoutOT.Sessions.Hiding 5s
+OK EvaluationWithoutOT.Learner.Learning 6s
+OK EvaluationWithoutOT.OneOracle.Fixing.Dense 4s
+OK EvaluationWithoutOT.Learner.Process.Logs 4s
+OK EvaluationWithoutOT.Attacks.Independence 5s
+OK EvaluationWithoutOT.Attacks.Executions 4s
+OK EvaluationWithoutOT.Dealer.Density 7s
+OK EvaluationWithoutOT.OneOracle.Fixing.Tables 3s
+OK EvaluationWithoutOT.Learner.Process.Evidence 6s
+OK EvaluationWithoutOT.OneOracle.Machines.Programs 6s
+OK EvaluationWithoutOT.Dealer.Referee 6s
+OK EvaluationWithoutOT.Background.Twins 5s
+OK EvaluationWithoutOT.Learner.Process.Items 3s
+OK EvaluationWithoutOT.Learner.Process.Pairing 7s
+OK EvaluationWithoutOT.Learner.Looking 6s
+OK EvaluationWithoutOT.Learner.Record 5s
+OK EvaluationWithoutOT.OneOracle.Fixing.Findings 4s
+OK EvaluationWithoutOT.Learner.Process.Product 6s
+OK EvaluationWithoutOT.Attacks.CleveImpagliazzo 9s
+OK EvaluationWithoutOT.Attacks.OneQueryAtATime 5s
+OK EvaluationWithoutOT.OneOracle.Machines.Listing 4s
+OK EvaluationWithoutOT.Learner.Process.Luck 5s
+OK EvaluationWithoutOT.Learner.Crossing 4s
+OK EvaluationWithoutOT.Sessions.Privacy 5s
+OK EvaluationWithoutOT.Dealer.Analysis 4s
+OK EvaluationWithoutOT.Learner.Process.Stages 5s
+OK EvaluationWithoutOT.Learner.Queries 4s
+OK EvaluationWithoutOT.Definitions.Tasks 4s
+OK EvaluationWithoutOT.Coin.Draws 4s
+OK EvaluationWithoutOT.Learner.Process.Clean 4s
+OK EvaluationWithoutOT.OneOracle.Machines.Security 4s
+OK EvaluationWithoutOT.Attacks.Records 5s
+OK EvaluationWithoutOT.Dealer.Imitation 5s
+OK EvaluationWithoutOT.OneOracle.Fixing.Source 4s
+OK EvaluationWithoutOT.Learner.Process.Laws 5s
+OK EvaluationWithoutOT.Coin.Quitting 8s
+OK EvaluationWithoutOT.Coin.Protocol 6s
+OK EvaluationWithoutOT.Attacks.FailStop 8s
+OK EvaluationWithoutOT.OneOracle.Fixing.Avoid 5s
+OK EvaluationWithoutOT.OneOracle.Machines.SelfReference 4s
+OK EvaluationWithoutOT.OneOracle.Fixing.Counting 4s
+OK EvaluationWithoutOT.Attacks.Scores 3s
+OK EvaluationWithoutOT.OneOracle.Fixing.ShortKeys 4s
+OK EvaluationWithoutOT.Learner.Process.Steps 4s
+OK EvaluationWithoutOT.Background.Subsets 3s
+OK EvaluationWithoutOT.Background.Experiments 3s
+OK EvaluationWithoutOT.Dealer.Replay 5s
+OK EvaluationWithoutOT.Attacks.CoinTossing 4s
+OK EvaluationWithoutOT.OneOracle.Fixing 4s
+OK EvaluationWithoutOT.Coin.Forging 5s
+OK EvaluationWithoutOT.Statements 3s
+OK EvaluationWithoutOT.Attacks.Transfer 4s
+OK EvaluationWithoutOT.Coin.Play 3s
+OK EvaluationWithoutOT.Learner.Process.Heavy 4s
+OK EvaluationWithoutOT.OneOracle.Machines.StoredAdvice 5s
+OK EvaluationWithoutOT.Attacks.KeyAgreement 5s
+OK EvaluationWithoutOT.Release.Oracle 4s
+OK EvaluationWithoutOT.Attacks 4s
+OK EvaluationWithoutOT.Learner.Process.Scale 6s
+OK EvaluationWithoutOT.Coin.Fairness 8s
+OK EvaluationWithoutOT.OneOracle.Machines 6s
+OK EvaluationWithoutOT.Dealer.Hints 4s
+OK EvaluationWithoutOT.OneOracle.Games 5s
+OK EvaluationWithoutOT.Learner.Process.Plan 3s
+OK EvaluationWithoutOT.Background.Forgetting 6s
+OK EvaluationWithoutOT.Coin.Correctness 6s
+OK EvaluationWithoutOT.OneOracle 4s
+OK EvaluationWithoutOT.Release.Exchange 4s
+OK EvaluationWithoutOT.Learner.Growing 3s
+OK EvaluationWithoutOT.Dealer.Reuse 6s
+OK EvaluationWithoutOT.Release.Privacy 5s
+OK EvaluationWithoutOT.Dealer.Following 6s
+OK EvaluationWithoutOT.Learner.Process.Comparison 4s
+OK EvaluationWithoutOT.Background.Values 6s
+OK EvaluationWithoutOT.Release.Protocol 5s
+OK EvaluationWithoutOT.OneOracle.Distinguishing 7s
+OK EvaluationWithoutOT.Sanity.Beaver 6s
+OK EvaluationWithoutOT.Coin.Parameters 5s
+OK EvaluationWithoutOT.Dealer.FewRecords 4s
+OK EvaluationWithoutOT.Release.Eavesdropper 7s
+OK EvaluationWithoutOT.Dealer.Separates 4s
+OK EvaluationWithoutOT.Learner 6s
+OK EvaluationWithoutOT.Release.Tiles 5s
+OK EvaluationWithoutOT.Sanity.Protocol 8s
+OK EvaluationWithoutOT.Sanity.Composition 5s
+OK EvaluationWithoutOT.Release.Security 5s
+OK EvaluationWithoutOT.Dealer.Eavesdropper 7s
+OK EvaluationWithoutOT.Dealer.Unguessable 4s
+OK EvaluationWithoutOT.Release.Independence 4s
+OK EvaluationWithoutOT.Coin.Bias 6s
+OK EvaluationWithoutOT.Sanity.ThreeRounds 7s
+OK EvaluationWithoutOT.Release.Adjacent 3s
+OK EvaluationWithoutOT.Dealer.Insider 4s
+OK EvaluationWithoutOT.Dealer.Levels 5s
+OK EvaluationWithoutOT.Sanity.Cheaters 4s
+OK EvaluationWithoutOT.Sanity.Advantages 6s
+OK EvaluationWithoutOT.Dealer 6s
+OK EvaluationWithoutOT.Kushilevitz 7s
+OK EvaluationWithoutOT.Release.Parameters 5s
+OK EvaluationWithoutOT.Sanity.Privacy 4s
+OK EvaluationWithoutOT.Coin.Choices 5s
+OK EvaluationWithoutOT.Sanity.Examples 4s
+OK EvaluationWithoutOT.Sanity.Cleve 7s
+OK EvaluationWithoutOT.SquareRoot 5s
+OK EvaluationWithoutOT.Release 4s
+OK EvaluationWithoutOT.Sanity 4s
+OK EvaluationWithoutOT.Coin 3s
+OK EvaluationWithoutOT.Main 3s
+built 202 of 202 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.LinearAlgebra.Definitions.Growth 6s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK EvaluationWithoutOT.Definitions.Model 3s
+OK EvaluationWithoutOT.Definitions.Tasks 3s
+OK EvaluationWithoutOT.Statements 3s
+built 10 of 10 modules
+TRUSTED 3 files, 369 lines
+LIBRARY 7 files, 661 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS EvaluationWithoutOT.evaluation_without_key_agreement : EvaluationWithoutOT.EvaluationWithoutKeyAgreement (3641 declarations replayed)
+PASS EvaluationWithoutOT.kushilevitz_is_intermediate : EvaluationWithoutOT.KushilevitzIsIntermediate (46 declarations replayed)
+PASS EvaluationWithoutOT.gradual_release : EvaluationWithoutOT.GradualRelease (0 declarations replayed)
+PASS EvaluationWithoutOT.fair_coin_without_ot : EvaluationWithoutOT.FairCoinWithoutOT (1084 declarations replayed)
+PASS EvaluationWithoutOT.fair_coin_without_key_agreement : EvaluationWithoutOT.FairCoinWithoutKeyAgreement (178 declarations replayed)
+PASS EvaluationWithoutOT.beats_square_root : EvaluationWithoutOT.BeatsSquareRoot (6 declarations replayed)
+PASS EvaluationWithoutOT.no_black_box_ot_from_optimal_coin : EvaluationWithoutOT.NoBlackBoxOTFromOptimalCoin (12 declarations replayed)
+PASS EvaluationWithoutOT.ot_relative_to_some_oracle : EvaluationWithoutOT.OTRelativeToSomeOracle (101 declarations replayed)
+PASS EvaluationWithoutOT.fail_stop_cheaters_count : EvaluationWithoutOT.FailStopCheatersCount (17 declarations replayed)
+PASS EvaluationWithoutOT.three_rounds_give_ot : EvaluationWithoutOT.ThreeRoundsGiveOT (41 declarations replayed)
+PASS EvaluationWithoutOT.cleve_bound : EvaluationWithoutOT.CleveBound (10 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.kushilevitz_without_ot (2 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.NoEmbeddedOR.rectangular [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Release.exchange_private [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Release.hard [124 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Release.separates [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Process.ProductProperty.decoupled [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Process.exists_nothingHeavy [230 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.learner [156 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Release.growing_record [110 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Records.attack_transfer [103 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Records.attack_agreement [104 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Records.attack_coin [104 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Coin.fair [146 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Dealer.pr_sameRecord [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Dealer.one_sub_silence_le [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Dealer.Setting.imitatedRecord_law [173 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Dealer.Setting.exists_replay [200 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.reuse [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Dealer.exists_followable [221 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Dealer.insiderRecords [146 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Dealer.finalRecords [147 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.exists_oracle [160 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Sanity.and_has_embeddedOR (1 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Sanity.disclose_evaluates [2 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Sanity.disclose_leaks [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Sanity.announce_isExact [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY EvaluationWithoutOT.Sanity.announce_biased [2 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 70d7c6306f613f7c passed

@@ -1,0 +1,94 @@
+# 2026-12-23T02:01:52Z  check.py perfect-encodings-beyond-log-depth  JOBS=4
+OK RandomizedEncodings.Statements 3s
+OK RandomizedEncodings.Protocols.Sharing 4s
+OK RandomizedEncodings.Protocols.Degree 4s
+OK RandomizedEncodings.Garbling.Circuits 5s
+OK RandomizedEncodings.KeysDouble 3s
+OK RandomizedEncodings.Protocols.Transfers 4s
+OK RandomizedEncodings.Garbling.Local 4s
+OK RandomizedEncodings.Protocols.OverField 5s
+OK RandomizedEncodings.Garbling.Formulas 3s
+OK RandomizedEncodings.Garbling.Bits 5s
+OK RandomizedEncodings.Protocols.Cubic 5s
+OK RandomizedEncodings.Garbling.FreshPairs 5s
+OK RandomizedEncodings.Examples 5s
+OK RandomizedEncodings.Protocols.Privacy 3s
+OK RandomizedEncodings.Protocols.Cost 3s
+OK RandomizedEncodings.Garbling.Theorem 6s
+OK RandomizedEncodings.Protocols.ThreeRounds 8s
+OK RandomizedEncodings.Main 4s
+OK RandomizedEncodings 4s
+built 146 of 146 modules
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Algebra.MvPolynomial.Defs 3s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Probability.Definitions 4s
+OK RandomizedEncodings.Definitions 3s
+OK RandomizedEncodings.Labels.Definitions 3s
+OK RandomizedEncodings.Statements 4s
+OK RandomizedEncodings.Labels.Statements 3s
+built 8 of 8 modules
+TRUSTED 4 files, 342 lines
+LIBRARY 4 files, 436 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS RandomizedEncodings.garbling : RandomizedEncodings.Garbling (1782 declarations replayed)
+PASS RandomizedEncodings.local_garbling : RandomizedEncodings.LocalGarbling (6 declarations replayed)
+PASS RandomizedEncodings.one_round_of_transfers : RandomizedEncodings.OneRoundOfTransfers (45 declarations replayed)
+PASS RandomizedEncodings.three_rounds : RandomizedEncodings.ThreeRounds (345 declarations replayed)
+PASS RandomizedEncodings.keys_double : RandomizedEncodings.KeysDouble (2 declarations replayed)
+PASS RandomizedEncodings.long_sums : RandomizedEncodings.LongSums (12 declarations replayed)
+PASS RandomizedEncodings.small_circuits : RandomizedEncodings.SmallCircuits (11 declarations replayed)
+PASS RandomizedEncodings.few_steps : RandomizedEncodings.FewSteps (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.one_encoding (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.shallow_parity [2 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Shallow.mono (1 declarations replayed)
+PROOF-ONLY RandomizedEncodings.plainAnd_not_decomposable [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY RandomizedEncodings.RandomizedEncoding.IsPerfect.reveals_only_output (1 declarations replayed)
+PROOF-ONLY RandomizedEncodings.TransferProtocol.SecurelyComputes.reveals_only_output (2 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Protocol.SecurelyComputes.reveals_only_output (2 declarations replayed)
+PROOF-ONLY RandomizedEncodings.xor_table (3 declarations replayed)
+PROOF-ONLY RandomizedEncodings.LabelEncoding.hides (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.exists_code (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.reedMuller_represents (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Sums.functional_as_middle [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Sums.nonempty_splitting [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.HasDepth.inSizeDepth [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.HasSizeDepth.hasDepth (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.local_encoding_of_depth (1 declarations replayed)
+PROOF-ONLY RandomizedEncodings.RandomizedEncoding.exists_transferProtocol (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.RandomizedEncoding.exists_protocol (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.plainAll_not_local [1 declarations outside the trusted modules] (54 declarations replayed)
+PROOF-ONLY RandomizedEncodings.openTransfers_not_secure [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY RandomizedEncodings.broadcast_not_secure [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RandomizedEncodings.equality_needs_transfers (3 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Protocol.view_message (1 declarations replayed)
+PROOF-ONLY RandomizedEncodings.one_round_not_secure (2 declarations replayed)
+PROOF-ONLY RandomizedEncodings.LabelEncoding.sum_of_wires (2 declarations replayed)
+PROOF-ONLY RandomizedEncodings.xor_replaceable (2 declarations replayed)
+PROOF-ONLY RandomizedEncodings.HasStep.determines (1 declarations replayed)
+PROOF-ONLY RandomizedEncodings.LabelEncoding.exists_coins (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.lookup_from_labels [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Chain.encodedBy [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.LocalLabels.fresh [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Junk.vote_yes [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Junk.vote_no [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.polynomials_from_lookups [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.exists_design (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Stacking.nonempty_layout [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Stacking.Layout.exists_meet [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Stacking.Layout.along_spot_ne_zero [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Stacking.Layout.unstack_view [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Stacking.batches_from_labels [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.degree_reduction [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Fourier.exists_pair [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.shifts_from_lookups [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.PowerFilter.exists_digit_filter [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.PowerFilter.exists_selecting_filter [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.PowerFilter.Selects.exists_family [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.link_of_middle [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RandomizedEncodings.Narrowing.crosses_wide [22 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 81fb2b6c1fabd3b6 passed

@@ -1,0 +1,143 @@
+# lean exit status 0
+# theorems asked: 16
+'ShortCollisions.selection_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.SelectionLemma : Prop :=
+∃ c,
+  ∀ (N M S T D s : ℕ) [inst : NeZero N] [NeZero M],
+    ShortCollisions.Admissible N S T D →
+      ∀ (μ : Law (Fin M → Fin N)),
+        (∀ (E : (Fin M → Fin N) → Prop), μ.pr E ≤ 2 ^ s * (unif (Fin M → Fin N)).pr E) →
+          ∀ (earlier : Cryptography.QueryAlg (Fin M) (Fin N) Unit),
+            earlier.AtMost (S * T) →
+              have L := ShortCollisions.lg (4 * ↑N * ↑M);
+              (ShortCollisions.selectionGame μ earlier D).advantage S T ≤ c * L ^ 4 * ((↑S + ↑s + L * ↑D) * ↑T / ↑N)
+'ShortCollisions.simple_selectors_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.SimpleSelectorsMatch : Prop :=
+∃ c > 0,
+  ∀ (N M S T D : ℕ) [inst : NeZero N],
+    ShortCollisions.Admissible N S T D →
+      S * T ≤ M →
+        ∃ earlier,
+          earlier.AtMost (S * T) ∧
+            min 1 ((↑S + ↑D) * ↑T / ↑N) / c ≤
+              (ShortCollisions.selectionGame (unif (Fin M → Fin N)) earlier D).advantage S T
+'ShortCollisions.main_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.MainBound : Prop :=
+∃ c,
+  ∀ (N M S T B : ℕ) [inst : NeZero N] [NeZero M],
+    ShortCollisions.Admissible N S T B →
+      (ShortCollisions.mdGame N M B).advantage S T ≤
+        c * ShortCollisions.lg ↑N ^ 5 * ShortCollisions.stb N S T B + c * (↑S ^ 2 * ↑T ^ 3 / ↑N ^ 2)
+'ShortCollisions.short_message_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.ShortMessageBound : Prop :=
+∃ c,
+  ∀ (N M S T B : ℕ) [inst : NeZero N] [NeZero M],
+    ShortCollisions.Admissible N S T B →
+      ↑B * ShortCollisions.lg ↑N ≤ ↑N →
+        have β := ShortCollisions.lg (↑B * ShortCollisions.lg ↑N) / ShortCollisions.lg ↑N;
+        have η := √(β * ShortCollisions.lg (2 / β));
+        (ShortCollisions.mdGame N M B).advantage S T ≤ ↑N ^ (c * η) * (↑S * ↑T / ↑N) + c * (↑T ^ 2 / ↑N)
+'ShortCollisions.cube_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.CubeRootBound : Prop :=
+∃ c,
+  ∀ (N M S T B h : ℕ) [inst : NeZero N] [NeZero M],
+    ShortCollisions.Admissible N S T B →
+      1 ≤ h →
+        have κ := ↑S * ↑T ^ 2 / ↑N;
+        (ShortCollisions.mdGame N M B).advantage S T ≤
+          (2 * ↑h) ^ (c * ↑h) * ShortCollisions.lg ↑N ^ 5 *
+            (ShortCollisions.stb N S T B + √κ * (↑S * ↑T / ↑N) + κ * (↑S * ↑T * ↑B / ↑N) ^ h)
+'ShortCollisions.conjecture_above_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.ConjectureAboveSquareRoot : Prop :=
+∃ c,
+  ∀ (N M S T B : ℕ) [inst : NeZero N] [NeZero M],
+    ShortCollisions.Admissible N S T B →
+      T ≤ B ^ 2 ∨ S * T ^ 2 ≤ B * N ∨ S ^ 4 ≤ N ∨ S ^ 2 * T ≤ N →
+        (ShortCollisions.mdGame N M B).advantage S T ≤ c * ShortCollisions.lg ↑N ^ 5 * ShortCollisions.stb N S T B
+'ShortCollisions.conjecture_for_short_messages' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.ConjectureForShortMessages : Prop :=
+∃ c,
+  ∀ ε > 0,
+    ∃ δ > 0,
+      ∃ N₀,
+        ∀ (N M S T B : ℕ) [inst : NeZero N] [NeZero M],
+          ShortCollisions.Admissible N S T B →
+            N₀ ≤ N →
+              ↑B ≤ ↑N ^ δ → (ShortCollisions.mdGame N M B).advantage S T ≤ ↑N ^ ε * (↑S * ↑T / ↑N) + c * (↑T ^ 2 / ↑N)
+'ShortCollisions.conjecture_above_cube_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.ConjectureAboveCubeRoot : Prop :=
+∃ c,
+  ∀ (N M S T B : ℕ) [inst : NeZero N] [NeZero M],
+    ShortCollisions.Admissible N S T B →
+      T ≤ B ^ 3 ∨ S * T ^ 2 ≤ B ^ 2 * N ∨ S ^ 3 ≤ N →
+        ∀ (δ : ℝ),
+          0 < δ →
+            δ ≤ 1 →
+              ↑S * ↑T * ↑B ≤ ↑N ^ (1 - δ) →
+                (ShortCollisions.mdGame N M B).advantage S T ≤
+                  (6 / δ) ^ (c / δ) * ShortCollisions.lg ↑N ^ 5 * ShortCollisions.stb N S T B
+'ShortCollisions.conjecture_almost_above_cube_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.ConjectureAlmostAboveCubeRoot : Prop :=
+∃ c,
+  ∀ (N M S T B : ℕ) [inst : NeZero N] [NeZero M],
+    ShortCollisions.Admissible N S T B →
+      T ≤ B ^ 3 ∨ S * T ^ 2 ≤ B ^ 2 * N ∨ S ^ 3 ≤ N →
+        (ShortCollisions.mdGame N M B).advantage S T ≤
+          2 ^ (c * √(ShortCollisions.lg ↑N * ShortCollisions.lg (ShortCollisions.lg ↑N))) * ShortCollisions.stb N S T B
+'ShortCollisions.attack_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.AttackMatches : Prop :=
+∃ c > 0,
+  ∀ (N M S T B : ℕ) [inst : NeZero N],
+    ShortCollisions.Admissible N S T B →
+      2 ≤ B →
+        N ≤ M →
+          min 1 (ShortCollisions.stb N S T B / ShortCollisions.lg ↑N) / c ≤ (ShortCollisions.mdGame N M B).advantage S T
+'ShortCollisions.sponge_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.SpongeTwoBlocks : Prop :=
+∃ c,
+  ∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G] (N S T : ℕ) [inst_2 : NeZero N],
+    ShortCollisions.Admissible N S T 2 →
+      have R := Fintype.card G;
+      (ShortCollisions.spongeGame G N 2).advantage S T ≤
+        c * ShortCollisions.lg (4 * ↑N ^ 2 * ↑R) ^ 5 * ShortCollisions.spongeStb R N S T 2
+'ShortCollisions.sponge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.SpongeBound : Prop :=
+∃ c,
+  ∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G] (N S T B : ℕ) [inst_2 : NeZero N],
+    ShortCollisions.Admissible N S T B →
+      have R := Fintype.card G;
+      (ShortCollisions.spongeGame G N B).advantage S T ≤
+        c * ShortCollisions.lg (4 * ↑N ^ 2 * ↑R) ^ 5 * ShortCollisions.spongeStb R N S T B +
+          c * max 1 (min (↑B) (↑T / ↑S)) * (↑S ^ 2 * ↑T ^ 3 / ↑N ^ 2)
+'ShortCollisions.sponge_conjecture_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.SpongeConjectureCases : Prop :=
+∃ c,
+  ∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G] (N S T B : ℕ) [inst_2 : NeZero N],
+    ShortCollisions.Admissible N S T B →
+      S * T ^ 2 ≤ N ∨ B * S ^ 2 * T ≤ N ∨ max S T * T ^ 2 ≤ B * N ∨ T ≤ B ^ 2 ∧ T ^ 3 ≤ B * N →
+        have R := Fintype.card G;
+        (ShortCollisions.spongeGame G N B).advantage S T ≤
+          c * ShortCollisions.lg (4 * ↑N ^ 2 * ↑R) ^ 5 * ShortCollisions.spongeStb R N S T B
+'ShortCollisions.sponge_attack_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.SpongeAttackMatches : Prop :=
+∃ c > 0,
+  ∀ (G : Type) [inst : AddCommGroup G] [inst_1 : Fintype G] (N S T B : ℕ) [inst_2 : NeZero N],
+    ShortCollisions.Admissible N S T B →
+      2 ≤ B →
+        have R := Fintype.card G;
+        min 1 (ShortCollisions.spongeStb R N S T B / ShortCollisions.lg (4 * ↑N ^ 2 * ↑R)) / c ≤
+          (ShortCollisions.spongeGame G N B).advantage S T
+'ShortCollisions.inversion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.InversionBound : Prop :=
+∃ c,
+  ∀ (N M S T D : ℕ) [inst : NeZero N] [inst_1 : NeZero M],
+    ShortCollisions.Admissible N S T D →
+      (ShortCollisions.inversionGame N M D).advantage S T ≤
+        c * ShortCollisions.lg (4 * ↑N * ↑M) ^ 5 * ((↑S + ↑D) * ↑T / min ↑M ↑N)
+'ShortCollisions.inversion_attacks_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ShortCollisions.InversionAttacksMatch : Prop :=
+∃ c > 0,
+  ∀ (N S T D : ℕ) [inst : NeZero N],
+    ShortCollisions.Admissible N S T D →
+      T ≤ D ^ 2 →
+        min 1 ((↑S + ↑D) * ↑T / ↑N / ShortCollisions.lg ↑N) / c ≤ (ShortCollisions.inversionGame N N D).advantage S T

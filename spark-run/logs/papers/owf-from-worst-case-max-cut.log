@@ -1,0 +1,242 @@
+# 2026-12-23T01:59:34Z  check.py owf-from-worst-case-max-cut  JOBS=4
+OK MerklePuzzles.Cost.Attribute 4s
+OK MerklePuzzles.Definitions.Construction.Numbering 4s
+OK MerklePuzzles.Cost.Growth 5s
+OK MerklePuzzles.Models.Circuits.Wires 5s
+OK MerklePuzzles.Definitions.Construction.Function 3s
+OK Shared.LinearAlgebra.Definitions.Tensors 4s
+OK MerklePuzzles.Cost.Model 3s
+OK MerklePuzzles.Method.Modulo 3s
+OK MerklePuzzles.Method.Tables 3s
+OK MerklePuzzles.Models.Circuits.Arithmetic 3s
+OK MerklePuzzles.Cost.Arrays 5s
+OK Shared.LinearAlgebra.Tensors 5s
+OK MerklePuzzles.Merkle.Family 2s
+OK MerklePuzzles.Definitions.Algorithms 3s
+OK MerklePuzzles.Method.Function 4s
+OK MerklePuzzles.Cost.Stored 5s
+OK MerklePuzzles.Definitions.Construction.Parameters 4s
+OK MerklePuzzles.Method.ChangeOfBasis 5s
+OK MerklePuzzles.Models.Circuits.Sorting 3s
+OK MerklePuzzles.Cost.Sizes 4s
+OK MaxCutOneWay.Definitions.Function 5s
+OK Shared.LinearAlgebra.MatrixMultiplication 6s
+OK MerklePuzzles.Cost.Local 4s
+OK MerklePuzzles.Method.Disguise 6s
+OK MerklePuzzles.Definitions.Problems 5s
+OK MerklePuzzles.Method.Resampling 5s
+OK MerklePuzzles.Cost.Tactic 5s
+OK MerklePuzzles.Models.Programs.Timed 6s
+OK Shared.Complexity.WordRAM.Random 4s
+OK MerklePuzzles.Models.Circuits.Join 6s
+OK MerklePuzzles.Cost.Rules 5s
+OK Shared.Complexity.WordRAM.Fast.Subroutine 4s
+OK MerklePuzzles.Definitions.Security 5s
+OK MerklePuzzles.Graphs.Bilinear 4s
+OK MerklePuzzles.Cost.Tables 5s
+OK MerklePuzzles.Models.Writing 3s
+OK MerklePuzzles.Method.Listing 5s
+OK MerklePuzzles.Models.Realized 4s
+OK MerklePuzzles.Graphs.Cuts.Splitting 4s
+OK MerklePuzzles.Cost.Fast 6s
+OK MerklePuzzles.Models.Programs.Operations 4s
+OK MerklePuzzles.Definitions.Construction.Merkle 4s
+OK MerklePuzzles.Definitions.Construction.Implements 4s
+OK MerklePuzzles.Cost.Sums 4s
+OK Shared.Algebra.Primes.Factorization 5s
+OK MerklePuzzles.Graphs.Cuts.Scaling 5s
+OK MerklePuzzles.Method.Comparison 6s
+OK MerklePuzzles.Cost.Numbers 6s
+OK MerklePuzzles.Method.Elimination 6s
+OK MaxCutOneWay.Function.Pairs 6s
+OK Shared.Algebra.Primes.Bertrand 8s
+OK MerklePuzzles.Cost.Search 6s
+OK MerklePuzzles.Cost.Parameters 6s
+OK MerklePuzzles.Method.FunctionCost 5s
+OK MerklePuzzles.Cost.Noticeable 4s
+OK MerklePuzzles.Cost.Samples 5s
+OK MerklePuzzles.Models.Circuits.Operations 7s
+OK MaxCutOneWay.Function.Hypergraph 8s
+OK MerklePuzzles.Models.Reading 7s
+OK MerklePuzzles.Models.Programs.Lists 5s
+OK MerklePuzzles.Cost.Uniform 7s
+OK MerklePuzzles.Definitions.Construction 3s
+OK MaxCutOneWay.Reduction.Retries 5s
+OK MerklePuzzles.Graphs.MatrixProduct 5s
+OK MerklePuzzles.Cost.Computes 5s
+OK MerklePuzzles.Vectors.Projections 5s
+OK MerklePuzzles.Models.Programs.FromMachine 5s
+OK MerklePuzzles.Statements 5s
+OK MerklePuzzles.Merkle.Invertible 4s
+OK MerklePuzzles.Models.Programs.ToMachine 4s
+OK MerklePuzzles.Graphs.CliqueHypergraph 4s
+OK MerklePuzzles.Cost.Calls 5s
+OK MerklePuzzles.Method.Lists 8s
+OK MerklePuzzles.Models.Solvable 5s
+OK MerklePuzzles.Models.Circuits 5s
+OK MaxCutOneWay.Reduction.Listing 9s
+OK MerklePuzzles.Graphs.Cuts.Numerals 5s
+OK MerklePuzzles.Graphs.Cuts.Moduli 6s
+OK MerklePuzzles.Method.Subtract 8s
+OK MerklePuzzles.Sanity.Faithful 4s
+OK MaxCutOneWay.Background.Costs 5s
+OK MerklePuzzles.Graphs.CliqueCount 8s
+OK Shared.Complexity.Circuit.MajoritySize 3s
+OK MerklePuzzles.Graphs.Cuts.Encoding 5s
+OK MerklePuzzles.Graphs.Questions 3s
+OK MerklePuzzles.Models.Programs 3s
+OK MerklePuzzles.Vectors.Carries 5s
+OK MerklePuzzles.Graphs.WithoutCoins 4s
+OK MerklePuzzles.Graphs.Cuts.Reduction 5s
+OK MaxCutOneWay.Definitions.Hardness 5s
+OK MaxCutOneWay.Background.Bits 6s
+OK MerklePuzzles.Models.BothModels 6s
+OK MerklePuzzles.Merkle.Planting 5s
+OK MaxCutOneWay.Reduction.Carries 6s
+OK MerklePuzzles.Graphs.Cuts.Output 5s
+OK MaxCutOneWay.Reduction.Comparison 6s
+OK MaxCutOneWay.Reduction.Counting 8s
+OK MaxCutOneWay.Function.Parameters 6s
+OK MaxCutOneWay.Background.Resize 5s
+OK MaxCutOneWay.Background.Broken 5s
+OK MaxCutOneWay.Verifier.Carries 4s
+OK MaxCutOneWay.Background.Spelling 6s
+OK MerklePuzzles.Graphs.Cuts 5s
+OK MaxCutOneWay.Reduction.Yao 6s
+OK MerklePuzzles.Models.Codes 5s
+OK Shared.Complexity.WordRAM.Fast.Int 6s
+OK MaxCutOneWay.Background.Models 5s
+OK MerklePuzzles.Sanity.MustRead 4s
+OK MaxCutOneWay.Background.Exponential 6s
+OK MaxCutOneWay.Reduction.ZeroWeight 6s
+OK MaxCutOneWay.Background.OtherLengths 5s
+OK MaxCutOneWay.Function.Drawing 6s
+OK MaxCutOneWay.Function.Lengths 4s
+OK MaxCutOneWay.Verifier.Triangles 7s
+OK Shared.Complexity.WordRAM.Fast.Turing 5s
+OK MaxCutOneWay.Cuts.Parameters 7s
+OK MaxCutOneWay.Background.BitsPolyTime 6s
+OK MaxCutOneWay.CliquesFromCuts.Search 7s
+OK MaxCutOneWay.Verifier.Proofs 4s
+OK MaxCutOneWay.Function.Strings 4s
+OK MaxCutOneWay.Reduction 5s
+OK MaxCutOneWay.Cuts.ToCliques 7s
+OK MaxCutOneWay.Background.Strings 4s
+OK MaxCutOneWay.Background.Enlarge 4s
+OK MaxCutOneWay.Statements 4s
+OK MaxCutOneWay.Sanity.Coins 4s
+OK MerklePuzzles.Sanity.Ranges 4s
+OK MaxCutOneWay.Verifier.Lists 5s
+OK MaxCutOneWay.Function.PolyTime 8s
+OK MaxCutOneWay.Verifier.Williams 4s
+OK MaxCutOneWay.Background.Simulation 5s
+OK MaxCutOneWay.Verifier.LongNumbers 4s
+OK MaxCutOneWay.Cliques.SideBySide 4s
+OK MaxCutOneWay.Sanity.MustRead 5s
+OK MaxCutOneWay.Padding.AllLengths 5s
+OK MaxCutOneWay.CliquesFromCuts.Solvers 4s
+OK MaxCutOneWay.Cuts.Security 6s
+OK MaxCutOneWay.Cliques.Parameters 4s
+OK MaxCutOneWay.Cuts.Finding 6s
+OK MerklePuzzles.Weakening 5s
+OK MaxCutOneWay.Cuts.Length 5s
+OK MaxCutOneWay.Verifier.Prime 7s
+OK MaxCutOneWay.Cuts.PolyTime 3s
+OK MaxCutOneWay.Sanity.HardProblems 6s
+OK MaxCutOneWay.Padding.Programs 6s
+OK MaxCutOneWay.Cliques.Function 4s
+OK MaxCutOneWay.Verifier.Rounding 4s
+OK MaxCutOneWay.Attacks.ExhaustiveSearch 8s
+OK MaxCutOneWay.Cliques.FixedSize 5s
+OK MaxCutOneWay.Background.Turing 5s
+OK MaxCutOneWay.Cuts 6s
+OK MaxCutOneWay.Sanity.HardFunctions 5s
+OK MaxCutOneWay.Padding.Circuits 5s
+OK MaxCutOneWay.Threshold 5s
+OK MaxCutOneWay.CliquesFromCuts 7s
+OK MaxCutOneWay.Attacks.ShortWeights 5s
+OK MaxCutOneWay.Sanity.Broken 5s
+OK MaxCutOneWay.Cliques 5s
+OK MaxCutOneWay.Verifier 7s
+OK MaxCutOneWay.Sanity.Attackers 6s
+OK MaxCutOneWay.Padding 5s
+OK MaxCutOneWay.Sanity.Function 6s
+OK MaxCutOneWay.Attacks.EveryCut 4s
+OK MaxCutOneWay.Main 2s
+built 339 of 339 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Probability.Definitions 5s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Complexity.Definitions.WordMachine 4s
+OK MerklePuzzles.Definitions.Construction.Parameters 4s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.LinearAlgebra.Definitions.Tensors 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK MerklePuzzles.Definitions.Algorithms 4s
+OK MaxCutOneWay.Definitions.Function 4s
+OK MerklePuzzles.Definitions.Problems 5s
+OK MaxCutOneWay.Definitions.Hardness 3s
+OK MaxCutOneWay.Statements 4s
+built 19 of 19 modules
+TRUSTED 6 files, 587 lines
+LIBRARY 13 files, 1125 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS MaxCutOneWay.one_way_functions_from_maxCut : MaxCutOneWay.OneWayFunctionsFromMaxCut (5510 declarations replayed)
+PASS MaxCutOneWay.one_way_functions_from_maxCut_by_strassen : MaxCutOneWay.OneWayFunctionsFromMaxCutByStrassen (3 declarations replayed)
+PASS MaxCutOneWay.headline : MaxCutOneWay.Headline (21 declarations replayed)
+PASS MaxCutOneWay.shorter_inputs : MaxCutOneWay.ShorterInputs (3 declarations replayed)
+PASS MaxCutOneWay.one_way_from_cuts : MaxCutOneWay.OneWayFromCuts (9 declarations replayed)
+PASS MaxCutOneWay.threshold : MaxCutOneWay.Threshold (0 declarations replayed)
+PASS MaxCutOneWay.usual_form : MaxCutOneWay.UsualForm (2 declarations replayed)
+PASS MaxCutOneWay.one_way_from_cliques : MaxCutOneWay.OneWayFromCliques (123 declarations replayed)
+PASS MaxCutOneWay.standard_form_from_cliques : MaxCutOneWay.StandardFormFromCliques (8 declarations replayed)
+PASS MaxCutOneWay.cliques_are_as_hard_as_cuts : MaxCutOneWay.CliquesAreAsHardAsCuts (98 declarations replayed)
+PASS MaxCutOneWay.no_large_cut_is_provable : MaxCutOneWay.NoLargeCutIsProvable (153 declarations replayed)
+PASS MaxCutOneWay.exhaustive_search_inverts : MaxCutOneWay.ExhaustiveSearchInverts (18 declarations replayed)
+PASS MaxCutOneWay.exhaustive_search_solves : MaxCutOneWay.ExhaustiveSearchSolves (7 declarations replayed)
+PASS MaxCutOneWay.short_weights_are_easy : MaxCutOneWay.ShortWeightsAreEasy (31 declarations replayed)
+PROOF-ONLY MaxCutOneWay.sum_nthPair (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.input_is_a_string (1 declarations replayed)
+PROOF-ONLY MaxCutOneWay.output_is_written_faithfully (1 declarations replayed)
+PROOF-ONLY MaxCutOneWay.Parameters.inputLength_eq (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.HardForRandomCircuits.hardForCircuits (3 declarations replayed)
+PROOF-ONLY MaxCutOneWay.maxCut_must_read [1 declarations outside the trusted modules] (56 declarations replayed)
+PROOF-ONLY MaxCutOneWay.zeroWeightClique_must_read [1 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY MaxCutOneWay.exists_hard_for_circuits (98 declarations replayed)
+PROOF-ONLY MaxCutOneWay.exists_hard_for_programs (20 declarations replayed)
+PROOF-ONLY MaxCutOneWay.Φ_eq_some_iff (3 declarations replayed)
+PROOF-ONLY MaxCutOneWay.almostInjective_Φ [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.findMaxCut_correct_iff (1 declarations replayed)
+PROOF-ONLY MaxCutOneWay.withoutValues_not_oneWay [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY MaxCutOneWay.cutFunction_not_oneWay (2 declarations replayed)
+PROOF-ONLY MaxCutOneWay.id_not_oneWay (3 declarations replayed)
+PROOF-ONLY MaxCutOneWay.exists_oneWay_for_circuits [1 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY MaxCutOneWay.exists_oneWay_for_programs (4 declarations replayed)
+PROOF-ONLY MaxCutOneWay.inSize_of_circuit [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY MaxCutOneWay.inTime_ofCells [92 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY MaxCutOneWay.OneWayForPrograms.whatever_is_printed [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY MaxCutOneWay.one_way_functions_exist_above (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.SolvedIn.not_hard (4 declarations replayed)
+PROOF-ONLY MaxCutOneWay.exists_not_invertersGiveSolvers (1 declarations replayed)
+PROOF-ONLY MaxCutOneWay.OneWayForPrograms.uniformlyOneWay (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.Broken.hasInverter [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.lucky_retry_is_fresh [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.retries_find [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.listing_complete [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.count_candidates [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.Broken.zeroWeightClique [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.DecidesCliques.solvable [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.reduces_lastMaxCut [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.Admissible.solvable [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY MaxCutOneWay.Parameters.Computed.f [28 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main b607dcab235c1b28 passed

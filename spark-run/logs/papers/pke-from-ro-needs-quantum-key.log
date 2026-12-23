@@ -1,0 +1,209 @@
+# 2026-12-23T01:56:52Z  check.py pke-from-ro-needs-quantum-key  JOBS=4
+OK Shared.Quantum.Definitions.Puncturing 2s
+OK NoQuantumKEM.Definitions.KEM 3s
+OK AaronsonAmbainis.Definitions.ProductSpaces 3s
+OK AaronsonAmbainis.Determinant.Order 4s
+OK AaronsonAmbainis.Statements.ProductSpaces 3s
+OK AaronsonAmbainis.Basics.Redrawing 3s
+OK NoQuantumKEM.Background.Algorithms 4s
+OK Shared.Algebra.MvPolynomial.Cube 5s
+OK Shared.Quantum.Queries.Hybrid 3s
+OK AaronsonAmbainis.Concentration.Setting 3s
+OK AaronsonAmbainis.Certificates.Sensitivity 4s
+OK AaronsonAmbainis.Determinant.Matrix 6s
+OK AaronsonAmbainis.Basics.Degree 3s
+OK NoQuantumKEM.Background.Weights 3s
+OK AaronsonAmbainis.Basics.Trees 3s
+OK AaronsonAmbainis.Determinant.InnerEdges 3s
+OK AaronsonAmbainis.Determinant.Shortcuts 3s
+OK AaronsonAmbainis.Certificates.Switches 3s
+OK AaronsonAmbainis.Basics.QuantumQueries 3s
+OK NoQuantumKEM.Background.Unitaries 3s
+OK AaronsonAmbainis.Determinant 3s
+OK AaronsonAmbainis.Basics.Subcubes 3s
+OK AaronsonAmbainis.Simulation.Hybrid 4s
+OK NoQuantumKEM.Walk.Instruments 3s
+OK NoQuantumKEM.Background.Tests 3s
+OK AaronsonAmbainis.Concentration.OneLevel 5s
+OK Shared.Quantum.Queries.Influence 4s
+OK AaronsonAmbainis.Certificates 6s
+OK AaronsonAmbainis.Basics.Uniform 3s
+OK AaronsonAmbainis.Simulation.Greedy 6s
+OK AaronsonAmbainis.Concentration.AllLevels 4s
+OK AaronsonAmbainis.Statements.Introduction 3s
+OK NoQuantumKEM.Walk.Move 3s
+OK AaronsonAmbainis.Statements.Conjecture 3s
+OK AaronsonAmbainis.Simulation.Moments 5s
+OK AaronsonAmbainis.Concentration.Tails 4s
+OK NoQuantumKEM.Walk.Amplify 4s
+OK AaronsonAmbainis.Concentration.Variance 10s
+OK NoQuantumKEM.Walk.Metropolis 3s
+OK NoQuantumKEM.Walk.Spectral 3s
+OK AaronsonAmbainis.Simulation.Approximation 4s
+OK NoQuantumKEM.Definitions.Encryption 3s
+OK NoQuantumKEM.Background.Uncompute 3s
+OK AaronsonAmbainis.InfluentialVariable 4s
+OK NoQuantumKEM.Background.Tables 4s
+OK NoQuantumKEM.Definitions.BlackBox 4s
+OK AaronsonAmbainis.Simulation.ProductSpaces 4s
+OK NoQuantumKEM.Walk.Alternation 5s
+OK NoQuantumKEM.Walk.Rounds 4s
+OK NoQuantumKEM.Walk.Measure 3s
+OK NoQuantumKEM.Walk.Threshold 4s
+OK NoQuantumKEM.Definitions.Variants 4s
+OK AaronsonAmbainis.Simulation 3s
+OK NoQuantumKEM.Reading.Information 3s
+OK NoQuantumKEM.Background.Outputs 3s
+OK NoQuantumKEM.Statements 3s
+OK NoQuantumKEM.Walk.Approximate 3s
+OK NoQuantumKEM.Walk.Equilibrium 4s
+OK NoQuantumKEM.Reading.Betting 5s
+OK NoQuantumKEM.Walk.Stable 6s
+OK NoQuantumKEM.Background.AaronsonAmbainis 5s
+OK NoQuantumKEM.Background.Agreement 5s
+OK Shared.Quantum.Queries.Search 3s
+OK NoQuantumKEM.Walk.Parameters 5s
+OK NoQuantumKEM.Reading.Heavy 4s
+OK NoQuantumKEM.BlackBox.Degree 5s
+OK NoQuantumKEM.Blocks 4s
+OK NoQuantumKEM.Attack.Exchange 3s
+OK NoQuantumKEM.Walk 3s
+OK NoQuantumKEM.Attack.Parameters 4s
+OK NoQuantumKEM.Reading.Simulation 3s
+OK Shared.Quantum.Circuits.Oracles 4s
+OK NoQuantumKEM.Attack.UniformOracle 4s
+OK NoQuantumKEM.BlackBox.RandomPermutation 4s
+OK NoQuantumKEM.Keys.Span 4s
+OK NoQuantumKEM.Reading 3s
+OK NoQuantumKEM.Sanity.BasisStates 3s
+OK NoQuantumKEM.BlackBox.Switching 4s
+OK Shared.Quantum.Circuits.Queries 3s
+OK NoQuantumKEM.BlackBox.BorelCantelli 3s
+OK NoQuantumKEM.Attack.RealOracle 4s
+OK NoQuantumKEM.BlackBox.Padding 4s
+OK NoQuantumKEM.Keys 6s
+OK NoQuantumKEM.Sanity.Circuits 4s
+OK NoQuantumKEM.Background.Margin 4s
+OK NoQuantumKEM.BlackBox.Inversion 3s
+OK Shared.Cryptography.Sanity 4s
+OK NoQuantumKEM.Attack 4s
+OK NoQuantumKEM.BlackBox.Reductions 3s
+OK NoQuantumKEM.BlackBox.SideBySide 6s
+OK NoQuantumKEM.Sanity.InTheClear 6s
+OK NoQuantumKEM.ClassicalKeys.TwoTrees 4s
+OK NoQuantumKEM.Encryption.Adversary 6s
+OK NoQuantumKEM.Sanity.GoldreichLevin 6s
+OK NoQuantumKEM.Sanity.Commitment 6s
+OK Shared.Quantum.Queries.Inversion 7s
+OK NoQuantumKEM.Encryption.Classical 5s
+OK NoQuantumKEM.BlackBox.Adversary 9s
+OK Shared.Quantum.Algorithms.Collision 4s
+OK NoQuantumKEM.BlackBox.Rewinding 5s
+OK NoQuantumKEM.BlackBox.Repetition 6s
+OK NoQuantumKEM.ClassicalKeys.Unread 5s
+OK NoQuantumKEM.ClassicalKeys.Faking 4s
+OK NoQuantumKEM.Sanity.Eavesdroppers 9s
+OK NoQuantumKEM.Sanity.Commitment.Rewinding 8s
+OK NoQuantumKEM.BlackBox.Separation 6s
+OK NoQuantumKEM.Sanity.Probabilities 7s
+OK NoQuantumKEM.Sanity.SignState 7s
+OK NoQuantumKEM.Gentle 5s
+OK NoQuantumKEM.ClassicalMessages 5s
+OK NoQuantumKEM.BlackBox 5s
+OK NoQuantumKEM.ClassicalKeys 5s
+OK NoQuantumKEM.Sanity.Commitment.Decoding 27s
+OK NoQuantumKEM.Encryption 5s
+OK NoQuantumKEM.Sanity 4s
+OK NoQuantumKEM.Main 4s
+built 312 of 312 modules
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Probability.Definitions 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 8s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Quantum.Definitions.Mixed 4s
+OK Shared.Quantum.Definitions.Queries 4s
+OK NoQuantumKEM.Definitions.KEM 4s
+OK NoQuantumKEM.Definitions.Encryption 5s
+OK NoQuantumKEM.Definitions.Variants 5s
+OK NoQuantumKEM.Definitions.BlackBox 3s
+OK NoQuantumKEM.Statements 3s
+built 13 of 13 modules
+TRUSTED 5 files, 528 lines
+LIBRARY 8 files, 777 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS NoQuantumKEM.main_theorem : NoQuantumKEM.MainTheorem (2198 declarations replayed)
+PASS NoQuantumKEM.query_count : NoQuantumKEM.QueryCount (0 declarations replayed)
+PASS NoQuantumKEM.classical_keys : NoQuantumKEM.ClassicalKeys (79 declarations replayed)
+PASS NoQuantumKEM.no_encryption_from_random_oracle : NoQuantumKEM.NoEncryptionFromRandomOracle (64 declarations replayed)
+PASS NoQuantumKEM.classical_attack_on_classical_ciphertexts : NoQuantumKEM.ClassicalAttackOnClassicalCiphertexts (24 declarations replayed)
+PASS NoQuantumKEM.classical_eavesdropper : NoQuantumKEM.ClassicalEavesdropper (12 declarations replayed)
+PASS NoQuantumKEM.oracle_separation : NoQuantumKEM.OracleSeparation (358 declarations replayed)
+PASS NoQuantumKEM.no_black_box_construction : NoQuantumKEM.NoBlackBoxConstruction (35 declarations replayed)
+PASS NoQuantumKEM.no_rewinding_construction : NoQuantumKEM.NoRewindingConstruction (37 declarations replayed)
+PASS NoQuantumKEM.walk : NoQuantumKEM.Walk (0 declarations replayed)
+PASS NoQuantumKEM.gentle_eavesdropper : NoQuantumKEM.GentleEavesdropper (22 declarations replayed)
+PROOF-ONLY NoQuantumKEM.norm_state_sub_le [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.areQueryWeights_pointWeight [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.concentration [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.IsAcceptance.simulation [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.exists_threshold [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.IsTest.stable_eigenvector [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.traceDist_move_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.IsTest.exists_measurement [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Moves.equilibrium [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.IsTest.nonempty_moves [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.AreQueryWeights.exists_blocks [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.KEM.HasSize.revealsAtMost [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.KEM.HasSize.shortKey [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.RevealsAtMost.pr_le [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.exists_light [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.exists_reading [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.exists_attack [30 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.TwoPhase.exists_queryChannel (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Encryption.exists_repeated [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.isProbabilityMeasure_randomPermutation (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.ae_isPermutation (0 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.completeness_mem_Icc (3 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.success_mem_Icc (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.correctness_mem_Icc (2 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.guessProb_mem_Icc (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.guessProb_eq_half (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.inversionProb_mem_Icc (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.rewinding_inversionProb_mem_Icc (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.measurableSet_breaks (3 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.silly_hasSize [3 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.silly_exchange [19 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.silly_completeness [3 declarations outside the trusted modules] (19 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.silly_success [3 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.sillyKeys_completeness [4 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.sillyKeys_success [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.silly_bit [3 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.silly_classicalSuccess [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.silly_allAgree [3 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.long_secret_key_is_secure (47 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.keys_have_to_be_bounded (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.sign_state_scheme [2 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.circuit_with_random_oracle [21 declarations outside the trusted modules] (51 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.circuit_with_function [21 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.circuit_with_adversary [29 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.circuit_with_unitary_adversary [23 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.inTheClear_size [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.inTheClear_correctness [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.inTheClear_classical [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.inTheClear_guessProb [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.classicalGuessProb_eq_guessProb [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.inTheClear_isBlackBoxConstruction [2 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.inTheClear_isRewindingConstruction [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.reduction_uses_adversary [5 declarations outside the trusted modules] (24 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.reduction_rewinds_adversary [4 declarations outside the trusted modules] (44 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.commitment_efficient [8 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.commitment_is_broken [8 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.commitment_hasReduction [8 declarations outside the trusted modules] (55 declarations replayed)
+PROOF-ONLY NoQuantumKEM.Sanity.commitment_hasRewindingReduction [8 declarations outside the trusted modules] (21 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main cc2fe1a939dcded0 passed

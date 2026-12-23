@@ -1,0 +1,156 @@
+# 2026-12-23T01:57:52Z  check.py sum-of-permutations-indifferentiable  JOBS=4
+OK SumOfPermutations.Simulator.Polynomials 4s
+OK SumOfPermutations.Programs 5s
+OK SumOfPermutations.Norms 5s
+OK Shared.Probability.Matrix.GoldenThompson 8s
+OK SumOfPermutations.Definitions 4s
+OK SumOfPermutations.Graph 4s
+OK SumOfPermutations.Simulator.Systems 5s
+OK SumOfPermutations.Procedures 3s
+OK SumOfPermutations.Table 3s
+OK SumOfPermutations.Real.Placements 4s
+OK Shared.Probability.Matrix.Azuma 6s
+OK SumOfPermutations.Simulator 4s
+OK SumOfPermutations.Convolution 6s
+OK SumOfPermutations.Real.View 5s
+OK SumOfPermutations.Real.Influence 7s
+OK SumOfPermutations.Real.Counting 3s
+OK SumOfPermutations.Divergence.Clock 4s
+OK SumOfPermutations.Programming.Trees 3s
+OK SumOfPermutations.Simulator.Equations 6s
+OK SumOfPermutations.Real.Fresh 5s
+OK SumOfPermutations.Divergence.Inequalities 5s
+OK SumOfPermutations.Simulator.Solution 5s
+OK SumOfPermutations.Programming.Elementary 5s
+OK SumOfPermutations.Game 2s
+OK SumOfPermutations.Real.Weights 5s
+OK SumOfPermutations.Weights 3s
+OK SumOfPermutations.Programming.Programmable 3s
+OK SumOfPermutations.Simulator.Lazy 5s
+OK SumOfPermutations.Closeness.Stability 4s
+OK SumOfPermutations.AddingUp.Exact 3s
+OK SumOfPermutations.Real.Step 7s
+OK SumOfPermutations.Simulator.Exactness 6s
+OK SumOfPermutations.Simulator.Cost 10s
+OK SumOfPermutations.Closeness.Histogram 6s
+OK SumOfPermutations.Divergence.Timed 10s
+OK SumOfPermutations.Programming.Monomials 5s
+OK SumOfPermutations.Simulator.Interaction 6s
+OK SumOfPermutations.Divergence.Posterior 7s
+OK SumOfPermutations.Divergence.Rates 7s
+OK SumOfPermutations.Closeness 11s
+OK SumOfPermutations.AddingUp.Process 6s
+OK SumOfPermutations.Divergence.Race 7s
+OK SumOfPermutations.AddingUp.Stopping 6s
+OK SumOfPermutations.Divergence.Forward 10s
+OK SumOfPermutations.Divergence.Drift 10s
+OK SumOfPermutations.Procedures.Budgets 4s
+OK SumOfPermutations.AddingUp.Histogram 9s
+OK SumOfPermutations.Programming.Tables 6s
+OK SumOfPermutations.Divergence.Inverse 6s
+OK SumOfPermutations.Constructions.Graphs 7s
+OK SumOfPermutations.Simulator.WorstCase 4s
+OK SumOfPermutations.Constructions.Translations 3s
+OK SumOfPermutations.AddingUp.Drift 8s
+OK SumOfPermutations.Divergence.Answer 7s
+OK SumOfPermutations.AddingUp.ChainRule 4s
+OK SumOfPermutations.Summands.Sampler 6s
+OK SumOfPermutations.Programming.Simulator 7s
+OK SumOfPermutations.Programming.Steps 6s
+OK SumOfPermutations.Divergence 8s
+OK SumOfPermutations.Estimates 15s
+OK Shared.Cryptography.Ideal.Distinguishing 5s
+OK SumOfPermutations.Constructions.Permutations 4s
+OK SumOfPermutations.Statements 3s
+OK SumOfPermutations.Matchings 4s
+OK SumOfPermutations.Programming.Constructions 5s
+OK SumOfPermutations.Summands.OneMore 4s
+OK Shared.Cryptography.Ideal.Indifferentiability 5s
+OK SumOfPermutations.Constructions.Transfer 5s
+OK SumOfPermutations.Programming.Sanity 4s
+OK SumOfPermutations.Programming.UsualSense 4s
+OK SumOfPermutations.Programming.Transfer 5s
+OK SumOfPermutations.Constructions 4s
+OK SumOfPermutations.Limits 6s
+OK SumOfPermutations.Programming 4s
+OK SumOfPermutations.Corollary 4s
+OK SumOfPermutations.Summands.Program 6s
+OK SumOfPermutations.Summands.Many 6s
+OK SumOfPermutations.Sanity 6s
+OK SumOfPermutations.Main 6s
+OK SumOfPermutations.Balance 7s
+OK SumOfPermutations.Summands 4s
+OK SumOfPermutations 2s
+built 124 of 124 modules
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK SumOfPermutations.Programs 4s
+OK Shared.Cryptography.Definitions.Indifferentiability 4s
+OK SumOfPermutations.Definitions 5s
+OK SumOfPermutations.Statements 3s
+built 6 of 6 modules
+TRUSTED 3 files, 383 lines
+LIBRARY 3 files, 344 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS SumOfPermutations.xor_of_two_permutations : SumOfPermutations.XorOfTwoPermutations (2409 declarations replayed)
+PASS SumOfPermutations.at_128_bits : SumOfPermutations.At128Bits (4 declarations replayed)
+PASS SumOfPermutations.advantage_vanishes : SumOfPermutations.AdvantageVanishes (3 declarations replayed)
+PASS SumOfPermutations.two_permutations : SumOfPermutations.TwoPermutations (0 declarations replayed)
+PASS SumOfPermutations.almost_all_queries : SumOfPermutations.AlmostAllQueries (0 declarations replayed)
+PASS SumOfPermutations.more_summands : SumOfPermutations.MoreSummands (106 declarations replayed)
+PASS SumOfPermutations.edmd_indifferentiable : SumOfPermutations.EDMD (9 declarations replayed)
+PASS SumOfPermutations.cipher_with_two_keys : SumOfPermutations.CipherWithTwoKeys (25 declarations replayed)
+PASS SumOfPermutations.one_permutation : SumOfPermutations.OnePermutation (78 declarations replayed)
+PASS SumOfPermutations.cipher_with_one_key : SumOfPermutations.CipherWithOneKey (4 declarations replayed)
+PASS SumOfPermutations.not_all_queries : SumOfPermutations.NotAllQueries (15 declarations replayed)
+PASS SumOfPermutations.extra_term_unavoidable : SumOfPermutations.ExtraTermUnavoidable (13 declarations replayed)
+PASS SumOfPermutations.programs_are_simulators : SumOfPermutations.ProgramsAreSimulators (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.simulator_simulates [111 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Table.Valid.existsUnique_weights [32 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Table.Weights.one_pair [33 declarations outside the trusted modules] (15 declarations replayed)
+PROOF-ONLY SumOfPermutations.Table.Weights.one_input [35 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SumOfPermutations.Sim.Sparse.coins_give_weights [92 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY SumOfPermutations.exactAccept_le_simulatedAccept [119 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.simulator_isFast [92 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Early.entryProb_near [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Early.ε_le [74 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Timed.Early.answer_divergence [103 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.realAccept_le_exactAccept [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Translation.exists_program_sumOfTwo [104 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Program.run_spends (10 declarations replayed)
+PROOF-ONLY SumOfPermutations.Program.bounded [1 declarations outside the trusted modules] (12 declarations replayed)
+PROOF-ONLY SumOfPermutations.exists_xor_simulator (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.one_permutation_vanishes (2 declarations replayed)
+PROOF-ONLY SumOfPermutations.Sim.Ready.bill_queries [102 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Placement.Smooth.influence [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Placement.FewAlike.influence [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Valid.expect_w_step_le [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Valid.abs_w_step_le [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Graph.opNorm_le_expect_abs [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Graph.abs_conv_le [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Graph.rms_conv_le [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Graph.opNorm_mul_conv_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Graph.opNorm_point_le [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Distinguisher.rms_Λ_le [96 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Early.rms_h_sub_g_le [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Early.rms_demand_sub_le [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Timed.belief_after [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Early.rates_near [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Early.entryProb_bounds [48 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.View.Early.sum_Δ_sq_le [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.divergence_le_chi [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Distinguisher.rms_spread_le [101 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Position.κ_le [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.Distinguisher.pr_collision_le [90 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SumOfPermutations.one_summand_fails (78 declarations replayed)
+PROOF-ONLY SumOfPermutations.SimulatorProgram.IsFast.one_summand_fails (1 declarations replayed)
+PROOF-ONLY SumOfPermutations.simulator_must_query (1 declarations replayed)
+PROOF-ONLY SumOfPermutations.greedy_not_fast [1 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY SumOfPermutations.greedy_not_prompt [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SumOfPermutations.SimulatorProgram.IsFast.of_primitive_queries (5 declarations replayed)
+PROOF-ONLY SumOfPermutations.SimulatorProgram.Simulates.randomized (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 6c5f0d6ed3ea2f1c passed

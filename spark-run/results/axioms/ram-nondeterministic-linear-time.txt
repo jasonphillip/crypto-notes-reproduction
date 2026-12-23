@@ -1,0 +1,74 @@
+# lean exit status 0
+# theorems asked: 11
+'RamLinearTime.linearTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.LinearTime : Prop :=
+(RamLinearTime.DTIME fun n => n) ⊂ RamLinearTime.NTIME fun n => n
+'RamLinearTime.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.Separation : Prop :=
+∃ L ∈ RamLinearTime.NTIME fun n => n, ¬RamLinearTime.Easy L
+'RamLinearTime.worstCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.WorstCase : Prop :=
+∃ L ∈ RamLinearTime.NTIME fun n => n,
+  ∀ (M : Complexity.WordRAM.Machine),
+    ∃ ε,
+      0 < ε ∧
+        ∀ (n₀ : ℕ),
+          ∃ x,
+            n₀ ≤ x.length ∧
+              ∀ (t : ℕ),
+                M.Outputs x.entries (RamLinearTime.verdict (x ∈ L)) t →
+                  ε * (↑x.length * √↑(RamLinearTime.logStar x.length)) ≤ ↑t
+'RamLinearTime.grandjeanSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.GrandjeanSeparation : Prop :=
+RamLinearTime.DLIN ⊂ RamLinearTime.NLIN ∧
+  ∀ (L : RamLinearTime.Language), RamLinearTime.NLINHard L → ¬RamLinearTime.Easy L
+'RamLinearTime.naturalProblem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.NaturalProblem : Prop :=
+(RamLinearTime.AutomatonReduction ∈ RamLinearTime.NTIME fun n => n) ∧
+  ¬RamLinearTime.Easy RamLinearTime.AutomatonReduction
+'RamLinearTime.speedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.Speedup : Prop :=
+∀ (M : Complexity.WordRAM.Machine) (d : ℕ),
+  ∃ V C K,
+    ∀ (x : RamLinearTime.Input) (t : ℕ),
+      x.length ≤ t →
+        t ≤ x.length ^ d →
+          have m := ⌈↑C * ↑t / ↑(RamLinearTime.logStar t)⌉₊;
+          have w := V.wordLength x.entries;
+          have Says := fun y u answer =>
+            V.program.Outputs w ([x.length, t] ++ x.entries ++ y ++ [u]) [] [answer] (K * m);
+          (∀ y ∈ RamLinearTime.strings (2 ^ w) m, ∀ u < 2 ^ w, Says y u 1 ∨ Says y u 0) ∧
+            (M.Outputs x.entries [1] t ↔ ∃ y ∈ RamLinearTime.strings (2 ^ w) m, ∀ u < 2 ^ w, Says y u 1)
+'RamLinearTime.modelsCompared' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.ModelsCompared : Prop :=
+(RamLinearTime.DLIN ⊆ RamLinearTime.DTIME fun n => n) ∧ RamLinearTime.NLIN = RamLinearTime.NTIME fun n => n
+'RamLinearTime.conventionsCompared' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.ConventionsCompared : Prop :=
+((RamLinearTime.InMemory.DTIME fun n => n) = RamLinearTime.DTIME fun n => n) ∧
+  ((RamLinearTime.InMemory.NTIME fun n => n) = RamLinearTime.NTIME fun n => n) ∧
+    ∀ (L : RamLinearTime.Language), RamLinearTime.InMemory.Easy L ↔ RamLinearTime.Easy L
+'RamLinearTime.wordRAMReductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.WordRAMReductions : Prop :=
+(∀ (L' : RamLinearTime.Language),
+    (∀ L ∈ RamLinearTime.NLIN, RamLinearTime.ReducesOnWordRAM L L') → ¬RamLinearTime.Easy L') ∧
+  (∀ (L L' : RamLinearTime.Language), RamLinearTime.LinearlyReduces L L' → RamLinearTime.ReducesOnWordRAM L L') ∧
+    ∀ L ∈ RamLinearTime.NLIN, RamLinearTime.ReducesOnWordRAM L RamLinearTime.AutomatonReduction
+'RamLinearTime.allComputationsBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.AllComputationsBounded : Prop :=
+RamLinearTime.StrictNLIN = RamLinearTime.NLIN
+'RamLinearTime.inMemorySpeedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RamLinearTime.InMemorySpeedup : Prop :=
+∀ (M : RamLinearTime.InMemory.Machine) (d : ℕ),
+  (∀ (r : ℕ), RamLinearTime.InMemory.Instr.guess r ∉ M.program) →
+    ∃ V C K,
+      (∀ (r : ℕ), RamLinearTime.InMemory.Instr.guess r ∉ V.program) ∧
+        ∀ (x : RamLinearTime.Input) (t : ℕ),
+          x.length ≤ t →
+            t ≤ x.length ^ d →
+              have m := ⌈↑C * ↑t / ↑(RamLinearTime.logStar t)⌉₊;
+              have w := (V.factor + 1) * (x.length.log2 + 1);
+              have after := fun y u => V.program.fetch (V.program.runOn w x [t, u] y (K * m));
+              (∀ y ∈ RamLinearTime.strings (2 ^ w) m,
+                  ∀ u < 2 ^ w, after y u ∈ [RamLinearTime.InMemory.Instr.accept, RamLinearTime.InMemory.Instr.reject]) ∧
+                (M.after x [] t = RamLinearTime.InMemory.Instr.accept ↔
+                  ∃ y ∈ RamLinearTime.strings (2 ^ w) m, ∀ u < 2 ^ w, after y u = RamLinearTime.InMemory.Instr.accept)

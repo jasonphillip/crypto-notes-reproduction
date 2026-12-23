@@ -1,0 +1,102 @@
+# lean exit status 0
+# theorems asked: 16
+'LogDepthKeys.key_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.KeyAgreement : Prop :=
+∃ P, LogDepthKeys.IsLogDepthKeyAgreement P
+'LogDepthKeys.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.Reduction : Prop :=
+∃ c > 0,
+  ∃ C,
+    ∀ᶠ (u : ℕ) in Filter.atTop,
+      ∀ (ℓ : ℕ) (f : LogDepthKeys.Str ℓ → Complexity.F2),
+        LogDepthKeys.HasCircuit f (2 ^ u) (↑u ^ (1 + c)) →
+          ∃ P,
+            (P.size ≤ 2 ^ (C * u) ∧
+                P.DepthAtMost (↑C * ↑u) ∧ ↑P.messages ≤ 3 * ↑u ^ 1e-2 + 4 ∧ P.error ≤ 1 / 2 ^ u ^ 2) ∧
+              LogDepthKeys.Disguises P.session f (1 / 2 ^ u ^ 2) ∧
+                ∃ E,
+                  LogDepthKeys.HasCircuit E (2 ^ (C * u)) (↑C * ↑u ^ 1.01) ∧
+                    1 / 2 - 1 / 2 ^ u ^ 2 ≤ LogDepthKeys.advantage P.session E
+'LogDepthKeys.puzzle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.Puzzle : Prop :=
+∃ P, LogDepthKeys.IsTimeLockPuzzle P
+'LogDepthKeys.puzzle_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.PuzzleReduction : Prop :=
+∃ c > 0,
+  ∃ C,
+    ∀ᶠ (u : ℕ) in Filter.atTop,
+      ∀ (ℓ : ℕ) (f : LogDepthKeys.Str ℓ → Complexity.F2),
+        LogDepthKeys.HasCircuit f (2 ^ u) (↑u ^ (1 + c)) →
+          ∃ P,
+            (↑P.links ≤ ↑u ^ 1e-2 ∧
+                LogDepthKeys.HasCircuit (fun x => P.secret x 0) (2 ^ (C * u)) ↑u ∧
+                  ∀ (i : Fin P.length), LogDepthKeys.HasCircuit (fun x => P.publish x i) (2 ^ (C * u)) (↑u + 1)) ∧
+              LogDepthKeys.Disguises P.puzzle f 0 ∧
+                ∃ E,
+                  LogDepthKeys.HasCircuit E (2 ^ (C * u)) (↑C * ↑u ^ 1.01) ∧
+                    ∀ (x : LogDepthKeys.Str P.length), E (P.publish x) = P.secret x 0
+'LogDepthKeys.guess_or_ask' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.GuessOrAsk : Prop :=
+(∀ (ℓ d : ℕ) (f : LogDepthKeys.Str ℓ → Complexity.F2),
+    LogDepthKeys.HasCircuitOfDepth f ↑d →
+      ∃ H,
+        (∀ (i j : Fin (2 ^ d + 1)),
+            (∃ l, ∀ (x : LogDepthKeys.Str ℓ), H x i j = x l) ∨ ∃ c, ∀ (x : LogDepthKeys.Str ℓ), H x i j = c) ∧
+          ∀ (x : LogDepthKeys.Str ℓ), (H x).HasValue (f x)) ∧
+  ∀ (N : ℕ) (H : LogDepthKeys.Key N) (a : Complexity.F2), H.HasValue a → LogDepthKeys.Exchange.FollowsTable H a
+'LogDepthKeys.affine_messages' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.AffineMessages : Prop :=
+∃ C,
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ (M : ℕ),
+      ↑M ≤ Real.logb 2 ↑N ^ (1 / 50) →
+        ∃ E,
+          E.length ≤ N ^ 5 ∧
+            E.coins ≤ N ^ C ∧ E.Sendable (N ^ C) (↑C * Real.logb 2 ↑N) ∧ E.Decodable (N ^ C) (↑C * ↑M * Real.logb 2 ↑N)
+'LogDepthKeys.other_assumptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.OtherAssumptions : Prop :=
+∃ c > 0, ∃ P, LogDepthKeys.IsLogDepthKeyAgreement P ∧ LogDepthKeys.HandlesAllCases c P
+'LogDepthKeys.closed_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.ClosedClasses : Prop :=
+∀ 𝒞 ∈ [LogDepthKeys.Family.NC 1, LogDepthKeys.Family.L, LogDepthKeys.Family.ParityL, LogDepthKeys.Family.AC1],
+  LogDepthKeys.ClosedUnderReductions 𝒞
+'LogDepthKeys.just_too_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.JustTooDeep : Prop :=
+∀ e > 1, LogDepthKeys.Separation ↔ ¬LogDepthKeys.Family.NC e ⊆ LogDepthKeys.Family.NC 1
+'LogDepthKeys.weaker_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.WeakerAssumption : Prop :=
+LogDepthKeys.Family.ParityL ⊆ LogDepthKeys.Family.NC 2 ∧
+  (¬LogDepthKeys.Family.ParityL ⊆ LogDepthKeys.Family.NC 1 → LogDepthKeys.Separation)
+'LogDepthKeys.context_free_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.ContextFreeExample : Prop :=
+∀ (L : Complexity.Lang),
+  Language.IsContextFree L → L ∈ Complexity.NC 2 ∧ (L ∉ Complexity.NC 1 → LogDepthKeys.Separation)
+'LogDepthKeys.context_free_any_alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.ContextFreeAnyAlphabet : Prop :=
+∀ (T : Type) (L : Language T),
+  L.IsContextFree →
+    ∀ (k : ℕ) (letter : LogDepthKeys.Str k → T),
+      LogDepthKeys.Family.ofLanguage L letter ∈ LogDepthKeys.Family.NC 2 ∧
+        (LogDepthKeys.Family.ofLanguage L letter ∉ LogDepthKeys.Family.NC 1 → LogDepthKeys.Separation)
+'LogDepthKeys.broken_by_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.BrokenByCollapse : Prop :=
+∀ (P : ℕ → LogDepthKeys.Protocol),
+  LogDepthKeys.IsLogDepthKeyAgreement P →
+    ¬LogDepthKeys.Separation →
+      ∃ K,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∃ E,
+            LogDepthKeys.HasCircuitOfDepth E (↑K * Real.logb 2 ↑n) ∧
+              1 / 2 - ↑n ^ (-Real.logb 2 ↑n / 2) ≤ LogDepthKeys.advantage (P n).session E
+'LogDepthKeys.depth_of_joint_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.DepthOfJointCircuit : Prop :=
+∀ (P : LogDepthKeys.Protocol) (depth : ℝ), P.DepthAtMost depth → P.circuit.DepthAtMost ⌊depth⌋₊
+'LogDepthKeys.no_side_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.NoSideChannel : Prop :=
+∀ (P : LogDepthKeys.Protocol) (k : Fin P.length ⊕ LogDepthKeys.Party) (r r' : LogDepthKeys.Str P.coins),
+  (∀ (c : Fin P.coins), P.owner (Complexity.Source.input c) = P.owner (P.circuit.out k) → r c = r' c) →
+    (∀ (i : Fin P.length), P.turn (P.sent i) < P.turn (P.circuit.out k) → P.transcript r i = P.transcript r' i) →
+      LogDepthKeys.run P.circuit r k = LogDepthKeys.run P.circuit r' k
+'LogDepthKeys.unbounded_eavesdropper_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LogDepthKeys.UnboundedEavesdropperWins : Prop :=
+∀ (P : LogDepthKeys.Protocol), ∃ E, 1 / 2 - P.error ≤ LogDepthKeys.advantage P.session E

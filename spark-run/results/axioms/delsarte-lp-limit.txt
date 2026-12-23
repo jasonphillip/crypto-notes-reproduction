@@ -1,0 +1,144 @@
+# lean exit status 0
+# theorems asked: 14
+'DelsarteLimit.delsarte_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.DelsarteBound : Prop :=
+∀ (N : ℕ) (δ : ℝ) (code : Finset (Fin N → Bool)),
+  code.Nonempty →
+    Code.DistanceAtLeast (↑code) (δ * ↑N) →
+      DelsarteLimit.Feasible N (DelsarteLimit.distanceDistribution code) ∧
+        DelsarteLimit.HasDistance (DelsarteLimit.distanceDistribution code) (δ * ↑N) ∧
+          DelsarteLimit.size N (DelsarteLimit.distanceDistribution code) = ↑code.card ∧
+            ↑code.card ≤ DelsarteLimit.LP N δ
+'DelsarteLimit.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.Branches : Prop :=
+StrictMonoOn DelsarteLimit.alpha (Set.Ioc 0 1) ∧
+  DelsarteLimit.alpha '' Set.Ioc 0 1 = Set.Ioc 0 (1 / 2 - 1 / Real.pi) ∧
+    StrictAntiOn DelsarteLimit.beta (Set.Ioc 0 1) ∧
+      DelsarteLimit.beta '' Set.Ioc 0 1 = Set.Ico (1 / 2 - 1 / Real.pi) (1 / 2) ∧
+        StrictMonoOn DelsarteLimit.rate (Set.Ioc 0 1) ∧ DelsarteLimit.rate '' Set.Ioc 0 1 = Set.Ioc 0 (1 / 2)
+'DelsarteLimit.curve_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.CurveShape : Prop :=
+DelsarteLimit.alpha '' Set.Ioc 0 1 ∪ DelsarteLimit.beta '' Set.Ioc 0 1 = Set.Ioo 0 (1 / 2) ∧
+  (∀ k ∈ Set.Ioc 0 1,
+      DelsarteLimit.curve (DelsarteLimit.beta k) = DelsarteLimit.rate k ∧
+        DelsarteLimit.curve (DelsarteLimit.alpha k) = 1 - DelsarteLimit.rate k) ∧
+    ContinuousOn DelsarteLimit.curve (Set.Ioo 0 (1 / 2)) ∧
+      StrictAntiOn DelsarteLimit.curve (Set.Ioo 0 (1 / 2)) ∧ DelsarteLimit.curve (1 / 2 - 1 / Real.pi) = 1 / 2
+'DelsarteLimit.closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.ClosedForm : Prop :=
+∀ k ∈ Set.Ioc 0 1,
+  DelsarteLimit.rate k * Real.log 2 =
+    Real.log 2 / 2 - Real.log k / 4 -
+      (1 - k ^ 2) * DelsarteLimit.ellipticK k * DelsarteLimit.ellipticK √(1 - k ^ 2) / (2 * Real.pi)
+'DelsarteLimit.at_a_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.AtAQuarter : Prop :=
+|DelsarteLimit.curve (1 / 4) - 0.3496| < 5e-5
+'DelsarteLimit.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.Limit : Prop :=
+∀ δ ∈ Set.Ioo 0 (1 / 2),
+  Filter.Tendsto (fun N => Real.logb 2 (DelsarteLimit.LP N δ) / ↑N) Filter.atTop (nhds (DelsarteLimit.curve δ))
+'DelsarteLimit.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.Gap : Prop :=
+∀ δ ∈ Set.Ioo 0 (1 / 2),
+  ∃ c > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ (code : Finset (Fin N → Bool)),
+        Code.DistanceAtLeast (↑code) (δ * ↑N) → ↑code.card ≤ 2 ^ ((DelsarteLimit.curve δ - c) * ↑N)
+'DelsarteLimit.overestimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.Overestimate : Prop :=
+∀ δ ∈ Set.Ioo 0 (1 / 2),
+  ∃ c > 0,
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ (code : Finset (Fin N → Bool)),
+        Code.DistanceAtLeast (↑code) (δ * ↑N) → 2 ^ (c * ↑N) * ↑code.card ≤ DelsarteLimit.LP N δ
+'DelsarteLimit.erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.Erasure : Prop :=
+∀ δ ∈ Set.Ioo 0 (1 / 2),
+  ∀ R ∈ Set.Ioo 0 (DelsarteLimit.curve δ),
+    ∃ c > 0,
+      ∀ᶠ (N : ℕ) in Filter.atTop,
+        ∃ A,
+          DelsarteLimit.Feasible N A ∧
+            DelsarteLimit.HasDistance A (δ * ↑N) ∧
+              DelsarteLimit.size N A = 2 ^ (R * ↑N) ∧
+                ∀ (w : ℕ),
+                  δ * ↑N ≤ ↑w →
+                    |A w - DelsarteLimit.binomialEntry N A w| ≤ Real.exp (-c * ↑N) * DelsarteLimit.binomialEntry N A w
+'DelsarteLimit.no_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.NoExcess : Prop :=
+∀ δ ∈ Set.Ioo 0 (1 / 2),
+  ∀ ε > 0,
+    ∃ η > 0,
+      ∀ᶠ (N : ℕ) in Filter.atTop,
+        ∀ (A : ℕ → ℝ), DelsarteLimit.NearCurve δ η N A → DelsarteLimit.AtMostBinomial N A (Real.exp (ε * ↑N))
+'DelsarteLimit.ripples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.Ripples : Prop :=
+∀ δ ∈ Set.Ioo 0 (1 / 2),
+  ∃ Θ ∈ Set.Ioc 0 (Real.pi / 2),
+    ∃ x,
+      ContinuousOn x (Set.Icc 0 Θ) ∧
+        StrictMonoOn x (Set.Icc 0 Θ) ∧
+          x 0 = δ ∧
+            DelsarteLimit.BeyondElias (DelsarteLimit.curve δ) (x Θ) ∧
+              (∀ k ∈ Set.Ioc 0 1,
+                  (δ = DelsarteLimit.beta k → Θ = Real.arcsin k ∧ x Θ = 1 / 2) ∧
+                    (δ = DelsarteLimit.alpha k →
+                      Θ = Real.pi / 2 ∧ x Θ = 1 / 2 - √(1 - k ^ 2) * DelsarteLimit.ellipticK k / Real.pi)) ∧
+                ∀ (θ₁ θ₂ : ℝ),
+                  0 ≤ θ₁ →
+                    θ₁ < θ₂ →
+                      θ₂ ≤ Θ →
+                        ∀ ε > 0,
+                          ∃ η > 0,
+                            ∀ᶠ (N : ℕ) in Filter.atTop,
+                              ∀ (A : ℕ → ℝ),
+                                DelsarteLimit.NearCurve δ η N A →
+                                  ∃ θ ∈ Set.Icc θ₁ θ₂, Real.exp (-ε * ↑N) ≤ DelsarteLimit.ripple N A (x θ) θ
+'DelsarteLimit.curve_is_biased' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.CurveIsBiased : Prop :=
+∀ δ ∈ Set.Ioo 0 (1 / 2),
+  ∃ x₁ x₂,
+    DelsarteLimit.BeyondElias (DelsarteLimit.curve δ) x₁ ∧
+      x₂ < 1 / 2 ∧
+        ∀ᶠ (p : ℕ) in Filter.atTop,
+          ∃ x₀ ∈ Set.Icc x₁ x₂,
+            ∃ m,
+              ¬p ∣ m ∧
+                ∀ c > 0,
+                  ∃ η > 0,
+                    ∀ᶠ (N : ℕ) in Filter.atTop,
+                      ∀ (A : ℕ → ℝ),
+                        DelsarteLimit.NearCurve δ η N A →
+                          ∃ x, |x - x₀| ≤ c ∧ Real.exp (-c * ↑N) < DelsarteLimit.ripple N A x (2 * Real.pi * ↑m / ↑p)
+'DelsarteLimit.bias_spreads' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.BiasSpreads : Prop :=
+∀ (p : ℕ),
+  Nat.Prime p →
+    ∀ γ > 0,
+      ∃ ζ > 0,
+        ∀ᶠ (N : ℕ) in Filter.atTop,
+          ∀ (S T : Finset (Fin N → ZMod p)) (m : ZMod p),
+            m ≠ 0 →
+              DelsarteLimit.BiasAtLeast m S T (Real.exp (-ζ * ↑N)) →
+                DelsarteLimit.BiasAtLeast 1 S T (Real.exp (-γ * ↑N))
+'DelsarteLimit.codes_are_unbiased' depends on axioms: [propext, Classical.choice, Quot.sound]
+def DelsarteLimit.CodesAreUnbiased : Prop :=
+∀ R ∈ Set.Ioo 0 1,
+  ∀ (x₁ x₂ : ℝ),
+    DelsarteLimit.BeyondElias R x₁ →
+      x₂ < 1 / 2 →
+        ∀ᶠ (p : ℕ) in Filter.atTop,
+          Nat.Prime p →
+            ∀ x₀ ∈ Set.Icc x₁ x₂,
+              ∀ (m : ℕ),
+                ¬p ∣ m →
+                  ∃ c > 0,
+                    ∀ᶠ (N : ℕ) in Filter.atTop,
+                      ∀ (code : Finset (Fin N → Bool)),
+                        2 ^ (R * ↑N) ≤ ↑code.card →
+                          DelsarteLimit.AtMostBinomial N (DelsarteLimit.distanceDistribution code) (Real.exp (c * ↑N)) →
+                            ∀ (x θ : ℝ),
+                              |x - x₀| ≤ c →
+                                |θ - 2 * Real.pi * ↑m / ↑p| ≤ c →
+                                  DelsarteLimit.ripple N (DelsarteLimit.distanceDistribution code) x θ ≤
+                                    Real.exp (-c * ↑N)

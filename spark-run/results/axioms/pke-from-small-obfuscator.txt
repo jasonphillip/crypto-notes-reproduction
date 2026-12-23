@@ -1,0 +1,147 @@
+# lean exit status 0
+# theorems asked: 20
+'PathHiding.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.MainTheorem : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+  PathHiding.CompressingObfuscatorExists Cryptography.Polynomially →
+    Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'PathHiding.subexponential_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.SubexponentialForm : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Subexponentially →
+  PathHiding.CompressingObfuscatorExists Cryptography.Subexponentially →
+    Cryptography.CCAEncryptionExists Cryptography.Subexponentially
+'PathHiding.any_power_below_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.AnyPowerBelowOne : Prop :=
+∀ γ < 1,
+  Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+    PathHiding.ObfuscatorWithWork (fun x T => T ^ γ) Cryptography.Polynomially →
+      Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'PathHiding.from_functional_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.FromFunctionalEncryption : Prop :=
+PathHiding.FunctionalEncryptionExists Cryptography.Polynomially →
+  Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'PathHiding.functional_encryption_gives_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.FunctionalEncryptionGivesBoth : Prop :=
+PathHiding.FunctionalEncryptionExists Cryptography.Polynomially →
+  Cryptography.OneWayFunctionExists Cryptography.Polynomially ∧
+    PathHiding.CompressingObfuscatorExists Cryptography.Polynomially
+'PathHiding.sxio_is_compressing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.SXiOIsCompressing : Prop :=
+PathHiding.SXiOExists Cryptography.Polynomially → PathHiding.CompressingObfuscatorExists Cryptography.Polynomially
+'PathHiding.checkable_equivalences_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.CheckableEquivalencesSuffice : Prop :=
+Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+  PathHiding.LogInputObfuscationExists Cryptography.Polynomially →
+    Cryptography.CCAEncryptionExists Cryptography.Polynomially
+'PathHiding.machine_sxio_is_compressing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.MachineSXiOIsCompressing : Prop :=
+PathHiding.MachineSXiOExists Cryptography.Polynomially →
+  PathHiding.CompressingObfuscatorExists Cryptography.Polynomially
+'PathHiding.path_hiding_from_obfuscator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.PathHidingFromObfuscator : Prop :=
+∃ e E,
+  Complexity.PolyTime E ∧
+    (∀ (I : PathHiding.Ingredients) (O : PathHiding.CircuitObfuscator I.l I.s),
+        O.length = I.O.length →
+          (E { N := I.N, l := I.l, s := I.s, G := I.G, O := O, d := I.d, m := I.m, P := I.P }).coins = (E I).coins ∧
+            (E { N := I.N, l := I.l, s := I.s, G := I.G, O := O, d := I.d, m := I.m, P := I.P }).length =
+              (E I).length) ∧
+      ∀ (I : PathHiding.Ingredients),
+        (I.P.size + I.l + I.N + I.G.fst + 2) ^ e ≤ I.s →
+          4 * (I.d + 1) * I.O.work ≤ 2 ^ I.l →
+            have B := (2 ^ I.l + I.O.evalCircuit.fst) ^ e;
+            (E I).size ≤ B ∧
+              (I.O.Correct → (E I).encoding.Correct I.P.program) ∧
+                ∀ (S : ℕ) (ε : ℝ),
+                  Cryptography.Pseudorandom (law I.G.run) (S + B) ε →
+                    I.O.Hides (S + B) ε → (E I).encoding.HidesPath I.P.program S (↑B * ε)
+'PathHiding.simulation_from_siblings' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.SimulationFromSiblings : Prop :=
+∀ (State Out : Type) [inst : Zero State] [inst_1 : Zero Out] (P : PathHiding.TreeProgram State Out) (d : ℕ)
+  (E : PathHiding.Encoding (PathHiding.Punctured State Out d) Out d),
+  (E.Correct (P.punctured d) →
+      ∀ (a : State) (ρ : Cryptography.Str E.coins) (z : Cryptography.Str d),
+        E.read (E.enc (PathHiding.whole a) ρ) z = P.value a z) ∧
+    ∀ (S : ℕ) (ε : ℝ),
+      E.HidesPath (P.punctured d) S ε →
+        ∀ (a : State) (z : Cryptography.Str d),
+          Cryptography.Indist S ε (law (E.enc (PathHiding.whole a)))
+            (law (E.enc (PathHiding.dummy z (P.coPath a z) (P.value a z))))
+'PathHiding.obfuscation_from_path_hiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.ObfuscationFromPathHiding : Prop :=
+∃ P root,
+  (Complexity.PolyTime fun p => P p.1 p.2) ∧
+    (Cryptography.Efficient fun p => root p.1 p.2) ∧
+      (∀ (t s : ℕ), Complexity.HasCirc (root t s) 0) ∧
+        (∀ (t s : ℕ) (c : PathHiding.Description t s), (P t s).program.value (root t s c) = c.run) ∧
+          ∀ (t s : ℕ) (E : PathHiding.Encoding (Cryptography.Str (P t s).stateLength) (Cryptography.Str s) t) (S : ℕ)
+            (ε : ℝ),
+            E.HidesPath (P t s).program S ε →
+              ∀ (c c' : PathHiding.Description t s),
+                c.run = c'.run →
+                  Cryptography.Indist S (2 ^ t * ε) (law (E.enc (root t s c))) (law (E.enc (root t s c')))
+'PathHiding.encapsulation_is_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.EncapsulationIsCorrect : Prop :=
+∀ (N : ℕ) (K : PathHiding.Scheme N),
+  K.PartsAreCorrect →
+    (K.keyGen.pr fun k => ∃ x, K.decapsulate k.2 (K.encapsulate k.1 x).1 ≠ (K.encapsulate k.1 x).2) ≤ 1 / 2 ^ N
+'PathHiding.encapsulation_is_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.EncapsulationIsSecure : Prop :=
+∃ e,
+  ∀ (N B : ℕ) (K : PathHiding.Scheme N),
+    K.PartsHaveSize B →
+      K.PartsAreCorrect →
+        have C := (N + B + 2) ^ e;
+        ∀ (S : ℕ) (ε : ℝ),
+          K.PartsAreSecure (S + C) ε →
+            Cryptography.Indist S (↑C * (ε + 1 / 2 ^ N)) (K.view fun pk => law (K.encapsulate pk))
+              (K.view fun x => unif (PathHiding.Blocks N × PathHiding.SessionKey N))
+'PathHiding.encryption_is_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.EncryptionIsSecure : Prop :=
+∃ e,
+  ∀ (N B : ℕ) (K : PathHiding.Scheme N),
+    K.PartsHaveSize B →
+      K.PartsAreCorrect →
+        have C := (N + B + 2) ^ e;
+        K.encryption.CorrectForMostKeys (1 / 2 ^ N) ∧
+          ∀ (S : ℕ) (ε : ℝ), K.PartsAreSecure ((S + 1) * C) ε → K.encryption.CCA S (↑C * (ε + (↑S + 1) / 2 ^ N))
+'PathHiding.scheme_from_obfuscator' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.SchemeFromObfuscator : Prop :=
+∃ e K,
+  (Cryptography.Samplable fun I => (K I).encryption.gen) ∧
+    (Cryptography.PPT fun I => Function.uncurry (K I).encryption.enc) ∧
+      (Cryptography.Efficient fun I => Function.uncurry (K I).encryption.dec) ∧
+        ∀ (I : PathHiding.Primitives),
+          (I.l + I.N + I.G.fst + 2) ^ e ≤ I.s →
+            I.s * I.O.work ≤ 2 ^ I.l →
+              have B := (2 ^ I.l + I.O.evalCircuit.fst) ^ e;
+              (K I).PartsHaveSize B ∧
+                (I.O.Correct → (K I).PartsAreCorrect) ∧
+                  ∀ (S : ℕ) (ε : ℝ),
+                    Cryptography.Pseudorandom (law I.G.run) (S + B) ε →
+                      I.O.Hides (S + B) ε → (K I).PartsAreSecure S (↑B * ε)
+'PathHiding.descriptions_are_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.DescriptionsAreCircuits : Prop :=
+∀ (l s : ℕ),
+  0 < l →
+    (∀ (f : Cryptography.Str l → Cryptography.Str s), Complexity.HasCirc f s → ∃ c, c.run = f) ∧
+      ∀ (c : PathHiding.Description l s), Complexity.HasCirc c.run ((l + s + s) ^ 2)
+'PathHiding.any_power_above_one_is_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.AnyPowerAboveOneIsFree : Prop :=
+∀ γ > 1, PathHiding.ObfuscatorWithWork (fun x T => T ^ γ) Cryptography.Polynomially
+'PathHiding.hypotheses_follow_from_obfuscation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.HypothesesFollowFromObfuscation : Prop :=
+Cryptography.PerfectObfuscationExists Cryptography.Polynomially →
+  PathHiding.LogInputObfuscationExists Cryptography.Polynomially ∧
+    PathHiding.SXiOExists Cryptography.Polynomially ∧
+      PathHiding.CompressingObfuscatorExists Cryptography.Polynomially ∧
+        (∀ γ > 0, PathHiding.ObfuscatorWithWork (fun x T => T ^ γ) Cryptography.Polynomially) ∧
+          (Cryptography.OneWayFunctionExists Cryptography.Polynomially →
+            PathHiding.FunctionalEncryptionExists Cryptography.Polynomially)
+'PathHiding.subexponential_hypothesis_follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.SubexponentialHypothesisFollows : Prop :=
+Cryptography.PerfectObfuscationExists Cryptography.Subexponentially →
+  PathHiding.CompressingObfuscatorExists Cryptography.Subexponentially
+'PathHiding.machine_sxio_from_obfuscation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PathHiding.MachineSXiOFromObfuscation : Prop :=
+Cryptography.PerfectObfuscationExists Cryptography.Polynomially → PathHiding.MachineSXiOExists Cryptography.Polynomially

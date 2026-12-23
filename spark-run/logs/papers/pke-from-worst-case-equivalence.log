@@ -1,0 +1,185 @@
+# 2026-12-23T01:58:49Z  check.py pke-from-worst-case-equivalence  JOBS=4
+OK Shared.Algebra.Groups.Actions 4s
+OK Shared.Complexity.PermGroups.LocalSearch 4s
+OK Shared.Algebra.Groups.Permutations 5s
+OK WorstCaseEquivalence.Definitions 5s
+OK Shared.Algebra.Groups.Pointwise 5s
+OK Shared.Algebra.Groups.Sign 5s
+OK Shared.Algebra.Groups.PermCounting 6s
+OK Shared.Algebra.Groups.Index 5s
+OK Shared.Complexity.PermGroups.Defs 4s
+OK WorstCaseEquivalence.Background.PolyTime 4s
+OK WorstCaseEquivalence.Background.IntegerMatrices 4s
+OK Shared.Algebra.Groups.Primitive 6s
+OK WorstCaseEquivalence.Background.Actions 4s
+OK WorstCaseEquivalence.Background.PrimeField 4s
+OK Shared.Complexity.PermGroups.Orbits 5s
+OK Shared.Algebra.Groups.Alternating 5s
+OK WorstCaseEquivalence.Background.RationalMatrices 4s
+OK WorstCaseEquivalence.Lattice.GroupAlgebra 5s
+OK Shared.Complexity.PermGroups.Cosets 6s
+OK WorstCaseEquivalence.Background.Traces 4s
+OK WorstCaseEquivalence.Lattice.Notions 4s
+OK Shared.Quantum.Definitions.PublicKey 4s
+OK Shared.Complexity.PermGroups.Transversals 4s
+OK Shared.Complexity.PermGroups.Canonical 5s
+OK WorstCaseEquivalence.QuantumDefinitions 4s
+OK WorstCaseEquivalence.Lattice.Center 6s
+OK WorstCaseEquivalence.Scheme.Lossy 4s
+OK Shared.Complexity.PermGroups.Coding 4s
+OK WorstCaseEquivalence.Statements 3s
+OK WorstCaseEquivalence.Background.Queries 3s
+OK WorstCaseEquivalence.Scheme.Correctness 4s
+OK WorstCaseEquivalence.Sensitivity.Blur 6s
+OK Shared.Complexity.PermGroups.Action 6s
+OK WorstCaseEquivalence.Sensitivity.Stripes 5s
+OK Shared.Quantum.Interactive.Runs 5s
+OK Shared.Complexity.PermGroups.SimsFilter 5s
+OK WorstCaseEquivalence.Sensitivity.Hybrid 5s
+OK Shared.Complexity.PermGroups.SchreierSims 4s
+OK WorstCaseEquivalence.Sensitivity.Flat 5s
+OK WorstCaseEquivalence.Scheme.Hashing 12s
+OK Shared.Quantum.Interactive.Tests 4s
+OK Shared.Complexity.PermGroups.Rules 4s
+OK WorstCaseEquivalence.Background.UniformNumbers 3s
+OK WorstCaseEquivalence.Circuits.Model 3s
+OK WorstCaseEquivalence.Scheme.Efficiency 6s
+OK WorstCaseEquivalence.Lattice.ClassAverage 8s
+OK WorstCaseEquivalence.Solver.Isomorphisms 6s
+OK WorstCaseEquivalence.Background.Threshold 5s
+OK WorstCaseEquivalence.Background.SpanningSets 9s
+OK WorstCaseEquivalence.Scheme.Test 4s
+OK WorstCaseEquivalence.Background.Subspaces 5s
+OK WorstCaseEquivalence.Sensitivity.Form 4s
+OK WorstCaseEquivalence.Lattice.Components 8s
+OK Shared.Quantum.Interactive.Controlled 4s
+OK WorstCaseEquivalence.Circuits.TwoModels 5s
+OK WorstCaseEquivalence.Lattice.Reduction 5s
+OK WorstCaseEquivalence.Solver.Stabilizer 8s
+OK WorstCaseEquivalence.Sensitivity.NotInvariant 10s
+OK WorstCaseEquivalence.Lattice.Integrality 6s
+OK WorstCaseEquivalence.Scheme.Attackers 7s
+OK WorstCaseEquivalence.Background.FieldArithmetic 11s
+OK WorstCaseEquivalence.Lattice.Projection 6s
+OK WorstCaseEquivalence.Sensitivity.Probe 7s
+OK WorstCaseEquivalence.Lattice.RationalPart 6s
+OK WorstCaseEquivalence.Lattice.SmallPart 8s
+OK WorstCaseEquivalence.Lattice.DualLattice 6s
+OK WorstCaseEquivalence.Lattice.Pieces 9s
+OK WorstCaseEquivalence.Lattice.Coordinates 10s
+OK WorstCaseEquivalence.Solver.Search 7s
+OK WorstCaseEquivalence.Sensitivity.Rounding 6s
+OK WorstCaseEquivalence.Lattice.Planted 7s
+OK WorstCaseEquivalence.Lattice.Direction 9s
+OK WorstCaseEquivalence.Scheme.QuantumAttackers 5s
+OK WorstCaseEquivalence.Lattice.PeriodGenerators 10s
+OK WorstCaseEquivalence.Lattice.FindComponent 8s
+OK WorstCaseEquivalence.Lattice.Grid 8s
+OK WorstCaseEquivalence.Sensitivity.Measurement 8s
+OK WorstCaseEquivalence.Solver.Split 9s
+OK WorstCaseEquivalence.Solver.Rounds 5s
+OK WorstCaseEquivalence.Lattice.FewEquations 6s
+OK WorstCaseEquivalence.Scheme.FairCoins 5s
+OK WorstCaseEquivalence.Lattice.Cells 6s
+OK Shared.Complexity.PermGroups.SmallIndex 5s
+OK WorstCaseEquivalence.Scheme.StandardNotions 6s
+OK WorstCaseEquivalence.Circuits.Calculus 8s
+OK WorstCaseEquivalence.Solver.Round 7s
+OK Shared.Quantum.Circuits.Phases 6s
+OK WorstCaseEquivalence.Circuits.Regimes 5s
+OK Shared.Quantum.Circuits.ChosenCiphertexts 6s
+OK WorstCaseEquivalence.Circuits.Solver 6s
+OK WorstCaseEquivalence.Solver.Machine 6s
+OK WorstCaseEquivalence.Sanity 7s
+OK WorstCaseEquivalence.Solver.Headline 5s
+OK WorstCaseEquivalence.Circuits.Counting 9s
+OK WorstCaseEquivalence.Main 6s
+OK WorstCaseEquivalence.QuantumSanity 17s
+built 282 of 282 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Probability.Definitions 5s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Quantum.Definitions.States 5s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Algebra.Codes.Defs 5s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Complexity.Definitions.Classes 5s
+OK Shared.Quantum.Definitions.Adversaries 5s
+OK Shared.Complexity.Definitions.Netlist 6s
+OK Shared.Cryptography.Definitions.Encryption 5s
+OK Shared.Complexity.Definitions.Promise 5s
+OK Shared.LinearAlgebra.Definitions.Growth 4s
+OK Shared.Cryptography.Definitions.Encodings 5s
+OK Shared.Cryptography.Definitions.Obfuscation 5s
+OK Shared.Quantum.Definitions.Efficient 5s
+OK WorstCaseEquivalence.Definitions 4s
+OK Shared.Quantum.Definitions.PublicKey 4s
+OK WorstCaseEquivalence.QuantumDefinitions 4s
+OK WorstCaseEquivalence.Statements 4s
+built 27 of 27 modules
+TRUSTED 3 files, 372 lines
+LIBRARY 24 files, 2001 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS WorstCaseEquivalence.scheme_is_correct : WorstCaseEquivalence.SchemeIsCorrect (143 declarations replayed)
+PASS WorstCaseEquivalence.scheme_is_efficient : WorstCaseEquivalence.SchemeIsEfficient (1271 declarations replayed)
+PASS WorstCaseEquivalence.headline : WorstCaseEquivalence.Headline (2258 declarations replayed)
+PASS WorstCaseEquivalence.main_theorem : WorstCaseEquivalence.MainTheorem (473 declarations replayed)
+PASS WorstCaseEquivalence.quantum_theorem : WorstCaseEquivalence.QuantumTheorem (342 declarations replayed)
+PASS WorstCaseEquivalence.huge_characteristic : WorstCaseEquivalence.HugeCharacteristic (122 declarations replayed)
+PASS WorstCaseEquivalence.polynomial_characteristic : WorstCaseEquivalence.PolynomialCharacteristic (43 declarations replayed)
+PASS WorstCaseEquivalence.solver_circuit : WorstCaseEquivalence.SolverCircuit (5 declarations replayed)
+PASS WorstCaseEquivalence.solver_size : WorstCaseEquivalence.SolverSize (11 declarations replayed)
+PASS WorstCaseEquivalence.solver_machine : WorstCaseEquivalence.SolverMachine (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Behavior.test_uniform [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Behavior.test_lossy [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.IsComponent.trace_proportional [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.IsComponent.tight_frame [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.IsComponent.meetsEveryPiece [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_directions [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_component [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_coordinates [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_period_generators [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Stripes.Suit.isLossy [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Stripes.sensitivity_smul [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Grid.ShortPeriods.slope_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.sensitivity_not_invariant [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_measurement [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_split [47 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_small_pair [60 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.search_eq [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Babai.matches_features [41 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_informative [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.solveBy_correct [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_solver_circuit [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.string_isomorphism_by_brute_force (12 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_isEquivalence_iff (4 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_ofGenerator_eq (1 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_givenField_equiv (4 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_codeLength_le (3 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.GivenField.len_le (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_inRange_polylog (4 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_inRange_linear (1 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_not_hard (3 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.hard_of_small (20 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_not_secure (4 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.QuantumAttacker.success_mem [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.randomizedTimeIn_zero_iff (1 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.QuantumHard.hard (2 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_not_quantumSecure (12 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Secure.cpa (0 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.Attacker.exists_of_efficient (2 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.exists_attacker_withoutErrors [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.quantumHard_of_small (5 declarations replayed)
+PROOF-ONLY WorstCaseEquivalence.QuantumSecure.indist (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 257db02a0e36472f passed

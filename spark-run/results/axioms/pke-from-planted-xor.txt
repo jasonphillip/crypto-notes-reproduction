@@ -1,0 +1,174 @@
+# lean exit status 0
+# theorems asked: 16
+'PlantedXor.gives_encryption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.GivesEncryption : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ α,
+        0 < α ∧
+          ∃ J t r secret,
+            PlantedXor.Runs t r secret ∧
+              ∀ (k : ℕ → ℕ),
+                (∀ᶠ (M : ℕ) in Filter.atTop, ↑(k M) ≤ ↑M ^ α) →
+                  (Cryptography.Polynomially fun M => PlantedXor.SearchHard ⌊↑M ^ δ⌋₊ M (k M)) →
+                    Cryptography.Polynomially fun n => (PlantedXor.scheme n (r n) (secret n)).CPA
+'PlantedXor.shift_has_low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.ShiftHasLowDegree : Prop :=
+∀ (p k : ℕ),
+  PlantedXor.NearlyPolynomial (PlantedXor.shiftMatrix p) (PlantedXor.derivativeMatrix p) k
+    (2 * Real.exp (-↑k ^ 2 / (2 * ↑p)))
+'PlantedXor.shift_on_hundred_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.ShiftOnHundredBits : Prop :=
+PlantedXor.NearlyPolynomial (PlantedXor.shiftMatrix 100) (PlantedXor.derivativeMatrix 100) 20 (4 / 100) ∧
+  Nat.card { I // I.card ≤ 20 } * 10 ^ 9 < 2 ^ 100
+'PlantedXor.lookup_has_low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.LookupHasLowDegree : Prop :=
+∀ (p h b k m : ℕ),
+  p = h * b →
+    h ≤ 2 ^ b →
+      ∃ Φ,
+        ∀ (f : Cryptography.Str p → PlantedXor.Square m),
+          PlantedXor.NearlyPolynomial (fun π => Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (f π) 1) (Φ f) (2 * k)
+            (4 ^ (b + 1) * Real.exp (-↑k ^ 2 / (2 * ↑p)))
+'PlantedXor.never_errs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.NeverErrs : Prop :=
+∀ (n J t r : ℕ), t ≤ J → (4 * t + 2) * r < n → (PlantedXor.scheme n r (Cryptography.fixedWeight J t)).Correct 0
+'PlantedXor.runs_in_polynomial_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.RunsInPolynomialTime : Prop :=
+∀ (J t r : ℕ → ℕ),
+  Complexity.PolyTime J →
+    Complexity.PolyTime t →
+      Complexity.PolyTime r →
+        (∀ (n : ℕ), t n ≤ J n) → (∀ n > 0, (4 * t n + 2) * r n < n) → ∃ secret, PlantedXor.Runs t r secret
+'PlantedXor.concrete_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.ConcreteSecurity : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ γ C,
+        0 < γ ∧
+          γ < δ / 34 ∧
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ (J t r S : ℕ),
+                PlantedXor.InRange δ γ n J t r →
+                  n ^ C < S →
+                    ↑S ≤ 2 ^ ↑n ^ (γ / 2) →
+                      (∀ (w : ℕ),
+                          ↑n ^ (γ / 2) ≤ 2 ^ w →
+                            2 ^ w ≤ ↑n ^ (δ / 2) →
+                              ∃ t' ≤ t, PlantedXor.DecisionHard (2 ^ w) (PlantedXor.tableSize δ w) t' S (1 / ↑S)) →
+                        PlantedXor.LooksUniform n J t r (S - n ^ C) (↑n ^ C / ↑S)
+'PlantedXor.noise_is_nearly_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.NoiseIsNearlyUniform : Prop :=
+∀ (n r : ℕ),
+  Close (2 * 2 ^ r / 2 ^ n) (PlantedXor.noise n r) ((unif (PlantedXor.Square n)).cond fun x => Matrix.rank x ≤ r)
+'PlantedXor.polynomial_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.PolynomialSecurity : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ α γ A,
+        0 < α ∧
+          α < δ / 2 ∧
+            0 < γ ∧
+              γ < δ / 34 ∧
+                ∀ (k : ℕ),
+                  PlantedXor.AssumptionAt δ α (A * (k + 1)) →
+                    Cryptography.AtSize (fun x => x ^ k) fun n S ε =>
+                      ∀ (J t r : ℕ),
+                        PlantedXor.InRange δ γ n J t r → ↑n ^ (γ / 4) ≤ ↑t → PlantedXor.LooksUniform n J t r S ε
+'PlantedXor.uniform_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.UniformSecurity : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ α γ,
+        0 < α ∧
+          α < δ / 2 ∧
+            0 < γ ∧
+              γ < δ / 34 ∧
+                (PlantedXor.UniformAssumption δ α →
+                  ∀ (J t r : ℕ → ℕ),
+                    (∀ᶠ (n : ℕ) in Filter.atTop, PlantedXor.InRange δ γ n (J n) (t n) (r n) ∧ ↑n ^ (γ / 4) ≤ ↑(t n)) →
+                      (Cryptography.UniformlyIndistinguishable
+                          (fun n => PlantedXor.noisyRows n (J n) (J n + 1) (t n) (r n)) fun x =>
+                          unif
+                            ((Fin (J x) → Fin (J x + 1) → PlantedXor.Square x) ×
+                              (Fin (J x + 1) → PlantedXor.Square x))) ∧
+                        (∀ (μ : Complexity.F2),
+                            Cryptography.UniformlyIndistinguishable
+                              (fun n =>
+                                (PlantedXor.scheme n (r n) (Cryptography.fixedWeight (J n) (t n))).view fun x => μ)
+                              fun x =>
+                              unif
+                                ((Fin (J x + 1) → Fin (J x) → PlantedXor.Square x) ×
+                                  (Fin (J x + 1) → PlantedXor.Square x))) ∧
+                          ∀ (K : ℕ → ℕ),
+                            (∀ᶠ (n : ℕ) in Filter.atTop, J n ≤ K n ∧ K n ≤ n ^ 2) →
+                              Cryptography.UniformlyIndistinguishable (fun n => PlantedXor.minRank n (K n) (r n))
+                                fun x => unif ((Fin (K x) → PlantedXor.Square x) × PlantedXor.Square x))
+'PlantedXor.chosen_plaintext_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.ChosenPlaintextSecurity : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ α γ,
+        0 < α ∧
+          α < δ / 2 ∧
+            0 < γ ∧
+              γ < δ / 34 ∧
+                ∃ J t r secret,
+                  have E := fun n => PlantedXor.scheme n (r n) (secret n);
+                  PlantedXor.Runs t r secret ∧
+                    (∀ᶠ (n : ℕ) in Filter.atTop, PlantedXor.InRange δ γ n (J n) (t n) (r n)) ∧
+                      (PlantedXor.Assumption δ α → Cryptography.Polynomially fun n => (E n).CPA) ∧
+                        (PlantedXor.UniformAssumption δ α →
+                          (Cryptography.UniformlyIndistinguishable (fun n => (E n).view fun x => 0) fun n =>
+                              (E n).view fun x => 1) ∧
+                            ∀ (μ : Complexity.F2),
+                              Cryptography.UniformlyIndistinguishable (fun n => (E n).view fun x => μ) fun x =>
+                                unif
+                                  ((Fin (J x + 1) → Fin (J x) → PlantedXor.Square x) ×
+                                    (Fin (J x + 1) → PlantedXor.Square x)))
+'PlantedXor.chosen_ciphertext_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.ChosenCiphertextSecurity : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      ∃ α,
+        0 < α ∧
+          α < δ / 2 ∧
+            ∃ p s c E,
+              Cryptography.Encryption.IsEfficient E ∧
+                (∀ (n : ℕ), (E n).Correct 0) ∧
+                  (PlantedXor.Assumption δ α → Cryptography.Polynomially fun n => (E n).CCA) ∧
+                    (PlantedXor.UniformAssumption δ α → PlantedXor.UniformlyCCA E)
+'PlantedXor.search_to_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.SearchToDecision : Prop :=
+∃ C,
+  ∀ (L M t S k : ℕ),
+    2 ≤ M →
+      t ≤ M →
+        1 ≤ k →
+          PlantedXor.SearchHard L M t ((S + L * M) * (M * k) ^ C) (1 / (↑M * ↑k) ^ C) →
+            PlantedXor.DecisionHard L M t S (1 / ↑k)
+'PlantedXor.sufficient_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.SufficientConditions : Prop :=
+∀ (δ α : ℝ), 0 < α → α < δ / 2 → δ < 1 → PlantedXor.Suffice δ α
+'PlantedXor.christ_gunn_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.ChristGunnSuffices : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ < 1 →
+      (Cryptography.UniformlyIndistinguishable (fun M => PlantedXor.zeroSum ⌊2 * ↑M ^ δ⌋₊ M (Nat.clog 2 M)) fun x =>
+          unif (Matrix (Fin ⌊2 * ↑x ^ δ⌋₊) (Fin x) Complexity.F2)) →
+        ∃ p s c E, Cryptography.Encryption.IsEfficient E ∧ (∀ (n : ℕ), (E n).Correct 0) ∧ PlantedXor.UniformlyCCA E
+'PlantedXor.resists_linear_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PlantedXor.ResistsLinearTests : Prop :=
+∀ (L M t : ℕ),
+  t ≤ L →
+    t ≤ M →
+      ((unif (Matrix (Fin L) (Fin M) Complexity.F2)).pr fun H =>
+          ¬((Cryptography.fixedWeight M t).map fun x => H.mulVec x).SmallBias ((40 * ↑L / ↑M) ^ (↑t / 2))) ≤
+        2 / 2 ^ L

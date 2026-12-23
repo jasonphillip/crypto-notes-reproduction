@@ -1,0 +1,98 @@
+# lean exit status 0
+# theorems asked: 11
+'EvaluationWithoutOT.evaluation_without_key_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.EvaluationWithoutKeyAgreement : Prop :=
+∀ (R : ℕ → ℕ),
+  (∀ (κ : ℕ), 3 ≤ R κ) →
+    Filter.Tendsto R Filter.atTop Filter.atTop →
+      ∃ O,
+        (∀ (a b : ℕ) (f : Fin a → Fin b → ℕ),
+            EvaluationWithoutOT.NoEmbeddedOR f → ∃ P, EvaluationWithoutOT.SecurelyEvaluates O R P f) ∧
+          EvaluationWithoutOT.NoOT O ∧ EvaluationWithoutOT.NoKeyAgreement O
+'EvaluationWithoutOT.kushilevitz_is_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.KushilevitzIsIntermediate : Prop :=
+EvaluationWithoutOT.NoEmbeddedOR EvaluationWithoutOT.kushilevitz ∧
+  ∃ ε > 0,
+    ∀ (P : EvaluationWithoutOT.Protocol ℕ),
+      (∀ (x y : Fin 3),
+          ((P.outputs (Complexity.encode x) (Complexity.encode y)).pr fun x_1 =>
+              x_1 ≠ (EvaluationWithoutOT.kushilevitz x y, EvaluationWithoutOT.kushilevitz x y)) ≤
+            ε) →
+        ∃ D, ¬P.Hides EvaluationWithoutOT.kushilevitz D ε
+'EvaluationWithoutOT.gradual_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.GradualRelease : Prop :=
+∀ (r : ℕ → ℕ),
+  (∀ (κ : ℕ), 0 < r κ) →
+    (∀ᶠ (κ : ℕ) in Filter.atTop, r κ ≤ κ) →
+      Filter.Tendsto r Filter.atTop Filter.atTop →
+        ∃ O,
+          (∀ (a b : ℕ) (f : Fin a → Fin b → ℕ),
+              EvaluationWithoutOT.NoEmbeddedOR f →
+                ∃ P,
+                  EvaluationWithoutOT.SecurelyEvaluates O (fun κ => 2 * r κ + 1) P f ∧
+                    EvaluationWithoutOT.WithSecurity O (fun κ => κ ^ r κ) fun κ D ε => (P κ).Hides f D ε) ∧
+            EvaluationWithoutOT.NoOT O ∧ EvaluationWithoutOT.NoKeyAgreement O ∧ EvaluationWithoutOT.NoFairCoin O
+'EvaluationWithoutOT.fair_coin_without_ot' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.FairCoinWithoutOT : Prop :=
+∃ C,
+  ∀ (R L : ℕ → ℕ),
+    (∀ (κ : ℕ), 0 < R κ) →
+      Shared.PolyBounded R →
+        Filter.Tendsto L Filter.atTop Filter.atTop →
+          ∃ O, (EvaluationWithoutOT.HasCoinToss O R L fun κ => C * ↑(L κ) ^ 2 / ↑(R κ)) ∧ EvaluationWithoutOT.NoOT O
+'EvaluationWithoutOT.fair_coin_without_key_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.FairCoinWithoutKeyAgreement : Prop :=
+∃ C,
+  ∀ (R L : ℕ → ℕ),
+    (∀ (κ : ℕ), 0 < R κ) →
+      Shared.PolyBounded R →
+        Filter.Tendsto L Filter.atTop Filter.atTop →
+          ∃ O,
+            (EvaluationWithoutOT.HasCoinToss O R L fun κ => C * ↑(L κ) ^ 3 * Real.logb 2 ↑κ / ↑(R κ)) ∧
+              EvaluationWithoutOT.NoOT O ∧ EvaluationWithoutOT.NoKeyAgreement O
+'EvaluationWithoutOT.beats_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.BeatsSquareRoot : Prop :=
+∀ (R : ℕ → ℕ),
+  (∀ (κ : ℕ), 0 < R κ) →
+    Shared.PolyBounded R →
+      Filter.Tendsto R Filter.atTop Filter.atTop →
+        ∃ O,
+          (∃ P β,
+              EvaluationWithoutOT.IsExactCoinToss O R P ∧
+                EvaluationWithoutOT.BiasAtMost O P β ∧ β =o[Filter.atTop] fun κ => 1 / √↑(R κ)) ∧
+            EvaluationWithoutOT.NoOT O ∧
+              (Filter.Tendsto (fun κ => ↑(R κ) / Real.logb 2 ↑κ ^ 2) Filter.atTop Filter.atTop →
+                EvaluationWithoutOT.NoKeyAgreement O)
+'EvaluationWithoutOT.no_black_box_ot_from_optimal_coin' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.NoBlackBoxOTFromOptimalCoin : Prop :=
+∃ C,
+  ∀ (R : ℕ → ℕ),
+    (∀ (κ : ℕ), 0 < R κ) →
+      Shared.PolyBounded R →
+        (∃ O₁ O₂,
+            (∃ P,
+                EvaluationWithoutOT.IsExactCoinToss O₁ R P ∧
+                  EvaluationWithoutOT.BiasAtMost (EvaluationWithoutOT.join O₁ O₂) P fun κ => C / ↑(R κ)) ∧
+              ∀ (m : EvaluationWithoutOT.Model) (P : ℕ → EvaluationWithoutOT.Protocol Bool),
+                EvaluationWithoutOT.Protocol.IsEfficient m O₁ P →
+                  ¬EvaluationWithoutOT.IsOT m (EvaluationWithoutOT.join O₁ O₂) P) ∧
+          ∀ (m : EvaluationWithoutOT.Model), ¬EvaluationWithoutOT.BlackBoxOTFromCoin m R fun κ => C / ↑(R κ)
+'EvaluationWithoutOT.ot_relative_to_some_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.OTRelativeToSomeOracle : Prop :=
+∃ O,
+  ∀ (m : EvaluationWithoutOT.Model),
+    (∃ P, EvaluationWithoutOT.Protocol.IsEfficient m O P ∧ EvaluationWithoutOT.IsOT m O P) ∧
+      ∃ P, EvaluationWithoutOT.Protocol.IsEfficient m O P ∧ EvaluationWithoutOT.IsKeyAgreement m O P
+'EvaluationWithoutOT.fail_stop_cheaters_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.FailStopCheatersCount : Prop :=
+∀ (O : EvaluationWithoutOT.Oracle) (R : ℕ → ℕ) (P : ℕ → EvaluationWithoutOT.Protocol Bool),
+  EvaluationWithoutOT.NoFairCoin O →
+    EvaluationWithoutOT.IsCoinToss O R P → ¬EvaluationWithoutOT.BiasAtMost O P fun κ => 1 / (2000 * √↑(R κ))
+'EvaluationWithoutOT.three_rounds_give_ot' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.ThreeRoundsGiveOT : Prop :=
+∀ (O : EvaluationWithoutOT.Oracle) (P : ℕ → EvaluationWithoutOT.Protocol ℕ),
+  EvaluationWithoutOT.SecurelyEvaluates O (fun x => 3) P EvaluationWithoutOT.kushilevitz → ¬EvaluationWithoutOT.NoOT O
+'EvaluationWithoutOT.cleve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EvaluationWithoutOT.CleveBound : Prop :=
+∀ (O : EvaluationWithoutOT.Oracle) (R : ℕ → ℕ) (P : ℕ → EvaluationWithoutOT.Protocol Bool),
+  EvaluationWithoutOT.IsCoinToss O R P → ¬EvaluationWithoutOT.BiasAtMost O P fun κ => 1 / (16 * ↑(R κ))

@@ -1,0 +1,155 @@
+# lean exit status 0
+# theorems asked: 18
+'SixRounds.six_rounds_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.SixRoundsSuffice : Prop :=
+∃ σ,
+  SixRounds.Program.IsEfficient σ ∧
+    ∀ (p : SixRounds.Params),
+      SixRounds.Simulates (SixRounds.Program.simulator (σ p)) SixRounds.feistel
+        (Cryptography.randomOracle (Fin 6 × Cryptography.Str p.κ × Cryptography.Str p.n) (Cryptography.Str p.n)) p.q
+        (2 ^ 37 * p.q ^ 8) (2 ^ 39 * ↑p.q ^ 8 / 2 ^ p.n)
+'SixRounds.more_rounds_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.MoreRoundsSuffice : Prop :=
+∃ σ,
+  SixRounds.Program.IsEfficient σ ∧
+    ∀ (p : SixRounds.Params),
+      6 ≤ p.r →
+        SixRounds.Simulates (SixRounds.Program.simulator (σ p)) SixRounds.feistel
+          (Cryptography.randomOracle (Fin p.r × Cryptography.Str p.κ × Cryptography.Str p.n) (Cryptography.Str p.n)) p.q
+          (2 ^ 37 * p.q ^ 8) (2 ^ 39 * ↑p.q ^ 8 / 2 ^ p.n)
+'SixRounds.five_rounds_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.FiveRoundsFail : Prop :=
+∀ r ≤ 5,
+  ∀ (κ n : ℕ),
+    Cryptography.QueryAlg.AtMost (SixRounds.attack r κ n) 12 ∧
+      ∀
+        (S :
+          Cryptography.Simulator (Fin r × Cryptography.Str κ × Cryptography.Str n) (Cryptography.Str n)
+            (Cryptography.Str κ × Bool × Cryptography.Str n × Cryptography.Str n)
+            (Cryptography.Str n × Cryptography.Str n))
+        (qS : ℕ),
+        (∀ E ∈ (Cryptography.idealCipher (Cryptography.Str κ) (Cryptography.Str n × Cryptography.Str n)).support,
+            ∀ s ∈ S.init.support, S.queries E (SixRounds.attack r κ n) s ≤ qS) →
+          1 - 3 * (↑qS + 4) ^ 4 / 2 ^ n ≤
+            S.advantage SixRounds.feistel
+              (Cryptography.randomOracle (Fin r × Cryptography.Str κ × Cryptography.Str n) (Cryptography.Str n))
+              (Cryptography.idealCipher (Cryptography.Str κ) (Cryptography.Str n × Cryptography.Str n))
+              (SixRounds.attack r κ n)
+'SixRounds.six_is_the_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.SixIsTheMinimum : Prop :=
+∀ (κ : ℕ → ℕ), Complexity.PolyTime κ → ∀ (r : ℕ), SixRounds.MakesIdealCipher r κ ↔ 6 ≤ r
+'SixRounds.ten_rounds_in_any_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.TenRoundsInAnyGroup : Prop :=
+∀ (K W : Type) [inst : Finite K] [inst_1 : Finite W] [inst_2 : AddGroup W] (q t : ℕ),
+  3 ≤ t →
+    Cryptography.Indifferentiable SixRounds.feistel (Cryptography.randomOracle (Fin 10 × K × W) W)
+      (Cryptography.idealCipher K (W × W)) q ((12 * t + 1) * q) (SixRounds.tenRoundBound (Nat.card W) q t)
+'SixRounds.ten_rounds_in_quadratic_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.TenRoundsInQuadraticTime : Prop :=
+∃ M C,
+  ∀ (A : SixRounds.Alphabet) (q t : ℕ),
+    3 ≤ t →
+      ∀ time ≥ C * q ^ 2,
+        SixRounds.Simulates (M.simulator A 10 q ((12 * t + 1) * q) time) SixRounds.feistel
+          (Cryptography.randomOracle (Fin 10 × SixRounds.Shape.Data A SixRounds.Shape.key × A.Word) A.Word) q
+          ((12 * t + 1) * q) (SixRounds.tenRoundBound (Nat.card A.Word) q t)
+'SixRounds.ten_rounds_in_any_quasigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.TenRoundsInAnyQuasigroup : Prop :=
+∀ (K W : Type) [inst : Finite K] [inst_1 : Finite W] [inst_2 : Nonempty W] (op : Fin 10 × K × W → W → Equiv.Perm W),
+  (∀ (z : Fin 10 × K × W) (x : W), Function.Bijective fun y => (op z y) x) →
+    ∀ (q t : ℕ),
+      3 ≤ t →
+        Cryptography.Indifferentiable (SixRounds.quasiFeistel op) (Cryptography.randomOracle (Fin 10 × K × W) W)
+          (Cryptography.idealCipher K (W × W)) q ((12 * t + 1) * q) (SixRounds.tenRoundBound (Nat.card W) q t)
+'SixRounds.ten_rounds_efficiently' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.TenRoundsEfficiently : Prop :=
+∃ σ,
+  SixRounds.Program.IsEfficient σ ∧
+    ∀ (p : SixRounds.Params),
+      3 ≤ p.t →
+        SixRounds.Simulates (SixRounds.Program.simulator (σ p)) SixRounds.feistel
+          (Cryptography.randomOracle (Fin 10 × Cryptography.Str p.κ × Cryptography.Str p.n) (Cryptography.Str p.n)) p.q
+          ((12 * p.t + 1) * p.q) (SixRounds.tenRoundBound (2 ^ p.n) p.q p.t)
+'SixRounds.ten_rounds_reach_birthday_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.TenRoundsReachBirthdayBound : Prop :=
+∃ C σ,
+  SixRounds.Program.IsEfficient σ ∧
+    ∀ (p : SixRounds.Params),
+      1 ≤ p.n →
+        SixRounds.Simulates (SixRounds.Program.simulator (σ p)) SixRounds.feistel
+          (Cryptography.randomOracle (Fin 10 × Cryptography.Str p.κ × Cryptography.Str p.n) (Cryptography.Str p.n)) p.q
+          (C * p.n * p.q) (↑C * ↑p.n ^ 2 * ↑p.q ^ 2 / 2 ^ p.n)
+'SixRounds.blocks_of_256_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.BlocksOf256Bits : Prop :=
+∀ (κ : ℕ),
+  Cryptography.Indifferentiable SixRounds.feistel
+      (Cryptography.randomOracle (Fin 6 × Cryptography.Str κ × Cryptography.Str 128) (Cryptography.Str 128))
+      (Cryptography.idealCipher (Cryptography.Str κ) (Cryptography.Str 128 × Cryptography.Str 128)) (2 ^ 11) (2 ^ 125)
+      (1 / 2) ∧
+    Cryptography.Indifferentiable SixRounds.feistel
+      (Cryptography.randomOracle (Fin 10 × Cryptography.Str κ × Cryptography.Str 128) (Cryptography.Str 128))
+      (Cryptography.idealCipher (Cryptography.Str κ) (Cryptography.Str 128 × Cryptography.Str 128)) (2 ^ 55)
+      (97 * 2 ^ 55) (1 / 5)
+'SixRounds.no_larger_power_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.NoLargerPowerOfTwo : Prop :=
+(∀ (q : ℕ), 2 ^ 12 ≤ q → 1 / 2 < 2 ^ 39 * ↑q ^ 8 / 2 ^ 128) ∧
+  ∀ (q t : ℕ), 2 ^ 56 ≤ q → 3 ≤ t → 1 / 2 < SixRounds.tenRoundBound (2 ^ 128) q t
+'SixRounds.even_mansour_in_any_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.EvenMansourInAnyGroup : Prop :=
+∀ (K W : Type) [inst : Finite K] [Nonempty K] [inst_2 : Finite W] [inst_3 : AddGroup W] (γ : Fin 9 → K → W),
+  (∀ (i : Fin 9), i ≠ 0 → i ≠ 8 → Function.Injective (γ i)) →
+    ∀ (q t : ℕ),
+      3 ≤ t →
+        Cryptography.Indifferentiable (SixRounds.evenMansour γ) (Cryptography.idealCipher (Fin 8) W)
+          (Cryptography.idealCipher K W) q ((18 * t + 2) * q) (SixRounds.evenMansourBound (Nat.card W) q t)
+'SixRounds.even_mansour_in_quadratic_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.EvenMansourInQuadraticTime : Prop :=
+∃ M C,
+  ∀ (A : SixRounds.Alphabet),
+    (∀ (i : Fin 9), i ≠ 0 → i ≠ 8 → ∀ (k : A.Key), A.keyOf (↑i) (A.roundKey (↑i) k) = k) →
+      ∀ (q t : ℕ),
+        3 ≤ t →
+          ∀ time ≥ C * q ^ 2,
+            SixRounds.Simulates (M.simulator A 8 q ((18 * t + 2) * q) time)
+              (SixRounds.evenMansour fun i => A.roundKey ↑i) (Cryptography.idealCipher (Fin 8) A.Word) q
+              ((18 * t + 2) * q) (SixRounds.evenMansourBound (Nat.card A.Word) q t)
+'SixRounds.even_mansour_efficiently' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.EvenMansourEfficiently : Prop :=
+∃ σ,
+  SixRounds.Program.IsEfficient σ ∧
+    ∀ (p : SixRounds.Params),
+      3 ≤ p.t →
+        SixRounds.Simulates (SixRounds.Program.simulator (σ p)) (SixRounds.evenMansour fun x k => k)
+          (Cryptography.idealCipher (Fin 8) (Cryptography.Str p.n)) p.q ((18 * p.t + 2) * p.q)
+          (SixRounds.evenMansourBound (2 ^ p.n) p.q p.t)
+'SixRounds.even_mansour_reaches_birthday_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.EvenMansourReachesBirthdayBound : Prop :=
+∃ C σ,
+  SixRounds.Program.IsEfficient σ ∧
+    ∀ (p : SixRounds.Params),
+      1 ≤ p.n →
+        SixRounds.Simulates (SixRounds.Program.simulator (σ p)) (SixRounds.evenMansour fun x k => k)
+          (Cryptography.idealCipher (Fin 8) (Cryptography.Str p.n)) p.q (C * p.n * p.q)
+          (↑C * ↑p.n ^ 2 * ↑p.q ^ 2 / 2 ^ p.n)
+'SixRounds.choice_of_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.ChoiceOfT : Prop :=
+∀ bound ∈ [SixRounds.tenRoundBound, SixRounds.evenMansourBound],
+  (∃ C, ∀ (N q : ℕ), 2 ≤ N → min 1 (bound N q (max 3 ⌈Real.logb 2 ↑N⌉₊)) ≤ C * Real.logb 2 ↑N ^ 2 * ↑q ^ 2 / ↑N) ∧
+    ∀ (δ : ℝ),
+      0 < δ → ∃ C, ∀ (N q : ℕ), 1 ≤ N → ↑q ≤ ↑N ^ (1 / 2 - δ) → bound N q (max 3 ⌈1 / (2 * δ)⌉₊) ≤ C * ↑q ^ 2 / ↑N
+'SixRounds.adding_feistel_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.AddingFeistelRounds : Prop :=
+∀ (K W : Type) [inst : Finite K] [inst_1 : Finite W] [inst_2 : AddGroup W] (r r' q qS : ℕ) (ε : ℝ),
+  r ≤ r' →
+    Cryptography.Indifferentiable SixRounds.feistel (Cryptography.randomOracle (Fin r × K × W) W)
+        (Cryptography.idealCipher K (W × W)) q qS ε →
+      Cryptography.Indifferentiable SixRounds.feistel (Cryptography.randomOracle (Fin r' × K × W) W)
+        (Cryptography.idealCipher K (W × W)) q qS ε
+'SixRounds.adding_evenMansour_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SixRounds.AddingEvenMansourRounds : Prop :=
+∀ (K W : Type) [inst : Finite K] [inst_1 : Finite W] [inst_2 : AddGroup W] (γ : ℕ → K → W) (r r' q qS : ℕ) (ε : ℝ),
+  r ≤ r' →
+    Cryptography.Indifferentiable (SixRounds.evenMansour fun i => γ ↑i) (Cryptography.idealCipher (Fin r) W)
+        (Cryptography.idealCipher K W) q qS ε →
+      Cryptography.Indifferentiable (SixRounds.evenMansour fun i => γ ↑i) (Cryptography.idealCipher (Fin r') W)
+        (Cryptography.idealCipher K W) q qS ε

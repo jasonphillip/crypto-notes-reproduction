@@ -1,0 +1,163 @@
+# 2026-12-23T01:55:35Z  check.py short-collisions-stb-bound  JOBS=4
+OK ShortCollisions.Definitions 3s
+OK ShortCollisions.Attack.Tries 4s
+OK ShortCollisions.Runs.Strategy 4s
+OK ShortCollisions.Runs.Counting 4s
+OK ShortCollisions.Statements 4s
+OK ShortCollisions.Runs.Tails 3s
+OK ShortCollisions.Deletion.MergeTrees 3s
+OK ShortCollisions.Runs.Model 4s
+OK ShortCollisions.Deletion.Greedy 4s
+OK ShortCollisions.Selection.Holes 4s
+OK ShortCollisions.Selection.Evidence 5s
+OK ShortCollisions.Runs.Subsets 3s
+OK ShortCollisions.Runs.Exploration 7s
+OK ShortCollisions.Attack.NearlyUniform 5s
+OK ShortCollisions.Selection.Covering 5s
+OK ShortCollisions.Runs.Offline 4s
+OK ShortCollisions.Attack.DisjointChains 4s
+OK ShortCollisions.ShortMessages.Parlays 6s
+OK ShortCollisions.Runs.Advice 4s
+OK ShortCollisions.Attack.Chains 6s
+OK ShortCollisions.Selection.Selectors 5s
+OK ShortCollisions.Runs.Finder 4s
+OK ShortCollisions.Planting.Simulation 5s
+OK ShortCollisions.Attack.Knowing 5s
+OK ShortCollisions.Selection.Table 5s
+OK ShortCollisions.Planting.Guides 3s
+OK ShortCollisions.MerkleDamgard.Graph 4s
+OK ShortCollisions.Selection.Gambling 3s
+OK ShortCollisions.Planting.Selector 5s
+OK ShortCollisions.Deletion.Narrow 5s
+OK ShortCollisions.Selection.Conversation 5s
+OK ShortCollisions.MerkleDamgard.Typical 4s
+OK ShortCollisions.Sponge.Trees 5s
+OK ShortCollisions.MerkleDamgard.TwoWalks 3s
+OK ShortCollisions.Sponge.Families 4s
+OK ShortCollisions.Selection.OneHole 6s
+OK ShortCollisions.ShortMessages.Predictions 3s
+OK ShortCollisions.Deletion.Stems 6s
+OK ShortCollisions.ShortMessages.Funnels 4s
+OK ShortCollisions.Planting.Critical 4s
+OK ShortCollisions.Selection.Tilting 5s
+OK ShortCollisions.Deletion.Reordering 5s
+OK ShortCollisions.Sponge.Roots 4s
+OK ShortCollisions.Deletion.Accepted 3s
+OK ShortCollisions.MerkleDamgard.Online 6s
+OK ShortCollisions.Selection.Compression 7s
+OK ShortCollisions.Deletion.Crowding 4s
+OK ShortCollisions.ShortMessages.Meetings 7s
+OK ShortCollisions.Planting.Lemma 6s
+OK ShortCollisions.Sponge.Seen 4s
+OK ShortCollisions.ShortMessages.Colouring 6s
+OK ShortCollisions.Deletion.Branching 5s
+OK ShortCollisions.Deletion.Excursions 4s
+OK ShortCollisions.Selection.Levels 7s
+OK ShortCollisions.ShortMessages.HittingSets 5s
+OK ShortCollisions.ShortMessages.Branching 5s
+OK ShortCollisions.Deletion.NoFunnels 4s
+OK ShortCollisions.MerkleDamgard.ShortBlocks 4s
+OK ShortCollisions.MerkleDamgard.Sharing 6s
+OK ShortCollisions.Selection.Permutation 5s
+OK ShortCollisions.Sponge.Critical 6s
+OK ShortCollisions.Selection.Assembly 6s
+OK ShortCollisions.MerkleDamgard.CriticalEdges 9s
+OK ShortCollisions.MerkleDamgard.Closing 6s
+OK ShortCollisions.ShortMessages.Stages 7s
+OK ShortCollisions.Deletion.Budget 5s
+OK ShortCollisions.Sponge.FewRoots 8s
+OK ShortCollisions.MerkleDamgard.Reduction 7s
+OK ShortCollisions.Selection.Lemma 5s
+OK ShortCollisions.Inversion.Targets 5s
+OK ShortCollisions.Selection.Functions 5s
+OK ShortCollisions.ShortMessages.Parameters 12s
+OK ShortCollisions.Deletion.Proposition 11s
+OK ShortCollisions.MerkleDamgard.FromTrees 11s
+OK ShortCollisions.MerkleDamgard.Accidents 5s
+OK ShortCollisions.Sponge.Bound 10s
+OK ShortCollisions.CubeRoot.Paths 5s
+OK ShortCollisions.Inversion.Online 7s
+OK ShortCollisions.Attack.StoredEnds 12s
+OK ShortCollisions.Attack.SpongeCollisions 6s
+OK ShortCollisions.ShortMessages.Ancestors 6s
+OK ShortCollisions.CubeRoot.Theorem 11s
+OK ShortCollisions.Selection.Game 7s
+OK ShortCollisions.MerkleDamgard.Theorem 7s
+OK ShortCollisions.Sponge.Theorems 7s
+OK ShortCollisions.Attack.Sponge 7s
+OK ShortCollisions.Attack.Inversion 7s
+OK ShortCollisions.CubeRoot.Cases 7s
+OK ShortCollisions.ShortMessages.Theorem 6s
+OK ShortCollisions.Attack.MerkleDamgard 7s
+OK ShortCollisions.Attack.Selection 6s
+OK ShortCollisions.Inversion.Theorem 7s
+OK ShortCollisions.Main 4s
+OK ShortCollisions.Sanity 14s
+built 131 of 131 modules
+OK Shared.Probability.Definitions 6s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK ShortCollisions.Definitions 3s
+OK ShortCollisions.Statements 3s
+built 4 of 4 modules
+TRUSTED 2 files, 234 lines
+LIBRARY 2 files, 287 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS ShortCollisions.selection_lemma : ShortCollisions.SelectionLemma (587 declarations replayed)
+PASS ShortCollisions.simple_selectors_match : ShortCollisions.SimpleSelectorsMatch (83 declarations replayed)
+PASS ShortCollisions.main_bound : ShortCollisions.MainBound (396 declarations replayed)
+PASS ShortCollisions.short_message_bound : ShortCollisions.ShortMessageBound (255 declarations replayed)
+PASS ShortCollisions.cube_root_bound : ShortCollisions.CubeRootBound (326 declarations replayed)
+PASS ShortCollisions.conjecture_above_square_root : ShortCollisions.ConjectureAboveSquareRoot (5 declarations replayed)
+PASS ShortCollisions.conjecture_for_short_messages : ShortCollisions.ConjectureForShortMessages (2 declarations replayed)
+PASS ShortCollisions.conjecture_above_cube_root : ShortCollisions.ConjectureAboveCubeRoot (7 declarations replayed)
+PASS ShortCollisions.conjecture_almost_above_cube_root : ShortCollisions.ConjectureAlmostAboveCubeRoot (2 declarations replayed)
+PASS ShortCollisions.attack_matches : ShortCollisions.AttackMatches (114 declarations replayed)
+PASS ShortCollisions.sponge_two_blocks : ShortCollisions.SpongeTwoBlocks (294 declarations replayed)
+PASS ShortCollisions.sponge_bound : ShortCollisions.SpongeBound (3 declarations replayed)
+PASS ShortCollisions.sponge_conjecture_cases : ShortCollisions.SpongeConjectureCases (3 declarations replayed)
+PASS ShortCollisions.sponge_attack_matches : ShortCollisions.SpongeAttackMatches (77 declarations replayed)
+PASS ShortCollisions.inversion_bound : ShortCollisions.InversionBound (39 declarations replayed)
+PASS ShortCollisions.inversion_attacks_match : ShortCollisions.InversionAttacksMatch (39 declarations replayed)
+PROOF-ONLY ShortCollisions.Game.ex_success_le_advantage (0 declarations replayed)
+PROOF-ONLY ShortCollisions.guess_advice (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.exists_short_blocks [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Dense.change_of_measure [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.typically_trees [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.advantage_le_online [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.advantage_le_of_good_roots [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.GoodVertices.exists_critical [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Sponge.exists_critical [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.hardToSelect_function [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.hardToSelect_permutation [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Selection.Table.ex_mean_bobsGuess_le [25 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Selection.Table.le_ex_log_bobsGuess [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Selection.compression [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.pr_view_le [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.planting [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.Short.Regime.few_ancestors [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.Short.Stage.pr_no_hitting_set [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.advantage_le_of_narrow [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.MD.few_deletions [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Exploration.betting [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Deletion.Setting.few_exceptional [74 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Deletion.Setting.clean_light [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.one_message (2 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.different_lengths (1 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.fixed_salt (2 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.short_is_hard (4 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.long_is_easy (4 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.cube_root_is_hard (1 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.very_short_is_hard (5 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.two_blocks_are_hard (4 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.inverse_collision (1 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.forward_only (87 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.many_images_are_hard (1 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.table_lookup (2 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.full_replay (1 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.selection_range [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ShortCollisions.Sanity.runs_exist [20 declarations outside the trusted modules] (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 083e95d68ce259a3 passed

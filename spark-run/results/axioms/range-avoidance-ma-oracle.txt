@@ -1,0 +1,106 @@
+# lean exit status 0
+# theorems asked: 16
+'RangeAvoidance.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.MainTheorem : Prop :=
+∃ f, RangeAvoidance.SolvesAvoidance f ∧ RangeAvoidance.InFP RangeAvoidance.prMA f
+'RangeAvoidance.hard_language' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.HardLanguage : Prop :=
+∃ L ∈ RangeAvoidance.ELoose RangeAvoidance.prMA,
+  ∀ᶠ (m : ℕ) in Filter.atTop, ¬Complexity.InSize Complexity.GateSet.binary (Complexity.atLength L m) (2 ^ m / m)
+'RangeAvoidance.same_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.SamePower : Prop :=
+∀ (f : RangeAvoidance.Instance → List Complexity.F2),
+  RangeAvoidance.SolvesAvoidance f →
+    RangeAvoidance.PLoose RangeAvoidance.prMA ⊆ RangeAvoidance.PSatAnd f ∧
+      (RangeAvoidance.InFP RangeAvoidance.prMA f → RangeAvoidance.PSatAnd f = RangeAvoidance.PLoose RangeAvoidance.prMA)
+'RangeAvoidance.one_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.OneReduction : Prop :=
+RangeAvoidance.PSatAvoid = RangeAvoidance.PLoose RangeAvoidance.prMA
+'RangeAvoidance.without_coins' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.WithoutCoins : Prop :=
+(∃ f, RangeAvoidance.SolvesAvoidance f ∧ RangeAvoidance.InFPNP f) ↔
+  Complexity.PWith Complexity.NP = RangeAvoidance.PLoose RangeAvoidance.prMA
+'RangeAvoidance.complete_language' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.CompleteLanguage : Prop :=
+∃ L ∈ RangeAvoidance.PLoose RangeAvoidance.prMA, Complexity.HardFor (RangeAvoidance.PLoose RangeAvoidance.prMA) L
+'RangeAvoidance.relativizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.Relativizes : Prop :=
+∃ f,
+  (∀ (N : ℕ) (G : RangeAvoidance.Str N → RangeAvoidance.Str (N + 1)), RangeAvoidance.Misses G (f N G)) ∧
+    (RangeAvoidance.InFP RangeAvoidance.prMA fun G => f G.fst G.snd.run) ∧
+      ∀ (A : Complexity.Lang), RangeAvoidance.InFP (RangeAvoidance.prMAWith A) fun G => f G.fst (G.run A)
+'RangeAvoidance.one_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.OneMachine : Prop :=
+∃ f,
+  (∀ (N : ℕ) (G : RangeAvoidance.Str N → RangeAvoidance.Str (N + 1)), RangeAvoidance.Misses G (f N G)) ∧
+    ∃ M,
+      M.IsPolyTime ∧
+        ∀ (A : Complexity.Lang) (O : RangeAvoidance.OracleVerifier → Bool),
+          (RangeAvoidance.oracleCircuitProblem A).SolvedBy O →
+            ∀ (G : RangeAvoidance.OracleInstance), M.run O G = f G.fst (G.run A)
+'RangeAvoidance.hard_language_relativizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.HardLanguageRelativizes : Prop :=
+∀ (A : Complexity.Lang),
+  ∃ L ∈ RangeAvoidance.ELoose (RangeAvoidance.prMAWith A),
+    ∀ᶠ (m : ℕ) in Filter.atTop, ¬RangeAvoidance.InOracleSize A (Complexity.atLength L m) (2 ^ m / m)
+'RangeAvoidance.black_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.BlackBox : Prop :=
+∃ c,
+  ∀ (N : ℕ),
+    ∃ M,
+      M.AtMost (Complexity.poly c N) (Complexity.poly c N) (Complexity.poly c N) ∧
+        M.Short (Complexity.poly c N) ∧
+          ∀ (G : RangeAvoidance.Str N → RangeAvoidance.Str (N + 1)),
+            ∃ y ∉ Set.range G, ∀ (y' : RangeAvoidance.Str (N + 1)), M.MayOutput G y' ↔ y' = y
+'RangeAvoidance.borderline_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.BorderlineNeeded : Prop :=
+∀ (N B q k : ℕ),
+  2 ≤ q →
+    (7 * q ^ 2) ^ k ≤ 2 ^ N →
+      ∀ (M : Fin k → RangeAvoidance.BlackBoxAlgorithm (RangeAvoidance.Str N) (RangeAvoidance.Str B)),
+        (∀ (i : Fin k), (M i).AtMost q q q) →
+          ∃ G, ∀ (i : Fin k) (y : RangeAvoidance.Str B), (M i).SmartlyOutputs G y → y ∈ Set.range G
+'RangeAvoidance.no_smart_algorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.NoSmartAlgorithm : Prop :=
+∀ (c : ℕ),
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ (M : RangeAvoidance.BlackBoxAlgorithm (RangeAvoidance.Str N) (RangeAvoidance.Str (N + 1))),
+      M.AtMost (Complexity.poly c N) (Complexity.poly c N) (Complexity.poly c N) →
+        (∀ (G : RangeAvoidance.Str N → RangeAvoidance.Str (N + 1)) (y : RangeAvoidance.Str (N + 1)),
+            M.MayOutput G y → y ∉ Set.range G) →
+          ∃ G, ∀ (y : RangeAvoidance.Str (N + 1)), ¬M.SmartlyOutputs G y
+'RangeAvoidance.no_smart_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.NoSmartMachine : Prop :=
+∃ A,
+  ∀
+    (M :
+      Complexity.OracleAlgorithm RangeAvoidance.OracleInstance RangeAvoidance.OracleVerifier Bool (List Complexity.F2)),
+    M.IsPolyTime →
+      ∃ G,
+        ∀ (O : RangeAvoidance.OracleVerifier → Bool),
+          (RangeAvoidance.oracleCircuitProblem A).SolvedBy O →
+            RangeAvoidance.Misses (G.run A) (M.run O G) →
+              ∃ k < M.rounds G,
+                M.query G (M.answers O G k) ∉
+                  (RangeAvoidance.oracleCircuitProblem A).yes ∪ (RangeAvoidance.oracleCircuitProblem A).no
+'RangeAvoidance.oracle_against_smart_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.OracleAgainstSmartAccess : Prop :=
+∀ (j : ℕ),
+  ∃ A,
+    ∀ L ∈ RangeAvoidance.ESmart (RangeAvoidance.prMAWith A) fun m => Nat.log 2 (m ^ j),
+      ∃ c, ∀ᶠ (m : ℕ) in Filter.atTop, RangeAvoidance.InOracleSize A (Complexity.atLength L m) (c * m ^ (j + 3))
+'RangeAvoidance.smart_bound_does_not_relativize' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.SmartBoundDoesNotRelativize : Prop :=
+∃ A,
+  ∀ L ∈ RangeAvoidance.ESmart (RangeAvoidance.prMAWith A) fun x => 1,
+    ∃ c, ∀ᶠ (m : ℕ) in Filter.atTop, RangeAvoidance.InOracleSize A (Complexity.atLength L m) (c * m ^ 4)
+'RangeAvoidance.some_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RangeAvoidance.SomeSolution : Prop :=
+∃ Q ∈ RangeAvoidance.prMA,
+  ∃ M,
+    M.IsPolyTime ∧
+      ∀ (N : ℕ) (G : Complexity.Netlist (Fin N) (Fin (2 * N))),
+        2 ≤ N →
+          M.rounds ⟨N, G⟩ ≤ 6 * N ∧
+            ∀ (O : List Bool → Bool),
+              Complexity.PromiseProblem.SolvedBy Q O → RangeAvoidance.Misses G.run (M.run O ⟨N, G⟩)

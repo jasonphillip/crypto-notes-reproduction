@@ -1,0 +1,134 @@
+# lean exit status 0
+# theorems asked: 10
+'WorstCaseEquivalence.scheme_is_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.SchemeIsCorrect : Prop :=
+∀ (n : ℕ), Cryptography.Encryption.Correct (WorstCaseEquivalence.scheme n) 0
+'WorstCaseEquivalence.scheme_is_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.SchemeIsEfficient : Prop :=
+∃ E,
+  Cryptography.Encryption.IsEfficient E ∧
+    ∀ (n : ℕ),
+      Close (1 / 2 ^ n ^ 3) (E n).gen (WorstCaseEquivalence.scheme n).gen ∧
+        (∀ (pk : WorstCaseEquivalence.PublicKey n) (μ : Cryptography.Str n),
+            Close (1 / 2 ^ n ^ 3) ((E n).enc pk μ) ((WorstCaseEquivalence.scheme n).enc pk μ)) ∧
+          (E n).dec = (WorstCaseEquivalence.scheme n).dec ∧
+            Cryptography.Encryption.Correct (E n) 0 ∧
+              (∀ (A : WorstCaseEquivalence.Attacker n),
+                  |A.success (E n) - A.success (WorstCaseEquivalence.scheme n)| ≤ 2 / 2 ^ n ^ 3) ∧
+                ∀ (gates : Set Shared.Quantum.QGate) (A : WorstCaseEquivalence.QuantumAttacker gates n),
+                  (∀ g ∈ gates, Shared.Quantum.IsUnitary g.matrix) →
+                    Shared.Quantum.IsState A.start →
+                      |A.success (E n) - A.success (WorstCaseEquivalence.scheme n)| ≤ 2 / 2 ^ n ^ 3
+'WorstCaseEquivalence.headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.Headline : Prop :=
+WorstCaseEquivalence.Babai →
+  ∀ (A : (n : ℕ) → WorstCaseEquivalence.Attacker n),
+    (Cryptography.PPT fun n => (A n).choose) →
+      (Cryptography.PPT fun n => (A n).guess) →
+        ∀ (c : ℕ),
+          ∃ T solver,
+            Shared.QuasiPolyBounded T ∧
+              WorstCaseEquivalence.RandomizedTimeIn (fun x => T x.fst) solver ∧
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  1 / ↑n ^ c ≤ (A n).advantage →
+                    ∀ (K : WorstCaseEquivalence.GivenField),
+                      n ^ (34 * n) < K.q → WorstCaseEquivalence.SolvesEveryInstance fun I => solver ⟨n, ⟨K, I⟩⟩
+'WorstCaseEquivalence.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.MainTheorem : Prop :=
+WorstCaseEquivalence.Babai →
+  ∃ c₀ c₁,
+    0 < c₀ ∧
+      ∀ (a : ℕ),
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (K : WorstCaseEquivalence.GivenField) (s : ℝ),
+            WorstCaseEquivalence.InRange a c₁ n K s →
+              WorstCaseEquivalence.Hard K n s → WorstCaseEquivalence.Secure n (s / ↑c₀)
+'WorstCaseEquivalence.quantum_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.QuantumTheorem : Prop :=
+WorstCaseEquivalence.Babai →
+  ∃ c₀ c₁,
+    0 < c₀ ∧
+      ∀ (a : ℕ),
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (K : WorstCaseEquivalence.GivenField) (s : ℝ),
+            WorstCaseEquivalence.InRange a c₁ n K s →
+              ∀ (gates : Set Shared.Quantum.QGate) (advice : Shared.Quantum.Advice),
+                Shared.Quantum.toffoliHadamard ⊆ gates →
+                  (∀ g ∈ gates, Shared.Quantum.IsUnitary g.matrix) →
+                    WorstCaseEquivalence.QuantumHard gates advice K n s →
+                      WorstCaseEquivalence.QuantumSecure gates advice n (s / ↑c₀)
+'WorstCaseEquivalence.huge_characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.HugeCharacteristic : Prop :=
+WorstCaseEquivalence.Babai →
+  ∀ (a : ℕ) (K : ℕ → WorstCaseEquivalence.GivenField),
+    (∀ᶠ (n : ℕ) in Filter.atTop, n ^ (34 * n) < (K n).q ∧ Real.logb 2 ↑(Nat.card ↑(K n)) ≤ ↑n ^ a) →
+      (∀ (c : ℕ), ∀ᶠ (n : ℕ) in Filter.atTop, WorstCaseEquivalence.Hard (K n) n (Real.logb 2 ↑n ^ c)) →
+        (∀ (c : ℕ), ∀ᶠ (n : ℕ) in Filter.atTop, WorstCaseEquivalence.Secure n (Real.logb 2 ↑n ^ c)) ∧
+          (Cryptography.Polynomially fun n => Cryptography.Encryption.CPA (WorstCaseEquivalence.scheme n)) ∧
+            Cryptography.EncryptionExists Cryptography.Polynomially
+'WorstCaseEquivalence.polynomial_characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.PolynomialCharacteristic : Prop :=
+WorstCaseEquivalence.Babai →
+  ∀ (α : ℝ),
+    0 < α →
+      ∃ power β,
+        0 < β ∧
+          ∀ (a : ℕ),
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∀ (K : WorstCaseEquivalence.GivenField),
+                n ^ power ≤ K.q →
+                  Real.logb 2 ↑(Nat.card ↑K) ≤ ↑n ^ a →
+                    WorstCaseEquivalence.Hard K n (α * ↑n) → WorstCaseEquivalence.Secure n (β * ↑n)
+'WorstCaseEquivalence.solver_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.SolverCircuit : Prop :=
+WorstCaseEquivalence.Babai →
+  ∃ c₀ c₁,
+    0 < c₀ ∧
+      ∀ (a : ℕ),
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (K : WorstCaseEquivalence.GivenField) (s : ℝ),
+            WorstCaseEquivalence.InRange a c₁ n K s →
+              ¬WorstCaseEquivalence.Secure n (s / ↑c₀) →
+                ∃ solver,
+                  Cryptography.HasRandomCirc solver ⌊2 ^ (s - 1)⌋₊ ∧
+                    ∀ (I : WorstCaseEquivalence.TwoCodes (↑K) n) (generators : Fin (n ^ 2) → Equiv.Perm (Fin n)),
+                      1 - 1 / 2 ^ n ≤ (solver (I, generators)).pr (I.IsAnswer (Subgroup.closure (Set.range generators)))
+'WorstCaseEquivalence.solver_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.SolverSize : Prop :=
+WorstCaseEquivalence.Babai →
+  ∃ c,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (K : WorstCaseEquivalence.GivenField) (A : WorstCaseEquivalence.Attacker n) (S u : ℕ),
+        n < K.q →
+          u ≤ 2 ^ n →
+            A.HasSize S →
+              1 ≤ ↑u * A.advantage →
+                ∃ solver,
+                  Cryptography.HasRandomCirc solver
+                      (((S + 1) * u ^ c + WorstCaseEquivalence.searchSize n K.q) *
+                        (2 ^ Nat.log 2 n ^ c + Nat.log 2 (Nat.card ↑K)) ^ c) ∧
+                    ∀ (I : WorstCaseEquivalence.TwoCodes (↑K) n) (generators : Fin (n ^ 2) → Equiv.Perm (Fin n)),
+                      1 - 1 / 2 ^ n ≤ (solver (I, generators)).pr (I.IsAnswer (Subgroup.closure (Set.range generators)))
+'WorstCaseEquivalence.solver_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+def WorstCaseEquivalence.SolverMachine : Prop :=
+WorstCaseEquivalence.Babai →
+  ∃ T n₀,
+    Shared.QuasiPolyBounded T ∧
+      ∀ (A : (p : ℕ × List Bool) → WorstCaseEquivalence.Attacker p.1),
+        (Cryptography.PPT fun p => (A p).choose) →
+          (Cryptography.PPT fun p => (A p).guess) →
+            ∃ solver,
+              WorstCaseEquivalence.RandomizedTimeIn
+                  (fun x =>
+                    match x with
+                    | ⟨n, ⟨K, snd⟩⟩ => T n + WorstCaseEquivalence.searchSize n K.q)
+                  solver ∧
+                ∀ (n u : ℕ) (K : WorstCaseEquivalence.GivenField) (z : List Bool),
+                  n₀ ≤ n →
+                    n < K.q →
+                      u ≤ 2 ^ n →
+                        1 ≤ ↑u * (A (n, z)).advantage →
+                          ∀ (I : WorstCaseEquivalence.TwoCodes (↑K) n) (generators : List (Equiv.Perm (Fin n))),
+                            1 - 1 / 2 ^ n ≤
+                              (solver ⟨n, ⟨K, (I, generators, u, z)⟩⟩).pr
+                                (I.IsAnswer (Subgroup.closure {g | g ∈ generators}))

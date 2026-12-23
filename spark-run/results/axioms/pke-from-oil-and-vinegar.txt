@@ -1,0 +1,174 @@
+# lean exit status 0
+# theorems asked: 20
+'OilAndVinegar.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.MainTheorem : Prop :=
+∀ (g : ℝ),
+  0 < g →
+    g ≤ 1 →
+      ∃ c,
+        0 < c ∧
+          ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+            [Complexity.Faithful F] (type : OilAndVinegar.FormType) (r : ℕ → ℝ) (K : ℕ → ℕ),
+            type.AllowedOver F →
+              OilAndVinegar.InRange g c r K →
+                OilAndVinegar.SearchSometimesFails F type c r K → OilAndVinegar.PseudorandomEncryptionExists F
+'OilAndVinegar.resists_chosen_plaintexts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.ResistsChosenPlaintexts : Prop :=
+∀ (PK SK C : ℕ → Type) [inst : (n : ℕ) → Complexity.Bits (PK n)] [inst_1 : ∀ (n : ℕ), Finite (PK n)]
+  [inst_2 : ∀ (n : ℕ), Nonempty (PK n)] [inst_3 : (n : ℕ) → Complexity.Bits (C n)] [inst_4 : ∀ (n : ℕ), Finite (C n)]
+  [inst_5 : ∀ (n : ℕ), Nonempty (C n)] (E : (n : ℕ) → Cryptography.Encryption (PK n) (SK n) Complexity.F2 (C n)),
+  (∀ (b : Complexity.F2), OilAndVinegar.LooksRandom fun n => (E n).view fun x => b) →
+    Cryptography.Polynomially fun n => (E n).CPA
+'OilAndVinegar.fair_coins_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.FairCoinsSuffice : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F],
+  OilAndVinegar.PseudorandomEncryptionExists F → Cryptography.EncryptionExists Cryptography.Polynomially
+'OilAndVinegar.polar_forms_of_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.PolarFormsOfKey : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] (o n : ℕ),
+  ((OilAndVinegar.randomPublicKey F o n).map fun P u => (P u).polar) =
+    OilAndVinegar.randomForms F (OilAndVinegar.polarType F) o n o
+'OilAndVinegar.hidden_oil_space_gives_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.HiddenOilSpaceGivesHypothesis : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (r p g c : ℝ),
+  2 < r →
+    p < 1 →
+      g < 1 →
+        0 < c →
+          (OilAndVinegar.polarType F).AllowedOver F ∧
+            OilAndVinegar.InRange g c (fun x => r) (OilAndVinegar.oilDimension r) ∧
+              (OilAndVinegar.OilSpaceIsHidden F r p →
+                OilAndVinegar.SearchSometimesFails F (OilAndVinegar.polarType F) c (fun x => r)
+                  (OilAndVinegar.oilDimension r))
+'OilAndVinegar.encryption_from_hidden_oil_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.EncryptionFromHiddenOilSpace : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (r p : ℝ),
+  2 < r →
+    p < 1 →
+      OilAndVinegar.OilSpaceIsHidden F r p →
+        OilAndVinegar.PseudorandomEncryptionExists F ∧ Cryptography.EncryptionExists Cryptography.Polynomially
+'OilAndVinegar.one_wayness_hides_oil_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.OneWaynessHidesOilSpace : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (r : ℝ),
+  2 < r → OilAndVinegar.PublicMapIsOneWay F r → OilAndVinegar.OilSpaceIsHidden F r (7 / 8)
+'OilAndVinegar.one_wayness_gives_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.OneWaynessGivesHypothesis : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F] (r c : ℝ),
+  2 < r →
+    0 < c →
+      OilAndVinegar.PublicMapIsOneWay F r →
+        OilAndVinegar.SearchSometimesFails F (OilAndVinegar.polarType F) c (fun x => r) (OilAndVinegar.oilDimension r)
+'OilAndVinegar.encryption_from_one_wayness' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.EncryptionFromOneWayness : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (r : ℝ),
+  2 < r →
+    OilAndVinegar.PublicMapIsOneWay F r →
+      OilAndVinegar.PseudorandomEncryptionExists F ∧ Cryptography.EncryptionExists Cryptography.Polynomially
+'OilAndVinegar.encryption_from_unforgeability' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.EncryptionFromUnforgeability : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (r : ℝ)
+  (hash :
+    (n : ℕ) →
+      OilAndVinegar.PublicKey F (OilAndVinegar.oilDimension r n) n → Law (Fin (OilAndVinegar.oilDimension r n) → F)),
+  2 < r →
+    OilAndVinegar.SignaturesAreHardToForge F r hash →
+      OilAndVinegar.PseudorandomEncryptionExists F ∧ Cryptography.EncryptionExists Cryptography.Polynomially
+'OilAndVinegar.encryption_from_planted_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.EncryptionFromPlantedSpace : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (r b p : ℝ),
+  2 < r →
+    1 < b →
+      p < 1 →
+        OilAndVinegar.PlantedSpaceIsHidden F OilAndVinegar.FormType.alternating (fun n => ⌈↑n / r⌉₊)
+            (fun n => ⌈↑n / Real.logb b ↑n⌉₊) p →
+          OilAndVinegar.PseudorandomEncryptionExists F ∧ Cryptography.EncryptionExists Cryptography.Polynomially
+'OilAndVinegar.solver_from_distinguisher' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.SolverFromDistinguisher : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F]
+  (type : OilAndVinegar.FormType),
+  type.AllowedOver F →
+    ∃ C,
+      ∀ (n o K v t k Q S : ℕ),
+        2 * t ≤ o →
+          o ≤ n →
+            2 * k ≤ K →
+              1 ≤ v →
+                1 ≤ Q →
+                  ∀
+                    (D :
+                      (Fin k → OilAndVinegar.Input F (Fin (n + v)) (Fin t) × Matrix (Fin t) (Fin t) F) → Complexity.F2),
+                    Complexity.HasCirc D S →
+                      1 / ↑Q ≤
+                          |((OilAndVinegar.decisionProblem type.sign (n + v) t k).pr fun x => D x = 1) -
+                              (unif (Fin k → OilAndVinegar.Input F (Fin (n + v)) (Fin t) × Matrix (Fin t) (Fin t) F)).pr
+                                fun x => D x = 1| →
+                        have b := (n + K + v + Q) ^ C;
+                        ∃ solver,
+                          Complexity.HasCirc solver (b * (S + 1)) ∧
+                            OilAndVinegar.failureRate F type solver ≤ ↑b * ↑(Fintype.card F) ^ (↑n - ↑v)
+'OilAndVinegar.decision_from_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.DecisionFromSearch : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Bits F] [Complexity.Faithful F]
+  (type : OilAndVinegar.FormType) (g c : ℝ) (r : ℕ → ℝ) (K : ℕ → ℕ),
+  0 < g →
+    0 < c →
+      c ≤ 1 / 10 →
+        type.AllowedOver F →
+          OilAndVinegar.InRange g c r K →
+            OilAndVinegar.SearchSometimesFails F type c r K → OilAndVinegar.DecisionIsHard type.sign (1 - 3 * c) (g / 2)
+'OilAndVinegar.operators_from_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.OperatorsFromDecision : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (type : OilAndVinegar.FormType) (g c : ℝ),
+  0 < g →
+    0 < c →
+      c ≤ 1 / 10 → OilAndVinegar.DecisionIsHard type.sign (1 - 3 * c) (g / 2) → ∃ ops, ops.Suitable (g / 4) (7 * c)
+'OilAndVinegar.mosaic_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.MosaicLemma : Prop :=
+∀ (γ : ℝ),
+  0 < γ →
+    γ ≤ 1 →
+      ∃ c₀,
+        0 < c₀ ∧
+          ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+            [Complexity.Faithful F] (ops : OilAndVinegar.Operators F), ops.Suitable γ c₀ → ∃ M, M.Suitable γ c₀
+'OilAndVinegar.operators_keep_rank_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.OperatorsKeepRankLow : Prop :=
+∀ (F S T G : Type) [inst : Field F] [inst_1 : Fintype S] [inst_2 : Fintype T] [inst_3 : Fintype G]
+  (f : OilAndVinegar.Operator F S T),
+  (∀ (X : Matrix S S F), (f.apply X).rank ≤ 6 * X.rank) ∧
+    (∀ (U : OilAndVinegar.Tiled F S G), Matrix.rank (OilAndVinegar.insideTiles f U) ≤ 6 * Matrix.rank U) ∧
+      ∀ (U : OilAndVinegar.Tiled F G S), Matrix.rank (OilAndVinegar.acrossTiles f U) ≤ 6 * Matrix.rank U
+'OilAndVinegar.operators_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.OperatorsCommute : Prop :=
+∀ (F S T S' T' : Type) [inst : Field F] [inst_1 : Fintype S] [Fintype T] [inst_3 : Fintype S'] [Fintype T']
+  (fA : OilAndVinegar.Operator F S T) (fB : OilAndVinegar.Operator F S' T') (U : OilAndVinegar.Tiled F S S'),
+  OilAndVinegar.insideTiles fA (OilAndVinegar.acrossTiles fB U) =
+    OilAndVinegar.acrossTiles fB (OilAndVinegar.insideTiles fA U)
+'OilAndVinegar.scheme_from_mosaics' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.SchemeFromMosaics : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (ops : OilAndVinegar.Operators F) (M : OilAndVinegar.Mosaics F) (γ c₀ : ℝ),
+  0 < γ → γ ≤ 1 → ops.Suitable γ c₀ → M.Suitable γ c₀ → OilAndVinegar.SchemeWorks ops M
+'OilAndVinegar.scheme_from_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.SchemeFromSearch : Prop :=
+∀ (g : ℝ),
+  0 < g →
+    g ≤ 1 →
+      ∃ c,
+        0 < c ∧
+          ∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+            [Complexity.Faithful F] (type : OilAndVinegar.FormType) (r : ℕ → ℝ) (K : ℕ → ℕ),
+            type.AllowedOver F →
+              OilAndVinegar.InRange g c r K →
+                OilAndVinegar.SearchSometimesFails F type c r K → OilAndVinegar.ConstructionWorks F (g / 4)
+'OilAndVinegar.scheme_from_hidden_oil_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OilAndVinegar.SchemeFromHiddenOilSpace : Prop :=
+∀ (F : Type) [inst : Field F] [inst_1 : Fintype F] [inst_2 : Complexity.Coded F] [inst_3 : Complexity.Bits F]
+  [Complexity.Faithful F] (r p γ : ℝ),
+  2 < r → p < 1 → 0 < γ → γ < 1 / 4 → OilAndVinegar.OilSpaceIsHidden F r p → OilAndVinegar.ConstructionWorks F γ

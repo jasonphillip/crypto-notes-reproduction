@@ -1,0 +1,173 @@
+# 2026-12-23T01:56:55Z  check.py key-agreement-from-symmetric-actions  JOBS=4
+OK SymmetricActions.Protocol.Equations 5s
+OK SymmetricActions.Definitions 5s
+OK SymmetricActions.FalseSymmetry 6s
+OK SymmetricActions.Calculus.Moments 10s
+OK SymmetricActions.Quantum.Push 5s
+OK SymmetricActions.Clusters 6s
+OK SymmetricActions.Rotation.Model 7s
+OK SymmetricActions.Protocol.Cards 5s
+OK SymmetricActions.Calculus.Derivation 5s
+OK SymmetricActions.Protocol.Hybrid 4s
+OK SymmetricActions.Quantum.Takes 7s
+OK SymmetricActions.Protocol.Reading 4s
+OK SymmetricActions.Protocol.Lines 6s
+OK SymmetricActions.Classes.Sortable 5s
+OK SymmetricActions.Calculus.Gates 8s
+OK SymmetricActions.Protocol.CardParties 5s
+OK SymmetricActions.Protocol.Gadget 6s
+OK SymmetricActions.Classes.Stable 5s
+OK SymmetricActions.Calculus.Steps 6s
+OK SymmetricActions.Protocol.Conversation 6s
+OK SymmetricActions.Protocol.Wires 6s
+OK SymmetricActions.Calculus.Rules 6s
+OK SymmetricActions.Protocol.Exchange 8s
+OK SymmetricActions.Protocol.Program 4s
+OK SymmetricActions.Quantum.Subsets 8s
+OK SymmetricActions.Protocol.Run 5s
+OK SymmetricActions.Classes.Generic 5s
+OK SymmetricActions.Rotation.Arrows 8s
+OK SymmetricActions.Calculus.Counting 8s
+OK SymmetricActions.Protocol.Amplify 4s
+OK SymmetricActions.Quantum.Reading 4s
+OK SymmetricActions.Protocol.FirstGadget 4s
+OK SymmetricActions.Statements 6s
+OK SymmetricActions.Protocol.Parties 8s
+OK SymmetricActions.Rotation.Pigeonhole 13s
+OK SymmetricActions.Protocol.Time 11s
+OK SymmetricActions.Classes.Loss 4s
+OK SymmetricActions.Protocol.Security 6s
+OK SymmetricActions.Solver.Matching 7s
+OK SymmetricActions.Rotation.Link 9s
+OK SymmetricActions.Quantum.SwapTest 12s
+OK SymmetricActions.Protocol.SessionTime 8s
+OK SymmetricActions.Outline 5s
+OK SymmetricActions.Rotation.Names 6s
+OK SymmetricActions.Solver.Refinement 6s
+OK SymmetricActions.Classes.Blocks 7s
+OK SymmetricActions.Quantum.Finder 8s
+OK SymmetricActions.Protocol.Square 5s
+OK SymmetricActions.Objects 5s
+OK SymmetricActions.Rotation.Refutations 5s
+OK SymmetricActions.Protocol.MovesTime 8s
+OK SymmetricActions.Protocol.Compile 7s
+OK SymmetricActions.Quantum.OrbitState 5s
+OK SymmetricActions.Agreement.Timed 6s
+OK SymmetricActions.Circuits 4s
+OK SymmetricActions.Protocol.Setup 5s
+OK SymmetricActions.Solver.Marks 5s
+OK SymmetricActions.Agreement.Strings 4s
+OK SymmetricActions.Classes.Marks 5s
+OK SymmetricActions.Protocol.Coefficients 9s
+OK SymmetricActions.Solver.Guesses 4s
+OK SymmetricActions.Rotation.Unaffected 6s
+OK SymmetricActions.Protocol.Soundness 3s
+OK SymmetricActions.Protocol.Tests 8s
+OK SymmetricActions.Solver.Rounding 5s
+OK SymmetricActions.Classes.Labelings 3s
+OK SymmetricActions.Rotation.LinkRule 6s
+OK SymmetricActions.Solver.Costs 5s
+OK SymmetricActions.Quantum.Young 5s
+OK SymmetricActions.Solver.Sorting 5s
+OK SymmetricActions.Solver.Colors 4s
+OK SymmetricActions.Protocol.Explicit 9s
+OK Shared.Algebra.Codes.Independence 4s
+OK SymmetricActions.Agreement.Sampled 6s
+OK SymmetricActions.Agreement.Yao 4s
+OK SymmetricActions.Quantum.Sorting 5s
+OK SymmetricActions.Rotation.Completeness 5s
+OK SymmetricActions.Protocol.Opening 7s
+OK SymmetricActions.Protocol.Key 6s
+OK SymmetricActions.Layouts.Root 5s
+OK SymmetricActions.Protocol.Sifting 9s
+OK SymmetricActions.Solver.ColorsCost 6s
+OK SymmetricActions.Layouts.Hashing 7s
+OK SymmetricActions.Classes.Affected 7s
+OK SymmetricActions.Classes.ThreeCases 5s
+OK SymmetricActions.Agreement.Sampling 9s
+OK SymmetricActions.Quantum.Subroutines 6s
+OK SymmetricActions.Solver.SortingCost 5s
+OK SymmetricActions.Quantum.Measure 4s
+OK SymmetricActions.Layouts.Usable 4s
+OK SymmetricActions.Protocol.Eavesdropper 6s
+OK SymmetricActions.Growth 4s
+OK SymmetricActions.Quantum.Moderate 5s
+OK SymmetricActions.Rotation.Derivable 6s
+OK SymmetricActions.Layouts.Hashed 11s
+OK SymmetricActions.Protocol.Converse 9s
+OK SymmetricActions.Solver.Solves 11s
+OK SymmetricActions.Layouts.Exhaustive 10s
+OK SymmetricActions.Agreement.Exponents 4s
+OK SymmetricActions.Reduction 5s
+OK SymmetricActions.Quantum.Search 7s
+OK SymmetricActions.Sanity 7s
+OK SymmetricActions.HardObjects 9s
+OK SymmetricActions.Main 7s
+OK SymmetricActions.Average 10s
+OK SymmetricActions.TwoHalves 5s
+built 336 of 336 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.LinearAlgebra.Definitions.Spectral 6s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Quantum.Definitions.States 5s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.Oracle 3s
+OK Shared.Complexity.Definitions.Classes 4s
+OK Shared.Quantum.Definitions.Circuits 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Complexity.Definitions.Promise 5s
+OK Shared.Quantum.Definitions.Efficient 3s
+OK SymmetricActions.Definitions 3s
+OK SymmetricActions.Statements 3s
+built 19 of 19 modules
+TRUSTED 2 files, 284 lines
+LIBRARY 17 files, 1502 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS SymmetricActions.exponentialHardness : SymmetricActions.ExponentialHardness (4841 declarations replayed)
+PASS SymmetricActions.blackBox : SymmetricActions.BlackBox (2 declarations replayed)
+PASS SymmetricActions.hardnessIsNecessary : SymmetricActions.HardnessIsNecessary (5 declarations replayed)
+PASS SymmetricActions.noCommonInput : SymmetricActions.NoCommonInput (74 declarations replayed)
+PASS SymmetricActions.subexponentialHardness : SymmetricActions.SubexponentialHardness (74 declarations replayed)
+PASS SymmetricActions.usualKeyAgreement : SymmetricActions.UsualKeyAgreement (15 declarations replayed)
+PASS SymmetricActions.eitherKeyOrAttack : SymmetricActions.EitherKeyOrAttack (2 declarations replayed)
+PASS SymmetricActions.hardOnAverage : SymmetricActions.HardOnAverage (40 declarations replayed)
+PASS SymmetricActions.smallClasses : SymmetricActions.SmallClasses (0 declarations replayed)
+PASS SymmetricActions.atMostExponential : SymmetricActions.AtMostExponential (2 declarations replayed)
+PASS SymmetricActions.twoHalves : SymmetricActions.TwoHalves (17 declarations replayed)
+PROOF-ONLY SymmetricActions.rotationIsDerivable [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SymmetricActions.falseSymmetryGivesKey [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SymmetricActions.enoughLayouts_linear [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SymmetricActions.enoughLayouts_power [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SymmetricActions.sortingSolves [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SymmetricActions.keyOrAttack_linear (0 declarations replayed)
+PROOF-ONLY SymmetricActions.keyOrAttack_power (0 declarations replayed)
+PROOF-ONLY SymmetricActions.exists_false_symmetry [63 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY SymmetricActions.Ample.exists_common [27 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SymmetricActions.Timed.exists_sampled [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SymmetricActions.graphs_efficient [2 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY SymmetricActions.graphs_samplable [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SymmetricActions.not_hard_of_symmetric (1 declarations replayed)
+PROOF-ONLY SymmetricActions.guessing_fails (1 declarations replayed)
+PROOF-ONLY SymmetricActions.exists_solver (3 declarations replayed)
+PROOF-ONLY SymmetricActions.not_weaklyOneWay_of_symmetric (1 declarations replayed)
+PROOF-ONLY SymmetricActions.WeaklyOneWay.hard (2 declarations replayed)
+PROOF-ONLY SymmetricActions.exists_hard (401 declarations replayed)
+PROOF-ONLY SymmetricActions.exists_computes (5 declarations replayed)
+PROOF-ONLY SymmetricActions.silent_secure [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY SymmetricActions.Parties.Secure.classical [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SymmetricActions.keyAgreementExists [5 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY SymmetricActions.hides_of_mem (3 declarations replayed)
+PROOF-ONLY SymmetricActions.not_hides_bot (2 declarations replayed)
+PROOF-ONLY SymmetricActions.twoHalves_example [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SymmetricActions.LocalSymmetries.mem_classOf_ofSubgroup [5 declarations outside the trusted modules] (13 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 2e0884b03ce95acd passed

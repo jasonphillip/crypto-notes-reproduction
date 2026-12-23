@@ -1,0 +1,183 @@
+# 2026-12-23T01:58:52Z  check.py o2h-constant-loss  JOBS=4
+OK OneWayToHiding.Definitions.Circuits 5s
+OK Shared.Complexity.Circuit.Benes 6s
+OK OneWayToHiding.Line.Cuts 6s
+OK OneWayToHiding.Walk.LeastSquares 8s
+OK OneWayToHiding.Definitions.Walk 4s
+OK OneWayToHiding.Definitions.Extractors 6s
+OK OneWayToHiding.Circuits.Operations 8s
+OK OneWayToHiding.Measured.Potential 5s
+OK OneWayToHiding.Circuits.Programs 5s
+OK OneWayToHiding.Definitions.FujisakiOkamoto 5s
+OK OneWayToHiding.Walk.TimeAverage 8s
+OK OneWayToHiding.Walk.Space 12s
+OK OneWayToHiding.Circuits.Unpredictable 4s
+OK OneWayToHiding.Circuits.Gates 5s
+OK OneWayToHiding.Weak.Runs 5s
+OK OneWayToHiding.Line.Actions 3s
+OK OneWayToHiding.Walk.Blocks 5s
+OK OneWayToHiding.Circuits.Layers 3s
+OK OneWayToHiding.Line.Programmable 6s
+OK OneWayToHiding.Circuits.Ancillas 4s
+OK OneWayToHiding.Walk.Reflections 11s
+OK OneWayToHiding.Statements 6s
+OK OneWayToHiding.Line.Routing 4s
+OK OneWayToHiding.Memory.Relabelling 4s
+OK OneWayToHiding.Walk.SteadyState 6s
+OK OneWayToHiding.Measured.Run 7s
+OK OneWayToHiding.Line.Buffers 4s
+OK OneWayToHiding.Memory.LookUps 3s
+OK OneWayToHiding.Walk.RoundTrip 5s
+OK OneWayToHiding.Line.Families 4s
+OK OneWayToHiding.Segments.Passes 7s
+OK OneWayToHiding.Memory.Registers 5s
+OK OneWayToHiding.Memory.HerGates 4s
+OK OneWayToHiding.Line.Positions 5s
+OK OneWayToHiding.Weak.SchwarzPick 5s
+OK OneWayToHiding.Memory.Gadgets 5s
+OK OneWayToHiding.Memory.Slots 6s
+OK OneWayToHiding.Segments.Sends 6s
+OK OneWayToHiding.Memory.Clock 6s
+OK OneWayToHiding.Line.Recursion 8s
+OK OneWayToHiding.Memory.OtherGates 5s
+OK OneWayToHiding.Transform.RandomFunctions 3s
+OK OneWayToHiding.Memory.AtQuery 5s
+OK OneWayToHiding.Line.Transitions 4s
+OK OneWayToHiding.Segments.Flags 4s
+OK OneWayToHiding.Measured.Bounds 3s
+OK OneWayToHiding.Segments.Amplification 4s
+OK OneWayToHiding.Weak.Ladder 7s
+OK OneWayToHiding.Transform.Hashes 3s
+OK OneWayToHiding.Memory.Repertoire 6s
+OK OneWayToHiding.Walk.Detecting 7s
+OK OneWayToHiding.Memory.CrossQueries 5s
+OK OneWayToHiding.Memory.Ends 5s
+OK OneWayToHiding.Memory.CrossBlocks 5s
+OK OneWayToHiding.Line.Edges 7s
+OK OneWayToHiding.Segments.Amplifier 6s
+OK OneWayToHiding.Transform.Decapsulation 5s
+OK OneWayToHiding.Line.Measuring 4s
+OK OneWayToHiding.Walk.FalseAlarms 6s
+OK OneWayToHiding.Memory.Resources 6s
+OK OneWayToHiding.Measured.Extractors 6s
+OK OneWayToHiding.Weak.Look 7s
+OK OneWayToHiding.Grover.Gates 5s
+OK OneWayToHiding.Transform.Challenge 4s
+OK OneWayToHiding.Walk.Cutting 5s
+OK OneWayToHiding.Walk.Finding 10s
+OK OneWayToHiding.Line.Programs 5s
+OK OneWayToHiding.Grover.Search 6s
+OK OneWayToHiding.Segments.Loss 5s
+OK OneWayToHiding.Segments.Cost 6s
+OK OneWayToHiding.Walk.Extractors 6s
+OK OneWayToHiding.Memory.Circuit 9s
+OK OneWayToHiding.Weak.Scripts 6s
+OK OneWayToHiding.Transform.Deterministic 6s
+OK OneWayToHiding.Line.WithoutMemory 6s
+OK OneWayToHiding.Transform.Sanity 6s
+OK OneWayToHiding.Segments.Extractor 5s
+OK OneWayToHiding.Memory.Theorems 5s
+OK OneWayToHiding.Weak.Extractors 4s
+OK OneWayToHiding.Circuits.Sanity 15s
+OK OneWayToHiding.Memory.Overhead 4s
+OK OneWayToHiding.Transform.Theorems 6s
+OK OneWayToHiding.Grover.Tight 7s
+OK OneWayToHiding.Main 4s
+built 141 of 141 modules
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Quantum.Definitions.Circuits 5s
+OK OneWayToHiding.Definitions.Circuits 4s
+OK OneWayToHiding.Definitions.Walk 2s
+OK OneWayToHiding.Definitions.Extractors 3s
+OK OneWayToHiding.Definitions.FujisakiOkamoto 3s
+OK OneWayToHiding.Statements 3s
+built 9 of 9 modules
+TRUSTED 5 files, 752 lines
+LIBRARY 4 files, 524 lines
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+PASS OneWayToHiding.constant_loss : OneWayToHiding.ConstantLoss (406 declarations replayed)
+PASS OneWayToHiding.logarithmic_loss : OneWayToHiding.LogarithmicLoss (49 declarations replayed)
+PASS OneWayToHiding.detecting_circuit : OneWayToHiding.DetectingCircuit (1090 declarations replayed)
+PASS OneWayToHiding.finding_circuit : OneWayToHiding.FindingCircuit (38 declarations replayed)
+PASS OneWayToHiding.constant_overhead : OneWayToHiding.ConstantOverhead (9 declarations replayed)
+PASS OneWayToHiding.without_memory : OneWayToHiding.WithoutMemory (469 declarations replayed)
+PASS OneWayToHiding.measured_run : OneWayToHiding.MeasuredRun (153 declarations replayed)
+PASS OneWayToHiding.without_test : OneWayToHiding.WithoutTest (47 declarations replayed)
+PASS OneWayToHiding.test_is_needed : OneWayToHiding.TestIsNeeded (191 declarations replayed)
+PASS OneWayToHiding.unpredictable_set : OneWayToHiding.UnpredictableSet (2 declarations replayed)
+PASS OneWayToHiding.amplified_segment : OneWayToHiding.AmplifiedSegment (348 declarations replayed)
+PASS OneWayToHiding.weak_measurements : OneWayToHiding.WeakMeasurements (200 declarations replayed)
+PASS OneWayToHiding.forwards_only : OneWayToHiding.ForwardsOnly (35 declarations replayed)
+PASS OneWayToHiding.transform_by_walk : OneWayToHiding.TransformByWalk (224 declarations replayed)
+PASS OneWayToHiding.transform_in_strict_time : OneWayToHiding.TransformInStrictTime (5 declarations replayed)
+PASS OneWayToHiding.transform_by_measured_run : OneWayToHiding.TransformByMeasuredRun (7 declarations replayed)
+PASS OneWayToHiding.transform_by_segment : OneWayToHiding.TransformBySegment (4 declarations replayed)
+PASS OneWayToHiding.transform_one_way : OneWayToHiding.TransformOneWay (8 declarations replayed)
+PASS OneWayToHiding.transform_deterministic : OneWayToHiding.TransformDeterministic (19 declarations replayed)
+PROOF-ONLY OneWayToHiding.Circuit.isUnitary_op (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Access.apply_eq (2 declarations replayed)
+PROOF-ONLY OneWayToHiding.Extractor.outputs_nonneg (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Extractor.outputs_le_one (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Program.outputs_union (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Program.outputs_of_no_test (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Circuit.hasQueryDepth_queries (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.Circuit.HasQueryDepth.countP_le (2 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attacker.fits_of_toffoliHadamard (2 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attacker.fits_of_gates (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attacker.exists_fits (11 declarations replayed)
+PROOF-ONLY OneWayToHiding.Program.no_access_of_memory (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.Extractor.WithinSteps.counts (13 declarations replayed)
+PROOF-ONLY OneWayToHiding.Extractor.OnlyWatches.queries (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.unpredictable_uniform (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.not_unpredictable_pure (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.Extractor.FalseAlarms.silent (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.BlockSetting.walk_total (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.BlockSetting.flagProb_eq_zero (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.BlockSetting.walk_congr (3 declarations replayed)
+PROOF-ONLY OneWayToHiding.BlockSetting.gap_oneQuery [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY OneWayToHiding.timeAverage_eq_integral (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.hasTimeAverage_const [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.hasTimeAverage_steps [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.timeAverage_le_truncated (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.LossAtMost.of_search (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.Transform.decaps_correct (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.game_standard (8 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.game_messageOnly (5 declarations replayed)
+PROOF-ONLY OneWayToHiding.plaintextScheme_broken [1 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY OneWayToHiding.plaintextScheme_error [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.TransformByWalk.plaintextScheme [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayToHiding.blankScheme_hides [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.cpaReduction_accepts_mem (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.sum_guessReduction_le_one (4 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.sum_findReduction_le_one (1 declarations replayed)
+PROOF-ONLY OneWayToHiding.Walk.gap_le_mirrors [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Walk.mirrors_eq_flagged [37 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Walk.flagged_le [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Walk.minimum_double [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Walk.minimum_pass_le [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Memory.Fetch.around_mulVec [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Memory.run_zeros [181 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Line.run_eq_three [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Line.walk_on_line [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Setting.gap_le_caught [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Setting.gap_le_weight [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Circuit.caught_le_weight [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Grover.exists_attacker [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Setting.sqrt_potential_watched [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Segments.gap_le_total [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Segments.total_le [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Weak.Run.pairing [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Weak.exists_ladder (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Weak.exists_law_bothWays [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Weak.Run.schwarz_pick [12 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Weak.exists_law_forwards [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.realGame_close [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.ccaAdvantage_le [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OneWayToHiding.Attack.reports_le_cpaAdvantage [5 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3605976c68ee67a0 passed

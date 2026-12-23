@@ -1,0 +1,136 @@
+# 2026-12-23T01:57:12Z  check.py planted-clique-to-tensor-pca  JOBS=4
+OK CliqueToHypergraph.Definitions 3s
+OK Shared.Probability.Gaussian.Density 3s
+OK Shared.Probability.Measure.Pi 3s
+OK CliqueToHypergraph.Circuits.Threshold 4s
+OK Shared.Probability.Concentration.McDiarmid 4s
+OK CliqueToHypergraph.Signs.Basic 5s
+OK CliqueToHypergraph.Statements 4s
+OK Shared.Probability.Measure.Growth 5s
+OK CliqueToHypergraph.Ladder.Inner 3s
+OK CliqueToHypergraph.Clique.Subsets 4s
+OK CliqueToHypergraph.Circuits.Easy 5s
+OK Shared.Probability.Gaussian.Basic 6s
+OK CliqueToHypergraph.Signs.Clipping 3s
+OK CliqueToHypergraph.Ladder.Odd 4s
+OK CliqueToHypergraph.Circuits.Random 3s
+OK CliqueToHypergraph.Ladder.NextScore 4s
+OK CliqueToHypergraph.Forgery.Mirror 5s
+OK Shared.Probability.Gaussian.Vector 5s
+OK CliqueToHypergraph.Forgery.Construction 4s
+OK CliqueToHypergraph.Circuits.Tactic 4s
+OK CliqueToHypergraph.Ladder.Crowd 4s
+OK Shared.Probability.Gaussian.Linear 5s
+OK CliqueToHypergraph.Circuits.Predictor 3s
+OK CliqueToHypergraph.Forgery.Weights 7s
+OK CliqueToHypergraph.Signs.LikelihoodRatio 3s
+OK CliqueToHypergraph.Ladder.Costs 3s
+OK Shared.Probability.Gaussian.CentralLimit 5s
+OK CliqueToHypergraph.Signs.Uncorrelated 3s
+OK CliqueToHypergraph.Forgery.Products 4s
+OK CliqueToHypergraph.Learning.Predictors 3s
+OK CliqueToHypergraph.Prediction.StoredScores 3s
+OK CliqueToHypergraph.Ladder.StandIn 4s
+OK CliqueToHypergraph.Forgery.Reflection 4s
+OK CliqueToHypergraph.Prediction.Rows 3s
+OK CliqueToHypergraph.Clique.Rich 3s
+OK CliqueToHypergraph.Tensor.Smoothing 4s
+OK CliqueToHypergraph.Ladder.Progress 4s
+OK CliqueToHypergraph.Learning.Sampling 3s
+OK CliqueToHypergraph.Prediction.Pushing 6s
+OK CliqueToHypergraph.Clique.Adjacency 4s
+OK CliqueToHypergraph.Forgery.Rows 4s
+OK CliqueToHypergraph.Table.Cloning 4s
+OK CliqueToHypergraph.Table.Problem 3s
+OK CliqueToHypergraph.Signs.Correlation 3s
+OK CliqueToHypergraph.Tensor.Rotations 4s
+OK CliqueToHypergraph.Clique.Sieve 4s
+OK CliqueToHypergraph.Reduction.Sizes 4s
+OK CliqueToHypergraph.Ladder.Stage 5s
+OK CliqueToHypergraph.Learning.Levin 5s
+OK CliqueToHypergraph.Prediction.NisanWigderson 5s
+OK CliqueToHypergraph.Learning.Selection 5s
+OK CliqueToHypergraph.Table.Guessing 5s
+OK CliqueToHypergraph.Tensor.WorstCase 4s
+OK CliqueToHypergraph.Forgery.Ideal 4s
+OK CliqueToHypergraph.Reduction.Parameters 5s
+OK CliqueToHypergraph.Learning.Step 6s
+OK CliqueToHypergraph.Ladder.Climb 3s
+OK CliqueToHypergraph.Clique.Rounds 7s
+OK CliqueToHypergraph.Sanity.Numerals 4s
+OK CliqueToHypergraph.Reduction.Parts 7s
+OK CliqueToHypergraph.Ladder.Top 3s
+OK CliqueToHypergraph.Tensor.Digits 3s
+OK CliqueToHypergraph.Forgery.Dichotomy 5s
+OK CliqueToHypergraph.Table.Sums 4s
+OK CliqueToHypergraph.Clique.Unique 3s
+OK CliqueToHypergraph.Tensor.CentralLimit 5s
+OK CliqueToHypergraph.Clique.Recover 8s
+OK CliqueToHypergraph.Tensor.Overlap 4s
+OK CliqueToHypergraph.Reduction.Attempts 9s
+OK CliqueToHypergraph.Table.Robust 7s
+OK CliqueToHypergraph.Reduction.Asymptotics 7s
+OK CliqueToHypergraph.Tensor.FromTable 8s
+OK CliqueToHypergraph.Sanity.Unfolding 26s
+OK CliqueToHypergraph.Table.Hypergraphs 5s
+OK CliqueToHypergraph.Reduction.CliqueToTable 7s
+OK CliqueToHypergraph.Tensor.Reduction 10s
+OK CliqueToHypergraph.Theorems.Hypergraphs 5s
+OK CliqueToHypergraph.Sanity.Hypergraphs 11s
+OK CliqueToHypergraph.Reduction.CliqueToTensor 7s
+OK CliqueToHypergraph.Sanity.Search 14s
+OK CliqueToHypergraph.Sanity.Tensors 12s
+OK CliqueToHypergraph.Sanity.Cliques 8s
+OK CliqueToHypergraph.Sanity.Graphs 6s
+OK CliqueToHypergraph.Theorems.TensorPca 9s
+built 145 of 145 modules
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 6s
+OK Shared.Probability.Measure.Definitions 3s
+OK Shared.Probability.Gaussian.Definitions 5s
+OK CliqueToHypergraph.Definitions 3s
+OK CliqueToHypergraph.Statements 4s
+built 6 of 6 modules
+TRUSTED 2 files, 153 lines
+LIBRARY 4 files, 352 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS CliqueToHypergraph.clique_to_subhypergraph : CliqueToHypergraph.CliqueToSubhypergraph (1776 declarations replayed)
+PASS CliqueToHypergraph.clique_to_vanishing_bias : CliqueToHypergraph.CliqueToVanishingBias (10 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.findable_of_tableSolvable [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.fooled_or_predicts [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.learnable_of_predictor [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.ladder [17 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.lists_of_tableSolvable [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.findable_of_lists [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.hasCirc_threshold (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.PlantedCliqueAssumption.exists_constant (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.faintSetsAreHard_of_one_size (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.uniformSubset_eq (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.withDenseSubhypergraph_two_one (1 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.large_cliques_findable (12 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.cliques_findable_by_search (42 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.single_vertex_hard (6 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.large_subhypergraphs_findable (26 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.faint_sets_found_by_search (17 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.pr_withClique [1 declarations outside the trusted modules] (13 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP hypergraphs 01cbdf0a23d361b5 passed
+PASS CliqueToHypergraph.clique_to_tensor_pca : CliqueToHypergraph.CliqueToTensorPca (2008 declarations replayed)
+PASS CliqueToHypergraph.tradeoff : CliqueToHypergraph.Tradeoff (0 declarations replayed)
+PASS CliqueToHypergraph.one_size_suffices : CliqueToHypergraph.OneSizeSuffices (42 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.pcaIsHard_of_one_size (1 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.tableSolvable_of_pcaSolvable [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.unfolding_finds_signals (157 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.strong_signals_are_found (20 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.weak_signals_found_by_search (59 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.no_signal_is_not_found (3 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.measurableSet_overlaps (2 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.Numeral.abs_value_of_sub_lt (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.pcaSolvable_of_fewer_digits (0 declarations replayed)
+PROOF-ONLY CliqueToHypergraph.PcaSolvable.mono_size (2 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP tensors 0fe5300d403e9beb passed

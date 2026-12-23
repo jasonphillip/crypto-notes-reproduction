@@ -1,0 +1,196 @@
+# lean exit status 0
+# theorems asked: 17
+'KeysThatCompose.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.MainTheorem : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.Key n)) (ν : (n : ℕ) → Law (C n).Block),
+  KeysThatCompose.Cipher.IsEfficient C →
+    Cryptography.Samplable ν →
+      (∀ (c : ℕ),
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            KeysThatCompose.ResistsKeyRecovery (KeysThatCompose.Key n)
+              (KeysThatCompose.plaintexts (KeysThatCompose.Key n) (ν n)) (161 * n) (n ^ c)) →
+        Cryptography.KeyAgreementExists Cryptography.Polynomially
+'KeysThatCompose.linearly_many_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.LinearlyManyPairs : Prop :=
+∃ K,
+  ∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.Key n)) (ν : (n : ℕ) → Law (C n).Block),
+    KeysThatCompose.Cipher.IsEfficient C →
+      Cryptography.Samplable ν →
+        Cryptography.KeyAgreementIn (fun n => K * n ^ 5 * Nat.log 2 n)
+          (KeysThatCompose.AsLongAs fun n =>
+            KeysThatCompose.ResistsKeyRecovery (KeysThatCompose.Key n)
+              (KeysThatCompose.plaintexts (KeysThatCompose.Key n) (ν n)) (161 * n))
+'KeysThatCompose.usual_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.UsualSecurity : Prop :=
+∀ (R : ℕ → ℕ) (Hard : ℕ → ℕ → Prop),
+  Cryptography.KeyAgreementIn R (KeysThatCompose.AsLongAs Hard) →
+    (∀ (c : ℕ), ∀ᶠ (n : ℕ) in Filter.atTop, Hard n (n ^ c)) → Cryptography.KeyAgreementIn R Cryptography.Polynomially
+'KeysThatCompose.two_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.TwoSamples : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.Key n)) (μ : (n : ℕ) → Law (C n).Block),
+  KeysThatCompose.Cipher.IsEfficient C →
+    KeysThatCompose.Drawable μ →
+      Cryptography.KeyAgreementIn (fun n => 2 * n - 1)
+        (KeysThatCompose.AsLongAs fun n S =>
+          (μ n).collision ≤ 1 / 2 ∧ KeysThatCompose.PseudorandomOn (KeysThatCompose.Key n) (μ n) 2 S (1 / ↑S))
+'KeysThatCompose.two_samples_for_even_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.TwoSamplesForEvenKeys : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.EvenKey n)) (μ : (n : ℕ) → Law (C n).Block),
+  KeysThatCompose.Cipher.IsEfficient C →
+    KeysThatCompose.Drawable μ →
+      Cryptography.KeyAgreementIn (fun n => 2 * n - 3)
+        (KeysThatCompose.AsLongAs fun n S =>
+          (μ n).collision ≤ 1 / 2 ∧ KeysThatCompose.PseudorandomOn (KeysThatCompose.EvenKey n) (μ n) 2 S (1 / ↑S))
+'KeysThatCompose.two_samples_for_nilpotent_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.TwoSamplesForNilpotentKeys : Prop :=
+∀ (G : ℕ → Type) [inst : (n : ℕ) → Group (G n)] [inst_1 : ∀ (n : ℕ), Finite (G n)]
+  [inst_2 : (n : ℕ) → Complexity.Coded (G n)] (c : ℕ → ℕ),
+  KeysThatCompose.EfficientGroups G →
+    (KeysThatCompose.Drawable fun n => unif (G n)) →
+      Complexity.PolyTime c →
+        (∀ (n : ℕ), 0 < c n ∧ ⊤.lowerCentralSeries (c n) = ⊥) →
+          ∀ (C : (n : ℕ) → KeysThatCompose.Cipher (G n)) (μ : (n : ℕ) → Law (C n).Block),
+            KeysThatCompose.Cipher.IsEfficient C →
+              KeysThatCompose.Drawable μ →
+                Cryptography.KeyAgreementIn (fun n => 2 * c n + 1)
+                  (KeysThatCompose.AsLongAs fun n S =>
+                    (μ n).collision ≤ 1 / 2 ∧ KeysThatCompose.PseudorandomOn (G n) (μ n) 2 S (1 / ↑S))
+'KeysThatCompose.one_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.OneOrbit : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.EvenKey n)) (ν : (n : ℕ) → Law (C n).Block),
+  KeysThatCompose.Cipher.IsEfficient C →
+    KeysThatCompose.Drawable ν →
+      Cryptography.KeyAgreementIn (fun n => 2 * n - 3)
+        (KeysThatCompose.AsLongAs fun n S =>
+          KeysThatCompose.NearlyAll (ν n) (1 / ↑S) fun x =>
+            KeysThatCompose.ResistsKeyRecovery (KeysThatCompose.EvenKey n)
+              (KeysThatCompose.randomEncryption (KeysThatCompose.EvenKey n) x) S S)
+'KeysThatCompose.agreement_unless_keys_are_compared' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.AgreementUnlessKeysAreCompared : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.EvenKey n)) (ν : (n : ℕ) → Law (C n).Block),
+  KeysThatCompose.Cipher.IsEfficient C →
+    KeysThatCompose.Drawable ν →
+      Cryptography.KeyAgreementIn (fun n => 2 * n - 3)
+        (KeysThatCompose.AsLongAs fun n S =>
+          KeysThatCompose.NearlyAll (ν n) (1 / ↑S) fun x =>
+            (∃ g, g • x ≠ x) ∧
+              KeysThatCompose.ResistsComparison (KeysThatCompose.EvenKey n)
+                (KeysThatCompose.randomEncryption (KeysThatCompose.EvenKey n) x) S (1 / ↑S))
+'KeysThatCompose.comparing_keys_finds_them' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.ComparingKeysFindsThem : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.EvenKey n)),
+  KeysThatCompose.Cipher.IsEfficient C →
+    ∃ c > 0,
+      ∀ n ≥ 7,
+        ∀ S ≥ n,
+          ∀ (x : (C n).Block),
+            have μ := KeysThatCompose.randomEncryption (KeysThatCompose.EvenKey n) x;
+            ¬KeysThatCompose.ResistsComparison (KeysThatCompose.EvenKey n) μ S (1 / ↑S) →
+              ∀ t ≥ 6400 * n ^ 2 * S ^ 2 * Nat.log 2 n,
+                ∃ A,
+                  Complexity.HasCirc A (S ^ c) ∧
+                    ∀ (g : KeysThatCompose.EvenKey n),
+                      2 / 3 ≤ (KeysThatCompose.knownPairs μ t g).pr fun pairs => A pairs = g
+'KeysThatCompose.agreement_unless_keys_are_found' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.AgreementUnlessKeysAreFound : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.EvenKey n)) (ν : (n : ℕ) → Law (C n).Block),
+  KeysThatCompose.Cipher.IsEfficient C →
+    KeysThatCompose.Drawable ν →
+      Cryptography.KeyAgreementIn (fun n => 2 * n - 3)
+        (KeysThatCompose.AsLongAs fun n S =>
+          KeysThatCompose.NearlyAll (ν n) (1 / ↑S) fun x =>
+            (∃ g, g • x ≠ x) ∧
+              ∀ (A : (Fin S → (C n).Block × (C n).Block) → KeysThatCompose.EvenKey n),
+                Complexity.HasCirc A S →
+                  ∃ g,
+                    ((KeysThatCompose.knownPairs (KeysThatCompose.randomEncryption (KeysThatCompose.EvenKey n) x) S
+                            g).pr
+                        fun pairs => A pairs = g) <
+                      2 / 3)
+'KeysThatCompose.rules_are_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.Logic.RulesAreSound : Prop :=
+∀ (G X : Type) [inst : Group G] [Finite G] [inst_2 : MulAction G X] (H : ℕ → Subgroup G) (x : X)
+  (A B : KeysThatCompose.Logic.Formula G) (lines : List (ℕ × KeysThatCompose.Logic.Formula G)),
+  KeysThatCompose.Logic.Derives H A lines B →
+    KeysThatCompose.Logic.Formula.Holds (KeysThatCompose.Logic.IsTrue H x) A →
+      KeysThatCompose.Logic.Formula.Holds (KeysThatCompose.Logic.IsTrue H x) B
+'KeysThatCompose.running_a_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.Logic.RunningAProof : Prop :=
+∀ (G : ℕ → Type) [inst : (n : ℕ) → Group (G n)] [inst_1 : ∀ (n : ℕ), Finite (G n)]
+  [inst_2 : (n : ℕ) → Complexity.Coded (G n)] (H : (n : ℕ) → ℕ → Subgroup (G n))
+  (C : (n : ℕ) → KeysThatCompose.Cipher (G n)) (ν : (n : ℕ) → Law (C n).Block),
+  KeysThatCompose.EfficientGroups G →
+    KeysThatCompose.DrawableMasks H →
+      KeysThatCompose.Cipher.IsEfficient C →
+        KeysThatCompose.Drawable ν →
+          ∀ (start : (n : ℕ) → KeysThatCompose.Logic.Formula (G n))
+            (lines : (n : ℕ) → List (ℕ × KeysThatCompose.Logic.Formula (G n)))
+            (goal : (n : ℕ) → KeysThatCompose.Logic.Literal (G n)),
+            Complexity.PolyTime start →
+              Complexity.PolyTime lines →
+                (∀ (n : ℕ),
+                    KeysThatCompose.Logic.Derives (H n) (start n) (lines n)
+                      (KeysThatCompose.Logic.Formula.lit (goal n))) →
+                  ∀ (test : (n : ℕ) → (C n).Block × (C n).Block → Bool),
+                    Cryptography.Efficient test →
+                      Cryptography.KeyAgreementIn (fun n => 2 * KeysThatCompose.Logic.rounds (lines n) + 3)
+                        (KeysThatCompose.AsLongAs fun n S =>
+                          KeysThatCompose.Logic.Formula.Holds (KeysThatCompose.Logic.LooksTrue (H n) (ν n) S (1 / ↑S))
+                              (start n) ∧
+                            KeysThatCompose.NearlyAll (ν n) (1 / ↑S) fun x =>
+                              KeysThatCompose.Logic.Refutes (H n) (fun y => test n (x, y)) x (goal n))
+'KeysThatCompose.five_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.FiveSamples : Prop :=
+∀ (G : ℕ → Type) [inst : (n : ℕ) → Group (G n)] [inst_1 : ∀ (n : ℕ), Finite (G n)]
+  [inst_2 : (n : ℕ) → Complexity.Coded (G n)] (d : ℕ → ℕ),
+  KeysThatCompose.EfficientGroups G →
+    (KeysThatCompose.DrawableMasks fun n => derivedSeries (G n)) →
+      Complexity.PolyTime d →
+        (∀ (n : ℕ), derivedSeries (G n) (d n) = ⊥) →
+          ∀ (C : (n : ℕ) → KeysThatCompose.Cipher (G n)) (ν : (n : ℕ) → Law (C n).Block),
+            KeysThatCompose.Cipher.IsEfficient C →
+              KeysThatCompose.Drawable ν →
+                Cryptography.KeyAgreementIn (fun n => 6 * d n + 3)
+                  (KeysThatCompose.AsLongAs fun n S =>
+                    KeysThatCompose.NearlyAll (ν n) (1 / ↑S) fun x =>
+                      (∃ g, g • x ≠ x) ∧
+                        KeysThatCompose.PseudorandomOn (G n) (KeysThatCompose.randomEncryption (G n) x) 5 S (1 / ↑S))
+'KeysThatCompose.three_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.ThreeRules : Prop :=
+∀ (n : ℕ) (X : Type) (r : Fin n → X → X),
+  (∃! x, ∀ (i : Fin n) (x_1 : X), Equiv.swap i.castSucc i.succ • x_1 = r i x_1) ↔
+    (∀ (i : Fin n), r i ∘ r i = id) ∧
+      (∀ (i j : Fin n), ↑i + 1 = ↑j → r i ∘ r j ∘ r i = r j ∘ r i ∘ r j) ∧
+        ∀ (i j : Fin n), ↑i + 2 ≤ ↑j → r i ∘ r j = r j ∘ r i
+'KeysThatCompose.efficient_rounds_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.EfficientRoundsSuffice : Prop :=
+∀ (C : (n : ℕ) → KeysThatCompose.Cipher (KeysThatCompose.Key n)),
+  (Complexity.PolyTime fun n => (C n).length) →
+    (Cryptography.Efficient fun n p => Equiv.swap p.1.castSucc p.1.succ • p.2) → KeysThatCompose.Cipher.IsEfficient C
+'KeysThatCompose.random_names_resist_key_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.RandomNamesResistKeyRecovery : Prop :=
+∀ (n t q : ℕ)
+  (A :
+    (Fin t → KeysThatCompose.Key n × KeysThatCompose.Key n) →
+      Cryptography.QueryAlg (KeysThatCompose.Key n × KeysThatCompose.Key n) (KeysThatCompose.Key n)
+        (KeysThatCompose.Key n)),
+  (∀ (p : Fin t → KeysThatCompose.Key n × KeysThatCompose.Key n), (A p).AtMost q) →
+    ((unif (Equiv.Perm (KeysThatCompose.Key n) × KeysThatCompose.Key n × (Fin t → KeysThatCompose.Key n))).pr fun x =>
+        match x with
+        | (name, g, y) =>
+          Cryptography.QueryAlg.run
+              (fun x =>
+                match x with
+                | (h, x) => name (h * (Equiv.symm name) x))
+              (A fun i => (name (y i), name (g * y i))) =
+            g) ≤
+      (2 * (↑t + ↑q) + 1) ^ 2 / ↑n.factorial
+'KeysThatCompose.half_as_many_plaintexts_as_letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KeysThatCompose.HalfAsManyPlaintextsAsLetters : Prop :=
+∃ C ν,
+  KeysThatCompose.Cipher.IsEfficient C ∧
+    Cryptography.Samplable ν ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (S : ℕ),
+          KeysThatCompose.ResistsKeyRecovery (KeysThatCompose.Key n)
+            (KeysThatCompose.plaintexts (KeysThatCompose.Key n) (ν n)) (n / 2) S

@@ -1,0 +1,51 @@
+# lean exit status 0
+# theorems asked: 4
+'SpnFromLpn.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SpnFromLpn.Main : Prop :=
+∃ C₀ b L,
+  SpnFromLpn.Explicit L ∧
+    ∀ (η : ℕ → ℝ),
+      SpnFromLpn.LowNoise C₀ η →
+        Cryptography.DecisionLPN Cryptography.Polynomially η →
+          ∀ (R : ℕ → ℕ),
+            SpnFromLpn.EnoughRounds b R →
+              Cryptography.Polynomially fun N => Cryptography.StrongPRP (SpnFromLpn.spn SpnFromLpn.toffoli (L N) (R N))
+'SpnFromLpn.more_security' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SpnFromLpn.MoreSecurity : Prop :=
+∃ C₀ b L,
+  SpnFromLpn.Explicit L ∧
+    ∀ (η : ℕ → ℝ) (R : ℕ → ℕ),
+      SpnFromLpn.EnoughRounds b R →
+        have secure := fun N => Cryptography.StrongPRP (SpnFromLpn.spn SpnFromLpn.toffoli (L N) (R N));
+        (SpnFromLpn.LowNoise C₀ η →
+            Cryptography.DecisionLPN Cryptography.Polynomially η → Cryptography.Polynomially secure) ∧
+          ∀ (β : ℝ),
+            0 < β →
+              (∀ᶠ (N : ℕ) in Filter.atTop, η N ≤ ↑N ^ (-β)) →
+                (Cryptography.DecisionLPN SpnFromLpn.Quasipolynomially η → SpnFromLpn.Quasipolynomially secure) ∧
+                  (Cryptography.DecisionLPN Cryptography.Subexponentially η →
+                    ∃ c, 0 < c ∧ Cryptography.AtSize (fun N => 2 ^ ⌊2 ^ (c * √(Real.logb 2 (4 * ↑(b N))))⌋₊) secure)
+'SpnFromLpn.decks_look_shuffled' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SpnFromLpn.DecksLookShuffled : Prop :=
+∃ C₀ c,
+  ∀ (η : ℕ → ℝ),
+    SpnFromLpn.LowNoise C₀ η →
+      Cryptography.DecisionLPN Cryptography.Polynomially η →
+        Cryptography.Polynomially fun N S =>
+          SpnFromLpn.WeaklyPseudorandom (SpnFromLpn.finalOrder N (Nat.log 2 N ^ c)) S S
+'SpnFromLpn.shuffleAndCut_isWeakPRF' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SpnFromLpn.ShuffleAndCutIsWeakPRF : Prop :=
+∀ (Γ ρ : Type) [inst : Group Γ] [inst_1 : Finite Γ] [inst_2 : Complexity.Bits Γ] [inst_3 : Finite ρ]
+  (τ : (ρ → Complexity.F2) → Γ),
+  SpnFromLpn.IsCut τ →
+    ∃ c C,
+      ∀ (t N q S : ℕ),
+        2 ≤ t →
+          1 ≤ N →
+            let M₀ := (Nat.card ρ + 1) * t ^ c;
+            (∀ (η ε : ℝ),
+                η ≤ 1 / (2 * ↑M₀) →
+                  (Cryptography.lpn N (q * M₀) η).DecisionHard (S + q * (t * N) ^ C) ε →
+                    SpnFromLpn.WeaklyPseudorandom (SpnFromLpn.shuffleAndCut τ N (t ^ c)) q S (ε + 2 * ↑q / 2 ^ t)) ∧
+              (q * M₀ + t ≤ N →
+                SpnFromLpn.WeaklyPseudorandom (SpnFromLpn.shuffleAndCut τ N (t ^ c)) q S (1 / 2 ^ t + 2 * ↑q / 2 ^ t))

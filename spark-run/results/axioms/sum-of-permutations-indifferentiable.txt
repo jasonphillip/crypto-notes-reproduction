@@ -1,0 +1,86 @@
+# lean exit status 0
+# theorems asked: 13
+'SumOfPermutations.xor_of_two_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.XorOfTwoPermutations : Prop :=
+∀ (n q : ℕ),
+  32 ≤ n →
+    128 * q ≤ 2 ^ n →
+      (SumOfPermutations.sumOfTwo (SumOfPermutations.Bits n)).Indifferentiable q (2 * q + n)
+        (2 * ↑n * (↑q / 2 ^ n) ^ (3 / 2) + 1000 * √↑q / 2 ^ n)
+'SumOfPermutations.at_128_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.At128Bits : Prop :=
+∀ q ≤ 2 ^ 121, (SumOfPermutations.sumOfTwo (SumOfPermutations.Bits 128)).Indifferentiable q (2 * q + 128) 95e-3
+'SumOfPermutations.advantage_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.AdvantageVanishes : Prop :=
+∃ S c,
+  (∀ (n : ℕ), 32 ≤ n → SumOfPermutations.SimulatorProgram.IsFast S (SumOfPermutations.Bits n) Unit (↑n) c) ∧
+    ∀ ε > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (q : ℕ),
+          ↑q ≤ 2 ^ n / ↑n ^ (2 / 3) →
+            SumOfPermutations.SimulatorProgram.Simulates S (SumOfPermutations.Bits n) Unit
+              (SumOfPermutations.sumOfTwo (SumOfPermutations.Bits n)) q ε
+'SumOfPermutations.two_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.TwoPermutations : Prop :=
+∃ S c,
+  ∀ (G : Type) [inst : AddGroup G] [inst_1 : Fintype G],
+    2 ^ 32 ≤ Fintype.card G →
+      SumOfPermutations.SimulatorProgram.MeetsMainBound S G Unit (SumOfPermutations.sumOfTwo G) c ∧
+        ∀ (q : ℕ), 128 * (q + 1) ≤ Fintype.card G → SumOfPermutations.SimulatorProgram.IsPrompt S G Unit q c
+'SumOfPermutations.almost_all_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.AlmostAllQueries : Prop :=
+∀ {X Y Q R : SumOfPermutations.Shape} (S : SumOfPermutations.SimulatorProgram X Y Q R) (G K : Type) [inst : AddGroup G]
+  [inst_1 : Fintype G] [inst_2 : Finite (SumOfPermutations.Shape.Value G K X)]
+  [inst_3 : Finite (SumOfPermutations.Shape.Value G K Y)] [inst_4 : Nonempty (SumOfPermutations.Shape.Value G K Y)]
+  (C :
+    SumOfPermutations.Construction (SumOfPermutations.Shape.Value G K X) (SumOfPermutations.Shape.Value G K Y)
+      (SumOfPermutations.Shape.Value G K Q) (SumOfPermutations.Shape.Value G K R))
+  (c : ℝ),
+  2 ^ 32 ≤ Fintype.card G →
+    S.MeetsMainBound G K C c →
+      have N := ↑(Fintype.card G);
+      have n := Real.logb 2 N;
+      (∀ (q : ℕ), ↑q ≤ N / 128 → S.Simulates G K C q (2 * n * (↑q / N) ^ (3 / 2) + 1000 * √↑q / N)) ∧
+        (1449 ≤ n → ∀ (q : ℕ), ↑q ≤ N / n ^ (2 / 3) → S.Simulates G K C q (3 / √(Real.logb 2 n))) ∧
+          (N = 2 ^ 128 → S.Simulates G K C (2 ^ 121) 95e-3)
+'SumOfPermutations.more_summands' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.MoreSummands : Prop :=
+∀ ℓ ≥ 2,
+  ∃ S c,
+    ∀ (G : Type) [inst : AddGroup G] [inst_1 : Fintype G],
+      2 ^ 32 ≤ Fintype.card G →
+        SumOfPermutations.SimulatorProgram.MeetsMainBound S G Unit (SumOfPermutations.sumOfMany G ℓ) c
+'SumOfPermutations.edmd_indifferentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.EDMD : Prop :=
+∃ S c,
+  ∀ (G : Type) [inst : AddGroup G] [inst_1 : Fintype G],
+    2 ^ 32 ≤ Fintype.card G → SumOfPermutations.SimulatorProgram.MeetsMainBound S G Unit (SumOfPermutations.edmd G) c
+'SumOfPermutations.cipher_with_two_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.CipherWithTwoKeys : Prop :=
+∃ S c,
+  ∀ (G K : Type) [inst : AddGroup G] [inst_1 : Fintype G] [inst_2 : Finite K],
+    2 ^ 32 ≤ Fintype.card G → S.MeetsMainBound G K (SumOfPermutations.keyedSumOfTwo G K) c
+'SumOfPermutations.one_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.OnePermutation : Prop :=
+∃ S c, ∀ (m : ℕ), 32 ≤ m + 1 → S.MeetsSingleBound m Unit (SumOfPermutations.sumOfOne m) c
+'SumOfPermutations.cipher_with_one_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.CipherWithOneKey : Prop :=
+∃ S c,
+  ∀ (K : Type) [inst : Finite K] (m : ℕ), 32 ≤ m + 1 → S.MeetsSingleBound m K (SumOfPermutations.keyedSumOfOne K m) c
+'SumOfPermutations.not_all_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.NotAllQueries : Prop :=
+∀ (n qS : ℕ) (ε : ℝ),
+  (SumOfPermutations.sumOfTwo (SumOfPermutations.Bits n)).Indifferentiable (2 ^ n) qS ε → 1 - 1 / 2 ^ n ≤ ε
+'SumOfPermutations.extra_term_unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.ExtraTermUnavoidable : Prop :=
+∀ (m q qS : ℕ) (ε : ℝ), q ≤ 2 ^ m → (SumOfPermutations.sumOfOne m).Indifferentiable q qS ε → ↑q / (2 * 2 ^ (m + 1)) ≤ ε
+'SumOfPermutations.programs_are_simulators' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SumOfPermutations.ProgramsAreSimulators : Prop :=
+∀ {X Y Q R : SumOfPermutations.Shape} (S : SumOfPermutations.SimulatorProgram X Y Q R) (G K : Type) [inst : AddGroup G]
+  [inst_1 : Fintype G] [inst_2 : Finite (SumOfPermutations.Shape.Value G K X)]
+  [inst_3 : Finite (SumOfPermutations.Shape.Value G K Y)] [inst_4 : Nonempty (SumOfPermutations.Shape.Value G K Y)]
+  [Finite (SumOfPermutations.Shape.Value G K Q)]
+  (C :
+    SumOfPermutations.Construction (SumOfPermutations.Shape.Value G K X) (SumOfPermutations.Shape.Value G K Y)
+      (SumOfPermutations.Shape.Value G K Q) (SumOfPermutations.Shape.Value G K R))
+  (q : ℕ) (n c ε : ℝ), S.IsFast G K n c → S.Simulates G K C q ε → C.Indifferentiable q ⌊2 * ↑q + n⌋₊ ε

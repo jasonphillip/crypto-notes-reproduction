@@ -1,0 +1,208 @@
+# 2026-12-23T01:56:14Z  check.py unconditional-pke-constant-depth  JOBS=4
+OK Shared.LinearAlgebra.Blocks 3s
+OK ModThree.Definitions 5s
+OK Shared.Algebra.MvPolynomial.Symmetrization 6s
+OK ModThree.Background.Means 6s
+OK ConstantDepthEncryption.Definitions 5s
+OK Shared.LinearAlgebra.RankBlocks 7s
+OK Shared.Algebra.Primes.Lucas 5s
+OK ModThree.Background.Cube 5s
+OK Shared.Probability.Fourier.Characters 4s
+OK ConstantDepthEncryption.Background.Formulas 5s
+OK ModThree.Digit.Degree 5s
+OK ModThree.Rank.Wilson 7s
+OK ModThree.Statements 4s
+OK ModThree.Rank.LeadingPart 6s
+OK Shared.Probability.Fourier.CharacterSums 5s
+OK ModThree.Digit.Stripes 5s
+OK ModThree.Rank.Multiplication 5s
+OK ConstantDepthEncryption.Background.Circuits 6s
+OK ModThree.Background.Waves 7s
+OK Shared.Complexity.Boolean.DecisionTree 8s
+OK ModThree.Rank.Pairs 6s
+OK ConstantDepthEncryption.Background.Samplers 5s
+OK ModThree.Digit.OneDigit 6s
+OK Shared.Probability.Measure.Definitions 4s
+OK Shared.Probability.Measure.Series 5s
+OK Shared.Probability.Gaussian.Definitions 4s
+OK ModThree.Blocks.OneBlock 8s
+OK Shared.Complexity.Boolean.SwitchingWeights 6s
+OK ConstantDepthEncryption.Background.Rounding 4s
+OK ConstantDepthEncryption.Scheme.Bias 5s
+OK ModThree.Blocks.Chains 6s
+OK ModThree.Frequencies.EveryFrequency 10s
+OK Shared.Probability.Gaussian.Poisson 6s
+OK Shared.Complexity.Definitions.RandomRestriction 4s
+OK Shared.LinearAlgebra.Stirling 6s
+OK ModThree.Blocks.Sums 6s
+OK ConstantDepthEncryption.NoErrors.Marks 4s
+OK Shared.Complexity.Boolean.Switching 5s
+OK ModThree.Background.Middle 4s
+OK ConstantDepthEncryption.Scheme.Rules 5s
+OK ConstantDepthEncryption.Scheme.Sharing 5s
+OK ConstantDepthEncryption.SparseKeys.PlantedSum.Sensitivity 5s
+OK ModThree.Blocks.Majority 5s
+OK ModThree.Frequencies.Three 14s
+OK ConstantDepthEncryption.Scheme.Trees 4s
+OK ConstantDepthEncryption.SparseKeys.PlantedSum.Restriction 4s
+OK ConstantDepthEncryption.NoErrors.Dealer 5s
+OK ConstantDepthEncryption.Scheme 4s
+OK Shared.Complexity.Definitions.ProbPolynomial 4s
+OK ModThree.Blocks.OddPrimes 8s
+OK ConstantDepthEncryption.Security.Hessenberg 6s
+OK Shared.Probability.Fourier.ComplexMean 3s
+OK ConstantDepthEncryption.Security.Prover 3s
+OK Shared.Complexity.Boolean.Smolensky 5s
+OK ConstantDepthEncryption.SparseKeys.PlantedSum.Switches 4s
+OK ConstantDepthEncryption.Background.Distinguishers 5s
+OK ConstantDepthEncryption.NoErrors.Construction 4s
+OK ConstantDepthEncryption.Security.Correlation 3s
+OK ConstantDepthEncryption.SparseKeys.PlantedSum.MiddleGate 4s
+OK ConstantDepthEncryption.Security.ProductLevel 5s
+OK ConstantDepthEncryption.SparseKeys.PlantedSum.Parameters 4s
+OK ConstantDepthEncryption.Background.Schemes 3s
+OK Shared.Complexity.Definitions.Formula 0s
+OK ConstantDepthEncryption.Security.SumLevel 5s
+OK ConstantDepthEncryption.Statements 4s
+OK ConstantDepthEncryption.NoErrors.Distance 3s
+OK ConstantDepthEncryption.Security.LowDegree 6s
+OK ConstantDepthEncryption.Security.AffineLeaves 3s
+OK ConstantDepthEncryption.SparseKeys.PlantedSum 4s
+OK ConstantDepthEncryption.Background.Strings 6s
+OK Shared.Complexity.Definitions.BooleanMeasures 5s
+OK ConstantDepthEncryption.AllPrimes.Parameters 6s
+OK ConstantDepthEncryption.NoErrors.Circuits 7s
+OK ConstantDepthEncryption.NoErrors.Correctness 4s
+OK ConstantDepthEncryption.AllPrimes.Combiner 5s
+OK ConstantDepthEncryption.AllPrimes.Widening 7s
+OK ConstantDepthEncryption.Definitions.SparseKeys 3s
+OK ConstantDepthEncryption.Security 5s
+OK ConstantDepthEncryption.AllPrimes.Advantage 7s
+OK ConstantDepthEncryption.SparseKeys.Assumption.RegularKeys 6s
+OK ConstantDepthEncryption.Sanity.NotGates 5s
+OK ConstantDepthEncryption.Limits.Satisfiability 5s
+OK ConstantDepthEncryption.SparseKeys.Assumption.Weight 5s
+OK ConstantDepthEncryption.TreeScheme 5s
+OK ConstantDepthEncryption.Background.Hybrid 5s
+OK ConstantDepthEncryption.Statements.SparseKeys 4s
+OK ConstantDepthEncryption.Background.Parity 4s
+OK ConstantDepthEncryption.Limits.Climbing 4s
+OK ConstantDepthEncryption.SparseKeys.Basic 4s
+OK ConstantDepthEncryption.SparseKeys.Formulas 3s
+OK ConstantDepthEncryption.SparseKeys.CandidateCircuits.InnerProduct 3s
+OK ConstantDepthEncryption.SparseKeys.Correctness 3s
+OK ConstantDepthEncryption.SparseKeys.Assumption 4s
+OK ConstantDepthEncryption.Limits.TwoPrimes 3s
+OK ConstantDepthEncryption.SparseKeys.CandidateCircuits.Sampler 3s
+OK ConstantDepthEncryption.Limits.PolynomialTime 12s
+OK ConstantDepthEncryption.Limits.Attacks 6s
+OK ConstantDepthEncryption.SparseKeys.BlockCircuits 8s
+OK ConstantDepthEncryption.PrimePowers 7s
+OK ConstantDepthEncryption.SparseKeys.CandidateSecurity 5s
+OK ConstantDepthEncryption.SparseKeys.CandidateCircuits 6s
+OK ConstantDepthEncryption.Sanity 3s
+OK ConstantDepthEncryption.SparseKeys.BlockSecurity 5s
+OK ConstantDepthEncryption.Sanity.SparseKeys 6s
+OK ConstantDepthEncryption.SparseKeys.Search 5s
+OK ConstantDepthEncryption.SparseKeys.Elimination 4s
+OK ConstantDepthEncryption.ManyBits 5s
+OK ConstantDepthEncryption.Main 3s
+built 261 of 261 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Cryptography.Definitions.Encodings 3s
+OK Shared.Complexity.Definitions.Oracle 5s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK Shared.Complexity.Definitions.Classes 2s
+OK ConstantDepthEncryption.Definitions.SparseKeys 3s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK ConstantDepthEncryption.Definitions 4s
+OK ConstantDepthEncryption.Statements 3s
+OK ConstantDepthEncryption.Statements.SparseKeys 4s
+built 18 of 18 modules
+TRUSTED 4 files, 279 lines
+LIBRARY 14 files, 1209 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS ConstantDepthEncryption.block_scheme_works : ConstantDepthEncryption.Statements.BlockSchemeWorks (454 declarations replayed)
+PASS ConstantDepthEncryption.block_scheme_secure : ConstantDepthEncryption.Statements.BlockSchemeSecure (465 declarations replayed)
+PASS ConstantDepthEncryption.block_scheme_searched : ConstantDepthEncryption.Statements.BlockSchemeBrokenBySearch (24 declarations replayed)
+PASS ConstantDepthEncryption.block_scheme_eliminated : ConstantDepthEncryption.Statements.BlockSchemeBrokenInPolynomialTime (809 declarations replayed)
+PASS ConstantDepthEncryption.sparse_key_assumption : ConstantDepthEncryption.Statements.SparseKeyAssumption (171 declarations replayed)
+PASS ConstantDepthEncryption.candidate_in_AC0 : ConstantDepthEncryption.Statements.CandidateInAC0 (91 declarations replayed)
+PASS ConstantDepthEncryption.candidate_correct : ConstantDepthEncryption.Statements.CandidateCorrect (7 declarations replayed)
+PASS ConstantDepthEncryption.candidate_secure : ConstantDepthEncryption.Statements.CandidateSecure (47 declarations replayed)
+PASS ConstantDepthEncryption.candidate_eliminated : ConstantDepthEncryption.Statements.CandidateBrokenInPolynomialTime (6 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.ShallowMap.sum [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.planted_xor [7 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.planted_sum_hidden [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.plantedError_negligible [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.planted_sum_negligible [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Complexity.switching_lemma [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.depth_reduction [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.block_scheme_hides_bit [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.regular_keys_look_uniform [5 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.sparse_product_looks_uniform (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.isLogSquared_iff (3 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.mem_support_blockScheme_gen (1 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.mem_support_sparseVector (3 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.hammingNorm_le_of_mem_sparseVector (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.sparseProduct_far_from_uniform (6 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP sparse-keys 02597690ca109e32 passed
+PASS ConstantDepthEncryption.encryption_in_constant_depth : ConstantDepthEncryption.Statements.EncryptionInConstantDepth (2030 declarations replayed)
+PASS ConstantDepthEncryption.attacks : ConstantDepthEncryption.Statements.Attacks (47 declarations replayed)
+PASS ConstantDepthEncryption.security_needs_lower_bound : ConstantDepthEncryption.Statements.SecurityNeedsLowerBound (1007 declarations replayed)
+PASS ConstantDepthEncryption.prime_powers : ConstantDepthEncryption.Statements.PrimePowers (30 declarations replayed)
+PASS ConstantDepthEncryption.many_bits : ConstantDepthEncryption.Statements.ManyBits (15 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.ShallowMap.lookup [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.shallow_interval [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.bias_moments [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.le_mass_bias_false [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.mass_bias_true [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.orSharing_private [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.le_mass_orSharing_false [6 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.mass_orSharing_true_le [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.false_claim_hides [34 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.lossy_keys [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.law_scramble [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.affine_leaves [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Complexity.InSizeDepth.razborov_smolensky [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.correlation_bound [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.root_cannot_be_tested [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.basic_scheme_secure [46 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.dealer_one [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.dealer_misfires [16 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.error_free_shallow [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.error_free_correct [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.error_free_close [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.combine_correct [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.combine_secure [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.combine_shallow [18 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.few_levels [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.treeScheme_correct [72 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.treeScheme_shallow [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.treeScheme_secure [70 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.exists_tree_family [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.treeScheme_climbed [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.treeScheme_tabulated [73 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.treeScheme_broken_in_polynomial_time [80 declarations outside the trusted modules] (72 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.two_primes_need_lower_bound (8 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.Secure.strings (0 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.encryption_as_printed [10 declarations outside the trusted modules] (60 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.inTheClear_insecure [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.parity_insecure [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.secure_and_insecure (5 declarations replayed)
+PROOF-ONLY ConstantDepthEncryption.NP_not_subset_AC0Mod (5 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP tree-scheme d7294383443e506a passed

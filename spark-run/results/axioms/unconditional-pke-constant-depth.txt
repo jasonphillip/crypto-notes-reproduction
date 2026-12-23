@@ -1,0 +1,119 @@
+# lean exit status 0
+# theorems asked: 14
+'ConstantDepthEncryption.encryption_in_constant_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.EncryptionInConstantDepth : Prop :=
+∃ pk sk ct E, ConstantDepthEncryption.IsConstantDepthEncryption E
+'ConstantDepthEncryption.attacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.Attacks : Prop :=
+∃ pk sk ct E,
+  ConstantDepthEncryption.IsConstantDepthEncryption E ∧
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ConstantDepthEncryption.KeyRecovered (E n) n n.log2.log2 ∧
+        ConstantDepthEncryption.KeyRecovered (E n) (2 ^ n.log2 ^ n.log2.log2) 3
+'ConstantDepthEncryption.security_needs_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.SecurityNeedsLowerBound : Prop :=
+∀ (m : ℕ) (pk sk ct : ℕ → ℕ) (E : ConstantDepthEncryption.Family pk sk ct),
+  (∃ c d, ∀ (n : ℕ), ConstantDepthEncryption.SchemeInAC0 (E n) (n ^ c + c) d) →
+    (∀ (n : ℕ), (E n).Correct 0) →
+      (∀ (c d : ℕ),
+          ∀ᶠ (n : ℕ) in Filter.atTop,
+            ConstantDepthEncryption.Secure (E n) (Complexity.GateSet.andOrMod m) (n ^ c) d (1 / 2)) →
+        ¬Complexity.NP ⊆ Complexity.AC0Mod m
+'ConstantDepthEncryption.prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.PrimePowers : Prop :=
+∀ (pk sk ct : ℕ → ℕ) (E : ConstantDepthEncryption.Family pk sk ct),
+  ConstantDepthEncryption.IsConstantDepthEncryption E →
+    ∀ (q d A : ℕ),
+      IsPrimePow q →
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ConstantDepthEncryption.Secure (E n) (Complexity.GateSet.andOrMod q) ⌊2 ^ Real.logb 2 ↑n ^ A⌋₊ d
+            (↑n ^ (-Real.logb 2 ↑n))
+'ConstantDepthEncryption.many_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.ManyBits : Prop :=
+∀ (pk sk ct : ℕ → ℕ) (E : ConstantDepthEncryption.Family pk sk ct),
+  ConstantDepthEncryption.IsConstantDepthEncryption E →
+    ∀ (p d A c : ℕ),
+      Nat.Prime p →
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ k ≤ n ^ c,
+            ∀ (m m' : Fin k → Bool),
+              ConstantDepthEncryption.LookAlike (Complexity.GateSet.andOrMod p) ⌊2 ^ Real.logb 2 ↑n ^ A⌋₊ d
+                (↑n ^ (↑c - Real.logb 2 ↑n)) (ConstantDepthEncryption.viewOfString (E n) m)
+                (ConstantDepthEncryption.viewOfString (E n) m')
+'ConstantDepthEncryption.block_scheme_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.BlockSchemeWorks : Prop :=
+∃ c,
+  ∀ t ≥ 1,
+    (ConstantDepthEncryption.blockFamily t).Correct 0 ∧
+      ConstantDepthEncryption.SchemeInAC0 (ConstantDepthEncryption.blockFamily t) ((2 ^ (8 * t)) ^ c) 3 ∧
+        Complexity.len
+            (Matrix (ConstantDepthEncryption.Coordinate t) (ConstantDepthEncryption.Coordinate t) Complexity.F2) <
+          (2 ^ (8 * t)) ^ 3
+'ConstantDepthEncryption.block_scheme_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.BlockSchemeSecure : Prop :=
+∀ (d c : ℕ),
+  ∀ᶠ (t : ℕ) in Filter.atTop,
+    ConstantDepthEncryption.Secure (ConstantDepthEncryption.blockFamily t) Complexity.GateSet.andOr ((2 ^ (8 * t)) ^ c)
+      d (1 / (2 ^ (8 * t)) ^ c)
+'ConstantDepthEncryption.block_scheme_searched' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.BlockSchemeBrokenBySearch : Prop :=
+∃ c d,
+  ∀ t ≥ 1,
+    ∃ eve,
+      ConstantDepthEncryption.HasCircuit Complexity.GateSet.andOr eve ((2 ^ (8 * t)) ^ (c * t)) d ∧
+        ∀ (b : Bool), ConstantDepthEncryption.guessingError (ConstantDepthEncryption.blockFamily t) eve b = 0
+'ConstantDepthEncryption.block_scheme_eliminated' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.BlockSchemeBrokenInPolynomialTime : Prop :=
+∃ eve,
+  Complexity.PolyTime eve ∧
+    ∀ t ≥ 1,
+      ∀ (b : Bool),
+        ConstantDepthEncryption.guessingError (ConstantDepthEncryption.blockFamily t) (fun view => eve ⟨t, view⟩) b = 0
+'ConstantDepthEncryption.sparse_key_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.SparseKeyAssumption : Prop :=
+∀ (d c : ℕ),
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (κ : ℕ),
+      ConstantDepthEncryption.IsLogSquared κ n →
+        ConstantDepthEncryption.LookAlike Complexity.GateSet.andOr (n ^ c) d (1 / ↑n ^ c)
+          (ConstantDepthEncryption.sparseProduct n n κ)
+          (unif (Matrix (Fin n) (Fin n) Complexity.F2 × Cryptography.Str n))
+'ConstantDepthEncryption.candidate_in_AC0' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.CandidateInAC0 : Prop :=
+∃ d,
+  ∀ (c₀ : ℕ),
+    ∃ c,
+      ∀ (ℓ κ R : ℕ),
+        ConstantDepthEncryption.IsLogSquared κ (ℓ + 1) →
+          R ≤ (ℓ + 1) ^ c₀ →
+            have E := ConstantDepthEncryption.candidate ℓ κ R;
+            ConstantDepthEncryption.RandomInAC0 (fun x => E.gen) ((ℓ + 2) ^ c) d ∧
+              ConstantDepthEncryption.RandomInAC0 (Function.uncurry E.enc) ((ℓ + 2) ^ c) d ∧
+                ConstantDepthEncryption.InAC0 (Function.uncurry fun sk => E.dec ↑sk) ((ℓ + 2) ^ c) d ∧
+                  ∀ keys ∈ E.gen.support, hammingNorm keys.2 ≤ κ + 1
+'ConstantDepthEncryption.candidate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.CandidateCorrect : Prop :=
+∀ (ℓ κ R : ℕ),
+  ∀ keys ∈ (ConstantDepthEncryption.candidate ℓ κ R).gen.support,
+    (ConstantDepthEncryption.candidate ℓ κ R).error keys false = 0 ∧
+      (ConstantDepthEncryption.candidate ℓ κ R).error keys true = 1 / 2 ^ R
+'ConstantDepthEncryption.candidate_secure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.CandidateSecure : Prop :=
+∀ (c₀ d c : ℕ),
+  ∀ᶠ (ℓ : ℕ) in Filter.atTop,
+    ∀ (κ R : ℕ),
+      ConstantDepthEncryption.IsLogSquared κ (ℓ + 1) →
+        R ≤ (ℓ + 1) ^ c₀ →
+          ConstantDepthEncryption.Secure (ConstantDepthEncryption.candidate ℓ κ R) Complexity.GateSet.andOr
+            ((ℓ + 1) ^ c) d (1 / (↑ℓ + 1) ^ c)
+'ConstantDepthEncryption.candidate_eliminated' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ConstantDepthEncryption.Statements.CandidateBrokenInPolynomialTime : Prop :=
+∃ eve,
+  Complexity.PolyTime eve ∧
+    ∀ (ℓ κ R : ℕ),
+      ConstantDepthEncryption.guessingError (ConstantDepthEncryption.candidate ℓ κ R) (fun view => eve ⟨ℓ, ⟨R, view⟩⟩)
+            false =
+          0 ∧
+        ConstantDepthEncryption.guessingError (ConstantDepthEncryption.candidate ℓ κ R) (fun view => eve ⟨ℓ, ⟨R, view⟩⟩)
+            true ≤
+          1 / 2 ^ R

@@ -1,0 +1,156 @@
+# 2026-12-23T02:01:34Z  check.py pke-from-small-obfuscator  JOBS=4
+OK PathHiding.CodeLengths 4s
+OK PathHiding.Garbling.Circuits 5s
+OK Shared.Cryptography.PublicKey.Padding 6s
+OK PathHiding.Definitions.Scheme 6s
+OK Shared.Cryptography.Pseudorandom.LazyCircuits 6s
+OK PathHiding.Garbling.GateByGate 7s
+OK PathHiding.Encryption.Words 7s
+OK PathHiding.Obfuscators.Descriptions 7s
+OK PathHiding.Statements.Steps 6s
+OK PathHiding.Garbling.Decomposable 7s
+OK PathHiding.Encryption.Steering 6s
+OK PathHiding.Obfuscators.Universal 7s
+OK Shared.Cryptography.Definitions.ProgramObfuscation 6s
+OK PathHiding.Encryption.Correctness 7s
+OK Shared.Complexity.Machines.ObliviousWindows 6s
+OK PathHiding.Encoding.Slots 7s
+OK Shared.Cryptography.PublicKey.Hardwiring 5s
+OK PathHiding.Encoding.NodeProgram 4s
+OK PathHiding.Encryption.Trace 5s
+OK Shared.Cryptography.Pseudorandom.Tree 6s
+OK Shared.Cryptography.PublicKey.Programs 6s
+OK PathHiding.Encryption.Worlds 4s
+OK Shared.Complexity.PolyTime.Bits.Renaming 6s
+OK Shared.Cryptography.Definitions.Puncturing 4s
+OK PathHiding.Encoding.NodeCircuit 12s
+OK Shared.Complexity.Machines.ObliviousCircuits 6s
+OK Shared.Cryptography.Pseudorandom.Generators 6s
+OK Shared.Cryptography.Pseudorandom.Puncturing 7s
+OK PathHiding.Encoding.Construction 5s
+OK PathHiding.Trees.Renaming 5s
+OK PathHiding.Definitions.FunctionalEncryption 5s
+OK Shared.Cryptography.PublicKey.Obfuscation 7s
+OK PathHiding.Encoding.Correctness 6s
+OK PathHiding.FunctionalEncryption.FromObfuscation.OneTime 6s
+OK PathHiding.Obfuscators.Exponent 7s
+OK PathHiding.Encryption.FalseTag 9s
+OK PathHiding.Encoding.Obfuscation 5s
+OK PathHiding.FunctionalEncryption.Basic 4s
+OK PathHiding.Encryption.HiddenBranch 4s
+OK PathHiding.Obfuscators.FromMaps 3s
+OK Shared.Complexity.Machines.Oblivious 6s
+OK PathHiding.Assembly.AnyProgram 5s
+OK PathHiding.Encoding.Contexts 7s
+OK PathHiding.FunctionalEncryption.FromObfuscation.Security 4s
+OK Shared.Cryptography.Pseudorandom.Functions 5s
+OK PathHiding.Encryption.IdealGame 4s
+OK PathHiding.Definitions.MachineObfuscators 4s
+OK PathHiding.Encoding.Isolation 7s
+OK PathHiding.Assembly.RandomSetup 4s
+OK PathHiding.FunctionalEncryption.Circuits 5s
+OK PathHiding.Encryption.Security 4s
+OK PathHiding.Assembly.Programs 6s
+OK PathHiding.Encoding.Switching 10s
+OK PathHiding.FunctionalEncryption.Square 5s
+OK PathHiding.Assembly.Parameters 3s
+OK PathHiding.Obfuscators.LogInputs 6s
+OK PathHiding.Obfuscators.Powers 7s
+OK PathHiding.Encoding.Descent 11s
+OK PathHiding.Statements 3s
+OK PathHiding.Machines.ToCircuits 9s
+OK PathHiding.Encryption.ChosenCiphertexts 9s
+OK PathHiding.Encoding.RunningTime 27s
+OK PathHiding.Obfuscators.TruthTable 5s
+OK PathHiding.Trees.Threshold 5s
+OK PathHiding.Assembly.Scheme 7s
+OK PathHiding.FunctionalEncryption.Obfuscator 6s
+OK PathHiding.Encoding 4s
+OK PathHiding.Sanity 4s
+OK PathHiding.FunctionalEncryption.FromObfuscation 7s
+OK PathHiding.Assembly 6s
+OK PathHiding.Obfuscators 4s
+OK PathHiding.FunctionalEncryption.OneWay 5s
+OK Shared.Cryptography.OneWay.Generator 4s
+OK PathHiding.Machines.FromObfuscation 5s
+OK PathHiding.Statements.Machines 5s
+OK PathHiding.Main 4s
+OK PathHiding.Machines 4s
+built 242 of 242 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Netlist 4s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Cryptography.Definitions.Pseudorandomness 4s
+OK PathHiding.Definitions.FunctionalEncryption 4s
+OK Shared.Cryptography.Definitions.Obfuscation 5s
+OK Shared.Cryptography.Definitions.Encryption 5s
+OK PathHiding.Definitions.Obfuscators 3s
+OK PathHiding.Statements 5s
+OK PathHiding.Definitions.Trees 5s
+OK PathHiding.Definitions.MachineObfuscators 5s
+OK PathHiding.Statements.Machines 3s
+OK PathHiding.Definitions.Scheme 4s
+OK PathHiding.Statements.Steps 4s
+built 21 of 21 modules
+TRUSTED 8 files, 709 lines
+LIBRARY 13 files, 1128 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS PathHiding.main_theorem : PathHiding.MainTheorem (3573 declarations replayed)
+PASS PathHiding.subexponential_form : PathHiding.SubexponentialForm (2 declarations replayed)
+PASS PathHiding.any_power_below_one : PathHiding.AnyPowerBelowOne (41 declarations replayed)
+PASS PathHiding.from_functional_encryption : PathHiding.FromFunctionalEncryption (279 declarations replayed)
+PASS PathHiding.functional_encryption_gives_both : PathHiding.FunctionalEncryptionGivesBoth (2 declarations replayed)
+PASS PathHiding.sxio_is_compressing : PathHiding.SXiOIsCompressing (2 declarations replayed)
+PASS PathHiding.checkable_equivalences_suffice : PathHiding.CheckableEquivalencesSuffice (27 declarations replayed)
+PASS PathHiding.machine_sxio_is_compressing : PathHiding.MachineSXiOIsCompressing (231 declarations replayed)
+PASS PathHiding.path_hiding_from_obfuscator : PathHiding.PathHidingFromObfuscator (0 declarations replayed)
+PASS PathHiding.simulation_from_siblings : PathHiding.SimulationFromSiblings (5 declarations replayed)
+PASS PathHiding.obfuscation_from_path_hiding : PathHiding.ObfuscationFromPathHiding (28 declarations replayed)
+PASS PathHiding.encapsulation_is_correct : PathHiding.EncapsulationIsCorrect (0 declarations replayed)
+PASS PathHiding.encapsulation_is_secure : PathHiding.EncapsulationIsSecure (0 declarations replayed)
+PASS PathHiding.encryption_is_secure : PathHiding.EncryptionIsSecure (0 declarations replayed)
+PASS PathHiding.scheme_from_obfuscator : PathHiding.SchemeFromObfuscator (0 declarations replayed)
+PASS PathHiding.descriptions_are_circuits : PathHiding.DescriptionsAreCircuits (9 declarations replayed)
+PASS PathHiding.any_power_above_one_is_free : PathHiding.AnyPowerAboveOneIsFree (4 declarations replayed)
+PASS PathHiding.hypotheses_follow_from_obfuscation : PathHiding.HypothesesFollowFromObfuscation (259 declarations replayed)
+PASS PathHiding.subexponential_hypothesis_follows : PathHiding.SubexponentialHypothesisFollows (2 declarations replayed)
+PASS PathHiding.machine_sxio_from_obfuscation : PathHiding.MachineSXiOFromObfuscation (106 declarations replayed)
+PROOF-ONLY PathHiding.CompressingObfuscatorExists.ccaEncryptionExists [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.exists_description [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.exists_universal [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.expand_alike [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.table_alike [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.punctured_alike [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.TreeProgram.walk_whole (0 declarations replayed)
+PROOF-ONLY PathHiding.TreeProgram.value_dummy_self (0 declarations replayed)
+PROOF-ONLY PathHiding.TreeProgram.walk_dummy_sibling (0 declarations replayed)
+PROOF-ONLY PathHiding.Generators.run_firstTag [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.Generators.pr_triggered [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.Scheme.truthful_encapsulate [4 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PathHiding.Scheme.real_alike_ideal [14 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.Garbling.evaluate_garbleCircuit [43 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.Garbling.garbleCircuit_alike [54 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.Setting.encode_alike_simulation [181 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PathHiding.exists_plain_obfuscator (5 declarations replayed)
+PROOF-ONLY PathHiding.exists_empty_obfuscator (1 declarations replayed)
+PROOF-ONLY PathHiding.ObfuscatorWithWork.exists_all_three (4 declarations replayed)
+PROOF-ONLY PathHiding.exists_clear_functionalEncryption (1 declarations replayed)
+PROOF-ONLY PathHiding.FunctionalEncryption.Correct.not_indist (1 declarations replayed)
+PROOF-ONLY PathHiding.TreeProgram.AgreeOff.value_eq (1 declarations replayed)
+PROOF-ONLY PathHiding.exists_table_encoding (1 declarations replayed)
+PROOF-ONLY PathHiding.Encoding.not_hidesPath (1 declarations replayed)
+PROOF-ONLY PathHiding.exists_room (6 declarations replayed)
+PROOF-ONLY PathHiding.exists_setting [131 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY PathHiding.oneWayFunctionExists_of_conclusion (138 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 7c3720f3e20683dc passed

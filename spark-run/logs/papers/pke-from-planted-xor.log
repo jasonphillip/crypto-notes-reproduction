@@ -1,0 +1,197 @@
+# 2026-12-23T01:56:35Z  check.py pke-from-planted-xor  JOBS=4
+OK PlantedXor.Factoring.Words 3s
+OK PlantedXor.Lookup.Shifts 4s
+OK PlantedXor.Definitions 5s
+OK PlantedXor.Lookup.Lines 5s
+OK PlantedXor.Additive 3s
+OK PlantedXor.Hybrids.Setting 4s
+OK PlantedXor.Variants.Enlarging 5s
+OK PlantedXor.IdentityFactor.RandomSubspace 7s
+OK PlantedXor.Factoring.Shifts 5s
+OK PlantedXor.Hybrids.Basic 3s
+OK PlantedXor.Lookup.Field 4s
+OK PlantedXor.Factoring.Convexity 4s
+OK PlantedXor.Hybrids.Many 4s
+OK PlantedXor.FreshNoise.Circuits 5s
+OK PlantedXor.Lookup.ByShifts 4s
+OK PlantedXor.Noise 5s
+OK PlantedXor.FreshNoise.Codewords 4s
+OK PlantedXor.Masking.Procedures 5s
+OK PlantedXor.Factoring.Layout 7s
+OK PlantedXor.Lookup.Computed 5s
+OK PlantedXor.Factoring.Basic 6s
+OK PlantedXor.IdentityFactor.TallIdentity 8s
+OK PlantedXor.Masking.Pad 6s
+OK PlantedXor.Shortening.Cutoff 5s
+OK PlantedXor.Masking.Decomposable 8s
+OK PlantedXor.Factoring.Products 6s
+OK PlantedXor.Shortening.NewKey 5s
+OK PlantedXor.FreshNoise.GateIdentity 8s
+OK PlantedXor.Shortening.Spare 9s
+OK PlantedXor.Factoring.Stages 11s
+OK PlantedXor.Masking.InOrder 6s
+OK Shared.Cryptography.OneWay.LinearHash 6s
+OK PlantedXor.FreshNoise.TopUp.Frames 5s
+OK PlantedXor.Factoring.Grid 4s
+OK PlantedXor.ChosenCiphertexts.Simulation 3s
+OK PlantedXor.FreshNoise.TopUp.Linearize 7s
+OK PlantedXor.Factoring.Shorter 10s
+OK PlantedXor.FreshNoise.Codes 4s
+OK PlantedXor.FreshNoise.Cascade 5s
+OK PlantedXor.Shortening.Halving 7s
+OK PlantedXor.Scheme.Correctness 5s
+OK PlantedXor.ChosenCiphertexts.Authenticator 5s
+OK PlantedXor.Factoring.Larger 6s
+OK PlantedXor.IdentityFactor.Computation 7s
+OK PlantedXor.FreshNoise.InputIdentity 6s
+OK Shared.Cryptography.UniformAdvice 7s
+OK PlantedXor.IdentityFactor.NewPad 3s
+OK PlantedXor.FreshNoise.TopUp.SecretRank 9s
+OK PlantedXor.FreshNoise.Gates 6s
+OK PlantedXor.Shortening.Iterated 4s
+OK PlantedXor.ChosenCiphertexts.Wrapping 5s
+OK PlantedXor.FreshNoise.Decoder 5s
+OK PlantedXor.ChosenCiphertexts.Sealing 3s
+OK PlantedXor.FreshNoise.TopUp.Triple 4s
+OK PlantedXor.Hybrids.Reduction 4s
+OK PlantedXor.IdentityFactor.Diagonal 8s
+OK PlantedXor.Shortening.Tree 4s
+OK PlantedXor.Factoring 11s
+OK PlantedXor.FreshNoise.Inputs 7s
+OK PlantedXor.IdentityFactor.TallPad 15s
+OK PlantedXor.FreshNoise.Encoding 9s
+OK PlantedXor.FreshNoise.TopUp 14s
+OK PlantedXor.Attackers.Tables 8s
+OK PlantedXor.Shortening.WithIdentity 7s
+OK PlantedXor.ChosenCiphertexts.Encapsulation 6s
+OK PlantedXor.Attackers.Circuits 4s
+OK PlantedXor.Attackers.Algorithms 3s
+OK PlantedXor.FreshNoise.Beaver 7s
+OK PlantedXor.Statements 4s
+OK PlantedXor.IdentityFactor.Taller 6s
+OK PlantedXor.FreshNoise.Garbling 4s
+OK PlantedXor.Attackers.Transfer 5s
+OK PlantedXor.FreshNoise.RowIdentities 5s
+OK PlantedXor.IdentityFactor.Rounds 5s
+OK PlantedXor.ChosenCiphertexts.Efficiency 11s
+OK PlantedXor.Scheme.Digits 5s
+OK PlantedXor.Variants.Basic 3s
+OK PlantedXor.FreshNoise.UniformMatrices 8s
+OK PlantedXor.Scheme.Security 8s
+OK PlantedXor.ChosenCiphertexts.Circuits 4s
+OK PlantedXor.ChosenCiphertexts.Hiding 9s
+OK PlantedXor.Variants.TableSize 3s
+OK PlantedXor.IdentityFactor.Decomposition 5s
+OK PlantedXor.Scheme.Secrets 3s
+OK PlantedXor.Scheme.Range 7s
+OK PlantedXor.Variants.ZeroSum 6s
+OK PlantedXor.NoisyRows 3s
+OK PlantedXor.Scheme.Running 7s
+OK PlantedXor.Sanity 11s
+OK PlantedXor.ChosenCiphertexts.SessionKey 10s
+OK PlantedXor.ChosenCiphertexts.Algorithms 8s
+OK PlantedXor.Variants.WithoutAdvice 5s
+OK Shared.Algebra.Codes.Krawtchouk 8s
+OK PlantedXor.Scheme 4s
+OK PlantedXor.Variants.Monotonicity 4s
+OK PlantedXor.ChosenCiphertexts.Parameters 8s
+OK PlantedXor.Variants.SearchToDecision 7s
+OK PlantedXor.ChosenCiphertexts.OnStrings 7s
+OK PlantedXor.Levels 5s
+OK PlantedXor.Lookup 5s
+OK PlantedXor.Variants.LinearTests 7s
+OK PlantedXor.Variants.Independent 7s
+OK PlantedXor.Variants.Conditions 4s
+OK PlantedXor.Scheme.NoiseLaw 5s
+OK PlantedXor.ChosenCiphertexts 7s
+OK PlantedXor.Main 4s
+built 274 of 274 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Algebra.Hamming 5s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Probability.Fourier.Definitions 4s
+OK Shared.Cryptography.Definitions.NoisyEquations 4s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Cryptography.Definitions.Encryption 4s
+OK PlantedXor.Definitions 3s
+OK PlantedXor.Statements 4s
+built 17 of 17 modules
+TRUSTED 2 files, 317 lines
+LIBRARY 15 files, 1302 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS PlantedXor.gives_encryption : PlantedXor.GivesEncryption (3738 declarations replayed)
+PASS PlantedXor.shift_has_low_degree : PlantedXor.ShiftHasLowDegree (9 declarations replayed)
+PASS PlantedXor.shift_on_hundred_bits : PlantedXor.ShiftOnHundredBits (14 declarations replayed)
+PASS PlantedXor.lookup_has_low_degree : PlantedXor.LookupHasLowDegree (7 declarations replayed)
+PASS PlantedXor.never_errs : PlantedXor.NeverErrs (2 declarations replayed)
+PASS PlantedXor.runs_in_polynomial_time : PlantedXor.RunsInPolynomialTime (3 declarations replayed)
+PASS PlantedXor.concrete_security : PlantedXor.ConcreteSecurity (12 declarations replayed)
+PASS PlantedXor.noise_is_nearly_uniform : PlantedXor.NoiseIsNearlyUniform (42 declarations replayed)
+PASS PlantedXor.polynomial_security : PlantedXor.PolynomialSecurity (20 declarations replayed)
+PASS PlantedXor.uniform_security : PlantedXor.UniformSecurity (6 declarations replayed)
+PASS PlantedXor.chosen_plaintext_security : PlantedXor.ChosenPlaintextSecurity (0 declarations replayed)
+PASS PlantedXor.chosen_ciphertext_security : PlantedXor.ChosenCiphertextSecurity (368 declarations replayed)
+PASS PlantedXor.search_to_decision : PlantedXor.SearchToDecision (0 declarations replayed)
+PASS PlantedXor.sufficient_conditions : PlantedXor.SufficientConditions (0 declarations replayed)
+PASS PlantedXor.christ_gunn_suffices : PlantedXor.ChristGunnSuffices (6 declarations replayed)
+PASS PlantedXor.resists_linear_tests : PlantedXor.ResistsLinearTests (51 declarations replayed)
+PROOF-ONLY PlantedXor.DecisionHard.larger (0 declarations replayed)
+PROOF-ONLY PlantedXor.decisionHard_of_zeroSum (0 declarations replayed)
+PROOF-ONLY PlantedXor.decisionHard_of_zeroSum_odd (2 declarations replayed)
+PROOF-ONLY PlantedXor.DecisionHard.zeroSum (10 declarations replayed)
+PROOF-ONLY PlantedXor.DecisionHard.independent [1 declarations outside the trusted modules] (32 declarations replayed)
+PROOF-ONLY PlantedXor.Hybrid.exists_reductions [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.Masking.pad [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.selfCorrects_lagrange [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.Lookup.lookupWith_shift [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.Factorization.larger [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.exact_shortening [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.factorization [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.halving [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.iterated_shortening [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.decomposable_with_identity [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.IdentityFactor.random_subspace [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.IdentityFactor.tall_pad [57 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.IdentityFactor.blockDiagonal_eq_layOut [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.decomposition [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.top_up [55 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.Garbling.keyDependent_hybrid [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.Garbling.exists_decoder [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.garbling [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.uniform_matrices [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.exists_noisyCode [61 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.noisyRows_alike [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY PlantedXor.security_at_level [5 declarations outside the trusted modules] (13 declarations replayed)
+PROOF-ONLY PlantedXor.encryption_exists (52 declarations replayed)
+PROOF-ONLY PlantedXor.encryption_exists_of_log_summands (1 declarations replayed)
+PROOF-ONLY PlantedXor.exists_runs_inRange (0 declarations replayed)
+PROOF-ONLY PlantedXor.many_summands_are_hard (25 declarations replayed)
+PROOF-ONLY PlantedXor.one_summand_is_easy (9 declarations replayed)
+PROOF-ONLY PlantedXor.many_summands_are_hidden (1 declarations replayed)
+PROOF-ONLY PlantedXor.not_searchHard_const (2 declarations replayed)
+PROOF-ONLY PlantedXor.searchHard_of_length (17 declarations replayed)
+PROOF-ONLY PlantedXor.assumptions_hold (27 declarations replayed)
+PROOF-ONLY PlantedXor.not_assumption_zero (10 declarations replayed)
+PROOF-ONLY PlantedXor.not_uniformAssumption_zero (8 declarations replayed)
+PROOF-ONLY PlantedXor.searchHard_of_decisionHard (0 declarations replayed)
+PROOF-ONLY PlantedXor.exists_reduction [46 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY PlantedXor.far_from_uniform (2 declarations replayed)
+PROOF-ONLY PlantedXor.no_secret_is_broken (2 declarations replayed)
+PROOF-ONLY PlantedXor.minRank_far_from_uniform (2 declarations replayed)
+PROOF-ONLY PlantedXor.minRank_without_noise (38 declarations replayed)
+PROOF-ONLY PlantedXor.le_of_nearlyPolynomial (1 declarations replayed)
+PROOF-ONLY PlantedXor.uniformlyCCA_of_ignores (1 declarations replayed)
+PROOF-ONLY PlantedXor.not_uniformlyCCA_of_malleable (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 0f6a7d916937c066 passed

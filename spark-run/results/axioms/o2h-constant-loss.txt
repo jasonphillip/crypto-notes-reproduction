@@ -1,0 +1,222 @@
+# lean exit status 0
+# theorems asked: 19
+'OneWayToHiding.constant_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.ConstantLoss : Prop :=
+∀ (ι : Type) [inst : Fintype ι] [inst_1 : DecidableEq ι] (μ : Law (OneWayToHiding.BlockSetting ι)) (n : ℕ),
+  128 ≤ n → OneWayToHiding.LossAtMost 30.7 n (μ.ex fun x => x.gap n) fun t => μ.ex fun x => x.flagProb n t
+'OneWayToHiding.logarithmic_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.LogarithmicLoss : Prop :=
+∀ (ι : Type) [inst : Fintype ι] [inst_1 : DecidableEq ι] (μ : Law (OneWayToHiding.BlockSetting ι)) (n l : ℕ),
+  1 ≤ n →
+    n ≤ 2 ^ l →
+      OneWayToHiding.LossAtMost (12 * ↑l + 50) n (μ.ex fun x => x.gap n) fun t =>
+        OneWayToHiding.lingerAverage l fun u => μ.ex fun x => x.findProb n u t
+'OneWayToHiding.detecting_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.DetectingCircuit : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (k h n l : ℕ),
+  A.Fits k h n →
+    128 ≤ n →
+      n ≤ 2 ^ l →
+        ∃ E,
+          (∀ (t : ℕ), (E t).WithinSteps k h n l t ∧ (E t).FalseAlarms (4 * ↑t ^ 2)) ∧
+            ∀ (μ : Law (OneWayToHiding.Setting A)),
+              OneWayToHiding.LossAtMost 30.7 n (OneWayToHiding.advantage μ) fun t => (E t).detects μ
+'OneWayToHiding.finding_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.FindingCircuit : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (k h n l : ℕ),
+  A.Fits k h n →
+    n ≤ 2 ^ l →
+      ∃ E,
+        (∀ (t : ℕ), (E t).WithinSteps k h n l t) ∧
+          ∀ (μ : Law (OneWayToHiding.Setting A)),
+            OneWayToHiding.LossAtMost (12 * ↑l + 50) n (OneWayToHiding.advantage μ) fun t => (E t).finds μ
+'OneWayToHiding.constant_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.ConstantOverhead : Prop :=
+∀ (gates : List Shared.Quantum.QGate),
+  ∃ c,
+    ∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (h T : ℕ),
+      have n := T / h + 128;
+      have l := Nat.clog 2 n;
+      have cost := fun t => ↑c * ↑T * ((↑t + 1) / (↑n + 1));
+      have memory := c * T + 4 * A.circuit.memory;
+      (∀ (g : Shared.Quantum.PlacedGate (Shared.Quantum.gatesOn 3) A.Qubit),
+          OneWayToHiding.Operation.gate g ∈ A.circuit → g.gate ∈ gates) →
+        (∀ (m m' : OneWayToHiding.Access A.Qubit),
+            OneWayToHiding.Operation.access m ∈ A.circuit → OneWayToHiding.Operation.access m' ∈ A.circuit → m = m') →
+          OneWayToHiding.Circuit.cost { query := h, side := h, test := h } A.circuit ≤ T →
+            2 * (a + b) ≤ h →
+              l ≤ h →
+                h ≤ T →
+                  (∃ E,
+                      (∀ (t : ℕ),
+                          (E t).Uses { query := h, side := h, test := h } (cost t) memory ∧
+                            (E t).FalseAlarms (4 * ↑t ^ 2)) ∧
+                        ∀ (μ : Law (OneWayToHiding.Setting A)),
+                          OneWayToHiding.LossAtMost 30.7 n (OneWayToHiding.advantage μ) fun t => (E t).detects μ) ∧
+                    ∃ E,
+                      (∀ (t : ℕ), (E t).Uses { query := h, side := h, test := h } (cost t) memory) ∧
+                        ∀ (μ : Law (OneWayToHiding.Setting A)),
+                          OneWayToHiding.LossAtMost (12 * ↑l + 50) n (OneWayToHiding.advantage μ) fun t => (E t).finds μ
+'OneWayToHiding.without_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.WithoutMemory : Prop :=
+∃ c,
+  ∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (h n l : ℕ),
+    A.Fits 0 h n →
+      A.circuit.memory = 0 →
+        128 ≤ n →
+          n ≤ 2 ^ l →
+            have cost := fun t => (↑t + ↑n) * ↑h ^ 2 * 2 ^ (c * √(Real.logb 2 ↑n));
+            (∃ E,
+                (∀ (t : ℕ),
+                    (E t).Uses { query := h, side := h, test := h } (cost t) 0 ∧ (E t).FalseAlarms (4 * ↑t ^ 2)) ∧
+                  ∀ (μ : Law (OneWayToHiding.Setting A)),
+                    OneWayToHiding.LossAtMost 30.7 n (OneWayToHiding.advantage μ) fun t => (E t).detects μ) ∧
+              ∃ E,
+                (∀ (t : ℕ), (E t).Uses { query := h, side := h, test := h } (cost t) 0) ∧
+                  ∀ (μ : Law (OneWayToHiding.Setting A)),
+                    OneWayToHiding.LossAtMost (12 * ↑l + 50) n (OneWayToHiding.advantage μ) fun t => (E t).finds μ
+'OneWayToHiding.measured_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.MeasuredRun : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    ∃ E,
+      (∀ (p : OneWayToHiding.Prices), E.Uses p (2 * ↑(A.run p 1)) A.circuit.memory) ∧
+        E.FalseAlarms (8 * ↑A.circuit.queries) ∧
+          ∀ (μ : Law (OneWayToHiding.Setting A)), OneWayToHiding.advantage μ ≤ √(↑d * (↑d + 1)) * E.finds μ
+'OneWayToHiding.without_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.WithoutTest : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    ∃ E,
+      (∀ (p : OneWayToHiding.Prices), E.Uses p (2 * ↑(A.run p 0)) A.circuit.memory) ∧
+        E.NeverTests ∧
+          ∀ (μ : Law (OneWayToHiding.Setting A)), OneWayToHiding.advantage μ ≤ 8 * ↑d * ↑A.circuit.queries * E.finds μ
+'OneWayToHiding.test_is_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.TestIsNeeded : Prop :=
+∀ (d k : ℕ) (ε : ℝ),
+  1 ≤ d →
+    1 ≤ k →
+      0 < ε →
+        ∃ a A μ,
+          A.circuit.queries = d * k ∧
+            A.circuit.HasQueryDepth d ∧
+              0 < OneWayToHiding.advantage μ ∧
+                ∀ (E : OneWayToHiding.Extractor A),
+                  E.NeverTests → (1 - ε) * (4 * ↑d * (↑d * ↑k)) * E.finds μ ≤ OneWayToHiding.advantage μ
+'OneWayToHiding.unpredictable_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.UnpredictableSet : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    ∀ (μ : Law (OneWayToHiding.Setting A)) (p : ℝ),
+      OneWayToHiding.Unpredictable μ p → OneWayToHiding.advantage μ ≤ 8 * ↑d * ↑A.circuit.queries * p
+'OneWayToHiding.amplified_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.AmplifiedSegment : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ) (p : OneWayToHiding.Prices),
+  A.circuit.HasQueryDepth d →
+    3 ≤ d →
+      ∃ E Λ,
+        E.Uses p (A.threeRuns p d) A.circuit.memory ∧
+          0 < Λ ∧
+            Λ < 25 * ↑d ^ (2 / 3) ∧
+              (2 ^ 14 ≤ d → E.FalseAlarms (13 * ↑d * ↑A.circuit.queries / Λ)) ∧
+                ∀ (μ : Law (OneWayToHiding.Setting A)), OneWayToHiding.advantage μ ≤ Λ * E.finds μ
+'OneWayToHiding.weak_measurements' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.WeakMeasurements : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    1 ≤ d →
+      ∃ E,
+        (∀ (p : OneWayToHiding.Prices), E.Uses p (2 * ↑(A.run p 2)) A.circuit.memory) ∧
+          ∀ (μ : Law (OneWayToHiding.Setting A)),
+            OneWayToHiding.advantage μ ≤ (2.4 + 3 / 8 * Real.logb 2 ↑d) * E.findsWithBoth μ
+'OneWayToHiding.forwards_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.ForwardsOnly : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    1 ≤ d →
+      ∃ E,
+        (∀ (p : OneWayToHiding.Prices), E.Uses p (↑(A.run p 2)) A.circuit.memory) ∧
+          E.OnlyWatches ∧
+            ∀ (μ : Law (OneWayToHiding.Setting A)),
+              OneWayToHiding.advantage μ ≤ (2 + Real.log ↑d) * √(E.findsWithBoth μ)
+'OneWayToHiding.transform_by_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.TransformByWalk : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d k h n l : ℕ),
+  A.circuit.HasQueryDepth d →
+    A.Fits k h n →
+      128 ≤ n →
+        n ≤ 2 ^ l →
+          ∃ E,
+            (∀ (t : ℕ), (E t).WithinSteps k h n l t) ∧
+              ∀ (P : OneWayToHiding.Scheme) (T : OneWayToHiding.Transform P) (X : OneWayToHiding.Attack A T) (m₁ : P.M),
+                X.ccaAdvantage ≤
+                  31 *
+                        P.cpaAdvantage
+                          (X.cpaReduction m₁ fun e => OneWayToHiding.timeAverage n fun t => (E t).outputs e Set.univ) +
+                      250 * ↑n ^ 2 / ↑(Nat.card P.M) +
+                    T.errorTerm d A.circuit.queries
+'OneWayToHiding.transform_in_strict_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.TransformInStrictTime : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d k h n l : ℕ),
+  A.circuit.HasQueryDepth d →
+    A.Fits k h n →
+      128 ≤ n →
+        n ≤ 2 ^ l →
+          ∃ E,
+            (∀ (t : ℕ), (E t).WithinSteps k h n l t) ∧
+              ∀ (P : OneWayToHiding.Scheme) (T : OneWayToHiding.Transform P) (X : OneWayToHiding.Attack A T) (m₁ : P.M)
+                (r : ℕ),
+                X.ccaAdvantage ≤
+                  31 *
+                          P.cpaAdvantage
+                            (X.cpaReduction m₁ fun e =>
+                              OneWayToHiding.timeAverage n fun t =>
+                                if t < r * (n + 1) then (E t).outputs e Set.univ else 0) +
+                        250 * ↑n ^ 2 / ↑(Nat.card P.M) +
+                      T.errorTerm d A.circuit.queries +
+                    31 * Real.exp (-↑r)
+'OneWayToHiding.transform_by_measured_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.TransformByMeasuredRun : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    ∃ E,
+      (∀ (p : OneWayToHiding.Prices), E.Uses p (2 * ↑(A.run p 1)) A.circuit.memory) ∧
+        ∀ (P : OneWayToHiding.Scheme) (T : OneWayToHiding.Transform P) (X : OneWayToHiding.Attack A T) (m₁ : P.M),
+          X.ccaAdvantage ≤
+            √(↑d * (↑d + 1)) *
+                (P.cpaAdvantage (X.cpaReduction m₁ fun x => E.outputs x Set.univ) +
+                  8 * ↑A.circuit.queries / ↑(Nat.card P.M)) +
+              T.errorTerm d A.circuit.queries
+'OneWayToHiding.transform_by_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.TransformBySegment : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ) (p : OneWayToHiding.Prices),
+  A.circuit.HasQueryDepth d →
+    2 ^ 14 ≤ d →
+      ∃ E,
+        E.Uses p (A.threeRuns p d) A.circuit.memory ∧
+          ∀ (P : OneWayToHiding.Scheme) (T : OneWayToHiding.Transform P) (X : OneWayToHiding.Attack A T) (m₁ : P.M),
+            X.ccaAdvantage ≤
+              25 * ↑d ^ (2 / 3) * P.cpaAdvantage (X.cpaReduction m₁ fun x => E.outputs x Set.univ) +
+                  13 * ↑d * ↑A.circuit.queries / ↑(Nat.card P.M) +
+                T.errorTerm d A.circuit.queries
+'OneWayToHiding.transform_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.TransformOneWay : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    ∃ E,
+      (∀ (p : OneWayToHiding.Prices), E.Uses p (2 * ↑(A.run p 0)) A.circuit.memory) ∧
+        ∀ (P : OneWayToHiding.Scheme) (T : OneWayToHiding.Transform P) (X : OneWayToHiding.Attack A T),
+          X.ccaAdvantage ≤
+            8 * ↑d * ↑A.circuit.queries * P.owAdvantage (X.guessReduction E) + T.errorTerm d A.circuit.queries
+'OneWayToHiding.transform_deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OneWayToHiding.TransformDeterministic : Prop :=
+∀ (a b : ℕ) (A : OneWayToHiding.Attacker a b) (d : ℕ),
+  A.circuit.HasQueryDepth d →
+    1 ≤ d →
+      ∃ E,
+        (∀ (p : OneWayToHiding.Prices), E.Uses p (2 * ↑(A.run p 2)) A.circuit.memory) ∧
+          ∀ (P : OneWayToHiding.Scheme) (T : OneWayToHiding.Transform P) (X : OneWayToHiding.Attack A T),
+            Nat.card P.R = 1 →
+              X.ccaAdvantage ≤
+                (2.4 + 3 / 8 * Real.logb 2 ↑d) * P.owAdvantage (X.findReduction E) + P.error +
+                  16 * ↑d * ↑A.circuit.queries / ↑(Nat.card T.Seed)

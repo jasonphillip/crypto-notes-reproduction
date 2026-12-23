@@ -1,0 +1,155 @@
+# 2026-12-23T01:58:24Z  check.py pke-from-oil-and-vinegar  JOBS=4
+OK OilAndVinegar.Definitions.Encryption 3s
+OK OilAndVinegar.Background.Uniform 3s
+OK OilAndVinegar.Definitions.Assumptions 4s
+OK OilAndVinegar.Background.Matrices 5s
+OK OilAndVinegar.Background.Lift 3s
+OK OilAndVinegar.Mosaic.Code 4s
+OK OilAndVinegar.Background.FieldCoins 7s
+OK OilAndVinegar.SearchToDecision.SecondMoment 4s
+OK OilAndVinegar.Definitions.Construction 6s
+OK OilAndVinegar.Statements 4s
+OK OilAndVinegar.Mosaic.Heights 6s
+OK OilAndVinegar.Background.Pseudorandom 5s
+OK OilAndVinegar.Operators.Tiles 6s
+OK OilAndVinegar.Forms 5s
+OK OilAndVinegar.Background.Samples 5s
+OK OilAndVinegar.Mosaic.Cells 5s
+OK OilAndVinegar.Mosaic.Windows 5s
+OK OilAndVinegar.SearchToDecision.Identities 5s
+OK OilAndVinegar.Mosaic.Tiles 6s
+OK OilAndVinegar.SearchToDecision.LiftedForms 5s
+OK OilAndVinegar.Operators.Sizes 7s
+OK OilAndVinegar.SearchToDecision.Hybrids 5s
+OK OilAndVinegar.SearchToDecision.FixedKey 5s
+OK OilAndVinegar.SearchToDecision.Refresh 7s
+OK OilAndVinegar.Mosaic.Encoding 7s
+OK OilAndVinegar.Mosaic.Hybrid 5s
+OK Shared.Cryptography.OneWay.Determined 5s
+OK OilAndVinegar.Mosaic.Square 5s
+OK OilAndVinegar.Corollary.QuadraticForms 5s
+OK OilAndVinegar.SearchToDecision.Guess 9s
+OK OilAndVinegar.Corollary.Subspaces 4s
+OK OilAndVinegar.Mosaic.TimeRules 5s
+OK Shared.Cryptography.OneWay.FarApart 3s
+OK OilAndVinegar.SearchToDecision.Solver 6s
+OK OilAndVinegar.Background.Powers 3s
+OK OilAndVinegar.Mosaic.Counts 3s
+OK OilAndVinegar.Corollary.PolarForms 4s
+OK OilAndVinegar.Corollary.Values 4s
+OK OilAndVinegar.Transposes.Disguise 15s
+OK OilAndVinegar.Mosaic.Time 11s
+OK OilAndVinegar.Scheme.Strings 3s
+OK Shared.Cryptography.OneWay.Sources 6s
+OK Shared.Cryptography.PublicKey.Notions 3s
+OK OilAndVinegar.Mosaic.Security 7s
+OK OilAndVinegar.Mosaic.Parameters 8s
+OK Shared.Cryptography.OneWay.Transcripts 3s
+OK OilAndVinegar.Mosaic.Composition 9s
+OK OilAndVinegar.Corollary.Uniqueness 4s
+OK OilAndVinegar.SearchToDecision.Time 12s
+OK OilAndVinegar.Transposes.Reduction 12s
+OK OilAndVinegar.Corollary.Inversion 4s
+OK OilAndVinegar.Mosaic.OneEncoding 10s
+OK Shared.Cryptography.OneWay.FromKeyAgreement 4s
+OK OilAndVinegar.Scheme.FairCoins 5s
+OK OilAndVinegar.SearchToDecision.Circuit 7s
+OK OilAndVinegar.Transposes.SixProducts 8s
+OK OilAndVinegar.SearchToDecision.Parameters 6s
+OK OilAndVinegar.Mosaic.Rounds 6s
+OK OilAndVinegar.Statements.Steps 3s
+OK OilAndVinegar.Corollary.Planted 4s
+OK OilAndVinegar.Corollary.Circuits 5s
+OK OilAndVinegar.Sanity.Encryption 7s
+OK OilAndVinegar.Scheme.Correctness 5s
+OK OilAndVinegar.Transposes.Hybrids 16s
+OK OilAndVinegar.Scheme.Exponents 6s
+OK OilAndVinegar.SearchToDecision 6s
+OK OilAndVinegar.Scheme.Security 19s
+OK OilAndVinegar.Sanity.Assumptions 7s
+OK OilAndVinegar.Corollary 4s
+OK OilAndVinegar.Mosaic 7s
+OK OilAndVinegar.Scheme 9s
+OK OilAndVinegar.Transposes 15s
+OK OilAndVinegar.Sanity.Construction 10s
+OK OilAndVinegar.Sanity.Keys 8s
+OK OilAndVinegar.Main 4s
+built 246 of 246 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.LinearAlgebra.Definitions.Growth 5s
+OK Shared.Complexity.Math.F2 5s
+OK Shared.Cryptography.Definitions.Algorithms 5s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Cryptography.Definitions.Encryption 5s
+OK Shared.Complexity.Bits.Basic 7s
+OK OilAndVinegar.Definitions.Encryption 5s
+OK OilAndVinegar.Definitions.Assumptions 6s
+OK OilAndVinegar.Statements 3s
+OK OilAndVinegar.Definitions.Construction 5s
+OK OilAndVinegar.Statements.Steps 5s
+built 19 of 19 modules
+TRUSTED 5 files, 532 lines
+LIBRARY 14 files, 1332 lines
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+PASS OilAndVinegar.main_theorem : OilAndVinegar.MainTheorem (2947 declarations replayed)
+PASS OilAndVinegar.resists_chosen_plaintexts : OilAndVinegar.ResistsChosenPlaintexts (14 declarations replayed)
+PASS OilAndVinegar.fair_coins_suffice : OilAndVinegar.FairCoinsSuffice (172 declarations replayed)
+PASS OilAndVinegar.polar_forms_of_key : OilAndVinegar.PolarFormsOfKey (44 declarations replayed)
+PASS OilAndVinegar.hidden_oil_space_gives_hypothesis : OilAndVinegar.HiddenOilSpaceGivesHypothesis (93 declarations replayed)
+PASS OilAndVinegar.encryption_from_hidden_oil_space : OilAndVinegar.EncryptionFromHiddenOilSpace (4 declarations replayed)
+PASS OilAndVinegar.one_wayness_hides_oil_space : OilAndVinegar.OneWaynessHidesOilSpace (43 declarations replayed)
+PASS OilAndVinegar.one_wayness_gives_hypothesis : OilAndVinegar.OneWaynessGivesHypothesis (2 declarations replayed)
+PASS OilAndVinegar.encryption_from_one_wayness : OilAndVinegar.EncryptionFromOneWayness (2 declarations replayed)
+PASS OilAndVinegar.encryption_from_unforgeability : OilAndVinegar.EncryptionFromUnforgeability (2 declarations replayed)
+PASS OilAndVinegar.encryption_from_planted_space : OilAndVinegar.EncryptionFromPlantedSpace (18 declarations replayed)
+PASS OilAndVinegar.solver_from_distinguisher : OilAndVinegar.SolverFromDistinguisher (0 declarations replayed)
+PASS OilAndVinegar.decision_from_search : OilAndVinegar.DecisionFromSearch (0 declarations replayed)
+PASS OilAndVinegar.operators_from_decision : OilAndVinegar.OperatorsFromDecision (0 declarations replayed)
+PASS OilAndVinegar.mosaic_lemma : OilAndVinegar.MosaicLemma (0 declarations replayed)
+PASS OilAndVinegar.operators_keep_rank_low : OilAndVinegar.OperatorsKeepRankLow (2 declarations replayed)
+PASS OilAndVinegar.operators_commute : OilAndVinegar.OperatorsCommute (2 declarations replayed)
+PASS OilAndVinegar.scheme_from_mosaics : OilAndVinegar.SchemeFromMosaics (0 declarations replayed)
+PASS OilAndVinegar.scheme_from_search : OilAndVinegar.SchemeFromSearch (0 declarations replayed)
+PASS OilAndVinegar.scheme_from_hidden_oil_space : OilAndVinegar.SchemeFromHiddenOilSpace (0 declarations replayed)
+PROOF-ONLY OilAndVinegar.Corollary.publicMap_add [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OilAndVinegar.Search.law_samplesOfForms [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.coefficients_are_quadratic_forms (11 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.polar_is_polar_form (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.field_can_be_written (6 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.randomSubspace_is_uniform (2 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.textbook_key [1 declarations outside the trusted modules] (20 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.textbook_forms [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.large_solver_never_fails (3 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.large_finder_succeeds (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.large_planted_finder_succeeds (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.large_inverter_succeeds (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.large_forger_succeeds (3 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.blind_solver_fails (14 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.blind_finder_fails (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.blind_planted_finder_fails (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.plantedForms_snd (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.blind_inverter_fails (4 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.blind_forger_fails (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.samplableOver_two (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.perfectlyCorrect_iff (5 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.large_circuit_reads_bit (4 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.one_way_functions_follow (214 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.inClear_fails [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.silent_fails [1 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.oneProduct_close [1 declarations outside the trusted modules] (8 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.oneProduct_suitable (5 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.uniform_noise_suitable (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.zero_operator_fails (1 declarations replayed)
+PROOF-ONLY OilAndVinegar.Sanity.bare_mosaic_fails (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main bdb76ea595c12e24 passed

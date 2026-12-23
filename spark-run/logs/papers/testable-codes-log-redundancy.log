@@ -1,0 +1,183 @@
+# 2026-12-23T02:00:47Z  check.py testable-codes-log-redundancy  JOBS=4
+OK TestableCodes.Robust.Arrays 3s
+OK TestableCodes.TannerCode.Group 4s
+OK TestableCodes.Central.LowerCentral 4s
+OK TestableCodes.Definitions 5s
+OK TestableCodes.Robust.ErrorLocator 5s
+OK TestableCodes.Construction.Torus 6s
+OK TestableCodes.TannerCode.Expansion 5s
+OK TestableCodes.TannerCode.Series 5s
+OK TestableCodes.Central.Functionals 4s
+OK TestableCodes.Central.Roots 4s
+OK TestableCodes.Central.Elementary 4s
+OK TestableCodes.TannerCode.Code 4s
+OK TestableCodes.TannerCode.Covering 4s
+OK TestableCodes.Robust.Cosets 3s
+OK TestableCodes.Construction.TwoSided 4s
+OK TestableCodes.Central.Brackets 5s
+OK TestableCodes.Light.Extension 4s
+OK TestableCodes.Construction.Windows 3s
+OK TestableCodes.Words 5s
+OK TestableCodes.Central.Extension 4s
+OK TestableCodes.Construction.Rate 6s
+OK TestableCodes.Central.Diagonal 6s
+OK TestableCodes.Light.Matchings 7s
+OK TestableCodes.Central.Zeta 6s
+OK TestableCodes.Robust.TensorCode 5s
+OK Shared.Algebra.Fields.Linearized 4s
+OK TestableCodes.Light.Lifts 4s
+OK TestableCodes.Robust.DoubleCosets 6s
+OK TestableCodes.Construction.ReedMuller 5s
+OK TestableCodes.Central 4s
+OK TestableCodes.Robust.LowDegree 4s
+OK TestableCodes.Construction.Labels 6s
+OK TestableCodes.Stablest.Gaussian 4s
+OK TestableCodes.Chance 3s
+OK TestableCodes.Robust.Agreement 4s
+OK TestableCodes.Statements 3s
+OK TestableCodes.Construction 5s
+OK TestableCodes.Light.Copy 4s
+OK TestableCodes.Robust.Minimal 4s
+OK TestableCodes.Stablest.Copula 5s
+OK TestableCodes.Light.Lists 5s
+OK TestableCodes.Heavy.Blocks 4s
+OK TestableCodes.Light.NoTwist 7s
+OK TestableCodes.Test.Buckets 6s
+OK TestableCodes.Walk.Fourier 6s
+OK TestableCodes.Robust.Quadruple 8s
+OK Shared.Probability.Fourier.LowDegree 4s
+OK TestableCodes.Stablest.TwoPoint 4s
+OK TestableCodes.Heavy.FirstViolation 4s
+OK TestableCodes.Heavy.Stable 4s
+OK TestableCodes.Stablest.Smoothing 6s
+OK TestableCodes.Light.Sections 5s
+OK TestableCodes.Walk.Degree 4s
+OK TestableCodes.Robust 4s
+OK TestableCodes.Heavy.RandomHash 3s
+OK TestableCodes.Heavy.Pairing 4s
+OK TestableCodes.Walk.Influences 4s
+OK TestableCodes.Stablest.Averaging 5s
+OK TestableCodes.Heavy.Rank 4s
+OK TestableCodes.TannerCode.Partition 4s
+OK TestableCodes.Light.Correction 4s
+OK TestableCodes.Walk.Noise 4s
+OK TestableCodes.Heavy.Sliding 4s
+OK TestableCodes.Walk.Restriction 5s
+OK TestableCodes.Explicit.Group 4s
+OK TestableCodes.Explicit.Basis 3s
+OK TestableCodes.Stablest 3s
+OK TestableCodes.Construction.Constants 4s
+OK TestableCodes.Test.WindowHash 6s
+OK TestableCodes.Light 4s
+OK TestableCodes.Heavy 5s
+OK TestableCodes.Explicit.Labels 3s
+OK TestableCodes.Walk.Cayley 6s
+OK TestableCodes.Walk.RandomHash 4s
+OK TestableCodes.Walk.Defect 6s
+OK TestableCodes.Walk.Smoothing 4s
+OK TestableCodes.Test.Renaming 4s
+OK TestableCodes.Stablest.Sheppard 4s
+OK TestableCodes.Test 4s
+OK TestableCodes.Walk.Expanders 4s
+OK TestableCodes.Test.OneCheck 7s
+OK TestableCodes.Walk.Majority 7s
+OK TestableCodes.Explicit 4s
+OK TestableCodes.Test.ManyChecks 7s
+OK TestableCodes.Sanity 9s
+OK TestableCodes.Walk.Examples 5s
+OK TestableCodes.Construction.Degree 6s
+OK TestableCodes.Main 4s
+built 260 of 260 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Algebra.Hamming 4s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Probability.Fourier.Definitions 3s
+OK Shared.Probability.Measure.Definitions 3s
+OK Shared.Algebra.Codes.Defs 4s
+OK Shared.Probability.Gaussian.Definitions 3s
+OK TestableCodes.Definitions 3s
+OK TestableCodes.Statements 3s
+built 11 of 11 modules
+TRUSTED 2 files, 245 lines
+LIBRARY 9 files, 870 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+PASS TestableCodes.logarithmic_redundancy : TestableCodes.LogarithmicRedundancy (3182 declarations replayed)
+PASS TestableCodes.triply_exponential_constant : TestableCodes.TriplyExponentialConstant (0 declarations replayed)
+PASS TestableCodes.explicit_construction : TestableCodes.ExplicitConstruction (0 declarations replayed)
+PASS TestableCodes.small_set_expanders : TestableCodes.SmallSetExpanders (312 declarations replayed)
+PASS TestableCodes.many_odd_buckets : TestableCodes.ManyOddBuckets (0 declarations replayed)
+PASS TestableCodes.single_parity_check : TestableCodes.SingleParityCheck (35 declarations replayed)
+PASS TestableCodes.single_check_constant : TestableCodes.SingleCheckConstant (7 declarations replayed)
+PASS TestableCodes.strong_soundness : TestableCodes.StrongSoundness (5 declarations replayed)
+PASS TestableCodes.majority_is_stablest_on_checks : TestableCodes.MajorityIsStablestOnChecks (319 declarations replayed)
+PROOF-ONLY TestableCodes.LocalCodes.card_le_dim_twoSided [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Torus.smul_eq_self [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Labels.dim_checks_le [62 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.exists_admissible [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalCodes.exists_labels [45 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.pr_many_odd [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.lt_weight_iff_lt_pairingRank [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalCodes.few_zeros_sliding [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Labels.few_light_windows [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Labels.weight_le_of_light [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Labels.nonempty_localLists [65 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalLists.saturated_full [70 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalLists.saturated_inv_full [70 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalLists.large_full [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalLists.injOn_of_mem_full [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalLists.explains_of_size_eq_zero [69 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalLists.exists_sheets [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.SymmetricExtension.injective [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.nonempty_symmetricExtension [27 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY TestableCodes.Central.IsPairing.eq_zero [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Central.IsPairing.balanced [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.LocalCodes.isClose_twoSided [33 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Robust.agreement [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Labels.pr_many_oddBuckets [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.CountsErrors.le_pr_violated (0 declarations replayed)
+PROOF-ONLY TestableCodes.CountsErrors.lt_minDist (0 declarations replayed)
+PROOF-ONLY TestableCodes.exists_algorithm [63 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.bonami [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.eigenvalue_noise_syndrome [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.many_large_eigenvalues [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.stability_le_of_small [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.stablest_of_countsErrors [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.majority_is_stablest (0 declarations replayed)
+PROOF-ONLY TestableCodes.gaussianStability_le_add (0 declarations replayed)
+PROOF-ONLY TestableCodes.HasTestableCodes.near_optimal (13 declarations replayed)
+PROOF-ONLY TestableCodes.HasTestableCodes.half_le (4 declarations replayed)
+PROOF-ONLY TestableCodes.distanceTo_eq_distTo (0 declarations replayed)
+PROOF-ONLY TestableCodes.dim_add_redundancy (0 declarations replayed)
+PROOF-ONLY TestableCodes.redundancy_eq_sub_logb (0 declarations replayed)
+PROOF-ONLY TestableCodes.exists_far_word (6 declarations replayed)
+PROOF-ONLY TestableCodes.not_isLocalTest (3 declarations replayed)
+PROOF-ONLY TestableCodes.repetition_not_isLocalTest (2 declarations replayed)
+PROOF-ONLY TestableCodes.IsLocalTest.exists_many_queries (17 declarations replayed)
+PROOF-ONLY TestableCodes.pr_violated_le (1 declarations replayed)
+PROOF-ONLY TestableCodes.SpotCheck.ofChecks_accepts (0 declarations replayed)
+PROOF-ONLY TestableCodes.CountsErrors.bucketCode_eq (0 declarations replayed)
+PROOF-ONLY TestableCodes.CountsErrors.comp_mem (0 declarations replayed)
+PROOF-ONLY TestableCodes.not_countsErrors_pure (2 declarations replayed)
+PROOF-ONLY TestableCodes.isHermitian_cayleyWalk (0 declarations replayed)
+PROOF-ONLY TestableCodes.cayleyWalk_stochastic (3 declarations replayed)
+PROOF-ONLY TestableCodes.card_eigenvalues_pure_zero (2 declarations replayed)
+PROOF-ONLY TestableCodes.expansion_pure_zero (1 declarations replayed)
+PROOF-ONLY TestableCodes.expansion_unif (1 declarations replayed)
+PROOF-ONLY TestableCodes.card_eigenvalues_unif (1 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.lowInfluence_eq [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.sum_lowInfluence_le (0 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.exists_balanced_without_influence (14 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.lowInfluence_majority_le [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.lowInfluence_dictator [1 declarations outside the trusted modules] (6 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.dictator_is_more_stable [2 declarations outside the trusted modules] (36 declarations replayed)
+PROOF-ONLY TestableCodes.Walk.lazyNoise_is_more_stable [2 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY TestableCodes.gaussianStability_zero (0 declarations replayed)
+PROOF-ONLY TestableCodes.gaussianStability_one (1 declarations replayed)
+PROOF-ONLY TestableCodes.gaussianStability_half (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 1d8b04a8af553447 passed

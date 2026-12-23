@@ -1,0 +1,52 @@
+# lean exit status 0
+# theorems asked: 5
+'CliqueToHypergraph.clique_to_subhypergraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueToHypergraph.CliqueToSubhypergraph : Prop :=
+CliqueToHypergraph.PlantedCliqueAssumption → CliqueToHypergraph.FaintSetsAreHard
+'CliqueToHypergraph.clique_to_vanishing_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueToHypergraph.CliqueToVanishingBias : Prop :=
+CliqueToHypergraph.PlantedCliqueAssumption →
+  ∀ P ≥ 2,
+    ∀ (θ : ℕ → ℝ),
+      Filter.Tendsto θ Filter.atTop (nhds 0) →
+        ∀ (s : ℕ → ℕ),
+          (∀ᶠ (n : ℕ) in Filter.atTop, ↑n ^ (1 / 3) ≤ ↑(s n)) →
+            ((fun n => ↑(s n)) =o[Filter.atTop] fun n => √↑n) →
+              ∀ (C : ℕ),
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  ¬CliqueToHypergraph.Findable n (s n) (CliqueToHypergraph.withDenseSubhypergraph P (θ n)) (n ^ C) 0.95
+'CliqueToHypergraph.clique_to_tensor_pca' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueToHypergraph.CliqueToTensorPca : Prop :=
+CliqueToHypergraph.PlantedCliqueAssumption →
+  ∀ P ≥ 3,
+    ∀ (strength : ℕ → ℝ),
+      (∀ (n : ℕ), 0 ≤ strength n) →
+        (strength =o[Filter.atTop] fun n => ↑n ^ (↑P / 4)) → CliqueToHypergraph.PcaIsHard P strength
+'CliqueToHypergraph.tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueToHypergraph.Tradeoff : Prop :=
+∀ P ≥ 3,
+  ∃ K,
+    0 < K ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (α strength : ℝ),
+          2 ^ (-√(Real.logb 2 ↑n) / ↑K) ≤ α →
+            α ≤ 1 / ↑K →
+              0 ≤ strength →
+                strength ≤ 2 ^ (-(↑K * Real.logb 2 (1 / α) ^ 2)) * ↑n ^ (↑P / 4) →
+                  ∀ (W : ℕ) (p : ℝ),
+                    CliqueToHypergraph.PcaSolvable P n strength W p →
+                      CliqueToHypergraph.Findable ⌈↑n / α⌉₊ ⌈√↑n⌉₊ CliqueToHypergraph.withClique ((W * n) ^ K)
+                        (p - 5e-2)
+'CliqueToHypergraph.one_size_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CliqueToHypergraph.OneSizeSuffices : Prop :=
+∀ (κ : ℕ → ℕ),
+  Filter.Tendsto (fun N => ↑(κ N) / √(↑N / Real.logb 2 ↑N)) Filter.atTop (nhds 1) →
+    CliqueToHypergraph.CliquesAreHard κ →
+      CliqueToHypergraph.FaintSetsAreHard ∧
+        ∀ P ≥ 3,
+          ∃ K,
+            ∀ (strength : ℕ → ℝ),
+              (∀ (n : ℕ), 0 ≤ strength n) →
+                (∀ᶠ (n : ℕ) in Filter.atTop,
+                    strength n ≤ 2 ^ (-(↑K * Real.logb 2 (Real.logb 2 ↑n) ^ 2)) * ↑n ^ (↑P / 4)) →
+                  CliqueToHypergraph.PcaIsHard P strength

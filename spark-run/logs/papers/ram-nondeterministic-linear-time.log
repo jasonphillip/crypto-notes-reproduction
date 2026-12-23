@@ -1,0 +1,146 @@
+# 2026-12-23T02:00:19Z  check.py ram-nondeterministic-linear-time  JOBS=4
+OK RamLinearTime.Programming.Attr 4s
+OK RamLinearTime.Certificate.Network 4s
+OK RamLinearTime.Background.Link 5s
+OK RamLinearTime.Background.Digits 6s
+OK RamLinearTime.Definitions 5s
+OK RamLinearTime.Certificate.Counting 4s
+OK RamLinearTime.Certificate.Plan 4s
+OK RamLinearTime.Programming.ConstTime 6s
+OK RamLinearTime.Certificate.Scale 5s
+OK RamLinearTime.Certificate.Orbits 5s
+OK RamLinearTime.Certificate.Labels 6s
+OK RamLinearTime.Programming.Automaton 5s
+OK RamLinearTime.Replay.Packing 6s
+OK RamLinearTime.Programming.Stage 5s
+OK RamLinearTime.Background.Polynomial 6s
+OK Shared.Complexity.WordRAM.Hierarchy.Stack 6s
+OK RamLinearTime.Programming.RegisterMachine 5s
+OK RamLinearTime.Programming.Within 5s
+OK RamLinearTime.Replay.Records 6s
+OK RamLinearTime.Certificate.Recursion 7s
+OK RamLinearTime.Replay.Script 3s
+OK RamLinearTime.Certificate.Packets 5s
+OK RamLinearTime.Replay.Loops 7s
+OK RamLinearTime.Replay.Knowledge 6s
+OK RamLinearTime.Background.LogStar 4s
+OK RamLinearTime.Replay.Program 5s
+OK RamLinearTime.Replay.Correctness 6s
+OK RamLinearTime.Replay.Format 7s
+OK Shared.Complexity.WordRAM.Hierarchy.Wide 7s
+OK RamLinearTime.Programming.Simulation 9s
+OK RamLinearTime.Programming.Guess 6s
+OK RamLinearTime.Certificate 5s
+OK RamLinearTime.Programming.Loops 5s
+OK RamLinearTime.Background.Growth 7s
+OK Shared.Complexity.WordRAM.Hierarchy.Trie 5s
+OK RamLinearTime.Programming.Transcript 5s
+OK RamLinearTime.Programming.Subroutines 5s
+OK RamLinearTime.Replay 8s
+OK RamLinearTime.Definitions.InMemory 5s
+OK Shared.Complexity.WordRAM.Hierarchy.Round 5s
+OK RamLinearTime.Speedup.Tests 6s
+OK RamLinearTime.Statements 5s
+OK RamLinearTime.Speedup.Truncate 5s
+OK RamLinearTime.Speedup.Verifier 6s
+OK RamLinearTime.Background.Verdict 3s
+OK RamLinearTime.Separation.Spelling 5s
+OK RamLinearTime.Grandjean.Halting 4s
+OK Shared.Complexity.WordRAM.Hierarchy.Universal 12s
+OK RamLinearTime.Speedup 3s
+OK RamLinearTime.Separation.Padding 6s
+OK Shared.Complexity.WordRAM.Hierarchy 5s
+OK RamLinearTime.Grandjean.OnAdditionRAM.Blocks 6s
+OK RamLinearTime.Grandjean.OnAdditionRAM.Tables 6s
+OK RamLinearTime.Automata.Merging 6s
+OK RamLinearTime.Separation 8s
+OK RamLinearTime.Grandjean.OnAdditionRAM.Audit 6s
+OK RamLinearTime.Automata.Equations 6s
+OK RamLinearTime.Grandjean.OnAdditionRAM.Terms 11s
+OK RamLinearTime.InMemory.OnLibrary 6s
+OK RamLinearTime.Programming.Lookup 5s
+OK RamLinearTime.Grandjean.OnAdditionRAM.LocalChecks 10s
+OK RamLinearTime.Grandjean.OnAdditionRAM.Digits 8s
+OK RamLinearTime.Grandjean.OnAdditionRAM.GuessAndCheck 7s
+OK RamLinearTime.Automata.Scheme 6s
+OK RamLinearTime.Grandjean.OnAdditionRAM.Words 8s
+OK RamLinearTime.Grandjean.Capped 6s
+OK RamLinearTime.Automata.Membership 6s
+OK RamLinearTime.InMemory.OfLibrary 17s
+OK RamLinearTime.Grandjean.OnAdditionRAM 5s
+OK RamLinearTime.Grandjean.OnWordRAM 5s
+OK RamLinearTime.Automata.Gadgets 8s
+OK RamLinearTime.Grandjean 5s
+OK RamLinearTime.Automata 4s
+OK RamLinearTime.Certificate.Printed 20s
+OK RamLinearTime.Sanity 7s
+OK RamLinearTime.Grandjean.Variants 8s
+OK RamLinearTime.InMemory.Speedup 19s
+OK RamLinearTime.InMemory 4s
+OK RamLinearTime 3s
+built 100 of 100 modules
+OK Shared.Complexity.Definitions.WordRAM 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Complexity.Definitions.WordMachine 4s
+OK RamLinearTime.Definitions 5s
+OK RamLinearTime.Definitions.InMemory 3s
+OK RamLinearTime.Statements 3s
+built 6 of 6 modules
+TRUSTED 3 files, 376 lines
+LIBRARY 3 files, 354 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS RamLinearTime.linearTime : RamLinearTime.LinearTime (1947 declarations replayed)
+PASS RamLinearTime.separation : RamLinearTime.Separation (0 declarations replayed)
+PASS RamLinearTime.worstCase : RamLinearTime.WorstCase (2 declarations replayed)
+PASS RamLinearTime.grandjeanSeparation : RamLinearTime.GrandjeanSeparation (567 declarations replayed)
+PASS RamLinearTime.naturalProblem : RamLinearTime.NaturalProblem (497 declarations replayed)
+PASS RamLinearTime.speedup : RamLinearTime.Speedup (0 declarations replayed)
+PASS RamLinearTime.modelsCompared : RamLinearTime.ModelsCompared (6 declarations replayed)
+PASS RamLinearTime.conventionsCompared : RamLinearTime.ConventionsCompared (275 declarations replayed)
+PASS RamLinearTime.wordRAMReductions : RamLinearTime.WordRAMReductions (38 declarations replayed)
+PASS RamLinearTime.allComputationsBounded : RamLinearTime.AllComputationsBounded (9 declarations replayed)
+PASS RamLinearTime.inMemorySpeedup : RamLinearTime.InMemorySpeedup (84 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.exists_scale [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.scale [1 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.tree_le (3 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.alphabet_le (2 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.card_alphabet [2 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.exists_labelling [14 declarations outside the trusted modules] (63 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.own_decodes [6 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.sum_len_le [2 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.Printed.runs_mul_le [8 declarations outside the trusted modules] (10 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.exists_writer_labels [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.card_codedMessages_sq [9 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Replay.Computation.exists_certificate [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.exists_codedMessage [8 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Certificate.exists_tree [13 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.exists_plan [22 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.exists_replayer [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Verifier.exists_certificate [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Verifier.accepts_of_tests [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY Complexity.WordRAM.time_hierarchy (0 declarations replayed)
+PROOF-ONLY RamLinearTime.Search.remove_quantifier [85 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.NTIME_subset_NLIN (0 declarations replayed)
+PROOF-ONLY RamLinearTime.reduces_automatonReduction [79 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.automatonReduction_mem_NTIME (0 declarations replayed)
+PROOF-ONLY RamLinearTime.logStar_le_iff [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RamLinearTime.logStar_examples (3 declarations replayed)
+PROOF-ONLY RamLinearTime.wordLength_eq (1 declarations replayed)
+PROOF-ONLY RamLinearTime.exists_input (2 declarations replayed)
+PROOF-ONLY RamLinearTime.distinctness_mem_DLIN (20 declarations replayed)
+PROOF-ONLY RamLinearTime.easy_distinctness (1 declarations replayed)
+PROOF-ONLY RamLinearTime.exists_NLINHard (32 declarations replayed)
+PROOF-ONLY RamLinearTime.chain_reducesTo_two [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY RamLinearTime.chain_not_reducesTo_one [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RamLinearTime.chain_conflict [1 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY RamLinearTime.chainInput_mem [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY RamLinearTime.not_outputs_zero (1 declarations replayed)
+PROOF-ONLY RamLinearTime.verifier_faster (1 declarations replayed)
+PROOF-ONLY RamLinearTime.counter_passes [13 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY RamLinearTime.counter_stale [12 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RamLinearTime.InMemory.runOn_nil (7 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 57a5fc6ef84b56f0 passed

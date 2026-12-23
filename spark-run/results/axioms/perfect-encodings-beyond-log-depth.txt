@@ -1,0 +1,121 @@
+# lean exit status 0
+# theorems asked: 8
+'RandomizedEncodings.garbling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.Garbling : Prop :=
+∀ δ > 0,
+  ∃ c > 0,
+    ∀ (a : ℕ),
+      ∃ C,
+        ∀ n ≥ 2,
+          ∀ (ℓ k : ℕ) (f : RandomizedEncodings.Str ℓ → RandomizedEncodings.Str k),
+            RandomizedEncodings.Shallow (1 + c) a n f →
+              ∃ E,
+                E.IsPerfect f ∧
+                  E.IsDecomposable ∧
+                    RandomizedEncodings.Shallow (1 + δ) C n E.encoder ∧
+                      RandomizedEncodings.Shallow (1 + δ) C n E.decoder ∧
+                        RandomizedEncodings.Shallow (1 + δ) C n E.simulator
+'RandomizedEncodings.local_garbling' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.LocalGarbling : Prop :=
+∃ c > 0,
+  ∀ (a : ℕ),
+    ∃ C,
+      ∀ n ≥ 2,
+        ∀ (ℓ k : ℕ) (f : RandomizedEncodings.Str ℓ → RandomizedEncodings.Str k),
+          RandomizedEncodings.Shallow (1 + c) a n f →
+            ∃ E,
+              E.IsPerfect f ∧
+                E.IsDecomposable ∧
+                  E.HasDegree 3 ∧
+                    E.HasLocality 4 ∧
+                      RandomizedEncodings.HasSize E.encoder (n ^ C) ∧
+                        RandomizedEncodings.HasSize E.decoder (n ^ C) ∧ RandomizedEncodings.HasSize E.simulator (n ^ C)
+'RandomizedEncodings.one_round_of_transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.OneRoundOfTransfers : Prop :=
+∃ c > 0,
+  ∀ (a : ℕ),
+    ∃ C,
+      ∀ n ≥ 2,
+        ∀ (ℓ k : ℕ) (f : RandomizedEncodings.Str ℓ → RandomizedEncodings.Str k),
+          RandomizedEncodings.Shallow (1 + c) a n f →
+            ∀ (owner : Fin ℓ → RandomizedEncodings.Role), ∃ P, P.SecurelyComputes owner f (n ^ C)
+'RandomizedEncodings.three_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.ThreeRounds : Prop :=
+∃ c > 0,
+  ∀ (a : ℕ),
+    ∃ C,
+      ∀ n ≥ 2,
+        ∀ (ℓ k : ℕ) (f : RandomizedEncodings.Str ℓ → RandomizedEncodings.Str k),
+          RandomizedEncodings.Shallow (1 + c) a n f →
+            ∀ parties ≥ 1, ∀ (owner : Fin ℓ → Fin parties), ∃ P, P.SecurelyComputes owner f ((n * parties) ^ C)
+'RandomizedEncodings.keys_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.KeysDouble : Prop :=
+∀ (t L length : ℕ) (Coins Rest : Type) [inst : Finite Coins] [inst_1 : Nonempty Coins]
+  (keyForX : (Fin t → Bool → RandomizedEncodings.Str L) → Coins → Bool → RandomizedEncodings.Str length)
+  (rest : (Fin t → Bool → RandomizedEncodings.Str L) → Coins → RandomizedEncodings.Str t → Rest)
+  (evaluate :
+    Bool → RandomizedEncodings.Str t → RandomizedEncodings.Str length × Rest → Fin t → RandomizedEncodings.Str L),
+  have view := fun K x y r => (keyForX K r x, rest K r y);
+  have wanted := fun K x y g => K g (x ^^ y g);
+  (∀ (K : Fin t → Bool → RandomizedEncodings.Str L) (x : Bool) (y : RandomizedEncodings.Str t) (r : Coins),
+      evaluate x y (view K x y r) = wanted K x y) →
+    (∀ (K K' : Fin t → Bool → RandomizedEncodings.Str L) (x : Bool) (y : RandomizedEncodings.Str t),
+        wanted K x y = wanted K' x y → law (view K x y) = law (view K' x y)) →
+      t * L ≤ length
+'RandomizedEncodings.long_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.LongSums : Prop :=
+∃ C,
+  ∀ (Y Ω : Type) [inst : Fintype Ω] (n r N : ℕ) (q : Ω → Y → Complexity.F2) (v : Fin N → Y → Complexity.F2),
+    1 ≤ n →
+      1 ≤ r →
+        1 ≤ N →
+          RandomizedEncodings.IsFamily q n r v →
+            have p := C * r ^ 4 * Nat.log 2 (2 * N) ^ 2;
+            (∃ B,
+                1 ≤ B ∧
+                  B ≤ 2 ^ (n * p) ∧
+                    ∃ m' ≤ p * B,
+                      ∃ ω,
+                        ∀ ψ ∈ Submodule.span Complexity.F2 (Set.range v),
+                          ∃ E M,
+                            IsLinearMap Complexity.F2 E.encoder ∧
+                              (∀ (y : Y), E.decoder y = (M y).mulVec) ∧
+                                ∀ (i : Fin B) (j : Fin m'),
+                                  RandomizedEncodings.HasDepth (Set.range q) (n * p) fun y => M y i j) ∧
+              ∃ B,
+                1 ≤ B ∧
+                  B ≤ 2 ^ (n * p) ∧
+                    ∀ ψ ∈ Submodule.span Complexity.F2 (Set.range v),
+                      RandomizedEncodings.Replaceable (fun x => ψ) (Set.range q) (p * B) (n * p)
+'RandomizedEncodings.small_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.SmallCircuits : Prop :=
+∃ C,
+  ∀ d ≥ 2,
+    ∀ ℓ ≤ 2 ^ d,
+      ∃ Z,
+        ↑Z ⊆ RandomizedEncodings.linearForms ℓ ∧
+          Z.card ≤ 2 ^ d ^ C ∧
+            ∀ (f : RandomizedEncodings.Str ℓ → RandomizedEncodings.Str 1),
+              RandomizedEncodings.HasSizeDepth f (2 ^ d) ↑d →
+                ∃ B,
+                  1 ≤ B ∧
+                    B ≤ 2 ^ d ^ C ∧
+                      RandomizedEncodings.Replaceable (fun x => RandomizedEncodings.outputBit f 0) (↑Z) (d ^ C * B)
+                        (d ^ C)
+'RandomizedEncodings.few_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RandomizedEncodings.FewSteps : Prop :=
+∀ δ > 0,
+  ∃ c,
+    0 < c ∧
+      c < δ ∧
+        ∃ C,
+          ∀ᶠ (u : ℕ) in Filter.atTop,
+            ∀ (ℓ k : ℕ) (f : RandomizedEncodings.Str ℓ → RandomizedEncodings.Str k),
+              RandomizedEncodings.HasSizeDepth f (2 ^ u) (↑u ^ (1 + c)) →
+                ∃ r S ρ,
+                  1 ≤ r ∧
+                    ↑r ≤ ↑u ^ δ ∧
+                      S r = Set.range (RandomizedEncodings.outputBit f) ∧
+                        S 0 ⊆ RandomizedEncodings.linearForms ℓ ∧
+                          (∀ i < r, 1 ≤ ρ i ∧ RandomizedEncodings.HasStep (ρ i) (2 ^ (C * u)) u (S (i + 1)) (S i)) ∧
+                            ∏ i ∈ Finset.range r, ρ i ≤ 2 ^ u

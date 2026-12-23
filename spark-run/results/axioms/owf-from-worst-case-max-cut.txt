@@ -1,0 +1,120 @@
+# lean exit status 0
+# theorems asked: 14
+'MaxCutOneWay.one_way_functions_from_maxCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.OneWayFunctionsFromMaxCut : Prop :=
+MaxCutOneWay.ω ≤ 2.372 → MaxCutOneWay.OneWayFunctionsExistIfMaxCutNeeds 0.906
+'MaxCutOneWay.one_way_functions_from_maxCut_by_strassen' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.OneWayFunctionsFromMaxCutByStrassen : Prop :=
+MaxCutOneWay.OneWayFunctionsExistIfMaxCutNeeds 0.969
+'MaxCutOneWay.headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.Headline : Prop :=
+MaxCutOneWay.ω ≤ 2.372 →
+  MaxCutOneWay.IsPolynomial 948826e-7 3400 651 ∧ MaxCutOneWay.OneWayIfMaxCutNeeds 0.906 948826e-7 3400
+'MaxCutOneWay.shorter_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.ShorterInputs : Prop :=
+MaxCutOneWay.ω ≤ 2.372 → MaxCutOneWay.IsPolynomial 0.1027 57 17 ∧ MaxCutOneWay.OneWayIfMaxCutNeeds 0.95 0.1027 57
+'MaxCutOneWay.one_way_from_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.OneWayFromCuts : Prop :=
+∀ (γ c : ℝ),
+  6 / (9 - MaxCutOneWay.ω) < γ →
+    γ < 1 →
+      0 < c →
+        c < ((9 - MaxCutOneWay.ω) * γ - 6) / (6 - MaxCutOneWay.ω) →
+          ∃ σ C e,
+            MaxCutOneWay.IsPolynomial σ C e ∧
+              ∀ P ∈ MaxCutOneWay.cutProblems,
+                (∀ᶠ (N : ℕ) in Filter.atTop,
+                    ¬(P N).SolvedWithoutCoins (MaxCutOneWay.exponential γ N) →
+                      ∀ S ≥ 1,
+                        ∀
+                          (A :
+                            (Fin (MaxCutOneWay.cutParameters σ C N).copies →
+                                (MaxCutOneWay.cutParameters σ C N).Puzzle) →
+                              Law
+                                (Fin (MaxCutOneWay.cutParameters σ C N).copies →
+                                  (MaxCutOneWay.cutParameters σ C N).Seed)),
+                          MerklePuzzles.InSize A S →
+                            MaxCutOneWay.inversion (MaxCutOneWay.cutFunction σ C N) A <
+                              S * MaxCutOneWay.exponential (-c) N) ∧
+                  ∀ (c' : ℝ),
+                    0 < c' →
+                      c' < c →
+                        MaxCutOneWay.InvertersGiveSolvers (fun x => 2 ^ x) (MaxCutOneWay.cutFunction σ C)
+                          (MaxCutOneWay.exponential (c - c')) (MaxCutOneWay.exponential (-c')) P
+                          (MaxCutOneWay.exponential γ)
+'MaxCutOneWay.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.Threshold : Prop :=
+6 / 7 ≤ 6 / (9 - MaxCutOneWay.ω) ∧
+  6 / (9 - MaxCutOneWay.ω) < 0.969 ∧
+    (MaxCutOneWay.ω ≤ 2.372 → 6 / (9 - MaxCutOneWay.ω) < 0.906) ∧
+      ∀ γ > 6 / (9 - MaxCutOneWay.ω), 0 < ((9 - MaxCutOneWay.ω) * γ - 6) / (6 - MaxCutOneWay.ω)
+'MaxCutOneWay.usual_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.UsualForm : Prop :=
+∀ (γ : ℝ),
+  6 / (9 - MaxCutOneWay.ω) < γ →
+    γ < 1 →
+      ∃ F,
+        Cryptography.Efficient F ∧
+          ∀ P ∈ MaxCutOneWay.cutProblems,
+            (MaxCutOneWay.HardForCircuits P (MaxCutOneWay.exponential γ) →
+                Cryptography.Subexponentially fun n => Cryptography.OneWay (F n)) ∧
+              (MaxCutOneWay.HardForPrograms (fun x => 2 ^ x) P (MaxCutOneWay.exponential γ) →
+                MaxCutOneWay.SubexponentiallyOneWayForPrograms F)
+'MaxCutOneWay.one_way_from_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.OneWayFromCliques : Prop :=
+∀ (γ : ℝ), 6 / (9 - MaxCutOneWay.ω) < γ → γ < 1 → ∃ F, Cryptography.Efficient F ∧ MaxCutOneWay.InvertingFindsCliques γ F
+'MaxCutOneWay.standard_form_from_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.StandardFormFromCliques : Prop :=
+∀ (γ : ℝ),
+  6 / (9 - MaxCutOneWay.ω) < γ →
+    γ < 1 →
+      ∃ F,
+        Cryptography.Efficient F ∧
+          MaxCutOneWay.InvertingFindsCliques γ F ∧
+            ((∃ᶠ (k : ℕ) in Filter.atTop,
+                  ∃ c₀,
+                    MaxCutOneWay.HardForCircuits (MerklePuzzles.zeroWeightClique k c₀) (MaxCutOneWay.power (γ * ↑k))) →
+                Cryptography.Polynomially fun n => Cryptography.OneWay (F n)) ∧
+              ((∃ᶠ (k : ℕ) in Filter.atTop,
+                  ∃ c₀,
+                    MaxCutOneWay.HardForPrograms id (MerklePuzzles.zeroWeightClique k c₀)
+                      (MaxCutOneWay.power (γ * ↑k))) →
+                Cryptography.UniformlyOneWay F)
+'MaxCutOneWay.cliques_are_as_hard_as_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.CliquesAreAsHardAsCuts : Prop :=
+∀ (γ' γ : ℝ),
+  2 / 3 < γ' →
+    γ' < γ →
+      ∀ P ∈ MaxCutOneWay.cutProblems ∪ Set.range MaxCutOneWay.findMaxCut,
+        (MaxCutOneWay.HardForCircuits P (MaxCutOneWay.exponential γ) →
+            ∀ k ≥ 3,
+              MaxCutOneWay.HardForRandomCircuits (MerklePuzzles.zeroWeightClique k (k + 1))
+                (MaxCutOneWay.power (γ' * ↑k))) ∧
+          (MaxCutOneWay.HardForPrograms (fun x => 2 ^ x) P (MaxCutOneWay.exponential γ) →
+            (∀ᶠ (k : ℕ) in Filter.atTop,
+                MaxCutOneWay.HardForPrograms id (MerklePuzzles.zeroWeightClique k (k + 1))
+                  (MaxCutOneWay.power (γ' * ↑k))) ∧
+              ∀ k ≥ 3,
+                MaxCutOneWay.HardAtPowersOfTwo (MerklePuzzles.zeroWeightClique k (k + 1))
+                  (MaxCutOneWay.power (γ' * ↑k)))
+'MaxCutOneWay.no_large_cut_is_provable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.NoLargeCutIsProvable : Prop :=
+(∀ γ > (3 + MaxCutOneWay.ω) / 6, MaxCutOneWay.NoLargeCutProvableIn γ) ∧
+  (MaxCutOneWay.ω ≤ 2.372 → MaxCutOneWay.NoLargeCutProvableIn 0.896)
+'MaxCutOneWay.exhaustive_search_inverts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.ExhaustiveSearchInverts : Prop :=
+∀ (σ : ℚ) (C : ℕ) (ε : ℝ),
+  0 < σ →
+    σ < 1 →
+      0 < C →
+        ↑σ < ε →
+          ∃ A,
+            MerklePuzzles.Explicit (fun x => 2 ^ x) A (MaxCutOneWay.exponential ε) ∧
+              ∀ (N : ℕ), MaxCutOneWay.inversion (MaxCutOneWay.cutFunction σ C N) (A N) = 1
+'MaxCutOneWay.exhaustive_search_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.ExhaustiveSearchSolves : Prop :=
+∀ P ∈ MaxCutOneWay.cutProblems ∪ Set.range MaxCutOneWay.findMaxCut, ∀ γ > 1, MaxCutOneWay.SolvedIn γ P
+'MaxCutOneWay.short_weights_are_easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaxCutOneWay.ShortWeightsAreEasy : Prop :=
+(∀ (ρ γ : ℝ), 0 ≤ ρ → ρ + MaxCutOneWay.ω / 3 < γ → MaxCutOneWay.SolvedIn γ (MaxCutOneWay.shortMaxCut ρ)) ∧
+  (MaxCutOneWay.ω ≤ 2.372 → MaxCutOneWay.SolvedIn 0.906 (MaxCutOneWay.shortMaxCut 0.11))

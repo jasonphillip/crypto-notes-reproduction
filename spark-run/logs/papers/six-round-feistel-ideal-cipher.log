@@ -1,0 +1,193 @@
+# 2026-12-23T01:55:55Z  check.py six-round-feistel-ideal-cipher  JOBS=4
+OK SixRounds.Definitions 3s
+OK SixRounds.Machines.Tactic 3s
+OK SixRounds.Birthday.Risk.Unions 5s
+OK SixRounds.Simulators.Convinces 4s
+OK SixRounds.Machine 4s
+OK SixRounds.Six.Chains 7s
+OK SixRounds.Rounds.Ciphers 5s
+OK SixRounds.Birthday.Network 5s
+OK SixRounds.Machines.Calculus 5s
+OK SixRounds.Six.Simulator 3s
+OK SixRounds.Six.Invariant 5s
+OK SixRounds.Birthday.Words 3s
+OK SixRounds.Birthday.Tables 4s
+OK SixRounds.Six.Hidden 3s
+OK SixRounds.Birthday.Tips 4s
+OK SixRounds.Birthday.Simulator 3s
+OK SixRounds.Simulators.Cache 5s
+OK SixRounds.Six.Variables 7s
+OK SixRounds.Birthday.Paths 4s
+OK SixRounds.Birthday.Game 5s
+OK SixRounds.Machines.Dictionaries 5s
+OK SixRounds.Six.Reading 5s
+OK SixRounds.Six.Configuration 4s
+OK SixRounds.Birthday.Risk.Counting 5s
+OK SixRounds.Birthday.Forest.Chains 4s
+OK SixRounds.Birthday.Moves 7s
+OK SixRounds.Six.Sound 6s
+OK SixRounds.Machines.Automaton 6s
+OK SixRounds.Birthday.Forest.Arms 4s
+OK SixRounds.Birthday.Forest.Endpoints 6s
+OK SixRounds.Birthday.Risk.Random 4s
+OK SixRounds.Birthday.Worlds.Gaps 4s
+OK SixRounds.Birthday.Forest.Cascade 4s
+OK SixRounds.Birthday.Risk.Collisions 5s
+OK SixRounds.Birthday.Forest.Regular 7s
+OK SixRounds.Birthday.Risk.Unlucky 5s
+OK SixRounds.Birthday.Risk.Trials 4s
+OK SixRounds.Birthday.Risk.Parallel 4s
+OK SixRounds.Birthday.Forest.Invariant 5s
+OK SixRounds.Six.Faithful 6s
+OK SixRounds.Birthday.Risk.Accidents 4s
+OK SixRounds.Birthday.Risk.Budget 3s
+OK SixRounds.Six.Ideal 7s
+OK SixRounds.Birthday.Worlds.States 3s
+OK SixRounds.Six.NewChain 4s
+OK SixRounds.Birthday.Fast.Simulator 4s
+OK SixRounds.Birthday.Risk.Step 5s
+OK SixRounds.Birthday.Worlds.Ideal 6s
+OK SixRounds.Birthday.Worlds.Real 5s
+OK SixRounds.Birthday.Worlds.Detection 6s
+OK SixRounds.Six.Calls 6s
+OK SixRounds.Birthday.Risk 9s
+OK SixRounds.Six.Wait 8s
+OK SixRounds.Six.LastAttempt 6s
+OK SixRounds.Birthday.Fast.Jobs 6s
+OK SixRounds.Birthday.Worlds.Weights 6s
+OK SixRounds.Six.Solving 5s
+OK SixRounds.Simulators.PolyTime 4s
+OK SixRounds.Six.Safe 7s
+OK SixRounds.Birthday.Worlds.Matching 5s
+OK SixRounds.Attack 5s
+OK SixRounds.Six.Size.Construction 7s
+OK SixRounds.Six.Coincidences.Layout 7s
+OK SixRounds.Birthday.Instances 10s
+OK SixRounds.Statements 5s
+OK SixRounds.Birthday.Fast.Agenda 5s
+OK SixRounds.Birthday.Comparison 5s
+OK SixRounds.Simulators.Efficient 6s
+OK SixRounds.Six.Equations 7s
+OK SixRounds.Six.Size.Closure 6s
+OK SixRounds.Six.Search 5s
+OK SixRounds.Rounds.IdealWorld 4s
+OK SixRounds.Simulators.Loops 4s
+OK SixRounds.Six.Size.Counting 6s
+OK SixRounds.Six.Coincidences 7s
+OK SixRounds.Birthday.Fast.Run 4s
+OK SixRounds.Rounds.Extension 5s
+OK SixRounds.Birthday.Bounds 10s
+OK SixRounds.Birthday.Fast.Tables 8s
+OK SixRounds.Rounds.Five 8s
+OK SixRounds.Six.Size.Generic 5s
+OK SixRounds.Six.Respond 6s
+OK SixRounds.Six.Size.Footprint 4s
+OK SixRounds.Six.Time.Tables 9s
+OK SixRounds.Sanity 5s
+OK SixRounds.Birthday.Time.Steps 9s
+OK SixRounds.Rounds.ExtendedProgram 6s
+OK SixRounds.Six.Time.Search 10s
+OK SixRounds.Rounds.Adding 5s
+OK SixRounds.Six.Size 7s
+OK SixRounds.Birthday.Fast 13s
+OK SixRounds.Six.Run 5s
+OK SixRounds.Birthday.Time 5s
+OK SixRounds.Birthday.Quasigroups 8s
+OK SixRounds.Rounds.Minimum 5s
+OK SixRounds.Six.Time 7s
+OK SixRounds.Six.Main 6s
+OK SixRounds.Birthday.Main 4s
+OK SixRounds.Main 4s
+built 211 of 211 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.Complexity.Definitions.Bits 4s
+OK Shared.Complexity.Definitions.Encoding 5s
+OK Shared.Cryptography.Definitions.Queries 4s
+OK Shared.Cryptography.Definitions.Attackers 4s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Cryptography.Definitions.Indifferentiability 3s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK SixRounds.Definitions 3s
+OK SixRounds.Attack 3s
+OK SixRounds.Machine 3s
+OK SixRounds.Statements 3s
+built 14 of 14 modules
+TRUSTED 4 files, 503 lines
+LIBRARY 10 files, 898 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS SixRounds.six_rounds_suffice : SixRounds.SixRoundsSuffice (2714 declarations replayed)
+PASS SixRounds.more_rounds_suffice : SixRounds.MoreRoundsSuffice (175 declarations replayed)
+PASS SixRounds.five_rounds_fail : SixRounds.FiveRoundsFail (154 declarations replayed)
+PASS SixRounds.six_is_the_minimum : SixRounds.SixIsTheMinimum (103 declarations replayed)
+PASS SixRounds.ten_rounds_in_any_group : SixRounds.TenRoundsInAnyGroup (1451 declarations replayed)
+PASS SixRounds.ten_rounds_in_quadratic_time : SixRounds.TenRoundsInQuadraticTime (502 declarations replayed)
+PASS SixRounds.ten_rounds_in_any_quasigroup : SixRounds.TenRoundsInAnyQuasigroup (44 declarations replayed)
+PASS SixRounds.ten_rounds_efficiently : SixRounds.TenRoundsEfficiently (71 declarations replayed)
+PASS SixRounds.ten_rounds_reach_birthday_bound : SixRounds.TenRoundsReachBirthdayBound (8 declarations replayed)
+PASS SixRounds.blocks_of_256_bits : SixRounds.BlocksOf256Bits (8 declarations replayed)
+PASS SixRounds.no_larger_power_of_two : SixRounds.NoLargerPowerOfTwo (2 declarations replayed)
+PASS SixRounds.even_mansour_in_any_group : SixRounds.EvenMansourInAnyGroup (61 declarations replayed)
+PASS SixRounds.even_mansour_in_quadratic_time : SixRounds.EvenMansourInQuadraticTime (16 declarations replayed)
+PASS SixRounds.even_mansour_efficiently : SixRounds.EvenMansourEfficiently (4 declarations replayed)
+PASS SixRounds.even_mansour_reaches_birthday_bound : SixRounds.EvenMansourReachesBirthdayBound (3 declarations replayed)
+PASS SixRounds.choice_of_t : SixRounds.ChoiceOfT (8 declarations replayed)
+PASS SixRounds.adding_feistel_rounds : SixRounds.AddingFeistelRounds (15 declarations replayed)
+PASS SixRounds.adding_evenMansour_rounds : SixRounds.AddingEvenMansourRounds (8 declarations replayed)
+PROOF-ONLY SixRounds.Six.Configuration.some_chain_can_wait [40 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Six.table_small [19 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Six.real_le_ideal [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Six.Safe.run_search [105 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Six.convinces [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.Network.Regular.forest [21 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.Setting.convinces [90 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.Setting.Covered.cascade [133 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.Family.exists_machine [59 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.PicksFirst.run [95 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.LuckyMove.origin [70 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.LuckyMove.fresh_new [58 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.LuckyMove.exclusive [68 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.LuckyMove.card_exceptional [75 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.Invariant.exists_due [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.Network.Orderly.query [29 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.Network.Orderly.complete [31 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.Invariant.count_le [66 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.random_fill [49 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.Random.ex_collisionRisk [67 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.Random.ex_accidents [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.Sparse.thin_occupied [50 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.card_checked_le [42 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.Random.pr_not_lucky [71 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.State.Sparse.spent_le [64 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SixRounds.Birthday.tableFour_adds_up [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY SixRounds.feistel_isCipher (2 declarations replayed)
+PROOF-ONLY SixRounds.feistel_recurrence (2 declarations replayed)
+PROOF-ONLY SixRounds.feistel_eq_shared [2 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY SixRounds.quasiFeistel_add (2 declarations replayed)
+PROOF-ONLY SixRounds.quasiFeistel_isCipher (1 declarations replayed)
+PROOF-ONLY SixRounds.evenMansour_isCipher (1 declarations replayed)
+PROOF-ONLY SixRounds.evenMansour_recurrence (1 declarations replayed)
+PROOF-ONLY SixRounds.program_keeps_budget (1 declarations replayed)
+PROOF-ONLY SixRounds.program_keeps_time (9 declarations replayed)
+PROOF-ONLY SixRounds.indifferentiable_iff (1 declarations replayed)
+PROOF-ONLY SixRounds.coins_do_not_help (1 declarations replayed)
+PROOF-ONLY SixRounds.polynomial_polyTime (0 declarations replayed)
+PROOF-ONLY SixRounds.five_rounds_miss_the_bounds (1 declarations replayed)
+PROOF-ONLY SixRounds.five_rounds_miss_the_birthday_bounds (1 declarations replayed)
+PROOF-ONLY SixRounds.evenMansour_needs_inner_keys (14 declarations replayed)
+PROOF-ONLY SixRounds.exists_alphabet (2 declarations replayed)
+PROOF-ONLY SixRounds.search_succeeds (1 declarations replayed)
+PROOF-ONLY SixRounds.operation_does_little [1 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY SixRounds.machine_keeps_time (2 declarations replayed)
+PROOF-ONLY SixRounds.machine_needs_time (3 declarations replayed)
+PROOF-ONLY SixRounds.attempt_is_finished [26 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY SixRounds.schedule_is_finished [16 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY SixRounds.exists_configuration [38 declarations outside the trusted modules] (9 declarations replayed)
+PROOF-ONLY SixRounds.exists_setting [26 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY SixRounds.exists_regular [20 declarations outside the trusted modules] (3 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 25d8d212c772a517 passed

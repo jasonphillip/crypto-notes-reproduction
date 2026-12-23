@@ -1,0 +1,150 @@
+# 2026-12-23T01:55:54Z  check.py key-agreement-vs-small-memory  JOBS=4
+OK SmallMemory.Paths.Touching 4s
+OK Shared.Quantum.Definitions.Degree 4s
+OK SmallMemory.Definitions.Eavesdroppers 5s
+OK Shared.LinearAlgebra.Chebyshev 8s
+OK SmallMemory.Paths.Operators 4s
+OK SmallMemory.Definitions.Construction 4s
+OK Shared.Quantum.Queries.Degree 7s
+OK SmallMemory.Definitions.Parties 3s
+OK Shared.LinearAlgebra.Markov 6s
+OK Shared.Probability.Concentration.CountingEvents 3s
+OK SmallMemory.Statements 4s
+OK Shared.Quantum.Mixed.PartialTrace 7s
+OK Shared.LinearAlgebra.MarkovCoefficients 4s
+OK SmallMemory.Seed.OneRound 5s
+OK SmallMemory.Paths.Programs 6s
+OK SmallMemory.Protocol 5s
+OK SmallMemory.Levels.Definitions 4s
+OK SmallMemory.Polynomials.Markov 7s
+OK SmallMemory.Attacks.Fits 4s
+OK Shared.Quantum.Mixed.Channels 6s
+OK SmallMemory.Polynomials.Rate 5s
+OK SmallMemory.Seed.SwapOrNot 5s
+OK SmallMemory.Attacks.Grover.Runs 5s
+OK SmallMemory.Levels.Planting 6s
+OK SmallMemory.Ideal.Protocol 4s
+OK Shared.Quantum.Definitions.Puncturing 4s
+OK SmallMemory.Levels.Paths 5s
+OK SmallMemory.Ideal.Messages 4s
+OK Shared.Complexity.Circuit.Universal 5s
+OK SmallMemory.Seed.SometimesRecurse 7s
+OK SmallMemory.Levels.Approximation 6s
+OK Shared.Quantum.Queries.Hybrid 4s
+OK SmallMemory.Levels.Guessing 7s
+OK SmallMemory.Parties.Orders 6s
+OK Shared.Quantum.Mixed.Dilation 5s
+OK SmallMemory.Parties.Storage 4s
+OK SmallMemory.Ideal.Tower 4s
+OK SmallMemory.Parties.Dialogues 3s
+OK SmallMemory.Levels.Grouping 5s
+OK SmallMemory.Attacks.Grover.Subroutines 5s
+OK SmallMemory.Levels.DirectProduct 5s
+OK SmallMemory.Ideal.ValidInputs 6s
+OK SmallMemory.Seed.Coins 7s
+OK SmallMemory.Parties.HashTime 5s
+OK Shared.Quantum.Queries.Search 5s
+OK SmallMemory.Climbing.Exponents 4s
+OK SmallMemory.Parties.Players 5s
+OK Shared.Quantum.Algorithms.QueryChannels 4s
+OK SmallMemory.Ideal.Programming 5s
+OK SmallMemory.Parties.Correctness 4s
+OK SmallMemory.Seed.Secrets 5s
+OK SmallMemory.Climbing.OneLevel 9s
+OK SmallMemory.Parties.Simulation 4s
+OK SmallMemory.Attacks.Grover.Blocks 5s
+OK SmallMemory.Attacks.Reachable 5s
+OK SmallMemory.Attacks.Grover.Placement 4s
+OK SmallMemory.Ideal.Layouts 5s
+OK SmallMemory.Seed.Queries 5s
+OK SmallMemory.Ideal.Purification 6s
+OK SmallMemory.Attacks.Classical 5s
+OK SmallMemory.Parties.Secrets 5s
+OK SmallMemory.Parties.Outcomes 4s
+OK SmallMemory.Attacks.Grover.Search 5s
+OK SmallMemory.Seed.Removal 4s
+OK SmallMemory.Climbing.Tree 10s
+OK SmallMemory.Attacks.Grover.DistinctNames 3s
+OK SmallMemory.Parties.Compile 6s
+OK SmallMemory.Ideal.Root 3s
+OK SmallMemory.Attacks.Grover.Channels 3s
+OK SmallMemory.Attacks.Rereading 5s
+OK SmallMemory.Attacks.Grover.Lookups 6s
+OK SmallMemory.Parties.SameSecurity 3s
+OK SmallMemory.Parties.Efficiency 9s
+OK SmallMemory.Attacks.Grover 4s
+OK SmallMemory.Security 7s
+OK SmallMemory.Attacks.Sorting 4s
+OK SmallMemory.Parties.LevelOrder 4s
+OK SmallMemory.Parties.DepthFirst 5s
+OK SmallMemory.Main 5s
+OK SmallMemory.Sanity 7s
+OK SmallMemory 3s
+built 240 of 240 modules
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.LinearAlgebra.Definitions.Spectral 4s
+OK Shared.Probability.Definitions 5s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Math.F2 4s
+OK Shared.Cryptography.Definitions.Levels 4s
+OK Shared.Complexity.Definitions.PolyTime 2s
+OK Shared.Quantum.Definitions.Mixed 4s
+OK Shared.LinearAlgebra.Definitions.Growth 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Complexity.Bits.Binary 4s
+OK Shared.Cryptography.Definitions.Algorithms 3s
+OK Shared.Quantum.Definitions.Queries 4s
+OK SmallMemory.Definitions.Eavesdroppers 4s
+OK SmallMemory.Definitions.Parties 3s
+OK SmallMemory.Definitions.Construction 4s
+OK SmallMemory.Statements 4s
+built 19 of 19 modules
+TRUSTED 4 files, 480 lines
+LIBRARY 15 files, 1376 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+PASS SmallMemory.keyAgreementFromAHash : SmallMemory.KeyAgreementFromAHash (3267 declarations replayed)
+PASS SmallMemory.agreement : SmallMemory.Agreement (0 declarations replayed)
+PASS SmallMemory.levelOrder : SmallMemory.LevelOrder (0 declarations replayed)
+PASS SmallMemory.depthFirstOrder : SmallMemory.DepthFirstOrder (36 declarations replayed)
+PASS SmallMemory.sameSecurity : SmallMemory.SameSecurity (0 declarations replayed)
+PASS SmallMemory.costsMultiply : SmallMemory.CostsMultiply (0 declarations replayed)
+PASS SmallMemory.threeHeights : SmallMemory.ThreeHeights (5 declarations replayed)
+PASS SmallMemory.classicalIsQuantum : SmallMemory.ClassicalIsQuantum (29 declarations replayed)
+PASS SmallMemory.rereading : SmallMemory.Rereading (119 declarations replayed)
+PASS SmallMemory.sorting : SmallMemory.Sorting (32 declarations replayed)
+PASS SmallMemory.batchedGrover : SmallMemory.BatchedGrover (278 declarations replayed)
+PASS SmallMemory.sizes : SmallMemory.Sizes (4 declarations replayed)
+PROOF-ONLY SmallMemory.memory_matters (2 declarations replayed)
+PROOF-ONLY SmallMemory.Eavesdropper.isDensity_state (4 declarations replayed)
+PROOF-ONLY SmallMemory.Eavesdropper.exists_queryAlgorithm (0 declarations replayed)
+PROOF-ONLY SmallMemory.Eavesdropper.exists_of_queryAlgorithms (12 declarations replayed)
+PROOF-ONLY SmallMemory.Eavesdropper.exists_distinguisher (3 declarations replayed)
+PROOF-ONLY SmallMemory.secure_example (2 declarations replayed)
+PROOF-ONLY SmallMemory.card_query (1 declarations replayed)
+PROOF-ONLY SmallMemory.Attacks.Grover.shuffle_injective (0 declarations replayed)
+PROOF-ONLY SmallMemory.StreamingProtocol.CarriesOut.quantum_attack (2 declarations replayed)
+PROOF-ONLY SmallMemory.StreamingProtocol.CarriesOut.classical_attack (1 declarations replayed)
+PROOF-ONLY SmallMemory.falls_to_rereading (2 declarations replayed)
+PROOF-ONLY SmallMemory.falls_to_grover (2 declarations replayed)
+PROOF-ONLY SmallMemory.insecure_examples (2 declarations replayed)
+PROOF-ONLY SmallMemory.constant_height (1 declarations replayed)
+PROOF-ONLY SmallMemory.largest_height (1 declarations replayed)
+PROOF-ONLY SmallMemory.StreamingProtocol.CarriesOut.le_memory (1 declarations replayed)
+PROOF-ONLY SmallMemory.secure_of_regime [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.abs_advantage_sub_ideal_le [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.ex_aliceMessages_le [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.advantage_ideal_le [38 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.eval_one_le (0 declarations replayed)
+PROOF-ONLY SmallMemory.ex_le_of_hasDegree [5 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.Wiring.ex_weight_le_of_missing [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.exists_planting (0 declarations replayed)
+PROOF-ONLY SmallMemory.Wiring.ex_weight_amplitude_le [35 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.sparse_next [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY SmallMemory.ex_weight_root_le [39 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 5cb451c46dda5628 passed

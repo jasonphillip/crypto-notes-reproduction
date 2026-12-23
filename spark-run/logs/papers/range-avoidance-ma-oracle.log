@@ -1,0 +1,177 @@
+# 2026-12-23T02:00:22Z  check.py range-avoidance-ma-oracle  JOBS=4
+OK RangeAvoidance.Definitions 3s
+OK Shared.Algebra.Polynomial.Factorization 5s
+OK Shared.Algebra.Fields.Trace 7s
+OK RangeAvoidance.Strings 4s
+OK Shared.Algebra.Codes.PolishchukSpielman 8s
+OK RangeAvoidance.Proximity.Definitions 5s
+OK RangeAvoidance.Oracles.Consistent 4s
+OK RangeAvoidance.Proximity.Vanishing 4s
+OK RangeAvoidance.Layers.Definitions 6s
+OK RangeAvoidance.Oracles.Finds 8s
+OK RangeAvoidance.Proximity.Grid 9s
+OK RangeAvoidance.Oracles.Questions 5s
+OK RangeAvoidance.Layers.Packed 6s
+OK RangeAvoidance.Proximity.Frames 7s
+OK RangeAvoidance.Oracles.Loops 4s
+OK RangeAvoidance.Checksums.Definitions 4s
+OK RangeAvoidance.FindRoot.Distance 6s
+OK RangeAvoidance.Layers.Rules 8s
+OK RangeAvoidance.Proximity.Arithmetic 5s
+OK RangeAvoidance.Proximity.Halving 6s
+OK RangeAvoidance.Oracles.Threshold 8s
+OK RangeAvoidance.Layers.Encodable 4s
+OK RangeAvoidance.Oracles.Search 5s
+OK RangeAvoidance.Encoding.Transform 6s
+OK RangeAvoidance.Proximity.Test 7s
+OK RangeAvoidance.Oracles.Padding 5s
+OK RangeAvoidance.Tree 5s
+OK RangeAvoidance.Proximity.Listing 5s
+OK RangeAvoidance.Fields.Residue 6s
+OK RangeAvoidance.Encoding.Identities 5s
+OK RangeAvoidance.FindRoot.Labelings 3s
+OK RangeAvoidance.Checksums.Translates 5s
+OK RangeAvoidance.Proximity 5s
+OK RangeAvoidance.Oracles.Machines 6s
+OK RangeAvoidance.Fields.Field 4s
+OK RangeAvoidance.Encoding.Gates 4s
+OK RangeAvoidance.Checksums.Recovery 6s
+OK RangeAvoidance.FindRoot.Progress 11s
+OK RangeAvoidance.Checksums.Scales 4s
+OK RangeAvoidance.Encoding.Quadratic 5s
+OK RangeAvoidance.Checksums.Walsh 3s
+OK RangeAvoidance.FindRoot.Arthur 5s
+OK RangeAvoidance.Oracles.Verifiers 4s
+OK RangeAvoidance.Checksums.Climb 5s
+OK RangeAvoidance.Encoding.LocalRule 5s
+OK RangeAvoidance.FindRoot.Efficient 4s
+OK RangeAvoidance.Halving.Sequences 5s
+OK RangeAvoidance.Oracles.Circuits 3s
+OK RangeAvoidance.Checksums 7s
+OK RangeAvoidance.FindRoot 3s
+OK RangeAvoidance.Halving.Reading 4s
+OK RangeAvoidance.Halving.Solve 4s
+OK RangeAvoidance.Encoding 3s
+OK RangeAvoidance.Fields.Irreducible 3s
+OK RangeAvoidance.Halving.Decide 4s
+OK RangeAvoidance.Smart.Stable 4s
+OK RangeAvoidance.Power.Subroutines 5s
+OK RangeAvoidance.Statements 4s
+OK RangeAvoidance.Oracles.Compile 10s
+OK RangeAvoidance.Schemes 6s
+OK RangeAvoidance.Halving 3s
+OK RangeAvoidance.HardLanguage.StackMachine 5s
+OK RangeAvoidance.Sanity.Loose 4s
+OK RangeAvoidance.Stretch 5s
+OK RangeAvoidance.Smart.Machines 5s
+OK RangeAvoidance.Smart.Construction 3s
+OK RangeAvoidance.Power.Biased 5s
+OK RangeAvoidance.Smart.DecisionTrees 5s
+OK RangeAvoidance.Power.Predictor 4s
+OK RangeAvoidance.Algorithm 3s
+OK RangeAvoidance.Sanity.Smart 4s
+OK RangeAvoidance.SomeSolution 6s
+OK RangeAvoidance.BlackBox 4s
+OK RangeAvoidance.HardLanguage.Descriptions 7s
+OK RangeAvoidance.Smart.Reader 4s
+OK RangeAvoidance.Oracles.Outputs 4s
+OK RangeAvoidance.Power.Universal 3s
+OK RangeAvoidance.Smart 4s
+OK RangeAvoidance.Power.Generator 6s
+OK RangeAvoidance.MainTheorem 3s
+OK RangeAvoidance.HardLanguage 5s
+OK RangeAvoidance.Sanity.Repeats 5s
+OK RangeAvoidance.Sanity.OracleCircuits 6s
+OK RangeAvoidance.Sanity.Avoidance 3s
+OK RangeAvoidance.Smart.Solutions 3s
+OK RangeAvoidance.Power 9s
+OK RangeAvoidance.Sanity 3s
+OK RangeAvoidance.Main 3s
+built 217 of 217 modules
+OK Shared.Complexity.Definitions.Circuit 0s
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.ProofSystems.CNF 0s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 3s
+OK Shared.Probability.Definitions 3s
+OK Shared.Complexity.Definitions.Netlist 2s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Complexity.Definitions.PolyTime 4s
+OK Shared.Complexity.Definitions.Satisfiability 2s
+OK Shared.Complexity.Definitions.Oracle 4s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Complexity.Definitions.CircuitClasses 3s
+OK Shared.Complexity.Definitions.Promise 3s
+OK RangeAvoidance.Definitions 3s
+OK RangeAvoidance.Statements 2s
+built 16 of 16 modules
+TRUSTED 2 files, 281 lines
+LIBRARY 14 files, 1196 lines
+CONTROL the theorem restated as True was rejected
+CONTROL the wrong proof was rejected
+CONTROL the ill-typed definition was rejected
+PASS RangeAvoidance.main_theorem : RangeAvoidance.MainTheorem (3027 declarations replayed)
+PASS RangeAvoidance.hard_language : RangeAvoidance.HardLanguage (189 declarations replayed)
+PASS RangeAvoidance.same_power : RangeAvoidance.SamePower (204 declarations replayed)
+PASS RangeAvoidance.one_reduction : RangeAvoidance.OneReduction (12 declarations replayed)
+PASS RangeAvoidance.without_coins : RangeAvoidance.WithoutCoins (102 declarations replayed)
+PASS RangeAvoidance.complete_language : RangeAvoidance.CompleteLanguage (11 declarations replayed)
+PASS RangeAvoidance.relativizes : RangeAvoidance.Relativizes (12 declarations replayed)
+PASS RangeAvoidance.one_machine : RangeAvoidance.OneMachine (55 declarations replayed)
+PASS RangeAvoidance.hard_language_relativizes : RangeAvoidance.HardLanguageRelativizes (0 declarations replayed)
+PASS RangeAvoidance.black_box : RangeAvoidance.BlackBox (95 declarations replayed)
+PASS RangeAvoidance.borderline_needed : RangeAvoidance.BorderlineNeeded (53 declarations replayed)
+PASS RangeAvoidance.no_smart_algorithm : RangeAvoidance.NoSmartAlgorithm (7 declarations replayed)
+PASS RangeAvoidance.no_smart_machine : RangeAvoidance.NoSmartMachine (108 declarations replayed)
+PASS RangeAvoidance.oracle_against_smart_access : RangeAvoidance.OracleAgainstSmartAccess (2 declarations replayed)
+PASS RangeAvoidance.smart_bound_does_not_relativize : RangeAvoidance.SmartBoundDoesNotRelativize (2 declarations replayed)
+PASS RangeAvoidance.some_solution : RangeAvoidance.SomeSolution (47 declarations replayed)
+PROOF-ONLY RangeAvoidance.inFP_iff_circuits [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.circuitProblem_inMA [3 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RangeAvoidance.reducesTo_circuitProblem [3 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.solvedBy_yes (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.InFP.any_answers [1 declarations outside the trusted modules] (18 declarations replayed)
+PROOF-ONLY RangeAvoidance.PLoose_promiseP (9 declarations replayed)
+PROOF-ONLY RangeAvoidance.ELoose_promiseP (32 declarations replayed)
+PROOF-ONLY RangeAvoidance.PNP_subset (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.MA_subset (3 declarations replayed)
+PROOF-ONLY RangeAvoidance.PLoose_subset_EXP (23 declarations replayed)
+PROOF-ONLY RangeAvoidance.prMAWith_empty (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.inSize_of_inOracleSize (7 declarations replayed)
+PROOF-ONLY RangeAvoidance.inOracleSize_of_inSize (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.oracle_mem_prMAWith (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.prMAWith_directed (3 declarations replayed)
+PROOF-ONLY RangeAvoidance.E_subset_ESmart (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.mem_ESmart (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.ESmart_subset_ELoose (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.BlackBoxAlgorithm.SmartlyOutputs.mayOutput_iff (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.exists_range_question (3 declarations replayed)
+PROOF-ONLY RangeAvoidance.mem_ELoose_iff_circuits [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.mem_ESmart_of_reducesTo (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.oracleCircuitProblem_reduces (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.run_oracleGate (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.some_solution_circuits [3 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.ELoose_any_answers [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.reducesTo_oracleCircuitProblem (2 declarations replayed)
+PROOF-ONLY RangeAvoidance.inFP_iff_oracleCircuits (4 declarations replayed)
+PROOF-ONLY RangeAvoidance.mem_ELoose_iff_oracleCircuits (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.withLookup_reduces [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY RangeAvoidance.exists_oracle_for (6 declarations replayed)
+PROOF-ONLY RangeAvoidance.mem_ESmart_of_advice (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.exists_not_misses (4 declarations replayed)
+PROOF-ONLY RangeAvoidance.inSize_and (4 declarations replayed)
+PROOF-ONLY RangeAvoidance.inOracleSize_oracle (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.not_atMost (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.exists_correct_not_smart (2 declarations replayed)
+PROOF-ONLY RangeAvoidance.exists_smart_correct (2 declarations replayed)
+PROOF-ONLY RangeAvoidance.inSize_table (41 declarations replayed)
+PROOF-ONLY RangeAvoidance.exists_oracleInstance (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.mem_ESmart_of_long (4 declarations replayed)
+PROOF-ONLY RangeAvoidance.promise_of_no_coins (1 declarations replayed)
+PROOF-ONLY RangeAvoidance.no_smart_reader [5 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY RangeAvoidance.computes_missing [146 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.exists_checksums [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY RangeAvoidance.Task.Efficient.find_root [109 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 4df920752cca551c passed

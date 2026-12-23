@@ -1,0 +1,158 @@
+# lean exit status 0
+# theorems asked: 11
+'NoQuantumKEM.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.MainTheorem : Prop :=
+∃ C,
+  ∀ (X Y : NoQuantumKEM.Register) [inst : AddCommGroup Y.Basis] (M : NoQuantumKEM.KEM X Y) (S n : ℕ) (δ : ℝ),
+    1 ≤ S →
+      1 ≤ n →
+        M.HasSize S n →
+          0 < δ →
+            δ ≤ 1 →
+              ∃ eve,
+                (∀ (pk : M.PublicKey.Basis),
+                    ↑(eve pk).queries ≤ C * ↑n ^ 480 * (↑S + Real.logb 2 (1 / δ)) ^ 84 / δ ^ 406) ∧
+                  M.completeness - δ ≤ M.success eve
+'NoQuantumKEM.query_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.QueryCount : Prop :=
+∃ C,
+  ∀ (X Y : NoQuantumKEM.Register) [inst : AddCommGroup Y.Basis] (M : NoQuantumKEM.KEM X Y) (S n : ℕ) (δ : ℝ),
+    1 ≤ S →
+      1 ≤ n →
+        M.HasSize S n →
+          0 < δ →
+            δ ≤ 1 →
+              ∃ eve,
+                (∀ (pk : M.PublicKey.Basis),
+                    (eve pk).QueriesAtMost (C * ↑n ^ 480 * (↑S + Real.logb 2 (1 / δ)) ^ 84 / δ ^ 406)
+                      (C * ↑n ^ 96 * (↑S + Real.logb 2 (1 / δ)) ^ 16 / δ ^ 80)) ∧
+                  M.completeness - δ ≤ M.twoPhaseSuccess eve
+'NoQuantumKEM.classical_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.ClassicalKeys : Prop :=
+∃ C,
+  ∀ (X Y : NoQuantumKEM.Register) [inst : AddCommGroup Y.Basis] (M : NoQuantumKEM.ClassicalKeyKEM X Y) (S n : ℕ)
+    (δ : ℝ),
+    1 ≤ S →
+      Fintype.card (M.PublicKey.Basis × M.SecretKey.Basis) ≤ 2 ^ S →
+        1 ≤ n →
+          (∀ (pk : M.PublicKey.Basis) (sk : M.SecretKey.Basis), (M.enc pk).queries + (M.dec sk).queries ≤ n) →
+            0 < δ →
+              δ ≤ 1 →
+                ∃ eve,
+                  (∀ (pk : M.PublicKey.Basis),
+                      (eve pk).QueriesAtMost (C * ↑n ^ 7 * (↑S + Real.logb 2 (1 / δ)) ^ 4 / δ ^ 8) ↑n) ∧
+                    M.completeness - δ ≤ M.success eve
+'NoQuantumKEM.no_encryption_from_random_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.NoEncryptionFromRandomOracle : Prop :=
+∀ (X Y : ℕ → NoQuantumKEM.Register) [inst : (κ : ℕ) → AddCommGroup (Y κ).Basis]
+  (scheme : (κ : ℕ) → NoQuantumKEM.Encryption ((X κ).Basis × (Y κ).Basis)) (P : ℕ → ℕ),
+  NoQuantumKEM.Efficient scheme →
+    Shared.PolyBounded P →
+      ∃ A,
+        (Shared.PolyBounded fun κ => (A κ).queries) ∧
+          ∀ (κ : ℕ),
+            0 < P κ →
+              ((unif ((X κ).Basis → (Y κ).Basis)).ex fun H =>
+                    (scheme κ).correctness (Shared.Quantum.standardOracle H)) -
+                  1 / ↑(P κ) ≤
+                (unif ((X κ).Basis → (Y κ).Basis)).ex fun H =>
+                  (scheme κ).guessProb (Shared.Quantum.standardOracle H) ((A κ).run (Shared.Quantum.standardOracle H))
+'NoQuantumKEM.classical_attack_on_classical_ciphertexts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.ClassicalAttackOnClassicalCiphertexts : Prop :=
+∀ (X Y : ℕ → NoQuantumKEM.Register) [inst : (κ : ℕ) → AddCommGroup (Y κ).Basis]
+  (scheme : (κ : ℕ) → NoQuantumKEM.Encryption ((X κ).Basis × (Y κ).Basis)) (P length : ℕ → ℕ),
+  NoQuantumKEM.Efficient scheme →
+    Shared.PolyBounded P →
+      (∀ (κ : ℕ) (H : (X κ).Basis → (Y κ).Basis),
+          (scheme κ).HasClassicalCiphertexts (Shared.Quantum.standardOracle H)) →
+        Shared.PolyBounded length →
+          (∀ (κ : ℕ), Fintype.card (scheme κ).Challenge.Basis ≤ 2 ^ length κ) →
+            ∃ A q,
+              Shared.PolyBounded q ∧
+                (∀ (κ : ℕ) (c : (scheme κ).Challenge.Basis), (A κ c).AtMost (q κ)) ∧
+                  ∀ (κ : ℕ),
+                    0 < P κ →
+                      ((unif ((X κ).Basis → (Y κ).Basis)).ex fun H =>
+                            (scheme κ).correctness (Shared.Quantum.standardOracle H)) -
+                          1 / ↑(P κ) ≤
+                        (unif ((X κ).Basis → (Y κ).Basis)).ex fun H =>
+                          (scheme κ).classicalGuessProb (Shared.Quantum.standardOracle H) fun c =>
+                            Cryptography.QueryAlg.run H (A κ c)
+'NoQuantumKEM.classical_eavesdropper' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.ClassicalEavesdropper : Prop :=
+∃ q,
+  Shared.PolyBounded q ∧
+    ∀ (X Y : NoQuantumKEM.Register) [inst : AddCommGroup Y.Basis] (M : NoQuantumKEM.KEM X Y) (t : ℕ),
+      1 ≤ t →
+        M.HasSize t t →
+          M.Key = { Basis := Bool, fintype := Bool.fintype, decidableEq := instDecidableEqBool, nonempty := ⋯ } →
+            M.HasClassicalCiphertexts →
+              Fintype.card (M.PublicKey.Basis × M.Ciphertext.Basis) ≤ 2 ^ t →
+                ∃ eve,
+                  (∀ (pk : M.PublicKey.Basis) (c : M.Ciphertext.Basis), (eve pk c).AtMost (q t)) ∧
+                    M.completeness - 1 / ↑t ≤ M.classicalSuccess eve
+'NoQuantumKEM.oracle_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.OracleSeparation : Prop :=
+(∀ (L : ℕ → ℕ)
+    (I :
+      (κ : ℕ) →
+        Shared.Quantum.QueryChannel (NoQuantumKEM.QueryUpTo (L κ)) (NoQuantumKEM.BitString κ)
+          (NoQuantumKEM.BitString κ)),
+    (Shared.PolyBounded fun κ => (I κ).queries) →
+      ∀ᵐ (F : NoQuantumKEM.LengthPreserving) ∂NoQuantumKEM.randomPermutation,
+        Cryptography.Negligible fun κ => NoQuantumKEM.findsPreimage (I κ) (NoQuantumKEM.oracleOf F) F) ∧
+  ∀ (L : ℕ → ℕ) (scheme : (κ : ℕ) → NoQuantumKEM.Encryption (NoQuantumKEM.QueryUpTo (L κ))),
+    NoQuantumKEM.IsConstruction NoQuantumKEM.IsPermutation scheme →
+      ∃ c A,
+        (Shared.PolyBounded fun κ => (A κ).queries) ∧
+          0 <
+            NoQuantumKEM.randomPermutation
+              {F | NoQuantumKEM.Breaks scheme F c fun κ => (A κ).run (NoQuantumKEM.oracleOf F)}
+'NoQuantumKEM.no_black_box_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.NoBlackBoxConstruction : Prop :=
+∀ (L : ℕ → ℕ) (scheme : (κ : ℕ) → NoQuantumKEM.Encryption (NoQuantumKEM.QueryUpTo (L κ))),
+  ¬NoQuantumKEM.IsBlackBoxConstruction (fun x => True) scheme ∧
+    ¬NoQuantumKEM.IsBlackBoxConstruction NoQuantumKEM.IsPermutation scheme
+'NoQuantumKEM.no_rewinding_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.NoRewindingConstruction : Prop :=
+∀ (L : ℕ → ℕ) (scheme : (κ : ℕ) → NoQuantumKEM.Encryption (NoQuantumKEM.QueryUpTo (L κ))),
+  ¬NoQuantumKEM.IsRewindingConstruction (fun x => True) scheme ∧
+    ¬NoQuantumKEM.IsRewindingConstruction NoQuantumKEM.IsPermutation scheme
+'NoQuantumKEM.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.Walk : Prop :=
+∀ (X Y Witness : NoQuantumKEM.Register) [inst : AddCommGroup Y.Basis]
+  (test : Shared.Quantum.QueryChannel (X.Basis × Y.Basis) Witness.Basis Bool) (n k J : ℕ) (ε v : ℝ)
+  (block : X.Basis → Fin J),
+  1 ≤ n →
+    test.queries ≤ n →
+      1 ≤ k →
+        Fintype.card Witness.Basis ≤ 2 ^ k →
+          0 < ε →
+            ε ≤ 1 / 2 →
+              64 * ↑n ^ 2 * ↑k ^ 2 / ε ^ 5 ≤ ↑J →
+                (1 / 2 ^ k ≤
+                    (unif (X.Basis → Y.Basis)).pr fun U =>
+                      ∃ τ,
+                        Shared.Quantum.IsDensity τ ∧
+                          v ≤ test.prob (Shared.Quantum.standardOracle U) τ fun x => x = true) →
+                  ∃ A,
+                    A.queries ≤ 2 ^ 27 * J ^ 8 ∧
+                      ((unif (X.Basis → Y.Basis)).ex fun U =>
+                            ∑ I,
+                              ∑ invented,
+                                NoQuantumKEM.probOf A (Shared.Quantum.standardOracle U) (I, invented) * ↑I.card) ≤
+                          3 * ε * ↑J ∧
+                        v - 3 * ε ≤
+                          (unif (X.Basis → Y.Basis)).ex fun U =>
+                            ∑ I,
+                              ∑ invented,
+                                test.prob
+                                  (Shared.Quantum.standardOracle fun x => if block x ∈ I then invented x else U x)
+                                  (NoQuantumKEM.stateWith A (Shared.Quantum.standardOracle U) (I, invented)) fun x =>
+                                  x = true
+'NoQuantumKEM.gentle_eavesdropper' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NoQuantumKEM.GentleEavesdropper : Prop :=
+∀ (X Y : NoQuantumKEM.Register) [inst : AddCommGroup Y.Basis] (M : NoQuantumKEM.KEM X Y) (eve : M.Eavesdropper),
+  ∃ tap,
+    M.completeness - 2 * √(1 - M.success eve) ≤ M.allAgree tap ∧
+      ∀ (pk : M.PublicKey.Basis), (tap pk).queries ≤ 2 * (eve pk).queries

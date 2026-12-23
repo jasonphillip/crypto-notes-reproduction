@@ -1,0 +1,225 @@
+# 2026-12-23T01:57:50Z  check.py key-agreement-from-composable-keys  JOBS=4
+OK KeysThatCompose.Background.RandomPermutations 5s
+OK KeysThatCompose.Definitions 5s
+OK Shared.Cryptography.PublicKey.ProtocolRepetition 6s
+OK KeysThatCompose.Counting.Thresholds 6s
+OK KeysThatCompose.Definitions.Groups 4s
+OK Shared.Cryptography.PublicKey.WeakSchemes 4s
+OK KeysThatCompose.Reduction.Ties.Anticoncentration 8s
+OK KeysThatCompose.Background.Levels 6s
+OK KeysThatCompose.Definitions.Logic 5s
+OK KeysThatCompose.Background.Groups 7s
+OK KeysThatCompose.Counting.Recoloring 8s
+OK KeysThatCompose.Reduction.Twins.Patterns 9s
+OK KeysThatCompose.Derivations.Lines 5s
+OK KeysThatCompose.Walk.Vote 5s
+OK KeysThatCompose.Formulas.Positions 11s
+OK KeysThatCompose.Derivations.Rounds 5s
+OK KeysThatCompose.Marks 7s
+OK KeysThatCompose.Background.RandomCircuits 4s
+OK KeysThatCompose.Derivations.Rules 5s
+OK KeysThatCompose.Background.Protocols 5s
+OK KeysThatCompose.Reduction.Scan 6s
+OK KeysThatCompose.Derivations.Efficient 4s
+OK KeysThatCompose.Counting.Sums 4s
+OK KeysThatCompose.Derivations.Triples 5s
+OK KeysThatCompose.Walk.Realization 4s
+OK KeysThatCompose.Reduction.Ties.Tournaments 4s
+OK KeysThatCompose.Derivations.Cases 4s
+OK KeysThatCompose.Reduction.Packing 7s
+OK KeysThatCompose.Reduction.Ties.Degrees 3s
+OK KeysThatCompose.Derivations.Commutator 6s
+OK KeysThatCompose.Walk.Staircase 3s
+OK KeysThatCompose.Derivations.Sharing 4s
+OK KeysThatCompose.Walk.FairCoins 5s
+OK KeysThatCompose.Formulas.Gadgets 5s
+OK KeysThatCompose.Counting.Tokens 7s
+OK KeysThatCompose.Background.Advice 5s
+OK KeysThatCompose.Counting.Subgroups 4s
+OK KeysThatCompose.Derivations.EfficientRules 6s
+OK KeysThatCompose.Formulas.LiteralRules 7s
+OK KeysThatCompose.Reduction.Ties 5s
+OK KeysThatCompose.Walk.Strategies 3s
+OK KeysThatCompose.Formulas.Gates 4s
+OK KeysThatCompose.Background.Matching 3s
+OK KeysThatCompose.Formulas.Lines 4s
+OK KeysThatCompose.Reduction.Scores 8s
+OK KeysThatCompose.Formulas.Shapes 5s
+OK KeysThatCompose.Derivations.Rails 5s
+OK KeysThatCompose.Formulas.RunningTime.Positions 5s
+OK KeysThatCompose.Reduction.Candidates 7s
+OK KeysThatCompose.Formulas.Wiring 8s
+OK KeysThatCompose.Counting.Parking 10s
+OK KeysThatCompose.Walk.Parties 9s
+OK KeysThatCompose.Derivations.RandomSpan 9s
+OK KeysThatCompose.Background.PublicInput 5s
+OK KeysThatCompose.Formulas.Rounds 8s
+OK KeysThatCompose.Walk.Amplification 6s
+OK KeysThatCompose.Counting.RunningTime.Sums 5s
+OK KeysThatCompose.Reduction.EightTournaments 4s
+OK KeysThatCompose.Counting.Literals 5s
+OK KeysThatCompose.Derivations.EfficientCases 9s
+OK KeysThatCompose.Walk.Relays 6s
+OK KeysThatCompose.Walk.Cancellation 5s
+OK KeysThatCompose.Counting.RunningTime.Tokens 6s
+OK KeysThatCompose.Formulas.Derivation 8s
+OK KeysThatCompose.Formulas.RunningTime.Gadgets 6s
+OK KeysThatCompose.Formulas.RunningTime.Wiring 6s
+OK KeysThatCompose.Walk 6s
+OK KeysThatCompose.Pairs.Staircase 7s
+OK KeysThatCompose.Reduction.Solver 8s
+OK KeysThatCompose.Derivations.Sampling 9s
+OK KeysThatCompose.Derivations.Stairs 5s
+OK KeysThatCompose.Background.EvenKeys 6s
+OK KeysThatCompose.Counting.Cars 8s
+OK KeysThatCompose.Reduction.Twins.Classes 6s
+OK KeysThatCompose.Counting.RunningTime.Parking 9s
+OK KeysThatCompose.Formulas.FirstLine 7s
+OK KeysThatCompose.Formulas.RunningTime.Rounds 11s
+OK KeysThatCompose.Comparing.Tampering 4s
+OK KeysThatCompose.Pairs.Moves 6s
+OK KeysThatCompose.Pairs.Samples 5s
+OK KeysThatCompose.Formulas.Soundness 5s
+OK KeysThatCompose.Solvable.Derivation 6s
+OK KeysThatCompose.Solvable.Tuples 4s
+OK KeysThatCompose.Derivations 8s
+OK KeysThatCompose.Reduction.Observer 5s
+OK KeysThatCompose.Counting.RunningTime.Colors 4s
+OK KeysThatCompose.Statements.MissingCipher 4s
+OK KeysThatCompose.Pairs.Nilpotent.Layers 6s
+OK KeysThatCompose.MissingCipher.Classical 5s
+OK KeysThatCompose.Statements.Logic 4s
+OK KeysThatCompose.Formulas.RunningTime.FirstLine 4s
+OK KeysThatCompose.Pairs.Hybrids 12s
+OK KeysThatCompose.Counting.RunningTime.Cars 8s
+OK KeysThatCompose.Reduction.Twins 5s
+OK KeysThatCompose.Solvable.Ends 5s
+OK KeysThatCompose.Pairs.Orbit 3s
+OK KeysThatCompose.Formulas 5s
+OK KeysThatCompose.Comparing.Solver 10s
+OK KeysThatCompose.Comparing.Separation 4s
+OK KeysThatCompose.MissingCipher.Substitution 4s
+OK KeysThatCompose.Counting 6s
+OK KeysThatCompose.Statements 5s
+OK KeysThatCompose.Statements.Groups 4s
+OK KeysThatCompose.Reduction 4s
+OK KeysThatCompose.MissingCipher.RandomNames 7s
+OK KeysThatCompose.Pairs.Nilpotent.Masks 7s
+OK KeysThatCompose.Sanity 8s
+OK KeysThatCompose.Pairs.Nilpotent.Staircase 10s
+OK KeysThatCompose.Comparing 9s
+OK KeysThatCompose.Pairs 7s
+OK KeysThatCompose.MissingCipher.Rounds 8s
+OK KeysThatCompose.FirstLine 8s
+OK KeysThatCompose.Solvable.RunningTime 4s
+OK KeysThatCompose.Counting.SmallTheorem 5s
+OK KeysThatCompose.Solvable.Example 5s
+OK KeysThatCompose.Main 5s
+OK KeysThatCompose.Pairs.Nilpotent 6s
+OK KeysThatCompose.MissingCipher 3s
+OK KeysThatCompose.Solvable 5s
+OK KeysThatCompose.OneOrbit 6s
+built 300 of 300 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Probability.Definitions 4s
+OK Shared.Cryptography.Definitions.Levels 5s
+OK Shared.Complexity.Definitions.Bits 5s
+OK Shared.Complexity.Definitions.Encoding 6s
+OK Shared.Cryptography.Definitions.Protocols 4s
+OK Shared.Cryptography.Definitions.Queries 5s
+OK Shared.Cryptography.Definitions.Attackers 5s
+OK Shared.Complexity.Definitions.PolyTime 5s
+OK Shared.Cryptography.Definitions.Encodings 3s
+OK Shared.Cryptography.Definitions.Algorithms 4s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK KeysThatCompose.Definitions 4s
+OK KeysThatCompose.Definitions.Groups 3s
+OK KeysThatCompose.Statements.MissingCipher 5s
+OK KeysThatCompose.Statements 5s
+OK KeysThatCompose.Statements.Groups 5s
+OK KeysThatCompose.Definitions.Logic 5s
+OK KeysThatCompose.Statements.Logic 3s
+built 19 of 19 modules
+TRUSTED 7 files, 431 lines
+LIBRARY 12 files, 948 lines
+PASS KeysThatCompose.main_theorem : KeysThatCompose.MainTheorem (3661 declarations replayed)
+PASS KeysThatCompose.linearly_many_pairs : KeysThatCompose.LinearlyManyPairs (0 declarations replayed)
+PASS KeysThatCompose.usual_security : KeysThatCompose.UsualSecurity (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Staircase.disagreement_run [24 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Staircase.cancellation [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.keyAgreement_of_staircase [62 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY KeysThatCompose.Counting.some_mark_is_hidden_without_a_key [11 declarations outside the trusted modules] (30 declarations replayed)
+PROOF-ONLY KeysThatCompose.Derivations.Round.Valid.hide [51 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Derivations.Round.Valid.hold [56 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Counting.valid_derivation [215 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Counting.first_true [190 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Counting.reveals_derivation [197 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Counting.rounds_le [53 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.commitsUnderMarks_opening [203 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.rarely_not_full [11 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Reduction.rarely_misses_swap [15 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.ties_are_rare [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.eight_tournaments [10 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Reduction.eavesdropper_recovers_keys [53 declarations outside the trusted modules] (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 3e85d77bb602cc31 passed
+PASS KeysThatCompose.rules_are_sound : KeysThatCompose.Logic.RulesAreSound (475 declarations replayed)
+PASS KeysThatCompose.running_a_proof : KeysThatCompose.Logic.RunningAProof (2653 declarations replayed)
+PASS KeysThatCompose.five_samples : KeysThatCompose.FiveSamples (98 declarations replayed)
+PROOF-ONLY KeysThatCompose.Derivations.Line.HeldBy.relay [23 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Derivations.Cosets.valid_split [28 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Logic.Derives.valid [188 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Derivations.Runnable.keyAgreement [118 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Solvable.derives_derivation [7 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.isEfficient_oneTimePad [2 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY KeysThatCompose.efficientGroups_pad [1 declarations outside the trusted modules] (3 declarations replayed)
+PROOF-ONLY KeysThatCompose.pads_commute [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY KeysThatCompose.drawable_pad [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY KeysThatCompose.drawableMasks_pad [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.looksTrue_of_isTrue (3 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.not_derives_of_refutes (1 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.distribute_in_one_round (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP logic fc96387cff154c3d passed
+PASS KeysThatCompose.two_samples : KeysThatCompose.TwoSamples (2097 declarations replayed)
+PASS KeysThatCompose.two_samples_for_even_keys : KeysThatCompose.TwoSamplesForEvenKeys (101 declarations replayed)
+PASS KeysThatCompose.two_samples_for_nilpotent_keys : KeysThatCompose.TwoSamplesForNilpotentKeys (129 declarations replayed)
+PASS KeysThatCompose.one_orbit : KeysThatCompose.OneOrbit (242 declarations replayed)
+PASS KeysThatCompose.agreement_unless_keys_are_compared : KeysThatCompose.AgreementUnlessKeysAreCompared (0 declarations replayed)
+PASS KeysThatCompose.comparing_keys_finds_them : KeysThatCompose.ComparingKeysFindsThem (0 declarations replayed)
+PASS KeysThatCompose.agreement_unless_keys_are_found : KeysThatCompose.AgreementUnlessKeysAreFound (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.drawable_of_samplable (1 declarations replayed)
+PROOF-ONLY KeysThatCompose.drawable_keys (1 declarations replayed)
+PROOF-ONLY KeysThatCompose.keyAgreement_of_diffieHellman [53 declarations outside the trusted modules] (4 declarations replayed)
+PROOF-ONLY KeysThatCompose.Pairs.exists_descent_by_swaps [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Pairs.exists_descent_by_cycles [39 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Pairs.resistsComparison_iff (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Comparing.cycles_cancel_iff [1 declarations outside the trusted modules] (1 declarations replayed)
+PROOF-ONLY KeysThatCompose.Comparing.exists_separating [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.one_orbit_of_constant_block (1 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP pairs 01fe7962152b792d passed
+PASS KeysThatCompose.three_rules : KeysThatCompose.ThreeRules (103 declarations replayed)
+PASS KeysThatCompose.efficient_rounds_suffice : KeysThatCompose.EfficientRoundsSuffice (775 declarations replayed)
+PASS KeysThatCompose.random_names_resist_key_recovery : KeysThatCompose.RandomNamesResistKeyRecovery (180 declarations replayed)
+PASS KeysThatCompose.half_as_many_plaintexts_as_letters : KeysThatCompose.HalfAsManyPlaintextsAsLetters (132 declarations replayed)
+PROOF-ONLY KeysThatCompose.isEfficient_transposition [2 declarations outside the trusted modules] (2 declarations replayed)
+PROOF-ONLY KeysThatCompose.isEfficient_substitution [2 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.substitution_resists [4 declarations outside the trusted modules] (5 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.substitution_is_broken [4 declarations outside the trusted modules] (433 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.collision_letters [4 declarations outside the trusted modules] (7 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.substitution_is_pseudorandom [4 declarations outside the trusted modules] (62 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.substitution_is_not_more_pseudorandom [4 declarations outside the trusted modules] (16 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.isEfficient_evenKeys [1 declarations outside the trusted modules] (14 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.even_substitution_keys_are_compared [4 declarations outside the trusted modules] (17 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.random_names_give_way (42 declarations replayed)
+PROOF-ONLY KeysThatCompose.Sanity.silence_is_not_agreement (69 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP missing-cipher 629203b036638d6a passed
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
